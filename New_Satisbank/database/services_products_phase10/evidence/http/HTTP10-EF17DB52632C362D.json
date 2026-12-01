@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.bdo.com.ph/personal/accounts/savings/peso-savings/atm-savings",
+  "Bank_IDs": [
+    "SB-007"
+  ],
+  "Source_Keys": [
+    "P4|W4B-58955758FEC8"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "25d1b357c3e2aeae1fd86f903b7d7ae6f884c971bc0e66876a6e5e248afb5c1d"
+  ],
+  "Evidence_ID": "HTTP10-EF17DB52632C362D",
+  "Access_UTC": "2026-11-29T10:28:20.468278+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bdo.com.ph/personal/accounts/savings/peso-savings/atm-savings",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sat, 28 Nov 2026 01:57:57 GMT",
+  "HTTP_ETag": "\"86782-6614c816c9f05-gzip\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-EF17DB52632C362D.html",
+  "Archive_SHA256": "763e244521beaa37e7c96da42a6c2fbd68d677dc1e6b174d510a2ff4287fd260",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-EF17DB52632C362D.txt",
+  "Text_SHA256": "e69f4bd8969f85d39ebbf6659a30adc4e029d484b11f68bca98c7cd756182632",
+  "Bytes": 551751,
+  "Text_Characters": 20271,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

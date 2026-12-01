@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.treasury.gov.ph/wp-content/uploads/2026/11/11.19.2026-RDB-3-FAQs.pdf",
+  "Evidence_ID": "A10-56A934E18A796F6E",
+  "Access_UTC": "2026-11-29T11:55:20.016605+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.treasury.gov.ph/wp-content/uploads/2026/11/11.19.2026-RDB-3-FAQs.pdf",
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Thu, 19 Nov 2026 09:05:20 GMT",
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-56A934E18A796F6E.pdf",
+  "Archive_SHA256": "7e5f30aa1aaa108977b2d175a9adb9c7c6872034ae3f5124e628b3c7d96fe1a3",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-56A934E18A796F6E.txt",
+  "Text_SHA256": "e8db9f24b146dacf540a2aa0633193292f2572a4e4839ed0cd06ecad0047e2c6",
+  "Bytes": 530199,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 30
+}

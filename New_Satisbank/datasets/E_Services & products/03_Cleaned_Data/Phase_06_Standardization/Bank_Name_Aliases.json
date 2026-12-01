@@ -1,0 +1,842 @@
+[
+  {
+    "Bank_ID": "SB-001",
+    "Observed_Name": "ASENSO Rural Bank of Bautista",
+    "Canonical_Name": "ASENSO Rural Bank of Bautista",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-001",
+    "Observed_Name": "Asenso Rural Bank of Bautista, Inc. (formerly Rural Bank of Bautista, Inc.)",
+    "Canonical_Name": "ASENSO Rural Bank of Bautista",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-002",
+    "Observed_Name": "Asia United Bank",
+    "Canonical_Name": "Asia United Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-002",
+    "Observed_Name": "Asia United Bank Corporation",
+    "Canonical_Name": "Asia United Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-003",
+    "Observed_Name": "Banco Sual",
+    "Canonical_Name": "Banco Sual",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-003",
+    "Observed_Name": "Banco Sual (A Rural Bank), Inc.",
+    "Canonical_Name": "Banco Sual",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-004",
+    "Observed_Name": "Bank of Commerce",
+    "Canonical_Name": "Bank of Commerce",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-005",
+    "Observed_Name": "Bayanihan Bank",
+    "Canonical_Name": "Bayanihan Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-005",
+    "Observed_Name": "Bayanihan Bank, Inc. (Bayanihan Bank, A Rural Bank)",
+    "Canonical_Name": "Bayanihan Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-006",
+    "Observed_Name": "BDO Network Bank",
+    "Canonical_Name": "BDO Network Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-006",
+    "Observed_Name": "BDO Network Bank, Inc. (A Rural Bank) — Classified by BSP as Thrift Bank",
+    "Canonical_Name": "BDO Network Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-007",
+    "Observed_Name": "BDO Unibank",
+    "Canonical_Name": "BDO Unibank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-007",
+    "Observed_Name": "BDO Unibank, Inc.",
+    "Canonical_Name": "BDO Unibank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-008",
+    "Observed_Name": "BHF Rural Bank",
+    "Canonical_Name": "BHF Rural Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-008",
+    "Observed_Name": "BHF Rural Bank, Inc. (BHF Bank)",
+    "Canonical_Name": "BHF Rural Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-009",
+    "Observed_Name": "BPI",
+    "Canonical_Name": "BPI",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-009",
+    "Observed_Name": "Bank of the Philippine Islands",
+    "Canonical_Name": "BPI",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-010",
+    "Observed_Name": "Camiling Rural Bank",
+    "Canonical_Name": "Camiling Rural Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-010",
+    "Observed_Name": "Camiling Rural Bank, Inc.",
+    "Canonical_Name": "Camiling Rural Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-011",
+    "Observed_Name": "China Bank Savings",
+    "Canonical_Name": "China Bank Savings",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-011",
+    "Observed_Name": "China Bank Savings, Inc.",
+    "Canonical_Name": "China Bank Savings",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-012",
+    "Observed_Name": "China Banking Corp.",
+    "Canonical_Name": "China Banking Corp.",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-012",
+    "Observed_Name": "China Banking Corporation",
+    "Canonical_Name": "China Banking Corp.",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-013",
+    "Observed_Name": "City Savings Bank",
+    "Canonical_Name": "City Savings Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-013",
+    "Observed_Name": "City Savings Bank, Inc.",
+    "Canonical_Name": "City Savings Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-014",
+    "Observed_Name": "Citystate Savings Bank",
+    "Canonical_Name": "Citystate Savings Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-014",
+    "Observed_Name": "Citystate Savings Bank, Inc.",
+    "Canonical_Name": "Citystate Savings Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-015",
+    "Observed_Name": "CSFirst Bank",
+    "Canonical_Name": "CSFirst Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-015",
+    "Observed_Name": "CSFirst Bank, Inc. - A Rural Bank (formerly CSF Rural Bank of Bayambang, Inc.)",
+    "Canonical_Name": "CSFirst Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-016",
+    "Observed_Name": "EastWest Bank",
+    "Canonical_Name": "EastWest Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-016",
+    "Observed_Name": "East West Banking Corporation",
+    "Canonical_Name": "EastWest Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-017",
+    "Observed_Name": "FICOBank",
+    "Canonical_Name": "FICOBank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-017",
+    "Observed_Name": "First Isabela Cooperative Bank, Inc. (FICOBank)",
+    "Canonical_Name": "FICOBank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-018",
+    "Observed_Name": "GM Bank",
+    "Canonical_Name": "GM Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-018",
+    "Observed_Name": "GM Bank of Luzon, Inc. (A Rural Bank)",
+    "Canonical_Name": "GM Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-019",
+    "Observed_Name": "Ilocos Consolidated Cooperative Bank",
+    "Canonical_Name": "Ilocos Consolidated Cooperative Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-019",
+    "Observed_Name": "Ilocos Consolidated Cooperative Bank (ICCB)",
+    "Canonical_Name": "Ilocos Consolidated Cooperative Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-020",
+    "Observed_Name": "Land Bank of the Philippines",
+    "Canonical_Name": "Land Bank of the Philippines",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-021",
+    "Observed_Name": "Malayan Bank",
+    "Canonical_Name": "Malayan Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-021",
+    "Observed_Name": "Malayan Bank Savings and Mortgage Bank, Inc.",
+    "Canonical_Name": "Malayan Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-022",
+    "Observed_Name": "Maybank Philippines",
+    "Canonical_Name": "Maybank Philippines",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-022",
+    "Observed_Name": "Maybank Philippines, Incorporated",
+    "Canonical_Name": "Maybank Philippines",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-023",
+    "Observed_Name": "Metrobank",
+    "Canonical_Name": "Metrobank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-023",
+    "Observed_Name": "Metropolitan Bank & Trust Company",
+    "Canonical_Name": "Metrobank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-024",
+    "Observed_Name": "Pangasinan Bank",
+    "Canonical_Name": "Pangasinan Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-024",
+    "Observed_Name": "Pangasinan Bank (A Rural Bank), Inc.",
+    "Canonical_Name": "Pangasinan Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-025",
+    "Observed_Name": "Philippine Business Bank",
+    "Canonical_Name": "Philippine Business Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-025",
+    "Observed_Name": "Philippine Business Bank, Inc. (A Savings Bank)",
+    "Canonical_Name": "Philippine Business Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-026",
+    "Observed_Name": "Philippine National Bank",
+    "Canonical_Name": "Philippine National Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-027",
+    "Observed_Name": "Philtrust Bank",
+    "Canonical_Name": "Philtrust Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-027",
+    "Observed_Name": "Philippine Trust Company",
+    "Canonical_Name": "Philtrust Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-028",
+    "Observed_Name": "Producers Bank",
+    "Canonical_Name": "Producers Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-028",
+    "Observed_Name": "Producers Savings Bank Corporation",
+    "Canonical_Name": "Producers Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-029",
+    "Observed_Name": "PSBank",
+    "Canonical_Name": "PSBank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-029",
+    "Observed_Name": "Philippine Savings Bank",
+    "Canonical_Name": "PSBank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-030",
+    "Observed_Name": "Queen City Development Bank",
+    "Canonical_Name": "Queen City Development Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-030",
+    "Observed_Name": "Queen City Development Bank, Inc. (Queenbank)",
+    "Canonical_Name": "Queen City Development Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-031",
+    "Observed_Name": "RCBC",
+    "Canonical_Name": "RCBC",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-031",
+    "Observed_Name": "Rizal Commercial Banking Corporation",
+    "Canonical_Name": "RCBC",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-032",
+    "Observed_Name": "Rural Bank of Alaminos",
+    "Canonical_Name": "Rural Bank of Alaminos",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-032",
+    "Observed_Name": "Rural Bank of Alaminos (Pangasinan), Inc.",
+    "Canonical_Name": "Rural Bank of Alaminos",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-033",
+    "Observed_Name": "Rural Bank of Anda",
+    "Canonical_Name": "Rural Bank of Anda",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-033",
+    "Observed_Name": "Rural Bank of Anda (Pangasinan), Inc.",
+    "Canonical_Name": "Rural Bank of Anda",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-034",
+    "Observed_Name": "Rural Bank of Angeles",
+    "Canonical_Name": "Rural Bank of Angeles",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-034",
+    "Observed_Name": "Rural Bank of Angeles, Inc.",
+    "Canonical_Name": "Rural Bank of Angeles",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-035",
+    "Observed_Name": "Rural Bank of Balungao",
+    "Canonical_Name": "Rural Bank of Balungao",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-035",
+    "Observed_Name": "Rural Bank of Balungao (Pangasinan), Inc.",
+    "Canonical_Name": "Rural Bank of Balungao",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-036",
+    "Observed_Name": "Rural Bank of Bayambang",
+    "Canonical_Name": "Rural Bank of Bayambang",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-036",
+    "Observed_Name": "Rural Bank of Bayambang (Pangasinan), Inc.",
+    "Canonical_Name": "Rural Bank of Bayambang",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-037",
+    "Observed_Name": "Rural Bank of Bolinao",
+    "Canonical_Name": "Rural Bank of Bolinao",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-037",
+    "Observed_Name": "Rural Bank of Bolinao (Pangasinan), Inc.",
+    "Canonical_Name": "Rural Bank of Bolinao",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-038",
+    "Observed_Name": "Rural Bank of Central Pangasinan",
+    "Canonical_Name": "Rural Bank of Central Pangasinan",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-038",
+    "Observed_Name": "Rural Bank of Central Pangasinan (Bayambang), Inc.",
+    "Canonical_Name": "Rural Bank of Central Pangasinan",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-039",
+    "Observed_Name": "Rural Bank of Mangaldan",
+    "Canonical_Name": "Rural Bank of Mangaldan",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-039",
+    "Observed_Name": "Rural Bank of Mangaldan, Inc. (Bangko Rural ng Mangaldan, Ink.)",
+    "Canonical_Name": "Rural Bank of Mangaldan",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-040",
+    "Observed_Name": "Rural Bank of Rosario",
+    "Canonical_Name": "Rural Bank of Rosario",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-040",
+    "Observed_Name": "Rural Bank of Rosario (La Union), Inc.",
+    "Canonical_Name": "Rural Bank of Rosario",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-041",
+    "Observed_Name": "Security Bank",
+    "Canonical_Name": "Security Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-041",
+    "Observed_Name": "Security Bank Corporation",
+    "Canonical_Name": "Security Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-042",
+    "Observed_Name": "Summit Bank",
+    "Canonical_Name": "Summit Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-042",
+    "Observed_Name": "Summit Bank (Rural Bank of Tublay [Benguet], Inc.)",
+    "Canonical_Name": "Summit Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-043",
+    "Observed_Name": "UnionBank",
+    "Canonical_Name": "UnionBank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-043",
+    "Observed_Name": "Union Bank of the Philippines",
+    "Canonical_Name": "UnionBank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Observed_Name": "GoTyme Bank Corporation",
+    "Canonical_Name": "GoTyme Bank Corporation",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Observed_Name": "Maya Bank, Inc.",
+    "Canonical_Name": "Maya Bank, Inc.",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Observed_Name": "Overseas Filipino Bank, Inc.",
+    "Canonical_Name": "Overseas Filipino Bank, Inc.",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Observed_Name": "Overseas Filipino Bank, Inc., A Digital Bank of LANDBANK",
+    "Canonical_Name": "Overseas Filipino Bank, Inc.",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Observed_Name": "Tonik Digital Bank, Inc.",
+    "Canonical_Name": "Tonik Digital Bank, Inc.",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Observed_Name": "Union Digital Bank",
+    "Canonical_Name": "Union Digital Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Observed_Name": "UnionDigital Bank Inc.",
+    "Canonical_Name": "Union Digital Bank",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Observed_Name": "UNObank, Inc.",
+    "Canonical_Name": "UNObank, Inc.",
+    "Basis": "CANONICAL_MASTER",
+    "Raw_Ref": null
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Observed_Name": "GoTyme Bank",
+    "Canonical_Name": "GoTyme Bank Corporation",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "BASE|Newly Collected Raw Data|2"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Observed_Name": "Maya Bank",
+    "Canonical_Name": "Maya Bank, Inc.",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "BASE|Newly Collected Raw Data|3"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Observed_Name": "OFBank",
+    "Canonical_Name": "Overseas Filipino Bank, Inc.",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "BASE|Newly Collected Raw Data|4"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Observed_Name": "Tonik Digital Bank",
+    "Canonical_Name": "Tonik Digital Bank, Inc.",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "BASE|Newly Collected Raw Data|5"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Observed_Name": "UNObank",
+    "Canonical_Name": "UNObank, Inc.",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "BASE|Newly Collected Raw Data|7"
+  },
+  {
+    "Bank_ID": "SB-009",
+    "Observed_Name": "Bank of the Philippine Islands1/",
+    "Canonical_Name": "BPI",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|bda_products|2"
+  },
+  {
+    "Bank_ID": "SB-031",
+    "Observed_Name": "Rizal Commercial Banking Corp (RCBC Group)",
+    "Canonical_Name": "RCBC",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|bda_products|5"
+  },
+  {
+    "Bank_ID": "SB-005",
+    "Observed_Name": "Bayanihan Bank, Inc.",
+    "Canonical_Name": "Bayanihan Bank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|bda_products|42"
+  },
+  {
+    "Bank_ID": "SB-008",
+    "Observed_Name": "BHF Rural Bank Inc",
+    "Canonical_Name": "BHF Rural Bank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|bda_products|44"
+  },
+  {
+    "Bank_ID": "SB-010",
+    "Observed_Name": "Camiling RB Inc",
+    "Canonical_Name": "Camiling Rural Bank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|bda_products|50"
+  },
+  {
+    "Bank_ID": "SB-033",
+    "Observed_Name": "RB of Anda (Pangasinan) Inc",
+    "Canonical_Name": "Rural Bank of Anda",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|bda_products|94"
+  },
+  {
+    "Bank_ID": "SB-035",
+    "Observed_Name": "RB of Balungao (Pangasinan) Inc",
+    "Canonical_Name": "Rural Bank of Balungao",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|bda_products|98"
+  },
+  {
+    "Bank_ID": "SB-036",
+    "Observed_Name": "RB of Bayambang (Pangasinan) Inc",
+    "Canonical_Name": "Rural Bank of Bayambang",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|bda_products|101"
+  },
+  {
+    "Bank_ID": "SB-038",
+    "Observed_Name": "RB of Central Pangasinan (Bayambang) Inc",
+    "Canonical_Name": "Rural Bank of Central Pangasinan",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|bda_products|104"
+  },
+  {
+    "Bank_ID": "SB-039",
+    "Observed_Name": "RB of Mangaldan Inc (Bangko Rural Ng Mangaldan Ink)",
+    "Canonical_Name": "Rural Bank of Mangaldan",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|bda_products|119"
+  },
+  {
+    "Bank_ID": "SB-017",
+    "Observed_Name": "First Isabela Cooperative Bank (FICOBANK)",
+    "Canonical_Name": "FICOBank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|bda_products|166"
+  },
+  {
+    "Bank_ID": "SB-021",
+    "Observed_Name": "Malayan Savings Bank, Inc.",
+    "Canonical_Name": "Malayan Bank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|demand_regulatory_listings|17"
+  },
+  {
+    "Bank_ID": "SB-030",
+    "Observed_Name": "Queen City Development Bank, Inc. or Queenbank, A Thrift Bank",
+    "Canonical_Name": "Queen City Development Bank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|demand_regulatory_listings|23"
+  },
+  {
+    "Bank_ID": "SB-015",
+    "Observed_Name": "CSFirst Bank, Inc. -A Rural Bank",
+    "Canonical_Name": "CSFirst Bank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|demand_regulatory_listings|57"
+  },
+  {
+    "Bank_ID": "SB-042",
+    "Observed_Name": "Summit Bank (Rural Bank of Tublay, Inc.)",
+    "Canonical_Name": "Summit Bank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|demand_regulatory_listings|149"
+  },
+  {
+    "Bank_ID": "SB-023",
+    "Observed_Name": "Metropolitan Bank and Trust Company",
+    "Canonical_Name": "Metrobank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|transfer_fees|33"
+  },
+  {
+    "Bank_ID": "SB-006",
+    "Observed_Name": "BDO Network Bank, Inc.",
+    "Canonical_Name": "BDO Network Bank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|transfer_fees|85"
+  },
+  {
+    "Bank_ID": "SB-007",
+    "Observed_Name": "BANCO DE ORO",
+    "Canonical_Name": "BDO Unibank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|credit_card_undated_reference|3"
+  },
+  {
+    "Bank_ID": "SB-012",
+    "Observed_Name": "CHINABANK",
+    "Canonical_Name": "China Banking Corp.",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|credit_card_undated_reference|5"
+  },
+  {
+    "Bank_ID": "SB-016",
+    "Observed_Name": "EWB",
+    "Canonical_Name": "EastWest Bank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|credit_card_undated_reference|7"
+  },
+  {
+    "Bank_ID": "SB-020",
+    "Observed_Name": "LBP",
+    "Canonical_Name": "Land Bank of the Philippines",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|credit_card_undated_reference|11"
+  },
+  {
+    "Bank_ID": "SB-022",
+    "Observed_Name": "MPI",
+    "Canonical_Name": "Maybank Philippines",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|credit_card_undated_reference|12"
+  },
+  {
+    "Bank_ID": "SB-026",
+    "Observed_Name": "PNB ABC",
+    "Canonical_Name": "Philippine National Bank",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|credit_card_undated_reference|14"
+  },
+  {
+    "Bank_ID": "SB-031",
+    "Observed_Name": "RCBC BANKARD",
+    "Canonical_Name": "RCBC",
+    "Basis": "EXISTING_EXPLICIT_BANK_ID_MAPPING",
+    "Raw_Ref": "P2|credit_card_undated_reference|15"
+  }
+]

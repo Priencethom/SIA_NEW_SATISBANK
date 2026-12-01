@@ -1,0 +1,36 @@
+Original_Product_ID,Bank_ID,Original_Name,Phase5_Product_ID,Decision,Notes
+PRD-0031,SB-044,Go Save,,RETAIN_ORIGINAL_REFERENCE_ONLY_DO_NOT_OVERWRITE,Aggregate original record split into distinct current products or rename not proved
+PRD-0032,SB-045,Maya Savings,PRD-0032,REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS,Original row preserved; Phase5 evidence is a separate revision candidate
+PRD-0033,SB-045,Time Deposit Plus,PRD-0033,REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS,Original row preserved; Phase5 evidence is a separate revision candidate
+PRD-0034,SB-045,Personal Goals,PRD-0034,REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS,Original row preserved; Phase5 evidence is a separate revision candidate
+PRD-0035,SB-047,Tonik Account and Stashes (Solo / Group),,RETAIN_ORIGINAL_REFERENCE_ONLY_DO_NOT_OVERWRITE,Aggregate original record split into distinct current products or rename not proved
+PRD-0036,SB-047,Tonik Time Deposit,PRD-0036,REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS,Original row preserved; Phase5 evidence is a separate revision candidate
+PRD-0037,SB-047,Tonik Shop Installment Loan,PRD-0037,REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS,Original row preserved; Phase5 evidence is a separate revision candidate
+PRD-0038,SB-047,Tonik Credit Builder Loan,PRD-0038,REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS,Original row preserved; Phase5 evidence is a separate revision candidate
+PRD-0039,SB-048,UD Save,PRD-0039,REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS,Original row preserved; Phase5 evidence is a separate revision candidate
+PRD-0040,SB-048,UD Time Deposit,PRD-0040,REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS,Original row preserved; Phase5 evidence is a separate revision candidate
+PRD-0041,SB-046,OFBank Debit Card Savings (Regular / Visa Debit),,RETAIN_ORIGINAL_REFERENCE_ONLY_DO_NOT_OVERWRITE,Aggregate original record split into distinct current products or rename not proved
+PRD-0042,SB-049,#UNOready,PRD-0042,REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS,Original row preserved; Phase5 evidence is a separate revision candidate
+PRD-0043,SB-049,#UNOboost,PRD-0043,REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS,Original row preserved; Phase5 evidence is a separate revision candidate
+PRD-0044,SB-049,#UNOearn,PRD-0044,REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS,Original row preserved; Phase5 evidence is a separate revision candidate
+,SB-044,,PRD-0691,NEW_RESERVED_PRODUCT_ID,GoTyme Bank Deposit Account
+,SB-044,,PRD-0692,NEW_RESERVED_PRODUCT_ID,GoalSave
+,SB-044,,PRD-0693,NEW_RESERVED_PRODUCT_ID,Multi-Currency Time Deposit
+,SB-044,,PRD-0694,NEW_RESERVED_PRODUCT_ID,MoreTyme
+,SB-045,,PRD-0695,NEW_RESERVED_PRODUCT_ID,Maya Business Deposit
+,SB-045,,PRD-0696,NEW_RESERVED_PRODUCT_ID,Maya Easy Credit
+,SB-045,,PRD-0697,NEW_RESERVED_PRODUCT_ID,Maya Personal Loan
+,SB-045,,PRD-0698,NEW_RESERVED_PRODUCT_ID,Maya Flexi Loan
+,SB-045,,PRD-0699,NEW_RESERVED_PRODUCT_ID,Maya Suki Credit — Samsung Galaxy A Series loan
+,SB-045,,PRD-0700,NEW_RESERVED_PRODUCT_ID,Maya Suki Credit — Landers Product Loan
+,SB-046,,PRD-0701,NEW_RESERVED_PRODUCT_ID,OFBank Visa Debit Card
+,SB-046,,PRD-0702,NEW_RESERVED_PRODUCT_ID,OFBank Regular Debit Card
+,SB-046,,PRD-0703,NEW_RESERVED_PRODUCT_ID,OFBank YaniSaver
+,SB-047,,PRD-0704,NEW_RESERVED_PRODUCT_ID,Tonik Account
+,SB-047,,PRD-0705,NEW_RESERVED_PRODUCT_ID,Solo Stash
+,SB-047,,PRD-0706,NEW_RESERVED_PRODUCT_ID,Group Stash
+,SB-048,,PRD-0707,NEW_RESERVED_PRODUCT_ID,Savings Account (Corporate)
+,SB-048,,PRD-0708,NEW_RESERVED_PRODUCT_ID,Time Deposit (Corporate)
+,SB-048,,PRD-0709,NEW_RESERVED_PRODUCT_ID,UD Cash Loans
+,SB-048,,PRD-0710,NEW_RESERVED_PRODUCT_ID,UD Loans
+,SB-049,,PRD-0711,NEW_RESERVED_PRODUCT_ID,#UNOnow

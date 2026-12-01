@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.unionbankph.com/cards-fees",
+  "Bank_IDs": [
+    "SB-043"
+  ],
+  "Source_Keys": [
+    "P4|W4B-5EE109100F17"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "08637413ed8a9e441705b2fd849b2dff9a253b630482ab7a1ac48171d6a0756e"
+  ],
+  "Evidence_ID": "HTTP10-BA8F024B23415A04",
+  "Access_UTC": "2026-11-29T10:28:26.298663+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.unionbankph.com/cards-fees",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-BA8F024B23415A04.html",
+  "Archive_SHA256": "9de247b5cff9227ad10003f145b2aa4b8aaf747e65ee674a0a504c6e72162a55",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-BA8F024B23415A04.txt",
+  "Text_SHA256": "92b6264a83f19e394aadba3ad17d2805b2f5d3449f65e9641bf75fbd7d561cde",
+  "Bytes": 11237,
+  "Text_Characters": 47,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT"
+}

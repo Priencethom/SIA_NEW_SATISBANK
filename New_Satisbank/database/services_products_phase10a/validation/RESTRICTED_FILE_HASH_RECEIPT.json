@@ -1,0 +1,336 @@
+{
+  "CapturedUTC": "2026-11-29T11:53:51.944795+00:00",
+  "Purpose": "Read-only independent hash receipt for restricted Phase10 parser dependency files. No DPAPI decryption or live writes. Final full-file check is separate.",
+  "Files": {
+    "database/services_products_phase10/tools/vendor/pypdf/constants.py": {
+      "SHA256": "1e5caf05a85f11829bc848473aa3ea78793ed684073a3591d341f2ceb2d8d687",
+      "Bytes": 24528,
+      "MtimeNS": 1795948254450766700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/errors.py": {
+      "SHA256": "070d56f61c4eb03830ab053a628436974f89894c93aba979423542afe5b81850",
+      "Bytes": 1947,
+      "MtimeNS": 1795948254450766700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/filters.py": {
+      "SHA256": "55aeacb764acc80b971454574026c2f7dc5073f7d1edac26df4f9c8db977e6cf",
+      "Bytes": 40717,
+      "MtimeNS": 1795948254450766700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/pagerange.py": {
+      "SHA256": "f2e5f3ca7b224a3032bca21b018a458b8ed8dfcf31e067061d22ef8d9562db62",
+      "Bytes": 8623,
+      "MtimeNS": 1795948254450766700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/papersizes.py": {
+      "SHA256": "e93cf9b1f34dff724e51aa58f3753e95a928867a57600d2148440d98e54b14bf",
+      "Bytes": 1413,
+      "MtimeNS": 1795948254450766700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/py.typed": {
+      "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "Bytes": 0,
+      "MtimeNS": 1795948254450766700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/types.py": {
+      "SHA256": "eb283ad86ea4e5206e8ded325cd7e0eaf4f6951b997e68dd72e86a949f4185a1",
+      "Bytes": 1699,
+      "MtimeNS": 1795948254450766700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/xmp.py": {
+      "SHA256": "6ba9e56b86fc84da9ddbca6daa9c1e999aaf6c939d430d2749e803d5db6fe2bc",
+      "Bytes": 32517,
+      "MtimeNS": 1795948254450766700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_cmap.py": {
+      "SHA256": "9d0f3dfd42b2294fd1aa7295037b6d6b8bddb9ce45e205ec525a499da6f1e1ee",
+      "Bytes": 23073,
+      "MtimeNS": 1795948254435303700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_configuration.py": {
+      "SHA256": "55254ded8f405e6440dce9fd1094056126bd73cd3d3d7a746bd479bf15702250",
+      "Bytes": 12630,
+      "MtimeNS": 1795948254436404300
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_doc_common.py": {
+      "SHA256": "1e7fd1d2b16e7d94eb315699eac457d9e4f67a39e9ea3548bc6975c42a2e5e0e",
+      "Bytes": 71157,
+      "MtimeNS": 1795948254438602400
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_encryption.py": {
+      "SHA256": "8c0598a2f4443ab927b38d93fa29a0dd3ef7a02f9bc77af453f66eda81591b6c",
+      "Bytes": 60201,
+      "MtimeNS": 1795948254439743100
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_page.py": {
+      "SHA256": "0a4f1cac1524cb5456a499e7281005a878585fa79aa6c322edda26910995ea35",
+      "Bytes": 107594,
+      "MtimeNS": 1795948254441826600
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_page_labels.py": {
+      "SHA256": "b3e08124f734f3f2faa57dc260ed48f0694b131012f2b02738b5a34f4e132592",
+      "Bytes": 24763,
+      "MtimeNS": 1795948254441826600
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_protocols.py": {
+      "SHA256": "d577878c10086fbda7ffc2a894cf70cd0aa896cb801023c1eb55d4b93a25f508",
+      "Bytes": 2305,
+      "MtimeNS": 1795948254441826600
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_reader.py": {
+      "SHA256": "8dd3549d12cfd1fa4351bf7f654c489eecba708b0988c959308fe3ae3143c19e",
+      "Bytes": 81995,
+      "MtimeNS": 1795948254446196700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_utils.py": {
+      "SHA256": "f15174ab8e7e62db8d089b95a8fda22351a237ca5bafc7a661c5749caaf353fb",
+      "Bytes": 27421,
+      "MtimeNS": 1795948254447264400
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_version.py": {
+      "SHA256": "2e5b6029aad1100bc4ba2da7ac43f86697ba08f169aaf4bf1e9d76373f57822e",
+      "Bytes": 22,
+      "MtimeNS": 1795948254449201900
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_writer.py": {
+      "SHA256": "60a42ec8e69d20dcdd856a7faddf85a89386ad6b78bd9e1d9d97ebb9a6db2d8d",
+      "Bytes": 150356,
+      "MtimeNS": 1795948254450766700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/__init__.py": {
+      "SHA256": "d7786f1b3cb2e52e28b1085f0ea150fa7f029baad252b29af7415c790871f7df",
+      "Bytes": 1494,
+      "MtimeNS": 1795948254434350800
+    },
+    "database/services_products_phase10/tools/vendor/pypdf-7.2.0.dist-info/INSTALLER": {
+      "SHA256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508",
+      "Bytes": 4,
+      "MtimeNS": 1795948254517666000
+    },
+    "database/services_products_phase10/tools/vendor/pypdf-7.2.0.dist-info/METADATA": {
+      "SHA256": "7988b2841172a68fe9fc7cd3a20de6607953ddc3b8e4598eeff19730318f9917",
+      "Bytes": 7589,
+      "MtimeNS": 1795948254516914700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf-7.2.0.dist-info/RECORD": {
+      "SHA256": "51ef27ea38ae0483bf1c894b2e33b23dcd458627263299912be592976463bd2b",
+      "Bytes": 5562,
+      "MtimeNS": 1795948254524446300
+    },
+    "database/services_products_phase10/tools/vendor/pypdf-7.2.0.dist-info/REQUESTED": {
+      "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "Bytes": 0,
+      "MtimeNS": 1795948254517666000
+    },
+    "database/services_products_phase10/tools/vendor/pypdf-7.2.0.dist-info/WHEEL": {
+      "SHA256": "acb244f0e2cf0596f3eedab1b35c83fb003e0036b511ce4fb9853e63f3cd5832",
+      "Bytes": 81,
+      "MtimeNS": 1795948254514916000
+    },
+    "database/services_products_phase10/tools/vendor/pypdf-7.2.0.dist-info/licenses/LICENSE": {
+      "SHA256": "a97ac230e5f33ef10a5367a850eb01f91f1a0b064e34742c7794d2294557f524",
+      "Bytes": 1605,
+      "MtimeNS": 1795948254514916000
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/actions/_actions.py": {
+      "SHA256": "669a3c3f08082d586031c3bd26331bac6a0914e1beb884d8c8d7b7a8da35a67a",
+      "Bytes": 7702,
+      "MtimeNS": 1795948254484707800
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/actions/__init__.py": {
+      "SHA256": "d8bdd81ef60846bab097640490991e4b63bd6b521eb0356ed696e24854299518",
+      "Bytes": 391,
+      "MtimeNS": 1795948254484707800
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/annotations/_base.py": {
+      "SHA256": "608453cd3764aa3f035164939b2d1fae47d3af88e87b91d41b344e5287f8a08a",
+      "Bytes": 961,
+      "MtimeNS": 1795948254484707800
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/annotations/_markup_annotations.py": {
+      "SHA256": "db21daaa564b2547fddd9be8466cb938ed64412dd762a2a837991ed3f5b04177",
+      "Bytes": 11730,
+      "MtimeNS": 1795948254484707800
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/annotations/_non_markup_annotations.py": {
+      "SHA256": "3c515ef1b6916d0be44272cc928e43cd3ed5c37307f6cd5abd8d241da66c9806",
+      "Bytes": 3654,
+      "MtimeNS": 1795948254484707800
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/annotations/__init__.py": {
+      "SHA256": "7f693ffa3027dfd082076ecac50fdef771a29e7ce40076d49e749e1899758f21",
+      "Bytes": 990,
+      "MtimeNS": 1795948254484707800
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_appearance_stream.py": {
+      "SHA256": "2ac70acb750562c4f2b35d15c40144d4877993b282cfae158459a5ad0a33646a",
+      "Bytes": 45049,
+      "MtimeNS": 1795948254495390900
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_base.py": {
+      "SHA256": "5d35fe57ee1c92f85f069ad1df6eb9be5473a2ff3e21eaba176e42b28e411978",
+      "Bytes": 32243,
+      "MtimeNS": 1795948254496393300
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_color.py": {
+      "SHA256": "8477a7e6d03331cc6ab8b1eaeaa31a5192f244e24070de99f039f35d926f7745",
+      "Bytes": 3175,
+      "MtimeNS": 1795948254497398400
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_data_structures.py": {
+      "SHA256": "3ff4531972d17f9c32ced8404a41dd6d09cb5f78ed1556365ac7aa1984a457e9",
+      "Bytes": 78535,
+      "MtimeNS": 1795948254499409200
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_files.py": {
+      "SHA256": "1309289bb8c5ff6812400236207092cee0c00c547a73cf43cba95b12c35c5f62",
+      "Bytes": 19926,
+      "MtimeNS": 1795948254500361600
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_fit.py": {
+      "SHA256": "1bf721b67435d40fdc2b7187ee56eff7b7aa6da2d7d66a2b6c2ff1ebac17d7ae",
+      "Bytes": 5490,
+      "MtimeNS": 1795948254502397300
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_font.py": {
+      "SHA256": "1d77d2318b45392ce15b2c2cf10ab3bdbb5f1ae5da7fa5eb485a7e06d6a84592",
+      "Bytes": 44606,
+      "MtimeNS": 1795948254502397300
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_image_inline.py": {
+      "SHA256": "513b65fd094e97942791a01d75a297da87152b607962f2655ffd1bc7faa99f1b",
+      "Bytes": 21608,
+      "MtimeNS": 1795948254502397300
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_image_xobject.py": {
+      "SHA256": "70b038c55ae5fe31f5b22a8e338c5f8da2d0a849164c0fa3d6e1e85be43cbf45",
+      "Bytes": 35112,
+      "MtimeNS": 1795948254502397300
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_link.py": {
+      "SHA256": "9211c1c190aa9a9b8cab95d3ad08d3c27212e73ba90fc5af99e7bd216092701e",
+      "Bytes": 6992,
+      "MtimeNS": 1795948254502397300
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_outline.py": {
+      "SHA256": "298a30b6ccb2ac056b4590b822d29e3c63132d0927274d239a1a626c39a7034f",
+      "Bytes": 796,
+      "MtimeNS": 1795948254508239900
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_rectangle.py": {
+      "SHA256": "393006cf361f7cd918869193e3184edb15223c9c2cd306f05e609a51a1926824",
+      "Bytes": 3956,
+      "MtimeNS": 1795948254508239900
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_utils.py": {
+      "SHA256": "5ea93f195d58fc4c57407b3dc1971543fcd32af0a3589c9be1434d778957bacb",
+      "Bytes": 9379,
+      "MtimeNS": 1795948254508239900
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/_viewerpref.py": {
+      "SHA256": "9f80f69a056b97ae6b49fe8333a5950dee860cc767299c3f37187579658081b5",
+      "Bytes": 8004,
+      "MtimeNS": 1795948254508239900
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/generic/__init__.py": {
+      "SHA256": "3bbfbe5ca9a0e6fd1f3f7718960def531794e3c35ceec6b204cb03119eb546b5",
+      "Bytes": 3525,
+      "MtimeNS": 1795948254484707800
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_codecs/adobe_glyphs.py": {
+      "SHA256": "69ac4e46ea50409ee46cb0c76e35a280b67aa60f06f7fe5ea832a2349c72923e",
+      "Bytes": 577665,
+      "MtimeNS": 1795948254465918000
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_codecs/core_font_metrics.py": {
+      "SHA256": "dbb26cac9a39511246215ed90ce09427259f066e8b0567aaeefdce5b3a05f21f",
+      "Bytes": 114976,
+      "MtimeNS": 1795948254465918000
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_codecs/pdfdoc.py": {
+      "SHA256": "c5f4af30562cbf1b9a490d14bbdbd90ca681d16bbce61d6e0a20758bdac07145",
+      "Bytes": 4269,
+      "MtimeNS": 1795948254465918000
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_codecs/std.py": {
+      "SHA256": "0f240cb84a40184a52f6ecb58d67f87278fe92a4a13ce0228f9b08ed0d580fc1",
+      "Bytes": 2630,
+      "MtimeNS": 1795948254470554200
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_codecs/symbol.py": {
+      "SHA256": "a65c125f9a8d5a4cd750fa4104621dc2ff75238b305f7176566c50f507ef4272",
+      "Bytes": 6668,
+      "MtimeNS": 1795948254470554200
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_codecs/zapfding.py": {
+      "SHA256": "bb42160371dcf65235b4bdbeeadcddd2df733f281bc2ca103915484425b0c0ba",
+      "Bytes": 6695,
+      "MtimeNS": 1795948254472566600
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_codecs/_codecs.py": {
+      "SHA256": "5744ef86f7ef96e42cc02aa0582d508a8abf04aa020a367a60e12bf4a73bf95c",
+      "Bytes": 10980,
+      "MtimeNS": 1795948254450766700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_codecs/__init__.py": {
+      "SHA256": "574b0332eb98897f512be3fafb06e7724b81618c1f03014ca49823e13683dffe",
+      "Bytes": 1519,
+      "MtimeNS": 1795948254450766700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_crypt_providers/_base.py": {
+      "SHA256": "34505711d85bae0f64d353d57cd37f93b94401897606481720e8b9a1f53ff91f",
+      "Bytes": 1735,
+      "MtimeNS": 1795948254474570300
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_crypt_providers/_cryptography.py": {
+      "SHA256": "fa2dc3a3180416c24f902a06c24f0528eada8423966634b11cfbd9f9cc585e8b",
+      "Bytes": 8102,
+      "MtimeNS": 1795948254474570300
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_crypt_providers/_fallback.py": {
+      "SHA256": "8ea49f2cd05a99bbbaebe38e0ab5067c0632470af4f55caed3bcdb934a456230",
+      "Bytes": 3648,
+      "MtimeNS": 1795948254474570300
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_crypt_providers/_pycryptodome.py": {
+      "SHA256": "bd9102129a13f4ebe9a46ebb74aec456de51e5aa491bd5fce588a3479ed2a6f6",
+      "Bytes": 4050,
+      "MtimeNS": 1795948254474570300
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_crypt_providers/__init__.py": {
+      "SHA256": "c5441b160310bca31a38e4f7454756ddb4bc7d94a147c3c13b3eab7ac7f05855",
+      "Bytes": 2770,
+      "MtimeNS": 1795948254472566600
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_text_extraction/_text_extractor.py": {
+      "SHA256": "8b29679183597d2935d3853eddde04b41f8b7f8915eba4ffa1aa94bb0a8a5c6e",
+      "Bytes": 19880,
+      "MtimeNS": 1795948254479640100
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_text_extraction/__init__.py": {
+      "SHA256": "0baaa3c81e616e96d859c0a55022cd0b2b5b9bd6588651b401629aec0d0a0f60",
+      "Bytes": 15224,
+      "MtimeNS": 1795948254478195700
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_text_extraction/_layout_mode/_fixed_width_page.py": {
+      "SHA256": "23e232c98ab0700d7269b88b517e0e3bfeb3e9cc6bf7d04def28b05901e692b6",
+      "Bytes": 19932,
+      "MtimeNS": 1795948254483697600
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_text_extraction/_layout_mode/_text_state_manager.py": {
+      "SHA256": "f1a9e114381df0118eef2d0673c25eff8499a3c44d1dcd26ab8989e81899cfb8",
+      "Bytes": 9651,
+      "MtimeNS": 1795948254484707800
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_text_extraction/_layout_mode/_text_state_params.py": {
+      "SHA256": "cc6e956be1c726402d30864df688ec3740c109ee74f64f73babdd94bf465cdab",
+      "Bytes": 6587,
+      "MtimeNS": 1795948254484707800
+    },
+    "database/services_products_phase10/tools/vendor/pypdf/_text_extraction/_layout_mode/__init__.py": {
+      "SHA256": "56adb80f37575f9af91995d319579011c9212ed332099acdf207db4a506efecc",
+      "Bytes": 348,
+      "MtimeNS": 1795948254481730300
+    }
+  }
+}

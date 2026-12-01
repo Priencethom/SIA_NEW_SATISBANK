@@ -1,0 +1,37 @@
+{
+  "URL": "https://www.mayabank.ph/highinterestsavings/",
+  "Bank_IDs": [
+    "SB-045"
+  ],
+  "Source_Keys": [
+    "P5|S5-324BE2516455"
+  ],
+  "Purposes": [
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "dc3969ccdaddfbaa4029c4b3fae572c546bd50997f2350a76cfb9d4393743441"
+  ],
+  "Evidence_ID": "A10-324BE2516455EFA7",
+  "Access_UTC": "2026-11-29T10:28:32.937579+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.mayabank.ph/highinterestsavings/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:28:33 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-324BE2516455EFA7.html",
+  "Archive_SHA256": "dba9d5e91e6f647de3c81e5ea690d5a747f1f0c672588a64e0b8e470491325aa",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-324BE2516455EFA7.txt",
+  "Text_SHA256": "ddb6e2a649fd73f2b775e49ac12bbc9c0b2ff40259cd5fa2cefe4f01f9b32bfd",
+  "Bytes": 323970,
+  "Text_Characters": 22568,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-324BE2516455EFA7",
+  "Original Phase10 URL": "https://www.mayabank.ph/highinterestsavings/"
+}

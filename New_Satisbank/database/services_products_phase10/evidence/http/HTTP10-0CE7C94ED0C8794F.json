@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.bankcom.com.ph/personal/loan-products/",
+  "Bank_IDs": [
+    "SB-004"
+  ],
+  "Source_Keys": [
+    "P4|S4-0CE7C94ED0C8"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "0da1516a19a0b699219cd0bfc8509f5c220fa4b0fd027b143606f75e668be53b"
+  ],
+  "Evidence_ID": "HTTP10-0CE7C94ED0C8794F",
+  "Access_UTC": "2026-11-29T10:27:49.157725+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bankcom.com.ph/personal/loan-products/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-0CE7C94ED0C8794F.html",
+  "Archive_SHA256": "42a0f02f020efcbeb31b58a81bdeb7a008baf3fe9f3ba0a0b878c2a23dcccd54",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-0CE7C94ED0C8794F.txt",
+  "Text_SHA256": "35db1c541841911af6b2f68fcc74410ddf52356ab797d199bae9e9204278e6f5",
+  "Bytes": 76857,
+  "Text_Characters": 5800,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

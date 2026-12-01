@@ -1,0 +1,141 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Product Features",
+    "Rows": [
+      [
+        "Credit Facility",
+        "Revolving Credit Line and Fixed Term Loan. Borrower may choose any loan option on a per transaction basis."
+      ],
+      [
+        "Loan Amount",
+        "Minimum of PhP20,000 Maximum of PhP250,000"
+      ],
+      [
+        "Loan Payment Options",
+        "For revolving credit line transaction, the borrower may choose to pay: Total amount due of the loan Minimum amount due Any amount higher than the minimum amount due For fixed term loan transaction, the borrower pays a fixed amount over a certain period"
+      ],
+      [
+        "Payment Tenors (applicable for Fixed Term Loan)",
+        "24 or 36 months"
+      ],
+      [
+        "Minimum Monthly Repayment (Minimum Amount Due)",
+        "The minimum amount that must be paid on or before the payment due date to avoid any penalty. To arrive at your minimum amount due, please add the following: 5% of the total amount due of revolving loan availments or interest due or PhP500.00, whichever is higher Monthly amortization of installment loan availments Penalty and late charge for the period Finance, late charges, other fees and total installment amortizations will only be deducted from the available credit line on payment due date."
+      ],
+      [
+        "Interest Rate",
+        "2.5% monthly interest rate for the Revolving Loan 1.75% monthly add-on-rate for Term Loan Term Loan: Effective Interest Rate P.A. of 42.88% for 24 months Effective Interest Rate P.A. of 41.29% for 36 months Revolving Loan: Effective Interest Rate P.A. of 34.49% for 12 months"
+      ],
+      [
+        "How to pay for your monthly due",
+        "Over-the-counter at any PSBank branch nationwide BancNet ATMs nationwide and BancNet Online for clients who have deposit accounts in these banks Via PSBank Mobile / PSBank Online for enrolled and activated PSBank accounts Client-initiated deduction / debit from PSBank deposit account only Via InstaPay by paying/transferring funds from your accounts in other banks to your 15-digit PSBank loan account number. Click here to know how and for the FAQs. for more details. At any 7-Eleven store nationwide. Click here to know how and for the FAQs for more details . GCash"
+      ],
+      [
+        "How to avail funds from your PSBank Flexi Personal Loan",
+        "Revolving Credit facility Cash withdrawal from any PSBank, Metrobank, MegaLink, ExpressNet, Bancnet ATM networks nationwide and Maestro-Cirrus ATM's worldwide. Swipe it when you shop in over 20,000 Bancnet, MegaLink, and ExpressNet-affiliated stores Issuance of PSBank Flexi Personal Loan Checks Term Loan facility: Cash withdrawal from any PSBank ATMs"
+      ],
+      [
+        "Release of PSBank Flexi ATM card",
+        "Delivered via courier to your place of work"
+      ],
+      [
+        "Loan Application Turnaround Time",
+        "Five to nine working days Application encoding to credit decision: one to three working days Booking of approved loan application: one working day upon submission of complete documentary requirements Delivery of PSBank Flexi ATM card and temporary PIN: Metro Manila: five to seven working days from booking date Provincial: seven to nine working days from booking date"
+      ],
+      [
+        "Statement of Account",
+        "You are advised of your account details via: PSBank Online where SOA in PDF and Loan Account Summary can be viewed Email"
+      ],
+      [
+        "PSBank Flexi Personal Loan ATM card activation",
+        "You may call the PSBank Customer Experience at (632) 8845-8888 anytime, any day"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Fees and Charges",
+    "Rows": [
+      [
+        "Handling fee",
+        "PhP1,500 or 1% of the approved credit line, whichever is higher"
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": "Fees and Charges",
+    "Rows": [
+      [
+        "Due date extension fee (should have no deferred/term availments)",
+        "Due date extension fee is computed as: Outstanding Balance x Rate x number of days / 360"
+      ]
+    ]
+  },
+  {
+    "Table": 4,
+    "Heading": "Fees and Charges",
+    "Rows": [
+      [
+        "ATMs",
+        "Balance Inquiry",
+        "Withdrawal"
+      ],
+      [
+        "PSBank",
+        "FREE",
+        "PhP20"
+      ],
+      [
+        "Metrobank",
+        "FREE",
+        "PhP27.50"
+      ],
+      [
+        "BancNet-member Bank and ExpressNet",
+        "Fee* of the Owner of the ATM shall apply, with option to cancel. * Fees may vary per ATM Owner",
+        "PhP30"
+      ],
+      [
+        "Maestro and Cirrus ATMs",
+        "US$1 per inquiry",
+        "US$3.50 + PhP20 per transaction"
+      ]
+    ]
+  },
+  {
+    "Table": 5,
+    "Heading": "Fees and Charges",
+    "Rows": [
+      [
+        "Request for checkbook",
+        "Credit lines  PhP50,000 and up: Initial checkbook is FREE PhP250 per checkbook (succeeding checkbook requests) Credit lines less than PhP50,000 – PhP250 per checkbook"
+      ],
+      [
+        "Returned check charges",
+        "A fixed fee of PhP2,000 shall be charged for every check returned due, but not limited to reasons such as insufficient funds, stop payment order or closed account. Overdraft charge is PhP200 for every PhP40,000 or a fraction thereof per day."
+      ],
+      [
+        "Credit line renewal fee",
+        "A fixed amount of PhP1,500 will be charged yearly for Credit Line or loan renewal"
+      ],
+      [
+        "Card replacement fee",
+        "PhP200 for each lost/stolen card"
+      ],
+      [
+        "Penalty fee (for insufficient, late payment, or non-payment of minimum amount due )",
+        "5% per month or a fraction thereof shall be added on each unpaid installment or minimum amount due from its due date until fully paid"
+      ],
+      [
+        "Collection fee",
+        "A collection fee amounting to 15%-35% (depending on the delinquency age) of the total outstanding amount shall also be charged in case of default"
+      ],
+      [
+        "Pre-termination charges / Early settlement fee",
+        "FREE OF CHARGE"
+      ]
+    ]
+  }
+]

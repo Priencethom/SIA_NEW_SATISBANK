@@ -1,0 +1,218 @@
+C1: Banking Fees & Charges | Maybank Philippines
+C2: Fees and Charges
+C3: Transaction
+C4: Service Charge
+C5: Falling Below Average Daily Balance (Peso)
+C6: Php 500.00
+C7: Falling Below Average Daily Balance (US Dollar)
+C8: USD 15.00
+C9: Fee for closing within 1 month of opening date (Peso)
+C10: Php 500.00
+C11: Fee for closing within 1 month of opening date (US Dollar)
+C12: USD 15.00
+C13: OTC Withdrawal Against ATM-Based Account
+C14: Php 200.00
+C15: Dollar Cash Deposit
+C16: Php 0.10 for every USD 1.00
+C17: Dollar Cash Withdrawal
+C18: Php 0.05 for every USD 1.00
+C19: USD Withdrawal (within holding period)
+C20: 1/4 of 1% of the amount withdrawn or USD 1.00, whichever is higher
+C21: OTT funded in USD notes (on top of regular OTT charges)
+C22: Php 0.10 for every USD 1.00
+C23: OTT in EUR (with charges tagged as OUR)
+C24: EUR 40.00
+C25: OTT in other currencies (with charges tagged as OUR)
+C26: USD 25.00
+C27: Foreign Currency Check Drawn within mainland USA accepted for deposit
+C28: USD 3.00
+C29: Foreign Currency Check Drawn outside mainland USA and Canada accepted for collection
+C30: USD 100.00
+C31: Ammendment of Processed OTT
+C32: USD 15.00
+C33: Cancellation of Processed OTT
+C34: USD 15.00
+C35: Dormancy Charges (Peso)
+C36: PHP 30.00
+C37: Dormancy Charges (Dollar)
+C38: USD 0.60
+C39: Manager's Check
+C40: Php 75.00
+C41: Outward -Telegraphic Transfer *
+C42: USD 15.00
+C43: Documentary Stamp Tax: PHP 0.60 / PhP 200 for PHP funded transactions or PHP 0.01/USD 1.00 for USD transactions
+C44: * Correspondent Bank Charges
+C45: addt'l USD 25 and/or EUR 40 if to be credited in full to bene account
+C46: Inward -Telegraphic Transfer
+C47: USD 5.00
+C48: Documentary Stamp Tax: PHP 0.60 / PhP 200 for PHP funded transactions
+C49: Demand Draft
+C50: USD 10.00
+C51: Documentary Stamp Tax: PHP 0.60 / PhP 200 for PHP funded transactions
+C52: Checkbook
+C53: Personal: Php 250.00
+C54: Commercial Php 500.00
+C55: Bank Certificate
+C56: Php 200.00
+C57: Printing of Statement of Account (SOA)
+C58: Php 100.00 for the 1st 3 pages + Php 10.00 for the succeeding
+C59: New / Replacement of ATM Card
+C60: Php 150.00
+C61: Interim Bank Statement
+C62: Php 100.00 for the 1st 3 pages + Php 10.00 for the succeeding
+C63: Replacement of Lost Passbook
+C64: Php 200.00
+C65: Stop Payment
+C66: Php 200.00 per check
+C67: RCOCI
+C68: Service Charge: Php 1,000.00
+C69: Penalty Charge
+C70: (for every Php40,000.00 or a fraction thereof)
+C71: : Php 200.00
+C72: BP Charges
+C73: Prevailing rate or Php 200 whichever is higher
+C74: Inter-Branch Deposit / Withdrawal Transactions
+C75: Free
+C76: Replacement / Lost of Time Deposit Certificate
+C77: Free
+C78: Other Banks ATM Withdrawal
+C79: Php 18.00
+C80: Other Banks ATM Balance inquiry
+C81: Php 2.00
+C82: Interbank or Intrabank Fund Transfer via ATM
+C83: Php 25.00
+C84: (Subject to change as may be required by the Payments Network of the Philippines Inc.)
+C85: Interbank Fund Transfer via InstaPay in M2U PH App and Web
+C86: Free
+C87: Interbank Fund Transfer via PESONet in M2U PH App
+C88: Free
+C89: Debit Card Fees and Charges
+C90: * Charges are subject to change without prior notice.
+C91: Transaction Limits
+C92: Transaction Type
+C93: Current Daily Limits
+C94: MAXIMUM TOTAL DAILY LIMIT EFFECTIVE DECEMBER 05, 2026
+C95: Non-Premier Wealth
+C96: Premier Wealth
+C97: ATM* Transactions
+C98: (Withdrawal, Fast Cash, Fund Transfer)
+C99: and BancNet PIN-based POS Transactions
+C100: (Shared limit)
+C101: PHP 50,000 per account
+C102: (PHP20,000 maximum per transaction per account)
+C103: PHP 50,000 per account
+C104: (PHP20,000 maximum per transaction per account)
+C105: Bills payment via ATM*
+C106: No limit
+C107: No limit
+C108: Other Debit Card Point-of-Sale (POS) Transactions
+C109: Contactless Visa Debit and e-Commerce:
+C110: PHP 40,000 per account
+C111: (Limit per transaction is PHP 4,000)
+C112: Sublimit:
+C113: PIN-based Visa Debit Transactions capped at PHP30,000 per account
+C114: Contactless Visa Debit and e-Commerce:
+C115: PHP 40,000 per account
+C116: (Limit per transaction is PHP 4,000)
+C117: Sublimit:
+C118: PIN-based Visa Debit Transactions capped at PHP30,000 per account
+C119: Own Account Transfer via M2U
+C120: PHP 1,000,000 per customer
+C121: No limit
+C122: Third Party Transfer via M2U
+C123: (Maybank to Maybank)
+C124: PHP 1,000,000 per customer
+C125: PHP 1,000,000 per customer
+C126: PHP 5,000,000 per customer
+C127: InstaPay via M2U
+C128: (including QR)
+C129: PHP 50,000 per customer
+C130: PHP 200,000 per customer
+C131: (Limit per transaction is PHP 50,000)
+C132: PHP 500,000 per customer
+C133: (Limit per transaction is PHP 50,000)
+C134: PESONet via M2U
+C135: PHP 500,000 per customer
+C136: PHP 500,000 per customer
+C137: (Limit per transaction is PHP 500,000)
+C138: PHP 2,000,000 per customer
+C139: (Limit per transaction is PHP 500,000)
+C140: Bills Payment via M2U
+C141: PHP 500,000 per customer
+C142: PHP 500,000 per customer
+C143: PHP 2,000,000 per customer
+C144: Prepaid Reload via M2U
+C145: PHP 100,000 per customer
+C146: PHP 100,000 per customer
+C147: PHP 200,000 per customer
+C148: EzySave+ Withdrawal via GCash App
+C149: PHP 50,000 per account
+C150: PHP 200,000 per customer
+C151: PHP 200,000 per customer
+C152: *Using a Maybank-branded ATM or Cash Recycler Machine.
+C153: Manage Transaction Limits via M2U PH App
+C154: You can increase or decrease your transaction limits via the M2U PH App. See table below with the transaction types
+C155: and the corresponding available limits. To know how to adjust limits via the M2U PH App and see more details, click
+C156: here.
+C157: Transaction Limits via M2U PH App Settings
+C158: TRANSACTION TYPE
+C159: DEFAULT LIMIT
+C160: MINIMUM LIMIT
+C161: INCREMENTS
+C162: MAXIMUM LIMIT
+C163: Own Account Transfer
+C164: No limit
+C165: PHP 10,000
+C166: PHP 10,000
+C167: PHP 1,000,000
+C168: Third Party Transfer
+C169: PHP 100,000
+C170: PHP 10,000
+C171: PHP 10,000
+C172: PHP 1,000,000
+C173: InstaPay
+C174: PHP 50,000
+C175: PHP 5,000
+C176: PHP 5,000
+C177: PHP 50,000
+C178: PESONet
+C179: PHP 500,000
+C180: PHP 10,000
+C181: PHP 10,000
+C182: PHP 500,000
+C183: Bill Payment
+C184: No limit
+C185: PHP 10,000
+C186: PHP 10,000
+C187: PHP 500,000
+C188: Prepaid Reload
+C189: No limit
+C190: PHP 5,000
+C191: PHP 5,000
+C192: PHP 100,000
+C193: ATM Transactions (ATM Withdrawals & BancNet POS transactions)
+C194: PHP 50,000
+C195: PHP 5,000
+C196: PHP 5,000
+C197: PHP 50,000
+C198: Next steps
+C199: I'd Like To Know More
+C200: Email us at
+C201: mpi.customerservice@maybank.com and we’ll get in touch with you as soon as possible.
+C202: Is There Someone I Can Speak to?
+C203: Contact us at (02)8588-3888
+C204: How Do I Find You?
+C205: Locate us at any of our branches nationwide
+C206: You might also be interested
+C207: Save n’ Protect Savings Account
+C208: Take peace of mind to a higher level. Get more from your savings. Enjoy free life insurance coverage* when you open a Save n’ Protect Savings Account.
+C209: Premier 1 Checking Account
+C210: All you need in a checking account.
+C211: Back
+C212: Close
+C213: Note
+C214: You are about to be redirected away from this site.
+C215: Proceed
+C216: Cancel
+C217: Previous Page
+C218: Next Page

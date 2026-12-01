@@ -1,0 +1,403 @@
+{
+  "passed": 72,
+  "failed": 0,
+  "results": [
+    {
+      "check": "Unapproved live writes are refused",
+      "result": "PASS",
+      "detail": {
+        "error_type": "PermissionError",
+        "code": null
+      }
+    },
+    {
+      "check": "Fresh protected backup restores exactly",
+      "result": "PASS",
+      "detail": {
+        "objects": 43
+      }
+    },
+    {
+      "check": "Native MariaDB version identified",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Proposed migration applies on isolated schema",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Migration rerun is idempotent",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Empty migration rollback restores original schema",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Injected mid-import error rolls back entire transaction",
+      "result": "PASS",
+      "detail": {
+        "error_type": "RuntimeError",
+        "code": null
+      }
+    },
+    {
+      "check": "Failure leaves all original and audit records unchanged",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Dry-run imported 1943 stage records",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All 517 product evidence versions retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Existing product IDs reused without overwriting",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "93 supported rate records imported",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "462 supported fee/balance records imported",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "222 source-file IDs remapped",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Source-evidence IDs remapped",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "49 bank references imported without identity mutations",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Users, preferences, bookmarks, comparisons, identities and taxonomy preserved",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No original rows removed",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Every pre-existing row remains byte-equivalent in value",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All native database foreign keys have zero orphans",
+      "result": "PASS",
+      "detail": 97
+    },
+    {
+      "check": "Canonical bank count remains 49",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No publication proof promoted to operational VERIFIED",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No personal financial fields sourced from unverified data",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Category mappings use existing canonical IDs only",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Agricultural/payroll/unspecified loan categories never forced",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Repeat import is a no-op",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Rollback refuses a modified imported row",
+      "result": "PASS",
+      "detail": {
+        "error_type": "RuntimeError",
+        "code": null
+      }
+    },
+    {
+      "check": "Rollback refuses later dependent records",
+      "result": "PASS",
+      "detail": {
+        "error_type": "IntegrityError",
+        "code": 1451
+      }
+    },
+    {
+      "check": "Blocked rollback is atomic",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Successful rollback restores every original record and schema",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Rollback preserves its audit history",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Rollback deletes only owned imports",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Nonempty audit migration cannot be dropped",
+      "result": "PASS",
+      "detail": {
+        "error_type": "RuntimeError",
+        "code": null
+      }
+    },
+    {
+      "check": "Rolled-back package cannot silently reactivate",
+      "result": "PASS",
+      "detail": {
+        "error_type": "RuntimeError",
+        "code": null
+      }
+    },
+    {
+      "check": "All four eligible retrieval services exclude unreleased disclosures",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Onboarding retains 49 banks and 17 service choices",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Flask connection target is isolated",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Dashboard route renders after staging import",
+      "result": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "check": "Dashboard response has security headers",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Comparison route renders after staging import",
+      "result": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "check": "Comparison explains unavailable/unverified information",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Comparison response has security headers",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Analytics route renders after staging import",
+      "result": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "check": "Analytics response has security headers",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Recommendations route renders after staging import",
+      "result": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "check": "Recommendations explains unavailable/unverified information",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Recommendations response has security headers",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Bank Profile route renders after staging import",
+      "result": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "check": "Bank Profile explains unavailable/unverified information",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Bank Profile response has security headers",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Onboarding Questionnaire route renders after staging import",
+      "result": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "check": "Onboarding Questionnaire response has security headers",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Questionnaire saves only isolated fixture preferences",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Questionnaire canonical service ID round trip",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Questionnaire owner tampering rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Comparison SQL-like bank input rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Survey POST without CSRF rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Preference synchronization /dashboard",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Preference synchronization /recommendations",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Verified financial test fixtures appear through release views",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Explicit verified zero fee remains zero",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Comparable verified fixture rates support financial matching",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Financial recommendation excludes evidence_status=CORROBORATED",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Financial recommendation excludes effective_date=None",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Financial recommendation excludes currency=None",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Financial recommendation excludes rate_period=MONTHLY",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Financial recommendation excludes valid_until=2026-11-28",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Comparison renders eligible verified fixture disclosures",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Bank Profile renders eligible verified fixture disclosures",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Test-positive financial values remain isolated",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Live database records and schema exactly match fresh backup",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Existing application, dataset and prior backup files unchanged",
+      "result": "PASS",
+      "detail": {
+        "files": 4889,
+        "changed": []
+      }
+    }
+  ],
+  "engine": "Native MariaDB 10.4.32",
+  "scope": "Random disposable databases restored from a verified DPAPI backup. Positive financial fixtures and account are fictional/test-only. No live writes."
+}

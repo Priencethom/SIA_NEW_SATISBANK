@@ -1,0 +1,16 @@
+{
+  "passed": 9,
+  "failed": 0,
+  "checks": {
+    "reordered duplicates": true,
+    "duplicate selected bank": true,
+    "invalid bank FK": true,
+    "invalid service FK": true,
+    "same set permitted for different accounts": true,
+    "three-bank permutation duplicates": true,
+    "display order preserved": true,
+    "all original schemas preserved": true,
+    "isolated rollback restores original schema": true
+  },
+  "status": "PROPOSAL TESTED IN ISOLATION ONLY; LIVE SCHEMA UNCHANGED"
+}

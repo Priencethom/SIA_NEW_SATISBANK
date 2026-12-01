@@ -1,0 +1,24 @@
+[
+  {
+    "Dataset": "Interest Rates",
+    "Fixed_Original_Denominator": 362,
+    "Phase1_Structural_Links": 27,
+    "Phase1_Mapping_Rate": 0.07458563535911603,
+    "Phase7_Structural_Links": 299,
+    "Phase7_Structural_Mapping_Rate": 0.8259668508287292,
+    "Phase7_Identity_Supported_Links": 295,
+    "Phase7_Identity_Supported_Mapping_Rate": 0.8149171270718232,
+    "Financial_Values_Verified_By_Mapping": false
+  },
+  {
+    "Dataset": "Fees and Balances",
+    "Fixed_Original_Denominator": 96,
+    "Phase1_Structural_Links": 32,
+    "Phase1_Mapping_Rate": 0.3333333333333333,
+    "Phase7_Structural_Links": 77,
+    "Phase7_Structural_Mapping_Rate": 0.8020833333333334,
+    "Phase7_Identity_Supported_Links": 66,
+    "Phase7_Identity_Supported_Mapping_Rate": 0.6875,
+    "Financial_Values_Verified_By_Mapping": false
+  }
+]

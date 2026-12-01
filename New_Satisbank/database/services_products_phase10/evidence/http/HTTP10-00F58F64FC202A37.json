@@ -1,0 +1,37 @@
+{
+  "URL": "https://www.bdo.com.ph/sites/default/files/pdf/FC-CORE.pdf",
+  "Bank_IDs": [
+    "SB-007"
+  ],
+  "Source_Keys": [
+    "P4|S4-00F58F64FC20"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "b57ec8bdf45738c4ac082f27af2015150b8f361f291ac7054cbd94c6811c8770"
+  ],
+  "Evidence_ID": "HTTP10-00F58F64FC202A37",
+  "Access_UTC": "2026-11-29T10:28:20.620661+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.aem.bdo.com.ph/content/dam/cbg/marketing-services/channels/cards/pdf-files/FC-CORE.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Wed, 30 Sep 2026 01:13:35 GMT",
+  "HTTP_ETag": "\"11d62f-65ca9021dcdc0-gzip\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-00F58F64FC202A37.pdf",
+  "Archive_SHA256": "b57ec8bdf45738c4ac082f27af2015150b8f361f291ac7054cbd94c6811c8770",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-00F58F64FC202A37.txt",
+  "Text_SHA256": "3d3b27946e7638c58fb56d6b38d63201addcfeb7a5099d5972b52f49e8104c07",
+  "Bytes": 1168943,
+  "Text_Characters": 8880,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

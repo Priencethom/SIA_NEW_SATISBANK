@@ -1,0 +1,17 @@
+{
+  "Tables": {
+    "sb_source_files": 222,
+    "sb_dataset_registry": 1,
+    "sb_import_batches": 1,
+    "sb_source_evidence": 1943,
+    "sb_stage_records": 1943,
+    "sb_stage_bank_evidence": 49,
+    "sb_stage_products": 517,
+    "sb_stage_rates": 93,
+    "sb_stage_fees": 462,
+    "sb_stage_service_evidence": 194
+  },
+  "Payload_Rows": 1943,
+  "Manifest_SHA256": "b0ee5339af242755db9e8221a147b04b638f206499a3b92d271f2e8d4c3f430d",
+  "Live_Import_Performed": false
+}

@@ -1,0 +1,230 @@
+C1: Time Deposit - City Savings Bank
+C2: TIME DEPOSIT
+C3: Make your investments work for you. Open a high-yield deposit with us.
+C4: Fixed Rate Time Deposit Account
+C5: A Time Deposit with fixed interest earnings, depending on the selected term or tenure.
+C6: Amount
+C7: 30 - 59 days
+C8: 60 - 89 days
+C9: 90 - 179 days
+C10: 180 - 359 days
+C11: 1 year
+C12: 1 & 1/2 years or
+C13: 18 months
+C14: 2 years
+C15: 3 years
+C16: 4 years
+C17: 5 years and 1 day
+C18: Subject to 20% tax
+C19: 50,000 - 99,999.99
+C20: 2.100%
+C21: 2.100%
+C22: 2.150%
+C23: 2.200%
+C24: 2.300%
+C25: 2.350%
+C26: N/A
+C27: N/A
+C28: N/A
+C29: N/A
+C30: 100,000 - 249,999.99
+C31: 2.150%
+C32: 2.150%
+C33: 2.200%
+C34: 2.250%
+C35: 2.350%
+C36: 2.400%
+C37: 2.750%
+C38: 3.500%
+C39: 3.500%
+C40: N/A
+C41: 250,000 - 999,999.99
+C42: 2.200%
+C43: 2.200%
+C44: 2.250%
+C45: 2.300%
+C46: 2.400%
+C47: 2.450%
+C48: 2.750%
+C49: 3.750%
+C50: 3.750%
+C51: 4.000%
+C52: 1M - 5,999,999.99
+C53: 2.250%
+C54: 2.250%
+C55: 2.300%
+C56: 2.350%
+C57: 3.450%
+C58: 3.500%
+C59: 3.500%
+C60: 4.000%
+C61: 4.000%
+C62: 4.250%
+C63: 6M - 9,999,999.99
+C64: 2.300%
+C65: 2.300%
+C66: 2.350%
+C67: 2.400%
+C68: 3.500%
+C69: 3.550%
+C70: 3.750%
+C71: 4.250%
+C72: 4.250%
+C73: 4.500%
+C74: 10M - 249,999,999.99
+C75: 2.550%
+C76: 2.550%
+C77: 2.600%
+C78: 2.650%
+C79: 3.750%
+C80: 3.875%
+C81: 3.875%
+C82: 4.375%
+C83: 4.500%
+C84: 4.875%
+C85: Amount
+C86: 30 - 59 days
+C87: 60 - 89 days
+C88: 90 - 179 days
+C89: 180 - 359 days
+C90: 1 year
+C91: 1 & 1/2 years or
+C92: 18 months
+C93: 2 years
+C94: 3 years
+C95: 4 years
+C96: 5 years and 1 day
+C97: Subject to 20% tax
+C98: 250,000,000.00 and above
+C99: 2.750%
+C100: 2.750%
+C101: 2.800%
+C102: 2.850%
+C103: 4.000%
+C104: 4.125%
+C105: 4.250%
+C106: 4.375%
+C107: 4.500%
+C108: 4.875%
+C109: Rates are subject to change without prior notice.
+C110: For corporate and institutional accounts, contact the Treasury Marketing Unit at csb.tmu@citysavings.com.ph
+C111: Floating Rate Time Deposit Account
+C112: A Time Deposit where the interest earned is based on the prevailing Bangko Sentral ng Pilipinas (BSP) target policy rate on Reverse Repurchase (RRP) transactions, plus 0.25% per annum. The interest earned is given on the Depositor's selected payment schedule: monthly, quarterly, or on the maturity date of the placement.
+C113: Amount
+C114: 2 years
+C115: 3 years
+C116: 4 years
+C117: 5 years + 1 day
+C118: Subject to 20% Tax
+C119: 100,000 - 249,999.99
+C120: 5.7500%
+C121: N/A
+C122: 250,000 and above
+C123: 5.7500%
+C124: Floating rates effective November 3, 2026
+C125: Rates are subject to change without prior notice.
+C126: For corporate and institutional accounts, contact the Treasury Marketing Unit at csb.tmu@citysavings.com.ph
+C127: The bank reserves the right to amend the following details at any time if so required by law or any new rule or regulation promulgated by any regulatory agency such as but not limited to the Bangko Sentral ng Pilipinas, Philippine Deposit Insurance Corporation and the Bureau of Internal Revenue, without need of prior or subsequent notice to the depositor.
+C128: 1. What are the terms/tenors available?
+C129: Fixed Rate Time Deposit:
+C130: long-term (5 years & 1 day)
+C131: medium-term (1 & 1/2 years, 2, 3, 4 years)
+C132: short-term (30, 60, 90, 180 days, 1 year)
+C133: Floating Rate Time Deposit:
+C134: long-term (5 years & 1 day)
+C135: medium-term (2, 3 or 4 years)
+C136: 2. What are the rates?
+C137: Please refer to the table
+C138: above.
+C139: 3. Is the interest taxable or not?
+C140: Effective July 1, 2025, our high-yield time deposits (all terms) are subject to a 20% tax. Corporate accounts (all terms) are also subject to tax unless a BIR certification that confirms your company’s tax-exempt status is provided.
+C141: 4. How often will the interest be credited?
+C142: Interest will be credited depending on the anniversary of your selected pay-out schedule upon opening of the Time Deposit Account.
+C143: Interest pay-out schedule may either be Monthly or Quarterly.
+C144: 5. Will the interest be compounded?
+C145: No. Since the interest is paid out monthly, it cannot be compounded.
+C146: 6. Where will my interest be credited?
+C147: Interest will be credited to a checking or savings account nominated by the depositor.
+C148: 7. Can you provide the interest payment schedule?
+C149: Yes, we can give it to you upon request.
+C150: 8. What are the penalties if I pre-terminate?
+C151: Term
+C152: Fixed Rate Time Deposit
+C153: 30, 60, 90 days
+C154: Interest shall earn savings rate from date opened/date of extension
+C155: Documentary stamps shall be charged to the client if pre-terminated within 1 year
+C156: 1, 1 & 1/2 years
+C157: Interest shall earn savings rate from date opened
+C158: Documentary stamps shall be charged to the client if pre-terminated within 1 year
+C159: 2, 3, 4 years
+C160: Pre-termination penalty on total interest paid based on the following matrix:
+C161: TERM(YEARS)
+C162: Pre-termination
+C163: 2 years
+C164: 3 years
+C165: 4 years
+C166: less than 2yrs
+C167: 15%
+C168: 25%
+C169: 35%
+C170: 2yrs to less than 3yrs
+C171: 15%
+C172: 25%
+C173: 3yrs to less than 4yrs
+C174: 15%
+C175: Documentary stamps shall be charged to the client if pre-terminated within 1 year
+C176: 5 years & 1 day
+C177: Pre-termination penalty on total interest paid based on the following matrix:
+C178: Less than 2 years
+C179: 40%
+C180: 2 years to less than 3 years
+C181: 35%
+C182: 3 years to less than 4 years
+C183: 25%
+C184: 4 years to less than 5 years
+C185: 15%
+C186: On final tax due, tax shall be charged & collected from the client based on the total interest paid as follows:
+C187: Less than 3 years
+C188: 20%
+C189: 3 years to less than 4 years
+C190: 12%
+C191: 4 years to less than 5 years
+C192: 5%
+C193: Documentary stamps shall be charged to the client if pre-terminated within 1 year
+C194: Term
+C195: Floating Rate Time Deposit
+C196: 2, 3, 4 years
+C197: No pre-termination penalty on total interest paid
+C198: Documentary stamps shall be charged to the client if pre-terminated within 1 year
+C199: 5 years + 1 day
+C200: No pre-termination penalty on total interest paid
+C201: On final tax due, tax shall be charged & collected from the client based on the total interest paid as follows:
+C202: Less than 3 years
+C203: 20%
+C204: 3 years to less than 4 years
+C205: 12%
+C206: 4 years to less than 5 years
+C207: 5%
+C208: Documentary stamps shall be charged to the client if pre-terminated within 1 year
+C209: 9. How long does it take to get my time deposit certificate?
+C210: You can get it right after opening your time deposit with us.
+C211: 10. What are the requirements in opening a time deposit?
+C212: For individuals, just drop by our office and bring your deposit and two valid IDs, one of which needs to be government-issued with signature and bears your photo.
+C213: For corporate accounts, please bring the following:
+C214: SEC Registration
+C215: Secretary Certificate / Board Resolution stipulating signatories
+C216: Valid IDs of the signatories (at least two per signatory, preferably government-issued)
+C217: Articles of Incorporation
+C218: By-Laws
+C219: Latest General Information Sheet
+C220: Duly signed signature cards
+C221: 11. Who can I talk to?
+C222: You may visit the nearest Branch or contact our Treasury Sales Unit. You may reach us through email at
+C223: simpleisgood@citysavings.com.ph.
+C224: Treasury Team - Ortigas Corporate Office / Cebu  / Central & Northern Luzon / Davao
+C225: csb.tmu@citysavings.com.ph
+C226: 36th Flr. Union Bank Plaza, Meralco Ave. cor. Onyx & Sapphire Sts.
+C227: Ortigas Center, Pasig City
+C228: City Savings Financial Plaza cor. OsmeÃ±a Boulevard corner P. Burgos St.
+C229: Cebu City
+C230: Deposits are insured by PDIC up to â‚±1 Million per depositor.

@@ -1,0 +1,25 @@
+Metric,Value,Notes
+Total Banking Institutions Covered (Bank Master),49,"SB-001 through SB-049 (47 Verified Active, 2 Requires Manual Review)"
+Universal Banks (D002),9,94 reported branches in Pangasinan source inventory
+Commercial Banks (D002),5,13 reported branches in Pangasinan source inventory
+Thrift Banks (D002),9,48 reported branches in Pangasinan source inventory
+Rural Banks (D002),18,45 reported branches in Pangasinan source inventory
+Cooperative Banks (D002),2,2 reported branches in Pangasinan source inventory
+Digital Banks (D002 / D006),6,0 physical branches; digital access across all 48 Pangasinan LGUs
+Total Pangasinan LGUs Covered (D003),48,4 cities and 44 municipalities (41 LGUs with reported branches; 7 with 0 listed)
+Total Reported Pangasinan Branches (D003),202,Across 184 bank-LGU records; street addresses remain unverified (0 verified addresses)
+Total Verified Physical Branch Addresses (D003),0,Requires official bank branch locator street-level verification
+Total Loan Category Matrices (D013),49,49 banks cross-linked to Bank Master
+Total Banking Product Catalog Records (D014),47,47 product catalog rows (30 preserved + 17 added 2026-11-26) preserved and linked
+Total Interest Rate Records (D015),362,362 rate rows (336 preserved + 26 added 2026-11-26) preserved and linked
+Total Deduplicated Fee & Balance Records (D016),96,96 fee/balance rows (88 deduplicated + 8 added 2026-11-26)
+Total Deduplicated Source Provenance Records (D017),205,205 source provenance rows (183 deduplicated + 22 added 2026-11-26)
+Remaining Data Limitations,Street addresses & live product/rate verification pending,202 reported branches & 184 bank-LGU links cross-linked; street-level addresses and live product/rate disclosures still require official verification
+Phase8 Service Availability source-supported cells,151,Denominator 735; publication support only
+Phase8 Loan Types source-supported cells,88,Denominator 980; publication support only
+Phase8 Loan Product Details source-supported cells,446,Denominator 2925; publication support only
+Phase8 Product Catalog source-supported cells,2178,Denominator 9810; publication support only
+Phase8 Interest Rates source-supported cells,927,Denominator 5592; publication support only
+Phase8 Fees and Balances source-supported cells,3961,Denominator 7826; publication support only
+Phase8 Source Provenance source-supported cells,18574,Denominator 24921; publication support only
+Phase8 Validation source-supported cells,0,Denominator 1958; publication support only

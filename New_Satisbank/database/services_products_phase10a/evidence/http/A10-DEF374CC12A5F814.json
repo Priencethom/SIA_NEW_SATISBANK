@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.bsp.gov.ph/PaymentAndSettlement/Instapay%20Participants.pdf?grab_external=true",
+  "Evidence_ID": "A10-DEF374CC12A5F814",
+  "Access_UTC": "2026-11-29T11:49:51.376317+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bsp.gov.ph/PaymentAndSettlement/Instapay%20Participants.pdf?grab_external=true",
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Tue, 24 Nov 2026 20:36:43 GMT",
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-DEF374CC12A5F814.pdf",
+  "Archive_SHA256": "5f375204585add859015c4087f6456611a769e04ccfb4f70907674df663a6e80",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-DEF374CC12A5F814.txt",
+  "Text_SHA256": "ef61541a7788aec0e0f50c2d4e1cab7c7109409c59a5155e35994f63cd10ea72",
+  "Bytes": 194982,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 2
+}

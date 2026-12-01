@@ -1,0 +1,28 @@
+{
+  "URL": "https://www.unionbankph.com/sites/default/files/2025-04/UB-2024-AR-04-24-2025.pdf",
+  "Bank_IDs": [],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-6320162F9782E267",
+  "Access_UTC": "2026-11-29T10:42:10.899094+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.unionbankph.com/sites/default/files/2025-04/UB-2024-AR-04-24-2025.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Fri, 25 Apr 2025 00:33:47 GMT",
+  "HTTP_ETag": "\"e36431b579b5db1:0\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-6320162F9782E267.pdf",
+  "Archive_SHA256": "919f4c66878ab32e63326c099afc7745c9da70f3b75e1e94ed6c0fa73fb12a1c",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-6320162F9782E267.txt",
+  "Text_SHA256": "835f4cc49beee2ba487dbdc07d6baaaee98ae22c46fb2c250c7b29c811b294c8",
+  "Bytes": 13044944,
+  "Text_Characters": 1085356,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

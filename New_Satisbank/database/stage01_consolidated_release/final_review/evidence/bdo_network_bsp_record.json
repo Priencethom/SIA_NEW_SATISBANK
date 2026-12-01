@@ -1,0 +1,7 @@
+{
+  "URL": "https://www.bsp.gov.ph/_api/web/lists/getbytitle('Institutions')/items?$select=Id,Title,InstitutionTypeID,InstitutionTypeID2,InstitutionTypeID3,Address,Website,Modified&$top=5000",
+  "Archive File": "database/services_products_phase10/evidence/http/HTTP10-BEEDFA2EA2BC5230.jsonbody",
+  "Archive SHA256": "37422fd131864c8ead7e9a718ba6277b252e132ae6b027b8027b2429a3afc6e8",
+  "Recheck Status": "HTTP 403; preserved previously captured official BSP institution record. No new classification inferred.",
+  "Prior Access Date": "2026-11-27"
+}

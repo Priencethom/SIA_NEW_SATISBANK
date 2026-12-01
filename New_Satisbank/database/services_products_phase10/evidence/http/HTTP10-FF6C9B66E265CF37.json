@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.ficobank.com/LoanProducts/tnl.htm",
+  "Bank_IDs": [
+    "SB-017"
+  ],
+  "Source_Keys": [
+    "P3|SRC-FF6C9B66E265"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "b0ebf5e3611716299f2b5d7f4de80db8c13503e8ebe9e2d1d1c07b4f00954a40"
+  ],
+  "Evidence_ID": "HTTP10-FF6C9B66E265CF37",
+  "Access_UTC": "2026-11-29T10:28:06.997584+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ficobank.com/LoanProducts/tnl.htm",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Tue, 25 Nov 2025 03:35:11 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-FF6C9B66E265CF37.html",
+  "Archive_SHA256": "b0ebf5e3611716299f2b5d7f4de80db8c13503e8ebe9e2d1d1c07b4f00954a40",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-FF6C9B66E265CF37.txt",
+  "Text_SHA256": "5d7642f43ffd84f60bd8793c1d8db3d98afed1976c1f54448999bb55f77e1e54",
+  "Bytes": 12638,
+  "Text_Characters": 1839,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

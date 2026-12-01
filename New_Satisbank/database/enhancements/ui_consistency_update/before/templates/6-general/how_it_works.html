@@ -1,0 +1,141 @@
+{% extends 'module_base.html' %}
+{% block page_css %}{{ super() }}<link rel="stylesheet" href="{{ url_for('static',filename='css/6-general/how_it_works.css') }}">{% endblock %}
+{% macro heading(id,icon,title,subtitle='') %}<div class="how-heading"><span class="how-icon"><i class="{{ icon }}" aria-hidden="true"></i></span><div><h2 id="{{ id }}">{{ title }}</h2>{% if subtitle %}<p class="how-muted">{{ subtitle }}</p>{% endif %}</div></div>{% endmacro %}
+{% block content %}
+<div class="how-it-works-content" data-how-root data-how-requirement="1">
+    <section class="how-card" data-how-card data-how-section="introduction" data-how-requirement="2" aria-labelledby="how-intro-title">
+        {{ heading('how-intro-title','ri-bank-line','Banking Information for Your Decisions') }}
+        <p class="how-lead">SatisBank brings together available banking information, eligible customer research and preference-based matches to help you explore your options. Information may be incomplete, and a match does not guarantee the best bank for you.</p>
+        <div class="how-highlights">{% for icon,title,text in [('ri-bank-line','Explore Banks','Discover bank identities and their available information.'),('ri-scales-3-line','Compare Services','Review eligible products, services, rates and fees side by side.'),('ri-bar-chart-line','Understand Ratings','See what eligible satisfaction evidence can and cannot tell you.'),('ri-focus-3-line','Find Your Match','Explore options supported by your preferences and eligible evidence.')] %}
+            <article class="how-highlight"><i class="{{ icon }}" aria-hidden="true"></i><h3>{{ title }}</h3><p class="how-muted">{{ text }}</p></article>
+        {% endfor %}</div>
+    </section>
+
+    <section class="how-card" data-how-card data-how-section="getting-started" data-how-requirement="3" aria-labelledby="how-start-title">
+        {{ heading('how-start-title','ri-route-line','How to Get Started','Follow these simple steps to make the most of SatisBank.') }}
+        <ol class="how-journey">{% for title,text in [('Create Your Account','Register an account and complete your personal information.'),('Set Your Banking Preferences','Answer the existing eight-question onboarding questionnaire about your needs, services and priorities.'),('Explore and Compare Banks','Browse bank profiles and compare the eligible banking and research information available.'),('Discover Personalized Matches','Visit Recommendations when enough eligible evidence supports your saved preferences.')] %}
+            <li><span class="how-step-number" aria-hidden="true">{{ loop.index }}</span><div><h3>{{ title }}</h3><p class="how-muted">{{ text }}</p></div></li>
+        {% endfor %}</ol>
+    </section>
+
+    <section class="how-card" data-how-card data-how-section="explore" data-how-requirement="4 5" aria-labelledby="how-explore-title">
+        {{ heading('how-explore-title','ri-home-5-line','Explore the System','Choose a feature to learn more or continue your banking information journey.') }}
+        <div class="how-navigation-grid">
+        {% for endpoint,icon,name,text in [
+            ('dashboard','ri-home-5-line','Dashboard','View available banking insights and preference-based recommendations.'),
+            ('comparison','ri-scales-3-line','Comparison','Compare two or three banks using eligible services, products, financial disclosures and research.'),
+            ('analytics','ri-bar-chart-line','Analytics','Explore evidence-gated research and official secondary indicators. Labelled demonstrations include statistics, feedback and sentiment views; genuine observation feeds are currently unavailable.'),
+            ('recommendations','ri-focus-3-line','Recommendations','Discover preference matches when eligible bank evidence satisfies the matching rules.'),
+            ('bankProfile','ri-bank-line','Bank Profile','Review bank identities, eligible services, products, research and confirmed branches where available.'),
+            ('nearbyBanks','ri-map-pin-line','Nearby Banks','Explore confirmed branch locations using explicit location detection or a Pangasinan city or municipality.'),
+            ('saveBanks','ri-bookmark-line','Bookmarks','Revisit your saved favorite banks and explicitly saved two-bank or three-bank comparisons. Sign-in is required.'),
+            ('profile','ri-user-line','Profile','Manage your personal information, existing questionnaire answers and account password. Sign-in is required.')
+        ] %}
+            <a class="how-subcard how-navigation" data-how-card data-how-navigation="{{ endpoint }}" href="{{ url_for(endpoint) }}" aria-labelledby="how-nav-{{ endpoint }}" aria-describedby="how-nav-description-{{ endpoint }}">
+                <span class="how-icon"><i class="{{ icon }}" aria-hidden="true"></i></span><h3 id="how-nav-{{ endpoint }}">{{ name }}</h3><p id="how-nav-description-{{ endpoint }}" class="how-muted">{{ text }}</p><span class="how-navigation-action">Open {{ name }} <i class="ri-arrow-right-line" aria-hidden="true"></i></span>
+            </a>
+        {% endfor %}
+        </div>
+        <p class="how-footnote">The existing sign-in and onboarding requirements still apply when you open a feature.</p>
+    </section>
+
+    <section class="how-card" data-how-card data-how-section="sources" data-how-requirement="6 7" aria-labelledby="how-sources-title">
+        {{ heading('how-sources-title','ri-file-list-3-line','Sources and Verification','Collected source material must meet the relevant evidence rules before it can support a displayed fact.') }}
+        <div class="how-source-grid">
+            <article class="how-subcard" data-how-card data-how-source="bsp"><h3><i class="ri-bank-line" aria-hidden="true"></i>Bangko Sentral ng Pilipinas</h3><p class="how-muted">Official classifications, regulatory references and dated secondary statistics. A listing alone is not proof of a current local branch or customer satisfaction.</p><a href="https://www.bsp.gov.ph/SitePages/FinancialStability/DirBanksFIList.aspx" target="_blank" rel="noopener noreferrer">Official BSP directory <i class="ri-external-link-line" aria-hidden="true"></i></a></article>
+            <article class="how-subcard" data-how-card data-how-source="websites"><h3><i class="ri-bank-line" aria-hidden="true"></i>Official Bank Websites</h3><p class="how-muted">Collected bank descriptions, service and product claims still need relevant verification and current release eligibility.</p><a href="{{ url_for('bankProfile') }}">Explore available bank sources</a></article>
+            <article class="how-subcard" data-how-card data-how-source="documents"><h3><i class="ri-file-text-line" aria-hidden="true"></i>Official Bank Documents</h3><p class="how-muted">Published rates, fees, balances and account conditions are usable only within their supported scope, dates and terms.</p><a href="{{ url_for('bankProfile') }}">Review eligible bank disclosures</a></article>
+            <article class="how-subcard" data-how-card data-how-source="surveys"><h3><i class="ri-survey-line" aria-hidden="true"></i>Customer Satisfaction Surveys</h3><p class="how-muted">Eligible research is required for measured satisfaction. The current project has no approved genuine survey-observation source; synthetic demonstrations are separate.</p><a href="{{ url_for('analytics') }}">Check research availability</a></article>
+            <article class="how-subcard" data-how-card data-how-source="reviews"><h3><i class="ri-smartphone-line" aria-hidden="true"></i>Mobile Banking App Reviews</h3><p class="how-muted">Feedback and sentiment need eligible reviews. Current demonstration views use supplied synthetic review labels, not a live review feed or a new sentiment model.</p><a href="{{ url_for('analytics',source='reviews') }}">Check review availability</a></article>
+            <article class="how-subcard" data-how-card data-how-source="locators"><h3><i class="ri-map-pin-line" aria-hidden="true"></i>Official Bank Branch Locators</h3><p class="how-muted">Locator material can support branch addresses, but map pins also require current operation and coordinate evidence. Collected candidates are not automatically published.</p><a href="{{ url_for('nearbyBanks') }}">Explore confirmed branch information</a></article>
+            <article class="how-subcard" data-how-card data-how-source="osm"><h3><i class="ri-map-pin-line" aria-hidden="true"></i>OpenStreetMap</h3><p class="how-muted">Provides geographic map visualization. Map tiles do not verify that a bank branch is operating.</p><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap and contributors <i class="ri-external-link-line" aria-hidden="true"></i></a></article>
+        </div>
+        <h3 class="how-subheading">Understanding Data Verification</h3>
+        <div class="how-status-grid">{% for key,icon,title,text in [('verified','ri-shield-check-line','Verified','Appropriate evidence supports this fact for the relevant feature, scope and effective dates.'),('pending','ri-information-line','Needs Verification','Collected information still needs confirmation before it can support an eligible result.'),('demo','ri-survey-line','Demonstration Only','Synthetic information demonstrates academic analytical features; it is not actual customer research.'),('unavailable','ri-information-line','Unavailable','Sufficient eligible information is not available for this feature. This is not a poor-performance rating.')] %}
+            <article class="how-subcard how-status" data-how-card data-how-status="{{ key }}"><h4><i class="{{ icon }}" aria-hidden="true"></i>{{ title }}</h4><p class="how-muted">{{ text }}</p></article>
+        {% endfor %}</div>
+        <p class="how-footnote">Verification and availability are different: even a genuine historical fact may be out of date or outside the required scope. Unverified or synthetic records do not become verified results simply because they were imported.</p>
+    </section>
+
+    <section class="how-card" data-how-card data-how-section="preferences-research" data-how-requirement="8" aria-labelledby="how-preferences-title">
+        {{ heading('how-preferences-title','ri-equalizer-line','Your Preferences and Research','Your personal banking needs and customer research serve different purposes.') }}
+        <div class="how-two-columns">
+            <article class="how-subcard" data-how-card><h3>Your Banking Preferences</h3><p class="how-muted">The eight-question onboarding questionnaire records what you want. It is private to your account and helps personalize your experience.</p><ul class="how-list how-compact"><li>Client type and current banks</li><li>Preferred banking services and important factors</li><li>Service quality, trust/security and digital importance</li><li>Preferred banking access</li></ul><a href="{{ url_for('profile') }}">View My Profile <i class="ri-arrow-right-line" aria-hidden="true"></i></a></article>
+            <article class="how-subcard" data-how-card><h3>Customer Satisfaction Research</h3><p class="how-muted">Validated research instruments can support measured overall satisfaction, service quality, trust, digital experiences, loyalty and eligible customer feedback.</p><p class="how-footnote">Your personal onboarding answers are not automatically treated as customer satisfaction research. Prospective customers' expectations are not actual banking experiences.</p></article>
+        </div>
+        <div class="how-comparison" role="table" aria-label="Personal preferences and customer research">
+            <div role="row" class="how-comparison-head"><span role="columnheader">Personal Banking Preferences</span><span role="columnheader">Customer Satisfaction Research</span></div>
+            {% for left,right in [('Collected during onboarding','Collected through research instruments'),('What an individual account wants','Measured customer feedback when eligible'),('Used for personal matching; edited through Profile','Used for research analysis; subject to validation'),('Kept separate from public research statistics','Included only when evidence and research rules permit')] %}<div role="row"><span role="cell">{{ left }}</span><span role="cell">{{ right }}</span></div>{% endfor %}
+        </div>
+    </section>
+
+    <section class="how-card" data-how-card data-how-section="satisfaction" data-how-requirement="9" aria-labelledby="how-satisfaction-title">
+        {{ heading('how-satisfaction-title','ri-bar-chart-line','Customer Satisfaction Dimensions','Eligible research can describe four different aspects of customer experience.') }}
+        <div class="how-four-columns">{% for icon,name,text in [('ri-customer-service-2-line','Service Quality','Customer experiences with assistance, responsiveness and service delivery.'),('ri-shield-check-line','Trust','Customer confidence in reliability, security and handling of banking services.'),('ri-smartphone-line','Digital Banking','Customer experiences with mobile/online services and digital convenience.'),('ri-heart-line','Customer Loyalty','Customers’ willingness to continue using or recommend a bank.')] %}
+            <article class="how-subcard" data-how-card data-how-satisfaction><span class="how-icon"><i class="{{ icon }}" aria-hidden="true"></i></span><h3>{{ name }}</h3><p class="how-muted">{{ text }}</p></article>
+        {% endfor %}</div>
+        <p class="how-footnote">Overall customer satisfaction is a separate reported measure when research supports it; SatisBank does not invent an overall score by averaging these four dimensions. Customer Loyalty is not an extra onboarding importance question.</p>
+    </section>
+
+    <section class="how-card" data-how-card data-how-section="matching" data-how-requirement="10 11" aria-labelledby="how-matching-title">
+        {{ heading('how-matching-title','ri-focus-3-line','Content-Based Bank Matches','Compare your saved banking needs with supported information, using your importance ratings.') }}
+        <p>SatisBank uses weighted content-based matching: it compares what matters to you with evidence it can assess. The six groups below organize these checks.</p>
+        <div class="how-dimension-grid">{% for key,icon,name,text in [
+            ('services','ri-bank-line','Preferred Banking Services','Looks for eligible service availability or released products for your selected categories.'),
+            ('financial','ri-file-text-line','Financial Preferences','Compares eligible, comparable rates, fees and balances. Processing-speed and opening-hours priorities currently remain unassessed.'),
+            ('service_quality','ri-customer-service-2-line','Service Quality','Uses comparable service-quality measurements with your saved importance. Bank size is not a substitute for customer experience.'),
+            ('trust_security','ri-shield-check-line','Trust and Security','Needs supported trust measurements. Assets, reputation or a regulator listing alone do not establish customer trust or safety.'),
+            ('digital_banking','ri-smartphone-line','Digital Banking','Needs eligible comparable digital-experience evidence. The existence of an app alone is not a satisfaction measurement.'),
+            ('access','ri-map-pin-line','Banking Accessibility','Can assess confirmed physical branch presence. ATM/mobile/web access and proximity remain unassessed in matching; Nearby Banks separately handles map distances.')
+        ] %}<article class="how-subcard" data-how-card data-how-dimension="{{ key }}"><span class="how-icon"><i class="{{ icon }}" aria-hidden="true"></i></span><h3>{{ name }}</h3><p class="how-muted">{{ text }}</p></article>{% endfor %}</div>
+        <p class="how-footnote">Your saved 1–5 importance values weight service quality, trust/security and digital quality. Other applicable needs use equal default weights; repeated priorities share a criterion. Current banks are labelled without an automatic matching bonus or exclusion.</p>
+        <p class="how-footnote">Not every group can be assessed for every bank. The current live measurement source supplies no eligible service-quality, trust or digital-quality research. A relative financial comparison is not proof that a service is unavailable.</p>
+        <h3 class="how-subheading" id="how-process-title">How Personalized Recommendations Are Generated</h3>
+        <ol class="how-process" data-how-process data-how-section="process" aria-labelledby="how-process-title">
+            {% for title,text in [('Your Banking Preferences','Use your saved onboarding answers and importance values.'),('Eligible Banking Information','Check supported services, disclosures and relevant evidence.'),('Weighted Content-Based Matching','Compare applicable needs with evidence that can be assessed.'),('Match Score and Evidence Coverage','Separate assessed fit from how much evidence is available.'),('Eligibility Evaluation','Apply coverage and the other current recommendation gates.'),('Personalized Bank Recommendations','Show qualifying options with matches, gaps and evidence explanations.')] %}
+            <li class="how-subcard" data-how-card><span class="how-step-number" aria-hidden="true">{{ loop.index }}</span><h4>{{ title }}</h4><p class="how-muted">{{ text }}</p></li>
+            {% endfor %}
+        </ol>
+    </section>
+
+    <section class="how-card" data-how-card data-how-section="scores" data-how-requirement="12 13" aria-labelledby="how-scores-title">
+        {{ heading('how-scores-title','ri-pie-chart-line','Understanding Recommendation Scores','Match Score and Evidence Coverage answer different questions.') }}
+        <div class="how-two-columns">
+            <article class="how-subcard how-score" data-how-card data-how-example="match"><h3>Understanding Your Match Score</h3><p class="how-example-label">Illustrative example only — not an actual bank recommendation result.</p><strong class="how-score-number">85%</strong><div class="how-progress" role="progressbar" aria-label="Illustrative Match Score" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><span style="width:85%"></span></div><p>In this example, the weighted match strength across the preferences that could be assessed is 85%.</p><p class="how-muted">Missing information is not automatically a negative match. This is not a customer satisfaction score, safety rating or guarantee of financial suitability.</p></article>
+            <article class="how-subcard how-score" data-how-card data-how-example="coverage"><h3>Understanding Evidence Coverage</h3><p class="how-example-label">Illustrative example only — not an actual bank recommendation result.</p><strong class="how-score-number">90%</strong><div class="how-progress" role="progressbar" aria-label="Illustrative Evidence Coverage" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span style="width:90%"></span></div><p>Eligible information can assess 90% of all applicable weighted preferences in this example.</p><p class="how-muted">Higher coverage means fewer evidence gaps. Unknown information stays separate from a confirmed non-match; a high Match Score alone is not sufficient.</p></article>
+        </div>
+        <p class="how-footnote">A high Match Score describes how well assessed information fits your preferences. Evidence Coverage describes how much of your weighted preferences could be assessed.</p>
+        <div class="how-eligibility"><h3>Recommendation Eligibility</h3><p>Current minimum evidence coverage: <strong data-how-coverage-threshold>{{ '%g'|format(recommendation_settings.minimum_coverage) }}%</strong>.</p><p class="how-muted">The bank also needs current eligible operation evidence, a usable saved preference profile, complete evidence retrieval, at least {{ recommendation_settings.minimum_assessable_criteria }} assessable criteria, positive relevant service/financial/access support and a Match Score above {{ '%g'|format(recommendation_settings.minimum_match) }}%. Coverage alone does not guarantee eligibility.</p><p class="how-footnote">This is a system-defined engineering requirement, not a scientifically validated guarantee of banking suitability.</p></div>
+        <div class="how-scenarios" role="table" aria-label="Illustrative scenarios only, no actual banks">
+            <div role="row" class="how-scenario-head"><span role="columnheader">Illustrative Scenario</span><span role="columnheader">Match Score</span><span role="columnheader">Evidence Coverage</span><span role="columnheader">Meaning</span></div>
+            <div role="row" data-how-scenario="a"><span role="cell">Example A</span><span role="cell">85%</span><span role="cell">90%</span><span role="cell">{% if recommendation_settings.minimum_coverage<=90 %}Meets the current coverage threshold; all other eligibility rules still apply.{% else %}Insufficient coverage at the current threshold; this example does not pass the coverage rule.{% endif %}</span></div>
+            <div role="row" data-how-scenario="b"><span role="cell">Example B</span><span role="cell">95%</span><span role="cell">40%</span><span role="cell">{% if recommendation_settings.minimum_coverage>40 %}Insufficient coverage despite a high Match Score.{% else %}Meets the current coverage threshold, but all other eligibility rules still apply.{% endif %}</span></div>
+        </div>
+        <p class="how-example-label">These examples explain the scores only. They are not linked to any real bank and do not calculate live recommendations.</p>
+    </section>
+
+    <section class="how-card" data-how-card data-how-section="privacy" data-how-requirement="14" aria-labelledby="how-privacy-title">
+        {{ heading('how-privacy-title','ri-lock-2-line','Data Privacy and Security','Your account details and saved preferences support your personal experience.') }}
+        <div class="how-two-columns">
+            <div><h3>Account and Preference Protection</h3><ul class="how-list"><li>Existing sign-in, account ownership and protected-form checks govern personal actions.</li><li>New and changed passwords use the existing secure hashing and verification functions.</li><li>Profile lets you manage personal details and your existing questionnaire.</li><li>Saved banks and comparisons belong to the signed-in account.</li><li>Onboarding preferences stay separate from public customer research.</li></ul><p class="how-muted">These are implemented protections, not a bank-grade certification, an external security audit or a guarantee against every threat.</p></div>
+            <div><h3>Location Privacy</h3><p>Nearby Banks asks for browser location permission only after you choose detection or refresh. You can decline and select a Pangasinan city or municipality instead.</p><ul class="how-list"><li>Precise detected coordinates remain in temporary page memory; SatisBank does not save GPS history to your account, browser storage or application URLs.</li><li>Your registered address is not used as your current location. There is no continuous GPS tracking.</li><li>Map pins use eligible confirmed coordinates. Haversine distances are approximate straight-line estimates, not travel distance.</li><li>The map provider receives displayed-area tile requests. Directions open Google Maps with the branch destination and no automatically supplied user origin.</li></ul></div>
+        </div>
+        <div class="how-legal-links"><a href="{{ url_for('privacy_policy') }}">Privacy Policy <i class="ri-arrow-right-line" aria-hidden="true"></i></a><a href="{{ url_for('terms_and_conditions') }}">Terms and Conditions <i class="ri-arrow-right-line" aria-hidden="true"></i></a></div>
+    </section>
+
+    <section class="how-card" data-how-card data-how-section="limitations" data-how-requirement="15" aria-labelledby="how-limits-title">
+        {{ heading('how-limits-title','ri-information-line','Data Availability and Limitations','Unavailable information means evidence is missing, not that a bank performs poorly.') }}
+        <div class="how-limit-grid">{% for title,text in [('Banking Information','Identity listings and collected profiles are not proof that every service or local branch is currently operating.'),('Financial Information','Rates, fees, balances and conditions can change. Eligible disclosures may have limited dates, scope or comparability.'),('Customer Satisfaction','Ratings need eligible research; missing ratings do not mean poor satisfaction. Prospective expectations are not measured customer experiences.'),('Customer Reviews','Feedback and sentiment depend on eligible review observations. The genuine observation feeds are currently unavailable.'),('Personalized Recommendations','Results can remain unavailable when evidence is incomplete, unsupported or insufficient for your weighted needs.'),('Nearby Banks','A branch may be absent because its operation, actual address or coordinates have not met release requirements.'),('Demonstration Data','Synthetic survey/review material is for labelled academic demonstrations. It does not support live bank matches or verified customer results.')] %}
+            <div><h3>{{ title }}</h3><p class="how-muted">{{ text }}</p></div>
+        {% endfor %}</div>
+    </section>
+
+    <section class="how-card how-notice" data-how-card data-how-section="notice" data-how-requirement="16" aria-labelledby="how-notice-title">
+        {{ heading('how-notice-title','ri-file-text-line','Important Notice') }}
+        <p>SatisBank is an academic banking information and decision-support system developed for a System Integration and Architecture course project. It is intended to help users explore and compare available banking information.</p>
+        <p>The system does not provide professional financial advice, process banking transactions, approve loans, open bank accounts or guarantee the suitability of any banking product.</p>
+        <p>Banking products, interest rates, fees and eligibility requirements may change. Users should confirm current information directly with the relevant bank before making financial decisions.</p>
+        <p class="how-muted">SatisBank is not an official BSP service, a banking institution or a production-ready banking system.</p>
+    </section>
+</div>
+{% endblock %}

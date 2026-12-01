@@ -1,0 +1,38 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Product Features",
+    "Rows": [
+      [
+        "Initial Deposit / Placement",
+        "PhP10,000"
+      ],
+      [
+        "Term",
+        "30, 60, and 90-day"
+      ],
+      [
+        "Evidence of Deposit",
+        "Confirmation Advice"
+      ],
+      [
+        "Interest Rate",
+        "Click here for the prevailing interest rates"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Fees and Charges",
+    "Rows": [
+      [
+        "Withholding tax on interest earnings",
+        "Interest earnings subject to 20% withholding tax"
+      ],
+      [
+        "Pre-termination charges",
+        "Penalty + Withholding Tax + Documentary Stamp Tax"
+      ]
+    ]
+  }
+]

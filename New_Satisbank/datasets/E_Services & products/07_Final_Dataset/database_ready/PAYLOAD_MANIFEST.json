@@ -1,0 +1,1569 @@
+{
+  "Schema": "database/phase3/final_schema.sql",
+  "Schema_SHA256": "e148da0ca7e046dad0937c1ac3ab5cab7fe3dd24c761d46e1e25d65e210aacf6",
+  "Payload": {
+    "Path": "datasets/07_Final_Dataset/database_ready/stage_payload.csv",
+    "Rows": 1943,
+    "SHA256": "04521ccf9eb52bd67254aca39af215da174492534ad401f2387a8e83bbbf4125",
+    "Columns": [
+      "record_key",
+      "entity_type",
+      "bank_id",
+      "product_id",
+      "source_key",
+      "evidence_locator",
+      "raw_payload"
+    ]
+  },
+  "Archive_Sources": [
+    {
+      "source_file_id": 2,
+      "source_file": "datasets/01_Official_Sources/Phase_02_BSP/BSP_TRANSFER.pdf",
+      "source_sha256": "63668e62102e336f1c11f0ac620181b6cd9c29fc5cebc4ea1d6e1220a70afc41",
+      "source_kind": "DOCUMENT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 3,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-07A799DC159A.html",
+      "source_sha256": "84f93bdbe02f664a3ea36179aae5351b5f3d17bb856bda9160dce6e4ac09861f",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 4,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-0C04ECA4ED3C.html",
+      "source_sha256": "6a771b5a2e06b129f6a7b820869893af167d7d740fd0807e6e712897ced001ff",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 5,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-0E0AB1669AD4.html",
+      "source_sha256": "d4149cd1fd95ef69ab3342e0799ce4cb77764932beb2d8b116351207767cd427",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 6,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-14853575BAF3.html",
+      "source_sha256": "bdee03886c373feeb0a0190318882dc3ae19320703cb3c8b300fefd3038ad1ef",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 7,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-180D46C01431.html",
+      "source_sha256": "91a8b182cc7db2b45b56a4393b3b6586a1cc7f54551cab33773981401cc5242e",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 8,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-1D0A60F0FCDB.html",
+      "source_sha256": "e0e3c72c88a4465952bca4686ed4fb9a21233acb208ed9742dcaf5dfe8d54ac5",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 9,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-2D3B852805D4.html",
+      "source_sha256": "0bf06233d32eccd5d5febb6b8c078bf831ff2e981d8a6640677de118d592c5ce",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 10,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-2F69AC393691.html",
+      "source_sha256": "5bb0740604a56070a9068b84f8a6840dd7038ca1a8e3de60b3ee7c210e227950",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 11,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-31345C336170.html",
+      "source_sha256": "663e6e6cd901fc9439909f6e2a5a7ab5fef8b719f41222b926f1279dc9a5160d",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 12,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-3F20525234FF.html",
+      "source_sha256": "731a5484355a5619b3cdc942ba0ae0d1537b599096e4a0fee49d65bef87ffb7f",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 13,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-3F3A7C2EF152.html",
+      "source_sha256": "ed7b68087dcce78bb4902ec1a5802790c5111bbcfb8b8dc1cf08763b00647dae",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 14,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-41E2F150F945.html",
+      "source_sha256": "ccb23684e4ab7daee2802cfd8a3cb71f1461542027b50dddccd4a8604f5437a3",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 15,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-47266FBEA0D1.html",
+      "source_sha256": "08ad66968908734ffff84714522523d7da39ba1a1180ca6bfd3d1dd57906ee7e",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 16,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-4D7E4890C361.html",
+      "source_sha256": "268b43377f43f120dd63ab29c96c1b3f8b94fe10db1ae33684607a619ac0c4b3",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 17,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-4DAC6815FA1B.html",
+      "source_sha256": "f0bfffc5650d3d4f156ff141c67020dd4850a13c5f06ec7203b8468ccc8122cd",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 18,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-4F6FF8B7BF18.html",
+      "source_sha256": "a658e41d50557212b8c45d5c1196facaf8f13d62d7fb1e067308f297e947b1f8",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 19,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-5794FF258FF8.html",
+      "source_sha256": "fde521051666c2962c526ac4231c5962f0bb75677f1cfff011ab7e5cb015c52c",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 20,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-5A527561D1FC.html",
+      "source_sha256": "88cabd62ebeb264146e8e0861e64168dc3b6003dc67949c3d7f7c98ba602116f",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 21,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-6241ADA57D8D.html",
+      "source_sha256": "a8aded895017eaf2927ee43ad4e432c055344d3eeaec5717d60b0d75d87d665d",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 22,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-666A00C80FCD.html",
+      "source_sha256": "1b6badc12a29e9a425bd2631b8ce0c35374395ad82a4166af425abac8a79bb8a",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 23,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-7DA16990B17E.html",
+      "source_sha256": "9b7ac40099da12e41d589ab4507f54fe07e51e2ce0b3ed93be873a50386f1b8b",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 24,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-8503B04E0B1B.html",
+      "source_sha256": "6600a8c3560eb96341fea5ae8b886f2ebd1d29add74fc796a731351b74632e52",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 25,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-878077BBFCE4.html",
+      "source_sha256": "c4f2307dd4cfec1dafafce07ec8972bfaad39135d113eb9106caad367dfa06f2",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 26,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-88E05EF5CB50.html",
+      "source_sha256": "55aaf68ebe20faeb393e43f27a8ca21a47f311023eff027b87e63fd5093b7442",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 27,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-931ABC1DA1B8.html",
+      "source_sha256": "a63536d45dd3843a45dad4c5604716cdb3543a0e25020c74df80872c2dc3e22d",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 28,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-9A74FCAEFC2A.html",
+      "source_sha256": "0a3e89b9f3d01c6c5e39aaed2d884bd0be82cb94403a57be4c73e2d84d9a3cd3",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 29,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-9DFD7B9D0EF1.html",
+      "source_sha256": "ec7fce066ae89c98cc582e7419bdea82b7a03351271a83e889b3e9e3cf642760",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 30,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-A41B31B3D08E.html",
+      "source_sha256": "9aa3a0510bcd6c52c699e96fc6172d03c9c72a0eb2a5d2831d9e2266b0bbb2cb",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 31,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-A451736A140F.html",
+      "source_sha256": "39fbcd3bd584001d6350a901f219a0c52566bbce1b905cb869522198723f0a4d",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 32,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-AD4C94F46BBE.html",
+      "source_sha256": "8e2f931bcd43cf221bcafd70f383550bd2a541c9907c1ad422c6d449da6bb016",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 33,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-B5132636B7B5.html",
+      "source_sha256": "b134d36fa3bc47a16aa8074a6c32e1d7cb8eba26cb2e2bfcaa8b557e42700d76",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 34,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-BC791DAA0C82.html",
+      "source_sha256": "104812b77b33cb73605c9bc8eb083e505699dcdc99df6ce8d289351cad7d140e",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 35,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-BD65A66AB08D.html",
+      "source_sha256": "524a26ef051231f8ff38013e47526a8c957bb95b5e41498f9741d65c56bb9d40",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 36,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-BD9AB0E2772E.html",
+      "source_sha256": "662b69e781c4671fa8be536d7d6cd2713742d91cc327f8eb4b666ca46fa84c3b",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 37,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-BE49984F155E.html",
+      "source_sha256": "37e3e75fca763ea36a08929224c1a5bd620724c3161c180fb131f83d7bc06ed5",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 38,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-CD7C31C37679.html",
+      "source_sha256": "a3cdcad3beec090ee1fcf08adf37abe9387b48ab745f5f3292d83829f70be40c",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 39,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-CDB4150D1A64.html",
+      "source_sha256": "262f3f015f194b1e48c8c3359fe0532ab2dfae03ed0deb3e3670c41a30cf0d64",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 40,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-D02433D6158D.html",
+      "source_sha256": "03eb01cc64c2b03c9954c75b69cc0654d6e179ba06615d79366fa4d4611eeedb",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 41,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-D41CE6A6AFFC.html",
+      "source_sha256": "4c8fa553ba1a4aae8f9664a0a256255f0fe1fe0126fc9fb07023c114949e25dd",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 42,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-D9D4CED90385.html",
+      "source_sha256": "3329d2c727eec3fee6c8c5d6660d29a5269f7b769755b87b88d7565897228c84",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 43,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-DB11FADC570D.html",
+      "source_sha256": "8f1cff017852d75e28a500d39ba22130479cd32dd6f544023dd97d6e3c9a45d2",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 44,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-DD75E58F776C.html",
+      "source_sha256": "9dfdb1435e945bce30461888fb8173fc4cfc46fa5ebcb55a6afaa821c2e3e52c",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 45,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-DEAAC7AB87DD.html",
+      "source_sha256": "ddedb63acc840455358a4f693bfbec3198cf3b2a2222fd10fd6de5a7746d96d8",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 46,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-DEBFB8672545.html",
+      "source_sha256": "a8e6b3674ae81c6c21c23db538d589b1f89c0e92d3ad82084ff1785059d52847",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 47,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-E1C88F8C9AB6.html",
+      "source_sha256": "95c0d115f3f59884668b0a734cda92e673f072288ac6464bac3bd7c377eda125",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 48,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-E6AFF9C2EFC1.html",
+      "source_sha256": "26957d93816a7696492549a41033f0b253b0d87c16e36c5f6fad25a08e62768a",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 49,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-EB5EEE6444DB.html",
+      "source_sha256": "ce3e0076c3b89badbc417d6fc69dd03d75403deb07c4779ec77ff02bc910125b",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 50,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F1391B8A7C0B.html",
+      "source_sha256": "d3aff41905d4ae5d338e441c9fbe5bab07a72f783e9cec3942b1703b6ebb6249",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 51,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F340ECD0AA84.html",
+      "source_sha256": "a3a074f3cb4d22d899d111147e1c1c5557fecc48a990e7a84739e3209463ac72",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 52,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F42BA28F471E.html",
+      "source_sha256": "8f1ca2ebe665e914aa158d8b1222e497f7bf44b42f65e7419471934afc25c667",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 53,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F4A569A6853A.html",
+      "source_sha256": "b00358bad41e0515597b9585b282c203385071b9ac90c6b04b878a4bca7d7a34",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 54,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F82FB3C309D4.html",
+      "source_sha256": "1a8bcd5770d3f97cd41d76b96702ab4de54463e608307903876d3d6cf0794cb8",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 55,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-FA8856A0A4BA.html",
+      "source_sha256": "a20a36c2d771ba2c4bf3729b4067627d79c191f2c41909c10d24581102578051",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 56,
+      "source_file": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-FF6C9B66E265.html",
+      "source_sha256": "b0ebf5e3611716299f2b5d7f4de80db8c13503e8ebe9e2d1d1c07b4f00954a40",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 57,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-00A93D29016C.html",
+      "source_sha256": "5afc1a86f649dbc96d5aeb5e5f4339193362888ea97d8e6f8f22d926c271a388",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 58,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-00E52DAC6BE4.html",
+      "source_sha256": "7d356ed66bf11211f1cb72e87c8ce2c4869720aee97e20b8df035e1b2be551e6",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 59,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-00F58F64FC20.pdf",
+      "source_sha256": "b57ec8bdf45738c4ac082f27af2015150b8f361f291ac7054cbd94c6811c8770",
+      "source_kind": "DOCUMENT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 60,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-01D341B18E92.html",
+      "source_sha256": "18624a3e643aaef581f55f54547e75b04c9a67020426dc90838d6edd3982d1cd",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 61,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-037B27234CBC.html",
+      "source_sha256": "fa3157d97bafeed712966be4231bf620c197f16b93fe5bf204c30249580a421f",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 62,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-0C7B077BF956.html",
+      "source_sha256": "7a9efa7c3fad3ca2ffae85dfded777d256a6fa1763cdbe3cc100d6a0774172b9",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 63,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-0CE7C94ED0C8.html",
+      "source_sha256": "0da1516a19a0b699219cd0bfc8509f5c220fa4b0fd027b143606f75e668be53b",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 64,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-0FFF2D9B47EC.html",
+      "source_sha256": "8cbb63216b1d1f92a5778c69d1299c8d8aed2895b5676ade5465aca50e6b4f0e",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 65,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-110764C44E48.html",
+      "source_sha256": "517c719f94c829a83ae20605dbfde4af3219e202c6c1bf11a0a1ce64b4a166ea",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 66,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-11470AB77B3E.html",
+      "source_sha256": "55ebe926fb8284054bee7be7977ed57c4c53fbf8d9753f0c655c47f0263752e0",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 67,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-13D5FDE9B559.html",
+      "source_sha256": "af26063d0528c2a98db9c47505fe493d81c6d9d7a0f6617cedd7390e9a94b2c5",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 68,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1552355F729F.html",
+      "source_sha256": "0a0c07253560c8f44e58a39d983bfefd428583842d667d1fdbb802702e4fb840",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 69,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-16A839CC3ECD.html",
+      "source_sha256": "9932b71ebb9781e543fb99cbc8bf39fbd8f3703ef08a0d57f8d0ad560bc97473",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 70,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-181390D26788.html",
+      "source_sha256": "e356622d56f69285aa5a0213193f60b7538cb548793764e8aff79ca3f0e5be17",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 71,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1AA1B87502A1.html",
+      "source_sha256": "4790468bc121837385c81892b29c48e9bc92cc58f1d37e055f415e862e9b1eb6",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 72,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1B4E8577DFD8.html",
+      "source_sha256": "5de391f0798e6fdca29f846d12bd8b44a97461b5692f976ffce08fa7268a6ee3",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 73,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1C092DA1FFF1.html",
+      "source_sha256": "65b86e60a9aab60facf31a48c2bfa42b5511b34c4c70f1ed7f381cab95cc7730",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 74,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-235E18C125F7.html",
+      "source_sha256": "09a81f081784edbc7cfa34a2cd7f3c2c0fb934e42fcad481462cdaa39f63a3ae",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 75,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-25DDEE637FDF.html",
+      "source_sha256": "1d6366178c6502fb9f22af0d1faf0f4a82a6243eaf06a3cde150f5402d293399",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 76,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2E2BFD3072B6.html",
+      "source_sha256": "d26d3a2244b0125e94f2bd1956744e9b88526a6251775830bf99b93911fee42f",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 77,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2F564E0AB447.html",
+      "source_sha256": "f47f06e8ddfae6b81e65afc19762937cbfab8a8c17bb17c1fe5453d6353edd75",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 78,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-30A7D32364BF.html",
+      "source_sha256": "8c3d081a89f66b89e51d6a8347b908bd6d6d01b91eb24249acab0c5dcab4a2c9",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 79,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-31C60C8AE093.html",
+      "source_sha256": "c95f85a64dbdfcf81cd1004d3380c348678f8ee4eb7942a59734ac05aa865eae",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 80,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3998FEBA6363.html",
+      "source_sha256": "5d5e2c2a56c684fd84bd8afc7e4519569c734972c83831d3bb19c405af518545",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 81,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3A5830025DCE.html",
+      "source_sha256": "150f37a3c3087c7d4ae90451ebff84d57d8c5b3bd84d9f6eee7becb32df21906",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 82,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3AAD4AFEC5F2.html",
+      "source_sha256": "e96ea45fd06d94174efe67f14a39bf938b7c661a0563c84fd57a195bafb08c34",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 83,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3CC614FEF5EF.html",
+      "source_sha256": "dfd3aa66a99ce834b1a0dcc9d60c911a8455882015d86db0481012509c1653ba",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 84,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-42C1E9CA796A.html",
+      "source_sha256": "fe49e731cac7be01bccb24fa959d6dfd75d8559ba3a9deec7b0492f7c7d46dd9",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 85,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-4C477D5E5C45.html",
+      "source_sha256": "334ea08a881e2647749ea082c19146d9eebf5673b0bdd93cfff6caaff63d9418",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 86,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-50688628E7A4.html",
+      "source_sha256": "7954aaa3f2099a23df85a7927de876e0cf94308beb1d790c6e03c2c8fdde1022",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 87,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-517F71FB0916.html",
+      "source_sha256": "198eca4b30c2703d7439cf848e776ab458f07cd9352f4d8a940474b8ee411fdd",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 88,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-56EFF6F53616.html",
+      "source_sha256": "9d4644461e8fc2464572fa873c5dfc2dc45362d4a3ece3769bf6186806a0ecd8",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 89,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-5A66C51FBE11.html",
+      "source_sha256": "8e5d8cda1736d9abe23f8893e81b0ee040654f91bcce8443ccc6a848b67bdf27",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 90,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-5ADA19875201.html",
+      "source_sha256": "60013006184c85f2845bcfb8ecf5ae2de02d7d6ff85a240ff22ee417f51362e3",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 91,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-60A302455CC0.html",
+      "source_sha256": "11b375c7320df9009565b5dff6916396a97c9c85a66473a2a1c5ff3932540e34",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 92,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6228FB00702B.html",
+      "source_sha256": "a6188f9e1711032180cb49af632d7d001c2cde3efeba3690b545ae3e22224da9",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 93,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-625A4C5C7D04.html",
+      "source_sha256": "c71e298de2fd6425befb13bb9dd1b0cc22e3badb4da765d9998d58e4a28b2f64",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 94,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-62F84A1EFA47.html",
+      "source_sha256": "af37df2c2f1b3d5fa70b5ed9faf0c5404809fda98eb4c37bb6e279d505ac164e",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 95,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-64B2BC752B4A.html",
+      "source_sha256": "406c7dc5fd10ecd7df2d7d978c5016f419db253acb78f68581320278609e62c2",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 96,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6B92330CF217.html",
+      "source_sha256": "839289a2bc87fdf2b3cdbe73bee988af08d766fbe7fef7359d1a8bba0ae2ac27",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 97,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6CC1B45C63DA.html",
+      "source_sha256": "d8fa53c45c4f273d32fdeef87628c2ae0487ad7af5b9a36b7782459945b6bd6f",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 98,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6DFC68A0F8E2.html",
+      "source_sha256": "c6ddab79a60aa092f20cd226df7547ff60855d80888d677b7e0e0f96a0d63618",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 99,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6FB55E81A794.pdf",
+      "source_sha256": "2435c29514191cb456ae1cd70ef39288a768d522590c969f47237d547eca8acb",
+      "source_kind": "DOCUMENT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 100,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6FCE0301CA01.html",
+      "source_sha256": "ead11767c0de0a3444fb87243c64478b0c16832adabb48685bb7fd339a75e4ae",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 101,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-78E09DAC401A.html",
+      "source_sha256": "58d7907e301adf5fe8b422061998bb48885fa5637bf763a41a0322cd514427f9",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 102,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7AD3E4F5FE8E.html",
+      "source_sha256": "c34e0599fd22d1db023ed5b032087e6f4c6d7c20d22a411ec95bfe864c31e612",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 103,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7B604ACFD024.html",
+      "source_sha256": "bbe4b732fe978813e99ef899d90e4de356e4139a68e9c55a11910eea30e00f06",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 104,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7DDA7EA71805.html",
+      "source_sha256": "48de7937c6fb40a92e6c11b66bcb5374a98d443a1ab1418feca99f8f4ec5ee66",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 105,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-82AD3F1E5225.html",
+      "source_sha256": "54a1872db8f1fc9c241e1550688f7110bf1110af5ceec70c6121e89bcb5169f4",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 106,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-84B7E65C1F12.html",
+      "source_sha256": "5978071d15f17665caf98472e05da02e9c51eda83b358cbc0e86b8c488504035",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 107,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8BE88D591A28.html",
+      "source_sha256": "81bbee73344c07661ca0b77a671ab338dfd4f68714d697def54a1d0b4a16e9c8",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 108,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8E7EBDD5B7CF.html",
+      "source_sha256": "276d793713cc6fb2ca6b3a30091d67bb94ff79b4e0bfc138c3a3f68b35b4ac86",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 109,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-900E7EEBA4E8.html",
+      "source_sha256": "3ddcf6b59227a25e2ebb57dd29efca710a9a529442eed057a9a18b4b3ac5fb41",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 110,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-906015F94F58.pdf",
+      "source_sha256": "d00b9ac935fc3eb66720d041a0d61a4059ac7853005a4644db17e3a3cc712f61",
+      "source_kind": "DOCUMENT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 111,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-90BD1E48C898.html",
+      "source_sha256": "0fbc4e7717752832ccdba97530bd533049536e0a10cb6c7ba471e559977320b7",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 112,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-93210C9E0BC8.html",
+      "source_sha256": "196e9553ad30511d80f49f139f212003d7c738b68e1f5880e83eb8afb4a626fd",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 113,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-93E29020C72A.html",
+      "source_sha256": "4d598cf34c172f3a2d2d7c100f82c0127537abc4c03fb616cd7f80b2cf957157",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 114,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-96064CB2653F.html",
+      "source_sha256": "4bba40a9bf9f8f846871e5f0d964ab85cf4d11b524e4db38dc5199f7ba95a1d0",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 115,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-97F258284CB8.html",
+      "source_sha256": "e04f84aae8a6865326e90252ef918ad8ab41e504f8e73ae031091388647f6eac",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 116,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9A3D7436D399.html",
+      "source_sha256": "e1726fb8daf9332a39b2a372e0c8cb6b01e46a0d8bcad87aa0d9a2d59516751e",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 117,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9DFA8FF3BC9C.html",
+      "source_sha256": "b8050b2038ba1b4b1220f573da284abf2e3678795a3a58c897e317dc2a48eb00",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 118,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9FF886CDAE40.html",
+      "source_sha256": "be1566da867b5ba58445bcebd039cf5b3df636044a78850744912bc296f31c66",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 119,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A01E4CB86CBF.html",
+      "source_sha256": "1d5182e304a79724e9b6b2e3fb75fd139a75d727280ac126aee316b7e27561fd",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 120,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A2BCC0D9EAB7.html",
+      "source_sha256": "420a12f0f7f6ede68749a8ea27d09b989ba361585e9d6fb17d4f61b5aab10b9e",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 121,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A5977D764193.pdf",
+      "source_sha256": "674b7416152405c396f06bee8502180ba0f53e430ce0fc30ae0fe3082ab19d33",
+      "source_kind": "DOCUMENT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 122,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A99B1A196B87.html",
+      "source_sha256": "f9bd9b467a38f44391b06ebfa1c4399ddf350e8114fe0234715de7099641b261",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 123,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-AC01A87D3F2A.html",
+      "source_sha256": "c13a40043a503ee2c0f0dc4bc30df3427b3b10dc888847f8348cf3e1b70d4833",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 124,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-AEB12C220067.html",
+      "source_sha256": "e611dd20677d769d1690a1bfe1cd21e1aeca6fa142e27948bf2f48159f1a8e02",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 125,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B4FBC51BC495.html",
+      "source_sha256": "def7ba80a9835a6a57ebee33bcd036658b7238fdd74c732b3255b0f7c23a3b65",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 126,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B695AB238AE5.html",
+      "source_sha256": "75ff8c37ed42ce09c0c56d96259277afa7bcfdfbb2dbfb7cd193299ea6a5aeeb",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 127,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B8EF4BDFE431.html",
+      "source_sha256": "7164f19e383f4cc2ffd8f9f9f32cf24679d730241e11b4246a15b0923edfc2ce",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 128,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BAC6D489E0A9.html",
+      "source_sha256": "405975f89eeb8727da4de82bfe5c7d992d00975d38cf379051c0d862f704ae2e",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 129,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BAC8BB8217B9.html",
+      "source_sha256": "025be9f305e578aaa3007db17d2b9bf6120e9ebd4b1981e14a02fd99b4b3800b",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 130,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BC926CC3B19E.html",
+      "source_sha256": "da9242a2f3cb9aa5a12ed1ce1ee80e8c10930d35321c277ecec20f89109c3abe",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 131,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C1C3924060A9.html",
+      "source_sha256": "b41d92c30e70785b54cf07e8da1cce976578c8a103883d6e73b766272f2587bc",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 132,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C63B27A9F085.html",
+      "source_sha256": "8b879b541e11b1d6921b7a6811aab362e7d3d1fb9567e302d5914ef17776667d",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 133,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C66C9B9B753A.html",
+      "source_sha256": "b527abb6e5245dbc449ddce6911c3ae394fbab24be32e86a17253d81fe9fc7cc",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 134,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CAE9243ED8EA.html",
+      "source_sha256": "fc28aeaded3a81f692505645b13667f031155a67a562742762a7344ee9abbbfe",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 135,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CCDEF6CCE63B.html",
+      "source_sha256": "2dc1497d2ba4829e26d0755653278206bfa53c200daf0e4df289da39f223f1b8",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 136,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-D10DD2AA699F.html",
+      "source_sha256": "83aa8afa58ab056fca08453705b41b737db33da727366e381f1a965bb2f354cf",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 137,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-D60B9A056966.html",
+      "source_sha256": "ec5161cdb20d389edb62e7a7c945d896fc86f113be6573505cc555b1dbfb8aeb",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 138,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DBC78D997525.html",
+      "source_sha256": "166b8154733053d9bb1e067326063a0ecd3fc5c1dca171911110e2f9d7bf4f9c",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 139,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DF9FD44E0562.html",
+      "source_sha256": "84949e66428487e45df492252b02716adc7001b7123f8643a53dc2183c55c84a",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 140,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E4D826FF9948.html",
+      "source_sha256": "c76aeb90949829b10f47678a382e9c7db1f7341514826521c3446b4e518afbc3",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 141,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E63196859810.html",
+      "source_sha256": "d81f2ac6c1dd5fb9cf3e01c91b29e297d29f57f6ce87263c5c72fd2ebd78d6ec",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 142,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E6919CE70D4F.html",
+      "source_sha256": "c94c5857015a2b305fe772d842577ec8a2be67c058135ccda99f9741e99cd312",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 143,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E9104A5FDC0C.html",
+      "source_sha256": "9bbaec226bfc904f5d3259eec2542a35ef834ff5ea4c9cbbb235690c6d4070f3",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 144,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-EF8FFA752E6C.html",
+      "source_sha256": "884cac9bda6c3b9e98701dad86cc58141f970a2d0eea2274bf6a6bfaa53c19b1",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 145,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F0858AE01F86.html",
+      "source_sha256": "183b55eb9f4e0b816f28d3cc02214706138a13f179d25a36bcf4a6e2c20ef4a5",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 146,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F290E33CB2E5.html",
+      "source_sha256": "aca3cff79cf030c2c0ecc0a83e2f2d90df108a58307478c8b48c8512f85ba934",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 147,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F39B6DA6F157.html",
+      "source_sha256": "e6c8ce3cd27edb828f9357b64ad37df42ef5b2c1a33d340838beedfebc474a5d",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 148,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F3E83B33EF9C.html",
+      "source_sha256": "671081c646630a16237dd9b34f71430daa0abaafa78cf135e32394a5489f614d",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 149,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F3FD462D15B3.html",
+      "source_sha256": "d698acec06b8d0a306ec7c68b453f83f162cd02628de8888b5c7d2f5c1154f10",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 150,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F5515866863E.html",
+      "source_sha256": "1b042252b97593bcdffab37adbff6e1ee2bd45b274918a7f0f23b3b7fdbd9077",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 151,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F563EDADC782.html",
+      "source_sha256": "b4d485805f51d8e9ac8467b3f9054ee5aef77c1fd615e5a68bd265f2c125873b",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 152,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F5A0BA68646A.html",
+      "source_sha256": "c5504bb5de9b1e746b4441f63094d6b6faeafa6d02a4c37149870a25148e6d19",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 153,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F5A7B73443F2.html",
+      "source_sha256": "33762518a696119a8e5d08c9e78bad7f8b6a631b7b7860060ede053ba73746d4",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 154,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F661AF3C95E4.html",
+      "source_sha256": "3569ae4e8803e90c42baabd2fd7340f5cd99f1189302f925bb92903b7d2273ea",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 155,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F7C687D75BE7.html",
+      "source_sha256": "b44f9689ad3f73bd1ddb68a34f41646a7d942ce2decff0e313add6bc69505eb1",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 156,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-FA01632F3EC8.html",
+      "source_sha256": "3741d43c6ce3a08ba5c0f825e824dd267cfc663e49aae7ebdbe96f31d62f5e2e",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 157,
+      "source_file": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-FF4B8AE7FE22.html",
+      "source_sha256": "9ee27c848efec3ad586402b171d6deb3ca58c762bd9131fc04fcac25ac34dcae",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 158,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-0B5A56319E76.txt",
+      "source_sha256": "06389f81e3f3c8d963df054c42c540cfc169e4d3cc4888a7fd2df724b591aa77",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 159,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-0F3D0A8CE51E.txt",
+      "source_sha256": "e99911d44d55f8b3c88752137cf7e22466f94d644ebed689892f315283d11957",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 160,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-17C0A0AF1036.txt",
+      "source_sha256": "70d8298b7d0602adadff3ada48a9c082f97c5300b42ad93d75f78371f8f9dcb9",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 161,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-2FB0647C3811.txt",
+      "source_sha256": "c8378a30723ca0b9366537758c9d66493dab9a2065522d8e8dd3c8126a16c887",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 162,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-32439078D9C4.txt",
+      "source_sha256": "96ad867626a781923c63435c32d708f1e171ae226712191c234b8ed7074c4c2a",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 163,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-3CFEDFBD6E60.txt",
+      "source_sha256": "84dd5cd68a4b366f43d57c502b34fa2b33556fc967eb1e22194bc492aa62babc",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 164,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-3E01B7DD265A.txt",
+      "source_sha256": "9e8a2e181f4bcc6aa1ccafc28572a099f737ab713121b50d5e51fe736f59ef67",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 165,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-54A576F959A0.txt",
+      "source_sha256": "5c9d270edbfe061276e6f0ba8dd0ac147c6123f3c5617b3d78cfe6735747827f",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 166,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-5635D17A6BA8.txt",
+      "source_sha256": "428871f4790b70afcebdeed22bd1aa0ee81136b4330a3768b01bcf51f89c0622",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 167,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-58955758FEC8.txt",
+      "source_sha256": "25d1b357c3e2aeae1fd86f903b7d7ae6f884c971bc0e66876a6e5e248afb5c1d",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 168,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-5EE109100F17.txt",
+      "source_sha256": "08637413ed8a9e441705b2fd849b2dff9a253b630482ab7a1ac48171d6a0756e",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 169,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-634966763757.txt",
+      "source_sha256": "988eb400bafc994817eee698e621fb11a79d1aafce4a874fce87554f7af99a13",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 170,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-65BD4E059575.txt",
+      "source_sha256": "9e0109b5a492b7bd087bf1d43f86076fd96be040f9a91b4411c1e47e86d354c6",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 171,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-66839CBFC8AE.txt",
+      "source_sha256": "bd2cd2f99dc31de9512dadca43982479ae3ad4c386d8161978873bcc622ec704",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 172,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-81177AFA6028.txt",
+      "source_sha256": "4e283ad05c07da33e53c10d258df57feebfc0fb444453aa2c858d826f721d48b",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 173,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-8F912076092F.txt",
+      "source_sha256": "2a3c19b6fae202a9f70479912346f5141361cfeb9179fe4e648344d0f2cfefad",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 174,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-90425235D8CD.txt",
+      "source_sha256": "24e62185987b65c74c2fa630f1770e81ef6b51ecf04cfbb67477ad59e049788c",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 175,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-94B11FC2B487.txt",
+      "source_sha256": "75d9d9521759cc7e1a065f9d2fdff023d951b22a5e293deb4cca7c4caf7a2efd",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 176,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-95CEF5395102.txt",
+      "source_sha256": "1e299ee930b3333bfa4adf322ec9517fb41f3096ac10f3657c5b4c95d6685b8e",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 177,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-9948FAB7D6C6.txt",
+      "source_sha256": "a1e10164ca95fc793e96e3ca895f214fb3aa3e396512e246026516e092cc7200",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 178,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-ABEE2461BCE3.txt",
+      "source_sha256": "60f24299e831a12340470b02a8d3ba5049f47eaa98cd40b3dda9428b5db14eb4",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 179,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-B2068247F982.txt",
+      "source_sha256": "02a64f0f686a5a10f9cb15fc6198940ecf39bf34ad6c94bc5dfbf774462bc7ab",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 180,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-B59F83A0E653.txt",
+      "source_sha256": "9d92bbc1badb7c288ee78fb5ab8832ca3c746ebb3eb6bbf840dcefc93de8e607",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 181,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-BEB2F5F676F6.txt",
+      "source_sha256": "ed6109f101956fa9912c61c7f345e1661376bbeccaca9f119201714973688cc7",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 182,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-C9BE71A92FC1.txt",
+      "source_sha256": "39efd0472bd07b566cc49384d92da722252637e69103ecedb5a02f98afb7c77f",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 183,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-CBDB502AD7E0.txt",
+      "source_sha256": "5b7ddf39ff6f6f74849eae2adac893c8064253f43701fd135be4459b4d12114f",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 184,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-D20DCB563EB5.txt",
+      "source_sha256": "7f676f712e44ce28c615522e6490f9cb0e595a9eb9d0ebc44bc1e4c016dd8b90",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 185,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-D9EDF53D6E5C.txt",
+      "source_sha256": "b4464c0fda9261c5eb7f926631b79f3893245c6b5099da7b6ef1a23a109543ad",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 186,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-E779C29A78D6.txt",
+      "source_sha256": "b07b8202b328ea955b70088beef6c5f741972dfaf88fe2ea88f6e99f67d28345",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 187,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-EAFDFF9064DE.txt",
+      "source_sha256": "497631ad4cbfad9f72a71d34f3f02261aa4ea83e3e6e6a06ffebcfb044bbee1c",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 188,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-F2724AA45D17.txt",
+      "source_sha256": "8c40c672f81e0f126b1a365b51c42586ff6c5b24e2f04ae0b9236e5e5e0647da",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 189,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-0DEB0F8B2F57.html",
+      "source_sha256": "cfc600288990e0e21e1a15a55596b7e648bc438a97e9ad12f4d1bdb8a50aa696",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 190,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-1AADDAF59192.html",
+      "source_sha256": "1e53e3bc5b2ea94e1de944854def4bf25486b88e382084171ff82c38e87182fc",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 191,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-260253888C0A.html",
+      "source_sha256": "bd7d93675210d0016821136b668b41f11992b92052d7f53599cc0b197f79d1e0",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 192,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-2966EF25AA53.html",
+      "source_sha256": "9b54b797b8fc796761b2dcfdb8efe15198a451839302a6401b464b68c72b50bd",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 193,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-2ED3B4D4EC7F.html",
+      "source_sha256": "701c22966af118929bbb9d8c56f527fb7f8caf45a632ea7b88e2409751bca062",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 194,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-324BE2516455.html",
+      "source_sha256": "dc3969ccdaddfbaa4029c4b3fae572c546bd50997f2350a76cfb9d4393743441",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 195,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-371199A5958B.html",
+      "source_sha256": "c38571a2bff671bcc454f7557485c35e8d5e0c81c4207d2a22cc6da22efa13b6",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 196,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-38B4F5C4CC73.html",
+      "source_sha256": "ff3e87787fd2819ea60cb5b26255e7270ef1b5a82d3f0cf80204bb98c3454441",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 197,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-45FF198AF1E5.html",
+      "source_sha256": "cdeb9bbb58395ca6624655acc77a064e144a212c6d168e8f58a772d57ec23cc8",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 198,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-5B3B17457691.html",
+      "source_sha256": "760c6e754db807d0f260b76a53cc379081b5c2773763894d548cf75de821c248",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 199,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-5DA9584D936B.html",
+      "source_sha256": "9be641e075109baecebbc4111729baefe3737950fc995234302ce50c77f1caa4",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 200,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-66A4FAAE6589.html",
+      "source_sha256": "5989e8024f121c2f7a6c1e2d52550c438b4a3638e24079a87435f39dafc5a66a",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 201,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-67BCFF4610C3.html",
+      "source_sha256": "391b47c4b7cd5bb70d85d26dbd5002970994397f4274b02fc00d1d9ac6156308",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 202,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-67CD59A6401A.html",
+      "source_sha256": "df3f61f4e08b1030039258e9c8f55c5bf4d995a918dcf92be05fa0a42363b29b",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 203,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-7A2AC46DB087.html",
+      "source_sha256": "c2b6eac777062eef9c8b51bb813192c1715db5ceaaad048665a2c5b1d690dc4e",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 204,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-8647CBB9D1B2.html",
+      "source_sha256": "7443c1493642487bfa8383c98798502ee17e39fc24cc77d4e0e0dc30e21b5799",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 205,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-95CD1B75B424.html",
+      "source_sha256": "66cbcbcc5972470cc5e541bb00b706a973bbb8e18d1c238584cdc98a6d2855e3",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 206,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-95DDDF5FEA47.html",
+      "source_sha256": "712b6b15851dd6f2ff51693c3850af0c3e9f3ac707e4b306dcbeb0d357ad1b05",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 207,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-9E17BF140332.html",
+      "source_sha256": "504ec44b61bc1178ce5e23474cefe7f226d0c3a24b855a4444c51b565ac3a1e3",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 208,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-9F01A0ED69CF.html",
+      "source_sha256": "3d0f56ec0898c01f9714c885ab2970da254dc2d7b49b088c70ff2f2f568b9feb",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 209,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-A2FC6C33AEDC.html",
+      "source_sha256": "539d0d4097dd1131d9fe84e2ef575b9900207c5ff17d70fd91445a5aa04a833c",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 210,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-ABC4326E8386.html",
+      "source_sha256": "0cef3fc55973434d2c188250c80ba22eee64f8907d61121215855044fcfb0173",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 211,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-AEA437C8466B.html",
+      "source_sha256": "28f0cba559dead7fb5d95fcdfe81b2377ebdaaf108d90c19c2ec80efa1d597d7",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 212,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-CDDBC16357FD.html",
+      "source_sha256": "3d97ac53803d37a7efa559a4eddd5ef7d1d7973a18272b0c788f4d5cf1e82d0b",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 213,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-D7A96F60D40C.html",
+      "source_sha256": "ce3e354f9985974300ddaeeba35e2205bdf98f212e2213dcaaef488a69158e8a",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 214,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-FAQ-1ACB3D94F0.json",
+      "source_sha256": "5656762170bf13cbedebfbe30d0c8af8196e67c9746cd530b3f9508f29e83f01",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 215,
+      "source_file": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-FAQ-C6A80B7652.json",
+      "source_sha256": "4a3165be200307927d76b77cdbb149ef7ca04ee2cddc8aacb6f5b615e3283083",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 216,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/WEB_009_uno_loans_and_fees.txt",
+      "source_sha256": "885417512f64159c6b17c8b23532139cafd88ada0fb8751638c496caee842d70",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 217,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/WEB_007_uno_details_fees_loans.txt",
+      "source_sha256": "01c6d2c0cd6415e842881aa4ed6920454fa99a6fe6eee632b08606e603257163",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 218,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/WEB_005_uno_official_pages.txt",
+      "source_sha256": "5731059a72e04a838490215f8920dd7afaf7795801cdcbd35a2978f560ad51bc",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 219,
+      "source_file": "datasets/01_Official_Sources/Phase_06_Standardization/S6-E44804E33A6E.html",
+      "source_sha256": "6609e00e71249c77366be8b862eda8002f897699d2571727437b4d6470c6fcc7",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 220,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_06_Standardization/WEB_001_mapping_verification.txt",
+      "source_sha256": "8e50044b76123ad3014c69ff9113f3530045297afb864219ff0b1022fd78326f",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 221,
+      "source_file": "datasets/02_Raw_Extracted_Data/Phase_06_Standardization/WEB_004_security_rate_tables.txt",
+      "source_sha256": "6e1bb76c8abd0a41d2b1b8f197b327939f1b4dcb52b45666756356f96b4a33fd",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    },
+    {
+      "source_file_id": 222,
+      "source_file": "database/phase9/phase9a/evidence/bsp_institutions_public.json",
+      "source_sha256": "9d250b3304e0fd2da4f636717ce697d1c3d559b316eddb285283646a354290ef",
+      "source_kind": "WEB_SNAPSHOT",
+      "observed_at": "2026-11-29 05:12:46"
+    }
+  ],
+  "Observed_At_UTC": "2026-11-29 05:12:46",
+  "Scope": "STAGING ONLY. Package-local surrogate IDs; rebase against live natural keys before any separately approved import."
+}

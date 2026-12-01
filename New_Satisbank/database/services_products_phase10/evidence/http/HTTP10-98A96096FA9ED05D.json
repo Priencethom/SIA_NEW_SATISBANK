@@ -1,0 +1,30 @@
+{
+  "URL": "https://uniondigitalbank.io/",
+  "Bank_IDs": [
+    "SB-048"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-98A96096FA9ED05D",
+  "Access_UTC": "2026-11-29T10:28:41.579029+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://uniondigitalbank.io/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Fri, 27 Nov 2026 03:53:08 GMT",
+  "HTTP_ETag": "\"fbe735b311ee7b9e7ef212a934b0100e\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-98A96096FA9ED05D.html",
+  "Archive_SHA256": "8b8fdabc0a0c4e4b303f29cd36d9d3e347907656d8a98e621cf7417ac42cee34",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-98A96096FA9ED05D.txt",
+  "Text_SHA256": "13ae33d091a9bbbd2cbe94ab6a3e8cc5233b9ada2a0487a1e45e8d90a0e486d6",
+  "Bytes": 2222,
+  "Text_Characters": 339,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

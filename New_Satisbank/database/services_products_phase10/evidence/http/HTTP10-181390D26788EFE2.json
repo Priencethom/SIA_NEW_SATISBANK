@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.bpi.com.ph/personal/bank/deposits/deposit-rates-savings-and-checking",
+  "Bank_IDs": [
+    "SB-009"
+  ],
+  "Source_Keys": [
+    "P4|S4-181390D26788"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "e356622d56f69285aa5a0213193f60b7538cb548793764e8aff79ca3f0e5be17"
+  ],
+  "Evidence_ID": "HTTP10-181390D26788EFE2",
+  "Access_UTC": "2026-11-29T10:27:42.590226+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bpi.com.ph/personal/bank/deposits/deposit-rates-savings-and-checking",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 04:52:15 GMT",
+  "HTTP_ETag": "\"46c1c-661630e9ccfaf\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-181390D26788EFE2.html",
+  "Archive_SHA256": "e356622d56f69285aa5a0213193f60b7538cb548793764e8aff79ca3f0e5be17",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-181390D26788EFE2.txt",
+  "Text_SHA256": "a2230adbc48c72ab7e2b3d1d6a1a5031028cdbb94ddd404a6966a6995efc7777",
+  "Bytes": 289820,
+  "Text_Characters": 11137,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

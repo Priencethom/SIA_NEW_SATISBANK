@@ -1,0 +1,41 @@
+[
+  [
+    [
+      "",
+      "Diminishing Interest Rate (per annum)"
+    ],
+    [
+      "Amount of Loan",
+      "Mode of Amortization"
+    ],
+    [
+      "Semi-Annual",
+      "Quarterly",
+      "Monthly"
+    ],
+    [
+      "Php300K and below",
+      "18.00%",
+      "17.50%",
+      "17.00%"
+    ],
+    [
+      "Above Php300K to Php500K",
+      "17.00%",
+      "16.50%",
+      "16.00%"
+    ],
+    [
+      "Above Php500K to Php1M",
+      "16.00%",
+      "15.50%",
+      "15.00%"
+    ],
+    [
+      "Above Php1M",
+      "15.00%",
+      "14.50%",
+      "14.00%"
+    ]
+  ]
+]

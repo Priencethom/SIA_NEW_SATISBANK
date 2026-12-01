@@ -1,0 +1,1787 @@
+{
+  "props": {
+    "pageProps": {
+      "pageData": {
+        "name": "UD Time Deposit",
+        "slug": "products-time-deposit",
+        "seoPageTitle": "Time Deposit | UnionDigital Bank",
+        "seoDescription": "Palaguin ang pera with the best-in-market rates for time deposits in the Philippines!",
+        "isFooterVisible": true,
+        "isHeaderVisible": true,
+        "pageContents": [
+          {
+            "__typename": "ComponentPageComponentsDynamicSection",
+            "isVisible": true,
+            "anchorID": null,
+            "fontColor": null,
+            "callToAction": null,
+            "titleList": [
+              {
+                "text": null,
+                "text_taglish": null,
+                "titleType": "Image",
+                "isNewLine": false,
+                "image": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/img_udtd_5b6276a754.png",
+                      "height": 280,
+                      "width": 620,
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "altText": null,
+                "__typename": "ComponentPageComponentsDynamicSectionTitle"
+              }
+            ],
+            "useBackgroundImage": true,
+            "backdropImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "isBackdropImageOnLoop": null,
+            "backgroundImage": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/img_bg_td_1_d5299ae112.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "sectionNoteText": "",
+            "bulletList": [],
+            "dynamicSectionBgColor": "Black",
+            "imagePosition": "Right",
+            "isHeroBanner": true,
+            "description": "<p>Palaguin ang pera with our competitive time deposit rates!</p>",
+            "description_taglish": "",
+            "paddingTop": null,
+            "paddingBottom": null,
+            "imageDisplay": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/td_icon_2fe1c7d88b.png",
+                  "width": 435,
+                  "height": 434,
+                  "mime": "image/png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "altText": null
+          },
+          {
+            "__typename": "ComponentPageComponentsDynamicSection",
+            "isVisible": true,
+            "anchorID": null,
+            "fontColor": null,
+            "callToAction": null,
+            "titleList": [
+              {
+                "text": "More funds for your future goals!",
+                "text_taglish": null,
+                "titleType": "Text",
+                "isNewLine": true,
+                "image": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "altText": null,
+                "__typename": "ComponentPageComponentsDynamicSectionTitle"
+              }
+            ],
+            "useBackgroundImage": true,
+            "backdropImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "isBackdropImageOnLoop": null,
+            "backgroundImage": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/bg_01_1_829981d389.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "sectionNoteText": "<p>Your initial deposit and earned interest are automatically credited to your Ubeh Save Account upon maturity. </p><p>*subject to 20% withholding tax<br>**Interest rates vary based on the Time Deposit duration. Check your app for more details.<br>***Rates are subject to change. Terms and Conditions apply.</p>",
+            "bulletList": [
+              {
+                "bulletListNoteText": "",
+                "text": "Ang interest rate ng UD Time Deposit ay isa sa mga pinaka-competitive sa market!",
+                "text_taglish": null,
+                "icon": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/percent_1_e7209500ce.png",
+                      "width": 74,
+                      "height": 70,
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "altText": null,
+                "__typename": "ComponentPageComponentsDynamicSectionBulletList"
+              }
+            ],
+            "dynamicSectionBgColor": "Black",
+            "imagePosition": "Right",
+            "isHeroBanner": false,
+            "description": "",
+            "description_taglish": "",
+            "paddingTop": 300,
+            "paddingBottom": null,
+            "imageDisplay": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Group_47684_e9d6f01585.png",
+                  "width": 548,
+                  "height": 519,
+                  "mime": "image/png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "altText": null
+          },
+          {
+            "__typename": "ComponentPageComponentsDynamicSection",
+            "isVisible": true,
+            "anchorID": null,
+            "fontColor": null,
+            "callToAction": null,
+            "titleList": [
+              {
+                "text": "May",
+                "text_taglish": null,
+                "titleType": "Text",
+                "isNewLine": true,
+                "image": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "altText": null,
+                "__typename": "ComponentPageComponentsDynamicSectionTitle"
+              },
+              {
+                "text": null,
+                "text_taglish": null,
+                "titleType": "Image",
+                "isNewLine": true,
+                "image": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/Options_d2eac471d7.png",
+                      "height": 318,
+                      "width": 550,
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "altText": null,
+                "__typename": "ComponentPageComponentsDynamicSectionTitle"
+              },
+              {
+                "text": "ka on deposit terms!",
+                "text_taglish": null,
+                "titleType": "Text",
+                "isNewLine": false,
+                "image": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "altText": null,
+                "__typename": "ComponentPageComponentsDynamicSectionTitle"
+              }
+            ],
+            "useBackgroundImage": true,
+            "backdropImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "isBackdropImageOnLoop": null,
+            "backgroundImage": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/bg_02_1_e595fc08a2.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "sectionNoteText": "",
+            "bulletList": [],
+            "dynamicSectionBgColor": null,
+            "imagePosition": "Left",
+            "isHeroBanner": false,
+            "description": "<p>Earn the best rates and manage your money more with terms from one month up to a year.</p>",
+            "description_taglish": "",
+            "paddingTop": 0,
+            "paddingBottom": 0,
+            "imageDisplay": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Group_47685_d591089b88.png",
+                  "width": 531,
+                  "height": 519,
+                  "mime": "image/png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "altText": null
+          },
+          {
+            "__typename": "ComponentPageComponentsDynamicSection",
+            "isVisible": true,
+            "anchorID": null,
+            "fontColor": null,
+            "callToAction": null,
+            "titleList": [
+              {
+                "text": null,
+                "text_taglish": null,
+                "titleType": "Image",
+                "isNewLine": false,
+                "image": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/i_manage_2820c3ef72.png",
+                      "height": 131,
+                      "width": 372,
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "altText": null,
+                "__typename": "ComponentPageComponentsDynamicSectionTitle"
+              },
+              {
+                "text": "ang time deposits mo using your app!",
+                "text_taglish": null,
+                "titleType": "Text",
+                "isNewLine": false,
+                "image": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "altText": null,
+                "__typename": "ComponentPageComponentsDynamicSectionTitle"
+              }
+            ],
+            "useBackgroundImage": true,
+            "backdropImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "isBackdropImageOnLoop": null,
+            "backgroundImage": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/bg_03_1_ae53c0f923.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "sectionNoteText": "<p>*A minimum of PHP 1,000 applies for each time deposit account.</p><p>**Pre-termination of time deposit is subject to fees.</p>",
+            "bulletList": [
+              {
+                "bulletListNoteText": "",
+                "text": "Gumawa ng multiple deposits* in just a few taps.",
+                "text_taglish": null,
+                "icon": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/check_1_41ca0fe353_9da3c571e6.png",
+                      "width": 32,
+                      "height": 31,
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "altText": null,
+                "__typename": "ComponentPageComponentsDynamicSectionBulletList"
+              },
+              {
+                "bulletListNoteText": "",
+                "text": "I-check ang ‘yong deposit certificates from the app.",
+                "text_taglish": null,
+                "icon": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/check_1_41ca0fe353_9da3c571e6.png",
+                      "width": 32,
+                      "height": 31,
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "altText": null,
+                "__typename": "ComponentPageComponentsDynamicSectionBulletList"
+              },
+              {
+                "bulletListNoteText": "",
+                "text": "I-close ang ‘yong time deposit before its maturity if needed.**",
+                "text_taglish": null,
+                "icon": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/check_1_41ca0fe353_9da3c571e6.png",
+                      "width": 32,
+                      "height": 31,
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "altText": null,
+                "__typename": "ComponentPageComponentsDynamicSectionBulletList"
+              }
+            ],
+            "dynamicSectionBgColor": null,
+            "imagePosition": "Right",
+            "isHeroBanner": false,
+            "description": "",
+            "description_taglish": "",
+            "paddingTop": 0,
+            "paddingBottom": 300,
+            "imageDisplay": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Group_47686_3645b9383b.png",
+                  "width": 499,
+                  "height": 519,
+                  "mime": "image/png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "altText": null
+          },
+          {
+            "anchorID": "tdcalc",
+            "__typename": "ComponentPageComponentsTimeDepositCalculator",
+            "isVisible": false,
+            "containerBgColor": "White",
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "useBackgroundImage": false,
+            "title": "<p>I-calculate ang earnings mo!</p>",
+            "title_taglish": "",
+            "description": "<p>Enter any value from PHP 10,000 to PHP 10,000,000</p>",
+            "description_taglish": "",
+            "placementAmountPlaceholder": "Magkano ang idedeposit mo?",
+            "placementAmountPlaceholder_taglish": null,
+            "tenorPlaceholder": "Gaano katagal ang tenor mo?",
+            "tenorPlaceholder_taglish": null,
+            "subText": "The computation of the calculators is an estimate based on the information you provided. Actual rates in the app may vary.",
+            "subText_taglish": null
+          },
+          {
+            "anchorID": null,
+            "isVisible": true,
+            "sectionColor": "White",
+            "imageBackground": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "useImageBackground": false,
+            "__typename": "ComponentPageComponentsDownloadTheAppSection",
+            "title": "<p>Kaya Mo mag-digital banking!&nbsp;</p><p>Download the UD App today</p>",
+            "title_taglish": "<p>Kaya Mo mag-digital banking!&nbsp;</p><p>Download the UD App today</p>",
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/UD_Website_Download_1_00b42ff79c.png",
+                  "width": 627,
+                  "height": 839,
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "imagePosition": "Left",
+            "googlePlayUrl": "https://udbank.onelink.me/eyDu/webc",
+            "googlePlayIcon": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/google_App_ad585354c1.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "isGooglePlayVisible": true,
+            "appStoreUrl": "https://udbank.onelink.me/eyDu/webc",
+            "appStoreIcon": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/appstore_7fea075e6b.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "isAppStoreVisible": true,
+            "huaweiAppUrl": "https://udbank.onelink.me/eyDu/webc",
+            "huaweiAppIcon": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/huawei_1fe3493860.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "isHuaweiAppVisible": true,
+            "imageAltText": "IMGALT",
+            "googlePlayIconAltText": "GPALT",
+            "appStoreIconAltText": "ASALT",
+            "huaweiAppIconAltText": "HWALT"
+          },
+          {
+            "anchorID": null,
+            "docTitle": null,
+            "title_taglish": null,
+            "sectionContent": "<p>&nbsp;</p><p><span style=\"color:hsl(0,0%,100%);\">Deposits are insured by PDIC up to P1 Million per depositor.</span></p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": true,
+            "backgroundImage": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/bg_footer_4c1f93325e.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          }
+        ],
+        "__typename": "Page"
+      },
+      "learnAllArticlesData": [
+        {
+          "attributes": {
+            "title": "Mag-Transact Nang Safe: Mga Tips Para Protektado ang Pera Mo This 2025 sa Digital Banks",
+            "title_taglish": null,
+            "date": "2025-07-14T16:00:00.000Z",
+            "url": "transact-safe-protektado-ang-pera-digital-banks",
+            "seoTitle": "Mag-Transact Nang Safe: Mga Tips Para Protektado ang Pera Mo This 2025 sa Digital Banks",
+            "shortDescription": "Madiskarte ka kung siguradong safe ang online bank account mo! Ganyan sa UnionDigital Bank (UD) app! ",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_6_d4b7bd434a.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "LearnArticle"
+          },
+          "__typename": "LearnArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "Pera Mo, Power Mo: Why Go Digital With UD",
+            "title_taglish": null,
+            "date": "2025-05-01T16:00:00.000Z",
+            "url": "pera-power-why-go-digital-with-ud",
+            "seoTitle": "Pera Mo, Power Mo: Why Go Digital With UD",
+            "shortDescription": "Kaya mo nang gawin ang lahat ng banking transactions anytime, anywhere sa UD (UnionDigital Bank) app!",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_2_9e71aa6f36.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "LearnArticle"
+          },
+          "__typename": "LearnArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "I-Avoid ang mga Scam: Banking Security Tips With UD",
+            "title_taglish": null,
+            "date": "2025-05-01T16:00:00.000Z",
+            "url": "avoid-scam-banking-security-tips-ud",
+            "seoTitle": "I-Avoid ang mga Scam: Banking Security Tips With UD",
+            "shortDescription": "Bantay-sarado ang pera mo, basta may UD (UnionDigital Bank) app!",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_4_61ae85cfef.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "LearnArticle"
+          },
+          "__typename": "LearnArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "Mag-Send ng Pera for FREE: Best Fund Transfer Tips in 2025",
+            "title_taglish": null,
+            "date": "2025-05-01T16:00:00.000Z",
+            "url": "send-money-for-free-fund-transfer-tips-2025",
+            "seoTitle": "Mag-Send ng Pera for FREE: Best Fund Transfer Tips in 2025",
+            "shortDescription": "Libre ang InstaPay transfers sa UD (UnionDigital Bank) app! ",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_3_ece0143e39.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "LearnArticle"
+          },
+          "__typename": "LearnArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "Easier Credit Access? Mag-Digital Bank Ka Na!",
+            "title_taglish": null,
+            "date": "2025-05-01T16:00:00.000Z",
+            "url": "easy-credit-access-digital-bank",
+            "seoTitle": "Easier Credit Access? Mag-Digital Bank Ka Na!",
+            "shortDescription": "Mas madaling makakuha ng loan, basta may UD (UnionDigital Bank) app!",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_1_9bbf5efc6b.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "LearnArticle"
+          },
+          "__typename": "LearnArticleEntity"
+        }
+      ],
+      "learnCategoriesData": [
+        {
+          "attributes": {
+            "title": "Financial Wellness Center",
+            "title_taglish": null,
+            "url": "mwell",
+            "seoTitle": "Financial Wellness Center | UnionDigital Bank",
+            "seoDescription": "Learn how managing your finances can lead to a healthier you!",
+            "isVisible": true,
+            "orderNumber": 1,
+            "htmlScript": null,
+            "backgroundImage": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/m_Well_Page_6790a91efa.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "articles": {
+              "data": [],
+              "__typename": "LearnArticleRelationResponseCollection"
+            },
+            "__typename": "LearnCategory"
+          },
+          "__typename": "LearnCategoryEntity"
+        }
+      ],
+      "learnTagsData": [
+        {
+          "attributes": {
+            "cms_internal_id": "learn-usapang-diskarte",
+            "title": "Usapang Diskarte",
+            "title_taglish": null,
+            "learn_articles": {
+              "data": [
+                {
+                  "attributes": {
+                    "title": "Mag-Transact Nang Safe: Mga Tips Para Protektado ang Pera Mo This 2025 sa Digital Banks",
+                    "title_taglish": null,
+                    "url": "transact-safe-protektado-ang-pera-digital-banks",
+                    "shortDescription": "Madiskarte ka kung siguradong safe ang online bank account mo! Ganyan sa UnionDigital Bank (UD) app! ",
+                    "shortDescription_taglish": null,
+                    "isVisible": true,
+                    "date": "2025-07-14T16:00:00.000Z",
+                    "image": {
+                      "data": {
+                        "attributes": {
+                          "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_6_d4b7bd434a.png",
+                          "__typename": "UploadFile"
+                        },
+                        "__typename": "UploadFileEntity"
+                      },
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "__typename": "LearnArticle"
+                  },
+                  "__typename": "LearnArticleEntity"
+                },
+                {
+                  "attributes": {
+                    "title": "Mag-Send ng Pera for FREE: Best Fund Transfer Tips in 2025",
+                    "title_taglish": null,
+                    "url": "send-money-for-free-fund-transfer-tips-2025",
+                    "shortDescription": "Libre ang InstaPay transfers sa UD (UnionDigital Bank) app! ",
+                    "shortDescription_taglish": null,
+                    "isVisible": true,
+                    "date": "2025-05-01T16:00:00.000Z",
+                    "image": {
+                      "data": {
+                        "attributes": {
+                          "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_3_ece0143e39.png",
+                          "__typename": "UploadFile"
+                        },
+                        "__typename": "UploadFileEntity"
+                      },
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "__typename": "LearnArticle"
+                  },
+                  "__typename": "LearnArticleEntity"
+                },
+                {
+                  "attributes": {
+                    "title": "Pera Mo, Power Mo: Why Go Digital With UD",
+                    "title_taglish": null,
+                    "url": "pera-power-why-go-digital-with-ud",
+                    "shortDescription": "Kaya mo nang gawin ang lahat ng banking transactions anytime, anywhere sa UD (UnionDigital Bank) app!",
+                    "shortDescription_taglish": null,
+                    "isVisible": true,
+                    "date": "2025-05-01T16:00:00.000Z",
+                    "image": {
+                      "data": {
+                        "attributes": {
+                          "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_2_9e71aa6f36.png",
+                          "__typename": "UploadFile"
+                        },
+                        "__typename": "UploadFileEntity"
+                      },
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "__typename": "LearnArticle"
+                  },
+                  "__typename": "LearnArticleEntity"
+                },
+                {
+                  "attributes": {
+                    "title": "I-Avoid ang mga Scam: Banking Security Tips With UD",
+                    "title_taglish": null,
+                    "url": "avoid-scam-banking-security-tips-ud",
+                    "shortDescription": "Bantay-sarado ang pera mo, basta may UD (UnionDigital Bank) app!",
+                    "shortDescription_taglish": null,
+                    "isVisible": true,
+                    "date": "2025-05-01T16:00:00.000Z",
+                    "image": {
+                      "data": {
+                        "attributes": {
+                          "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_4_61ae85cfef.png",
+                          "__typename": "UploadFile"
+                        },
+                        "__typename": "UploadFileEntity"
+                      },
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "__typename": "LearnArticle"
+                  },
+                  "__typename": "LearnArticleEntity"
+                },
+                {
+                  "attributes": {
+                    "title": "Easier Credit Access? Mag-Digital Bank Ka Na!",
+                    "title_taglish": null,
+                    "url": "easy-credit-access-digital-bank",
+                    "shortDescription": "Mas madaling makakuha ng loan, basta may UD (UnionDigital Bank) app!",
+                    "shortDescription_taglish": null,
+                    "isVisible": true,
+                    "date": "2025-05-01T16:00:00.000Z",
+                    "image": {
+                      "data": {
+                        "attributes": {
+                          "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_1_9bbf5efc6b.png",
+                          "__typename": "UploadFile"
+                        },
+                        "__typename": "UploadFileEntity"
+                      },
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "__typename": "LearnArticle"
+                  },
+                  "__typename": "LearnArticleEntity"
+                }
+              ],
+              "__typename": "LearnArticleRelationResponseCollection"
+            },
+            "__typename": "LearnTag"
+          },
+          "__typename": "LearnTagEntity"
+        }
+      ],
+      "newsAllArticlesData": [
+        {
+          "attributes": {
+            "title": "UnionDigital Wins PH Digital Banking Profitability Race",
+            "title_taglish": null,
+            "date": "2023-08-16T03:50:00.000Z",
+            "url": "uniondigital-bank-profitability",
+            "seoTitle": "UnionDigital Wins Profitability Race | UnionDigital Bank",
+            "shortDescription": "UnionDigital Bank is one of the fastest digital banks in the world to achieve profitability.",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/UD_Profitability_1_8813163c46.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "NewsArticle"
+          },
+          "__typename": "NewsArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "UnionDigital Bank Poised to Accelerate Growth in Digital Loans with P 900-M Capital Approval from UnionBank",
+            "title_taglish": null,
+            "date": "2023-07-04T21:05:00.000Z",
+            "url": "uniondigitalbank-900m-capital-loans-growth",
+            "seoTitle": "UnionDigital Bank Secures P900-M Capital Approval",
+            "shortDescription": "UnionDigital Bank secured P900-M capital approval from Union Bank to expand its digital banking services, including upcoming digital loans in the UD app.",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/ERB_x_HRA_a2a562628d.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "NewsArticle"
+          },
+          "__typename": "NewsArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "UnionDigital Bank and mWell Join Forces to Drive Health and Financial Wellness",
+            "title_taglish": null,
+            "date": "2023-03-14T21:05:00.000Z",
+            "url": "uniondigitalbank-mwell-partnership-health-financial-wellness",
+            "seoTitle": "UnionDigital Bank and mWell Join Forces for Health and Financial Wellness",
+            "shortDescription": "The partnership comes as part of UD's efforts to make financial services more accessible to Filipinos.",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/m_Well517x291_3ed65b3e22.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "NewsArticle"
+          },
+          "__typename": "NewsArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "UnionDigital Bank Forges A Strategic Partnership with the Aboitiz Group to Further Drive Financial Inclusion",
+            "title_taglish": null,
+            "date": "2023-02-27T03:50:00.000Z",
+            "url": "uniondigitalbank-aboitiz-financial-inclusion",
+            "seoTitle": "UnionDigital Bank and Abotiz Group Partner for Financial Inclusion | UnionDigital Bank",
+            "shortDescription": "UnionDigital Bank signs a strategic partnership resolution with the Aboitiz Group for financial inclusion",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Union_Digital_Bank_Aboitiz_Group_ce7543877c.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "NewsArticle"
+          },
+          "__typename": "NewsArticleEntity"
+        }
+      ],
+      "newsCategoriesData": [],
+      "newsTagsData": [],
+      "promosAllArticlesData": [],
+      "securityAllArticlesData": [],
+      "privacyNoticeData": {
+        "name": "Privacy Notices",
+        "slug": "privacy-policy",
+        "seoPageTitle": "Privacy Notices | UnionDigital Bank",
+        "seoDescription": null,
+        "isFooterVisible": true,
+        "isHeaderVisible": true,
+        "pageContents": [
+          {
+            "__typename": "ComponentPageComponentsTabsSection",
+            "visibility": true,
+            "useImageBackground": false,
+            "tabsFontColor": null,
+            "tabsSectionBgColor": null,
+            "imageBackground": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "anchorID": null,
+            "title": "<p>Privacy Notices</p>",
+            "title_taglish": "",
+            "description": "",
+            "description_taglish": "",
+            "tabs": [
+              {
+                "url": "privacy-notice-deposits",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "Deposits",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "privacy-notice-virtual-card",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "Virtual Debit Card",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "privacy-notice-ud-loans",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "UD Loans",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "udcs-loans-privacy-policy",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "UD Cash Loans",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              }
+            ]
+          }
+        ],
+        "__typename": "Page"
+      },
+      "downloadAppData": {
+        "title": "<p>Kaya Mo mag-digital banking!&nbsp;</p><p>Download the UD App today</p>",
+        "title_taglish": "<p>Kaya Mo mag-digital banking!&nbsp;</p><p>Download the UD App today</p>",
+        "image": {
+          "data": {
+            "attributes": {
+              "url": "https://d15gk6c8m27j2.cloudfront.net/UD_Website_Download_1_00b42ff79c.png",
+              "width": 627,
+              "height": 839,
+              "__typename": "UploadFile"
+            },
+            "__typename": "UploadFileEntity"
+          },
+          "__typename": "UploadFileEntityResponse"
+        },
+        "imagePosition": "Left",
+        "googlePlayUrl": "https://udbank.onelink.me/eyDu/webc",
+        "googlePlayIcon": {
+          "data": {
+            "attributes": {
+              "url": "https://d15gk6c8m27j2.cloudfront.net/google_App_ad585354c1.png",
+              "__typename": "UploadFile"
+            },
+            "__typename": "UploadFileEntity"
+          },
+          "__typename": "UploadFileEntityResponse"
+        },
+        "isGooglePlayVisible": true,
+        "appStoreUrl": "https://udbank.onelink.me/eyDu/webc",
+        "appStoreIcon": {
+          "data": {
+            "attributes": {
+              "url": "https://d15gk6c8m27j2.cloudfront.net/appstore_7fea075e6b.png",
+              "__typename": "UploadFile"
+            },
+            "__typename": "UploadFileEntity"
+          },
+          "__typename": "UploadFileEntityResponse"
+        },
+        "isAppStoreVisible": true,
+        "huaweiAppUrl": "https://udbank.onelink.me/eyDu/webc",
+        "huaweiAppIcon": {
+          "data": {
+            "attributes": {
+              "url": "https://d15gk6c8m27j2.cloudfront.net/huawei_1fe3493860.png",
+              "__typename": "UploadFile"
+            },
+            "__typename": "UploadFileEntity"
+          },
+          "__typename": "UploadFileEntityResponse"
+        },
+        "isHuaweiAppVisible": true,
+        "imageAltText": "IMGALT",
+        "googlePlayIconAltText": "GPALT",
+        "appStoreIconAltText": "ASALT",
+        "huaweiAppIconAltText": "HWALT",
+        "__typename": "DownloadTheApp"
+      },
+      "privacyNoticeVersion": "1.2.0",
+      "cookieNoticeData": {
+        "page": {
+          "data": null,
+          "__typename": "PageEntityResponse"
+        },
+        "cookieNotice": {
+          "data": {
+            "attributes": {
+              "title": "We value your privacy",
+              "title_taglish": null,
+              "buttonContent": "I understand",
+              "buttonContent_taglish": null,
+              "noticeContent": "<p>We use cookies to ensure that you get the best experience on our website. Learn more about our privacy and cookie notice.</p>",
+              "noticeContent_taglish": "",
+              "__typename": "CookieNotice"
+            },
+            "__typename": "CookieNoticeEntity"
+          },
+          "__typename": "CookieNoticeEntityResponse"
+        }
+      },
+      "siteMessagesData": [
+        {
+          "id": "33",
+          "attributes": {
+            "messageType": "Information",
+            "text": "<p><strong>Important Update About Your UnionDigital Account:</strong>&nbsp;The Boards of UnionDigital Bank and Union Bank of the Philippines have approved a plan to integrate UnionDigital's business and operations into UnionBank, subject to the required approvals from the Bangko Sentral ng Pilipinas and other regulatory authorities. There will be no immediate impact on your accounts, deposits, loans, products, or services, and all UnionDigital channels will continue to operate as usual.&nbsp;<a href=\"/integration\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Read the full advisory &gt;</strong></a></p>",
+            "text_taglish": "",
+            "isCloseable": false,
+            "inSubPages": true,
+            "updatedAt": "2026-10-23T07:56:30.443Z",
+            "url": "/",
+            "__typename": "SiteMessage"
+          },
+          "__typename": "SiteMessageEntity"
+        }
+      ],
+      "headerData": {
+        "navigationLinks": {
+          "data": [
+            {
+              "id": "39",
+              "attributes": {
+                "name": "News",
+                "url": "/news",
+                "isVisible": true,
+                "isPortrait": false,
+                "isNewTab": false,
+                "title": "News",
+                "title_taglish": null,
+                "orderNumber": 6,
+                "navigationLinksLevel2": [],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            },
+            {
+              "id": "40",
+              "attributes": {
+                "name": "Products",
+                "url": null,
+                "isVisible": true,
+                "isPortrait": true,
+                "isNewTab": false,
+                "title": "Products",
+                "title_taglish": null,
+                "orderNumber": 1,
+                "navigationLinksLevel2": [
+                  {
+                    "name": "Savings",
+                    "url": "/products-savings",
+                    "isNewTab": true,
+                    "title": "UD Main Bank Account",
+                    "title_taglish": null,
+                    "isVisible": true,
+                    "icon": {
+                      "data": null,
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "NavigationLinksLevel3": [],
+                    "__typename": "ComponentNavComponentsNavigationLinksLevel2"
+                  },
+                  {
+                    "name": "Time Deposits",
+                    "url": "/products-time-deposit",
+                    "isNewTab": true,
+                    "title": "UD Time Deposit",
+                    "title_taglish": null,
+                    "isVisible": true,
+                    "icon": {
+                      "data": null,
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "NavigationLinksLevel3": [],
+                    "__typename": "ComponentNavComponentsNavigationLinksLevel2"
+                  },
+                  {
+                    "name": "Rates & Fees",
+                    "url": "/product-rates-fees",
+                    "isNewTab": true,
+                    "title": "UnionDigital Bank Rates & Fees",
+                    "title_taglish": null,
+                    "isVisible": true,
+                    "icon": {
+                      "data": null,
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "NavigationLinksLevel3": [],
+                    "__typename": "ComponentNavComponentsNavigationLinksLevel2"
+                  }
+                ],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            },
+            {
+              "id": "41",
+              "attributes": {
+                "name": "Promos",
+                "url": null,
+                "isVisible": true,
+                "isPortrait": true,
+                "isNewTab": true,
+                "title": "Promos",
+                "title_taglish": null,
+                "orderNumber": 2,
+                "navigationLinksLevel2": [
+                  {
+                    "name": "Account Opening & Deposits",
+                    "url": null,
+                    "isNewTab": true,
+                    "title": "Account Opening & Deposits",
+                    "title_taglish": null,
+                    "isVisible": true,
+                    "icon": {
+                      "data": null,
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "NavigationLinksLevel3": [
+                      {
+                        "name": "UD Account Opening",
+                        "url": "/account-opening-promo",
+                        "isNewTab": true,
+                        "title": "UD Account Opening",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      },
+                      {
+                        "name": "mWell Promo",
+                        "url": "/uniondigital-mwell-raffle-promo",
+                        "isNewTab": true,
+                        "title": "mWell Promo",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      },
+                      {
+                        "name": "Hamilton Raffle Promo",
+                        "url": "/uniondigital-hamilton-raffle-promo",
+                        "isNewTab": true,
+                        "title": "Hamilton Raffle Promo",
+                        "title_taglish": null,
+                        "isVisible": false,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      },
+                      {
+                        "name": "Piso Panalo Promo",
+                        "url": "/uniondigital-piso-panalo-promo",
+                        "isNewTab": true,
+                        "title": "Piso Panalo Promo",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      },
+                      {
+                        "name": "UBEHVersary Grand Promo",
+                        "url": "/uniondigital-ubehversary-grand-promo",
+                        "isNewTab": false,
+                        "title": "UBEHVersary Grand Promo",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      },
+                      {
+                        "name": "UBEH iPhone 14",
+                        "url": "/uniondigital-promo-ubeh-iphone",
+                        "isNewTab": false,
+                        "title": "UBEH iPhone 14 Raffle",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      },
+                      {
+                        "name": "Bruno Mars",
+                        "url": "/uniondigital-promo-bruno-mars-raffle",
+                        "isNewTab": true,
+                        "title": "Bruno Mars Raffle",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      }
+                    ],
+                    "__typename": "ComponentNavComponentsNavigationLinksLevel2"
+                  },
+                  {
+                    "name": "Payments & Transfers",
+                    "url": null,
+                    "isNewTab": false,
+                    "title": "Payments & Transfers",
+                    "title_taglish": null,
+                    "isVisible": true,
+                    "icon": {
+                      "data": null,
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "NavigationLinksLevel3": [
+                      {
+                        "name": "Free InstaPay Transfers",
+                        "url": "/uniondigital-free-instapay-promo",
+                        "isNewTab": true,
+                        "title": "Free InstaPay Transfers",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      }
+                    ],
+                    "__typename": "ComponentNavComponentsNavigationLinksLevel2"
+                  },
+                  {
+                    "name": "Loans",
+                    "url": null,
+                    "isNewTab": false,
+                    "title": "Loans",
+                    "title_taglish": null,
+                    "isVisible": true,
+                    "icon": {
+                      "data": null,
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "NavigationLinksLevel3": [
+                      {
+                        "name": "UD Loans Gadget Galore Giveaway",
+                        "url": "/uniondigital-loans-gadget-galore-giveaway",
+                        "isNewTab": true,
+                        "title": "UD Loans Gadget Galore Giveaway",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      }
+                    ],
+                    "__typename": "ComponentNavComponentsNavigationLinksLevel2"
+                  }
+                ],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            },
+            {
+              "id": "4",
+              "attributes": {
+                "name": "Help Center",
+                "url": "/faqs",
+                "isVisible": true,
+                "isPortrait": false,
+                "isNewTab": false,
+                "title": "Help Center",
+                "title_taglish": null,
+                "orderNumber": 7,
+                "navigationLinksLevel2": [],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            },
+            {
+              "id": "1",
+              "attributes": {
+                "name": "About Us",
+                "url": "/about-us",
+                "isVisible": true,
+                "isPortrait": false,
+                "isNewTab": false,
+                "title": "About Us",
+                "title_taglish": null,
+                "orderNumber": 4,
+                "navigationLinksLevel2": [],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            },
+            {
+              "id": "2",
+              "attributes": {
+                "name": "Careers",
+                "url": "/careers",
+                "isVisible": true,
+                "isPortrait": false,
+                "isNewTab": false,
+                "title": "Careers",
+                "title_taglish": null,
+                "orderNumber": 5,
+                "navigationLinksLevel2": [],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            },
+            {
+              "id": "3",
+              "attributes": {
+                "name": "Learn",
+                "url": "/learn",
+                "isVisible": true,
+                "isPortrait": false,
+                "isNewTab": false,
+                "title": "Learn",
+                "title_taglish": null,
+                "orderNumber": 3,
+                "navigationLinksLevel2": [],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            }
+          ],
+          "__typename": "NavigationLinkEntityResponseCollection"
+        }
+      },
+      "footerData": {
+        "footerTitle": {
+          "title": "Connect with Us",
+          "title_taglish": null,
+          "isVisible": true,
+          "__typename": "ComponentFooterFooterTitle"
+        },
+        "socialMediaLinks": [
+          {
+            "url": "https://web.facebook.com/UnionDigitalBank",
+            "isVisible": true,
+            "name": "facebook-social-icon",
+            "icon": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/facebook_34e7f9ee4f.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentFooterSocialMediaLinks"
+          },
+          {
+            "url": "https://www.linkedin.com/company/uniondigitalph",
+            "isVisible": true,
+            "name": "linkedin-social-icon",
+            "icon": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/linkedin_599909d503.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentFooterSocialMediaLinks"
+          },
+          {
+            "url": "https://www.youtube.com/channel/UCZWdYnqjFp2-TuoD816VrMg",
+            "isVisible": true,
+            "name": "youtube-social-icon",
+            "icon": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/youtube_9fc6d3057d.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentFooterSocialMediaLinks"
+          }
+        ],
+        "footerSections": {
+          "firstBlockText": "<p>For concerns, you may email us at <a href=\"mailto:help@uniondigitalbank.io\" target=\"_blank\" rel=\"noopener noreferrer\">help@uniondigitalbank.io</a></p><p>&nbsp;</p><p>For lost mobile phones or to report fraudulent / unauthorized transactions, call us on our emergency hotline (+632)8555-5207.</p><p>&nbsp;</p><p>For more details about UnionDigital Bank's customer feedback procedures, please read our&nbsp;<a href=\"/customer-feedback-mechanism\">Customer Feedback Mechanism</a></p><p>&nbsp;</p><p>UnionBank Plaza Bldg., Meralco Ave. corner Onyx St., Ortigas Center, Pasig City, Philippines</p><p>&nbsp;</p><p><a href=\"/about-us\">About Us</a> | <a href=\"/faqs\">Help Center</a> | <a href=\"/terms-and-conditions\">Terms &amp; Conditions</a> | <a href=\"/privacy-statement\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Statement</a> | <a href=\"/privacy-policy\">Privacy Notice</a> | <a href=\"/disclosures\" target=\"_blank\" rel=\"noopener noreferrer\">Disclosures</a></p>",
+          "firstBlockText_taglish": "",
+          "secondBlockText": "<p>UnionDigital Bank Inc. is regulated by the Bangko Sentral ng Pilipinas.</p><p><a href=\"https://www.bsp.gov.ph\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.bsp.gov.ph</a>&nbsp;</p><p>&nbsp;</p><p>Copyright © 2025 UnionDigital Bank Inc.</p>",
+          "secondBlockText_taglish": "",
+          "isFirstBlockVisible": true,
+          "isSecondBlockVisible": true,
+          "__typename": "ComponentFooterFooterSection"
+        },
+        "appDownloadLinks": {
+          "headerText": "Download our App",
+          "headerText_taglish": null,
+          "isAppDownloadLinksSectionVisible": true,
+          "isHuaweiAppVisible": true,
+          "isGooglePlayVisible": true,
+          "isAppStoreVisible": true,
+          "huaweiAppIcon": {
+            "data": {
+              "attributes": {
+                "url": "https://d15gk6c8m27j2.cloudfront.net/huawei_1fe3493860.png",
+                "__typename": "UploadFile"
+              },
+              "__typename": "UploadFileEntity"
+            },
+            "__typename": "UploadFileEntityResponse"
+          },
+          "googlePlayIcon": {
+            "data": {
+              "attributes": {
+                "url": "https://d15gk6c8m27j2.cloudfront.net/google_App_ad585354c1.png",
+                "__typename": "UploadFile"
+              },
+              "__typename": "UploadFileEntity"
+            },
+            "__typename": "UploadFileEntityResponse"
+          },
+          "appStoreIcon": {
+            "data": {
+              "attributes": {
+                "url": "https://d15gk6c8m27j2.cloudfront.net/appstore_7fea075e6b.png",
+                "__typename": "UploadFile"
+              },
+              "__typename": "UploadFileEntity"
+            },
+            "__typename": "UploadFileEntityResponse"
+          },
+          "huaweiAppUrl": "https://udbank.onelink.me/eyDu/webf",
+          "googlePlayUrl": "https://udbank.onelink.me/eyDu/webf",
+          "appStoreUrl": "https://udbank.onelink.me/eyDu/webf",
+          "isHuaweiAppQRVisible": false,
+          "isGooglePlayAppStoreQRVisible": true,
+          "huaweiAppQR": {
+            "data": {
+              "attributes": {
+                "url": "https://d15gk6c8m27j2.cloudfront.net/UD_Website_HUA_6e809a68ff.png",
+                "__typename": "UploadFile"
+              },
+              "__typename": "UploadFileEntity"
+            },
+            "__typename": "UploadFileEntityResponse"
+          },
+          "googlePlayAppStoreQR": {
+            "data": {
+              "attributes": {
+                "url": "https://d15gk6c8m27j2.cloudfront.net/Apps_Flyer_QR_cf60b7e245.png",
+                "__typename": "UploadFile"
+              },
+              "__typename": "UploadFileEntity"
+            },
+            "__typename": "UploadFileEntityResponse"
+          },
+          "huaweiAppQRAltText": null,
+          "googlePlayAppStoreQRAltText": null,
+          "googlePlayIconAltText": null,
+          "appStoreIconAltText": null,
+          "huaweiAppIconAltText": null,
+          "__typename": "ComponentFooterAppDownloadLinks"
+        },
+        "__typename": "Footer"
+      },
+      "generalValuesData": {
+        "showMoreButtonText": "Show more",
+        "showMoreButtonText_taglish": null,
+        "noResultText": "No results found",
+        "noResultText_taglish": null,
+        "isLanguageTransitionEnabled": true,
+        "submitATicket": {
+          "name": "SubmitTicket",
+          "text": "<p>Have more questions? Please reach out to us at <a href=\"mailto:help@uniondigitalbank.io\" target=\"_blank\" rel=\"noopener noreferrer\">help@uniondigitalbank.io</a> and we’ll be glad to assist you right away.</p>",
+          "text_taglish": "",
+          "__typename": "ComponentFaqComponentsSubmitATicket"
+        },
+        "navigationLinkButton": null,
+        "loadingIcon": {
+          "data": {
+            "attributes": {
+              "url": "https://d15gk6c8m27j2.cloudfront.net/UD_Logo_d1d7c74fc8.json",
+              "__typename": "UploadFile"
+            },
+            "__typename": "UploadFileEntity"
+          },
+          "__typename": "UploadFileEntityResponse"
+        },
+        "__typename": "General"
+      },
+      "cardsLayoutData": null,
+      "popupNoticeData": null,
+      "navigationItems": {
+        "navigationLinks": [
+          {
+            "name": "Products",
+            "name_taglish": null,
+            "url": null,
+            "isVisible": true,
+            "isNewTab": false,
+            "subNavigationLinks": [
+              {
+                "name": "UD Save",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/products-savings",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/Group_2315dceb5a.png",
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "UD Time Deposit",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/products-time-deposit",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/Group_1582_d0415a63ad_94f82ae810.png",
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "In App Helpdesk",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/products-inapp-ticket",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/Group_1582_d0415a63ad_94f82ae810.png",
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "Rates & Fees",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/product-rates-fees",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/Group_1582_2_9072c0dac9_5e5be68321.png",
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              }
+            ],
+            "__typename": "ComponentPageComponentsNavigationLinks"
+          },
+          {
+            "name": "Loan Payment Guides",
+            "name_taglish": null,
+            "url": null,
+            "isVisible": true,
+            "isNewTab": true,
+            "subNavigationLinks": [
+              {
+                "name": "UD Cash Loans",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/guides-ud-cash-loans",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "UD Loans",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/guides-ud-loans",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              }
+            ],
+            "__typename": "ComponentPageComponentsNavigationLinks"
+          },
+          {
+            "name": "Promos",
+            "name_taglish": null,
+            "url": null,
+            "isVisible": true,
+            "isNewTab": false,
+            "subNavigationLinks": [
+              {
+                "name": "Hakot Papremyo with UD",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/promo-ud-hakot-papremyo-4",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "UD Loans Cashback Promo",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/promo-ud-loans-cashback-jun2026",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "QRPH Cashback",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/promo-qrph-cashback-2",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "Ipon Mode Challenge",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/promo-ipon-mode-challenge",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "InstaPay iPhone Promo",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/promo-instapay-iphone17",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "Goals Mo Kaya Mo",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/promo-goals-mo-kaya-mo",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "Free InstaPay Transfers",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/uniondigital-free-instapay-promo",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              }
+            ],
+            "__typename": "ComponentPageComponentsNavigationLinks"
+          },
+          {
+            "name": "About Us",
+            "name_taglish": null,
+            "url": "/about-us",
+            "isVisible": true,
+            "isNewTab": false,
+            "subNavigationLinks": [],
+            "__typename": "ComponentPageComponentsNavigationLinks"
+          },
+          {
+            "name": "Usapang Diskarte",
+            "name_taglish": null,
+            "url": "/learn",
+            "isVisible": true,
+            "isNewTab": false,
+            "subNavigationLinks": [],
+            "__typename": "ComponentPageComponentsNavigationLinks"
+          },
+          {
+            "name": "Help Center",
+            "name_taglish": null,
+            "url": "/faqs",
+            "isVisible": true,
+            "isNewTab": false,
+            "subNavigationLinks": [],
+            "__typename": "ComponentPageComponentsNavigationLinks"
+          }
+        ],
+        "__typename": "NavigationBar"
+      }
+    },
+    "__N_SSG": true
+  },
+  "page": "/[lang]/[slug]",
+  "query": {
+    "lang": "en",
+    "slug": "products-time-deposit"
+  },
+  "buildId": "qo_YLJ4v85GgPdTbfJljs",
+  "isFallback": false,
+  "gsp": true,
+  "scriptLoader": []
+}

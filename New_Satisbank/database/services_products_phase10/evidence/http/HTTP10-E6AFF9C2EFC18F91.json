@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.gmbank.com.ph/deposit-details-regular-checking/",
+  "Bank_IDs": [
+    "SB-018"
+  ],
+  "Source_Keys": [
+    "P3|SRC-E6AFF9C2EFC1"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "26957d93816a7696492549a41033f0b253b0d87c16e36c5f6fad25a08e62768a"
+  ],
+  "Evidence_ID": "HTTP10-E6AFF9C2EFC18F91",
+  "Access_UTC": "2026-11-29T10:27:55.477861+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.gmbank.com.ph/deposit-details-regular-checking/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-E6AFF9C2EFC18F91.html",
+  "Archive_SHA256": "6482176399a76e17a68f57ff8cbb99209a83d27b621f38a1a66fb7a63bcfebe5",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-E6AFF9C2EFC18F91.txt",
+  "Text_SHA256": "2fccb18ddf74bc6e8a0a96b1d6b813b21c5a05b15fd2e483e0e9b995a9b5613f",
+  "Bytes": 88901,
+  "Text_Characters": 4513,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

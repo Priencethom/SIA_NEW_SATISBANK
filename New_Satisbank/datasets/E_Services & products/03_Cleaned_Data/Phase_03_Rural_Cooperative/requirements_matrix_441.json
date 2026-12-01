@@ -1,0 +1,3530 @@
+[
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Savings accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Time deposits",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Agricultural loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Business loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Housing loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Vehicle loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Maintaining Balance",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Interest Rate",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Loan Amount",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Loan Term",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Documentary Requirements",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-001",
+    "Requirement": "Processing Fees",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Savings accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Time deposits",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Agricultural loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Business loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Housing loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Vehicle loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Maintaining Balance",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Interest Rate",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Loan Amount",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Loan Term",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Documentary Requirements",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-003",
+    "Requirement": "Processing Fees",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Savings accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0076",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Time deposits",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0077; PRD-0078",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Salary loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0068; PRD-0070",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Agricultural loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0066",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Business loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0067; PRD-0071",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Housing loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0073",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Vehicle loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0072; PRD-0074",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Microfinance loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0065",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0076",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Maintaining Balance",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Interest Rate",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Loan Amount",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Loan Term",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0065; PRD-0066; PRD-0067; PRD-0068; PRD-0069; PRD-0070; PRD-0071; PRD-0072; PRD-0073; PRD-0074; PRD-0075; PRD-0076; PRD-0077; PRD-0078",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Documentary Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0065; PRD-0066; PRD-0067; PRD-0068; PRD-0069; PRD-0070; PRD-0071; PRD-0072; PRD-0073; PRD-0074; PRD-0075; PRD-0076; PRD-0077; PRD-0078",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-005",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Savings accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0102",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0100; PRD-0101",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Time deposits",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0103",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Personal loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0263",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Salary loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0109",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Agricultural loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0104",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Business loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0106",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Housing loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0105",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Vehicle loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0107",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Maintaining Balance",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0100; PRD-0101",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Interest Rate",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0105; PRD-0106; PRD-0107; PRD-0108; PRD-0109; PRD-0110",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Loan Amount",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Loan Term",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0100; PRD-0109",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Documentary Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0103",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Transaction Fees",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0100; PRD-0101; PRD-0105; PRD-0106; PRD-0107; PRD-0108; PRD-0109; PRD-0110",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-008",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Savings accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0259",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Time deposits",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Agricultural loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Business loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Housing loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Vehicle loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Maintaining Balance",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Interest Rate",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Loan Amount",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Loan Term",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Documentary Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-010",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Savings accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0079; PRD-0080; PRD-0081",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Time deposits",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0083",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Personal loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0089",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Agricultural loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0087",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Business loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0088",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Housing loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0090",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Vehicle loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0085; PRD-0086",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0082",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Maintaining Balance",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0082",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Interest Rate",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0079; PRD-0082; PRD-0084; PRD-0085; PRD-0086; PRD-0087; PRD-0088; PRD-0089; PRD-0090",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Loan Amount",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Loan Term",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0084; PRD-0085; PRD-0086; PRD-0087; PRD-0089; PRD-0090",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Documentary Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0083; PRD-0084; PRD-0085; PRD-0086; PRD-0087; PRD-0088; PRD-0089; PRD-0090",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Transaction Fees",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0089",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-015",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Savings accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0167; PRD-0168; PRD-0171; PRD-0174; PRD-0176; PRD-0177",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0169",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Time deposits",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0170; PRD-0175",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Personal loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0183",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Salary loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0266",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Agricultural loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0178; PRD-0179; PRD-0180; PRD-0181; PRD-0186",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Business loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0184; PRD-0185; PRD-0187; PRD-0188; PRD-0189; PRD-0191; PRD-0267",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Housing loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Vehicle loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0190",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Remittance services",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0198; PRD-0199; PRD-0200",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0167; PRD-0168; PRD-0169; PRD-0170; PRD-0171; PRD-0172; PRD-0173; PRD-0174; PRD-0175; PRD-0176; PRD-0177",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Maintaining Balance",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0167; PRD-0168; PRD-0169; PRD-0172; PRD-0173; PRD-0176",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Interest Rate",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0167; PRD-0168; PRD-0169; PRD-0170; PRD-0171; PRD-0174; PRD-0175; PRD-0176; PRD-0177; PRD-0178; PRD-0179; PRD-0180; PRD-0183; PRD-0184; PRD-0185; PRD-0186; PRD-0187; PRD-0188; PRD-0189; PRD-0190; PRD-0191",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Loan Amount",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0178; PRD-0179; PRD-0180; PRD-0181; PRD-0183; PRD-0184; PRD-0185; PRD-0186; PRD-0187; PRD-0188; PRD-0189; PRD-0190; PRD-0191",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Loan Term",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0178; PRD-0179; PRD-0180; PRD-0181; PRD-0183; PRD-0184; PRD-0185; PRD-0186; PRD-0187; PRD-0188; PRD-0189; PRD-0190; PRD-0191",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0168; PRD-0172; PRD-0173; PRD-0178; PRD-0179; PRD-0180; PRD-0181; PRD-0183; PRD-0184; PRD-0185; PRD-0186; PRD-0188; PRD-0189; PRD-0190; PRD-0191",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Documentary Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0175",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Transaction Fees",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0169; PRD-0170; PRD-0171; PRD-0177; PRD-0182; PRD-0183; PRD-0196; PRD-0197; PRD-0198",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-017",
+    "Requirement": "Processing Fees",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0182",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Savings accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0148; PRD-0149; PRD-0150",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0147",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Time deposits",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0154",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Agricultural loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0155; PRD-0156; PRD-0158; PRD-0159; PRD-0160",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Business loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0161; PRD-0164",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Housing loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0166",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Vehicle loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0165",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Microfinance loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0157; PRD-0162; PRD-0163",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0147; PRD-0148; PRD-0149; PRD-0150; PRD-0151; PRD-0152; PRD-0153; PRD-0154",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Maintaining Balance",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0147; PRD-0148; PRD-0149; PRD-0150; PRD-0151; PRD-0152; PRD-0153; PRD-0154",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Interest Rate",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0147; PRD-0148; PRD-0149; PRD-0150; PRD-0151; PRD-0152; PRD-0153; PRD-0154; PRD-0156; PRD-0157; PRD-0160; PRD-0162; PRD-0163",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Loan Amount",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Loan Term",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0155; PRD-0156; PRD-0157; PRD-0158; PRD-0159; PRD-0160; PRD-0161; PRD-0162; PRD-0163; PRD-0164; PRD-0165; PRD-0166",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0155; PRD-0156; PRD-0157; PRD-0158; PRD-0159; PRD-0160; PRD-0161; PRD-0162; PRD-0163; PRD-0164; PRD-0165; PRD-0166",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Documentary Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0155; PRD-0156; PRD-0157; PRD-0158; PRD-0159; PRD-0160; PRD-0161; PRD-0162; PRD-0163; PRD-0164; PRD-0165; PRD-0166",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Transaction Fees",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0160",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-018",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Savings accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0215",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0216",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Time deposits",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0217; PRD-0218",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Salary loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0226",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Agricultural loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0219; PRD-0229; PRD-0230; PRD-0231",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Business loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0220; PRD-0222",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Housing loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0223",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Vehicle loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0221; PRD-0224",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0215; PRD-0216",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Maintaining Balance",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0216",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Interest Rate",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0215; PRD-0216; PRD-0217; PRD-0218; PRD-0219; PRD-0220; PRD-0221; PRD-0222; PRD-0223; PRD-0225; PRD-0226; PRD-0227; PRD-0228",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Loan Amount",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Loan Term",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0219; PRD-0221; PRD-0223; PRD-0224; PRD-0227",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0219; PRD-0220; PRD-0223; PRD-0227",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Documentary Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0215; PRD-0216; PRD-0217; PRD-0218; PRD-0219; PRD-0220; PRD-0221; PRD-0222; PRD-0223; PRD-0224; PRD-0225; PRD-0226; PRD-0227; PRD-0228",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Transaction Fees",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0216; PRD-0221; PRD-0226",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-019",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Savings accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0111; PRD-0112",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0113",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Time deposits",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Personal loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0119",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Agricultural loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0115; PRD-0116; PRD-0122",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Business loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0118",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Housing loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0117",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Vehicle loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0121",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Digital banking services",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0125",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Maintaining Balance",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Interest Rate",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Loan Amount",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0121",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Loan Term",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0121",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Documentary Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-024",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Savings accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Time deposits",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Agricultural loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Business loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Housing loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Vehicle loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Maintaining Balance",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Interest Rate",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Loan Amount",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Loan Term",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Documentary Requirements",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-032",
+    "Requirement": "Processing Fees",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Savings accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0260",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Time deposits",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Agricultural loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Business loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Housing loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Vehicle loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Maintaining Balance",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Interest Rate",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Loan Amount",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Loan Term",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Documentary Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-033",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Savings accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0202; PRD-0208",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0203",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Time deposits",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0206; PRD-0207",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Salary loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0211",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Agricultural loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0209; PRD-0210",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Business loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0213",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Housing loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Vehicle loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Microfinance loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0212",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Digital banking services",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0214",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0202; PRD-0203; PRD-0204; PRD-0205; PRD-0206; PRD-0207; PRD-0208",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Maintaining Balance",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0202; PRD-0203; PRD-0204; PRD-0205",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Interest Rate",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0202; PRD-0203; PRD-0204; PRD-0205; PRD-0208; PRD-0209; PRD-0210; PRD-0211; PRD-0212; PRD-0213",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Loan Amount",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0209; PRD-0210; PRD-0211; PRD-0212; PRD-0213",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Loan Term",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0211",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Documentary Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Transaction Fees",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0202; PRD-0203; PRD-0204; PRD-0205; PRD-0206; PRD-0207; PRD-0208",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-034",
+    "Requirement": "Processing Fees",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0209; PRD-0210; PRD-0211; PRD-0212; PRD-0213",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Savings accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0261",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Time deposits",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Agricultural loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Business loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Housing loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Vehicle loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Maintaining Balance",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Interest Rate",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Loan Amount",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Loan Term",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Documentary Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-035",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Savings accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0262",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Time deposits",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Agricultural loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Business loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Housing loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Vehicle loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Maintaining Balance",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Interest Rate",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Loan Amount",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Loan Term",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Documentary Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-036",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Savings accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Time deposits",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Agricultural loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Business loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Housing loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Vehicle loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Maintaining Balance",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Interest Rate",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Loan Amount",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Loan Term",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Documentary Requirements",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-037",
+    "Requirement": "Processing Fees",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Savings accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0091; PRD-0092",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0093",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Time deposits",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0094",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Agricultural loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0096",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Business loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0097",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Housing loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0098",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Vehicle loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0099",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0091; PRD-0092; PRD-0093; PRD-0094",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Maintaining Balance",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0095",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Interest Rate",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0099",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Loan Amount",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Loan Term",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Documentary Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-038",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Savings accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0048; PRD-0050; PRD-0051; PRD-0052; PRD-0053",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0049",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Time deposits",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0055",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Personal loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0060",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Salary loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0056",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Agricultural loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0063",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Business loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0062",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Housing loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Vehicle loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0057; PRD-0058; PRD-0059; PRD-0061",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0048; PRD-0049; PRD-0050; PRD-0051; PRD-0052; PRD-0053; PRD-0054; PRD-0055",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Maintaining Balance",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0048; PRD-0049; PRD-0050; PRD-0051; PRD-0052; PRD-0053; PRD-0054; PRD-0055",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Interest Rate",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Loan Amount",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Loan Term",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Documentary Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0048; PRD-0049; PRD-0050; PRD-0051; PRD-0052; PRD-0053; PRD-0054; PRD-0055; PRD-0056",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-039",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Savings accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0126; PRD-0127; PRD-0129; PRD-0133",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0128",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Time deposits",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0132",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Personal loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0146",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Salary loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0145",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Agricultural loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0140",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Business loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0141; PRD-0142; PRD-0264",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Housing loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0143",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Vehicle loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0144",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Remittance services",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0134; PRD-0135; PRD-0136; PRD-0138",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Digital banking services",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0139",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Maintaining Balance",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Interest Rate",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Loan Amount",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Loan Term",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0145",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Documentary Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0126; PRD-0127; PRD-0128; PRD-0129; PRD-0130; PRD-0131; PRD-0132; PRD-0133",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Transaction Fees",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0146",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-040",
+    "Requirement": "Processing Fees",
+    "Status": "Not Publicly Disclosed in reviewed sources — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Savings accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Time deposits",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Salary loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Agricultural loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Business loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Housing loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Vehicle loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Remittance services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Digital banking services",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Maintaining Balance",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Interest Rate",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Loan Amount",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Loan Term",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Documentary Requirements",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Transaction Fees",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-042",
+    "Requirement": "Processing Fees",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Savings accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0237; PRD-0238; PRD-0239; PRD-0240; PRD-0244",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Basic deposit accounts",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0236",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Time deposits",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0241; PRD-0242; PRD-0243; PRD-0245",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Personal loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Salary loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0248; PRD-0249; PRD-0252",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Agricultural loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0246",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Business loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0247",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Housing loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0251",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Vehicle loans",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0250",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Microfinance loans",
+    "Status": "Not Verified — Requires Direct Bank Inquiry",
+    "Product IDs": "",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "No qualifying named offer in reviewed sources; do not infer No"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Remittance services",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0257",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Digital banking services",
+    "Status": "Official source evidence — see dates and review flags",
+    "Product IDs": "PRD-0254; PRD-0255",
+    "Evidence Basis": "Named bank products/services or dated BSP BDA list only; no classification inference",
+    "Action": "Reconfirm current offer and branch/channel applicability"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Minimum Opening Deposit",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0232; PRD-0233; PRD-0234; PRD-0235; PRD-0236; PRD-0237; PRD-0238; PRD-0239; PRD-0240; PRD-0242; PRD-0244",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Maintaining Balance",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0232; PRD-0233; PRD-0234; PRD-0235; PRD-0236; PRD-0237; PRD-0238; PRD-0239; PRD-0240",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Interest Rate",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0232; PRD-0233; PRD-0234; PRD-0235; PRD-0236; PRD-0237; PRD-0238; PRD-0239; PRD-0240; PRD-0241; PRD-0242; PRD-0243; PRD-0244; PRD-0245; PRD-0246; PRD-0247; PRD-0248; PRD-0249; PRD-0250; PRD-0251; PRD-0252; PRD-0253",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Loan Amount",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0247; PRD-0248; PRD-0250; PRD-0253",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Loan Term",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0246; PRD-0247; PRD-0248; PRD-0249; PRD-0251; PRD-0252",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Eligibility Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0246; PRD-0247",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Documentary Requirements",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0247; PRD-0250; PRD-0251",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Transaction Fees",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0244; PRD-0245; PRD-0247; PRD-0254",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Requirement": "Processing Fees",
+    "Status": "Published source values — see product/variant scope",
+    "Product IDs": "PRD-0246; PRD-0247; PRD-0251",
+    "Evidence Basis": "Product-level source evidence; fields retain original qualifiers",
+    "Action": "Resolve undisclosed numeric terms, fees and effective dates"
+  }
+]

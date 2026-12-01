@@ -1,0 +1,41 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Your online transactions are covered with the Tonik virtual debit card",
+    "Rows": [
+      [
+        "Tonik Debit Card",
+        "Fees"
+      ],
+      [
+        "ATM Balance Inquiry",
+        "FREE*"
+      ],
+      [
+        "ATM Withdrawal",
+        "FREE*"
+      ],
+      [
+        "Card Ordering",
+        "PHP 300.00"
+      ],
+      [
+        "",
+        "(PHP 200.00 Production Fee + PHP 100.00 Delivery Fee)",
+        "(PHP 200.00 Production Fee + PHP 100.00 Delivery Fee)"
+      ],
+      [
+        "(PHP 200.00 Production Fee + PHP 100.00 Delivery Fee)"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Your online transactions are covered with the Tonik virtual debit card",
+    "Rows": [
+      [
+        "(PHP 200.00 Production Fee + PHP 100.00 Delivery Fee)"
+      ]
+    ]
+  }
+]

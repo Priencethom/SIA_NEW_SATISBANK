@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bdo.com.ph/personal/accounts/savings",
+  "Bank_IDs": [
+    "SB-007"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-002756F58807D607",
+  "Access_UTC": "2026-11-29T10:27:36.728957+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bdo.com.ph/personal/accounts/savings",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Fri, 27 Nov 2026 23:59:17 GMT",
+  "HTTP_ETag": "\"7ccdd-6614ad916a727-gzip\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-002756F58807D607.html",
+  "Archive_SHA256": "9e1572d61d398b5ace6ae7f1b097dffebf1f81f496466306d876a8bfc40afffc",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-002756F58807D607.txt",
+  "Text_SHA256": "a089598ab6de1eb95a1dcbeb1a11579c3706ab975f2fb6220f11bf0a3981c5ea",
+  "Bytes": 512162,
+  "Text_Characters": 16493,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

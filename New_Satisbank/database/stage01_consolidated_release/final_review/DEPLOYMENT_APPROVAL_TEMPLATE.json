@@ -1,0 +1,11 @@
+{
+  "explicit_deployment_authorization": false,
+  "action": "DEPLOY",
+  "origin": null,
+  "reviewer": null,
+  "actual_approval_date": null,
+  "actual_user_approval_reference": null,
+  "manifest_sha256": "7f17a9b8d0018b473e1aac1f59343019a0fbe708df2539a1738501c509df4381",
+  "approval_packet_sha256": "13c10961502fb080df16cfebeab56016078b9f982371a84e33e0b51356236ca0",
+  "instruction": "Template is not authorization. Populate a separate actual approval only after an explicit genuine user deployment decision; do not invent metadata."
+}

@@ -1,0 +1,428 @@
+{
+  "passed": 78,
+  "failed": 0,
+  "results": [
+    {
+      "test": "Protected pre-integration checkpoint restores46objects",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Full dry-run rolls back every original fingerprint",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Repeated import is duplicate-free and preserves all fingerprints",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "All97foreign keys pass;canonical tables preserved",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Only latest500respondents active;350existing150prospective",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "CS08core cohort345;digital cohort247",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "34rank-eligible banks;exact tie retained",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "All109branches;50suppliedpins;59address-only",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "81officialsecondaryobservationsseparatefromratings",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Published42mappedproductsand5rates;no inventedverification",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Registration and login pages load",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "MissingCSRFrefused",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Isolatedregistrationredirectstosurvey",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Onboardingsavesactualaccountpreferences",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Personalizeddemorecommendationsavailable",
+      "status": "PASS",
+      "detail": {
+        "recommendations": 31
+      }
+    },
+    {
+      "test": "Unverifiedfinancialcriteriahavenonumericalmatches",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Changingimportanceweightschangesrecommendations",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Serverpage /dashboard",
+      "status": "PASS",
+      "detail": {
+        "bytes": 40196
+      }
+    },
+    {
+      "test": "Serverpage /comparison?bank=SB-023&bank=SB-007",
+      "status": "PASS",
+      "detail": {
+        "bytes": 45027
+      }
+    },
+    {
+      "test": "Serverpage /comparison?bank=SB-023&bank=SB-007&bank=SB-029&service=SVC_SAVINGS",
+      "status": "PASS",
+      "detail": {
+        "bytes": 49363
+      }
+    },
+    {
+      "test": "Serverpage /analytics",
+      "status": "PASS",
+      "detail": {
+        "bytes": 436059
+      }
+    },
+    {
+      "test": "Serverpage /analytics?bank=SB-023&service=SVC_SAVINGS&respondent=Existing",
+      "status": "PASS",
+      "detail": {
+        "bytes": 81563
+      }
+    },
+    {
+      "test": "Serverpage /analytics?classification=secondary&source=bsp",
+      "status": "PASS",
+      "detail": {
+        "bytes": 63233
+      }
+    },
+    {
+      "test": "Serverpage /recommendations",
+      "status": "PASS",
+      "detail": {
+        "bytes": 74174
+      }
+    },
+    {
+      "test": "Serverpage /bank-profile?bank=SB-023",
+      "status": "PASS",
+      "detail": {
+        "bytes": 72362
+      }
+    },
+    {
+      "test": "Serverpage /bank-profile?bank=SB-047",
+      "status": "PASS",
+      "detail": {
+        "bytes": 77302
+      }
+    },
+    {
+      "test": "Serverpage /nearby-banks",
+      "status": "PASS",
+      "detail": {
+        "bytes": 286346
+      }
+    },
+    {
+      "test": "Serverpage /nearby-banks?mode=manual&locality=LGU-25",
+      "status": "PASS",
+      "detail": {
+        "bytes": 155260
+      }
+    },
+    {
+      "test": "Serverpage /save-banks",
+      "status": "PASS",
+      "detail": {
+        "bytes": 13364
+      }
+    },
+    {
+      "test": "Serverpage /profile",
+      "status": "PASS",
+      "detail": {
+        "bytes": 23667
+      }
+    },
+    {
+      "test": "Serverpage /how-it-works",
+      "status": "PASS",
+      "detail": {
+        "bytes": 42795
+      }
+    },
+    {
+      "test": "Verifiedresearchviewdoesnotleaksyntheticratings",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Invalidcanonicalfilterrefused",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Savebankworksforisolatedaccount",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Savecomparisonworks",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Repeatedcomparisoncreatesonedistinctsavedrecord",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Editprofileworks",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Changepasswordworks",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Loginwithchangedpasswordworks",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Browserpage /dashboard",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "NoJavaScriptexception /dashboard",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "test": "Browserpage /comparison?bank=SB-023&bank=SB-007&service=SVC_SAVINGS",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "NoJavaScriptexception /comparison?bank=SB-023&bank=SB-007&service=SVC_SAVINGS",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "test": "Browserpage /analytics",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "NoJavaScriptexception /analytics",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "test": "Browserpage /recommendations",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "NoJavaScriptexception /recommendations",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "test": "Browserpage /bank-profile?bank=SB-023",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "NoJavaScriptexception /bank-profile?bank=SB-023",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "test": "Browserpage /profile",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "NoJavaScriptexception /profile",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "test": "Browserpage /save-banks",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "NoJavaScriptexception /save-banks",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "test": "Browserpage /how-it-works",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "NoJavaScriptexception /how-it-works",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "test": "BrowseranalyticsAJAXfilterupdatesresults",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Leafletinitializeswith50actualsuppliedmarkers",
+      "status": "PASS",
+      "detail": 50
+    },
+    {
+      "test": "Browserdirectoryshows109branchesincludingaddress-only",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "OSMattributionretained",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "BrowsergeolocationandHaversinedistanceswork",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Address-onlybranchesretaindistanceunavailable",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Browserlocationdenialhandledwithoutservercoordinates",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Browsermunicipalityfilterworks",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Responsive 1366 /dashboard",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Responsive 1366 /comparison?bank=SB-023&bank=SB-007",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Responsive 1366 /analytics",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Responsive 1366 /bank-profile?bank=SB-023",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Responsive 1366 /nearby-banks",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Responsive 1366 /recommendations",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Responsive 390 /dashboard",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Responsive 390 /comparison?bank=SB-023&bank=SB-007",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Responsive 390 /analytics",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Responsive 390 /bank-profile?bank=SB-023",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Responsive 390 /nearby-banks",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Responsive 390 /recommendations",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Removebankworks",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Verifiedmodeevidencegatesremainintact",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "test": "Liveoriginalusersandoperationaldataunchanged",
+      "status": "PASS",
+      "detail": null
+    }
+  ],
+  "data_modification_tests": "RESTORED_ISOLATED_DATABASE",
+  "browser_requested": true
+}

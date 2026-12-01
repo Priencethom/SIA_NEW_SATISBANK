@@ -1,0 +1,10 @@
+module,status,sources,limitation
+Dashboard,Full preference integration,"user_preferences, users, sb_bank_identities, sb_service_categories",Verified research panels have empty states
+Comparison,Partial; eligible data unavailable,"sb_bank_identities, sb_service_categories, sb_public_banks/services/products/rates/fees",Selection and comparison work; verified facts pending
+Analytics,Partial; verified research unavailable,"sb_demo_responses/metrics/reviews, sb_secondary_indicators and scoped evidence, private preferences",Synthetic mode works explicitly; no verified research destination
+Bank Profile,Partial; verified facts unavailable,"sb_bank_identities, sb_public_banks/services/products/rates/fees, operational profiles and scoped evidence",Identity and bookmarking work; released facts pending
+Nearby Banks,Partial; confirmed locations unavailable,"sb_confirmed_map_locations, sb_localities, sb_bank_identities",Filters and empty state work; location path tested with isolated fixture
+Saved Banks,Full identity bookmark integration,"sb_saved_banks, sb_bank_identities, users",Schema supports identity bookmarks
+Profile,Full preference integration,"users, user_preferences and Phase 5 reader",Intentional edits use the existing survey
+How It Works,Full explanatory page,Documented system behavior,Explains eligibility and limitations
+Recommendations,Preparation only,module_data.recommendation_inputs contract,Algorithm awaits Phase 7 approval

@@ -1,0 +1,7 @@
+Entity Type,Audited Candidate Rows,Fact Packages Ready For Review,Operational Insert Eligible Now,Would Be Eligible After Approval Of Currently Complete Packages,Operational Release Readiness,Missing Parent/Approval Caveat
+BANK,49,0,0,0,0,No complete current-operation bank package or real reviewer/verification/validity approvals; a Ready for Review leaf is not a releasable graph.
+PROFILE,49,0,0,0,0,No complete current-operation bank package or real reviewer/verification/validity approvals; a Ready for Review leaf is not a releasable graph.
+PRODUCT,605,54,0,0,0,No complete current-operation bank package or real reviewer/verification/validity approvals; a Ready for Review leaf is not a releasable graph.
+SERVICE,1615,0,0,0,0,No complete current-operation bank package or real reviewer/verification/validity approvals; a Ready for Review leaf is not a releasable graph.
+RATE,455,5,0,0,0,No complete current-operation bank package or real reviewer/verification/validity approvals; a Ready for Review leaf is not a releasable graph.
+FEE,558,0,0,0,0,No complete current-operation bank package or real reviewer/verification/validity approvals; a Ready for Review leaf is not a releasable graph.

@@ -1,0 +1,90 @@
+{
+  "checks": [
+    {
+      "test": "1366 selected image previews",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 existing personal fields retained",
+      "expected": "UI Test Account",
+      "actual": "UI Test Account",
+      "passed": true
+    },
+    {
+      "test": "1366 Edit Profile dialog fits viewport",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 picture saves and modal closes",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 upload success toast",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 picture persists after reload",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 no JavaScript errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "390 selected image previews",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 existing personal fields retained",
+      "expected": "UI Test Account",
+      "actual": "UI Test Account",
+      "passed": true
+    },
+    {
+      "test": "390 Edit Profile dialog fits viewport",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 picture saves and modal closes",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 upload success toast",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 picture persists after reload",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 no JavaScript errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    }
+  ],
+  "passed": 14,
+  "failed": 0
+}

@@ -1,0 +1,116 @@
+﻿check,result,details
+D019 CSV archive CRC,PASS,All ZIP members readable
+CSV structure: d019_summary,PASS,20 rows; 4 columns
+CSV structure: d019_validation,PASS,28 rows; 3 columns
+CSV structure: bank_master,PASS,49 rows; 17 columns
+CSV structure: product_catalog,PASS,624 rows; 43 columns
+CSV structure: loan_product_details,PASS,202 rows; 38 columns
+CSV structure: interest_rates,PASS,478 rows; 49 columns
+CSV structure: fees_and_balances,PASS,575 rows; 48 columns
+CSV structure: source_provenance,PASS,2626 rows; 37 columns
+CSV structure: d012_final_coverage,PASS,539 rows; 12 columns
+CSV structure: d013_final_coverage,PASS,882 rows; 12 columns
+CSV structure: d014_final_coverage,PASS,490 rows; 13 columns
+CSV structure: d015_final_coverage,PASS,245 rows; 13 columns
+CSV structure: d016_final_coverage,PASS,539 rows; 13 columns
+CSV structure: d019_data_dictionary,PASS,295 rows; 5 columns
+CSV structure: d019_mapping_review,PASS,260 rows; 4 columns
+CSV structure: d019_duplicate_review,PASS,1 rows; 4 columns
+CSV structure: d018_review_queue,PASS,436 rows; 7 columns
+Cleaned workbook CRC,PASS,XLSX ZIP members readable
+Workbook sheet inventory,PASS,17 worksheets / 17 CSVs
+Excel error cells,PASS,0 error cells; 0 formulas present
+Workbook/CSV parity: d019_summary,PASS,20 CSV rows / 20 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: d019_validation,PASS,28 CSV rows / 28 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: bank_master,PASS,49 CSV rows / 49 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: product_catalog,PASS,624 CSV rows / 624 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: loan_product_details,PASS,202 CSV rows / 202 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: interest_rates,PASS,478 CSV rows / 478 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: fees_and_balances,PASS,575 CSV rows / 575 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: source_provenance,PASS,2626 CSV rows / 2626 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: d012_final_coverage,PASS,539 CSV rows / 539 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: d013_final_coverage,PASS,882 CSV rows / 882 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: d014_final_coverage,PASS,490 CSV rows / 490 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: d015_final_coverage,PASS,245 CSV rows / 245 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: d016_final_coverage,PASS,539 CSV rows / 539 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: d019_data_dictionary,PASS,295 CSV rows / 295 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: d019_mapping_review,PASS,260 CSV rows / 260 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: d019_duplicate_review,PASS,1 CSV rows / 1 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Workbook/CSV parity: d018_review_queue,PASS,436 CSV rows / 436 Excel rows; 0 differing cells (numeric equivalent formatting allowed)
+Primary IDs: bank_master,PASS,"49 rows, 49 unique IDs"
+Bank relationships: bank_master,PASS,0 unknown banks
+Primary IDs: product_catalog,PASS,"624 rows, 624 unique IDs"
+Bank relationships: product_catalog,PASS,0 unknown banks
+Primary IDs: loan_product_details,PASS,"202 rows, 202 unique IDs"
+Bank relationships: loan_product_details,PASS,0 unknown banks
+Primary IDs: interest_rates,PASS,"478 rows, 478 unique IDs"
+Bank relationships: interest_rates,PASS,0 unknown banks
+Primary IDs: fees_and_balances,PASS,"575 rows, 575 unique IDs"
+Bank relationships: fees_and_balances,PASS,0 unknown banks
+Primary IDs: source_provenance,PASS,"2626 rows, 2626 unique IDs"
+Bank relationships: source_provenance,PASS,0 unknown banks
+Populated product links: loan_product_details,PASS,0 invalid; 69 blank (unmapped or bank scope)
+Populated product links: interest_rates,PASS,0 invalid; 63 blank (unmapped or bank scope)
+Populated product links: fees_and_balances,PASS,0 invalid; 128 blank (unmapped or bank scope)
+Populated product links: source_provenance,PASS,0 invalid; 706 blank (unmapped or bank scope)
+Product parent links,PASS,0 invalid or self links
+Populated source-record links,PASS,0 invalid; 686 blank
+Coverage grid: D012,PASS,539 / 539 distinct bank-category rows
+Display status: D012,PASS,"{'NO_RECORDS_FOUND': 237, 'PUBLISHED_OFFERING': 122, 'AVAILABLE': 135, 'REQUIRES_VERIFICATION': 27, 'UNAVAILABLE': 18}"
+Local availability safeguard: D012,PASS,No current local certification
+Coverage grid: D013,PASS,882 / 882 distinct bank-category rows
+Display status: D013,PASS,"{'NO_RECORDS_FOUND': 694, 'AVAILABLE': 65, 'PUBLISHED_OFFERING': 123}"
+Local availability safeguard: D013,PASS,No current local certification
+Coverage grid: D014,PASS,490 / 490 distinct bank-category rows
+Display status: D014,PASS,"{'NO_RECORDS_FOUND': 306, 'PUBLISHED_LISTING': 174, 'REQUIRES_VERIFICATION': 10}"
+Local availability safeguard: D014,PASS,No current local certification
+Coverage record references: D014,PASS,0 inconsistent references/counts
+Coverage grid: D015,PASS,245 / 245 distinct bank-category rows
+Display status: D015,PASS,"{'REQUIRES_VERIFICATION': 207, 'PUBLISHED_REFERENCE': 32, 'NO_RECORDS_FOUND': 6}"
+Local availability safeguard: D015,PASS,No current local certification
+Coverage record references: D015,PASS,0 inconsistent references/counts
+Coverage grid: D016,PASS,539 / 539 distinct bank-category rows
+Display status: D016,PASS,"{'NO_RECORDS_FOUND': 386, 'REQUIRES_VERIFICATION': 49, 'PUBLISHED_REFERENCE': 104}"
+Local availability safeguard: D016,PASS,No current local certification
+Coverage record references: D016,PASS,0 inconsistent references/counts
+Automatic comparison disabled: product_catalog,PASS,624 disabled
+Automatic comparison disabled: loan_product_details,PASS,202 disabled
+Numeric field: loan_product_details.minimum_loan_amount,PASS,0 nonnumeric; 0 negative; 0 populated
+Numeric field: loan_product_details.maximum_loan_amount,PASS,0 nonnumeric; 0 negative; 0 populated
+Numeric field: loan_product_details.minimum_loan_term,PASS,0 nonnumeric; 0 negative; 0 populated
+Numeric field: loan_product_details.maximum_loan_term,PASS,0 nonnumeric; 0 negative; 0 populated
+Automatic comparison disabled: interest_rates,PASS,478 disabled
+Current financial use approval: interest_rates,PASS,478 unapproved
+Numeric field: interest_rates.annual_interest_rate_pct,PASS,0 nonnumeric; 0 negative; 384 populated
+Numeric field: interest_rates.minimum_interest_rate_pct,PASS,0 nonnumeric; 0 negative; 326 populated
+Numeric field: interest_rates.maximum_interest_rate_pct,PASS,0 nonnumeric; 0 negative; 329 populated
+Automatic comparison disabled: fees_and_balances,PASS,575 disabled
+Current financial use approval: fees_and_balances,PASS,575 unapproved
+Numeric field: fees_and_balances.fee_amount_numeric,PASS,0 nonnumeric; 0 negative; 112 populated
+Numeric field: fees_and_balances.opening_deposit_numeric,PASS,0 nonnumeric; 0 negative; 138 populated
+Numeric field: fees_and_balances.maintaining_balance_numeric,PASS,0 nonnumeric; 0 negative; 68 populated
+Numeric field: fees_and_balances.interest_threshold_numeric,PASS,0 nonnumeric; 0 negative; 58 populated
+ISO dates: bank_master,PASS,0 invalid normalized dates; 2 date columns
+ISO dates: product_catalog,PASS,0 invalid normalized dates; 2 date columns
+ISO dates: loan_product_details,PASS,0 invalid normalized dates; 2 date columns
+ISO dates: interest_rates,PASS,0 invalid normalized dates; 3 date columns
+ISO dates: fees_and_balances,PASS,0 invalid normalized dates; 2 date columns
+ISO dates: source_provenance,PASS,0 invalid normalized dates; 4 date columns
+Mapping review coverage: loan_product_details,PASS,"69 null product references, 69 review entries"
+Mapping review coverage: interest_rates,PASS,"63 null product references, 63 review entries"
+Mapping review coverage: fees_and_balances,PASS,"128 null product references, 128 review entries"
+Nonnegative normalized financial values: interest_rates,PASS,0 negative values
+Nonnegative normalized financial values: fees_and_balances,PASS,0 negative values
+Ordered bounds: loan_product_details minimum_loan_amount,PASS,0 inverted bounds
+Ordered bounds: loan_product_details minimum_loan_term,PASS,0 inverted bounds
+Ordered bounds: interest_rates minimum_interest_rate_pct,PASS,0 inverted bounds
+Original evidence archive CRC,PASS,Both original source workbooks included
+D018 master workbook CRC,PASS,Original consolidated workbook readable
+D019 report CRC,PASS,Existing report archive readable
+Unmapped product references,REVIEW,"260 loan/rate/fee records are intentionally null: 69 loan, 63 rate, 128 fee; no guessed IDs. Some may legitimately be bank-wide."
+Source traceability,REVIEW,686 provenance records lack a resolved related_record_id; 706 have null product_id (may be valid bank-wide scope).
+D018 reconciliation queue,REVIEW,436 unresolved records retained for audit; not included as new canonical facts.
+Factual and temporal verification,REVIEW,No fresh online verification in D020; no current Pangasinan branch availability certified; 18 inherited unavailable claims are not independently reverified.
+Semantic duplicate review,REVIEW,No exhaustive equivalence review of variants or overlapping financial terms; distinct evidence remains preserved.
+Financial use restriction,REVIEW,"All 1,053 rate and fee records have automatic comparisons and current-use approvals disabled; all product and loan records also have automatic comparison disabled."
+Live database readiness,REVIEW,"No live schema, migration, import, or application test performed; staging schema mapping and explicit approval still needed."

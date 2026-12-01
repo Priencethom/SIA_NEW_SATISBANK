@@ -1,0 +1,84 @@
+{
+  "labels": {
+    "sb_demo_responses": [
+      [
+        "DEMO ONLY",
+        "SYNTHETIC",
+        150
+      ]
+    ],
+    "sb_demo_metrics": [
+      [
+        "DEMO ONLY",
+        "SYNTHETIC",
+        150
+      ]
+    ],
+    "sb_demo_reviews": [
+      [
+        "DEMO ONLY",
+        "SYNTHETIC",
+        130
+      ]
+    ]
+  },
+  "demo_aggregate_group_count": 1,
+  "demo_distribution_groups": 2,
+  "demo_sentiment_groups": 3,
+  "verified_satisfaction_records": 0,
+  "confirmed_map_points": 0,
+  "metric_range_checks": [
+    150,
+    "55",
+    "1.500000",
+    "5.000000",
+    "1.666667",
+    "5.000000",
+    "1.333333",
+    "5.000000",
+    "1.666667",
+    "5.000000"
+  ],
+  "mode_implemented": false,
+  "mode_activated": false,
+  "results": [
+    {
+      "check": "Synthetic records explicitly labelled DEMO ONLY and SYNTHETIC",
+      "result": "PASS"
+    },
+    {
+      "check": "Existing demo analytics yields stored aggregates",
+      "result": "PASS"
+    },
+    {
+      "check": "Existing demo bank filter yields scoped results",
+      "result": "PASS"
+    },
+    {
+      "check": "Unsupported demo service filter returns explanatory empty results",
+      "result": "PASS"
+    },
+    {
+      "check": "Unsupported demo year filter returns explanatory empty results",
+      "result": "PASS"
+    },
+    {
+      "check": "Synthetic metrics do not enter verified satisfaction reader",
+      "result": "PASS"
+    },
+    {
+      "check": "Unverified branch addresses do not become confirmed map points",
+      "result": "PASS"
+    },
+    {
+      "check": "Synthetic nonmissing dimensions stay within1to5 and missingness is explicitly measured",
+      "result": "PASS"
+    },
+    {
+      "check": "Read-only mode-feasibility probe preserves every live object",
+      "result": "PASS"
+    }
+  ],
+  "passed": 9,
+  "failed": 0
+}

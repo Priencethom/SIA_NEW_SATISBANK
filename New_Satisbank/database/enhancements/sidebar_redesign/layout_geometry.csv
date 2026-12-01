@@ -1,0 +1,7 @@
+state,sidebar_height_before,sidebar_height_after,main_x_before,main_x_after,main_y_before,main_y_after
+edge-1920,1080,1080,240,240,0,0
+edge-1366,768,768,240,240,0,0
+edge-1280,720,720,240,240,0,0
+edge-768,495.3125,469.9375,0,0,495.3125,469.9375
+edge-390,544.3125,517.9375,0,0,544.3125,517.9375
+edge-360,544.3125,517.9375,0,0,544.3125,517.9375

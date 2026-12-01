@@ -1,0 +1,48 @@
+{
+  "BDA": {
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_Enabled": "true",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_SetDate": "2025-01-31T10:06:43Z",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_Method": "Standard",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_Name": "General - Anyone",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_SiteId": "c6d1c7a1-4b0d-4c53-86ec-d6d1d8e5b97c",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_ActionId": "103acbce-4f17-4ca2-8ad4-8849d30c61eb",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_ContentBits": "2",
+    "Title": "",
+    "Author": "Elicia Camille S. Molina",
+    "Subject": "",
+    "Keywords": "",
+    "CreationDate": "D:20260911143032+08'00'",
+    "ModDate": "D:20260911143032+08'00'",
+    "Producer": "Microsoft® Excel® for Microsoft 365",
+    "Creator": "Microsoft® Excel® for Microsoft 365"
+  },
+  "DEMAND": {
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_Enabled": "true",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_SetDate": "2026-06-25T02:55:18Z",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_Method": "Standard",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_Name": "General - Anyone",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_SiteId": "c6d1c7a1-4b0d-4c53-86ec-d6d1d8e5b97c",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_ActionId": "b63ae9b2-496e-41a8-baf7-1369f07f73a9",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_ContentBits": "2",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_Tag": "10, 3, 0, 1",
+    "Author": "Kristofersson S. Dela Cruz",
+    "CreationDate": "D:20260710152308+08'00'",
+    "ModDate": "D:20260710152308+08'00'",
+    "Producer": "Microsoft® Excel® for Microsoft 365",
+    "Creator": "Microsoft® Excel® for Microsoft 365"
+  },
+  "TRANSFER": {
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_Enabled": "true",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_SetDate": "2024-03-20T04:06:11Z",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_Method": "Standard",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_Name": "General - Anyone",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_SiteId": "c6d1c7a1-4b0d-4c53-86ec-d6d1d8e5b97c",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_ActionId": "0f6dcbe5-fb4d-49fc-8ba6-f4d5666cefcb",
+    "MSIP_Label_d9a2f4c6-d10d-4c1c-82e1-7a921120c69a_ContentBits": "2",
+    "Author": "Renz Marquee C. Manuel",
+    "Creator": "Microsoft® Word for Microsoft 365",
+    "CreationDate": "D:20261124094828+08'00'",
+    "ModDate": "D:20261124094828+08'00'",
+    "Producer": "Microsoft® Word for Microsoft 365"
+  }
+}

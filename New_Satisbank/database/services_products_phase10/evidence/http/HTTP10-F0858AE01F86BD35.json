@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.metrobank.com.ph/personal/accounts/time-deposit",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [
+    "P4|S4-F0858AE01F86"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "183b55eb9f4e0b816f28d3cc02214706138a13f179d25a36bcf4a6e2c20ef4a5"
+  ],
+  "Evidence_ID": "HTTP10-F0858AE01F86BD35",
+  "Access_UTC": "2026-11-29T10:27:43.918690+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/personal/accounts/time-deposit",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"cpf6u7qy932x00\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-F0858AE01F86BD35.html",
+  "Archive_SHA256": "2210d3af66e076392a1e68dab11ef082876901f7822747ddb798713fe7b1a5ee",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-F0858AE01F86BD35.txt",
+  "Text_SHA256": "d9a82ff819202520c9b3af269ed83b7c0d2e72a39246952bc76ac232fa316207",
+  "Bytes": 136085,
+  "Text_Characters": 47007,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

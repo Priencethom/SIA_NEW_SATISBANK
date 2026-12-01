@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.eastwestbanker.com/",
+  "Bank_IDs": [
+    "SB-016"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-B94C6A3EE180FB12",
+  "Access_UTC": "2026-11-29T10:28:35.581180+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.eastwestbanker.com/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:04:28 GMT",
+  "HTTP_ETag": "\"1795946668\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-B94C6A3EE180FB12.html",
+  "Archive_SHA256": "1ba40813b6d0fd6437cdda4511ed7ba63b57a39d2aba6e8e9bf8b7c9b6467a4a",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-B94C6A3EE180FB12.txt",
+  "Text_SHA256": "cf6b3ae9c0c7b9d9d06505cf1339f3ae9ac1fc591f6ed18162859b8af7d1e2d3",
+  "Bytes": 350377,
+  "Text_Characters": 21203,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

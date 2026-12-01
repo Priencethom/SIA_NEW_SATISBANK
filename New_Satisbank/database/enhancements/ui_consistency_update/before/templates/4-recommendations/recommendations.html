@@ -1,0 +1,101 @@
+{% extends 'module_base.html' %}
+{% block page_css %}
+{{ super() }}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/4-recommendations/bootstrap-grid.scoped.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/4-recommendations/recommendations.css') }}">
+<script defer src="{{ url_for('static',filename='js/recommendations.js') }}"></script>
+{% endblock %}
+{% macro number(value) %}{{ '%.2f'|format(value) if value is not none else 'N/A' }}{% endmacro %}
+{% macro preferences_list(values) %}
+{% if values %}<ul class="rec-chips">{% for value in values %}<li>{{ value }}</li>{% endfor %}</ul>{% else %}<p class="rec-muted">No saved selection.</p>{% endif %}
+{% endmacro %}
+{% macro help(id,label,text) %}
+<button class="rec-help" type="button" data-rec-help aria-describedby="{{ id }}" aria-label="About {{ label }}" aria-controls="{{ id }}" aria-expanded="false"><i class="ri-information-line" aria-hidden="true"></i><span class="rec-help-fallback" aria-hidden="true">i</span></button><span id="{{ id }}" class="rec-tooltip" role="tooltip" hidden>{{ text }}</span>
+{% endmacro %}
+{% block content %}
+<div class="recommendations-content" data-recommendations data-rec-owner="{{ session.get('user_id','guest') }}">
+    <section class="rec-card" data-rec-card data-rec-section="1 2 3" aria-labelledby="rec-preferences-title">
+        <div class="rec-heading"><div><h2 id="rec-preferences-title">Your Banking Preferences</h2><p>Your saved needs guide personalized matching.</p></div>
+        {% if session.get('user_id') %}<a class="rec-button" href="{{ url_for('survey',edit=1,return_to='recommendations') }}"><i class="ri-edit-line" aria-hidden="true"></i> Update Preferences</a>{% else %}<a class="rec-button" href="{{ url_for('login') }}">Sign In</a>{% endif %}</div>
+        {% set preferences=recommendations.preferences %}
+        {% if preferences and preferences.updated_at %}
+        <dl class="rec-preferences-grid">
+            <div><dt>Client Type</dt><dd>{{ preferences.display.client_type or 'Not saved' }}</dd></div>
+            {% if preferences.answers.client_type=='existing' %}<div><dt>Current Banks</dt><dd><ul class="rec-current-banks">{% for bank in recommendations.current_banks %}<li>{% if bank.logo %}<img src="{{ url_for('static',filename=bank.logo) }}" alt="" width="28" height="28">{% else %}<i class="ri-bank-line" aria-hidden="true"></i>{% endif %}{{ bank.name }}</li>{% endfor %}</ul>{% if not recommendations.current_banks %}No canonical current bank saved.{% endif %}{% for bank in preferences.display.current_banks if bank.startswith('Other') %}<p>{{ bank }}</p>{% endfor %}</dd></div>{% endif %}
+            <div><dt>Preferred Banking Services</dt><dd>{{ preferences_list(preferences.display.services) }}</dd></div>
+            <div><dt>Banking Priorities</dt><dd>{{ preferences_list(preferences.display.preferences) }}</dd></div>
+        </dl>
+        <details class="rec-details" open><summary>View All Preferences</summary><div class="rec-preferences-grid rec-extra-preferences">
+            <div><h3>Importance Ratings</h3><dl class="rec-importance">{% for key,label in [('service_quality','Service Quality'),('trust_security','Trust and Security'),('digital_banking','Digital Banking')] %}<div><dt>{{ label }}</dt><dd>{{ preferences.display[key] or 'Not saved' }}</dd></div>{% endfor %}</dl><p class="rec-footnote">Personal importance on the existing five-point scale, not customer satisfaction.</p></div>
+            <div><h3>Preferred Banking Accessibility</h3>{{ preferences_list(preferences.display.accessibility) }}</div>
+        </div>
+        {% if preferences.legacy.values()|select|list %}<div class="rec-legacy">{% for key,values in preferences.legacy.items() if values %}<p><strong>Saved history · {{ key|replace('_',' ')|title }}</strong></p>{{ preferences_list(values) }}{% endfor %}<p class="rec-footnote">Unresolved saved choices are preserved and do not establish verified bank facts.</p></div>{% endif %}
+        </details>
+        {% elif recommendations.state=='database_unavailable' %}<p class="rec-empty-copy">Your saved preferences could not be retrieved. Retry when the service is available.</p>
+        {% elif session.get('user_id') %}<p class="rec-empty-copy">Complete your banking preferences to personalize this page. Your questionnaire and saved history are reused.</p>
+        {% else %}<p class="rec-empty-copy">Sign in to see your own saved banking needs and recommendations. Other users' preferences are private.</p>{% endif %}
+    </section>
+
+    <section class="rec-card" data-rec-card data-rec-section="4 5" aria-labelledby="rec-filters-title">
+        <div class="rec-heading"><div><h2 id="rec-filters-title">Advanced Search and Filters</h2><p>Refine eligible results without changing your saved preferences or match scores.</p></div></div>
+        <form action="{{ url_for('recommendations') }}" method="get" data-rec-filters>
+            <div class="row rec-fields">
+                <div class="col-12 col-md-6 rec-search-field"><label for="rec-search">Search Bank</label><div class="rec-search-wrap"><input type="search" id="rec-search" name="q" value="{{ recommendations.filters.q }}" placeholder="Search bank name..." maxlength="100" {% if not recommendations.ready %}disabled{% endif %}><button type="button" class="rec-clear" data-rec-clear aria-label="Clear bank search">Clear</button></div></div>
+                <div class="col-12 col-md-6"><label for="rec-bank">Bank</label><select id="rec-bank" name="bank" {% if not recommendations.ready %}disabled{% endif %}><option value="">All Banks</option>{% for bank in recommendations.entries %}<option value="{{ bank.bank_id or '' }}" data-search="{{ (bank.official_name ~ ' ' ~ bank.aliases|join(' '))|lower }}" {% if not bank.resolved %}disabled{% endif %} {% if bank.bank_id and recommendations.filters.bank==bank.bank_id %}selected{% endif %}>{{ bank.official_name }}{{ ' — Identity verification pending' if not bank.resolved else '' }}</option>{% endfor %}{% if recommendations.linked %}<optgroup label="Linked identity outside original inventory"><option value="{{ recommendations.linked.bank_id }}" selected>{{ recommendations.linked.official_name }}</option></optgroup>{% endif %}</select></div>
+                <div class="col-12 col-md-6 rec-third"><label for="rec-service">Banking Service</label><select id="rec-service" name="service" {% if not recommendations.ready %}disabled{% endif %}><option value="">All Categories</option>{% for group,categories in recommendations.category_groups %}<optgroup label="{{ group }}">{% for category in categories %}<option value="{{ category.service_id }}" {% if recommendations.filters.service==category.service_id %}selected{% endif %}>{{ category.service_name }}</option>{% endfor %}</optgroup>{% endfor %}</select></div>
+                <div class="col-12 col-md-6 rec-third"><label for="rec-rating">Satisfaction Rating</label><select id="rec-rating" name="rating" {% if not recommendations.ready %}disabled{% endif %}><option value="">All Ratings</option>{% for rating in recommendations.rating_options %}<option value="{{ rating }}" {% if recommendations.filters.rating==rating %}selected{% endif %} {% if not recommendations.rating_supported %}disabled{% endif %}>{{ rating }} and Above</option>{% endfor %}</select></div>
+                <div class="col-12 col-md-6 rec-third"><label for="rec-sort">Sort By</label><select id="rec-sort" name="sort" {% if not recommendations.ready %}disabled{% endif %}>{% for key,label in recommendations.sorts %}<option value="{{ key }}" {% if recommendations.filters.sort==key %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></div>
+            </div>
+            <div class="rec-filter-footer"><p>{{ recommendations.entries|length }} original inventory entries. Directory listings do not establish recommendation eligibility.</p><div class="rec-actions"><a class="rec-button rec-secondary" href="{{ url_for('recommendations') }}" data-rec-reset>Reset Filters</a><button class="rec-button" type="submit" {% if not recommendations.ready %}disabled{% endif %}>Apply Filters <i class="ri-arrow-right-line" aria-hidden="true"></i></button></div></div>
+        </form>
+        {% if recommendations.notices %}<ul class="rec-notices">{% for notice in recommendations.notices %}<li>{{ notice }}</li>{% endfor %}</ul>{% endif %}
+    </section>
+    <p class="rec-status" data-rec-status role="status" aria-live="polite"></p>
+
+    <section data-rec-results data-rec-section="6 7 8 9 10 11 12 13" aria-labelledby="rec-results-title" data-rec-state="{{ recommendations.state }}">
+        <div class="rec-heading"><div><h2 id="rec-results-title">Recommended Banks</h2><p>Based on your banking preferences and available verified information.</p></div><div class="rec-result-count"><strong>{{ recommendations.total if recommendations.total is not none else 'N/A' }}</strong> matching results{% if recommendations.qualified_count is not none %} · {{ recommendations.qualified_count }} eligible recommendations{% endif %}</div></div>
+        <p class="rec-results-meta">{{ recommendations.sorts|selectattr('0','equalto',recommendations.filters.sort)|map(attribute='1')|first }} · Original personalized ranks are preserved.</p>
+        {% if recommendations.cards %}
+        <div class="rec-bank-grid">
+            {% for bank in recommendations.cards %}
+            <article class="rec-card rec-bank-card" data-rec-card data-rec-bank="{{ bank.bank_id }}" data-rec-bank-name="{{ bank.name }}">
+                <div class="rec-bank-heading">{% if bank.logo %}<img class="rec-bank-logo" src="{{ url_for('static',filename=bank.logo) }}" alt="{{ bank.name }} logo" width="56" height="56">{% else %}<span class="rec-bank-logo rec-logo-fallback" role="img" aria-label="Bank logo unavailable"><i class="ri-bank-line" aria-hidden="true"></i></span>{% endif %}
+                    <div class="rec-bank-title"><h3>{{ bank.name }}</h3><p>{{ bank.classification or 'Verified classification unavailable' }}</p><span class="rec-rank">Recommendation #{{ bank.rank }}{{ ' · Tied rank' if bank.tied else '' }}</span>{% if bank.current_bank %}<span class="rec-current-tag">Your Current Bank</span>{% endif %}</div>
+                    <form action="{{ url_for('recommendations',**recommendations.query) }}" method="post" data-rec-bookmark><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="bank" value="{{ bank.bank_id }}"><input type="hidden" name="action" value="{{ 'remove' if bank.saved else 'save' }}"><button class="rec-bookmark" type="submit" aria-label="{{ 'Remove '+bank.name+' from Saved Banks' if bank.saved else 'Bookmark '+bank.name }}" aria-pressed="{{ 'true' if bank.saved else 'false' }}" title="{{ 'Remove from Bookmarks' if bank.saved else 'Save Bank' }}"><i class="{{ 'ri-bookmark-fill' if bank.saved else 'ri-bookmark-line' }}" aria-hidden="true"></i><span class="rec-sr">{{ 'Bookmarked' if bank.saved else 'Bookmark Bank' }}</span></button></form>
+                </div>
+                <div class="rec-scores">
+                    <div><div class="rec-score-label">Preference Match {{ help('match-'+bank.bank_id,'preference match',recommendations.match_help) }}</div><strong>{{ number(bank.score) }}<small>%</small></strong><meter min="0" max="100" value="{{ bank.score }}" aria-label="{{ bank.name }} preference match">{{ bank.score }}%</meter></div>
+                    <div class="rec-coverage"><div class="rec-score-label">Evidence Coverage {{ help('coverage-'+bank.bank_id,'evidence coverage',recommendations.coverage_help) }}</div><strong>{{ number(bank.coverage) }}<small>%</small></strong><meter min="0" max="100" value="{{ bank.coverage }}" aria-label="{{ bank.name }} evidence coverage">{{ bank.coverage }}%</meter><small>{{ bank.supported_count }} / {{ bank.applicable_count }} criteria assessable</small></div>
+                    <div><div class="rec-score-label">Overall Satisfaction</div><strong>{{ number(bank.overall.value) }}{% if bank.overall.value is not none %}<small>/ {{ bank.overall.high }}</small>{% endif %}</strong>{% if bank.overall.value is not none %}<meter min="{{ bank.overall.low }}" max="{{ bank.overall.high }}" value="{{ bank.overall.value }}" aria-label="Overall customer satisfaction">{{ bank.overall.value }}</meter>{% else %}<span class="rec-empty-track" aria-hidden="true"></span><small>No verified ratings available</small>{% endif %}</div>
+                </div>
+                <section class="rec-reasons"><h4>Why We Recommend This Bank</h4>
+                    {% set matches=bank.groups[0].criteria %}
+                    {% if matches %}<ul class="rec-reason-list">{% for criterion in matches[:2] %}<li><i class="ri-checkbox-circle-line rec-matched" aria-hidden="true"></i><span><strong>{{ criterion.label }}</strong> — {{ criterion.reason }}</span></li>{% endfor %}</ul>
+                    {% else %}<p class="rec-muted">Eligible partial or relative matches support the engine's original result. Review the full explanation below.</p>{% endif %}
+                    <details class="rec-details"><summary>View Preference Details</summary>{% for group in bank.groups %}<div class="rec-criterion-group"><h5 class="rec-{{ group.key }}"><i class="{{ group.icon }}" aria-hidden="true"></i> {{ group.label }}</h5><ul>{% for criterion in group.criteria %}<li><strong>{{ criterion.label }}</strong><p>{{ criterion.reason }}</p></li>{% else %}<li>None in this group.</li>{% endfor %}</ul></div>{% endfor %}</details>
+                </section>
+                <section class="rec-ratings"><h4>Customer Satisfaction Ratings</h4><div class="rec-rating-grid">{% for rating in bank.ratings %}<div><h5>{{ rating.label }}</h5>{% if rating.value is not none %}<strong>{{ number(rating.value) }} / {{ rating.high }}</strong><meter min="{{ rating.low }}" max="{{ rating.high }}" value="{{ rating.value }}" aria-label="{{ rating.label }}">{{ rating.value }}</meter><small>Scale {{ rating.low }}–{{ rating.high }} · {{ rating.count }} valid observations</small>{% else %}<strong>N/A</strong><span class="rec-empty-track" aria-hidden="true"></span><small>N/A — No verified ratings available.</small>{% endif %}</div>{% endfor %}</div></section>
+                <details class="rec-details rec-evidence"><summary>View Supporting Evidence</summary><p>Assessable criteria: {{ bank.supported_count }} · Applicable criteria: {{ bank.applicable_count }}. Weighted coverage and match score are separate measures.</p>{% if bank.operation_evidence.source_url|safe_http %}<p><a href="{{ bank.operation_evidence.source_url|safe_http }}" target="_blank" rel="noopener noreferrer">Current Operation Source ↗</a> · Reviewed {{ bank.operation_evidence.verified_on }} · Valid through {{ bank.operation_evidence.valid_until }}</p>{% endif %}
+                    {% for disclosure in bank.disclosures %}<div class="rec-disclosure"><h5>{{ disclosure.product_name }}</h5><p>{{ disclosure.currency }} · {{ disclosure.scope_type }}</p>{% if disclosure.annual_rate is defined %}<p>Annual rate {{ disclosure.annual_rate }} {{ disclosure.rate_unit }} · {{ disclosure.rate_period }} · {{ disclosure.tier_raw }}</p>{% else %}<p>Fee {{ disclosure.fee_amount if disclosure.fee_amount is not none else 'N/A' }} · Maintaining balance {{ disclosure.maintaining_balance if disclosure.maintaining_balance is not none else 'N/A' }} · {{ disclosure.frequency_raw }} · {{ disclosure.fee_schedule_raw }}</p>{% endif %}<p>Effective {{ disclosure.effective_date }} · Expiry {{ disclosure.expiration_date or 'Not specified' }}</p><p>{{ disclosure.conditions_raw }}</p></div>{% endfor %}{% for criterion in bank.display_criteria %}<div><h5>{{ criterion.label }}</h5><p>{{ criterion.reason }}</p>{% for evidence in criterion.evidence %}{% if evidence.source_url|safe_http %}<p><a href="{{ evidence.source_url|safe_http }}" target="_blank" rel="noopener noreferrer">Supporting Source ↗</a> · Reviewed {{ evidence.verified_on }} · Valid through {{ evidence.valid_until }}</p>{% endif %}{% endfor %}</div>{% endfor %}
+                </details>
+                <div class="rec-actions rec-card-actions"><a class="rec-button" href="{{ url_for('bankProfile',bank=bank.bank_id) }}">View Bank Profile</a><a class="rec-button rec-secondary" href="{{ url_for('comparison',candidate=bank.bank_id) }}" data-rec-compare>Add to Comparison</a></div>
+            </article>
+            {% endfor %}
+        </div>
+        {% if recommendations.pages>1 %}<nav class="rec-pagination" aria-label="Recommendation pages">{% if recommendations.page>1 %}<a class="rec-button rec-secondary" href="{{ url_for('recommendations',**dict(recommendations.query,page=recommendations.page-1)) }}" data-rec-page>Previous</a>{% endif %}<span>Page {{ recommendations.page }} of {{ recommendations.pages }} · Filters and sorting apply to all eligible results.</span>{% if recommendations.page<recommendations.pages %}<a class="rec-button rec-secondary" href="{{ url_for('recommendations',**dict(recommendations.query,page=recommendations.page+1)) }}" data-rec-page>Next</a>{% endif %}</nav>{% endif %}
+        {% else %}
+        <div class="rec-card rec-empty" data-rec-card><span class="rec-empty-icon"><i class="ri-bank-line" aria-hidden="true"></i></span><h3>{{ recommendations.heading }}</h3><p>{{ recommendations.message }}</p><div class="rec-actions">
+            {% if recommendations.state=='database_unavailable' %}<a class="rec-button" href="{{ url_for('recommendations') }}" data-rec-reset>Retry</a>
+            {% elif recommendations.state=='guest' %}<a class="rec-button" href="{{ url_for('login') }}">Sign In</a>
+            {% elif recommendations.state in ['incomplete_onboarding','missing_preferences'] %}<a class="rec-button" href="{{ url_for('survey',return_to='recommendations') }}">Complete Questionnaire</a>
+            {% elif recommendations.state in ['filtered_empty','rating_unavailable'] %}<a class="rec-button" href="{{ url_for('recommendations') }}" data-rec-reset>Reset Filters</a>
+            {% else %}<a class="rec-button" href="{{ url_for('survey',edit=1,return_to='recommendations') }}">Update Preferences</a>{% endif %}
+            <a class="rec-button rec-secondary" href="{{ url_for('bankProfile') }}">Browse Banks</a>
+        </div></div>
+        {% endif %}
+    </section>
+    <section class="rec-card rec-comparison-bar" data-rec-card data-rec-comparison hidden aria-label="Selected banks for comparison"><div><h2>Comparison Selection</h2><p><strong data-rec-selection-count>0</strong> of 3 banks selected</p></div><ul data-rec-selections></ul><a class="rec-button" href="{{ url_for('comparison') }}" data-rec-compare-selected aria-disabled="true">Compare Selected Banks</a><p class="rec-footnote" data-rec-comparison-status role="status"></p></section>
+    {% if recommendations.notes %}<details class="rec-card rec-details" data-rec-card><summary>Saved Choices Requiring Review</summary><ul>{% for note in recommendations.notes %}<li>{{ note }}</li>{% endfor %}</ul><p>Unsupported or unresolved saved choices do not become verified bank facts.</p></details>{% endif %}
+    <p class="rec-footnote">Preference match and evidence coverage are informational, not probabilities of satisfaction or safety. Configuration {{ recommendations.configuration }} · Minimum weighted coverage {{ recommendations.threshold }}%, with all additional engine eligibility gates preserved. Satisfaction ratings require separate verified research.</p>
+</div>
+{% endblock %}

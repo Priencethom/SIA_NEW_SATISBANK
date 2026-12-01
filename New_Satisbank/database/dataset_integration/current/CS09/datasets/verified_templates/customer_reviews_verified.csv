@@ -1,0 +1,1 @@
+review_id,bank_id,bank_name,bank_classification,branch_id,application_name,platform,review_publication_date,collection_date,rating,review_text,language,sentiment,banking_service_category,geographic_scope,source_url,source_review_identifier,collection_method,permission_status,verification_status,data_origin,mixed_opinion_flag

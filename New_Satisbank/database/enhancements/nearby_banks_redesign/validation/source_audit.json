@@ -1,0 +1,83 @@
+{
+  "passed": 13,
+  "failed": 0,
+  "checks": {
+    "bank_inventory_43": true,
+    "all_resolved": true,
+    "unique_bank_ids": true,
+    "previous_reconciliation_ids": true,
+    "locality_48": true,
+    "four_cities": true,
+    "forty_four_municipalities": true,
+    "all_pangasinan": true,
+    "original_locality_ids": true,
+    "all_207_candidates_missing": true,
+    "no_operational_branches": true,
+    "no_eligible_branches": true,
+    "branch_numeric_key_contract": true
+  },
+  "counts": {
+    "original_inventory": 43,
+    "canonical_identities": 49,
+    "approved_localities": 48,
+    "candidate_records": 207,
+    "eligible_branches": 0,
+    "operational_branches": 0,
+    "confirmed_map_locations": 0,
+    "missing_coordinates": 207,
+    "eligible_bank_satisfaction_observations": 0
+  },
+  "source_references": [
+    {
+      "path": "datasets/cleaned/branches_and_locations/branch_candidates.csv",
+      "exists": true,
+      "sha256": "d5a9226ad5364476bc9018043a9c7a5b4a39e62f047cf047d578f9305ceb6581"
+    },
+    {
+      "path": "datasets/cleaned/branches_and_locations/locality_evidence.csv",
+      "exists": true,
+      "sha256": "311641b9bb70a25e2f52d892e55ceb195c480a9b3c1bf8fb0cae4be979e7c45b"
+    },
+    {
+      "path": "datasets/cleaned/branches_and_locations/reference/map_requirements.csv",
+      "exists": true,
+      "sha256": "bb2149231651a4379649890fcb6cf2458f270e412dbc85de5fa333cd88314fe1"
+    },
+    {
+      "path": "datasets/cleaned/bank_master_and_scope/pangasinan_geographic_coverage.csv",
+      "exists": true,
+      "sha256": "82b6530033d336d94a2fa444fb651879f04d572a1476d5fc200fb69d6a2b32ca"
+    },
+    {
+      "path": "datasets/original/C_Branches & maps.xlsx",
+      "exists": true,
+      "sha256": "93074ec9bb9c34cbf4e4223c324240cd296e212a82a437c7f4733ede64a08217"
+    },
+    {
+      "path": "database/phase4/DATASET_IMPORT_REPORT.md",
+      "exists": true,
+      "sha256": "4aeb7c9da1a55770c56f6f23305ce91189bacba513b0427c10219b58d0de5f8f"
+    },
+    {
+      "path": "database/phase6/SYSTEM_MODULE_INTEGRATION_REPORT.md",
+      "exists": true,
+      "sha256": "f37bffca995563ebbad6d1a14d403655721a5a74bc1c0370718fd674b35297f1"
+    },
+    {
+      "path": "database/phase8/DATABASE_INTEGRITY_REPORT.md",
+      "exists": true,
+      "sha256": "de63593f3a10b7b3d918a362f055d444b17e1f69842013b23c6cc7ed149f463a"
+    },
+    {
+      "path": "database/phase9/phase9a/pangasinan_scope_verification.csv",
+      "exists": true,
+      "sha256": "0b204f00dd826fe8b7573358d112a07534d2d575e2584af7182b667536a1b580"
+    },
+    {
+      "path": "database/enhancements/bank_profile_redesign/original_inventory_reconciliation.csv",
+      "exists": true,
+      "sha256": "75f735ddced5880cd4e3c0652980758538c7d109b256b20a50c76028c5e2d137"
+    }
+  ],
+  "boundary_limit": "No approved municipal centers or Pangasinan polygon. Locality FK scope and approved branch evidence required. Province overview reference is not a point-in-polygon test."
+}

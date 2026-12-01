@@ -1,0 +1,44 @@
+inventory_number,original_name,canonical_bank_id,canonical_name,mapping_status,db_stage_source,db_stage_row,cleaned_identity_match,phase9a_identity_present,operating_status_claim
+1,ASENSO Rural Bank of Bautista,SB-001,ASENSO Rural Bank of Bautista,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,2,True,True,NOT ASSERTED; historical source inventory scope only
+2,Asia United Bank,SB-002,Asia United Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,3,True,True,NOT ASSERTED; historical source inventory scope only
+3,Banco Sual,SB-003,Banco Sual,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,4,True,True,NOT ASSERTED; historical source inventory scope only
+4,Bank of Commerce,SB-004,Bank of Commerce,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,5,True,True,NOT ASSERTED; historical source inventory scope only
+5,Bayanihan Bank,SB-005,Bayanihan Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,6,True,True,NOT ASSERTED; historical source inventory scope only
+6,BDO Network Bank,SB-006,BDO Network Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,7,True,True,NOT ASSERTED; historical source inventory scope only
+7,BDO Unibank,SB-007,BDO Unibank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,8,True,True,NOT ASSERTED; historical source inventory scope only
+8,BHF Rural Bank,SB-008,BHF Rural Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,9,True,True,NOT ASSERTED; historical source inventory scope only
+9,BPI,SB-009,BPI,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,10,True,True,NOT ASSERTED; historical source inventory scope only
+10,Camiling Rural Bank,SB-010,Camiling Rural Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,11,True,True,NOT ASSERTED; historical source inventory scope only
+11,China Bank Savings,SB-011,China Bank Savings,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,12,True,True,NOT ASSERTED; historical source inventory scope only
+12,China Banking Corp.,SB-012,China Banking Corp.,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,13,True,True,NOT ASSERTED; historical source inventory scope only
+13,City Savings Bank,SB-013,City Savings Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,14,True,True,NOT ASSERTED; historical source inventory scope only
+14,Citystate Savings Bank,SB-014,Citystate Savings Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,15,True,True,NOT ASSERTED; historical source inventory scope only
+15,CSFirst Bank,SB-015,CSFirst Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,16,True,True,NOT ASSERTED; historical source inventory scope only
+16,EastWest Bank,SB-016,EastWest Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,17,True,True,NOT ASSERTED; historical source inventory scope only
+17,FICOBank,SB-017,FICOBank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,18,True,True,NOT ASSERTED; historical source inventory scope only
+18,GM Bank,SB-018,GM Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,19,True,True,NOT ASSERTED; historical source inventory scope only
+19,Ilocos Consolidated Cooperative Bank,SB-019,Ilocos Consolidated Cooperative Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,20,True,True,NOT ASSERTED; historical source inventory scope only
+20,Land Bank of the Philippines,SB-020,Land Bank of the Philippines,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,21,True,True,NOT ASSERTED; historical source inventory scope only
+21,Malayan Bank,SB-021,Malayan Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,22,True,True,NOT ASSERTED; historical source inventory scope only
+22,Maybank Philippines,SB-022,Maybank Philippines,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,23,True,True,NOT ASSERTED; historical source inventory scope only
+23,Metrobank,SB-023,Metrobank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,24,True,True,NOT ASSERTED; historical source inventory scope only
+24,Pangasinan Bank,SB-024,Pangasinan Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,25,True,True,NOT ASSERTED; historical source inventory scope only
+25,Philippine Business Bank,SB-025,Philippine Business Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,26,True,True,NOT ASSERTED; historical source inventory scope only
+26,Philippine National Bank,SB-026,Philippine National Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,27,True,True,NOT ASSERTED; historical source inventory scope only
+27,Philtrust Bank,SB-027,Philtrust Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,28,True,True,NOT ASSERTED; historical source inventory scope only
+28,Producers Bank,SB-028,Producers Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,29,True,True,NOT ASSERTED; historical source inventory scope only
+29,PSBank,SB-029,PSBank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,30,True,True,NOT ASSERTED; historical source inventory scope only
+30,Queen City Development Bank,SB-030,Queen City Development Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,31,True,True,NOT ASSERTED; historical source inventory scope only
+31,RCBC,SB-031,RCBC,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,32,True,True,NOT ASSERTED; historical source inventory scope only
+32,Rural Bank of Alaminos,SB-032,Rural Bank of Alaminos,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,33,True,True,NOT ASSERTED; historical source inventory scope only
+33,Rural Bank of Anda,SB-033,Rural Bank of Anda,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,34,True,True,NOT ASSERTED; historical source inventory scope only
+34,Rural Bank of Angeles,SB-034,Rural Bank of Angeles,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,35,True,True,NOT ASSERTED; historical source inventory scope only
+35,Rural Bank of Balungao,SB-035,Rural Bank of Balungao,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,36,True,True,NOT ASSERTED; historical source inventory scope only
+36,Rural Bank of Bayambang,SB-036,Rural Bank of Bayambang,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,37,True,True,NOT ASSERTED; historical source inventory scope only
+37,Rural Bank of Bolinao,SB-037,Rural Bank of Bolinao,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,38,True,True,NOT ASSERTED; historical source inventory scope only
+38,Rural Bank of Central Pangasinan,SB-038,Rural Bank of Central Pangasinan,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,39,True,True,NOT ASSERTED; historical source inventory scope only
+39,Rural Bank of Mangaldan,SB-039,Rural Bank of Mangaldan,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,40,True,True,NOT ASSERTED; historical source inventory scope only
+40,Rural Bank of Rosario,SB-040,Rural Bank of Rosario,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,41,True,True,NOT ASSERTED; historical source inventory scope only
+41,Security Bank,SB-041,Security Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,42,True,True,NOT ASSERTED; historical source inventory scope only
+42,Summit Bank,SB-042,Summit Bank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,43,True,True,NOT ASSERTED; historical source inventory scope only
+43,UnionBank,SB-043,UnionBank,RESOLVED,cleaned/bank_master_and_scope/bank_master.csv,44,True,True,NOT ASSERTED; historical source inventory scope only

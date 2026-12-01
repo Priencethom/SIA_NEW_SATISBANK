@@ -1,0 +1,20 @@
+{
+  "stopped": [
+    {
+      "pid": 12708,
+      "port": 5001,
+      "script": "database/enhancements/nearby_banks_redesign/scripts/serve_nearby.py"
+    },
+    {
+      "pid": 32796,
+      "port": 5000,
+      "script": "database/enhancements/nearby_banks_redesign/scripts/serve_nearby.py"
+    },
+    {
+      "pid": 2592,
+      "port": 5000,
+      "script": "app.py"
+    }
+  ],
+  "scope": "Only exact recognized SatisBank sources on loopback 5000/5001; no DB service restart or record mutation."
+}

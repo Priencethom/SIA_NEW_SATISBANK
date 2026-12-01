@@ -1,0 +1,43 @@
+name,kind,before,after,delta
+sb_bank_aliases,BASE TABLE,0,44,44
+sb_bank_identities,BASE TABLE,0,49,49
+sb_confirmed_map_locations,VIEW,0,0,0
+sb_dataset_registry,BASE TABLE,0,57,57
+sb_demo_metrics,BASE TABLE,0,150,150
+sb_demo_responses,BASE TABLE,0,150,150
+sb_demo_reviews,BASE TABLE,0,130,130
+sb_import_batches,BASE TABLE,0,22,22
+sb_import_errors,BASE TABLE,0,0,0
+sb_legacy_bank_crosswalk,BASE TABLE,0,44,44
+sb_localities,BASE TABLE,0,48,48
+sb_onboarding_option_mappings,BASE TABLE,0,127,127
+sb_operational_banks,BASE TABLE,0,0,0
+sb_operational_branches,BASE TABLE,0,0,0
+sb_operational_fees,BASE TABLE,0,0,0
+sb_operational_products,BASE TABLE,0,0,0
+sb_operational_profiles,BASE TABLE,0,0,0
+sb_operational_rates,BASE TABLE,0,0,0
+sb_operational_services,BASE TABLE,0,0,0
+sb_product_mapping_decisions,BASE TABLE,0,505,505
+sb_public_banks,VIEW,0,0,0
+sb_public_fees,VIEW,0,0,0
+sb_public_products,VIEW,0,0,0
+sb_public_rates,VIEW,0,0,0
+sb_public_services,VIEW,0,0,0
+sb_saved_banks,BASE TABLE,0,0,0
+sb_schema_migrations,BASE TABLE,1,1,0
+sb_secondary_indicators,BASE TABLE,0,0,0
+sb_service_aliases,BASE TABLE,0,42,42
+sb_service_categories,BASE TABLE,0,17,17
+sb_source_evidence,BASE TABLE,0,13,13
+sb_source_files,BASE TABLE,0,58,58
+sb_stage_bank_evidence,BASE TABLE,0,202,202
+sb_stage_branch_candidates,BASE TABLE,0,207,207
+sb_stage_fees,BASE TABLE,0,96,96
+sb_stage_presence,BASE TABLE,0,232,232
+sb_stage_products,BASE TABLE,0,116,116
+sb_stage_rates,BASE TABLE,0,362,362
+sb_stage_records,BASE TABLE,0,3322,3322
+sb_stage_service_evidence,BASE TABLE,0,1421,1421
+user_preferences,BASE TABLE,1,1,0
+users,BASE TABLE,5,5,0

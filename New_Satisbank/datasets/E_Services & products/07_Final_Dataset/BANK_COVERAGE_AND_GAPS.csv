@@ -1,0 +1,50 @@
+Bank ID,Canonical Bank Name,Canonical Classification,Catalog Rows,Rate Rows,Fee Balance Rows,Provenance Rows,Supported Product Identities,Approved Published Claims,Classification Result,Remaining Work
+SB-001,ASENSO Rural Bank of Bautista,Rural Bank,0,1,0,2,0,0,MATCH,No supported product identity collected
+SB-002,Asia United Bank,Commercial Bank,10,9,9,28,10,12,MASTER_BSP_CLASSIFICATION_CONFLICT,Product details/current terms/local availability require further evidence
+SB-003,Banco Sual,Rural Bank,0,1,0,2,0,0,MATCH,No supported product identity collected
+SB-004,Bank of Commerce,Commercial Bank,19,2,31,69,18,46,MASTER_BSP_CLASSIFICATION_CONFLICT,Product details/current terms/local availability require further evidence
+SB-005,Bayanihan Bank,Rural Bank,0,1,0,2,0,0,MATCH,No supported product identity collected
+SB-006,BDO Network Bank,Thrift Bank,16,2,3,37,16,18,MATCH,Product details/current terms/local availability require further evidence
+SB-007,BDO Unibank,Universal Bank,15,15,19,47,12,20,MATCH,Product details/current terms/local availability require further evidence
+SB-008,BHF Rural Bank,Rural Bank,0,1,0,2,0,0,MATCH,No supported product identity collected
+SB-009,BPI,Universal Bank,36,24,80,171,36,123,MATCH,Product details/current terms/local availability require further evidence
+SB-010,Camiling Rural Bank,Rural Bank,1,1,0,2,0,0,MATCH,No supported product identity collected
+SB-011,China Bank Savings,Thrift Bank,22,5,6,54,22,26,MATCH,Product details/current terms/local availability require further evidence
+SB-012,China Banking Corp.,Universal Bank,17,49,9,34,15,13,MATCH,Product details/current terms/local availability require further evidence
+SB-013,City Savings Bank,Thrift Bank,9,2,7,28,9,16,MATCH,Product details/current terms/local availability require further evidence
+SB-014,Citystate Savings Bank,Thrift Bank,13,2,5,35,13,20,MATCH,Product details/current terms/local availability require further evidence
+SB-015,CSFirst Bank,Rural Bank,0,1,0,2,0,0,MATCH,No supported product identity collected
+SB-016,EastWest Bank,Commercial Bank,37,69,76,170,37,121,MASTER_BSP_CLASSIFICATION_CONFLICT,Product details/current terms/local availability require further evidence
+SB-017,FICOBank,Cooperative Bank,35,6,21,159,35,122,MATCH,Product details/current terms/local availability require further evidence
+SB-018,GM Bank,Rural Bank,20,6,5,87,20,65,MATCH,Product details/current terms/local availability require further evidence
+SB-019,Ilocos Consolidated Cooperative Bank,Cooperative Bank,0,1,0,2,0,0,MATCH,No supported product identity collected
+SB-020,Land Bank of the Philippines,Universal Bank,20,18,45,79,18,45,MATCH,Product details/current terms/local availability require further evidence
+SB-021,Malayan Bank,Thrift Bank,18,1,10,38,18,18,MATCH,Product details/current terms/local availability require further evidence
+SB-022,Maybank Philippines,Commercial Bank,18,13,13,54,18,31,MATCH,Product details/current terms/local availability require further evidence
+SB-023,Metrobank,Universal Bank,30,5,34,78,30,39,MATCH,Product details/current terms/local availability require further evidence
+SB-024,Pangasinan Bank,Rural Bank,1,1,0,2,0,0,MATCH,No supported product identity collected
+SB-025,Philippine Business Bank,Thrift Bank,17,11,2,36,16,16,MATCH,Product details/current terms/local availability require further evidence
+SB-026,Philippine National Bank,Universal Bank,18,7,16,55,16,28,MATCH,Product details/current terms/local availability require further evidence
+SB-027,Philtrust Bank,Commercial Bank,9,1,13,27,6,16,MASTER_BSP_CLASSIFICATION_CONFLICT,Product details/current terms/local availability require further evidence
+SB-028,Producers Bank,Thrift Bank,26,4,15,129,26,101,MATCH,Product details/current terms/local availability require further evidence
+SB-029,PSBank,Thrift Bank,10,14,4,28,10,13,MATCH,Product details/current terms/local availability require further evidence
+SB-030,Queen City Development Bank,Thrift Bank,3,1,2,10,3,5,MATCH,Product details/current terms/local availability require further evidence
+SB-031,RCBC,Universal Bank,41,57,42,120,39,73,MATCH,Product details/current terms/local availability require further evidence
+SB-032,Rural Bank of Alaminos,Rural Bank,0,1,0,2,0,0,MATCH,No supported product identity collected
+SB-033,Rural Bank of Anda,Rural Bank,1,1,0,2,0,0,MATCH,No supported product identity collected
+SB-034,Rural Bank of Angeles,Rural Bank,12,4,13,103,12,89,MATCH,Product details/current terms/local availability require further evidence
+SB-035,Rural Bank of Balungao,Rural Bank,1,1,0,2,0,0,MATCH,No supported product identity collected
+SB-036,Rural Bank of Bayambang,Rural Bank,1,1,0,2,0,0,MATCH,No supported product identity collected
+SB-037,Rural Bank of Bolinao,Rural Bank,0,1,0,2,0,0,MATCH,No supported product identity collected
+SB-038,Rural Bank of Central Pangasinan,Rural Bank,1,1,0,2,0,0,MATCH,No supported product identity collected
+SB-039,Rural Bank of Mangaldan,Rural Bank,1,1,2,4,0,2,MATCH,No supported product identity collected
+SB-040,Rural Bank of Rosario,Rural Bank,1,1,0,2,0,0,MATCH,No supported product identity collected
+SB-041,Security Bank,Universal Bank,14,59,17,41,13,22,MATCH,Product details/current terms/local availability require further evidence
+SB-042,Summit Bank,Rural Bank,0,1,0,2,0,0,MATCH,No supported product identity collected
+SB-043,UnionBank,Universal Bank,19,1,8,29,19,8,MATCH,Product details/current terms/local availability require further evidence
+SB-044,GoTyme Bank Corporation,Digital Bank,5,3,9,16,4,9,MATCH,Product details/current terms/local availability require further evidence
+SB-045,"Maya Bank, Inc.",Digital Bank,7,8,8,24,7,13,MATCH,Product details/current terms/local availability require further evidence
+SB-046,"Overseas Filipino Bank, Inc.",Digital Bank,4,5,8,15,3,11,MATCH,Product details/current terms/local availability require further evidence
+SB-047,"Tonik Digital Bank, Inc.",Digital Bank,7,16,3,22,6,13,MATCH,Product details/current terms/local availability require further evidence
+SB-048,Union Digital Bank,Digital Bank,6,10,10,25,6,16,MATCH,Product details/current terms/local availability require further evidence
+SB-049,"UNObank, Inc.",Digital Bank,4,20,14,33,4,13,MATCH,Product details/current terms/local availability require further evidence

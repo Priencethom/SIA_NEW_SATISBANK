@@ -1,0 +1,468 @@
+Bank ID,Official Product Name,Product ID,Registry Key,Mapping Basis,Prior Generic Records
+SB-004,Savings Account Plus,PRD-0268,SB-004|savingsaccountplus,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Savings Account with Passbook,PRD-0269,SB-004|savingsaccountwithpassbook,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Savings Account with ATM Debit Card,PRD-0025,SB-004|savingsaccountwithatmdebitcard,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,SikapPinoy,PRD-0270,SB-004|sikappinoy,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Junior Smart Savers,PRD-0271,SB-004|juniorsmartsavers,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,US Dollar Savings Account,PRD-0272,SB-004|usdollarsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Euro Savings Account,PRD-0273,SB-004|eurosavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Yuan Savings Account,PRD-0274,SB-004|yuansavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Mastercard EMV Debit Card,PRD-0275,SB-004|mastercardemvdebitcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Auto Loan,PRD-0276,SB-004|autoloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Home Loan,PRD-0277,SB-004|homeloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Salary Loan,PRD-0026,SB-004|salaryloan,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,BankCom Classic Mastercard,PRD-0027,SB-004|bankcomclassicmastercard,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,BankCom Gold Mastercard,PRD-0278,SB-004|bankcomgoldmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,BankCom Platinum Mastercard,PRD-0279,SB-004|bankcomplatinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,BankCom World Mastercard,PRD-0280,SB-004|bankcomworldmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Cash Installment Card,PRD-0281,SB-004|cashinstallmentcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,#SaveUp,PRD-0007,SB-009|saveup,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,#MySaveUp,PRD-0282,SB-009|mysaveup,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Jumpstart,PRD-0283,SB-009|jumpstart,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Jumpstart Savings,PRD-0284,SB-009|jumpstartsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Maxi-Saver,PRD-0285,SB-009|maxisaver,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Maxi One,PRD-0286,SB-009|maxione,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Regular Checking,PRD-0287,SB-009|regularchecking,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Pamana Padala,PRD-0288,SB-009|pamanapadala,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Pamana Savings,PRD-0289,SB-009|pamanasavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,US Dollar Savings (USD),PRD-0290,SB-009|usdollarsavingsusd,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Direct Deposit US Pension with Passbook,PRD-0291,SB-009|directdeposituspensionwithpassbook,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Regular Savings,PRD-0292,SB-009|regularsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Personal Loan,PRD-0008,SB-009|bpipersonalloan,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Auto Loan,PRD-0293,SB-009|bpiautoloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Housing Loan,PRD-0294,SB-009|bpihousingloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Signature Card,PRD-0295,SB-009|bpisignaturecard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Robinsons Cashback Card,PRD-0296,SB-009|robinsonscashbackcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Platinum Rewards Card,PRD-0297,SB-009|bpiplatinumrewardscard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Gold Rewards Card,PRD-0298,SB-009|bpigoldrewardscard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Amore Cashback Card,PRD-0299,SB-009|bpiamorecashbackcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Rewards Card,PRD-0009,SB-009|bpirewardscard,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Petron BPI Card,PRD-0300,SB-009|petronbpicard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Edge Card,PRD-0301,SB-009|bpiedgecard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Family Credit Card,PRD-0302,SB-009|bpifamilycreditcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Corporate Card,PRD-0303,SB-009|bpicorporatecard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI eCredit Card,PRD-0304,SB-009|bpiecreditcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Omni Card,PRD-0305,SB-009|bpiomnicard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Free+ Card,PRD-0306,SB-009|bpifreecard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Debit Mastercard,PRD-0307,SB-009|bpidebitmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Regular Savings,PRD-0308,SB-016|regularsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Passbook Savings,PRD-0309,SB-016|passbooksavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Passbook Savings with Debit Card,PRD-0310,SB-016|passbooksavingswithdebitcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Kiddie Savings,PRD-0311,SB-016|kiddiesavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Regular Checking,PRD-0312,SB-016|regularchecking,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Cheque Max,PRD-0313,SB-016|chequemax,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,ChequeMax Rewards,PRD-0314,SB-016|chequemaxrewards,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Super Checking,PRD-0315,SB-016|superchecking,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Super Saver,PRD-0316,SB-016|supersaver,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,US Dollar SuperSaver,PRD-0317,SB-016|usdollarsupersaver,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,US Dollar Savings,PRD-0318,SB-016|usdollarsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Chinese Yuan Savings,PRD-0319,SB-016|chineseyuansavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Euro Savings**,PRD-0320,SB-016|eurosavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Japanese Yen Savings**,PRD-0321,SB-016|japaneseyensavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Singaporean Dollar Savings**,PRD-0322,SB-016|singaporeandollarsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,British Pound Savings Account,PRD-0323,SB-016|britishpoundsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Australian Dollar Savings Account,PRD-0324,SB-016|australiandollarsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Hongkong Dollar Savings Account,PRD-0325,SB-016|hongkongdollarsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,New Zealand Dollar Savings Account,PRD-0326,SB-016|newzealanddollarsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Peso Time Deposit,PRD-0327,SB-016|pesotimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Online Peso Time Deposit,PRD-0328,SB-016|onlinepesotimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Long Term PhP Time Deposit,PRD-0329,SB-016|longtermphptimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,USD Time Deposit,PRD-0330,SB-016|usdtimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Personal Loan,PRD-0331,SB-016|personalloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Auto Loan,PRD-0332,SB-016|autoloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Home Loan,PRD-0333,SB-016|homeloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Platinum Mastercard,PRD-0334,SB-016|platinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Priority Visa Infinite,PRD-0335,SB-016|priorityvisainfinite,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,foodpanda Visa,PRD-0336,SB-016|foodpandavisa,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Visa Platinum,PRD-0337,SB-016|visaplatinum,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,EveryDay Titanium Mastercard,PRD-0338,SB-016|everydaytitaniummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,JCB Gold,PRD-0339,SB-016|jcbgold,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Dolce Vita Titanium Mastercard,PRD-0340,SB-016|dolcevitatitaniummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,EastWest Puregold Always Panalo Visa,PRD-0341,SB-016|eastwestpuregoldalwayspanalovisa,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Visa Debit Card,PRD-0342,SB-016|visadebitcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Visa Infinite Debit Card,PRD-0343,SB-016|visainfinitedebitcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-016,Visa Platinum Debit Card,PRD-0344,SB-016|visaplatinumdebitcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,eSavings,PRD-0345,SB-023|esavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Regular Savings Account with Debit Card,PRD-0004,SB-023|regularsavingsaccountwithdebitcard,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Regular Savings Account with Passbook,PRD-0346,SB-023|regularsavingsaccountwithpassbook,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Spark Savings Account,PRD-0347,SB-023|sparksavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Fun Savers Club,PRD-0348,SB-023|funsaversclub,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,US Pensioner Savings Account,PRD-0349,SB-023|uspensionersavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,SSS Pensioner Savings Account,PRD-0350,SB-023|ssspensionersavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,OFW Savings Account,PRD-0351,SB-023|ofwsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,USD Savings Account,PRD-0352,SB-023|usdsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Checking Account,PRD-0353,SB-023|checkingaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Time Deposit Account,PRD-0354,SB-023|timedepositaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Metrobank Debit Mastercard,PRD-0355,SB-023|metrobankdebitmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Home Loan,PRD-0356,SB-023|homeloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Car Loan,PRD-0357,SB-023|carloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Personal Loan,PRD-0005,SB-023|personalloan,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Titanium Mastercard,PRD-0358,SB-023|titaniummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Rewards Plus Visa,PRD-0359,SB-023|rewardsplusvisa,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Toyota Card,PRD-0360,SB-023|toyotacard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Toyota Platinum Card,PRD-0361,SB-023|toyotaplatinumcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Cashback Visa,PRD-0362,SB-023|cashbackvisa,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Platinum Mastercard,PRD-0363,SB-023|platinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Travel Platinum Visa,PRD-0364,SB-023|travelplatinumvisa,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Femme Signature Visa,PRD-0365,SB-023|femmesignaturevisa,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,World Mastercard,PRD-0366,SB-023|worldmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,PSBank Credit Mastercard,PRD-0367,SB-023|psbankcreditmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,M Free Mastercard,PRD-0006,SB-023|mfreemastercard,Explicit alias: original Metrobank M Free Card = issuer M Free Mastercard,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Travel Signature Visa,PRD-0369,SB-023|travelsignaturevisa,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Metrobank Dollar Mastercard,PRD-0370,SB-023|metrobankdollarmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,ICON,PRD-0371,SB-023|icon,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-023,Hype Mastercard and Hype Visa (formerly Vantage Mastercard and Vantage Visa),PRD-0372,SB-023|hypemastercardandhypevisaformerlyvantagemastercardandvantagevisa,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-013,Savings Account,PRD-0373,SB-013|savingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-013,Checking Account,PRD-0374,SB-013|checkingaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-013,Fixed Rate Time Deposit Account,PRD-0375,SB-013|fixedratetimedepositaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-013,Floating Rate Time Deposit Account,PRD-0376,SB-013|floatingratetimedepositaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-013,Teachers' Salary Loan,PRD-0377,SB-013|teacherssalaryloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-013,GSIS and SSS Pensionado Loan,PRD-0378,SB-013|gsisandssspensionadoloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-013,Motorcycle Loan,PRD-0379,SB-013|motorcycleloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-013,CitySavings Mobile App,PRD-0380,SB-013|citysavingsmobileapp,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-013,Power Savings,PRD-0046,SB-013|powersavings,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,Peso Passbook Savings Account,PRD-0381,SB-014|pesopassbooksavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,Peso ATM Savings Account,PRD-0382,SB-014|pesoatmsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,Students Savers Beginners Club,PRD-0383,SB-014|studentssaversbeginnersclub,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,Student Savers Teen Card,PRD-0384,SB-014|studentsaversteencard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,Dollar Savings Account,PRD-0385,SB-014|dollarsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,Auto Loan,PRD-0386,SB-014|autoloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,Truck/Heavy Equipment Loan,PRD-0387,SB-014|truckheavyequipmentloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,Home Loan,PRD-0388,SB-014|homeloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,Commercial Loan,PRD-0389,SB-014|commercialloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,Jewelry Loan,PRD-0390,SB-014|jewelryloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,Salary Loan,PRD-0391,SB-014|salaryloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,Back-To-Back Loan,PRD-0392,SB-014|backtobackloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,CITY CASH ATM card,PRD-0393,SB-014|citycashatmcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-014,BancNet Online,PRD-0394,SB-014|bancnetonline,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,MSB Kabuhayan Saver Account,PRD-0395,SB-021|msbkabuhayansaveraccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,MSB Junior Saver Account,PRD-0396,SB-021|msbjuniorsaveraccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,MSB Preferred Peso Checking Account,PRD-0397,SB-021|msbpreferredpesocheckingaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,MSB Preferred Peso Saver Account,PRD-0398,SB-021|msbpreferredpesosaveraccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,MSB US Dollar Saver Account,PRD-0399,SB-021|msbusdollarsaveraccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,Flexi Time Deposit,PRD-0400,SB-021|flexitimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,High-Five Time Deposit,PRD-0401,SB-021|highfivetimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,Advanced Saver,PRD-0402,SB-021|advancedsaver,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,Maxi Saver,PRD-0403,SB-021|maxisaver,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,Dollar Time Deposit,PRD-0404,SB-021|dollartimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,Personal Loan,PRD-0405,SB-021|personalloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,Motorcycle Loan,PRD-0406,SB-021|motorcycleloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,Auto Loan,PRD-0407,SB-021|autoloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,Jewelry Loan,PRD-0408,SB-021|jewelryloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,Housing Loan,PRD-0409,SB-021|housingloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,Business Loan,PRD-0410,SB-021|businessloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,Transport Loan,PRD-0411,SB-021|transportloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,Group Salary Loan,PRD-0412,SB-021|groupsalaryloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-021,MSB Mobile Banking,PRD-0413,SB-021|msbmobilebanking,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Peso Fixed Deposit,PRD-0414,SB-025|pesofixeddeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,FCDU Rates,PRD-0415,SB-025|fcdurates,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Hi-5,PRD-0416,SB-025|hi5,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,PBB Internet Banking,PRD-0417,SB-025|pbbinternetbanking,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Auto Loan,PRD-0418,SB-025|autoloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Salary Loan,PRD-0419,SB-025|salaryloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Housing Loan,PRD-0420,SB-025|housingloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Makaguro Loan,PRD-0421,SB-025|makaguroloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Bills Purchase Line,PRD-0422,SB-025|billspurchaseline,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Discounting Line,PRD-0423,SB-025|discountingline,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Omnibus Line,PRD-0424,SB-025|omnibusline,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Loan Line,PRD-0425,SB-025|loanline,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Term Loan,PRD-0426,SB-025|termloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Agri Loan,PRD-0427,SB-025|agriloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Franchise Financing,PRD-0428,SB-025|franchisefinancing,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Project Financing,PRD-0429,SB-025|projectfinancing,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-025,Real Estate Financing,PRD-0430,SB-025|realestatefinancing,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Regular Savings with Passbook,PRD-0431,SB-030|regularsavingswithpassbook,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Regular Savings with Passbook and ATM,PRD-0432,SB-030|regularsavingswithpassbookandatm,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Speed Card ATM,PRD-0433,SB-030|speedcardatm,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Star Savers ATM,PRD-0434,SB-030|starsaversatm,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,SSS Pension,PRD-0435,SB-030|ssspension,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Business Payroll,PRD-0436,SB-030|businesspayroll,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Business Checking with Statement,PRD-0437,SB-030|businesscheckingwithstatement,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Business CA with ATM,PRD-0438,SB-030|businesscawithatm,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Business Interest Checking with Statement,PRD-0439,SB-030|businessinterestcheckingwithstatement,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Business Interest Checking with Statement and ATM,PRD-0440,SB-030|businessinterestcheckingwithstatementandatm,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Business Interest Checking with Passbook,PRD-0441,SB-030|businessinterestcheckingwithpassbook,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Business Interest Checking with Passbook and ATM,PRD-0442,SB-030|businessinterestcheckingwithpassbookandatm,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Foreign Savings Account,PRD-0443,SB-030|foreignsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Foreign Time Certificate of Deposits,PRD-0444,SB-030|foreigntimecertificateofdeposits,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Peso Time Deposits,PRD-0445,SB-030|pesotimedeposits,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,CERTIFIED GOLD SAVINGS,PRD-0446,SB-030|certifiedgoldsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,CERTIFIED GOLD SAVINGS FLEXI,PRD-0447,SB-030|certifiedgoldsavingsflexi,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Maximizer with Passbook (MAX),PRD-0448,SB-030|maximizerwithpassbookmax,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Business Loan/Line,PRD-0449,SB-030|businessloanline,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Business Equity Loan,PRD-0450,SB-030|businessequityloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Industrial Loan,PRD-0451,SB-030|industrialloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Check Rediscounting,PRD-0452,SB-030|checkrediscounting,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Standby Letters of Credit,PRD-0453,SB-030|standbylettersofcredit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Term Loan,PRD-0454,SB-030|termloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Real Estate Loan,PRD-0455,SB-030|realestateloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Agricultural Loan,PRD-0456,SB-030|agriculturalloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Salary Loan,PRD-0457,SB-030|salaryloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Car Financing,PRD-0458,SB-030|carfinancing,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Housing Loan,PRD-0459,SB-030|housingloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,Multi-Purpose Loan,PRD-0460,SB-030|multipurposeloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-030,QUEENBANK MOBILE APP,PRD-0461,SB-030|queenbankmobileapp,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-002,AUB Easy MasterCard,PRD-0462,SB-002|aubeasymastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-002,AUB Classic MasterCard,PRD-0463,SB-002|aubclassicmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-002,AUB Gold MasterCard,PRD-0464,SB-002|aubgoldmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-002,AUB Platinum MasterCard,PRD-0465,SB-002|aubplatinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-002,Preferred Peso Savings,PRD-0466,SB-002|preferredpesosavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-002,Preferred Peso Savings Plus,PRD-0467,SB-002|preferredpesosavingsplus,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-002,Starter Savings,PRD-0468,SB-002|startersavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-002,Preferred Peso Checking,PRD-0469,SB-002|preferredpesochecking,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-002,AUB's Preferred Home Loan,PRD-0470,SB-002|aubspreferredhomeloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Regular Savings Passbook,PRD-0471,SB-006|regularsavingspassbook,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Young PeraSavers,PRD-0472,SB-006|youngperasavers,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Optimum Savings,PRD-0473,SB-006|optimumsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Kabayan Peso Savings,PRD-0474,SB-006|kabayanpesosavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Pinoy Savings,PRD-0475,SB-006|pinoysavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Primo Savings,PRD-0476,SB-006|primosavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Payroll Zero,PRD-0477,SB-006|payrollzero,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Regular Checking Account,PRD-0478,SB-006|regularcheckingaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Automatic Transfer Account,PRD-0479,SB-006|automatictransferaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Regular Time Deposit,PRD-0480,SB-006|regulartimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,2-Year Time Deposit,PRD-0045,SB-006|2yeartimedeposit,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Salary Loan,PRD-0481,SB-006|salaryloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Negosyante Loan,PRD-0482,SB-006|negosyanteloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Kabayan Loan,PRD-0483,SB-006|kabayanloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Pabahay Loan,PRD-0484,SB-006|pabahayloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-006,Personal Online Banking (POB),PRD-0485,SB-006|personalonlinebankingpob,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-007,ATM Savings,PRD-0486,SB-007|atmsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-007,BDO Personal Loan,PRD-0487,SB-007|bdopersonalloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-007,BDO Home Loan,PRD-0488,SB-007|bdohomeloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-007,BDO Auto Loan,PRD-0489,SB-007|bdoautoloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-007,Peso Time Deposit,PRD-0047,SB-007|pesotimedeposit,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-007,Peso Checking Accounts,PRD-0490,SB-007|pesocheckingaccounts,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-007,Smart Checking Accounts,PRD-0491,SB-007|smartcheckingaccounts,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-007,BDO Online Mobile App,PRD-0492,SB-007|bdoonlinemobileapp,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-007,BDO Pay Mobile App,PRD-0493,SB-007|bdopaymobileapp,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-007,ShopMore Mastercard,PRD-0494,SB-007|shopmoremastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-007,Bench Mastercard,PRD-0495,SB-007|benchmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-007,Diners Club International,PRD-0496,SB-007|dinersclubinternational,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Easi-Save Basic,PRD-0497,SB-011|easisavebasic,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Easi-Save ATM,PRD-0498,SB-011|easisaveatm,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,CBS My First Million,PRD-0499,SB-011|cbsmyfirstmillion,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Easi-Save for Kids,PRD-0500,SB-011|easisaveforkids,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,US Dollar Savings,PRD-0501,SB-011|usdollarsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Basic Deposit,PRD-0502,SB-011|basicdeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,APD Savings,PRD-0503,SB-011|apdsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Easi-Checking Basic,PRD-0504,SB-011|easicheckingbasic,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Easi-Checking,PRD-0505,SB-011|easichecking,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,CheckMate,PRD-0506,SB-011|checkmate,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,US Dollar Time Deposit,PRD-0507,SB-011|usdollartimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Easi-Earn Time Deposit,PRD-0508,SB-011|easiearntimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Easi-Funds Personal Loan,PRD-0509,SB-011|easifundspersonalloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Easi-Livin' Home Loan,PRD-0510,SB-011|easilivinhomeloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Easi-Drivin' Auto Loan,PRD-0511,SB-011|easidrivinautoloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Easi-Funds Salary Loan,PRD-0512,SB-011|easifundssalaryloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Easi-APDS Loan,PRD-0513,SB-011|easiapdsloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Check Discounting Line,PRD-0514,SB-011|checkdiscountingline,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Invoice Financing,PRD-0515,SB-011|invoicefinancing,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Domestic Standby Letter of Credit,PRD-0516,SB-011|domesticstandbyletterofcredit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,Project Financing / Development Loan,PRD-0517,SB-011|projectfinancingdevelopmentloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-011,CTS Receivables Financing with Recourse,PRD-0518,SB-011|ctsreceivablesfinancingwithrecourse,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,CBC ATM Savings,PRD-0022,SB-012|cbcatmsavings,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,CBC Passbook Savings,PRD-0519,SB-012|cbcpassbooksavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,CBC Young Savers,PRD-0520,SB-012|cbcyoungsavers,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,CBC MoneyPlus Savings,PRD-0521,SB-012|cbcmoneyplussavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,CBC Premium Savings Account,PRD-0522,SB-012|cbcpremiumsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,CBC Check Plus,PRD-0523,SB-012|cbccheckplus,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,CBC Regular Time Deposit,PRD-0524,SB-012|cbcregulartimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,CBC Diamond Savings,PRD-0525,SB-012|cbcdiamondsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,Chinabank HomePlus,PRD-0526,SB-012|chinabankhomeplus,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,Chinabank AutoPlus,PRD-0527,SB-012|chinabankautoplus,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,Chinabank SalaryPlus,PRD-0528,SB-012|chinabanksalaryplus,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,Chinabank World Mastercard,PRD-0529,SB-012|chinabankworldmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,Chinabank Cash Rewards Mastercard,PRD-0530,SB-012|chinabankcashrewardsmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,Chinabank Platinum Mastercard,PRD-0531,SB-012|chinabankplatinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,Chinabank Freedom Mastercard,PRD-0532,SB-012|chinabankfreedommastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,Chinabank Prime Mastercard,PRD-0533,SB-012|chinabankprimemastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,My CBC App,PRD-0534,SB-012|mycbcapp,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-012,My CBC Online,PRD-0535,SB-012|mycbconline,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,REGULAR CURRENT ACCOUNT,PRD-0536,SB-020|regularcurrentaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,CURRENT ACCOUNT with ATM Access,PRD-0537,SB-020|currentaccountwithatmaccess,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,Peso E.A.S.Y Check,PRD-0538,SB-020|pesoeasycheck,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,Peso E.A.S.Y Check with ATM Access,PRD-0539,SB-020|pesoeasycheckwithatmaccess,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,REGULAR PASSBOOK SAVINGS ACCOUNT,PRD-0540,SB-020|regularpassbooksavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,SAVINGS ACCOUNT with ATM Access,PRD-0013,SB-020|savingsaccountwithatmaccess,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,US DOLLAR SAVINGS ACCOUNT,PRD-0541,SB-020|usdollarsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,EURO SAVINGS ACCOUNT,PRD-0542,SB-020|eurosavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,LANDBANK PISO ACCOUNT,PRD-0543,SB-020|landbankpisoaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,Peso Time Deposit,PRD-0544,SB-020|pesotimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,US Dollar Time Deposit,PRD-0545,SB-020|usdollartimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,High-Yield US Dollar Time Deposit (HYUSDTD),PRD-0546,SB-020|highyieldusdollartimedeposithyusdtd,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,LANDBANK GreenGrowth Deposit,PRD-0547,SB-020|landbankgreengrowthdeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,EASY Savings Plus (ESP),PRD-0548,SB-020|easysavingsplusesp,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,LANDBANK OptiSaver,PRD-0549,SB-020|landbankoptisaver,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,High-Yield Savings Account (HYSA),PRD-0550,SB-020|highyieldsavingsaccounthysa,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,LANDBANK Personal Loan,PRD-0551,SB-020|landbankpersonalloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,Mobile Banking App (MBA),PRD-0552,SB-020|mobilebankingappmba,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,Digital Onboarding System (DOBS),PRD-0553,SB-020|digitalonboardingsystemdobs,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-020,Electronic Salary Loan (eSL),PRD-0554,SB-020|electronicsalaryloanesl,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,MP1 Savings Account,PRD-0555,SB-022|mp1savingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,EzySave+,PRD-0556,SB-022|ezysave,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Classic Savings Account,PRD-0557,SB-022|classicsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Save'n Protect Savings Account,PRD-0558,SB-022|savenprotectsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,US Dollar Savings Account,PRD-0559,SB-022|usdollarsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Yippie & ImTeen Savings Account,PRD-0560,SB-022|yippieimteensavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Classic Checking Account,PRD-0561,SB-022|classiccheckingaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Business Checking Account,PRD-0562,SB-022|businesscheckingaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Classic Time Deposit,PRD-0563,SB-022|classictimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Special Savings Account,PRD-0564,SB-022|specialsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,ADDvantage Flex,PRD-0565,SB-022|addvantageflex,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,ADDvantage Fixed / Plus,PRD-0566,SB-022|addvantagefixedplus,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Auto Loan,PRD-0567,SB-022|autoloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,MaxiHome Loan,PRD-0568,SB-022|maxihomeloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Personal Loan,PRD-0569,SB-022|personalloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Classic,PRD-0570,SB-022|classic,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Gold,PRD-0571,SB-022|gold,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Platinum,PRD-0572,SB-022|platinum,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-022,Visa Infinite,PRD-0573,SB-022|visainfinite,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,REGULAR CHECKING CORPORATE,PRD-0574,SB-026|regularcheckingcorporate,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,REGULAR CHECKING INDIVIDUAL,PRD-0575,SB-026|regularcheckingindividual,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,PRIORITY CHECKING CORPORATE,PRD-0576,SB-026|prioritycheckingcorporate,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,PRIORITY CHECKING INDIVIDUAL,PRD-0577,SB-026|prioritycheckingindividual,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,PASSBOOK SAVINGS CORPORATE,PRD-0578,SB-026|passbooksavingscorporate,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,USD PAYROLL SAVINGS PASSBOOK,PRD-0579,SB-026|usdpayrollsavingspassbook,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,USD SAVINGS CORPORATE,PRD-0580,SB-026|usdsavingscorporate,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,PASSBOOK SA REGULAR INDIVIDUAL,PRD-0581,SB-026|passbooksaregularindividual,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,TOP SAVER CORPORATE,PRD-0582,SB-026|topsavercorporate,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,TOP SAVER INDIVIDUAL,PRD-0583,SB-026|topsaverindividual,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,Visa Classic,PRD-0012,SB-026|visaclassic,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,Visa Gold,PRD-0584,SB-026|visagold,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,Mabuhay Miles NOW Mastercard,PRD-0585,SB-026|mabuhaymilesnowmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,Essentials Mastercard,PRD-0586,SB-026|essentialsmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,Alturas Visa,PRD-0587,SB-026|alturasvisa,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,Cashback Titanium Mastercard,PRD-0588,SB-026|cashbacktitaniummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,Platinum Mastercard,PRD-0589,SB-026|platinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,Mabuhay Miles Platinum Mastercard,PRD-0590,SB-026|mabuhaymilesplatinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,Diamond UnionPay,PRD-0591,SB-026|diamondunionpay,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,LSGHAA Platinum Mastercard,PRD-0592,SB-026|lsghaaplatinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,Mabuhay Miles World Mastercard,PRD-0593,SB-026|mabuhaymilesworldmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,World Elite Mastercard,PRD-0594,SB-026|worldelitemastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,Ze-Lo Mastercard,PRD-0595,SB-026|zelomastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-026,Cart Mastercard,PRD-0596,SB-026|cartmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-027,PESO CHECKING ACCOUNTS,PRD-0597,SB-027|pesocheckingaccounts,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-027,PESO SAVINGS ACCOUNTS,PRD-0598,SB-027|pesosavingsaccounts,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-027,PESO SAVINGS ATM ACCOUNTS,PRD-0599,SB-027|pesosavingsatmaccounts,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-027,PESO TIME DEPOSIT,PRD-0600,SB-027|pesotimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-027,Business Loans,PRD-0601,SB-027|businessloans,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-027,Philtrust Online,PRD-0602,SB-027|philtrustonline,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-029,PSBank Flexi Personal Loan with Prime Rebate,PRD-0603,SB-029|psbankflexipersonalloanwithprimerebate,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-029,PSBank Peso Time Deposit,PRD-0604,SB-029|psbankpesotimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-029,PSBank Online,PRD-0605,SB-029|psbankonline,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-029,PSBank Kiddie and Teen Savings,PRD-0606,SB-029|psbankkiddieandteensavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-029,PSBank Peso Personal ATM Savings,PRD-0607,SB-029|psbankpesopersonalatmsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-029,PSBank Peso Passbook Savings,PRD-0608,SB-029|psbankpesopassbooksavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-029,PSBank USD Passbook Savings,PRD-0609,SB-029|psbankusdpassbooksavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-029,PSBank Peso OFW ATM Savings,PRD-0610,SB-029|psbankpesoofwatmsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-029,PSBank Peso Regular Checking,PRD-0611,SB-029|psbankpesoregularchecking,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-029,PSBank Premium Peso Checking,PRD-0612,SB-029|psbankpremiumpesochecking,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Digital Savings,PRD-0613,SB-031|digitalsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,eWoman,PRD-0614,SB-031|ewoman,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,RCBC GoSavers,PRD-0615,SB-031|rcbcgosavers,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,RCBC Remittance,PRD-0616,SB-031|rcbcremittance,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Regular Savings,PRD-0617,SB-031|regularsavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,SSS Pensioner,PRD-0618,SB-031|ssspensioner,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,RCBC OneAccount,PRD-0619,SB-031|rcbconeaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Dragon Peso Savings,PRD-0620,SB-031|dragonpesosavings,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Visa Infinite,PRD-0621,SB-031|visainfinite,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,World Mastercard,PRD-0622,SB-031|worldmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Visa Infinite (Dollar),PRD-0623,SB-031|visainfinitedollar,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Airmiles Visa Signature,PRD-0624,SB-031|airmilesvisasignature,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Visa Platinum,PRD-0625,SB-031|visaplatinum,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Black Platinum Mastercard (Peso),PRD-0626,SB-031|blackplatinummastercardpeso,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Black Platinum Mastercard (Dollar),PRD-0627,SB-031|blackplatinummastercarddollar,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Diamond Platinum Mastercard,PRD-0628,SB-031|diamondplatinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,JCB Platinum,PRD-0629,SB-031|jcbplatinum,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Hexagon Club Priority,PRD-0630,SB-031|hexagonclubpriority,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Hexagon Club Privilege,PRD-0631,SB-031|hexagonclubprivilege,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,UnionPay Diamond,PRD-0632,SB-031|unionpaydiamond,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,YGC Rewards Plus Black Platinum,PRD-0633,SB-031|ygcrewardsplusblackplatinum,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,YGC Rewards Plus Visa Gold,PRD-0634,SB-031|ygcrewardsplusvisagold,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,YGC Rewards Plus Visa Classic,PRD-0635,SB-031|ygcrewardsplusvisaclassic,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Flex Visa Gold,PRD-0636,SB-031|flexvisagold,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Flex Visa,PRD-0637,SB-031|flexvisa,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Gold JCB,PRD-0638,SB-031|goldjcb,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Gold Mastercard,PRD-0639,SB-031|goldmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Classic JCB,PRD-0640,SB-031|classicjcb,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Classic Mastercard,PRD-0641,SB-031|classicmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,AirAsia Platinum,PRD-0642,SB-031|airasiaplatinum,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,AirAsia Classic,PRD-0643,SB-031|airasiaclassic,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,ZALORA Credit Card,PRD-0644,SB-031|zaloracreditcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Landmark Anson's Mastercard,PRD-0645,SB-031|landmarkansonsmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,MANGO Mastercard,PRD-0646,SB-031|mangomastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Corporate Card (Peso),PRD-0647,SB-031|corporatecardpeso,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Corporate Card (Dollar),PRD-0648,SB-031|corporatecarddollar,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Personal Loan,PRD-0017,SB-031|personalloan,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-031,Salary Loan,PRD-0649,SB-031|salaryloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-041,All Access Account,PRD-0650,SB-041|allaccessaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-041,Easy Savings Account,PRD-0019,SB-041|easysavingsaccount,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-041,GoalSetter,PRD-0651,SB-041|goalsetter,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-041,World Mastercard,PRD-0652,SB-041|worldmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-041,Platinum Mastercard,PRD-0653,SB-041|platinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-041,Complete Cashback Platinum Mastercard,PRD-0654,SB-041|completecashbackplatinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-041,Gold Mastercard,PRD-0655,SB-041|goldmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-041,Wave Mastercard,PRD-0021,SB-041|wavemastercard,Existing exact or explicitly documented name alias,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-041,Business Express Loan,PRD-0656,SB-041|businessexpressloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-041,Auto Loan,PRD-0657,SB-041|autoloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-041,Home Loan,PRD-0658,SB-041|homeloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,Personal Savings Account,PRD-0659,SB-043|personalsavingsaccount,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,SSS QUICK CARD,PRD-0660,SB-043|sssquickcard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Personal Loan,PRD-0661,SB-043|unionbankpersonalloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,Home Loan,PRD-0662,SB-043|homeloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Rewards Visa Platinum,PRD-0663,SB-043|unionbankrewardsvisaplatinum,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Rewards Platinum Mastercard,PRD-0664,SB-043|unionbankrewardsplatinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Cash Back Visa Platinum,PRD-0665,SB-043|unionbankcashbackvisaplatinum,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Cash Back Titanium Mastercard,PRD-0666,SB-043|unionbankcashbacktitaniummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Miles+ Visa Signature,PRD-0667,SB-043|unionbankmilesvisasignature,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Miles+ World Mastercard,PRD-0668,SB-043|unionbankmilesworldmastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Reserve Visa Infinite,PRD-0669,SB-043|unionbankreservevisainfinite,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Reserve World Elite Mastercard,PRD-0670,SB-043|unionbankreserveworldelitemastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank S&R Visa Platinum,PRD-0671,SB-043|unionbanksrvisaplatinum,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Shell Power Visa Gold,PRD-0672,SB-043|unionbankshellpowervisagold,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Shell Power Visa Platinum,PRD-0673,SB-043|unionbankshellpowervisaplatinum,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Mercury Drug Visa Gold,PRD-0674,SB-043|unionbankmercurydrugvisagold,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank Grab Platinum Mastercard,PRD-0675,SB-043|unionbankgrabplatinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank U Platinum Mastercard,PRD-0676,SB-043|unionbankuplatinummastercard,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-043,UnionBank U Visa Platinum,PRD-0677,SB-043|unionbankuvisaplatinum,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Demand Deposit — Personal,PRD-0232,SB-028|demanddepositpersonal,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Demand Deposit — Corporate,PRD-0233,SB-028|demanddepositcorporate,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Demand Deposit with ATA — Personal,PRD-0234,SB-028|demanddepositwithatapersonal,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Demand Deposit with ATA — Corporate,PRD-0235,SB-028|demanddepositwithatacorporate,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Basic Deposit Account,PRD-0236,SB-028|basicdepositaccount,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Regular Savings — Passbook,PRD-0237,SB-028|regularsavingspassbook,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Regular Savings — ATM,PRD-0238,SB-028|regularsavingsatm,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Corporate,PRD-0239,SB-028|corporate,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Tiered Savings Deposit,PRD-0240,SB-028|tieredsavingsdeposit,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Premium Peso Time Deposit,PRD-0241,SB-028|premiumpesotimedeposit,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,5½ Year Time Deposit,PRD-0242,SB-028|512yeartimedeposit,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Special Time Deposit Account,PRD-0243,SB-028|specialtimedepositaccount,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,FCDU Savings Deposit,PRD-0244,SB-028|fcdusavingsdeposit,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,FCDU Time Deposit,PRD-0245,SB-028|fcdutimedeposit,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Agricultural Loan,PRD-0246,SB-028|agriculturalloan,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Angat Negosyo Loan — Commercial & SME,PRD-0247,SB-028|angatnegosyoloancommercialsme,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Teacher’s Salary Loan,PRD-0248,SB-028|teacherssalaryloan,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Teacher’s Bonus Loan,PRD-0249,SB-028|teachersbonusloan,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Auto Loan,PRD-0250,SB-028|autoloan,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Housing Loan,PRD-0251,SB-028|housingloan,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,LGU Salary Loan,PRD-0252,SB-028|lgusalaryloan,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Cash Secured Loan,PRD-0253,SB-028|cashsecuredloan,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,InstaPay,PRD-0254,SB-028|instapay,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,PESONet,PRD-0255,SB-028|pesonet,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,ECPay,PRD-0256,SB-028|ecpay,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Western Union,PRD-0257,SB-028|westernunion,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-028,Payroll Services,PRD-0258,SB-028|payrollservices,Phase 3 identity reused,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Auto Renew Time Deposit,PRD-0678,SB-009|autorenewtimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Plan Ahead Time Deposit,PRD-0679,SB-009|planaheadtimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,BPI Foreign Currency Time Deposit,PRD-0680,SB-009|bpiforeigncurrencytimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Ka-Negosyo Credit Line,PRD-0681,SB-009|kanegosyocreditline,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Ka-Negosyo SME Loan,PRD-0682,SB-009|kanegosyosmeloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Ka-Negosyo Ready Loan,PRD-0683,SB-009|kanegosyoreadyloan,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-009,Ka-Negosyo SME Loan for Property Acquisition,PRD-0684,SB-009|kanegosyosmeloanforpropertyacquisition,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,One Passbook Investment Account (1PIA),PRD-0685,SB-004|onepassbookinvestmentaccount1pia,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Future Secure Time Deposit,PRD-0686,SB-004|futuresecuretimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Regular Time Deposit,PRD-0687,SB-004|regulartimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,One-year Time Deposit,PRD-0688,SB-004|oneyeartimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,US Dollar Time Deposit,PRD-0689,SB-004|usdollartimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References
+SB-004,Euro Time Deposit,PRD-0690,SB-004|eurotimedeposit,Phase 4 exact bank/name identity,Unmatched aggregates / unnamed records remain unmodified in Original References

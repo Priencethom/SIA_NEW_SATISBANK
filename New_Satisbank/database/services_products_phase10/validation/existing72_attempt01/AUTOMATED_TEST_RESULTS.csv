@@ -1,0 +1,72 @@
+check,result,detail
+Unapproved live writes are refused,PASS,"{""error_type"": ""PermissionError"", ""code"": null}"
+Fresh protected backup restores exactly,PASS,"{""objects"": 43}"
+Native MariaDB version identified,PASS,null
+Proposed migration applies on isolated schema,PASS,null
+Migration rerun is idempotent,PASS,null
+Empty migration rollback restores original schema,PASS,null
+Injected mid-import error rolls back entire transaction,PASS,"{""error_type"": ""RuntimeError"", ""code"": null}"
+Failure leaves all original and audit records unchanged,PASS,null
+Dry-run imported 1943 stage records,PASS,null
+All 517 product evidence versions retained,PASS,null
+Existing product IDs reused without overwriting,PASS,null
+93 supported rate records imported,PASS,null
+462 supported fee/balance records imported,PASS,null
+222 source-file IDs remapped,PASS,null
+Source-evidence IDs remapped,PASS,null
+49 bank references imported without identity mutations,PASS,null
+"Users, preferences, bookmarks, comparisons, identities and taxonomy preserved",PASS,null
+No original rows removed,PASS,null
+Every pre-existing row remains byte-equivalent in value,PASS,null
+All native database foreign keys have zero orphans,PASS,97
+Canonical bank count remains 49,PASS,null
+No publication proof promoted to operational VERIFIED,PASS,null
+No personal financial fields sourced from unverified data,PASS,null
+Category mappings use existing canonical IDs only,PASS,null
+Agricultural/payroll/unspecified loan categories never forced,PASS,null
+Repeat import is a no-op,PASS,null
+Rollback refuses a modified imported row,PASS,"{""error_type"": ""RuntimeError"", ""code"": null}"
+Rollback refuses later dependent records,PASS,"{""error_type"": ""IntegrityError"", ""code"": 1451}"
+Blocked rollback is atomic,PASS,null
+Successful rollback restores every original record and schema,PASS,null
+Rollback preserves its audit history,PASS,null
+Rollback deletes only owned imports,PASS,null
+Nonempty audit migration cannot be dropped,PASS,"{""error_type"": ""RuntimeError"", ""code"": null}"
+Rolled-back package cannot silently reactivate,PASS,"{""error_type"": ""RuntimeError"", ""code"": null}"
+All four eligible retrieval services exclude unreleased disclosures,PASS,null
+Onboarding retains 49 banks and 17 service choices,PASS,null
+Flask connection target is isolated,PASS,null
+Dashboard route renders after staging import,PASS,"{""status"": 200}"
+Dashboard response has security headers,PASS,null
+Comparison route renders after staging import,PASS,"{""status"": 200}"
+Comparison explains unavailable/unverified information,PASS,null
+Comparison response has security headers,PASS,null
+Analytics route renders after staging import,PASS,"{""status"": 200}"
+Analytics response has security headers,PASS,null
+Recommendations route renders after staging import,PASS,"{""status"": 200}"
+Recommendations explains unavailable/unverified information,PASS,null
+Recommendations response has security headers,PASS,null
+Bank Profile route renders after staging import,PASS,"{""status"": 200}"
+Bank Profile explains unavailable/unverified information,PASS,null
+Bank Profile response has security headers,PASS,null
+Onboarding Questionnaire route renders after staging import,PASS,"{""status"": 200}"
+Onboarding Questionnaire response has security headers,PASS,null
+Questionnaire saves only isolated fixture preferences,PASS,null
+Questionnaire canonical service ID round trip,PASS,null
+Questionnaire owner tampering rejected,PASS,null
+Comparison SQL-like bank input rejected,PASS,null
+Survey POST without CSRF rejected,PASS,null
+Preference synchronization /dashboard,PASS,null
+Preference synchronization /recommendations,PASS,null
+Verified financial test fixtures appear through release views,PASS,null
+Explicit verified zero fee remains zero,PASS,null
+Comparable verified fixture rates support financial matching,PASS,null
+Financial recommendation excludes evidence_status=CORROBORATED,PASS,null
+Financial recommendation excludes effective_date=None,PASS,null
+Financial recommendation excludes currency=None,PASS,null
+Financial recommendation excludes rate_period=MONTHLY,PASS,null
+Financial recommendation excludes valid_until=2026-11-28,PASS,null
+Comparison renders eligible verified fixture disclosures,PASS,null
+Bank Profile renders eligible verified fixture disclosures,PASS,null
+Test-positive financial values remain isolated,PASS,null
+Unexpected harness/runtime error,FAIL,"{""type"": ""KeyError"", ""errno"": null, ""frames"": [[""existing72_phase10.py"", 207, ""main""], [""existing72_phase10.py"", 198, ""final_integrity""]]}"

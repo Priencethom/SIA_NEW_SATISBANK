@@ -1,0 +1,50 @@
+﻿bank_id,bank_name,classification,branches_before,branches_after,map_ready,coverage_status,note,map_ready_before,unmapped
+SB-001,ASENSO Rural Bank of Bautista,Rural Bank,1,1,1,Branch records present,Not an exhaustive branch inventory,1,0
+SB-002,Asia United Bank,Commercial Bank,1,1,1,Branch records present,Not an exhaustive branch inventory,1,0
+SB-003,Banco Sual,Rural Bank,1,1,1,Branch records present,Not an exhaustive branch inventory,1,0
+SB-004,Bank of Commerce,Commercial Bank,0,3,3,Branch records present,Not an exhaustive branch inventory,3,0
+SB-005,Bayanihan Bank,Rural Bank,0,0,0,No local branch established in this dataset,Not an exhaustive branch inventory,0,0
+SB-006,BDO Network Bank,Thrift Bank,1,1,0,Branch records present,Not an exhaustive branch inventory,0,1
+SB-007,BDO Unibank,Universal Bank,3,3,3,Branch records present,Not an exhaustive branch inventory,3,0
+SB-008,BHF Rural Bank,Rural Bank,6,6,3,Branch records present,Not an exhaustive branch inventory,3,3
+SB-009,BPI,Universal Bank,11,11,8,Branch records present,Not an exhaustive branch inventory,8,3
+SB-010,Camiling Rural Bank,Rural Bank,0,0,0,No local branch established in this dataset,Not an exhaustive branch inventory,0,0
+SB-011,China Bank Savings,Thrift Bank,0,3,1,Branch records present,Not an exhaustive branch inventory,1,2
+SB-012,China Banking Corp.,Universal Bank,1,1,1,Branch records present,Not an exhaustive branch inventory,1,0
+SB-013,City Savings Bank,Thrift Bank,0,0,0,No local branch established in this dataset,Not an exhaustive branch inventory,0,0
+SB-014,Citystate Savings Bank,Thrift Bank,0,1,0,Branch records present,Not an exhaustive branch inventory,0,1
+SB-015,CSFirst Bank,Rural Bank,1,1,1,Branch records present,Not an exhaustive branch inventory,1,0
+SB-016,EastWest Bank,Commercial Bank,8,8,1,Branch records present,Not an exhaustive branch inventory,1,7
+SB-017,FICOBank,Cooperative Bank,0,4,1,Branch records present,Not an exhaustive branch inventory,1,3
+SB-018,GM Bank,Rural Bank,0,6,3,Branch records present,Not an exhaustive branch inventory,2,3
+SB-019,Ilocos Consolidated Cooperative Bank,Cooperative Bank,2,2,1,Branch records present,Not an exhaustive branch inventory,1,1
+SB-020,Land Bank of the Philippines,Universal Bank,2,2,2,Branch records present,Not an exhaustive branch inventory,2,0
+SB-021,Malayan Bank,Thrift Bank,0,0,0,No local branch established in this dataset,Not an exhaustive branch inventory,0,0
+SB-022,Maybank Philippines,Commercial Bank,2,2,2,Branch records present,Not an exhaustive branch inventory,2,0
+SB-023,Metrobank,Universal Bank,3,3,3,Branch records present,Not an exhaustive branch inventory,3,0
+SB-024,Pangasinan Bank,Rural Bank,5,5,1,Branch records present,Not an exhaustive branch inventory,1,4
+SB-025,Philippine Business Bank,Thrift Bank,0,0,0,No local branch established in this dataset,Not an exhaustive branch inventory,0,0
+SB-026,Philippine National Bank,Universal Bank,3,3,2,Branch records present,Not an exhaustive branch inventory,2,1
+SB-027,Philtrust Bank,Commercial Bank,0,1,1,Branch records present,Not an exhaustive branch inventory,1,0
+SB-028,Producers Bank,Thrift Bank,36,36,12,Branch records present,Not an exhaustive branch inventory,12,24
+SB-029,PSBank,Thrift Bank,1,1,1,Branch records present,Not an exhaustive branch inventory,1,0
+SB-030,Queen City Development Bank,Thrift Bank,0,0,0,No local branch established in this dataset,Not an exhaustive branch inventory,0,0
+SB-031,RCBC,Universal Bank,2,2,2,Branch records present,Not an exhaustive branch inventory,2,0
+SB-032,Rural Bank of Alaminos,Rural Bank,1,1,1,Branch records present,Not an exhaustive branch inventory,1,0
+SB-033,Rural Bank of Anda,Rural Bank,1,1,0,Branch records present,Not an exhaustive branch inventory,0,1
+SB-034,Rural Bank of Angeles,Rural Bank,1,1,0,Branch records present,Not an exhaustive branch inventory,0,1
+SB-035,Rural Bank of Balungao,Rural Bank,2,2,2,Branch records present,Not an exhaustive branch inventory,2,0
+SB-036,Rural Bank of Bayambang,Rural Bank,1,1,1,Branch records present,Not an exhaustive branch inventory,1,0
+SB-037,Rural Bank of Bolinao,Rural Bank,0,0,0,No local branch established in this dataset,Not an exhaustive branch inventory,0,0
+SB-038,Rural Bank of Central Pangasinan,Rural Bank,9,9,7,Branch records present,Not an exhaustive branch inventory,7,2
+SB-039,Rural Bank of Mangaldan,Rural Bank,4,4,4,Branch records present,Not an exhaustive branch inventory,4,0
+SB-040,Rural Bank of Rosario,Rural Bank,0,4,0,Branch records present,Not an exhaustive branch inventory,0,4
+SB-041,Security Bank,Universal Bank,0,4,1,Branch records present,Not an exhaustive branch inventory,0,3
+SB-042,Summit Bank,Rural Bank,0,0,0,No local branch established in this dataset,Not an exhaustive branch inventory,0,0
+SB-043,UnionBank,Universal Bank,0,0,0,No local branch established in this dataset,Not an exhaustive branch inventory,0,0
+SB-044,GoTyme Bank Corporation,Digital Bank,0,0,0,No local branch established in this dataset,Digital bank; do not infer physical branch from partner outlet,0,0
+SB-045,"Maya Bank, Inc.",Digital Bank,0,0,0,No local branch established in this dataset,Digital bank; do not infer physical branch from partner outlet,0,0
+SB-046,"Overseas Filipino Bank, Inc.",Digital Bank,0,0,0,No local branch established in this dataset,Digital bank; do not infer physical branch from partner outlet,0,0
+SB-047,"Tonik Digital Bank, Inc.",Digital Bank,0,0,0,No local branch established in this dataset,Digital bank; do not infer physical branch from partner outlet,0,0
+SB-048,Union Digital Bank,Digital Bank,0,0,0,No local branch established in this dataset,Digital bank; do not infer physical branch from partner outlet,0,0
+SB-049,"UNObank, Inc.",Digital Bank,0,0,0,No local branch established in this dataset,Digital bank; do not infer physical branch from partner outlet,0,0

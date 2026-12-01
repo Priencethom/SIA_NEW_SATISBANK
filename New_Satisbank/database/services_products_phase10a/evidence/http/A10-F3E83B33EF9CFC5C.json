@@ -1,0 +1,38 @@
+{
+  "URL": "https://www.malayanbank.com/Personal_Loans.html",
+  "Bank_IDs": [
+    "SB-021"
+  ],
+  "Source_Keys": [
+    "P4|S4-F3E83B33EF9C"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "671081c646630a16237dd9b34f71430daa0abaafa78cf135e32394a5489f614d"
+  ],
+  "Evidence_ID": "A10-F3E83B33EF9CFC5C",
+  "Access_UTC": "2026-11-29T10:28:19.005221+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.malayanbank.com/Personal_Loans.html",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Thu, 22 Oct 2026 06:50:38 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-F3E83B33EF9CFC5C.html",
+  "Archive_SHA256": "9fdd8dcf491d4ae202fe225f8a08a82f00b98876239b8174016c893b67632257",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-F3E83B33EF9CFC5C.txt",
+  "Text_SHA256": "ec316a0275924503cd19fc4fb2953950ff16a371524af6ed152e4f8a4d683bcd",
+  "Bytes": 36404,
+  "Text_Characters": 3280,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-F3E83B33EF9CFC5C",
+  "Original Phase10 URL": "https://www.malayanbank.com/Personal_Loans.html"
+}

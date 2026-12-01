@@ -1,0 +1,10 @@
+{
+  "database/enhancements/comparison_redesign/layout_adjustment/port5000_refresh.stderr.log": {
+    "before_sha256": "e35c8b4581913060e92ff086e0fe817b843c891988a4c1250de1f4c86923eca8",
+    "after_sha256": "ff987956d80c4278e3ab35a04ca103cf74aa0437708e516c3e8e9d86e2196e79",
+    "append_only": true,
+    "baseline_bytes": 17628,
+    "appended_bytes": 22349,
+    "explanation": "A previously running local launcher appended runtime activity. Historical bytes retained; no original report rewritten."
+  }
+}

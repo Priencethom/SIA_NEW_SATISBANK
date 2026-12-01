@@ -1,0 +1,42 @@
+[
+  {
+    "Metric": "Claims reviewed",
+    "Count": 5458,
+    "Definition": "Every Phase6claim, including historical/unresolved/duplicates"
+  },
+  {
+    "Metric": "Unique claims",
+    "Count": 5428,
+    "Definition": "Exact duplicate links retained, excluded only from status metrics"
+  },
+  {
+    "Metric": "Phase7verified unique claims",
+    "Count": 1190,
+    "Definition": "Official scoped value+sourcehash+locator+product identity; period gate on rates; published disclosure only"
+  },
+  {
+    "Metric": "Previouslyverified downgraded",
+    "Count": 1942,
+    "Definition": "No longer counts as verified when support/semantic gates fail"
+  },
+  {
+    "Metric": "Bankclassificationconflicts",
+    "Count": 4,
+    "Definition": "Official archived BSP vs unchanged canonical master"
+  },
+  {
+    "Metric": "Issues reassessed",
+    "Count": 13832,
+    "Definition": "Overlapping cohorts retained; not unique missing financial facts"
+  },
+  {
+    "Metric": "FreshpublicGETattempts",
+    "Count": 48,
+    "Definition": "Response archived; HTTP200doesnotmeanverified"
+  },
+  {
+    "Metric": "Database operational readiness",
+    "Count": 0,
+    "Definition": "No liveMySQLtest/import; adapter, review and evidence-validity requirements remain"
+  }
+]

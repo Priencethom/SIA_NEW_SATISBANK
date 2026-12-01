@@ -1,0 +1,530 @@
+/* ---------- Header ---------- */
+.top-header {
+    width: 100%;
+    height: 88px;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: #F7F9FC;
+    border-bottom: 1px solid rgba(153, 177, 212, 0.25);
+}
+
+.header-page-info h1 {
+    color: #111827;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.header-page-info p {
+    margin-top: 4px;
+    color: #727783;
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: 400;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Notification */
+.notification-btn {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+    background: #f7f8fb;
+    color: #7180a0;
+    font-size: 20px;
+    box-shadow:
+        5px 5px 10px rgba(148, 163, 184, 0.22),
+        -4px -4px 9px rgba(255, 255, 255, 0.95);
+    transition:
+        transform 0.2s ease,
+        filter 0.2s ease;
+}
+
+.notification-dot {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 9px;
+    height: 9px;
+    border: 2px solid #f7f8fb;
+    border-radius: 50%;
+    background: #2f6feb;
+}
+
+/* Profile */
+.profile-chip {
+    width: max-content;
+    min-width: 0;
+    height: 40px;
+    padding: 3px 12px 3px 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #ffffff;
+    border-radius: 24px;
+    background: #f7f8fb;
+    color: #111827;
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow:
+        5px 5px 10px rgba(148, 163, 184, 0.22),
+        -4px -4px 9px rgba(255, 255, 255, 0.95);
+    transition:
+        transform 0.2s ease,
+        filter 0.2s ease;
+}
+
+.profile-avatar {
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    object-fit: cover;
+    border: none;
+    border-radius: 50%;
+    box-shadow: none;
+}
+
+/* Hover and press effects */
+.notification-btn:hover,
+.profile-chip:hover {
+    filter: brightness(0.99);
+    transform: translateY(-1px);
+    box-shadow:
+        7px 7px 13px rgba(148, 163, 184, 0.26),
+        -5px -5px 11px rgba(255, 255, 255, 0.98);
+}
+
+.notification-btn:active,
+.profile-chip:active {
+    transform: translateY(1px);
+    box-shadow:
+        inset 3px 3px 7px rgba(148, 163, 184, 0.18),
+        inset -3px -3px 7px rgba(255, 255, 255, 0.96);
+}
+
+/* Smaller screens */
+@media (max-width: 850px) {
+    .top-header {
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .header-page-info h1 {
+        font-size: 24px;
+    }
+
+    .header-page-info p {
+        font-size: 13px;
+    }
+
+    .notification-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .profile-chip {
+        height: 40px;
+        padding: 3px;
+    }
+
+    .profile-chip span {
+        display: none;
+    }
+
+    .profile-avatar {
+        width: 32px;
+        height: 32px;
+        flex-basis: 32px;
+    }
+}
+
+/* ---------- Notification Dropdown ---------- */
+.notification-wrapper {
+    position: relative;
+}
+
+.notification-btn {
+    cursor: pointer;
+}
+
+.notification-btn:focus-visible,
+.notification-action:focus-visible,
+.notification-footer:focus-visible {
+    outline: 3px solid rgba(47, 111, 235, 0.35);
+    outline-offset: 3px;
+}
+
+.notification-menu {
+    position: absolute;
+    top: calc(100% + 16px);
+    right: 0;
+    z-index: 1000;
+    width: 260px;
+    overflow: visible;
+    border: 1px solid #e7ecf4;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 16px 34px rgba(15, 23, 42, 0.16);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-8px);
+    transition:
+        opacity 0.2s ease,
+        transform 0.2s ease,
+        visibility 0.2s ease;
+}
+
+.notification-menu::before {
+    position: absolute;
+    top: -9px;
+    right: 12px;
+    width: 16px;
+    height: 16px;
+    border-top: 1px solid #e7ecf4;
+    border-left: 1px solid #e7ecf4;
+    background: #ffffff;
+    content: "";
+    transform: rotate(45deg);
+}
+
+.notification-wrapper.is-open .notification-menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.notification-wrapper.is-open .notification-btn {
+    color: #2f6feb;
+    background: #f1f5ff;
+}
+
+.notification-wrapper.is-open .notification-dot {
+    opacity: 0;
+}
+
+.notification-menu-header {
+    position: relative;
+    padding: 16px;
+    border-bottom: 1px solid #eef1f5;
+}
+
+.notification-menu-header h2 {
+    margin: 0;
+    color: #162c63;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.notification-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.notification-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 10px;
+    padding: 14;
+    border-bottom: 1px solid #eef1f5;
+}
+
+.notification-item:last-child {
+    border-bottom: 0;
+}
+
+.notification-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 24px;
+}
+
+.notification-icon--alert {
+    color: #f04438;
+    background: #fff0ef;
+}
+
+.notification-icon--complete {
+    color: #2f6feb;
+    background: #edf3ff;
+}
+
+.notification-icon--recommendation {
+    color: #12a965;
+    background: #edfcf4;
+}
+
+.notification-content {
+    min-width: 0;
+    padding-right: 0;
+   
+}
+
+.notification-title {
+    margin: 0 0 4px;
+    color: #162c63;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.notification-description {
+    margin: 0 0 9px;
+    color: #7180a0;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.notification-time {
+    position: static;
+    top: 18px;
+    right: 20px;
+    color: #8b97ae;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+    display: block;
+    margin-bottom: 4px;
+    line-height: 1.2;
+    text-align: right;
+}
+
+.notification-action {
+    min-height: 30px;
+    padding: 0 10px;
+    border: 2px solid currentColor;
+    border-radius: 7px;
+    background: #ffffff;
+    color: inherit;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    white-space: nowrap;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.notification-action:hover {
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.notification-action--alert {
+    color: #f04438;
+}
+
+.notification-action--alert:hover {
+    background: #f04438;
+}
+
+.notification-action--complete {
+    color: #2f6feb;
+}
+
+.notification-action--complete:hover {
+    background: #2f6feb;
+}
+
+.notification-action--recommendation {
+    color: #12a965;
+}
+
+.notification-action--recommendation:hover {
+    background: #12a965;
+}
+
+.notification-footer {
+    width: 100%;
+    min-height: 52px;
+    border: 0;
+    border-top: 1px solid #eef1f5;
+    border-radius: 0 0 14px 14px;
+    background: #ffffff;
+    color: #2f6feb;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.notification-footer:hover {
+    background: #f7f9fc;
+}
+
+@media (max-width: 520px) {
+    .notification-menu {
+        position: fixed;
+        top: 76px;
+        right: 12px;
+        width: calc(100vw - 24px);
+        max-height: calc(100vh - 92px);
+        overflow-y: auto;
+    }
+
+    .notification-menu::before {
+        display: none;
+    }
+
+    .notification-item {
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .notification-time {
+        top: 17px;
+        right: 16px;
+    }
+
+    .notification-content {
+        padding-right: 44px;
+    }
+
+    .notification-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 27px;
+    }
+}
+
+/* ---------- Compact 260px Notification Layout ---------- */
+/* Keeps the desktop-style arrangement from the reference: time at top-right,
+   icon on the left, content in the middle, and action below the description. */
+.notification-menu {
+    width: 260px;
+}
+
+.notification-menu-header {
+    padding: 16px 18px;
+}
+
+.notification-menu-header h2 {
+    font-size: 17px;
+}
+
+.notification-item {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 10px;
+    padding: 14px;
+}
+
+.notification-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    font-size: 24px;
+}
+
+.notification-content {
+    min-width: 0;
+    padding-right: 0;
+}
+
+.notification-title {
+    box-sizing: border-box;
+    min-height: 17px;
+    margin: 0 0 4px;
+    padding-right: 44px;
+    color: #162c63;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.28;
+}
+
+.notification-description {
+    margin: 0 0 10px;
+    color: #7180a0;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.42;
+}
+
+.notification-time {
+    position: absolute;
+    top: 16px;
+    right: 14px;
+    display: block;
+    margin: 0;
+    color: #8b97ae;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.notification-action {
+    min-height: 31px;
+    padding: 0 11px;
+    border-radius: 7px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.notification-footer {
+    min-height: 50px;
+    font-size: 13px;
+}
+
+/* Keep the same compact proportions on narrow screens. */
+@media (max-width: 520px) {
+    .notification-menu {
+        position: fixed;
+        top: 76px;
+        right: 12px;
+        width: min(260px, calc(100vw - 24px));
+        max-height: calc(100vh - 92px);
+        overflow-y: auto;
+    }
+
+    .notification-item {
+        grid-template-columns: 42px minmax(0, 1fr);
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .notification-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 24px;
+    }
+
+    .notification-content {
+        padding-right: 0;
+    }
+
+    .notification-time {
+        position: absolute;
+        top: 16px;
+        right: 14px;
+        margin: 0;
+    }
+}
+

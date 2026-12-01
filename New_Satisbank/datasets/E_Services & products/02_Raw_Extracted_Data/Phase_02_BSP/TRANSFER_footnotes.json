@@ -1,0 +1,162 @@
+[
+  {
+    "Page": 1,
+    "Footnote": 1,
+    "Text": "BSFIs who explicitly stated waiving of fees, FREE, or P0.00 in their disclosures, and ranked in increasing average fees for individual clients."
+  },
+  {
+    "Page": 1,
+    "Footnote": 2,
+    "Text": "[PESONet] For corporate clients, P15.00 per successful single transaction via weAccess; P10.00 per successful bulk transaction."
+  },
+  {
+    "Page": 1,
+    "Footnote": 3,
+    "Text": "[PN/IP] Clients with proprietary front-end system or those API-based clients are charged separate integration fees."
+  },
+  {
+    "Page": 1,
+    "Footnote": 4,
+    "Text": "[PN/IP] For corporate clients, fees vary based on account channels."
+  },
+  {
+    "Page": 1,
+    "Footnote": 5,
+    "Text": "[PESONet] Fees vary based on the transaction amount. | [InstaPay] Due to a system limitation, a P0.01 transfer fee will be charged but will be refunded on the client’s account on the next banking day."
+  },
+  {
+    "Page": 2,
+    "Footnote": 6,
+    "Text": "[PN/IP] No transaction limit."
+  },
+  {
+    "Page": 2,
+    "Footnote": 7,
+    "Text": "[PN/IP] PESONet and InstaPay transfers (for corporate clients) are FREE until further notice."
+  },
+  {
+    "Page": 2,
+    "Footnote": 8,
+    "Text": "BSFIs who indicated fee ranges in their disclosures that include P0.00 under certain conditions."
+  },
+  {
+    "Page": 2,
+    "Footnote": 9,
+    "Text": "[PN/IP] For corporate clients, fees vary based on the internet banking facility."
+  },
+  {
+    "Page": 2,
+    "Footnote": 10,
+    "Text": "[PN/IP] For corporate clients, fees vary based on account channels."
+  },
+  {
+    "Page": 2,
+    "Footnote": 11,
+    "Text": "[InstaPay] First 2 transactions are free; P10.00 will be charged per transaction thereafter."
+  },
+  {
+    "Page": 2,
+    "Footnote": 12,
+    "Text": "[PESONet] For individual clients, fees vary based on the account type."
+  },
+  {
+    "Page": 2,
+    "Footnote": 13,
+    "Text": "[PESONet] Value-based tiering is assumed."
+  },
+  {
+    "Page": 2,
+    "Footnote": 14,
+    "Text": "[PESONet] Value-based tiering is assumed."
+  },
+  {
+    "Page": 2,
+    "Footnote": 15,
+    "Text": "[PESONet] Value-based tiering is assumed."
+  },
+  {
+    "Page": 2,
+    "Footnote": 16,
+    "Text": "[InstaPay] 20 free transfers per month, P9.00 on the succeeding transfers starting on the 21st."
+  },
+  {
+    "Page": 2,
+    "Footnote": 17,
+    "Text": "[PESONet] Fees vary based on the account type."
+  },
+  {
+    "Page": 3,
+    "Footnote": 18,
+    "Text": "[PESONet] The all-in PESONet transaction fee is dependent on the tier that each corporate customer belongs to."
+  },
+  {
+    "Page": 3,
+    "Footnote": 19,
+    "Text": "[PESONet] Fees vary based on the transaction amount."
+  },
+  {
+    "Page": 3,
+    "Footnote": 20,
+    "Text": "[PESONet] Fees vary based on the account type."
+  },
+  {
+    "Page": 3,
+    "Footnote": 21,
+    "Text": "[InstaPay] 1.8% of the transaction amount, applicable only to P2Micro Merchant Transaction with more than P500.00 amount of transactions and P2Merchant Transaction regardless of the amount using the QR Ph Facility, is charged to the merchant."
+  },
+  {
+    "Page": 3,
+    "Footnote": 22,
+    "Text": "[PESONet] For corporate clients, fees vary based on the transaction amount."
+  },
+  {
+    "Page": 3,
+    "Footnote": 23,
+    "Text": "[InstaPay] Fees vary based on the account type."
+  },
+  {
+    "Page": 3,
+    "Footnote": 24,
+    "Text": "[PESONet] Fees vary based on the transaction amount."
+  },
+  {
+    "Page": 3,
+    "Footnote": 25,
+    "Text": "[PESONet] P30.00 fee per P20,000.00 transaction but not to exceed P100,000.00 per day."
+  },
+  {
+    "Page": 3,
+    "Footnote": 26,
+    "Text": "[PESONet] Fees vary based on the transaction amount."
+  },
+  {
+    "Page": 4,
+    "Footnote": 27,
+    "Text": "[PESONet] Value-based tiering is assumed."
+  },
+  {
+    "Page": 4,
+    "Footnote": 28,
+    "Text": "[PESONet] Value-based tiering is assumed."
+  },
+  {
+    "Page": 4,
+    "Footnote": 29,
+    "Text": "[PESONet] Fees vary based on the transaction amount."
+  },
+  {
+    "Page": 4,
+    "Footnote": 30,
+    "Text": "[InstaPay] 1 free transfer per month for users."
+  },
+  {
+    "Page": 4,
+    "Footnote": 31,
+    "Text": "[InstaPay] For corporate clients, fees vary based on account type."
+  },
+  {
+    "Page": 4,
+    "Footnote": 32,
+    "Text": "[PN/IP] Fees excluding VAT."
+  }
+]

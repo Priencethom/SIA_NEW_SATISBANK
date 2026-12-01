@@ -1,0 +1,46 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Refinancing of similar loans and mortgages – REM take out from other banks or financing\r\n                                companies",
+    "Rows": [
+      [
+        "Purpose",
+        "Maximum Term of Loan"
+      ],
+      [
+        "Purchase of Lot",
+        "Max of 15 years"
+      ],
+      [
+        "House Construction",
+        "Max of 15 years"
+      ],
+      [
+        "Purchase of house and lot",
+        "Max of 15 years"
+      ],
+      [
+        "Loan take-out",
+        "Max of 15 years"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Available to companies with payroll accounts with the Bank. Loan amortizations shall be via salary\r\n                        deductions.",
+    "Rows": [
+      [
+        "Term of Loan",
+        ""
+      ],
+      [
+        "Minimum term:",
+        "12 months"
+      ],
+      [
+        "Maximum term:",
+        "36 months"
+      ]
+    ]
+  }
+]

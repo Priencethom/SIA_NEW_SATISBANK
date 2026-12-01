@@ -1,0 +1,147 @@
+[
+  {
+    "Test": "Exactly canonical six",
+    "Result": "PASS",
+    "Detail": "SB-044–SB-049, no extra bank added"
+  },
+  {
+    "Test": "BSP identity matches",
+    "Result": "PASS",
+    "Detail": "All six literal legal names in archivedBSPPDF7"
+  },
+  {
+    "Test": "PDIC independent matches",
+    "Result": "PASS",
+    "Detail": "Directory asof15April2026"
+  },
+  {
+    "Test": "No duplicate product IDs",
+    "Result": "PASS",
+    "Detail": "Aggregates retained only as legacy"
+  },
+  {
+    "Test": "No duplicate bank/product names",
+    "Result": "PASS",
+    "Detail": "Distinct family/variants"
+  },
+  {
+    "Test": "Prior ID registry preserved",
+    "Result": "PASS",
+    "Detail": "Phase4 reservations unchanged in copied registry"
+  },
+  {
+    "Test": "New IDs above prior maximum",
+    "Result": "PASS",
+    "Detail": "Original IDs reused; new allocation>=691"
+  },
+  {
+    "Test": "Canonical product FKs",
+    "Result": "PASS",
+    "Detail": "No orphan bank"
+  },
+  {
+    "Test": "Product record FKs",
+    "Result": "PASS",
+    "Detail": "All facts/rates/fees/services join catalog"
+  },
+  {
+    "Test": "All sources and locators",
+    "Result": "PASS",
+    "Detail": "Evidence references required"
+  },
+  {
+    "Test": "Unique facts IDs",
+    "Result": "PASS",
+    "Detail": "Fact_ID"
+  },
+  {
+    "Test": "Unique rates IDs",
+    "Result": "PASS",
+    "Detail": "Rate_ID"
+  },
+  {
+    "Test": "Unique fees IDs",
+    "Result": "PASS",
+    "Detail": "Fee_ID"
+  },
+  {
+    "Test": "Unique services IDs",
+    "Result": "PASS",
+    "Detail": "Service_ID"
+  },
+  {
+    "Test": "Source archive SHA256",
+    "Result": "PASS",
+    "Detail": "Full direct archives and partial browser bundles verified"
+  },
+  {
+    "Test": "No expired promo in regular view",
+    "Result": "PASS",
+    "Detail": "UNOOct31expiry excluded"
+  },
+  {
+    "Test": "No unresolved rates in regular view",
+    "Result": "PASS",
+    "Detail": "Conflicted boostedMaya/illustrations/conditional bonus excluded"
+  },
+  {
+    "Test": "No annual/monthly conflation",
+    "Result": "PASS",
+    "Detail": "Maya0.83monthlyadd-on and1.4monthlyEIR"
+  },
+  {
+    "Test": "UNO whole balance tiers",
+    "Result": "PASS",
+    "Detail": "3/3.5/1% tier selection applies entire balance"
+  },
+  {
+    "Test": "Maya Goals marginal dated promo",
+    "Result": "PASS",
+    "Detail": "4/4.5/5/6.5/8% per portion, not8% whole account"
+  },
+  {
+    "Test": "Tonik supersession and bonus separation",
+    "Result": "PASS",
+    "Detail": "Aug24base schedule only; conditional1pp not unconditional5%"
+  },
+  {
+    "Test": "OFBank planned loan preserved",
+    "Result": "PASS",
+    "Detail": "No OFBank own-loan product invented"
+  },
+  {
+    "Test": "UNO temporary suspensions preserved",
+    "Result": "PASS",
+    "Detail": "Cash-in and GetCash"
+  },
+  {
+    "Test": "UnionDigital pending integration",
+    "Result": "PASS",
+    "Detail": "No completed merger/closure assertion"
+  },
+  {
+    "Test": "Wallet and bank distinction",
+    "Result": "PASS",
+    "Detail": "MayaBank vs MayaPhilippines; GCash not new bank"
+  },
+  {
+    "Test": "Protected input baseline",
+    "Result": "PASS",
+    "Detail": "Original workbook, canonical backup, Phase4registry/workbook/report"
+  },
+  {
+    "Test": "Workbook ZIP CRC",
+    "Result": "PASS",
+    "Detail": "All XLSX members readable"
+  },
+  {
+    "Test": "Workbook row counts",
+    "Result": "PASS",
+    "Detail": "Every output table read back"
+  },
+  {
+    "Test": "Workbook contains no formulas",
+    "Result": "PASS",
+    "Detail": "Literal source text only, no macros/external links"
+  }
+]

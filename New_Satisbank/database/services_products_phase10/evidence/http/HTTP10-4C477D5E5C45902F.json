@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.bpi.com.ph/sme-banking/loans/sme-term-loan",
+  "Bank_IDs": [
+    "SB-009"
+  ],
+  "Source_Keys": [
+    "P4|S4-4C477D5E5C45"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "334ea08a881e2647749ea082c19146d9eebf5673b0bdd93cfff6caaff63d9418"
+  ],
+  "Evidence_ID": "HTTP10-4C477D5E5C45902F",
+  "Access_UTC": "2026-11-29T10:28:27.921966+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bpi.com.ph/sme-banking/loans/sme-term-loan",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 06:21:43 GMT",
+  "HTTP_ETag": "\"3b4a2-661644e9578f9\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-4C477D5E5C45902F.html",
+  "Archive_SHA256": "334ea08a881e2647749ea082c19146d9eebf5673b0bdd93cfff6caaff63d9418",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-4C477D5E5C45902F.txt",
+  "Text_SHA256": "3cfcc5dea95bbdd45aac1a0c1f0ed33662d19ad9b85e4efb1d7880f23b3b64e3",
+  "Bytes": 242850,
+  "Text_Characters": 7863,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

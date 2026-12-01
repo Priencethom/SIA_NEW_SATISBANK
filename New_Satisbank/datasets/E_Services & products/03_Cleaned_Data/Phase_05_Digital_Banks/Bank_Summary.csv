@@ -1,0 +1,7 @@
+Bank_ID,Bank_Name,Product_Count,Rate_Count,Fee_Count,Requirement_Cells_Captured,Requirement_Denominator,Capture_Not_Completeness
+SB-044,GoTyme Bank Corporation,4,2,6,10,15,"Includes historical, conditional and conflicted evidence; not a verification score"
+SB-045,"Maya Bank, Inc.",9,26,9,14,15,"Includes historical, conditional and conflicted evidence; not a verification score"
+SB-046,"Overseas Filipino Bank, Inc.",3,10,11,9,15,"Includes historical, conditional and conflicted evidence; not a verification score"
+SB-047,"Tonik Digital Bank, Inc.",6,18,11,15,15,"Includes historical, conditional and conflicted evidence; not a verification score"
+SB-048,Union Digital Bank,6,31,7,12,15,"Includes historical, conditional and conflicted evidence; not a verification score"
+SB-049,"UNObank, Inc.",4,20,10,14,15,"Includes historical, conditional and conflicted evidence; not a verification score"

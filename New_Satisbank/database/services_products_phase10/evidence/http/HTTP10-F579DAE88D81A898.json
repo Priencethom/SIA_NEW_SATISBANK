@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.producersbank.com.ph/",
+  "Bank_IDs": [
+    "SB-028"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-F579DAE88D81A898",
+  "Access_UTC": "2026-11-29T10:28:36.857278+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.producersbank.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-F579DAE88D81A898.html",
+  "Archive_SHA256": "55169282ac29647ff7272c9affff8483ce206e7cd617729de5f94f15bf4ef3b0",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-F579DAE88D81A898.txt",
+  "Text_SHA256": "ffbcd71d40debb9cbfbc7aabc8158d0584899b6f81b22fe5783d00c08f81403c",
+  "Bytes": 92032,
+  "Text_Characters": 8547,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

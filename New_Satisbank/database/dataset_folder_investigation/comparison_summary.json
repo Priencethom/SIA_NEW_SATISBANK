@@ -1,0 +1,77 @@
+{
+  "date": "2026-11-28 Asia/Taipei",
+  "former_folder_exists": false,
+  "former_noncache_files": 144,
+  "former_noncache_matches_updated_1": 144,
+  "former_cache_files": 1,
+  "folder_files": {
+    "current_import_source": 144,
+    "updated_1": 144,
+    "updated_2": 164
+  },
+  "comparison_statuses": {
+    "Unchanged": 142,
+    "Added in updated_2": 20,
+    "Modified": 2
+  },
+  "tabular_tables": 582,
+  "exact_duplicate_file_groups": 143,
+  "tables_with_internal_duplicates": 1,
+  "duplicate_rows_by_folder": {
+    "current_import_source": 0,
+    "updated_1": 0,
+    "updated_2": 2
+  },
+  "source_hash_matches": {
+    "current_import_source": 58,
+    "updated_1": 58,
+    "updated_2": 58
+  },
+  "registry_hash_matches": {
+    "current_import_source": 57,
+    "updated_1": 57,
+    "updated_2": 57
+  },
+  "source_records": 58,
+  "registry_records": 57,
+  "table_counts": {
+    "sb_stage_records": 3322,
+    "sb_stage_bank_evidence": 202,
+    "sb_stage_branch_candidates": 207,
+    "sb_stage_service_evidence": 1421,
+    "sb_operational_banks": 0,
+    "sb_operational_branches": 0,
+    "sb_operational_services": 0,
+    "sb_operational_products": 0,
+    "sb_operational_rates": 0,
+    "sb_operational_fees": 0,
+    "sb_operational_profiles": 0,
+    "sb_public_banks": 0,
+    "sb_confirmed_map_locations": 0
+  },
+  "import_batches": [
+    {
+      "batch_status": "SUCCEEDED",
+      "target_layer": "STAGING",
+      "batches": 17,
+      "accepted": "3322",
+      "rejected": "0"
+    },
+    {
+      "batch_status": "SUCCEEDED",
+      "target_layer": "CONTROLLED",
+      "batches": 2,
+      "accepted": "59",
+      "rejected": "0"
+    },
+    {
+      "batch_status": "SUCCEEDED",
+      "target_layer": "DEMO",
+      "batches": 3,
+      "accepted": "430",
+      "rejected": "0"
+    }
+  ],
+  "unstable_files": [],
+  "read_limits": []
+}

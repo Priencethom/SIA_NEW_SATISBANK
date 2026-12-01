@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.landbank.com/landbank-personal-loan",
+  "Bank_IDs": [
+    "SB-020"
+  ],
+  "Source_Keys": [
+    "P4|W4B-95CEF5395102"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "1e299ee930b3333bfa4adf322ec9517fb41f3096ac10f3657c5b4c95d6685b8e"
+  ],
+  "Evidence_ID": "HTTP10-CF8F633886F8DB5E",
+  "Access_UTC": "2026-11-29T10:28:22.322993+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.landbank.com/landbank-personal-loan",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "d3b20e1c37c146620c9b2b235765f15b",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-CF8F633886F8DB5E.html",
+  "Archive_SHA256": "f76f5c129f75115391cfad57151a512388268bd921f64ea3885517b242635d7b",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-CF8F633886F8DB5E.txt",
+  "Text_SHA256": "7de86bbaf2f9999fd4335280844ac0472297c593f7f8effe48e4ad566d775596",
+  "Bytes": 61168,
+  "Text_Characters": 624,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

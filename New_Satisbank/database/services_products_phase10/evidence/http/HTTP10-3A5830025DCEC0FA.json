@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.psbank.com.ph/deposits/checking/",
+  "Bank_IDs": [
+    "SB-029"
+  ],
+  "Source_Keys": [
+    "P4|S4-3A5830025DCE"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "150f37a3c3087c7d4ae90451ebff84d57d8c5b3bd84d9f6eee7becb32df21906"
+  ],
+  "Evidence_ID": "HTTP10-3A5830025DCEC0FA",
+  "Access_UTC": "2026-11-29T10:28:24.866168+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.psbank.com.ph/deposits/checking/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-3A5830025DCEC0FA.html",
+  "Archive_SHA256": "41d68e77a874ae0698e2f2a92cf9d7a7c52f48cac48b051a34516c72537098c7",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-3A5830025DCEC0FA.txt",
+  "Text_SHA256": "d18c28f831f66cfbf0eef5d1e3fcc10a702903d9f6a9f58a99bee701a40f6bb7",
+  "Bytes": 227216,
+  "Text_Characters": 7609,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

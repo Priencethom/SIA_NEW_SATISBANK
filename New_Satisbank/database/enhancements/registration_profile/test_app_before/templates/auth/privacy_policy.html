@@ -1,0 +1,72 @@
+{# Privacy information, grouped into readable document sections. #}
+{% extends 'auth/base_auth.html' %}
+{% block page_css %}
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/auth/legal.css') }}">
+{% endblock %}
+
+{% block heading %}
+    Privacy Policy
+{% endblock %}
+
+{% block subtitle %}
+    SatisBank 2.0 ? Academic demonstration
+{% endblock %}
+
+{% block content %}
+    <article class="soft-card legal-document">
+        <section>
+            <h3>Introduction</h3>
+            <p>
+                SatisBank 2.0 is an academic demonstration project. This policy describes the information handled by the implemented account and preference features. The Philippine Data Privacy Act of 2012 (Republic Act No. 10173) provides relevant context; this project has not been independently assessed for legal compliance.
+            </p>
+        </section>
+        <section>
+            <h3>Information collected</h3>
+            <p>
+                We store your full name, email address, password hash, agreement timestamp, account creation and update dates, and onboarding completion status. Preference records include client type, current banks, selected services and factors, importance ratings, preferred banking access, manual Other text and preserved legacy choices. Saved-bank bookmarks are stored for your account.
+            </p>
+        </section>
+        <section>
+            <h3>How information is used</h3>
+            <p>
+                Account information supports sign-in and account management. Banking preferences support personalization; they are kept separate from customer satisfaction data and do not alter bank performance ratings. Synthetic Analytics requires explicit demonstration activation. Recommendation calculations exclude synthetic data and currently return an evidence availability state.
+            </p>
+        </section>
+        <section>
+            <h3>Information you should never provide</h3>
+            <p>
+                Do not enter bank account numbers, ATM PINs, online banking credentials, credit card numbers, banking OTPs, or sensitive financial details. SatisBank does not need these to provide banking information.
+            </p>
+        </section>
+        <section>
+            <h3>Storage and security</h3>
+            <p>
+                Records are stored in the configured local MySQL database. Passwords are hashed and authenticated sessions use signed cookies. These safeguards reduce risk but do not guarantee security. Access to the development computer and database must be controlled by the project operator.
+            </p>
+        </section>
+        <section>
+            <h3>Retention and academic use</h3>
+            <p>
+                Records remain in the local database until the project operator removes them. No automatic retention period is implemented. Use dummy information for academic demonstrations. Do not submit real sensitive information.
+            </p>
+        </section>
+        <section>
+            <h3>Access and correction</h3>
+            <p>
+                Use Profile to review account information and reopen Banking Preferences to correct onboarding answers. Ask the project operator for account correction or deletion assistance. No public support contact has been configured.
+            </p>
+        </section>
+        <section>
+            <h3>Demonstration recovery</h3>
+            <p>
+                Optional password recovery does not verify ownership. It is disabled by default and limited to accounts explicitly marked and configured as dummy accounts.
+            </p>
+        </section>
+    </article>
+    <a class="button secondary" href="{{ url_for('register') }}">
+        Back to Registration
+    </a>
+    <a class="button secondary" href="{{ url_for('login') }}">
+        Back to Login
+    </a>
+{% endblock %}

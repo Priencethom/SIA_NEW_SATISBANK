@@ -1,0 +1,34 @@
+﻿Check,Status,Details
+Canonical banks,PASS,"49 reference master entries, no edits"
+BDA source sequence,PASS,172 entries across 7 pages
+Demand sequence THRIFT,PASS,29 contiguous listings
+Demand sequence RURAL_COOPERATIVE,PASS,130 contiguous listings
+Transfer row to cell reconciliation,PASS,111 rows x 4 columns
+All fee footnotes,PASS,32 complete multiline footnotes
+Card alignment,PASS,18 issuers per reconstructed row; notes/trailing layout retained raw
+Missing/unavailable/receiver/malformed never zero,PASS,Null bounds preserve meaning
+Explicit zero retained,PASS,FREE retains zero and conditions
+Range bounds,PASS,No range collapsed to flat free
+Corporate exception held SB-044,PASS,No silent selection/override
+Corporate exception held SB-045,PASS,No silent selection/override
+Separate Maya EMI,PASS,Maya Bank is not EMI issuer
+Legacy card issuer no inheritance,PASS,No successor fees assigned
+Card currentness held,PASS,Undated reference only
+Provenance populated,PASS,"URL, archive hash, access date and exact reference"
+Canonical IDs valid,PASS,No fabricated canonical banks
+Phase 1 gaps retained,PASS,49 x D012-D018; no requirement closed by collection alone
+Input unchanged datasets/E_Services & products.xlsx,PASS,5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347
+Input unchanged datasets/06_Backup/Phase_01_Audit/B_Bank master & scope_REFERENCE_BACKUP.xlsx,PASS,92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541
+Input unchanged datasets/05_Validation_Reports/Phase_01_Audit/PHASE_01_DATASET_AUDIT.xlsx,PASS,f2566f8a68e9a6dc8d67a0371f5fb1017a0289b5c5b76a0a029288a27ce8cebe
+Input unchanged datasets/05_Validation_Reports/Phase_01_Audit/PHASE_01_REPORT.md,PASS,509820196569d39d111df4b366c0c19aae26ee3338994b5a9db67d7d4c0cd9b5
+Transfer independent page counts,PASS,111 institution rows: 33 / 24 / 30 / 24
+Visual-header AUB fee positions,PASS,Individual and corporate are not transposed
+BDO Network rail scope,PASS,Unavailable rail not interpreted as all-bank unavailability
+PNB corporate PESONet,PASS,"Column 5 in PDF, not individual InstaPay"
+Product/program credit card alignment,PASS,"Wrapped PNB ABC is one issuer column; 18 issuers, not 19"
+No ambiguous accepted aliases,PASS,Normalization does not collapse two canonical IDs
+Unavailable transfer fee cells retained,PASS,Source ** tokens retained; no numeric values
+All staged files exclude held data,PASS,Undated cards are not staged in 04_Verified_Data
+Workbook CRC,PASS,All ZIP members readable
+Workbook rows preserved,PASS,Every data sheet reconciles; growing validation log checked after final save
+No workbook formulas,PASS,Source strings are literal values

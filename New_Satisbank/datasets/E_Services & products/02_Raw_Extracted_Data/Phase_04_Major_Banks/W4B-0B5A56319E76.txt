@@ -1,0 +1,61 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_018_financial_sections.txt SHA256: 76ceb4aeee5d8a681da105c73d8e732e5b3b8324cdabb487e33a3fb7e19fe4aa
+
+Business Express Loan - Up to ₱7.5M Unsecured | Security Bank Philippines (https://www.securitybank.com/business/loans/sme-business-express/)
+citeturn99view9 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn96view9","pattern":"Processing Fee"}); Total lines: 1246
+L234: #### Fees and charges
+L235: 
+L236: Processing fee  | PHP3,000
+L237: Notarial fee for Sole Proprietorships  | PHP400
+L238: Notarial fee for Partnerships and Corporations  | PHP800
+L239: DST  | Loan amount * 0.75%; or
+L240: Loan amount * 0.0075
+L241: Late Payment Fee  | 3% of unpaid amortization
+L242: 
+L243: ## Loan overview
+L244: 
+L245: 
+L246: 
+L247: #### Minimum loan amount
+L248: 
+L249: PHP1,000,000
+L250: 
+L251: 
+L252: 
+L253: #### Maximum loan amount
+L254: 
+L255: PHP7,500,000*
+L256: 
+L257: *conditions apply
+L258: 
+L259: 
+L260: 
+L261: #### Loan payment term
+L262: 
+L263: 12, 18, 24, or 36 months
+L264: 
+L265: *For loan amounts of at least PHP3M, terms can be extended up to 60 months.
+L266: ## Business Express Loan Calculator
+L267: 
+L268: 【96†Image】
+L269: 
+L270: ### Find a loan plan that fits your budget and business needs.
+L271: 
+L272: 【97†Start loan calculator】
+L273: 
+L274: ## Eligibility requirements
+L275: 
+L276: ##### The businesses to which the loan will be applied for must meet the following criteria:
+L277: 
+L278:   * Duly registered to operate as a business in the Philippines;
+L279:   * Must have been operating for at least 3 years, and profitable for the latest 1 year.
+L280:   * Must have no outstanding debt that exceeds 40% the company’s monthly income
+L376: ##### How can I repay my loan?
+L377: 
+L378: All Business Express Loan (BEL) monthly amortizations will be automatically collected through the Auto-Debit Arrangement (ADA) from the client’s nominated or identified Security Bank deposit account for hassle-free, on-time payments.
+L379: 
+L380: ##### Can the loan be pre-terminated?
+L381: 
+L382: Yes, the loan can be pre–terminated the loan but there will be a processing fee equivalent to 3% of remaining principal balance plus unpaid interest for the month that shall be applied to your account.
+L383: ##### Can I re-avail of a loan?
+L384: 
+L385: Loans can be re-availed as long as half of the balance of the original loan term has been paid, and there has been no record of missed payments. Example: Original loan term is for 12 months and amortizations have been paid for 6 months already, client can apply for re-availment. Upon booking, the previous loan balance will be deducted from the proceeds of the new loan.

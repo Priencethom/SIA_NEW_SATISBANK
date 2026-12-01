@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.metrobank.com.ph/personal/cards/credit-cards",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-B47D809233268EEE",
+  "Access_UTC": "2026-11-29T10:27:37.744849+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/personal/cards/credit-cards",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"k7edzff8ie5mf2\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-B47D809233268EEE.html",
+  "Archive_SHA256": "10945bdf9ed39beb44bbc2768c4db4edb3a49cb1ac9bbdb1464a39cae3b31328",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-B47D809233268EEE.txt",
+  "Text_SHA256": "8774e8517118cd4d576cf75c71744bff7d0aae6b3cef4ebba11d0cf3e074799a",
+  "Bytes": 262427,
+  "Text_Characters": 61257,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

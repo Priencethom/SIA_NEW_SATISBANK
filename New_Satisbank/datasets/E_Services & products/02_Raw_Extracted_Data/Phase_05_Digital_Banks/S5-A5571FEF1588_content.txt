@@ -1,0 +1,90 @@
+C1: Fees and Charges
+C2: Skip to main content
+C3: Fees and Charges
+C4: Deposit Channels
+C5: Transaction Fee (in PHP)
+C6: Max. Amount / Transaction
+C7: 1
+C8: (in PHP)
+C9: InstaPay
+C10: 1
+C11: varies depending on sending bank
+C12: varies depending on sending bank
+C13: PESONet
+C14: 1
+C15: varies depending on sending bank
+C16: varies depending on sending bank
+C17: 1. Maximum amount
+C18: / transaction is subject to Tonik Account balance limit.
+C19: Please note:
+C20: Other banks may charge additional fees for transfers via InstaPay and PESONet. Please check
+C21: with your other banks.
+C22: Withdrawal Channels
+C23: Transaction Fee (in PHP)
+C24: 2
+C25: Max. Amount / Transaction (in PHP)
+C26: Other Tonik Account
+C27: FREE
+C28: 1,000,000.00
+C29: 3
+C30: PESONet
+C31: 8.00
+C32: 250,000.00
+C33: 3
+C34: QRPh InstaPay
+C35: 8.00
+C36: 50,000.00
+C37: QRPh P2M payments
+C38: FREE
+C39: 50,000.00
+C40: QRPh P2B payments
+C41: FREE
+C42: 50,000.00
+C43: Non QRPh InstaPay
+C44: 8.00
+C45: 50,000.00
+C46: Mastercard ATMs (local)
+C47: varies depending on the acquiring bank
+C48: 4
+C49: varies depending on the acquiring bank
+C50: up to 50,000 daily
+C51: 2. Withdrawal fee
+C52: is waived for loan withdrawal.
+C53: 3. Subject to a
+C54: maximum balance limit of recipient’s account or fund
+C55: availability.
+C56: 4. ATM access fee
+C57: is set by the acquiring bank.
+C58: Please note:
+C59: Some banks may charge additional access fees, which are not in our control, and are
+C60: non-refundable by us. Before using an ATM, we recommend checking the policy of the ATM owner on
+C61: access fees.
+C62: Card Payments Transaction Limit
+C63: Daily Transaction Limit (in PHP)
+C64: Virtual Debit Card (for account before submission of ID)
+C65: 50,000.00
+C66: Virtual Debit Card (for account after Submission of ID)
+C67: 250,000.00
+C68: Physical Debit Card
+C69: 450,000.00
+C70: Account Related Charges
+C71: Charges (in PHP)
+C72: Monthly charge for falling below the required ADB
+C73: waived
+C74: Monthly account maintenance charge
+C75: waived
+C76: Monthly dormancy charge
+C77: waived
+C78: Account closure charge
+C79: waived
+C80: Request for a Bank Certificate
+C81: waived
+C82: Debit card issuance charge
+C83: 300.00
+C84: Debit card replacement charge
+C85: 300.00
+C86: Modal title
+C87: ×
+C88: Modal body text goes here.
+C89: Continue
+C90: Close

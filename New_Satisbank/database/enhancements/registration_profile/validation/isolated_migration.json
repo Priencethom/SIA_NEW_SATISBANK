@@ -1,0 +1,9 @@
+{
+  "database_scope": "unique disposable satisbank_rp_test_*",
+  "test_database_migration_only": true,
+  "source": "verified protected pre-deployment snapshot",
+  "existing_users": 7,
+  "existing_users_with_null_address": 7,
+  "preserved": true,
+  "all_original_account_fields_preserved": true
+}

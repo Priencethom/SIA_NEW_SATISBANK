@@ -1,0 +1,732 @@
+C1: Products - Deposits - Rural Bank of Angeles, Inc.
+C2: Skip to content
+C3: DEPOSITS
+C4: Savings Account
+C5: 1. REGULAR SAVINGS ACCOUNT
+C6: • Interest-bearing Savings Account, which allows deposit & withdrawals over the counter with the use of passbook.
+C7: • Transactions can only be done via over the counter on its domicile branch and other RBA branches.
+C8: • Uses passbook to monitor transactions.
+C9: • Deposits are insured by PDIC up to ₱1MILLION
+C10: per depositor.
+C11: Details
+C12: Terms
+C13: Minimum Initial Deposit
+C14: ₱1,000.00
+C15: Maintaining Balance
+C16: ₱1,000.00
+C17: Withholding Tax Rate
+C18: 20%
+C19: Interest Rate
+C20: 0.25%
+C21: Interest Credited
+C22: Quarterly
+C23: ADB Requirement
+C24: ₱5,000.00
+C25: Required ADB to Earn Interest
+C26: ₱5,000.00
+C27: Below Maintaining (ADB) Charge
+C28: ₱250.00 Monthly
+C29: Security
+C30: PDIC insured up to ₱1MILLION
+C31: 2. BASIC DEPOSIT
+C32: • Interest-bearing Savings Account, which allows deposit & withdrawals over the counter with the use of passbook.
+C33: • Transactions can only be done via over the counter on its domicile branch and other RBA branches.
+C34: • Uses passbook to monitor transactions.
+C35: • PDIC insured up to  ₱1MILLION
+C36: Details
+C37: Terms
+C38: Initial Deposit
+C39: Not more than ₱100
+C40: Maintaining Balance
+C41: 0
+C42: Withholding Tax Rate
+C43: 20%
+C44: Interest Rate
+C45: 0.25%
+C46: Interest Credited
+C47: Quarterly
+C48: ADB Requirement
+C49: 0
+C50: Required ADB to Earn Interest
+C51: ₱5,000.00
+C52: Below Maintaining (ADB) Charge
+C53: N/A
+C54: Security
+C55: PDIC insured up to  ₱1MILLION
+C56: DEPOSITS ARE INSURED BY PDIC UP TO  ₱1MILLION PER DEPOSITOR
+C57: 1. REGULAR SAVINGS ACCOUNT
+C58: • Interest-bearing Savings Account, which allows deposit & withdrawals over the counter with the use of passbook.
+C59: • Transactions can only be done via over the counter on its domicile branch and other RBA branches.
+C60: • Uses passbook to monitor transactions.
+C61: • Deposits are insured by PDIC up to P1,000,000.00 per depositor.
+C62: Details
+C63: Terms
+C64: Minimum Initial Deposit
+C65: ₱1,000.00
+C66: Maintaining Balance
+C67: ₱1,000.00
+C68: Withholding Tax Rate
+C69: 20%
+C70: Interest Rate
+C71: 0.25%
+C72: Interest Credited
+C73: Quarterly
+C74: ADB Requirement
+C75: ₱5,000.00
+C76: Required ADB to Earn Interest
+C77: ₱5,000.00
+C78: Below Maintaining (ADB) Charge
+C79: ₱250.00 Monthly
+C80: Security
+C81: PDIC insured up to ₱1MILLION
+C82: 2. BASIC DEPOSIT
+C83: • Interest-bearing Savings Account, which allows deposit & withdrawals(with approval from S.O/BM/A.O) over the counter with the use of passbook.
+C84: • Transactions can only be done via over the counter on its domicile branch and other RBA branches.
+C85: • Uses passbook to monitor transactions.
+C86: • PDIC insured up to P1,000,000.00
+C87: Details
+C88: Terms
+C89: Initial Deposit
+C90: Not more than ₱100
+C91: Maintaining Balance
+C92: 0
+C93: Withholding Tax Rate
+C94: 20%
+C95: Interest Rate
+C96: 0.25%
+C97: Interest Credited
+C98: Quarterly
+C99: ADB Requirement
+C100: 0
+C101: Required ADB to Earn Interest
+C102: ₱5,000.00
+C103: Below Maintaining (ADB) Charge
+C104: N/A
+C105: Security
+C106: PDIC insured up to ₱1MILLION
+C107: DEPOSITS ARE INSURED BY PDIC UP TO  ₱1MILLION PER DEPOSITOR
+C108: 1. REGULAR SAVINGS ACCOUNT
+C109: • Interest-bearing Savings Account, which allows deposit & withdrawals over the counter with the use of passbook.
+C110: • Transactions can only be done via over the counter on its domicile branch and other RBA branches.
+C111: • Uses passbook to monitor transactions.
+C112: • Deposits are insured by PDIC up to P1,000,000.00 per depositor.
+C113: Details
+C114: Terms
+C115: Minimum Initial Deposit
+C116: ₱1,000.00
+C117: Maintaining Balance
+C118: ₱1,000.00
+C119: Withholding Tax Rate
+C120: 20%
+C121: Interest Rate
+C122: 0.25%
+C123: Interest Credited
+C124: Quarterly
+C125: ADB Requirement
+C126: ₱5,000.00
+C127: Required ADB to Earn Interest
+C128: ₱5,000.00
+C129: Below Maintaining (ADB) Charge
+C130: ₱250.00 Monthly
+C131: Security
+C132: PDIC insured up to ₱1MILLION
+C133: 2. BASIC DEPOSIT
+C134: • Interest-bearing Savings Account, which allows deposit & withdrawals(with approval from S.O/BM/A.O) over the counter with the use of passbook.
+C135: • Transactions can only be done via over the counter on its domicile branch and other RBA branches.
+C136: • Uses passbook to monitor transactions.
+C137: • PDIC insured up to P1,000,000.00
+C138: Details
+C139: Terms
+C140: Initial Deposit
+C141: Not more than ₱100
+C142: Maintaining Balance
+C143: 0
+C144: Withholding Tax Rate
+C145: 20%
+C146: Interest Rate
+C147: 0.25%
+C148: Interest Credited
+C149: Quarterly
+C150: ADB Requirement
+C151: 0
+C152: Required ADB to Earn Interest
+C153: ₱5,000.00
+C154: Below Maintaining (ADB) Charge
+C155: N/A
+C156: Security
+C157: PDIC insured up to  ₱1MILLION
+C158: DEPOSITS ARE INSURED BY PDIC UP TO  ₱1MILLION PER DEPOSITOR
+C159: Current Account
+C160: • Interest-bearing Checking Account, that maximizes the power of account holder’s funds by earning interest while checks are issued.
+C161: • Deposits and encashments can only be done via over the counter on its domicile branch and other RBA branches.
+C162: • Uses record book to monitor transactions.
+C163: • Deposits are insured by PDIC up to ₱1MILLION per depositor.
+C164: • Types: Personal and Corporate
+C165: 1. CHECKING ACCOUNT - PERSONAL
+C166: Details
+C167: Terms
+C168: Minimum Initial Deposit
+C169: ₱5,000.00
+C170: Maintaining Balance
+C171: ₱5,000.00
+C172: Withholding Tax Rate
+C173: 20%
+C174: Interest Rate
+C175: 0.25%
+C176: Interest Credited
+C177: Quarterly
+C178: ADB Requirement
+C179: ₱5,000.00
+C180: Required ADB to Earn Interest
+C181: ₱25,000.00
+C182: Below Maintaining (ADB) Charge
+C183: ₱250.00 Monthly
+C184: Security
+C185: PDIC insured up to ₱1MILLION
+C186: 2. CHECKING ACCOUNT - CORPORATE
+C187: Details
+C188: Terms
+C189: Minimum Initial Deposit
+C190: ₱25,000.00
+C191: Maintaining Balance
+C192: ₱25,000.00
+C193: Withholding Tax Rate
+C194: 20%
+C195: Interest Rate
+C196: 0.25%
+C197: Interest Credited
+C198: Quarterly
+C199: ADB Requirement
+C200: ₱25,000.00
+C201: Required ADB to Earn Interest
+C202: ₱25,000.00
+C203: Below Maintaining (ADB) Charge
+C204: ₱250.00 Monthly
+C205: Security
+C206: PDIC insured up to ₱1MILLION
+C207: OTHER SERVICES CHARGES
+C208: Details
+C209: Terms
+C210: Early Closure (within 30 days)
+C211: ₱300
+C212: Lost Passbook Replacement
+C213: ₱110
+C214: Bank Certification
+C215: ₱110
+C216: Statement of Account
+C217: ₱10.00 per page
+C218: Checkbook
+C219: ₱280
+C220: Stop Payment Order (SPO)
+C221: ₱300.00 per check
+C222: Returned Check (DAIF, DAUD)
+C223: ₱2,000.00 + 200.00 per day for every
+C224: ₱40,000 and a fraction thereof
+C225: Returned Check (SPO Unfunded)
+C226: ₱2,000.00 + 200.00 per day for every
+C227: ₱40,000 and a fraction thereof
+C228: Returned Check (SPO Funded)
+C229: ₱1,000.00
+C230: DEPOSITS ARE INSURED BY PDIC UP TO ₱1MILLION PER DEPOSITOR
+C231: • Interest-bearing Checking Account, that maximizes the power of account holder’s funds by earning interest while checks are issued.
+C232: • Deposits and encashments can only be done via over the counter on its domicile branch and other RBA branches.
+C233: • Uses record book to monitor transactions.
+C234: • Deposits are insured by PDIC up to ₱1MILLION per depositor.
+C235: • Types: Personal and Corporate
+C236: 1. CHECKING ACCOUNT - PERSONAL
+C237: Details
+C238: Terms
+C239: Minimum Initial Deposit
+C240: ₱5,000.00
+C241: Maintaining Balance
+C242: ₱5,000.00
+C243: Withholding Tax Rate
+C244: 20%
+C245: Interest Rate
+C246: 0.25%
+C247: Interest Credited
+C248: Quarterly
+C249: ADB Requirement
+C250: ₱5,000.00
+C251: Required ADB to Earn Interest
+C252: ₱25,000.00
+C253: Below Maintaining (ADB) Charge
+C254: ₱250.00 Monthly
+C255: Security
+C256: PDIC insured up to ₱1MILLION
+C257: 2. CHECKING ACCOUNT - CORPORATE
+C258: Details
+C259: Terms
+C260: Minimum Initial Deposit
+C261: ₱25,000.00
+C262: Maintaining Balance
+C263: ₱25,000.00
+C264: Withholding Tax Rate
+C265: 20%
+C266: Interest Rate
+C267: 0.25%
+C268: Interest Credited
+C269: Quarterly
+C270: ADB Requirement
+C271: ₱25,000.00
+C272: Required ADB to Earn Interest
+C273: ₱25,000.00
+C274: Below Maintaining (ADB) Charge
+C275: ₱250.00 Monthly
+C276: Security
+C277: PDIC insured up to ₱1MILLION
+C278: OTHER SERVICES CHARGES
+C279: Details
+C280: Terms
+C281: Early Closure (within 30 days)
+C282: ₱300
+C283: Lost Passbook Replacement
+C284: ₱110
+C285: Bank Certification
+C286: ₱110
+C287: Statement of Account
+C288: ₱10.00 per page
+C289: Checkbook
+C290: ₱280
+C291: Stop Payment Order (SPO)
+C292: ₱300.00 per check
+C293: Returned Check (DAIF, DAUD)
+C294: ₱2,000.00 + 200.00 per day for every
+C295: ₱40,000 and a fraction thereof
+C296: Returned Check (SPO Unfunded)
+C297: ₱2,000.00 + 200.00 per day for every
+C298: ₱40,000 and a fraction thereof
+C299: Returned Check (SPO Funded)
+C300: ₱1,000.00
+C301: DEPOSITS ARE INSURED BY PDIC UP TO ₱1MILLION PER DEPOSITOR
+C302: • Interest-bearing Checking Account, that maximizes the power of account holder’s funds by earning interest while checks are issued.
+C303: • Deposits and encashments can only be done via over the counter on its domicile branch and other RBA branches.
+C304: • Uses record book to monitor transactions.
+C305: • Deposits are insured by PDIC up to ₱1MILLION per depositor.
+C306: • Types: Personal and Corporate
+C307: 1. CHECKING ACCOUNT - PERSONAL
+C308: Details
+C309: Terms
+C310: Minimum Initial Deposit
+C311: ₱5,000.00
+C312: Maintaining Balance
+C313: ₱5,000.00
+C314: Withholding Tax Rate
+C315: 20%
+C316: Interest Rate
+C317: 0.25%
+C318: Interest Credited
+C319: Quarterly
+C320: ADB Requirement
+C321: ₱5,000.00
+C322: Required ADB to Earn Interest
+C323: ₱25,000.00
+C324: Below Maintaining (ADB) Charge
+C325: ₱250.00 Monthly
+C326: Security
+C327: PDIC insured
+C328: up to ₱1MILLION
+C329: 2. CHECKING ACCOUNT - CORPORATE
+C330: Details
+C331: Terms
+C332: Minimum Initial Deposit
+C333: ₱25,000.00
+C334: Maintaining Balance
+C335: ₱25,000.00
+C336: Withholding Tax Rate
+C337: 20%
+C338: Interest Rate
+C339: 0.25%
+C340: Interest Credited
+C341: Quarterly
+C342: ADB Requirement
+C343: ₱25,000.00
+C344: Required ADB to Earn Interest
+C345: ₱25,000.00
+C346: Below Maintaining (ADB) Charge
+C347: ₱250.00 Monthly
+C348: Security
+C349: PDIC insured
+C350: up to ₱1MILLION
+C351: OTHER SERVICES CHARGES
+C352: Details
+C353: Terms
+C354: Early Closure
+C355: (within 30 days)
+C356: ₱300
+C357: Lost Passbook Replacement
+C358: ₱110
+C359: Bank Certification
+C360: ₱110
+C361: Statement of Account
+C362: ₱10.00 per page
+C363: Checkbook
+C364: ₱280
+C365: Stop Payment Order (SPO)
+C366: ₱300.00 per check
+C367: Returned Check (DAIF, DAUD)
+C368: ₱2,000.00 + 200.00
+C369: per day for every
+C370: ₱40,000 and a
+C371: fraction thereof
+C372: Returned Check
+C373: (SPO Unfunded)
+C374: ₱2,000.00 + 200.00
+C375: per day for every
+C376: ₱40,000 and a
+C377: fraction thereof
+C378: Returned Check
+C379: (SPO Funded)
+C380: ₱1,000.00
+C381: DEPOSITS ARE INSURED BY PDIC UP TO ₱1MILLION PER DEPOSITOR
+C382: Time Deposit
+C383: 1. REGULAR TIME DEPOSIT
+C384: • Certificate of deposit (in Peso) with the Bank for a fixed period of time, in return for a fixed interest payable at the end of the term.
+C385: • Transactions can be done via over the counter on its domicile branch.
+C386: • PDIC insured up to ₱1MIILLION
+C387: Details
+C388: Terms
+C389: Minimum Initial Placement
+C390: ₱10,000.00
+C391: Placement Term
+C392: 30 days up to 360 days
+C393: Withholding Tax Rate
+C394: 20%
+C395: Documentary Stamps
+C396: Waived
+C397: Pre-termination Penalty
+C398: Rate back to 0.25%
+C399: 2. OVER 5 YEAR TIME DEPOSIT
+C400: • Interest bearing Certificate of Deposit (in Peso) maintained for a minimum of over (5) five years. Interest earned is credited every 35 calendar days.
+C401: • Interest income earned by the depositor is exempted from 20% final tax and documentary stamps, thus, increasing depositor’s yield and bank’s access to longer-term funding in support of its PDIC insured up to ₱1MILLION
+C402: Details
+C403: Terms
+C404: Minimum Initial Deposit
+C405: ₱50,000.00
+C406: Placement Term
+C407: 5 Year Fixed
+C408: Withholding Tax Rate
+C409: 20%
+C410: Documentary Stamps
+C411: waived
+C412: Pre-Termination Policy
+C413: Tenor
+C414: Percentage
+C415: less than 365 days (1 year below)
+C416: 80% of all interest earned
+C417: less than 730 days (1-2 years)
+C418: 60% of all interest earned
+C419: less than 1,095 days (2-3 years)
+C420: 40% of all interest earned
+C421: more than 1,095 days (3-5 years)
+C422: 25% of all interest earned
+C423: Subject to Witholding Tax and DST Expenses
+C424: DEPOSITS ARE INSURED BY PDIC UP TO ₱1MILLION PER DEPOSITOR
+C425: 1. REGULAR TIME DEPOSIT
+C426: • Certificate of deposit (in Peso) with the Bank for a fixed period of time, in return for a fixed interest payable at the end of the term.
+C427: • Transactions can be done via over the counter on its domicile branch.
+C428: • PDIC insured up to
+C429: ₱1MILLION
+C430: Details
+C431: Terms
+C432: Minimum Initial Placement
+C433: ₱10,000.00
+C434: Placement Term
+C435: 30 days up to 360 days
+C436: Withholding Tax Rate
+C437: 20%
+C438: Documentary Stamps
+C439: N/A
+C440: Pre-termination Penalty
+C441: Rate back to 0.25%
+C442: 2. 5 YEAR TIME DEPOSIT
+C443: • Interest bearing Certificate of Deposit (in Peso) maintained for a minimum of (5) five years. Interest earned is credited every 35 calendar days.
+C444: • Interest income earned by the depositor is waived from 20% final tax and documentary stamps, thus, increasing depositor’s yield and bank’s access to longer-term funding in support of its PDIC insured up to
+C445: ₱1MILLION
+C446: Details
+C447: Terms
+C448: Minimum Initial Deposit
+C449: ₱50,000.00
+C450: Placement Term
+C451: 5 Year Fixed
+C452: Withholding Tax Rate
+C453: 20%
+C454: Documentary Stamps
+C455: waived
+C456: Pre-Termination Policy
+C457: Tenor
+C458: Percentage
+C459: less than 365 days (1 year below)
+C460: 80% of all interest earned
+C461: less than 730 days (1-2 years)
+C462: 60% of all interest earned
+C463: less than 1,095 days (2-3 years)
+C464: 40% of all interest earned
+C465: more than 1,095 days (3-5 years)
+C466: 25% of all interest earned
+C467: Subject to Witholding Tax and DST Expenses
+C468: DEPOSITS ARE INSURED BY PDIC UP TO
+C469: ₱1MILLI
+C470: ON
+C471: PER DEPOSITOR
+C472: 1. REGULAR TIME DEPOSIT
+C473: • Certificate of deposit (in Peso) with the Bank for a fixed period of time, in return for a fixed interest payable at the end of the term.
+C474: • Transactions can be done via over the counter on its domicile branch.
+C475: • PDIC insured up to ₱1 MILLION
+C476: Details
+C477: Terms
+C478: Minimum Initial Placement
+C479: ₱10,000.00
+C480: Placement Term
+C481: 30 days up to 360 days
+C482: Withholding Tax Rate
+C483: 20%
+C484: Documentary Stamps
+C485: N/A
+C486: Pre-termination Penalty
+C487: Rate back to 0.25%
+C488: Tenor
+C489: Percentage
+C490: less than 365 days (1 year below)
+C491: 80% of all interest earned
+C492: less than 730 days (1-2 years)
+C493: 60% of all interest earned
+C494: less than 1,095 days (2-3 years)
+C495: 40% of all interest earned
+C496: more than 1,095 days (3-5 years)
+C497: 25% of all interest earned
+C498: 2. 5 YEAR TIME DEPOSIT
+C499: • Interest bearing Certificate of Deposit (in Peso) maintained for a minimum of (5) five years. Interest earned is credited every 35 calendar days.
+C500: • Interest income earned by the depositor is waived from 20% final tax and documentary stamps, thus, increasing depositor’s yield and bank’s access to longer-term funding in support of its PDIC insured up to ₱1MILLION
+C501: Details
+C502: Terms
+C503: Minimum Initial Deposit
+C504: ₱50,000.00
+C505: Placement Term
+C506: 5 Year Fixed
+C507: Withholding Tax Rate
+C508: 20%
+C509: Documentary Stamps
+C510: waived
+C511: Pre-Termination Policy
+C512: Tenor
+C513: Percentage
+C514: less than 365 days (1 year below)
+C515: 80% of all interest earned
+C516: less than 730 days (1-2 years)
+C517: 60% of all interest earned
+C518: less than 1,095 days (2-3 years)
+C519: 40% of all interest earned
+C520: more than 1,095 days (3-5 years)
+C521: 25% of all interest earned
+C522: Subject to Witholding Tax and DST Expenses
+C523: DEPOSITS ARE INSURED BY PDIC UP TO ₱1 MILLION PER DEPOSITOR
+C524: Special Savings Account
+C525: • An investment passbook account with a fixed deposit balance maintained for a fixed term and rate.
+C526: • Pays higher interest rates than other deposit account and competitive with our Time Deposits.
+C527: • Passbook serves as certificate of deposit.
+C528: Details
+C529: Terms
+C530: Minimum Placement Amount
+C531: ₱100,000
+C532: Interest Rate
+C533: [Table below]
+C534: Withholding Tax
+C535: 20%
+C536: Term/Repricing Cycle
+C537: Minimum term is 30 days
+C538: Interest Credited
+C539: At Maturity
+C540: Transaction Record
+C541: Passbook
+C542: DST
+C543: None
+C544: Below Maintaining (ADB) Charge
+C545: ₱250.00 Monthly
+C546: Security
+C547: PDIC insured up to ₱1 MILLION
+C548: Charges/Fees
+C549: Early Closure (accounts closed within 30 days from opening)
+C550: N.A.
+C551: Others
+C552: Pre-termination: Interest based on prevailing savings rate [0.25%]
+C553: Approved Rates
+C554: Special Savings Deposit (SSA)
+C555: 100,001 - 500,000
+C556: 500,001 - 1,000,000
+C557: over 1 M
+C558: Tenor (days)
+C559: 30 - 90
+C560: 2.00%
+C561: 2.10%
+C562: 2.20%
+C563: 91 - 180
+C564: 2.10%
+C565: 2.20%
+C566: 2.30%
+C567: 181-360
+C568: 2.20%
+C569: 2.30%
+C570: 2.40%
+C571: 181-360
+C572: 2.30%
+C573: 2.40%
+C574: 2.50%
+C575: DEPOSITS ARE INSURED BY PDIC UP TO ₱1 MILLION PER DEPOSITOR
+C576: • An investment passbook account with a fixed deposit balance maintained for a fixed term and rate.
+C577: • Pays higher interest rates than other deposit account and competitive with our Time Deposits.
+C578: • Passbook serves as certificate of deposit.
+C579: Details
+C580: Terms
+C581: Minimum Placement Amount
+C582: ₱100,000
+C583: Interest Rate
+C584: [Table below]
+C585: Withholding Tax
+C586: 20%
+C587: Term/Repricing Cycle
+C588: Minimum term is 30 days
+C589: Interest Credited
+C590: At Maturity
+C591: Transaction Record
+C592: Passbook
+C593: DST
+C594: None
+C595: Below Maintaining (ADB) Charge
+C596: ₱250.00 Monthly
+C597: Security
+C598: PDIC insured up to ₱1 MILLION
+C599: Charges/Fees
+C600: Early Closure (accounts closed within 30 days from opening)
+C601: N.A.
+C602: Others
+C603: Pre-termination: Interest based on prevailing savings rate [0.25%]
+C604: Approved Rates
+C605: Special Savings Deposit (SSA)
+C606: 100,001 - 500,000
+C607: 500,001 - 1,000,000
+C608: over 1 M
+C609: Tenor (days)
+C610: 30 - 90
+C611: 2.00%
+C612: 2.10%
+C613: 2.20%
+C614: 91 - 180
+C615: 2.10%
+C616: 2.20%
+C617: 2.30%
+C618: 181-360
+C619: 2.20%
+C620: 2.30%
+C621: 2.40%
+C622: 181-360
+C623: 2.30%
+C624: 2.40%
+C625: 2.50%
+C626: Interest Rates
+C627: Special Savings Deposit (SSA)
+C628: 100,001 - 500,000
+C629: 500,001 - 1,000,000
+C630: over
+C631: 1 M
+C632: Tenor (days)
+C633: 30 - 90
+C634: 2.00%
+C635: 2.10%
+C636: 2.20%
+C637: 91 - 180
+C638: 2.10%
+C639: 2.20%
+C640: 2.30%
+C641: 181-360
+C642: 2.20%
+C643: 2.30%
+C644: 2.40%
+C645: 181-360
+C646: 2.30%
+C647: 2.40%
+C648: 2.50%
+C649: DEPOSITS ARE INSURED BY PDIC UP TO ₱1 MILLION PER DEPOSITOR
+C650: • An investment passbook account with a fixed deposit balance maintained for a fixed term and rate.
+C651: • Pays higher interest rates than other deposit account and competitive with our Time Deposits.
+C652: • Passbook serves as certificate of deposit.
+C653: Details
+C654: Terms
+C655: Minimum Placement Amount
+C656: ₱100,000
+C657: Interest Rate
+C658: [Table below]
+C659: Withholding Tax
+C660: 20%
+C661: Term/Repricing Cycle
+C662: Minimum term is 30 days
+C663: Interest Credited
+C664: At Maturity
+C665: Transaction Record
+C666: Passbook
+C667: DST
+C668: None
+C669: Below Maintaining (ADB) Charge
+C670: ₱250.00 Monthly
+C671: Security
+C672: PDIC insured up to ₱1 MILLION
+C673: Charges/Fees
+C674: Early Closure (accounts closed within 30 days from opening)
+C675: N.A.
+C676: Others
+C677: Pre-termination: Interest based on prevailing savings rate [0.25%]
+C678: Approved Rates
+C679: Special Savings Deposit (SSA)
+C680: 100,001 - 500,000
+C681: 500,001 - 1,000,000
+C682: over 1 M
+C683: Tenor (days)
+C684: 30 - 90
+C685: 2.00%
+C686: 2.10%
+C687: 2.20%
+C688: 91 - 180
+C689: 2.10%
+C690: 2.20%
+C691: 2.30%
+C692: 181-360
+C693: 2.20%
+C694: 2.30%
+C695: 2.40%
+C696: 181-360
+C697: 2.30%
+C698: 2.40%
+C699: 2.50%
+C700: Interest Rates
+C701: Tenor (days)
+C702: 30-90
+C703: 91 - 180
+C704: 181-360
+C705: over 360
+C706: Special Saving Deposit (SSA)
+C707: 100,001-500,000
+C708: 2.00%
+C709: 2.10%
+C710: 2.20%
+C711: 2.30%
+C712: 500,001-1,000,000
+C713: 2.10%
+C714: 2.20%
+C715: 2.30%
+C716: 2.40%
+C717: over 1 M
+C718: 2.20%
+C719: 2.30%
+C720: 2.40%
+C721: 2.50%
+C722: DEPOSITS ARE INSURED BY PDIC UP TO ₱1 MILLION PER DEPOSITOR
+C723: Agri-Agra Special Savings Investment
+C724: Investment in the form of Special Deposit Accounts for accredited rural institutions as an alternative compliance to the mandatory Agri-Agra lending requirement.
+C725: RBA offers fixed term deposit accounts as provided under Section 7, item (b) of Republic Act No. 11901 as an alternative compliance to the mandatory allocation of at least twenty-five percent (25%) of total loanable funds to finance requirements of the agricultural and fisheries sector. RBA offers competitive rates for its Agri-Agra Special Deposit Accounts which can more than offset the prescribed penalties under the law for non-compliance or under compliance Investment in the form of Special Deposit Accounts for accredited rural institutions.
+C726: DEPOSITS ARE INSURED BY PDIC UP TO ₱1 MILLION PER DEPOSITOR
+C727: Investment in the form of Special Deposit Accounts for accredited rural institutions as an alternative compliance to the mandatory Agri-Agra lending requirement.
+C728: RBA offers fixed term deposit accounts as provided under Section 7, item (b) of Republic Act No. 11901 as an alternative compliance to the mandatory allocation of at least twenty-five percent (25%) of total loanable funds to finance requirements of the agricultural and fisheries sector. RBA offers competitive rates for its Agri-Agra Special Deposit Accounts which can more than offset the prescribed penalties under the law for non-compliance or under compliance Investment in the form of Special Deposit Accounts for accredited rural institutions.
+C729: DEPOSITS ARE INSURED BY PDIC UP TO ₱1 MILLION PER DEPOSITOR
+C730: Investment in the form of Special Deposit Accounts for accredited rural institutions as an alternative compliance to the mandatory Agri-Agra lending requirement.
+C731: RBA offers fixed term deposit accounts as provided under Section 7, item (b) of Republic Act No. 11901 as an alternative compliance to the mandatory allocation of at least twenty-five percent (25%) of total loanable funds to finance requirements of the agricultural and fisheries sector. RBA offers competitive rates for its Agri-Agra Special Deposit Accounts which can more than offset the prescribed penalties under the law for non-compliance or under compliance Investment in the form of Special Deposit Accounts for accredited rural institutions.
+C732: DEPOSITS ARE INSURED BY PDIC UP TO ₱1 MILLION PER DEPOSITOR

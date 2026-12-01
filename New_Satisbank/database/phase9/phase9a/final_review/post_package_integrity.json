@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "live_records_and_schema_match_reconciled_snapshot": true,
+    "historical_phase9_files_unchanged": true,
+    "selected_sources_unchanged": true,
+    "archive_sha256_matches": true,
+    "archive_crc_valid": true,
+    "archive_count_matches": true
+  },
+  "passed": 6,
+  "failed": 0,
+  "phase9b_started": false
+}

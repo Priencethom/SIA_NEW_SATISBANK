@@ -1,0 +1,14 @@
+{
+  "Verification_Gates": [
+    "recognized subject bank/regulator domain",
+    "archive SHA256",
+    "resolvable bounded locator",
+    "scoped value support",
+    "supported product identity or legitimate bank scope",
+    "explicit period support for rate",
+    "no unresolved source conflict"
+  ],
+  "No_Upgrade_From_Population": true,
+  "No_Fabricated_Dates_Or_Mappings": true,
+  "Live_Import": false
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "ID": "BSP01",
+    "Severity": "HIGH",
+    "Source": "CARD",
+    "Issue": "Direct HTTP 403",
+    "Disposition": "Public web tool text fallback preserved, not original HTML. Denied body archived. No access-control bypass."
+  },
+  {
+    "ID": "BSP02",
+    "Severity": "HIGH",
+    "Source": "CARD",
+    "Issue": "Undated legacy fees, old issuers and 2021 effective dates",
+    "Disposition": "All card cells held as undated reference; no current certification or inferred publication date."
+  },
+  {
+    "ID": "BSP03",
+    "Severity": "HIGH",
+    "Source": "TRANSFER GoTyme corporate",
+    "Issue": "Waived ** conflicts with conditional FREE / PHP0-9",
+    "Disposition": "Four corporate cells held; retain both sections/footnotes."
+  },
+  {
+    "ID": "BSP04",
+    "Severity": "HIGH",
+    "Source": "TRANSFER Maya corporate",
+    "Issue": "Footnote 7 waived until further notice vs table range",
+    "Disposition": "Both corporate cells held; no single current tariff."
+  },
+  {
+    "ID": "BSP05",
+    "Severity": "MEDIUM",
+    "Source": "TRANSFER JP Morgan",
+    "Issue": "110..00 malformed source numeric",
+    "Disposition": "Raw retained, numeric bounds null; not silently corrected."
+  },
+  {
+    "ID": "BSP06",
+    "Severity": "MEDIUM",
+    "Source": "BDA entry 82",
+    "Issue": "Bank/product column overflow",
+    "Disposition": "Original cells retained; unmatched and held for visual reconciliation."
+  },
+  {
+    "ID": "BSP07",
+    "Severity": "HIGH",
+    "Source": "All",
+    "Issue": "Absence not proof of non-offer; snapshots predate access",
+    "Disposition": "Unknown not No; dates and source scope explicit."
+  },
+  {
+    "ID": "BSP08",
+    "Severity": "MEDIUM",
+    "Source": "BDA BPI",
+    "Issue": "Explicit BPI row with old Robinsons contact/product URL",
+    "Disposition": "Map printed BPI institution, hold current product confirmation. No fee inheritance."
+  },
+  {
+    "ID": "BSP09",
+    "Severity": "MEDIUM",
+    "Source": "CARD",
+    "Issue": "Image content, currencies, formulas and periodicities",
+    "Disposition": "Image placeholders flagged; no forced numeric/annualized interpretation."
+  },
+  {
+    "ID": "BSP10",
+    "Severity": "MEDIUM",
+    "Source": "DEMAND",
+    "Issue": "Source only thrift/rural/cooperative and no named retail product",
+    "Disposition": "Outside-scope absence not negative authorization; list is regulatory evidence only."
+  },
+  {
+    "ID": "BSP11",
+    "Severity": "MEDIUM",
+    "Source": "SB-021",
+    "Issue": "Canonical legal name differs from BSP Malayan Savings name",
+    "Disposition": "Official website association documented; preserve master legal name unchanged."
+  },
+  {
+    "ID": "BSP12",
+    "Severity": "HIGH",
+    "Source": "D013-D016",
+    "Issue": "Loans, interest, product mapping and minimum balances incomplete",
+    "Disposition": "Carry all Phase 1 gaps forward; this collection does not close them."
+  }
+]

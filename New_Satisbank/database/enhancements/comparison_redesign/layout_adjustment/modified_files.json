@@ -1,0 +1,17 @@
+[
+  {
+    "path": "templates/2-comparison/comparison.html",
+    "before_sha256": "08cf49648ec2bf4e1c56424ea9f612e5f69ac5cc062b83ec4fb386705c81ddcb",
+    "after_sha256": "10461a5312afabd2c38ca1de8139a2583d5c673cce6d20b4be86c5ff5d64581d"
+  },
+  {
+    "path": "static/css/2-comparison/comparison.css",
+    "before_sha256": "0a4b5574f4bae285af3c4dc28b0b828e232e8a914af3c14838499c903b8eef09",
+    "after_sha256": "93456b368d4d3c25dc8ba3d44d5a7e44153bfcf3736a1753f47d6e2ce83e6b74"
+  },
+  {
+    "path": "static/js/comparison.js",
+    "before_sha256": "e136a25584071473587628d365b0ce18bf1904b9eb4f32f0bc43e086b1446e1d",
+    "after_sha256": "1569bf1054c0cbafdf6e82d3ad318946a82500e96d6409ba98328921d6e84fd3"
+  }
+]

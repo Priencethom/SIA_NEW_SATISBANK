@@ -1,0 +1,54 @@
+{# Account details, password guidance, and agreement before registration. #}
+{% extends 'auth/base_auth.html' %}
+{% from 'auth/base_auth.html' import field with context %}
+{% block page_css %}
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/auth/register.css') }}">
+{% endblock %}
+
+{% block heading %}
+    Create your account
+{% endblock %}
+
+{% block subtitle %}
+    Discover banks that match your needs and preferences.
+{% endblock %}
+
+{% block content %}
+    <form method="post" class="soft-card">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        {{ field('full_name','Full name','text','user','name') }}
+        {{ field('email','Email address','email','mail','email') }}
+        {{ field('password','Password','password','lock','new-password',8) }}
+
+        <!-- Password strength feedback is updated by auth.js. -->
+        <div class="strength" aria-live="polite">
+            <meter id="password-strength" min="0" max="4" value="0"></meter>
+            <small data-strength-text>Use at least 8 characters. Add varied characters for strength.</small>
+        </div>
+        {{ field('confirm_password','Confirm password','password','lock','new-password',8) }}
+        <label class="check agreement">
+            <input type="checkbox" name="terms" required>
+            <span>
+                I agree to the
+                <a target="_blank" rel="noopener" href="{{ url_for('terms_and_conditions') }}">
+                    Terms and Conditions
+                </a>
+                and
+                <a target="_blank" rel="noopener" href="{{ url_for('privacy_policy') }}">
+                    Privacy Policy
+                </a>
+                .
+            </span>
+        </label>
+        <button class="button primary" type="submit">
+            Create account
+            <i class="ri-arrow-right-line"></i>
+        </button>
+    </form>
+    <p class="centered">
+        Already have an account?
+        <a href="{{ url_for('login') }}">
+            Sign in
+        </a>
+    </p>
+{% endblock %}

@@ -1,0 +1,79 @@
+﻿[
+    {
+        "File":  "BANK_CLASSIFICATION_CORRECTIONS.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  3,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "BANK_OPERATING_STATUS_REVIEW.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  4,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "CONSOLIDATED_HUMAN_REVIEW.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  6,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "ESSENTIAL_FEES_AND_BALANCES.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  4,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "ESSENTIAL_INTEREST_RATES.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  4,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "MINIMUM_VIABLE_PRODUCT_DATASET.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  4,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "OPERATIONAL_BANK_CANDIDATES.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  4,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "OPERATIONAL_RELEASE_CANDIDATES.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  5,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "PRIORITY_BANK_VERIFICATION.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  4,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  4,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "UPDATED_COMPLETENESS_REPORT.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  8,
+        "SavedByValidation":  false
+    }
+]

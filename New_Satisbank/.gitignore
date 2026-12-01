@@ -1,0 +1,23 @@
+.local-backups/
+__pycache__/
+.env
+instance/profile_photos/
+
+# Local-only and confidential data must not be published.
+instance/
+.env.*
+!.env.example
+*.dpapi
+*.log
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+~$*
+Thumbs.db
+.DS_Store
+satisbank_new.sql
+datasets/A_Original/SatisBank_Compiled_Dataset.xlsx

@@ -1,0 +1,370 @@
+C1: For interest rates computation, click
+C2: here
+C3: .
+C4: For list of FAQs, click
+C5: here
+C6: .
+C7: Peso Savings Accounts
+C8: ITEMS
+C9: Personal (1)
+C10: Corporate (2)
+C11: Below Minimum ADB Fee
+C12: PHP 500.00
+C13: PHP 750.00
+C14: Early Closure (w/in 6 months)
+C15: PHP 500.00
+C16: PHP 750.00
+C17: Replacement Fee for lost ATM card
+C18: PHP 200.00
+C19: N/A
+C20: Replacement Fee for lost Passbook
+C21: PHP 200.00
+C22: PHP 200.00
+C23: Interbank ATM Withdrawal Fee^
+C24: PHP 14.00
+C25: N/A
+C26: Interbank Funds Transfer (IBFT) Fee*
+C27: PHP 27.50
+C28: N/A
+C29: Bank Certification Fee (Savings Account)^^
+C30: PHP 250.00
+C31: PHP 250.00
+C32: Bank Statement (Snapshot) Request Fee^^
+C33: PHP 50.00
+C34: PHP 50.00
+C35: Over-the-counter withdrawal for iSave
+C36: PHP 50.00
+C37: N/A
+C38: (1) SA ATM, SA Passbook, Dragon, Super Earner, SSS Pensioners, Mapua Student ATM, all SA with SWAT facilities
+C39: (2) SA Passbook, Dragon, Super Earner
+C40: ^Waived for Hexagon Club Debit Cards
+C41: ^^Waived for Hexagon Club Members who present vouchers
+C42: FCDU Savings Accounts
+C43: Charge
+C44: in US Dollar SA
+C45: in Japanese Yen SA
+C46: Below Minimum ADB Fee
+C47: USD 10.00
+C48: JPY 1,200.00
+C49: Replacement Fee for lost Passbook
+C50: Equivalent to current Peso (PHP) Lost Passbook Fee
+C51: Equivalent to current Peso (PHP) Lost Passbook Fee
+C52: Early Closure (w/in 6 months)
+C53: USD 5.50
+C54: JPY 650.00
+C55: Peso Current Accounts
+C56: Items
+C57: Personal (3)
+C58: Corporate (4)
+C59: Below Minimum ADB Fee
+C60: PHP 500.00
+C61: PHP 750.00
+C62: Early Closure (w/in 6 months)
+C63: PHP 500.00
+C64: PHP 750.00
+C65: Interbank Funds Transfer (IBFT) Fee*
+C66: PHP 27.50
+C67: PHP 1,000.00
+C68: Bank Certification Fee (Current Account)^^
+C69: PHP 250.00
+C70: PHP 250.00
+C71: Bank Statement (Snapshot) Request Fee^^
+C72: PHP 50.00
+C73: PHP 50.00
+C74: Regular Checkbook Charge^
+C75: PHP 250.00
+C76: PHP 500.00
+C77: Counter Check per piece *****
+C78: PHP 55.00
+C79: PHP 55.00
+C80: Check Retrieval - Regular (7 days)
+C81: PHP 100.00
+C82: PHP 100.00
+C83: Check Retrieval - Special (3 days)
+C84: PHP 600.00
+C85: PHP 600.00
+C86: Unclaimed SOA Warehousing Fee/month**
+C87: PHP 50.00
+C88: PHP 50.00
+C89: Application Fee for SPO
+C90: PHP 200.00
+C91: PHP 200.00
+C92: Temporary Over Draft
+C93: Returned FUNDED Checks (SC only)
+C94: Service charge for each returned check
+C95: PHP 2,000.00
+C96: PHP 2,000.00
+C97: Returned UFUNDED Checks (SC + PC)
+C98: Service charge for each returned check
+C99: PHP 2,000.00
+C100: PHP 2,000.00
+C101: Penalty Charge
+C102: varies per check
+C103: Honored Checks (SC + PC)***
+C104: Service charge for each returned check
+C105: PHP 1,000.00
+C106: PHP 1,000.00
+C107: Penalty Charge
+C108: varies per check
+C109: Returned Unhonored Checks (SC + PC)***
+C110: Service charge for each returned check
+C111: PHP 2,200.00
+C112: PHP 2,200.00
+C113: Penalty Charge
+C114: varies per check
+C115: (3) & (4) Reg CA, SVCA, Ca with Interest
+C116: *BancNet Fee
+C117: **Charged after 6th month of warehousing in the BC
+C118: ***SC-Service Charge, PC-Penalty Charge, PC=Php 200/check/Php 40,000/day
+C119: ****Charged on source account
+C120: *****Not Applicable for OneAccount
+C121: ^Waived for Hexagon Club Members
+C122: ^^Waived for Hexagon Club Members who present vouchers
+C123: MyDebit Mastercard
+C124: Items
+C125: CHARGE
+C126: via RCBC ATMs
+C127: Balance Inquiry
+C128: Free
+C129: Cash Withdrawal
+C130: Free
+C131: Fund Transfer from RCBC Account to RCBC Account
+C132: Free
+C133: ITEMS
+C134: CHARGE
+C135: via Bancnet ATMs
+C136: Balance Inquiry
+C137: Varies from
+C138: PHP 0.00-PHP 2.00
+C139: Cash Withdrawal
+C140: Varies from
+C141: PHP 10.00-PHP 18.00
+C142: Fund Transfer
+C143: PHP 27.50
+C144: ITEMS
+C145: CHARGE
+C146: via Mastercard ATMs
+C147: Balance Inquiry
+C148: PHP 50.00
+C149: Cash Withdrawal
+C150: PHP 150.00
+C151: ITEMS
+C152: CHARGE
+C153: Other Processing Fees
+C154: Card Replacement
+C155: PHP 200.00
+C156: POS International Service Fee
+C157: 2%*
+C158: ITEMS
+C159: CHARGE
+C160: Transaction Limits
+C161: ATM Cash Withdrawal
+C162: Single Transaction
+C163: PHP 20,000.00
+C164: Daily
+C165: Transaction
+C166: PHP 50,000.00
+C167: (Effective July 12, 2021)
+C168: Interbank Fund Transfer
+C169: PHP 50,000.00
+C170: Fund Transfer
+C171: PHP 50,000.00
+C172: POS Purchase
+C173: PHP 100,000.00
+C174: e-Commerce Purchase
+C175: PHP 25,000.00
+C176: *% of the converted amount based on the prevailing foreign exchange rate of RCBC at the time of transaction. Fees, charges and transaction limits are subject to change.
+C177: Consumer Loans
+C178: For Auto Loans
+C179: TRANSACTION TYPE
+C180: CHARGE
+C181: Loan Processing Fees / Handling Fees
+C182: Brand New and Second Hand
+C183: P3,500
+C184: Appraisal Fee
+C185: P1,500
+C186: Car History Fees
+C187: Normal Car History Fee
+C188: P700
+C189: If via LTO Diliman
+C190: P1,000
+C191: If via Subic
+C192: P1,800
+C193: If via Subic (LTO OR/CR)
+C194: P1,500
+C195: Additional Fees for Out-of-Town Verification
+C196: Truck Inspection
+C197: P750
+C198: Car Inspection
+C199: P500
+C200: Car/Truck History
+C201: P700
+C202: Car/Truck History (LTO Diliman)
+C203: P1,000
+C204: For Housing Loans
+C205: TRANSACTION TYPE
+C206: CHARGE
+C207: Processing and Handling Fee
+C208: P5,000
+C209: Notarial Fee
+C210: P3,500
+C211: Amendment Fee (after contract signing) (Changes that will entail redocumentation)
+C212: P1,500
+C213: Appraisal Fee - Internal Sales
+C214: P5,000 (inclusive of
+C215: TVR fee)
+C216: Re-appraisal Fee - for construction loan
+C217: P750
+C218: Processing Fee for Loan Take-out
+C219: P5,000
+C220: Processing Fee for Borrowing of ORCR
+C221: P2,500
+C222: (Refundable Bond - 15,000)
+C223: MC Cancellation Fee
+C224: P150
+C225: Notarization of DOAS
+C226: P500 per document type
+C227: Amendment to the Original Terms and Conditions
+C228: P5,000
+C229: Cancellation and Notarial Fee
+C230: P500
+C231: Re-issuance of Cancellation of Chattel Mortgage
+C232: P5,000
+C233: Statement of Account
+C234: P150
+C235: Storage Fee
+C236: P100/month
+C237: Insurance Fees and Charges
+C238: Late Submission of Insurance Policy
+C239: P1,500
+C240: Non-Submission of Insurance Policy
+C241: P1,500 per year
+C242: Miscellaneous Request Fees/Charges (on top of the ESP Service Fees & LGU charges)
+C243: Facilitation and Handling Fee for Cancellation of Annotation/Encumbrance
+C244: P3,500
+C245: Processing Fee for Securing of Annotation Requirements
+C246: P1,500
+C247: Cancellation of Lien/s
+C248: P3,500
+C249: Facilitation and Handling Fee for Transfer of Ownership
+C250: Auto - P3,500
+C251: Housing - P10,000
+C252: Bank Certification
+C253: P300
+C254: Certified True Copy of Documents
+C255: P300
+C256: Courier’s Fee
+C257: Auto - P500
+C258: Housing - P1,500
+C259: Other Documents - P300
+C260: Other Services
+C261: Consumer Loans Fees & Charges effective June 15, 2022.
+C262: ITEMS
+C263: CHARGE
+C264: Bank Certification
+C265: PHP 200.00
+C266: Courier's Fee
+C267: Head Office - PHP 300.00
+C268: Provincial Lending Center – Depends on the  rate of local courier services
+C269: Statement of Account
+C270: PHP 150.00
+C271: Certified True Copy of Documents
+C272: PHP 150.00
+C273: Storage Fee
+C274: PHP 100.00 /month
+C275: Notarization
+C276: PHP 250.00 /document type
+C277: Other Services
+C278: ITEMS
+C279: CHARGE
+C280: Manager's Check^^
+C281: PHP 75.00
+C282: Key Deposit Rates
+C283: PHP 1,000.00
+C284: SDB Rental Fee
+C285: depends on size
+C286: Demand Draft
+C287: USD 12.00
+C288: Foreign currency notes
+C289: deposit
+C290: Deposits USD 5,000 and below (or equivalent currency)
+C291: Free
+C292: Deposits above USD 5,000 (or equivalent currency)
+C293: 0.10% fee
+C294: MSB clients regardless of deposit amount
+C295: 0.27% fee
+C296: Domestic Remittances
+C297: Domestic Outward - InstaPay via RCBC Pulz
+C298: Free
+C299: Domestic Outward - InstaPay via RCBC Online Corporate (ROC)
+C300: PHP 10.00
+C301: Domestic Outward - PesoNet via RCBC Online Corporate (ROC) or RCBC Pulz
+C302: Free
+C303: Domestic Outward - RTGS (PHP) Commission
+C304: PHP 200.00
+C305: Bank Fee (PHILPASS FEE)*
+C306: 0.00001 x total value
+C307: Domestic Inward - RTGS (PHP) Fee
+C308: PHP 200.00
+C309: Domestic Outward - PDDTS (USD) Commission
+C310: USD 11.00
+C311: Domestic Outward - PDDTS (USD) Bank Fee
+C312: USD 5.00
+C313: Domestic Inward - PDDTS Bank Fee
+C314: USD 6.50
+C315: Domestic Outward - Pesonet (Peso) Commission
+C316: PHP 45.00
+C317: Domestic Outward - Dollar Netting Commission
+C318: USD 5.00
+C319: Domestic Inward - Dollar Netting Fee
+C320: USD 6.50
+C321: Foreign Inward Remittances
+C322: SWIFT Inward Charges
+C323: USD 10.00
+C324: Foreign Outward Remittances
+C325: SWIFT Outward Charges via OTC (over-the-counter)
+C326: USD 10.00
+C327: SWIFT Outward Charges via
+C328: RCBC Online Corporate (ROC) or RCBC Pulz
+C329: USD 8.00
+C330: OUR Charge Type Fee (additional)
+C331: USD 25.00
+C332: FX Check Deposit Charges
+C333: Check Deposit (FCDU)*****
+C334: USD 5.00
+C335: CLS - Returned check
+C336: USD 30.00
+C337: Final Credit Services**** (USD 5,000 and above)
+C338: USD 35.00
+C339: FCS - Returned Checks****
+C340: USD 35.00
+C341: Collection Item (3rd Currencies) **
+C342: PHP 120.00
+C343: Over-the-Counter Transactions
+C344: Inter-Branch Peso Cash Withdrawal^
+C345: PHP 100.00
+C346: Inter-Branch Peso Check Encashment^
+C347: PHP 100.00
+C348: Inter-Regional Peso Cash Deposit^
+C349: PHP 100.00
+C350: Inter-Regional Peso Cash Withdrawal
+C351: PHP 100.00
+C352: Inter-Regional Peso Check Encashment*****
+C353: PHP 100.00
+C354: Inter-Branch USD Cash Withdrawal^
+C355: PHP 100.00
+C356: Inter-Regional USD Cash Withdrawal^
+C357: PHP 100.00
+C358: SSS Payments^^^
+C359: PHP 20.00
+C360: *PHILPASS fee varies in terms of amount. Incoming remittance intended for local banks- P100 commission
+C361: **Collection Items = Php100 for Commission + Php20 for postage; Charges are on top of the correspondent bank fees (varies); Subject to additional Doc Stamps Tax if proceeds are credited to Peso account (Php0.60 for every Php200)
+C362: ***Varies for currencies other than USD
+C363: ****FCS Charges = Corresponding Bank Fee + Commission
+C364: *****Per check
+C365: ^Waived for Hexagon Club Members
+C366: ^^Waived for Hexagon Club Members who present vouchers
+C367: ^^^Effective March 1, 2023
+C368: Have a question in mind?
+C369: Contact Us
+C370: or inquire at a branch near you

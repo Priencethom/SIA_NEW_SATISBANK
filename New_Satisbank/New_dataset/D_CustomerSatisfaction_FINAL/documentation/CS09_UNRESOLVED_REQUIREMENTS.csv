@@ -1,0 +1,9 @@
+phase,requirement,status,next_action,impact
+CS03,Canonical bank/service/locality crosswalk,DEFERRED,Codex read-only canonical export; resolve conflicts; validate all identifiers,Blocks integration and verified rankings
+CS04,"Questionnaire alignment, adviser approval, pilot, consent, genuine survey collection",PARTIAL,Approve instrument and sampling; obtain and validate authentic responses,Blocks verified survey analytics
+CS05,Authorized and authenticated banking reviews,PARTIAL,Acquire rights-cleared traceable reviews; map scope and annotate,Blocks real review analytics/training
+CS06,Current Pangasinan/municipality data and two source discrepancies,CORE_COMPLETE_GAPS_OPEN,Acquire recent official local data; clarify discrepancies; preserve original vintage,Context only; no bank scoring
+CS07,"FiReCS acquisition, executable baseline, independent real banking evaluation",PARTIAL,"Acquire licensed splits, evaluate independently, confirm model acceptance",Candidate not deployed
+CS08,Verified ranking and sampling methodology,DEMO_COMPLETE_RESEARCH_BLOCKED,"Adviser-approved thresholds, sampling, authenticated evidence and canonical crosswalk",No verified ranks
+CS09,Final production/research release,PROVISIONAL_ONLY,Resolve dependencies and repeat release checks,No final integration authorization
+CS10,"MariaDB/Flask schema, isolated staging, regression and rollback",NOT_AUTHORIZED,Explicit approval after CS03 and integration readiness review,No database changes

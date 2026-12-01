@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bankcom.com.ph/news/smcs-bankcom-officially-conferred-universal-banking-authority/",
+  "Bank_IDs": [
+    "SB-004"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-144455A88717B630",
+  "Access_UTC": "2026-11-29T10:28:43.916612+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bankcom.com.ph/news/smcs-bankcom-officially-conferred-universal-banking-authority/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-144455A88717B630.html",
+  "Archive_SHA256": "f60e5e383afa168e5ece3c9da2f23a33c1dcbea8f327914b32a8ff7e8c571750",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-144455A88717B630.txt",
+  "Text_SHA256": "1784e8703b07cc2004c722f6f5dca88b64a24fe790584d916e78a723643a9394",
+  "Bytes": 78771,
+  "Text_Characters": 8904,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

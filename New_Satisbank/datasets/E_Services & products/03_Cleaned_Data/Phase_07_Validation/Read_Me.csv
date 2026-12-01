@@ -1,0 +1,6 @@
+Topic,Meaning
+Verification,"Verified is scoped officially published claim support, not filled cells or current product availability. New Phase7 status is separate from original Phase6state."
+Unavailability,UNAVAILABLE refers to an explicit channel/product condition; UNRESOLVED or NOT_PUBLICLY_DISCLOSED are not non-offers. N/A remains separate.
+Completeness,Exact Phase1 profiles/classifier plus normalized unknown-enum handling; presence and supported-field metrics separate. Granularity/record counts changed; no invented offered-product universe.
+Original cohort,Fixed362rate/96fee mapping denominators retained; structural IDs and evidence-supported identities reported separately.
+Database,"Static savedMySQLschema and isolated in-memorySQLite relational tests only; no liveSQL, schema changes or import."

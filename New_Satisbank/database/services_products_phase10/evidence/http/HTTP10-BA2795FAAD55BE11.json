@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bankcom.com.ph/list-products-services/",
+  "Bank_IDs": [
+    "SB-004"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-BA2795FAAD55BE11",
+  "Access_UTC": "2026-11-29T10:27:39.621553+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bankcom.com.ph/list-products-services/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-BA2795FAAD55BE11.html",
+  "Archive_SHA256": "82f4f6faf95268a14234c5d0f09ef9b1e6977ec4690afb2ba5ca011dc56ac877",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-BA2795FAAD55BE11.txt",
+  "Text_SHA256": "877c58156b91d8947447a63f5e2999cb62690cdece3536f8c68d631ea3f729c1",
+  "Bytes": 79850,
+  "Text_Characters": 8679,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

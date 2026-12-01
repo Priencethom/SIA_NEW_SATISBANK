@@ -1,0 +1,123 @@
+{
+  "completed_date": "2026-11-29",
+  "timezone": "Asia/Taipei",
+  "passes": 23,
+  "failures": 0,
+  "checks": [
+    {
+      "Check": "Final source populations",
+      "Status": "PASS",
+      "Details": "All source and canonical follow-up counts independently reloaded"
+    },
+    {
+      "Check": "Original backup equal",
+      "Status": "PASS",
+      "Details": "Existing Phase 1 original backup remains exact"
+    },
+    {
+      "Check": "Final input unchanged datasets/E_Services & products.xlsx",
+      "Status": "PASS",
+      "Details": "SHA256 and bytes equal before baseline"
+    },
+    {
+      "Check": "Final input unchanged datasets/06_Backup/Phase_01_Audit/B_Bank master & scope_REFERENCE_BACKUP.xlsx",
+      "Status": "PASS",
+      "Details": "SHA256 and bytes equal before baseline"
+    },
+    {
+      "Check": "Final input unchanged datasets/05_Validation_Reports/Phase_01_Audit/PHASE_01_DATASET_AUDIT.xlsx",
+      "Status": "PASS",
+      "Details": "SHA256 and bytes equal before baseline"
+    },
+    {
+      "Check": "Final input unchanged datasets/05_Validation_Reports/Phase_01_Audit/PHASE_01_REPORT.md",
+      "Status": "PASS",
+      "Details": "SHA256 and bytes equal before baseline"
+    },
+    {
+      "Check": "Archive digest BSP_BDA",
+      "Status": "PASS",
+      "Details": "Original downloaded bytes match manifest"
+    },
+    {
+      "Check": "PDF signature BSP_BDA",
+      "Status": "PASS",
+      "Details": "Not an HTML denial response"
+    },
+    {
+      "Check": "Archive digest BSP_DEMAND",
+      "Status": "PASS",
+      "Details": "Original downloaded bytes match manifest"
+    },
+    {
+      "Check": "PDF signature BSP_DEMAND",
+      "Status": "PASS",
+      "Details": "Not an HTML denial response"
+    },
+    {
+      "Check": "Archive digest BSP_TRANSFER",
+      "Status": "PASS",
+      "Details": "Original downloaded bytes match manifest"
+    },
+    {
+      "Check": "PDF signature BSP_TRANSFER",
+      "Status": "PASS",
+      "Details": "Not an HTML denial response"
+    },
+    {
+      "Check": "Archive digest BSP_CARD",
+      "Status": "PASS",
+      "Details": "Original downloaded bytes match manifest"
+    },
+    {
+      "Check": "All 14 PDF page text files",
+      "Status": "PASS",
+      "Details": "Every page preserved"
+    },
+    {
+      "Check": "Evidence hashes resolve",
+      "Status": "PASS",
+      "Details": "Every provenance reference resolves to the exact archived source/text file"
+    },
+    {
+      "Check": "Final workbook CRC",
+      "Status": "PASS",
+      "Details": "Saved final archive read"
+    },
+    {
+      "Check": "Final sheet and row counts",
+      "Status": "PASS",
+      "Details": "21 sheets; final growing validation log has all 33 checks"
+    },
+    {
+      "Check": "Final literal source cells",
+      "Status": "PASS",
+      "Details": "No formula cells or hidden computational claims"
+    },
+    {
+      "Check": "Final sheet usability",
+      "Status": "PASS",
+      "Details": "Filters and frozen headers"
+    },
+    {
+      "Check": "CSV JSON reconciliation",
+      "Status": "PASS",
+      "Details": "27 paired artifacts"
+    },
+    {
+      "Check": "Report required content",
+      "Status": "PASS",
+      "Details": "Narrative and complete 49-bank table present"
+    },
+    {
+      "Check": "Core validation all pass",
+      "Status": "PASS",
+      "Details": "33 core checks; source exceptions remain documented, not test failures"
+    },
+    {
+      "Check": "No cards in dated subset",
+      "Status": "PASS",
+      "Details": "Undated card facts held in cleaned only"
+    }
+  ]
+}

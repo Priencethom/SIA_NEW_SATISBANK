@@ -1,0 +1,693 @@
+[
+  {
+    "Page": 1,
+    "Text": "InstaPay ACH Participants\nas of 31 October 2026\nSource: Payments Network of the Philippines, Inc.\nTOTAL U/KBs TBs RBs DBs EMI-NBFI\nSender/Receiver 88 22 18 16 6 26\nSender Only 1 - - - - 1\nReceiver Only 9 - 2 6 - 1\nTOTAL 98 22 20 22 6 28\nUniversal and Commercial Banks (U/KBs) Thrift Banks (TBs)\nSENDER/RECEIVER SENDER/RECEIVER\n1. Asia United Bank Corporation 1. AllBank (A Thrift Bank), Inc.\n2. Bank of China (Hong Kong) Limited-Manila Branch 2. BDO Network Bank, Inc.\n3. Bank of Commerce 3. BPI Direct BanKo, Inc., A Savings Bank\n4. Bank of the Philippine Islands 4. Card SME Bank Inc., A Thrift Bank\n5. BDO Unibank, Inc. 5. China Bank Savings, Inc.\n6. China Banking Corporation 6. City Savings Bank, Inc.\n7. CIMB Bank Philippines, Inc. 7. Equicom Savings Bank, Inc.\n8. CTBC Bank (Philippines) Corporation 8. ISLA Bank (A Thrift Bank), Inc.\n9. Development Bank of the Philippines 9. Legazpi Savings Bank, Inc.\n10. East West Banking Corporation 10. Malayan Savings Bank, Inc.\n11. Land Bank of the Philippines 11. Pacific Ace Savings Bank, Inc.\n12. Maybank Philippines, Inc. 12. Philippine Business Bank, Inc., A Savings Bank\n13. Metropolitan Bank and Trust Company 13. Philippine Savings Bank\n14. Philippine Bank of Communications 14. Producers Savings Bank Corporation\n15. Philippine National Bank 15. Queen City Development Bank, Inc. or Queenbank,\n16. Philippine Trust Company A Thrift Bank\n17. Philippine Veterans Bank 16. Sterling Bank of Asia, Inc. (A Savings Bank)\n18. Rizal Commercial Banking Corporation 17. Sun Savings Bank, Inc.\n19. Security Bank Corporation 18. Wealth Development Bank Corporation\n20. Standard Chartered Bank RECEIVER ONLY\n21. The Hongkong and Shanghai Banking Corporation 19. Luzon Development Bank\n22. Union Bank of the Philippines 20. UCPB Savings Bank\nRural Banks (RBs)\nSENDER/RECEIVER\n1. Bayanihan Bank, Inc. 9. Mindanao Consolidated Cooperative Bank\n2. Camalig Bank, Inc. (A Rural Bank) 10. Netbank (A Rural Bank), Inc.\n3. Cantilan Bank, Inc. (A Rural Bank) 11. Own Bank, The Rural Bank of Cavite City, Inc.\n4. Card Bank, Inc. (A Microfinance-Oriented Rural 12. Rang-Ay Bank, Inc. (A Rural Bank)\nBank) 13. Rural Bank of Guinobatan, Inc.\n5. CARD MRI Rizal Bank, Inc. 14. Rural Bank of Porac (Pampanga), Inc.\n6. Cebuana Lhuillier Rural Bank, Inc. 15. Southeast Country Bank, Inc. (A Rural Bank)\n7. Dungganon Bank (A Microfinance Rural Bank), Inc. 16. Top Bank Philippines, Inc. (A Rural Bank)\n8. East West Rural Bank, Inc.\nRECEIVER ONLY\n17. Bangko Mabuhay (A Rural Bank), Inc. 20. Rural Bank of Apalit, Inc.\n18. Entrepreneur Rural Bank, Inc. 21. Salmon Bank (Rural Bank), Inc.\n19. Quezon Capital Rural Bank, Inc. 22. Vigan Banco Rural, Incorporada (VBRI)\nPage 1 of 2",
+    "Tables": [
+      [
+        [
+          null,
+          null,
+          null,
+          "",
+          "TOTAL",
+          "",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "",
+          "88",
+          "",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "",
+          "1",
+          "",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "9",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "",
+          "TOTAL",
+          "",
+          "",
+          "98",
+          "",
+          "",
+          "22",
+          "",
+          "",
+          "20",
+          "",
+          "",
+          "22",
+          "",
+          "",
+          "6",
+          "",
+          "",
+          "28",
+          ""
+        ]
+      ],
+      [
+        [
+          "",
+          "Universal and Commercial Banks (U/KBs)",
+          ""
+        ],
+        [
+          "",
+          "SENDER/RECEIVER",
+          ""
+        ],
+        [
+          "",
+          "1. Asia United Bank Corporation",
+          ""
+        ],
+        [
+          "",
+          "2. Bank of China (Hong Kong) Limited-Manila Branch",
+          ""
+        ],
+        [
+          "",
+          "3. Bank of Commerce",
+          ""
+        ],
+        [
+          "",
+          "4. Bank of the Philippine Islands",
+          ""
+        ],
+        [
+          "",
+          "5. BDO Unibank, Inc.",
+          ""
+        ],
+        [
+          "",
+          "6. China Banking Corporation",
+          ""
+        ],
+        [
+          "",
+          "7. CIMB Bank Philippines, Inc.",
+          ""
+        ],
+        [
+          "",
+          "8. CTBC Bank (Philippines) Corporation",
+          ""
+        ],
+        [
+          "",
+          "9. Development Bank of the Philippines",
+          ""
+        ],
+        [
+          "",
+          "10. East West Banking Corporation",
+          ""
+        ],
+        [
+          "",
+          "11. Land Bank of the Philippines",
+          ""
+        ],
+        [
+          "",
+          "12. Maybank Philippines, Inc.",
+          ""
+        ],
+        [
+          "",
+          "13. Metropolitan Bank and Trust Company",
+          ""
+        ],
+        [
+          "",
+          "14. Philippine Bank of Communications",
+          ""
+        ],
+        [
+          "",
+          "15. Philippine National Bank",
+          ""
+        ],
+        [
+          "",
+          "16. Philippine Trust Company",
+          ""
+        ],
+        [
+          "",
+          "17. Philippine Veterans Bank",
+          ""
+        ],
+        [
+          "",
+          "18. Rizal Commercial Banking Corporation",
+          ""
+        ],
+        [
+          "",
+          "19. Security Bank Corporation",
+          ""
+        ],
+        [
+          "",
+          "20. Standard Chartered Bank",
+          ""
+        ],
+        [
+          "",
+          "21. The Hongkong and Shanghai Banking Corporation",
+          ""
+        ],
+        [
+          "",
+          "22. Union Bank of the Philippines",
+          ""
+        ]
+      ],
+      [
+        [
+          "",
+          "Thrift Banks (TBs)",
+          ""
+        ],
+        [
+          "",
+          "SENDER/RECEIVER",
+          ""
+        ],
+        [
+          "",
+          "1. AllBank (A Thrift Bank), Inc.",
+          ""
+        ],
+        [
+          "",
+          "2. BDO Network Bank, Inc.",
+          ""
+        ],
+        [
+          "",
+          "3. BPI Direct BanKo, Inc., A Savings Bank",
+          ""
+        ],
+        [
+          "",
+          "4. Card SME Bank Inc., A Thrift Bank",
+          ""
+        ],
+        [
+          "",
+          "5. China Bank Savings, Inc.",
+          ""
+        ],
+        [
+          "",
+          "6. City Savings Bank, Inc.",
+          ""
+        ],
+        [
+          "",
+          "7. Equicom Savings Bank, Inc.",
+          ""
+        ],
+        [
+          "",
+          "8. ISLA Bank (A Thrift Bank), Inc.",
+          ""
+        ],
+        [
+          "",
+          "9. Legazpi Savings Bank, Inc.",
+          ""
+        ],
+        [
+          "",
+          "10. Malayan Savings Bank, Inc.",
+          ""
+        ],
+        [
+          "",
+          "11. Pacific Ace Savings Bank, Inc.",
+          ""
+        ],
+        [
+          "",
+          "12. Philippine Business Bank, Inc., A Savings Bank",
+          ""
+        ],
+        [
+          "",
+          "13. Philippine Savings Bank",
+          ""
+        ],
+        [
+          "",
+          "14. Producers Savings Bank Corporation",
+          ""
+        ],
+        [
+          "",
+          "15. Queen City Development Bank, Inc. or Queenbank,",
+          ""
+        ],
+        [
+          "",
+          "A Thrift Bank",
+          ""
+        ],
+        [
+          "",
+          "16. Sterling Bank of Asia, Inc. (A Savings Bank)",
+          ""
+        ],
+        [
+          "",
+          "17. Sun Savings Bank, Inc.",
+          ""
+        ],
+        [
+          "",
+          "18. Wealth Development Bank Corporation",
+          ""
+        ],
+        [
+          "",
+          "RECEIVER ONLY",
+          ""
+        ],
+        [
+          "",
+          "19. Luzon Development Bank",
+          ""
+        ],
+        [
+          "",
+          "20. UCPB Savings Bank",
+          ""
+        ]
+      ],
+      [
+        [
+          "",
+          "Rural Banks (RBs)",
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "",
+          "SENDER/RECEIVER",
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "",
+          "1. Bayanihan Bank, Inc.",
+          "",
+          "",
+          "9. Mindanao Consolidated Cooperative Bank",
+          ""
+        ],
+        [
+          "",
+          "2. Camalig Bank, Inc. (A Rural Bank)",
+          "",
+          "",
+          "10. Netbank (A Rural Bank), Inc.",
+          ""
+        ],
+        [
+          "",
+          "3. Cantilan Bank, Inc. (A Rural Bank)",
+          "",
+          "",
+          "11. Own Bank, The Rural Bank of Cavite City, Inc.",
+          ""
+        ],
+        [
+          "",
+          "4. Card Bank, Inc. (A Microfinance-Oriented Rural",
+          "",
+          "",
+          "12. Rang-Ay Bank, Inc. (A Rural Bank)",
+          ""
+        ],
+        [
+          "",
+          "Bank)",
+          "",
+          "",
+          "13. Rural Bank of Guinobatan, Inc.",
+          ""
+        ],
+        [
+          "",
+          "5. CARD MRI Rizal Bank, Inc.",
+          "",
+          "",
+          "14. Rural Bank of Porac (Pampanga), Inc.",
+          ""
+        ],
+        [
+          "",
+          "6. Cebuana Lhuillier Rural Bank, Inc.",
+          "",
+          "",
+          "15. Southeast Country Bank, Inc. (A Rural Bank)",
+          ""
+        ],
+        [
+          "",
+          "7. Dungganon Bank (A Microfinance Rural Bank), Inc.",
+          "",
+          "",
+          "16. Top Bank Philippines, Inc. (A Rural Bank)",
+          ""
+        ],
+        [
+          "",
+          "8. East West Rural Bank, Inc.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "RECEIVER ONLY",
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "",
+          "17. Bangko Mabuhay (A Rural Bank), Inc.",
+          "",
+          "",
+          "20. Rural Bank of Apalit, Inc.",
+          ""
+        ],
+        [
+          "",
+          "18. Entrepreneur Rural Bank, Inc.",
+          "",
+          "",
+          "21. Salmon Bank (Rural Bank), Inc.",
+          ""
+        ],
+        [
+          "",
+          "19. Quezon Capital Rural Bank, Inc.",
+          "",
+          "",
+          "22. Vigan Banco Rural, Incorporada (VBRI)",
+          ""
+        ]
+      ]
+    ]
+  },
+  {
+    "Page": 2,
+    "Text": "InstaPay ACH Participants\nas of 31 October 2026\nSource: Payments Network of the Philippines, Inc.\nEMI-Non-Bank Financial Institutions (EMI-NBFIs)\nSENDER/RECEIVER\n1. CIS Bayad Center, Inc. 14. Peppermint Bizmoto Inc.\n2. Easypay Global EMI Corporation 15. Philippine Digital Asset Exchange, Inc.\n3. Ecashpay Asia, Inc. 16. PPS-PEPP Financial Services Corp. (PalawanPay)\n4. Gpay Network PH, Inc. (GrabPay) 17. ShopeePay Philippines, Inc.\n5. G-Xchange, Inc. (GCash) 18. SpeedyPay, Inc.\n6. Infoserve, Inc. 19. StarPay Corporation\n7. I-Remit, Inc. 20. TayoCash, Inc.\n8. Lulu Financial Services (Phils.), Inc. 21. Toktokwallet, Inc.\n9. MarcoPay, Inc. 22. TopJuan Tech Corporation\n10. Maya Philippines, Inc. 23. Toyota Financial Services Philippines Corporation\n11. OmniPay, Inc. 24. Traxion Pay, Inc.\n12. PayMongo Payments, Inc. 25. USSC Money Services, Inc.\n13. Paynamics Technologies, Inc. 26. Wise Pilipinas, Inc.\nSENDER ONLY\n27. DCPAY Philippines, Inc.\nRECEIVER ONLY\n28. Alipay Philippines, Inc.\nDigital Banks (DBs)\nSENDER/RECEIVER\n1. GoTyme Bank Corporation\n2. MariBank Philippines Inc.\n3. Maya Bank, Inc.\n4. Tonik Digital Bank, Inc.\n5. Union Digital Bank\n6. UNObank, Inc.\nPage 2 of 2",
+    "Tables": [
+      [
+        [
+          "",
+          "EMI-Non-Bank Financial Institutions (EMI-NBFIs)",
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "",
+          "SENDER/RECEIVER",
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "",
+          "1. CIS Bayad Center, Inc.",
+          "",
+          "",
+          "14. Peppermint Bizmoto Inc.",
+          ""
+        ],
+        [
+          "",
+          "2. Easypay Global EMI Corporation",
+          "",
+          "",
+          "15. Philippine Digital Asset Exchange, Inc.",
+          ""
+        ],
+        [
+          "",
+          "3. Ecashpay Asia, Inc.",
+          "",
+          "",
+          "16. PPS-PEPP Financial Services Corp. (PalawanPay)",
+          ""
+        ],
+        [
+          "",
+          "4. Gpay Network PH, Inc. (GrabPay)",
+          "",
+          "",
+          "17. ShopeePay Philippines, Inc.",
+          ""
+        ],
+        [
+          "",
+          "5. G-Xchange, Inc. (GCash)",
+          "",
+          "",
+          "18. SpeedyPay, Inc.",
+          ""
+        ],
+        [
+          "",
+          "6. Infoserve, Inc.",
+          "",
+          "",
+          "19. StarPay Corporation",
+          ""
+        ],
+        [
+          "",
+          "7. I-Remit, Inc.",
+          "",
+          "",
+          "20. TayoCash, Inc.",
+          ""
+        ],
+        [
+          "",
+          "8. Lulu Financial Services (Phils.), Inc.",
+          "",
+          "",
+          "21. Toktokwallet, Inc.",
+          ""
+        ],
+        [
+          "",
+          "9. MarcoPay, Inc.",
+          "",
+          "",
+          "22. TopJuan Tech Corporation",
+          ""
+        ],
+        [
+          "",
+          "10. Maya Philippines, Inc.",
+          "",
+          "",
+          "23. Toyota Financial Services Philippines Corporation",
+          ""
+        ],
+        [
+          "",
+          "11. OmniPay, Inc.",
+          "",
+          "",
+          "24. Traxion Pay, Inc.",
+          ""
+        ],
+        [
+          "",
+          "12. PayMongo Payments, Inc.",
+          "",
+          "",
+          "25. USSC Money Services, Inc.",
+          ""
+        ],
+        [
+          "",
+          "13. Paynamics Technologies, Inc.",
+          "",
+          "",
+          "26. Wise Pilipinas, Inc.",
+          ""
+        ],
+        [
+          "",
+          "SENDER ONLY",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "27. DCPAY Philippines, Inc.",
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "",
+          "RECEIVER ONLY",
+          null,
+          null,
+          null,
+          ""
+        ],
+        [
+          "",
+          "28. Alipay Philippines, Inc.",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      [
+        [
+          "",
+          "Digital Banks (DBs)",
+          ""
+        ],
+        [
+          "",
+          "SENDER/RECEIVER",
+          ""
+        ],
+        [
+          "",
+          "1. GoTyme Bank Corporation",
+          ""
+        ],
+        [
+          "",
+          "2. MariBank Philippines Inc.",
+          ""
+        ],
+        [
+          "",
+          "3. Maya Bank, Inc.",
+          ""
+        ],
+        [
+          "",
+          "4. Tonik Digital Bank, Inc.",
+          ""
+        ],
+        [
+          "",
+          "5. Union Digital Bank",
+          ""
+        ],
+        [
+          "",
+          "6. UNObank, Inc.",
+          ""
+        ]
+      ]
+    ]
+  }
+]

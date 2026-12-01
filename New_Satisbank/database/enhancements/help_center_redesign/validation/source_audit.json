@@ -1,0 +1,692 @@
+[
+  {
+    "path": "app.py",
+    "sha256": "06275503e11adbfd71597441ee9b4762beb154025e8ad00ca7952c223869b438",
+    "functions": [
+      {
+        "name": "get_db_connection",
+        "line": 27
+      },
+      {
+        "name": "index",
+        "line": 41
+      },
+      {
+        "name": "helpSupport",
+        "line": 54
+      },
+      {
+        "name": "logout",
+        "line": 70
+      }
+    ]
+  },
+  {
+    "path": "auth.py",
+    "sha256": "9cdfbd41fd1c6dafa7d00ac17b49ac3b29e8b999e7741f18ba2ccaafca625bd3",
+    "functions": [
+      {
+        "name": "install_auth",
+        "line": 18
+      },
+      {
+        "name": "token",
+        "line": 22
+      },
+      {
+        "name": "guard",
+        "line": 29
+      },
+      {
+        "name": "headers",
+        "line": 81
+      },
+      {
+        "name": "establish",
+        "line": 88
+      },
+      {
+        "name": "account_form",
+        "line": 93
+      },
+      {
+        "name": "registration_form",
+        "line": 143
+      },
+      {
+        "name": "login",
+        "line": 181
+      },
+      {
+        "name": "register",
+        "line": 183
+      },
+      {
+        "name": "forgot_password",
+        "line": 185
+      },
+      {
+        "name": "guest",
+        "line": 187
+      },
+      {
+        "name": "privacy_policy",
+        "line": 191
+      },
+      {
+        "name": "terms_and_conditions",
+        "line": 193
+      },
+      {
+        "name": "survey",
+        "line": 196
+      }
+    ]
+  },
+  {
+    "path": "modules.py",
+    "sha256": "d606469e10abeeaf4ece9ecd7ddbf421bebdfef4c1f69853b5fe034762ecb80d",
+    "functions": [
+      {
+        "name": "install_modules",
+        "line": 21
+      },
+      {
+        "name": "page",
+        "line": 23
+      },
+      {
+        "name": "database",
+        "line": 27
+      },
+      {
+        "name": "catalogs",
+        "line": 58
+      },
+      {
+        "name": "bank_filter",
+        "line": 61
+      },
+      {
+        "name": "service_filter",
+        "line": 67
+      },
+      {
+        "name": "dashboard",
+        "line": 75
+      },
+      {
+        "name": "comparison",
+        "line": 83
+      },
+      {
+        "name": "analytics",
+        "line": 131
+      },
+      {
+        "name": "bankProfile",
+        "line": 152
+      },
+      {
+        "name": "nearbyBanks",
+        "line": 178
+      },
+      {
+        "name": "saveBanks",
+        "line": 184
+      },
+      {
+        "name": "profile",
+        "line": 213
+      },
+      {
+        "name": "recommendations",
+        "line": 256
+      },
+      {
+        "name": "howItWorks",
+        "line": 273
+      },
+      {
+        "name": "wrapped",
+        "line": 29
+      }
+    ]
+  },
+  {
+    "path": "account_profile.py",
+    "sha256": "febda73d613afce330cc680265802353c42f9b19a8ee3fef6de28082afa4e6d6",
+    "functions": [
+      {
+        "name": "personal_values",
+        "line": 11
+      },
+      {
+        "name": "personal_errors",
+        "line": 15
+      },
+      {
+        "name": "password_error",
+        "line": 28
+      },
+      {
+        "name": "password_matches",
+        "line": 35
+      },
+      {
+        "name": "public_account",
+        "line": 40
+      },
+      {
+        "name": "locked_account",
+        "line": 47
+      },
+      {
+        "name": "save_personal",
+        "line": 55
+      },
+      {
+        "name": "change_password",
+        "line": 83
+      },
+      {
+        "name": "renew_session",
+        "line": 99
+      }
+    ]
+  },
+  {
+    "path": "onboarding.py",
+    "sha256": "c10c6c5f5626699199716839dc20706a29a53173feb3b677ca119bc802536302",
+    "functions": [
+      {
+        "name": "pairs",
+        "line": 24
+      },
+      {
+        "name": "canonical_banks",
+        "line": 29
+      },
+      {
+        "name": "canonical_services",
+        "line": 33
+      },
+      {
+        "name": "compatibility_mappings",
+        "line": 37
+      },
+      {
+        "name": "load_catalog",
+        "line": 70
+      },
+      {
+        "name": "unique",
+        "line": 92
+      },
+      {
+        "name": "normalize",
+        "line": 96
+      },
+      {
+        "name": "read_form",
+        "line": 121
+      },
+      {
+        "name": "validate",
+        "line": 134
+      },
+      {
+        "name": "readable",
+        "line": 161
+      },
+      {
+        "name": "saved_document",
+        "line": 176
+      },
+      {
+        "name": "fetch_preferences",
+        "line": 189
+      },
+      {
+        "name": "save_preferences",
+        "line": 201
+      },
+      {
+        "name": "get_user_preferences",
+        "line": 209
+      },
+      {
+        "name": "resolve_bank",
+        "line": 55
+      },
+      {
+        "name": "resolve_service",
+        "line": 62
+      }
+    ]
+  },
+  {
+    "path": "module_data.py",
+    "sha256": "66dafc868f90d70e56f2a8e10200863d02e0142035887484a15ff26e87e374b8",
+    "functions": [
+      {
+        "name": "rows",
+        "line": 8
+      },
+      {
+        "name": "bank_identities",
+        "line": 14
+      },
+      {
+        "name": "service_categories",
+        "line": 18
+      },
+      {
+        "name": "eligible_rows",
+        "line": 22
+      },
+      {
+        "name": "eligible_services",
+        "line": 38
+      },
+      {
+        "name": "products",
+        "line": 42
+      },
+      {
+        "name": "interest_rates",
+        "line": 46
+      },
+      {
+        "name": "fees",
+        "line": 50
+      },
+      {
+        "name": "safe_url",
+        "line": 54
+      },
+      {
+        "name": "bank_profile",
+        "line": 65
+      },
+      {
+        "name": "satisfaction",
+        "line": 80
+      },
+      {
+        "name": "secondary_indicators",
+        "line": 85
+      },
+      {
+        "name": "confirmed_locations",
+        "line": 93
+      },
+      {
+        "name": "saved_banks",
+        "line": 108
+      },
+      {
+        "name": "change_saved_bank",
+        "line": 113
+      },
+      {
+        "name": "user_preferences",
+        "line": 123
+      },
+      {
+        "name": "recommendation_rows",
+        "line": 137
+      },
+      {
+        "name": "recommendation_inputs",
+        "line": 176
+      },
+      {
+        "name": "demo_analytics",
+        "line": 189
+      }
+    ]
+  },
+  {
+    "path": "analytics_sources.py",
+    "sha256": "759f95a38ec7f0c41e567a694af57b56048c910921846d4f681e1fbb75e2128c",
+    "functions": [
+      {
+        "name": "survey",
+        "line": 7
+      },
+      {
+        "name": "reviews",
+        "line": 13
+      },
+      {
+        "name": "bsp",
+        "line": 17
+      },
+      {
+        "name": "demo_survey",
+        "line": 28
+      },
+      {
+        "name": "demo_reviews",
+        "line": 45
+      }
+    ]
+  },
+  {
+    "path": "analytics_statistics.py",
+    "sha256": "1b24f682a0b78c4ace6338ea9cdcf6a9c9a1b1911dd80f8a79530210afba3894",
+    "functions": [
+      {
+        "name": "eligible",
+        "line": 13
+      },
+      {
+        "name": "unique",
+        "line": 20
+      },
+      {
+        "name": "descriptive",
+        "line": 31
+      },
+      {
+        "name": "histogram",
+        "line": 38
+      },
+      {
+        "name": "survey_summary",
+        "line": 55
+      },
+      {
+        "name": "review_summary",
+        "line": 89
+      },
+      {
+        "name": "links",
+        "line": 121
+      },
+      {
+        "name": "service_summary",
+        "line": 126
+      }
+    ]
+  },
+  {
+    "path": "analytics_data.py",
+    "sha256": "5dfd34fb16f4b08b11e5a9ce9e245fe93e2974cd9c6d61916c71981192986b5f",
+    "functions": [
+      {
+        "name": "observations",
+        "line": 16
+      },
+      {
+        "name": "bsp_context",
+        "line": 45
+      },
+      {
+        "name": "context",
+        "line": 71
+      }
+    ]
+  },
+  {
+    "path": "recommendation_engine.py",
+    "sha256": "defe4cb5544172b3d211bfc564e619b0ddd8e36d6cdf7af6f1b0bf2c09a74b4d",
+    "functions": [
+      {
+        "name": "number",
+        "line": 8
+      },
+      {
+        "name": "day",
+        "line": 18
+      },
+      {
+        "name": "evidence_valid",
+        "line": 25
+      },
+      {
+        "name": "reference",
+        "line": 32
+      },
+      {
+        "name": "criterion_registry",
+        "line": 36
+      },
+      {
+        "name": "financial_normalize",
+        "line": 86
+      },
+      {
+        "name": "financial_matches",
+        "line": 99
+      },
+      {
+        "name": "evaluate_criterion",
+        "line": 168
+      },
+      {
+        "name": "score_candidate",
+        "line": 239
+      },
+      {
+        "name": "rank_candidates",
+        "line": 257
+      },
+      {
+        "name": "evaluate",
+        "line": 271
+      },
+      {
+        "name": "recommend",
+        "line": 320
+      },
+      {
+        "name": "add",
+        "line": 40
+      }
+    ]
+  },
+  {
+    "path": "recommendation_config.py",
+    "sha256": "76c73820a4e1ca03866b0d60f88ca4b6937aa453ea6d4a76fb3cf1d455a9bda1",
+    "functions": [
+      {
+        "name": "__post_init__",
+        "line": 12
+      }
+    ]
+  },
+  {
+    "path": "comparison_data.py",
+    "sha256": "0b9c4a6b2df14745bca86873bce81d9199b51afffaee8084774bcafe097bf9ca",
+    "functions": [
+      {
+        "name": "category_groups",
+        "line": 11
+      },
+      {
+        "name": "comparable_disclosures",
+        "line": 23
+      },
+      {
+        "name": "context",
+        "line": 32
+      },
+      {
+        "name": "applicable",
+        "line": 51
+      }
+    ]
+  },
+  {
+    "path": "comparison_store.py",
+    "sha256": "e2b6f967b3fb4b623cf9e7bda1d99fdd60411b3c75add08264aee5dccf5ecf9a",
+    "functions": [
+      {
+        "name": "ready",
+        "line": 8
+      },
+      {
+        "name": "validate",
+        "line": 11
+      },
+      {
+        "name": "list_saved",
+        "line": 20
+      },
+      {
+        "name": "get_saved",
+        "line": 28
+      },
+      {
+        "name": "save",
+        "line": 35
+      },
+      {
+        "name": "delete",
+        "line": 51
+      }
+    ]
+  },
+  {
+    "path": "bookmarks_data.py",
+    "sha256": "7e7cf754a202a7d4ed490b92cf45dd50a5f056f3ba1fa7ea209a7e49c9258a9e",
+    "functions": [
+      {
+        "name": "saved_date",
+        "line": 11
+      },
+      {
+        "name": "tab_from",
+        "line": 17
+      },
+      {
+        "name": "context",
+        "line": 21
+      },
+      {
+        "name": "failure_response",
+        "line": 58
+      },
+      {
+        "name": "identity",
+        "line": 35
+      }
+    ]
+  },
+  {
+    "path": "nearby_data.py",
+    "sha256": "1f1152070a9653a9da21548a7cfd691ee6f22420e46e9e37b690e470f6130d5b",
+    "functions": [
+      {
+        "name": "coordinates",
+        "line": 20
+      },
+      {
+        "name": "released_branches",
+        "line": 24
+      },
+      {
+        "name": "eligible_branches",
+        "line": 52
+      },
+      {
+        "name": "filters",
+        "line": 79
+      },
+      {
+        "name": "tile_config",
+        "line": 92
+      },
+      {
+        "name": "failure_context",
+        "line": 101
+      },
+      {
+        "name": "failure_response",
+        "line": 108
+      },
+      {
+        "name": "context",
+        "line": 112
+      }
+    ]
+  },
+  {
+    "path": "static/js/nearby_banks.js",
+    "sha256": "4403b75f6f533906c7f2418a2affd4703f3e7c450548ce4e5b37a304d4aa4b8f"
+  },
+  {
+    "path": "profile_data.py",
+    "sha256": "0f9b670b6133defb52a65302edf27647f0d6ccc8d13dc6bcda55871801fa33d6",
+    "functions": [
+      {
+        "name": "initials",
+        "line": 9
+      },
+      {
+        "name": "readable_selection",
+        "line": 12
+      },
+      {
+        "name": "view",
+        "line": 17
+      },
+      {
+        "name": "failure_response",
+        "line": 37
+      }
+    ]
+  },
+  {
+    "path": "help_center_data.py",
+    "sha256": "b0a92aace32d14e39aab7959f8edadb5143dc9ad7ce8eb99c00220eaf9cf6b45",
+    "functions": [
+      {
+        "name": "support_contact",
+        "line": 97
+      },
+      {
+        "name": "context",
+        "line": 106
+      }
+    ]
+  },
+  {
+    "path": "database/phase4/DATASET_IMPORT_REPORT.md",
+    "sha256": "4aeb7c9da1a55770c56f6f23305ce91189bacba513b0427c10219b58d0de5f8f"
+  },
+  {
+    "path": "database/phase5/ONBOARDING_INTEGRATION_REPORT.md",
+    "sha256": "de5cedbb3bef7a91495de3609d5f3b93ce3ffd563e077dcf177199ad43cc6fef"
+  },
+  {
+    "path": "database/phase6/SYSTEM_MODULE_INTEGRATION_REPORT.md",
+    "sha256": "f37bffca995563ebbad6d1a14d403655721a5a74bc1c0370718fd674b35297f1"
+  },
+  {
+    "path": "database/phase7/RECOMMENDATION_SYSTEM_REPORT.md",
+    "sha256": "b90262baa9a0c9f0298e6e07999acdd35b6276cecffcd6a16e25deeaaabd2d08"
+  },
+  {
+    "path": "database/phase8/SYSTEM_TESTING_AND_VALIDATION_REPORT.md",
+    "sha256": "95fb21867547b788d2117a6ec3eeff34fa01fe81a4f210ac5bf05d47c0b1ae41"
+  },
+  {
+    "path": "database/enhancements/nearby_banks_redesign/NEARBY_BANKS_REDESIGN_REPORT.md",
+    "sha256": "af4ea00faaf5b4244ffa80f9e5fb24d3700f7d84b1207bfe873c7001c5f63dd0"
+  },
+  {
+    "path": "database/enhancements/bookmarks_redesign/BOOKMARKS_REDESIGN_REPORT.md",
+    "sha256": "62484b79b41c449aad174845a52ef620a577cc536c547e29be80e72b8f20633b"
+  },
+  {
+    "path": "database/enhancements/profile_redesign/PROFILE_REDESIGN_REPORT.md",
+    "sha256": "1a125f08474f49123e1dabfae2e3dade6ae999dfd0f1d7431fc3d4c6c0701307"
+  },
+  {
+    "path": "database/enhancements/how_it_works_redesign/HOW_IT_WORKS_REDESIGN_REPORT.md",
+    "sha256": "cbe15ed3196917c6c3eaabcec151719ef17bc7e4029a5a709cf7492c64e493de"
+  }
+]

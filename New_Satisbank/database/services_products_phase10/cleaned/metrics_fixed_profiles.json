@@ -1,0 +1,93 @@
+[
+  {
+    "Requirement": "D012",
+    "Profile Cell Denominator": 735,
+    "Populated Profile Cells": 385,
+    "Phase8 Field Completeness": 0.5238095238095238,
+    "Phase9 Field Completeness": 0.5238095238095238,
+    "Phase10 Field Completeness": 0.5238095238095238,
+    "Source-Supported Publication Cells (Phase8 Scope)": 151,
+    "Live Operationally Verified Records": 0,
+    "Current Financial Validity Rate": 0,
+    "Operational Release Readiness": 0,
+    "Interpretation": "Frozen Phase8 profile reapplied: source workbook/live data unchanged. This measures substantive field population, not current verification. New research/proposals are separate."
+  },
+  {
+    "Requirement": "D013",
+    "Profile Cell Denominator": 3905,
+    "Populated Profile Cells": 892,
+    "Phase8 Field Completeness": 0.22842509603072983,
+    "Phase9 Field Completeness": 0.22842509603072983,
+    "Phase10 Field Completeness": 0.22842509603072983,
+    "Source-Supported Publication Cells (Phase8 Scope)": 534,
+    "Live Operationally Verified Records": 0,
+    "Current Financial Validity Rate": 0,
+    "Operational Release Readiness": 0,
+    "Interpretation": "Frozen Phase8 profile reapplied: source workbook/live data unchanged. This measures substantive field population, not current verification. New research/proposals are separate."
+  },
+  {
+    "Requirement": "D014",
+    "Profile Cell Denominator": 9810,
+    "Populated Profile Cells": 3513,
+    "Phase8 Field Completeness": 0.3581039755351682,
+    "Phase9 Field Completeness": 0.3581039755351682,
+    "Phase10 Field Completeness": 0.3581039755351682,
+    "Source-Supported Publication Cells (Phase8 Scope)": 2178,
+    "Live Operationally Verified Records": 0,
+    "Current Financial Validity Rate": 0,
+    "Operational Release Readiness": 0,
+    "Interpretation": "Frozen Phase8 profile reapplied: source workbook/live data unchanged. This measures substantive field population, not current verification. New research/proposals are separate."
+  },
+  {
+    "Requirement": "D015",
+    "Profile Cell Denominator": 5592,
+    "Populated Profile Cells": 4625,
+    "Phase8 Field Completeness": 0.827074391988555,
+    "Phase9 Field Completeness": 0.827074391988555,
+    "Phase10 Field Completeness": 0.827074391988555,
+    "Source-Supported Publication Cells (Phase8 Scope)": 927,
+    "Live Operationally Verified Records": 0,
+    "Current Financial Validity Rate": 0,
+    "Operational Release Readiness": 0,
+    "Interpretation": "Frozen Phase8 profile reapplied: source workbook/live data unchanged. This measures substantive field population, not current verification. New research/proposals are separate."
+  },
+  {
+    "Requirement": "D016",
+    "Profile Cell Denominator": 7826,
+    "Populated Profile Cells": 4716,
+    "Phase8 Field Completeness": 0.6026066956299514,
+    "Phase9 Field Completeness": 0.6026066956299514,
+    "Phase10 Field Completeness": 0.6026066956299514,
+    "Source-Supported Publication Cells (Phase8 Scope)": 3961,
+    "Live Operationally Verified Records": 0,
+    "Current Financial Validity Rate": 0,
+    "Operational Release Readiness": 0,
+    "Interpretation": "Frozen Phase8 profile reapplied: source workbook/live data unchanged. This measures substantive field population, not current verification. New research/proposals are separate."
+  },
+  {
+    "Requirement": "D017",
+    "Profile Cell Denominator": 24921,
+    "Populated Profile Cells": 20436,
+    "Phase8 Field Completeness": 0.8200312989045383,
+    "Phase9 Field Completeness": 0.8200312989045383,
+    "Phase10 Field Completeness": 0.8200312989045383,
+    "Source-Supported Publication Cells (Phase8 Scope)": 18574,
+    "Live Operationally Verified Records": 0,
+    "Current Financial Validity Rate": 0,
+    "Operational Release Readiness": 0,
+    "Interpretation": "Frozen Phase8 profile reapplied: source workbook/live data unchanged. This measures substantive field population, not current verification. New research/proposals are separate."
+  },
+  {
+    "Requirement": "D018",
+    "Profile Cell Denominator": 1958,
+    "Populated Profile Cells": 1659,
+    "Phase8 Field Completeness": 0.8472931562819204,
+    "Phase9 Field Completeness": 0.8472931562819204,
+    "Phase10 Field Completeness": 0.8472931562819204,
+    "Source-Supported Publication Cells (Phase8 Scope)": 0,
+    "Live Operationally Verified Records": 0,
+    "Current Financial Validity Rate": 0,
+    "Operational Release Readiness": 0,
+    "Interpretation": "Frozen Phase8 profile reapplied: source workbook/live data unchanged. This measures substantive field population, not current verification. New research/proposals are separate."
+  }
+]

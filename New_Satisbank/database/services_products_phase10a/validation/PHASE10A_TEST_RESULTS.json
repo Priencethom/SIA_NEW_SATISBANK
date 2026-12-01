@@ -1,0 +1,572 @@
+{
+  "passed": 110,
+  "failed": 0,
+  "results": [
+    {
+      "check": "All49 original bank IDs retained with exact canonical names",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All18 explicit priorities selected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "17 priority and34 total operating packages supported",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "GM Bank is not promoted by stale news or registration alone",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Current bank evidence uses actual dated sources within90days",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PDIC name matches have recorded row/page evidence and dated scope",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No local branch activity inferred from national or PDIC listings",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All61 category cases retained;32high8medium21unresolved",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All40 proposals remain within existing17 categories",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Four exact regulator corrections preserved as proposals",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All54 correct prior product packages preserved",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "59 selected native product IDs have same-bank ownership",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "56 products have review-ready required source terms",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "New Tonik account and TD requirements fully scoped",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Maybank incomplete documents and EW TD eligibility remain explicit holds",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "54 conditional product graphs have supported bank parents",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Rates31 and fees75 stable unique identities",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Six review-ready rate packages retain real native staging FKs",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Five Tonik dated terms preserve original values and explicit bonus exclusion",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Maya source-supported date correction preserves imported original date",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No fee effective date invented to clear release gate",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Genuine zero and unknown fee values remain distinct",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "EW dated window does not turn tax-p.a. wording into rate basis",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Maybank document version is not financial effective date",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Every conditional rate depends on a supported product and bank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Services35 are consolidated unique bank/category keys",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Services reference supporting named products and valid categories",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All33 conditional services have exact native bank/service parents",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Recovered13 rows match original recorded checksum URL and summary",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Recovered file is byte-identical to a preserved original",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All298 candidates have stable unique identities",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All candidate states use the approved vocabulary",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All actual human/validity decisions remain blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No candidate evidence auto-promoted and no actual release flags",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Conditional counts are graph-filtered by record type",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Every proposed value and source summary can be reviewed per record",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All98 source entries preserve valid retained byte/text hashes",
+      "result": "PASS",
+      "detail": {
+        "Sources": 98,
+        "Bad": []
+      }
+    },
+    {
+      "check": "79 prior captures reused with original access timestamps",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Three inaccessible alternatives do not acquire fake evidence",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Frozen overall completeness uses identical Phase10 denominators",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Targeted field completeness recomputes explicit cell fractions",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRIORITY_BANK_VERIFICATION.xlsx valid ZIP/XML container",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRIORITY_BANK_VERIFICATION.xlsx exact sheet counts/formula safety/styles",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRIORITY_BANK_VERIFICATION.xlsx/Priority18 approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRIORITY_BANK_VERIFICATION.xlsx/All49 Banks approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRIORITY_BANK_VERIFICATION.xlsx UTF8 principal-sheet CSV row count",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_OPERATING_STATUS_REVIEW.xlsx valid ZIP/XML container",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_OPERATING_STATUS_REVIEW.xlsx exact sheet counts/formula safety/styles",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_OPERATING_STATUS_REVIEW.xlsx/All49 Operation approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_OPERATING_STATUS_REVIEW.xlsx UTF8 principal-sheet CSV row count",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_CLASSIFICATION_CORRECTIONS.xlsx valid ZIP/XML container",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_CLASSIFICATION_CORRECTIONS.xlsx exact sheet counts/formula safety/styles",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_CLASSIFICATION_CORRECTIONS.xlsx/Four Proposals approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_CLASSIFICATION_CORRECTIONS.xlsx/Current49 Registry approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_CLASSIFICATION_CORRECTIONS.xlsx UTF8 principal-sheet CSV row count",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx valid ZIP/XML container",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx exact sheet counts/formula safety/styles",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx/All61 Decisions approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx UTF8 principal-sheet CSV row count",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "MINIMUM_VIABLE_PRODUCT_DATASET.xlsx valid ZIP/XML container",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "MINIMUM_VIABLE_PRODUCT_DATASET.xlsx exact sheet counts/formula safety/styles",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "MINIMUM_VIABLE_PRODUCT_DATASET.xlsx/Selected59 Products approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "MINIMUM_VIABLE_PRODUCT_DATASET.xlsx/Service35 Assertions approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "MINIMUM_VIABLE_PRODUCT_DATASET.xlsx UTF8 principal-sheet CSV row count",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "ESSENTIAL_INTEREST_RATES.xlsx valid ZIP/XML container",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "ESSENTIAL_INTEREST_RATES.xlsx exact sheet counts/formula safety/styles",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "ESSENTIAL_INTEREST_RATES.xlsx/Rates31 approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "ESSENTIAL_INTEREST_RATES.xlsx UTF8 principal-sheet CSV row count",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "ESSENTIAL_FEES_AND_BALANCES.xlsx valid ZIP/XML container",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "ESSENTIAL_FEES_AND_BALANCES.xlsx exact sheet counts/formula safety/styles",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "ESSENTIAL_FEES_AND_BALANCES.xlsx/Fees75 approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "ESSENTIAL_FEES_AND_BALANCES.xlsx UTF8 principal-sheet CSV row count",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_BANK_CANDIDATES.xlsx valid ZIP/XML container",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_BANK_CANDIDATES.xlsx exact sheet counts/formula safety/styles",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_BANK_CANDIDATES.xlsx/Bank49 Candidates approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_BANK_CANDIDATES.xlsx/Profile49 Candidates approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_BANK_CANDIDATES.xlsx UTF8 principal-sheet CSV row count",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_RELEASE_CANDIDATES.xlsx valid ZIP/XML container",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_RELEASE_CANDIDATES.xlsx exact sheet counts/formula safety/styles",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_RELEASE_CANDIDATES.xlsx/All298 Candidates approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_RELEASE_CANDIDATES.xlsx/Service35 Assertions approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_RELEASE_CANDIDATES.xlsx UTF8 principal-sheet CSV row count",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "CONSOLIDATED_HUMAN_REVIEW.xlsx valid ZIP/XML container",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "CONSOLIDATED_HUMAN_REVIEW.xlsx exact sheet counts/formula safety/styles",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "CONSOLIDATED_HUMAN_REVIEW.xlsx/Record Specific Review approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "CONSOLIDATED_HUMAN_REVIEW.xlsx/Bank Review Groups approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "CONSOLIDATED_HUMAN_REVIEW.xlsx/61 Category Decisions approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "CONSOLIDATED_HUMAN_REVIEW.xlsx/4 Class Corrections approval cells genuinely blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "CONSOLIDATED_HUMAN_REVIEW.xlsx UTF8 principal-sheet CSV row count",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "UPDATED_COMPLETENESS_REPORT.xlsx valid ZIP/XML container",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "UPDATED_COMPLETENESS_REPORT.xlsx exact sheet counts/formula safety/styles",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "UPDATED_COMPLETENESS_REPORT.xlsx UTF8 principal-sheet CSV row count",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native rehearsal uses random disposable database",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Isolated server date consistent with client research date",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native proposed graphs expose2banks2products2services6rates",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No fee without explicit financial dates is rehearsed as eligible",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native duplicate candidate rate rejected",
+      "result": "PASS",
+      "detail": {
+        "error_type": "IntegrityError",
+        "code": 1062
+      }
+    },
+    {
+      "check": "Rejected duplicate leaves every fixture row intact",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native wrong-bank product ownership rejected",
+      "result": "PASS",
+      "detail": {
+        "error_type": "IntegrityError",
+        "code": 1452
+      }
+    },
+    {
+      "check": "Native unreviewed source-status release rejected",
+      "result": "PASS",
+      "detail": {
+        "error_type": "IntegrityError",
+        "code": 4025
+      }
+    },
+    {
+      "check": "Native invalid category rejected",
+      "result": "PASS",
+      "detail": {
+        "error_type": "IntegrityError",
+        "code": 1452
+      }
+    },
+    {
+      "check": "Real engine does not compare savings against TD to fabricate relative scores",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Real engine still rejects undated financial inputs",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Undated test rollback restores exact approved-fixture values",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All97 native candidate FK relationships have zero orphans",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Candidate graph rollback restores all pre-fixture records and definitions",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Live records schema and views equal accepted Phase10 and fresh baseline",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All97 live FK relationships remain orphan-free",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Protected live account identity and taxonomy counts preserved",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All live operational tables and release views still empty",
+      "result": "PASS",
+      "detail": null
+    }
+  ],
+  "scope": "Phase10A public-evidence/output acceptance, full native bank/profile/product/service/rate graphs in disposable DB with explicit fictional approvals, SELECT-only live integrity"
+}

@@ -1,0 +1,3 @@
+conflict_id,indicator_code,reference_year,retained_value,alternative_value,retained_source_id,alternative_source_id,status,decision
+C01,DIGITAL_VALUE_SHARE,2024,59.0,59.98,S01,S02,OPEN_SOURCE_DISCREPANCY,"2024 primary report and 2025 Figure 3 show 59.0; 2025 narrative p.3 shows 59.98. Preserve 59.0, do not substitute; ask BSP for clarification."
+C02,DIGITAL_VOLUME_SHARE,2024,57.4,57.45,S01,S02,OPEN_PRECISION_DIFFERENCE,2024 publication and 2025 chart show 57.4; 2025 narrative p.2 shows 57.45. Preserve original vintage; no silent rounding or revision.

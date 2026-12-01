@@ -1,0 +1,14 @@
+{
+  "users": {
+    "original_records": 5,
+    "current_records": 6,
+    "all_original_records_byte_equivalent": true,
+    "additional_records": 1
+  },
+  "user_preferences": {
+    "original_records": 1,
+    "current_records": 2,
+    "all_original_records_byte_equivalent": true,
+    "additional_records": 1
+  }
+}

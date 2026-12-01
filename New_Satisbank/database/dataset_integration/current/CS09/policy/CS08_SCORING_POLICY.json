@@ -1,0 +1,59 @@
+{
+  "version": "CS08-v1",
+  "scope": "SYNTHETIC_DEMO only; no live integration",
+  "rating_scale": [
+    1,
+    5
+  ],
+  "metric_definitions": {
+    "service_quality": {
+      "items": [
+        "reliability",
+        "responsiveness",
+        "convenience",
+        "accessibility"
+      ],
+      "minimum_valid": 3
+    },
+    "trust_and_security": {
+      "items": [
+        "trust",
+        "privacy",
+        "perceived_security"
+      ],
+      "minimum_valid": 2
+    },
+    "digital_banking": {
+      "items": [
+        "ease_of_use",
+        "digital_reliability",
+        "app_experience"
+      ],
+      "minimum_valid": 2
+    },
+    "customer_loyalty": {
+      "items": [
+        "recommend",
+        "retention_intention"
+      ],
+      "minimum_valid": 2
+    },
+    "overall_satisfaction": {
+      "items": [
+        "overall_satisfaction"
+      ],
+      "minimum_valid": 1
+    }
+  },
+  "core_eligibility": "Existing + valid service quality, trust, loyalty, overall; digital not required",
+  "digital": "Digital user with valid digital score within eligible cohort; separately counted",
+  "demo_minimum_display_n": 3,
+  "demo_minimum_rank_n": 5,
+  "verified_proposed_minimum_rank_n": 30,
+  "verified_status": "Blocked pending real evidence, canonical alignment and adviser-approved methodology",
+  "rank": "Competition rank = 1 + number of eligible banks with strictly greater exact rational mean; display_order by bank_id within ties; never breaks shared rank",
+  "overall": "Direct overall satisfaction item, not average of dimensions",
+  "null": "Blank = NULL; no imputation",
+  "operational_recommendation_eligible": false,
+  "service_summary": "Overall bank satisfaction among users of a service, multi-select; not service-specific score or proof of availability"
+}

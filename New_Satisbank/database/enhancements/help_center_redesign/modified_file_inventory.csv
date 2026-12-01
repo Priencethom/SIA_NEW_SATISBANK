@@ -1,0 +1,6 @@
+path,status,reason,before_sha256,after_sha256,bytes
+app.py,modified,"Existing Help route supplies read-only content, exact title/description and optional support env config",28dac468050de230dfb1426ba8d1d1beba67f7034f4d87b306e0e15b42fd2748,06275503e11adbfd71597441ee9b4762beb154025e8ad00ca7952c223869b438,2647
+templates/support/help_center.html,modified,"Searchable FAQ, categories, native accordion controls, guides, troubleshooting and legal/support",741719b4a10ce24d2c0b409d12441158083802a39a89bd3246d1cfc4649fb9bf,66e58ea9bac152130cedfa43cd2f2fb05ccd4d1b35cb08548654806be086680d,11115
+static/css/support/help_center.css,modified,Help Center scoped white Soft UI and responsive grids,88c6ad311d6571725ff2058dc1c0cd8fe056aa390a4e9d6fd0bb750f904f1999,b56cf8ba2c6a791a7c7d0f82362eb1cb15472b1b38cd3a84934c21292d933e1d,9403
+help_center_data.py,new,"Single local FAQ/guide collection, unchanged recommendation config and validated optional mailto",,b0a92aace32d14e39aab7959f8edadb5143dc9ad7ce8eb99c00220eaf9cf6b45,25268
+static/js/help_center.js,new,"Scoped client-side FAQ search, filters, counting and accessible accordion",,30244ac8d00cbbdd4beab034e42a3f8569983d5395c57a80f120b8cebd717216,3786

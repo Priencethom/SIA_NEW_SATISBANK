@@ -1,0 +1,17 @@
+Worksheet Name,Column Name,Description,Data Type,Required or Optional,Primary Key or Foreign Key,Accepted Values,Example Value,Source
+Service Availability,Bank ID,Unique identifier referencing SatisBank Bank Master (SB-001 to SB-049),String (VARCHAR),Required,Primary Key / Foreign Key,SB-001..SB-049,SB-007,SatisBank Master & Service Availability
+Service Availability,Verification Status,Verification state of service availability record,String (VARCHAR),Required,Attribute,Verified | Partially Verified | Not Verified | Not Publicly Disclosed | Not Applicable | Outdated | Discontinued | Requires Manual Review,Partially Verified,D012 / D018
+Loan Types,Loan ID,Unique identifier for verified loan category record,String (VARCHAR),Required,Primary Key,LN-0001..,LN-0001,D013
+Product Catalog,Unique Product ID,Unique identifier for catalog banking product,String (VARCHAR),Required,Primary Key,PRD-0001..,PRD-0001,D014
+Interest Rates,Unique Rate ID,Unique identifier for interest rate disclosure record,String (VARCHAR),Required,Primary Key,RT-0001..,RT-0001,D015
+Fees and Balances,Unique Fee ID,Unique identifier for fee and minimum balance record,String (VARCHAR),Required,Primary Key,FEE-0001..,FEE-0001,D016
+Source Provenance,Unique Source ID,Unique identifier for supporting source evidence record,String (VARCHAR),Required,Primary Key,SRC-0001..,SRC-0001,D017
+Validation,Validation ID,Unique identifier for data quality validation check,String (VARCHAR),Required,Primary Key,VAL-0001..,VAL-0001,D018
+Change Log,Change ID,Unique identifier for dataset reconciliation change,String (VARCHAR),Required,Primary Key,CHG-0001..,CHG-0001,D018
+Field Evidence JSON,Field Evidence JSON,Only named fields have traceable publication support. Retained legacy unreferenced fields remain unverified.,Text / documented metric,Metadata,,,,Phase 8
+Integration Claims,Integration Claims,"All 5458 Phase 7 occurrences retained, with raw JSON, statuses, duplicate/conflict flags and final dispositions.",Text / documented metric,Metadata,,,,Phase 8
+Bank Master,Bank Master,Canonical IDs/classes retained; four BSP disagreements explicit; no operating-status inference.,Text / documented metric,Metadata,,,,Phase 8
+Record Mapping,Record Mapping,Original-cohort mappings never verify financial values.,Text / documented metric,Metadata,,,,Phase 8
+Completion Comparison,Completion Comparison,Phase 1 classifier reapplied; new granular rows change denominators.,Text / documented metric,Metadata,,,,Phase 8
+Completion / Verification Percentage,Completion / Verification Percentage,"Numeric fractions displayed as percentages. Verification = supported cells, not wholly verified rows.",Text / documented metric,Metadata,,,,Phase 8
+Fees and Balances / Validation,Fees and Balances / Validation,Original names preserved; implement requested Fees and Minimum Balances / Data Validation worksheets.,Text / documented metric,Metadata,,,,Phase 8

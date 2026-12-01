@@ -1,0 +1,5 @@
+gap_id,requirement,status,source_url,note
+G01,"Current Pangasinan deposits and account counts, municipality breakdown",PENDING_ACQUISITION,https://www.pdic.gov.ph/files/BSDStats/DDD_PBS_ProvinceMunicipality.xlsx,Official workbook identified through PDIC FOI search result; underlying workbook not inspected; no values imported.
+G02,Pangasinan current bank offices and bank-specific branch coverage,PENDING_CS03_AND_SOURCE,https://www.bsp.gov.ph/SitePages/Statistics/BSPhysicalNetwork.aspx,Regional June 2026 office counts and 2021 provincial count available; current provincial/municipal counts not verified.
+G03,Pangasinan customer satisfaction and complaints by bank,NOT_ESTABLISHED,,Official aggregates not proof of local customer satisfaction. Pending CS04/CS05 real evidence.
+G04,Exact 2025 CAM complaint count,APPROXIMATE_ONLY,https://www.bsp.gov.ph/Media_And_Research/Annual%20Report%20for%20the%20Layman/2025%20Layman%20Annual%20Report.pdf,"Report gives about 120,000. No exact count assumed."

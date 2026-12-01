@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.citysavings.com.ph/deposits/savings-account",
+  "Bank_IDs": [
+    "SB-013"
+  ],
+  "Source_Keys": [
+    "P4|S4-1552355F729F"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "0a0c07253560c8f44e58a39d983bfefd428583842d667d1fdbb802702e4fb840"
+  ],
+  "Evidence_ID": "HTTP10-1552355F729FA040",
+  "Access_UTC": "2026-11-29T10:28:18.088530+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.citysavings.com.ph/deposits/savings-account",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:28:18 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-1552355F729FA040.html",
+  "Archive_SHA256": "0a0c07253560c8f44e58a39d983bfefd428583842d667d1fdbb802702e4fb840",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-1552355F729FA040.txt",
+  "Text_SHA256": "6f04574df41a5bc5f902a35d904b9f6780a9a2e9ea0cc12cfa714ea3517fac9a",
+  "Bytes": 36519,
+  "Text_Characters": 3359,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

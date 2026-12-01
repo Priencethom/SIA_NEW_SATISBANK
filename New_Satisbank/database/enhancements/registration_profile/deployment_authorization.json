@@ -1,0 +1,9 @@
+{
+  "authorization": "Explicit user approval in current conversation",
+  "approved_schema_sql": "ALTER TABLE users ADD COLUMN address VARCHAR(255) NULL",
+  "approved_application_files": 11,
+  "phase9b_authorized": false,
+  "pre_deployment_baseline": "pre_deployment_integrity_baseline.json",
+  "protected_backup": ".local-backups/registration_profile/pre_deployment.dpapi",
+  "protected_backup_verified": true
+}

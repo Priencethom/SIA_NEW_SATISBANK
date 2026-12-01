@@ -1,0 +1,296 @@
+{
+  "objects": {
+    "sb_bank_aliases": {
+      "records": 44,
+      "schema_sha256": "aa3d2636ba80f3210dddbae83d0e129086c148cb8d82dff30270ff8ad6aed5b9",
+      "records_sha256": "f49d4a881cfbd63901e5089c45b7301b97d622e8e3494c79a5d0106f19a06261"
+    },
+    "sb_bank_identities": {
+      "records": 49,
+      "schema_sha256": "5eaf80d7b7c2b82024cc48a5554b74bb0e11caa660153a1a2202778314179ceb",
+      "records_sha256": "1ee0aacc6b3d8b0428e9ad33ecc0564e22be3c5618c9934c4252d44ab5a1fdca"
+    },
+    "sb_confirmed_map_locations": {
+      "records": 0,
+      "schema_sha256": "6346557cf5043347dea30a7b7ef517da11ee84ff9cfdb7383d5e4a0d35cd5e5c",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_dataset_registry": {
+      "records": 57,
+      "schema_sha256": "0794c48e618c443b2214bb7aaed95cb93f3dae8806f1c4108ce1b73d50fcc56f",
+      "records_sha256": "1ec0f1990f9e7963d3be12b765f0415464da29fe086399bb754e7f75e08a363d"
+    },
+    "sb_demo_metrics": {
+      "records": 150,
+      "schema_sha256": "afc1670d7c96bb06457557ed30f7c8435c403d5fadcb16a2fd1b1cffcb5b0d10",
+      "records_sha256": "9a9fe1319e35f0b4cad876434c3ce642cc8f3fd3c4b1caa888a85edd4b14bf27"
+    },
+    "sb_demo_responses": {
+      "records": 150,
+      "schema_sha256": "3bc6e9b0aa5c4da046dab9c6c155638a61ae5bed5be566abf94d89361037ba97",
+      "records_sha256": "f8a7f0eae41004641ebcd6de8ba0d9e665d3b77bffd37edc75573d14a9e6389d"
+    },
+    "sb_demo_reviews": {
+      "records": 130,
+      "schema_sha256": "4211a93ad8aa746ad6069e57a3074541265341a7a93008ab4127c5b7137f58cc",
+      "records_sha256": "891b99eed9515c023519ae9bb19acf936d3a492c4214b5fd7b86e8c8583ec7b6"
+    },
+    "sb_import_batches": {
+      "records": 22,
+      "schema_sha256": "2bc8a832cd8025c1e89e4b4035d2c9036ae2f352abc2cb484fbc6b7df6752a95",
+      "records_sha256": "b2b14b38b8b9e190b4db8efebc6c83751bde6c29fb2bdba8ac049b2fead0677e"
+    },
+    "sb_import_errors": {
+      "records": 0,
+      "schema_sha256": "cafedb282cd016f1e64d20149194ba552e63c2b9bc8c5b56df5f50724e09a810",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_legacy_bank_crosswalk": {
+      "records": 44,
+      "schema_sha256": "15d46551cdfb7d9c025081e0a045fe6b4e0c80ba758a798e2ade7613da7d7865",
+      "records_sha256": "f49d4a881cfbd63901e5089c45b7301b97d622e8e3494c79a5d0106f19a06261"
+    },
+    "sb_localities": {
+      "records": 48,
+      "schema_sha256": "f72aef1e4ab15016e9abdcf547657f2c174a7492f74ffac4986ad87f29e4e690",
+      "records_sha256": "273375a4cb3a791732d34f39f2ee8959b74d8497d6b709d38d68608af0ac8997"
+    },
+    "sb_onboarding_option_mappings": {
+      "records": 127,
+      "schema_sha256": "c92096227ea494a64379d160a82517c671ffc7a319c0fce5dd13b86992737702",
+      "records_sha256": "686ca5f11f6821c7967202403f0caefc621b80552fb9ac2b8e2fe5a32f316b15"
+    },
+    "sb_operational_banks": {
+      "records": 0,
+      "schema_sha256": "ee2209104fb293a8513b6431e10d928c628a17648af5e90f4c6d2423f0c3a519",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_operational_branches": {
+      "records": 0,
+      "schema_sha256": "519de10be097080ceed3dc0880fb8c863dc41836ea7c9fe1de288c9118714f68",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_operational_fees": {
+      "records": 0,
+      "schema_sha256": "99720bb3d454b488cfbb7d18292fdab794028f97c81c36c1dc2ad2568db7407f",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_operational_products": {
+      "records": 0,
+      "schema_sha256": "acd98e6e7266896374627c0c6b694decd5a34e373319700b4d288f5563e4cf6d",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_operational_profiles": {
+      "records": 0,
+      "schema_sha256": "2e038d589febcac5c36e0ae90c287698c22205ca6aa674f790df73c52d3665e9",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_operational_rates": {
+      "records": 0,
+      "schema_sha256": "4fd00812c114d5569a49ecb3d0375b38fdf1d3fa05a1b7254e4a2fac204fb532",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_operational_services": {
+      "records": 0,
+      "schema_sha256": "9ac258b1682ad3de0f9161206b9352efea5b9f51be3c99313d902dff5f324ab5",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_product_mapping_decisions": {
+      "records": 505,
+      "schema_sha256": "0f479c342e5d493be0ce8824bcc6fd4c78242f942e165f9d7389e14f96403e96",
+      "records_sha256": "3004470f353869be973e0cbc6e105157271a25c60a51518f4c71d5505f3c9ede"
+    },
+    "sb_public_banks": {
+      "records": 0,
+      "schema_sha256": "c6f088b7c3df12a0e76ad20ac6aadbc5baacdf5278e152b51b2ffb48741e7243",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_public_fees": {
+      "records": 0,
+      "schema_sha256": "a197e0bfc0434c53381eff72037e3a7a81e3b28aac47aa99563d012091de6e1d",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_public_products": {
+      "records": 0,
+      "schema_sha256": "f2c578ca734c6cadc3004f58c51c0dae00bfede6a869e44ec3a0a5b169302d60",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_public_rates": {
+      "records": 0,
+      "schema_sha256": "2b8a87f670ef4864cf1db014eb9deb5f71e7b518583e2cd9640d55faef941793",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_public_services": {
+      "records": 0,
+      "schema_sha256": "7c71c1ef7b6aa14a6b7068eba3c42fa8a27bb74630bd70a8913ae743a4344eb1",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_saved_banks": {
+      "records": 1,
+      "schema_sha256": "e4f121187c1e32ba172d629a705f2f8bf1f6c3adb4897a78c1411e442209215f",
+      "records_sha256": "88bbddc7f703297c0907bba99cd85d68eea4e0fe54502230e3f97cad79d38b65"
+    },
+    "sb_schema_migrations": {
+      "records": 1,
+      "schema_sha256": "321f3c32e941daa5bf344a8193443f7e3414cd140f15df03974dd7edfceea120",
+      "records_sha256": "2b320cd4d9bb1cb06a5d21cb71ff7f5d7b820674f58e48d110902dbd6146252f"
+    },
+    "sb_secondary_indicators": {
+      "records": 0,
+      "schema_sha256": "bf7dde469e6429648cbec51bfb11c6cc11cbee250758d6a59b30a5198cafedf9",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_service_aliases": {
+      "records": 42,
+      "schema_sha256": "391cd485c4d0dfa3ad584f558d9434b9f70f01d05573c250365540a221cd92d1",
+      "records_sha256": "9c354c37ef364d0528346e87cc6ffecc7f8c2c9990b8625aacda63188a4e7ea3"
+    },
+    "sb_service_categories": {
+      "records": 17,
+      "schema_sha256": "01cb276975989db253bbe94f13a0f0ff31b99a73e46fcdf758313b87a7a9515f",
+      "records_sha256": "1d7dcffbdd829462a8245ffa068e957124203bfce2955120fced93afe07de562"
+    },
+    "sb_source_evidence": {
+      "records": 13,
+      "schema_sha256": "b22f1447a4cb9b938d98a091733cbcfc5bf22606c43e3616a6341a54703c9ac5",
+      "records_sha256": "8fe5dbc7cffc5672b995c5bf44df05c6579bde48d38935845ebcd1030301e415"
+    },
+    "sb_source_files": {
+      "records": 58,
+      "schema_sha256": "8229e37830955fef77e678875a5da669ea41761f9fa40f87e4b5c228825d6b19",
+      "records_sha256": "67c6daa2d4ec3a7b200b1d29c338720bffa2f5a05906f42b475b866001fd03f9"
+    },
+    "sb_stage_bank_evidence": {
+      "records": 202,
+      "schema_sha256": "1e8e0ddc9ff46b35b618ac3e8df3af307e120771ed738245734308984af669fc",
+      "records_sha256": "f48c95ac83ae80269aa5f20c61ee31ef95fd70bfd9586aa97f556f777101f8a0"
+    },
+    "sb_stage_branch_candidates": {
+      "records": 207,
+      "schema_sha256": "86a7f109eae877fa22da9354faaa16faaf9716f92608621e389a8a6c72a06bc4",
+      "records_sha256": "362ef0fdf6ed86dc652596efb5afe26059c7314634e5c289e1fbf8ef38554109"
+    },
+    "sb_stage_fees": {
+      "records": 96,
+      "schema_sha256": "3fab9cdac1037a6db3fa53b4031ed013a23de970c722cfd46f1334b8b8068de7",
+      "records_sha256": "559bd51b6c5188d7a79a98e1b09577a881b150850115d963356b489abe917fd5"
+    },
+    "sb_stage_presence": {
+      "records": 232,
+      "schema_sha256": "227e0cd249aff4eb3a5e7dfe127f4eba2bdc4931bc044f3f729361a1b84e8bb7",
+      "records_sha256": "4f254dfcbfe62d67ac49a4931f2b20495d39d10327a78f849cccfab2fbf0f4dc"
+    },
+    "sb_stage_products": {
+      "records": 116,
+      "schema_sha256": "499aa138f606e60fc27f8f8801ff6bfcd6a91cd8ab3e8d22f55628ac5dc1fee3",
+      "records_sha256": "18b88422e80da757689f8e599f262c8ad0b4fd9492a40b71cab5f0c4c947e707"
+    },
+    "sb_stage_rates": {
+      "records": 362,
+      "schema_sha256": "41bfaab19c5f1497bdeda6bdaf2906d4e21e43f43dd1f8cb259fe5c82990c8fd",
+      "records_sha256": "fa410e16af93dc4e57c7423a5df0438da2d282138c67bd4edcf9cfac56999c76"
+    },
+    "sb_stage_records": {
+      "records": 3322,
+      "schema_sha256": "8957e62ed249218b134def219728d878172816c25debb71eeb8450d3ebe50533",
+      "records_sha256": "39b55da03493d80d869ee478bc21d49f9c98c8ecbc60a17c88360f5f3fd6f865"
+    },
+    "sb_stage_service_evidence": {
+      "records": 1421,
+      "schema_sha256": "776e207ee837728b582a8d033dc65270147eb794e2888c59fedd702338d92c6b",
+      "records_sha256": "377b3e1a5c4921408746b42179fc05436db39de858539c75a79f4364654e41b4"
+    },
+    "user_preferences": {
+      "records": 2,
+      "schema_sha256": "1a3c3fabd8292c8a82c41e552d248e238219d9f0a65850e4d800b1a3979fc7cb",
+      "records_sha256": "7f10e8d6f0cd8bf6d96860836bf537929eef64196ee4e9976750babf51468f39"
+    },
+    "users": {
+      "records": 7,
+      "schema_sha256": "dccddb3f1b4f7567d84dfa195400dee585e39ec68ce20750c286c8b421e55a24",
+      "records_sha256": "466243de0b9e9237cd8101a098fa4eefaa0ebdd96f008d5c9c352a424b47bd94"
+    }
+  },
+  "schema": {
+    "sb_bank_aliases": "aa3d2636ba80f3210dddbae83d0e129086c148cb8d82dff30270ff8ad6aed5b9",
+    "sb_bank_identities": "5eaf80d7b7c2b82024cc48a5554b74bb0e11caa660153a1a2202778314179ceb",
+    "sb_confirmed_map_locations": "6346557cf5043347dea30a7b7ef517da11ee84ff9cfdb7383d5e4a0d35cd5e5c",
+    "sb_dataset_registry": "0794c48e618c443b2214bb7aaed95cb93f3dae8806f1c4108ce1b73d50fcc56f",
+    "sb_demo_metrics": "afc1670d7c96bb06457557ed30f7c8435c403d5fadcb16a2fd1b1cffcb5b0d10",
+    "sb_demo_responses": "3bc6e9b0aa5c4da046dab9c6c155638a61ae5bed5be566abf94d89361037ba97",
+    "sb_demo_reviews": "4211a93ad8aa746ad6069e57a3074541265341a7a93008ab4127c5b7137f58cc",
+    "sb_import_batches": "444e4d488896745e94e6b4a40dd1b21e193e82341be77b093755c698bdb68628",
+    "sb_import_errors": "cafedb282cd016f1e64d20149194ba552e63c2b9bc8c5b56df5f50724e09a810",
+    "sb_legacy_bank_crosswalk": "15d46551cdfb7d9c025081e0a045fe6b4e0c80ba758a798e2ade7613da7d7865",
+    "sb_localities": "f72aef1e4ab15016e9abdcf547657f2c174a7492f74ffac4986ad87f29e4e690",
+    "sb_onboarding_option_mappings": "1cd4841d37ab4e85b439c7815e18e6de85f1ff0097e232c5f56a344a5fc2a3f0",
+    "sb_operational_banks": "ee2209104fb293a8513b6431e10d928c628a17648af5e90f4c6d2423f0c3a519",
+    "sb_operational_branches": "519de10be097080ceed3dc0880fb8c863dc41836ea7c9fe1de288c9118714f68",
+    "sb_operational_fees": "99720bb3d454b488cfbb7d18292fdab794028f97c81c36c1dc2ad2568db7407f",
+    "sb_operational_products": "acd98e6e7266896374627c0c6b694decd5a34e373319700b4d288f5563e4cf6d",
+    "sb_operational_profiles": "2e038d589febcac5c36e0ae90c287698c22205ca6aa674f790df73c52d3665e9",
+    "sb_operational_rates": "4fd00812c114d5569a49ecb3d0375b38fdf1d3fa05a1b7254e4a2fac204fb532",
+    "sb_operational_services": "9ac258b1682ad3de0f9161206b9352efea5b9f51be3c99313d902dff5f324ab5",
+    "sb_product_mapping_decisions": "66573dac0035d3b22a8b103e077e8fa40d67a794b9331f35d755c11aeac7a1a5",
+    "sb_public_banks": "c6f088b7c3df12a0e76ad20ac6aadbc5baacdf5278e152b51b2ffb48741e7243",
+    "sb_public_fees": "a197e0bfc0434c53381eff72037e3a7a81e3b28aac47aa99563d012091de6e1d",
+    "sb_public_products": "f2c578ca734c6cadc3004f58c51c0dae00bfede6a869e44ec3a0a5b169302d60",
+    "sb_public_rates": "2b8a87f670ef4864cf1db014eb9deb5f71e7b518583e2cd9640d55faef941793",
+    "sb_public_services": "7c71c1ef7b6aa14a6b7068eba3c42fa8a27bb74630bd70a8913ae743a4344eb1",
+    "sb_saved_banks": "e4f121187c1e32ba172d629a705f2f8bf1f6c3adb4897a78c1411e442209215f",
+    "sb_schema_migrations": "321f3c32e941daa5bf344a8193443f7e3414cd140f15df03974dd7edfceea120",
+    "sb_secondary_indicators": "bf7dde469e6429648cbec51bfb11c6cc11cbee250758d6a59b30a5198cafedf9",
+    "sb_service_aliases": "391cd485c4d0dfa3ad584f558d9434b9f70f01d05573c250365540a221cd92d1",
+    "sb_service_categories": "01cb276975989db253bbe94f13a0f0ff31b99a73e46fcdf758313b87a7a9515f",
+    "sb_source_evidence": "1adf9cd0ff072a439411d539c8bd884a707ec373d605e7502a06243837cdfd16",
+    "sb_source_files": "86c393e99048a5356a8753209bb069b8c6d788e77fd616f84b8f634a76160e12",
+    "sb_stage_bank_evidence": "1e8e0ddc9ff46b35b618ac3e8df3af307e120771ed738245734308984af669fc",
+    "sb_stage_branch_candidates": "86a7f109eae877fa22da9354faaa16faaf9716f92608621e389a8a6c72a06bc4",
+    "sb_stage_fees": "3fab9cdac1037a6db3fa53b4031ed013a23de970c722cfd46f1334b8b8068de7",
+    "sb_stage_presence": "227e0cd249aff4eb3a5e7dfe127f4eba2bdc4931bc044f3f729361a1b84e8bb7",
+    "sb_stage_products": "499aa138f606e60fc27f8f8801ff6bfcd6a91cd8ab3e8d22f55628ac5dc1fee3",
+    "sb_stage_rates": "41bfaab19c5f1497bdeda6bdaf2906d4e21e43f43dd1f8cb259fe5c82990c8fd",
+    "sb_stage_records": "d97b20d98c89e8075672047e9331391d048ca06c93a78f9a3260d7c16385a809",
+    "sb_stage_service_evidence": "776e207ee837728b582a8d033dc65270147eb794e2888c59fedd702338d92c6b",
+    "user_preferences": "1a3c3fabd8292c8a82c41e552d248e238219d9f0a65850e4d800b1a3979fc7cb",
+    "users": "f880dfecee478eaef21e69bb08078c54589cc87180128b53d8774e578439acee"
+  },
+  "original_records": {
+    "users": {
+      "original_records": 7,
+      "current_records": 7,
+      "all_original_fields_preserved": true,
+      "additional_records": 0
+    },
+    "user_preferences": {
+      "original_records": 2,
+      "current_records": 2,
+      "all_original_fields_preserved": true,
+      "additional_records": 0
+    },
+    "sb_saved_banks": {
+      "original_records": 1,
+      "current_records": 1,
+      "all_original_fields_preserved": true,
+      "additional_records": 0
+    }
+  },
+  "only_approved_schema_change": true,
+  "modified_files": [
+    "auth.py",
+    "modules.py",
+    "static/css/6-general/profile.css",
+    "static/css/auth/register.css",
+    "static/js/auth.js",
+    "templates/6-general/profile.html",
+    "templates/auth/base_auth.html",
+    "templates/auth/privacy_policy.html",
+    "templates/auth/register.html",
+    "test_auth.py"
+  ],
+  "added_files": [
+    ".local-backups/registration_profile/pre_deployment.dpapi",
+    "account_profile.py"
+  ],
+  "no_personal_values_exported": true
+}

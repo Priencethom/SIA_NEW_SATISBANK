@@ -1,0 +1,82 @@
+{
+  "1920-initial .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "1920-initial .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "1920-selected .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "1920-selected .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "1366-initial .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "1366-initial .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "1366-selected .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "1366-selected .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "768-initial .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "768-initial .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "768-selected .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "768-selected .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "390-initial .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "390-initial .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "390-selected .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "390-selected .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "360-initial .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "360-initial .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "360-selected .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  },
+  "360-selected .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true
+  }
+}

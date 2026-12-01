@@ -1,0 +1,32 @@
+{
+  "URL": "https://www.landbank.com/storage/uploads/files/library/landbank-dai-a4-poster-fa031126/landbank-dai-a4-poster-fa031126-2026-03-31-16035741.pdf",
+  "Bank_IDs": [
+    "SB-020"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-3A66874A4868A4EE",
+  "Access_UTC": "2026-11-29T10:27:43.214048+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.landbank.com/storage/uploads/files/library/landbank-dai-a4-poster-fa031126/landbank-dai-a4-poster-fa031126-2026-03-31-16035741.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Tue, 31 Mar 2026 03:03:15 GMT",
+  "HTTP_ETag": "\"a5664-64e493569cff7\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-3A66874A4868A4EE.pdf",
+  "Archive_SHA256": "0acee1a79705efbbb50622a202bdeee4c2e2f5c237316f6b3b886279acb5e191",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-3A66874A4868A4EE.txt",
+  "Text_SHA256": "830af3c7a912a6718891d5337332b4f5ea37751d28611dd2add6d40608d4c143",
+  "Bytes": 677476,
+  "Text_Characters": 9616,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

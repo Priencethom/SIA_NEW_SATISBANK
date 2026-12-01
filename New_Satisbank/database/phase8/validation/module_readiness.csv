@@ -1,0 +1,10 @@
+module,status,limitation
+Dashboard,functional,"Private profile, importance visualization and empty research/recommendation states"
+Comparison,partial,Canonical selection works; verified financial/research facts unavailable
+Analytics,partial,Explicit synthetic mode works; verified customer research unavailable
+Recommendations,partial,Weighted engine works; zero eligible live candidates
+Bank Profile,partial,Identity/actions work; bank-specific verified facts unavailable
+Nearby Banks,partial,Filters and verified coordinate path work; zero live locations; coordinate plot only
+Saved Banks,functional,"Authenticated identity bookmarks, removal and duplicate prevention"
+Profile,functional,"Private account/preferences, intentional edit and synchronization"
+How It Works,functional,Current algorithm and eligibility limitations explained

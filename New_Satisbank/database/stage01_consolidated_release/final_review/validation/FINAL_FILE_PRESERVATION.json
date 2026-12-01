@@ -1,0 +1,22 @@
+{
+  "files_checked": 6293,
+  "changed_files": [],
+  "default_context_matches": 6227,
+  "additional_context_matches": 66,
+  "external_additions_unchanged": [
+    {
+      "path": "database/services_products_phase10a.zip",
+      "expected": "93d63c08bc17797752bdccc6563a8d565ff03f20e2e0a0977ac548be05cf7a4e",
+      "actual": "93d63c08bc17797752bdccc6563a8d565ff03f20e2e0a0977ac548be05cf7a4e"
+    },
+    {
+      "path": ".local-backups/phase3/pre_phase3_backup.sql",
+      "expected": "f7327be519e5f3e645e201067b25c1330bdb743f086b80c16494fd90d0237d81",
+      "actual": "f7327be519e5f3e645e201067b25c1330bdb743f086b80c16494fd90d0237d81"
+    }
+  ],
+  "application_files_modified": false,
+  "previous_phases_modified": false,
+  "live_database_modified": false,
+  "checked_utc": "2026-11-29T14:30:26.280994+00:00"
+}

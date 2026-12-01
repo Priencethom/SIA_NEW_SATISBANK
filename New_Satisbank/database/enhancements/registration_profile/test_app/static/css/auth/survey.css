@@ -1,0 +1,171 @@
+/* Questionnaire layout: choices, progress, bank search, ratings, and navigation. */
+
+.survey-content {
+    max-width: 660px;
+}
+
+progress {
+    width: 100%;
+    height: 8px;
+    accent-color: var(--primary);
+}
+
+.step-indicators {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 10px;
+    color: var(--muted);
+    margin: 12px 0 28px;
+}
+
+fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+}
+
+legend {
+    font-size: 19px;
+    font-weight: 750;
+    margin-bottom: 16px;
+}
+
+h3 {
+    font-size: 14px;
+    margin: 24px 0 12px;
+}
+
+/* Selectable answers and selected states. */
+.choice-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+}
+
+.choice {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 48px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #ffffff45;
+    font-size: 12px;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.choice:has(input:checked) {
+    border-color: var(--primary);
+    background: #e0eaff;
+    box-shadow: inset 0 0 0 1px var(--primary);
+    font-weight: 650;
+}
+
+.choice input {
+    accent-color: var(--primary);
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+}
+
+/* Scrollable bank selection. */
+.bank-options {
+    max-height: 210px;
+    overflow-y: auto;
+    display: grid;
+    gap: 6px;
+    margin-top: 12px;
+}
+
+/* Five-point importance controls. */
+.rating {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 8px;
+}
+
+.rating .choice {
+    justify-content: center;
+    padding: 10px 5px;
+}
+
+.rating-group {
+    margin: 24px 0;
+}
+
+.rating-group legend {
+    font-size: 14px;
+}
+
+/* Previous, Next, and Submit buttons. */
+.wizard-actions {
+    display: flex;
+    gap: 16px;
+    margin-top: 28px;
+}
+
+.wizard-actions .secondary {
+    margin: 0;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+/* Answer review before final submission. */
+#review {
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+#review dt {
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+#review dd {
+    margin-left: 0;
+    color: var(--muted);
+}
+
+/* Adapt the layout to the viewport or user motion preference. */
+@media(max-width:440px) {
+    /* Selectable answers and selected states. */
+    .choice-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .step-indicators {
+        font-size: 9px;
+    }
+
+    /* Five-point importance controls. */
+    .rating {
+        gap: 4px;
+    }
+
+}
+
+.survey-content .question {
+    font-size: 14px;
+    margin: 20px 0 12px;
+}
+
+#survey-form:not(:has([name="client_type"][value="existing"]:checked)) #current-banks,
+#survey-form:not(:has([name="current_banks"][value="Other"]:checked)) #other_bank-field,
+#survey-form:not(:has([name="services"][value="Other"]:checked)) #other_service-field {
+    display: none;
+}
+
+#review dd,
+.survey-content .legacy {
+    overflow-wrap: anywhere;
+}

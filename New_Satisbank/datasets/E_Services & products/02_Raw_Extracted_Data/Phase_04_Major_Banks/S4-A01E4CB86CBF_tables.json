@@ -1,0 +1,282 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Card membership fees",
+    "Rows": [
+      [
+        "Card type",
+        "Principal card",
+        "1st supplementary card",
+        "2nd to 6th supplementary card"
+      ],
+      [
+        "BPI Signature Card",
+        "Php 5,500/year",
+        "Free for Life",
+        "Php 2,750/year"
+      ],
+      [
+        "Robinsons Cashback Card",
+        "Php 2,500/year",
+        "Free for Life",
+        "Php 1,250/year"
+      ],
+      [
+        "BPI Platinum Rewards Card",
+        "Php 4,000/year",
+        "Free for life",
+        "Php 2,000/year"
+      ],
+      [
+        "BPI Gold Rewards Card",
+        "Php 2,250/year",
+        "Free for Life",
+        "Php 1,125/year"
+      ],
+      [
+        "BPI Amore Cashback Card",
+        "Php 2,050/year",
+        "Free for Life",
+        "Php 1,025/year"
+      ],
+      [
+        "BPI Rewards Card",
+        "Php 1,550/year",
+        "Free for Life",
+        "Php 775/year"
+      ],
+      [
+        "Petron BPI Card",
+        "Php 1,550/year",
+        "Free for Life",
+        "Php 775/year"
+      ],
+      [
+        "BPI Edge Card",
+        "Php 110/month",
+        "Free for Life",
+        "Php 55/month"
+      ],
+      [
+        "BPI Family Credit Card",
+        "Php 1,350/year",
+        "Free for Life",
+        "Php 675/year"
+      ],
+      [
+        "BPI Corporate Card",
+        "Php 1,700/year",
+        "Not applicable",
+        "Not applicable"
+      ],
+      [
+        "BPI eCredit Card",
+        "Free",
+        "Free",
+        "Free"
+      ],
+      [
+        "BPI Omni Card",
+        "Php 250/month",
+        "Free for Life",
+        "Php 125/month"
+      ],
+      [
+        "BPI Free+ Card",
+        "Free",
+        "Free",
+        "Free"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Interest rates and charges",
+    "Rows": [
+      [
+        "Types of Fees & Charges",
+        "Description",
+        "Fee"
+      ],
+      [
+        "Finance Charge or Nominal Interest Rate1 (Effective Interest Rate per month2)",
+        "A Cardholder has the option to pay the Total Amount Due, the Minimum Amount Due, or any amount in between. Finance Charges are incurred when Cardholder pays any amount less than, or does not pay on Payment Due Date, the Total Amount Due, applicable on regular purchases, billed monthly installment amortizations, fees, and interest charges, exclusive of those incurred during the current cycle.",
+        "BPI Signature Card, Robinsons Cashback Card, BPI Platinum Rewards Card, BPI Gold Rewards Card, BPI Amore Cashback Card, BPI Rewards Card, Petron BPI Card, BPI Edge Card, BPI Family Credit Card, BPI Corporate Card, BPI eCredit Card, BPI Omni Card",
+        "3% (2.73%)"
+      ],
+      [
+        "BPI Free+",
+        "2.5% (2.25%)"
+      ],
+      [
+        "Cash Advance Finance Charge or Nominal Interest Rate1 (Effective Interest Rate per month2)",
+        "Incurred when the Cardholder avails a Cash Advance transaction, applicable on the cash advance transaction amount and cash advance fees, accrued from transaction posting date until full payment date.",
+        "BPI Signature Card, Robinsons Cashback Card, BPI Platinum Rewards Card, BPI Gold Rewards Card, BPI Amore Cashback Card, BPI Rewards Card, Petron BPI Card, BPI Edge Card, BPI Family Credit Card, BPI Corporate Card, BPI eCredit Card, BPI Omni Card",
+        "3% (3.16%)"
+      ],
+      [
+        "BPI Free+",
+        "2.5% (2.65%)"
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": "Installment-Related Fees",
+    "Rows": [
+      [
+        "Types of Fees & Charges",
+        "Description",
+        "Fee"
+      ],
+      [
+        "Installment Add-on Rate",
+        "Incurred upon approval of an installment, applied to the total loan principal amount or item price monthly for the loan's duration. The specific rate applied is dependent on the loan type, offer, and term availed.",
+        "Up to 1%"
+      ],
+      [
+        "Special Installment Plan (SIP) Loan Service Fee",
+        "Incurred per approved S.I.P. Loan availment",
+        "Effective September 17, 2026, The S.I.P. Loans Service Fee will be adjusted as follows: Php 700 for every Balance Transfer, Credit-to-Cash, and Balance Conversion availment above Php 50,000 Php 500 for every Balance Transfer, Credit-to-Cash, and Balance Conversion availments up to Php 50,000, all other S.I.P. Loans variants"
+      ],
+      [
+        "Installment Pre-termination Fee",
+        "Billed upon processing of an installment pre-termination request.",
+        "Php 550 pre-termination fee plus 2% of the loan principal amount or item price if installment is pre-terminated before the first billing. If pre-termination is done after the first billing, a processing fee of Php 550 plus applicable interest of the next monthly payment using the diminishing balance method will be charged."
+      ]
+    ]
+  },
+  {
+    "Table": 4,
+    "Heading": "Transaction fees",
+    "Rows": [
+      [
+        "Types of Fees & Charges",
+        "Description",
+        "Fee"
+      ],
+      [
+        "Cash Advance Fee*",
+        "Incurred per Cash Advance transaction",
+        "Php 200 flat fee per transaction"
+      ],
+      [
+        "Foreign Transaction Service Fee",
+        "Incurred by transactions denominated in foreign currencies or originating from foreign merchants and/or acquirers",
+        "BPI Signature Card, Robinsons Cashback Card, BPI Platinum Rewards Card, BPI Gold Rewards Card, BPI Amore Cashback Card, BPI Rewards Card, Petron BPI Card, BPI Edge Card, BPI Family Credit Card, BPI Corporate Card, BPI eCredit Card, BPI Omni Card",
+        "0.85% plus the Mastercard / Visa assessment fee of 1% shall apply to the converted amount of foreign-denominated transactions, using the foreign exchange rate of Mastercard / Visa at the time the transaction is posted. The Mastercard / Visa assessment fee of 1% shall also apply to: A. foreign currency transactions converted then billed in Philippine Peso at point-of-sale or; B. transactions charged in Philippine Peso by a foreign acquirer at point-of-sale. This fee applies whether the transaction is made in/outside the Philippines or online."
+      ],
+      [
+        "BPI Free+",
+        "2% plus Visa assessment fee of 1 % shall apply to the converted amount of foreign-denominated transactions, using the foreign exchange rate of Visa at the time the transaction is posted."
+      ],
+      [
+        "Gaming Transaction Fee",
+        "Incurred by any gambling-related transaction",
+        "Php 500 or 3% of the gaming transaction, whichever is higher, shall be charged for every gaming transaction in casinos and/or online betting"
+      ],
+      [
+        "PAYMAYA ADD MONEY RELOAD FEE**",
+        "Incurred per reloading transaction per day per cardholder",
+        "Php 150 will apply to reloading transactions amounting from Php 1,000 to less than Php 5,000. Php 400 will apply to reloading transactions amounting from Php 5,000 to Php 10,000. The fee will be posted within 60 banking days following the transaction date."
+      ]
+    ]
+  },
+  {
+    "Table": 5,
+    "Heading": "Service fees",
+    "Rows": [
+      [
+        "Types of Fees & Charges",
+        "Description",
+        "Fee"
+      ],
+      [
+        "Card Replacement Fee",
+        "Incurred per replacement requested for lost, stolen or damaged cards",
+        "Php 400"
+      ],
+      [
+        "Check Protect Fee 2",
+        "Incurred per check funded by the BPI Credit Card limit, for Cardholders enrolled in BPI Deposit's Check Protect service",
+        "Php 1,200 or 2% of the funded check amount by the BPI Credit Card, whichever is higher"
+      ],
+      [
+        "Statement of Account Fee",
+        "Incurred per requested printed copy of the BPI Credit Card Statement of Account",
+        "Php 200 per statement of account"
+      ],
+      [
+        "Account Maintenance Fee",
+        "If the account is inactive/closed/cancelled with an overpayment, a monthly fee shall be billed, until the balance is zeroed out.",
+        "Php 200/month or the overpayment amount if less than Php 200, will be debited from: A) Closed credit card accounts with overpayment for more than one (1) month from the date of termination / cancellation B) Credit card accounts with overpayment with no activity for the past 12 months"
+      ],
+      [
+        "Closed Account Maintenance Fee",
+        "If the account is inactive/closed/cancelled with an overpayment, a monthly fee shall be billed, until the balance is zeroed out.",
+        "Php 50/month will be charged to terminated/ cancelled card accounts with credit balances for more than one (1) month from the date of closing"
+      ],
+      [
+        "Express Start Cancellation Fee 1",
+        "Incurred if the first-issued BPI Credit Card enrolled under the Express Start program is cancelled before the first anniversary date, except if cancellation is due to non-delivery of such BPI Credit Card(s).",
+        "Php 1,500"
+      ]
+    ]
+  },
+  {
+    "Table": 6,
+    "Heading": "Minimum amount due",
+    "Rows": [
+      [
+        "Less than or equal to Php 850",
+        "Minimum Amount Due shall be equal to the TOB"
+      ],
+      [
+        "More than Php 850",
+        "Compute 3.57% of the difference of the TOB and the sum of new retail purchase, new cash advance transactions, and adjustments posted during the statement month. If the computed amount is: Less than or equal to Php 850, then the Minimum Amount Due is Php 850 plus 100% of past due amounts, if any. More than Php 850, then the Minimum Amount Due is equal to the computed amount plus 100% of past due amounts, if any."
+      ]
+    ]
+  },
+  {
+    "Table": 7,
+    "Heading": "Penalty fees",
+    "Rows": [
+      [
+        "Types of Fees & Charges",
+        "Description",
+        "Fee"
+      ],
+      [
+        "Late Payment Fee",
+        "Incurred if no payment is applied or payment applied to the BPI Credit Card is less than the Minimum Amount Due by the Payment Due Date",
+        "Php 850 or equivalent to the value of the unpaid minimum amount due, whichever is lower, will be charged per occurrence per card."
+      ],
+      [
+        "Returned Check Fee",
+        "Incurred for every dishonored check issued by the Cardholder in payment of his / her account",
+        "Php 100 for every dishonored check and additional 6% of the check amount"
+      ]
+    ]
+  },
+  {
+    "Table": 8,
+    "Heading": "In case of default, cardholder shall pay the following in addition to penalty and charges:",
+    "Rows": [
+      [
+        "Types of Fees & Charges",
+        "Description",
+        "Fee"
+      ],
+      [
+        "Attorney's Fee",
+        "Incurred if the Cardholder's account is referred to a lawyer or to a collection agency",
+        "25% of the amount due"
+      ],
+      [
+        "Liquidated Damages",
+        "Incurred if the payment of the Cardholder's account is enforced through court action",
+        "25% of the unpaid amount, plus litigation expenses and judicial costs"
+      ]
+    ]
+  }
+]

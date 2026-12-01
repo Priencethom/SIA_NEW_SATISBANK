@@ -1,0 +1,23 @@
+{
+  "modules_integrated": 8,
+  "fully_functional_modules": 4,
+  "partially_functional_modules": 4,
+  "modules_with_verified_data_limitations": 4,
+  "entire_modules_blocked": 0,
+  "recommendation_preparation_pages": 1,
+  "runtime_static_consumers_removed": 2,
+  "remaining_runtime_static_dependencies": 0,
+  "shared_retrieval_services": 13,
+  "bookmark_mutation_services": 1,
+  "recommendation_contracts": 1,
+  "test_methods": 11,
+  "browser_checks": 26,
+  "live_integrity_checks": 3,
+  "syntax_checks": 1,
+  "total_checks_passed": 41,
+  "total_checks_failed": 0,
+  "users_before": 5,
+  "users_after": 5,
+  "preferences_before": 1,
+  "preferences_after": 1
+}

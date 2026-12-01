@@ -1,0 +1,96 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Cash Rewards Program",
+    "Rows": [
+      [
+        "Sample Single-Receipt Transactions for the Month",
+        "Peso Amount",
+        "Cash Rewards Earned"
+      ],
+      [
+        "Apparel – Department Store",
+        "Php2,000",
+        "Php177.60"
+      ],
+      [
+        "Dinner for 2 – Restaurant",
+        "Php2,500",
+        "Php222.00"
+      ],
+      [
+        "Water Bill - Utilities",
+        "Php1,000",
+        "Php88.80"
+      ],
+      [
+        "Gasoline Station - Fuel",
+        "Php1,000",
+        "Php88.80"
+      ],
+      [
+        "Medicine - Drugstore",
+        "Php1,000",
+        "Php3.00"
+      ],
+      [
+        "Grocery - Supermarket",
+        "Php12,000",
+        "Php36.00"
+      ],
+      [
+        "Online Store",
+        "Php1,500",
+        "Php133.20"
+      ],
+      [
+        "Arline Ticket - Travel",
+        "Php5,500",
+        "Php488.40"
+      ],
+      [
+        "Total",
+        "Php26,000",
+        "Php1,237.80"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Cash Rewards Program",
+    "Rows": [
+      [
+        "YOUR PLATINUM CASH REWARDS SUMMARY Pesos Earned - 1,237.00 Pesos Redeemed - 0 Pesos Available - 1,237.00 Your Cash Rewards Will Expire On - <MMM-DD-YYYY>"
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": "Fees and Charges",
+    "Rows": [
+      [
+        "EastWest Visa Platinum\n\t\t\t\t\tFees and Charges"
+      ],
+      [
+        "Annual Membership Fee",
+        "Principal Card: Php 4,000 (Automatically waived upon reaching Php 1.5Mn accumulated spend for the past 12 months from card anniversary date) Supplementary Card: Php 2,000"
+      ],
+      [
+        "Interest Charge",
+        "3% per month or 36% effective rate annually"
+      ],
+      [
+        "Cash Advance Service Fee and Interest Charge",
+        "Php 200 per cash advance availment; and 3% Interest Charge imposed on the cash advance amount and Cash Advance Service Fee, which shall accrue from the date of availment until full settlement or payment of the latest Total Statement Balance"
+      ],
+      [
+        "Late Payment Charge",
+        "Php 1,500 or the unpaid Minimum Payment Due, whichever is lower"
+      ],
+      [
+        "Over Credit Limit Fee",
+        "Php 800 when the outstanding balance exceeds the prescribed credit limit within the billing period"
+      ]
+    ]
+  }
+]

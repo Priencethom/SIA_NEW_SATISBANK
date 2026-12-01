@@ -1,0 +1,3222 @@
+[
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 9,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 44.44,
+    "Including Indexed / Quotation References": 8,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 9,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Bank Name": "Asia United Bank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 14,
+    "Source Supported Records": 9,
+    "Source Supported Field Rate": 64.29,
+    "Including Indexed / Quotation References": 9,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 8,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 8,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 7,
+    "Source Supported Field Rate": 87.5,
+    "Including Indexed / Quotation References": 7,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 22,
+    "Source Supported Records": 5,
+    "Source Supported Field Rate": 22.73,
+    "Including Indexed / Quotation References": 12,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 66.67,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 66.67,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 6,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 16.67,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 66.67,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 23,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 5,
+    "Source Supported Records": 5,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 5,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Bank Name": "Bank of Commerce",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 11,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 9,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 11.11,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 9,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 15,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 16,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Bank Name": "BDO Network Bank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 25.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 10,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 40.0,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 12,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 8.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Bank Name": "BDO Unibank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 15,
+    "Source Supported Records": 14,
+    "Source Supported Field Rate": 93.33,
+    "Including Indexed / Quotation References": 14,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 12,
+    "Source Supported Records": 12,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 12,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 12,
+    "Source Supported Records": 12,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 12,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 35,
+    "Source Supported Records": 28,
+    "Source Supported Field Rate": 80.0,
+    "Including Indexed / Quotation References": 29,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 7,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 57.14,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 7,
+    "Source Supported Records": 5,
+    "Source Supported Field Rate": 71.43,
+    "Including Indexed / Quotation References": 5,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 66.67,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 7,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 7,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 36,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 2.78,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 13,
+    "Source Supported Records": 13,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 13,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 7,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 14.29,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Bank Name": "BPI",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 12,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 8.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 10,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 10.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 10,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 20.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 21,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 9.52,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 9,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 11.11,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 9,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 9,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 11.11,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 9,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 11.11,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 22,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 4.55,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 9,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Bank Name": "China Bank Savings",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 8,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 8,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 6,
+    "Source Supported Records": 6,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 6,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 6,
+    "Source Supported Records": 6,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 6,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 16,
+    "Source Supported Records": 6,
+    "Source Supported Field Rate": 37.5,
+    "Including Indexed / Quotation References": 8,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 18,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 5,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Bank Name": "China Banking Corp.",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 5,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 40.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 66.67,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 66.67,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 50.0,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 9,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 22.22,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Bank Name": "City Savings Bank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 5,
+    "Source Supported Records": 5,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 5,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 5,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 60.0,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 5,
+    "Source Supported Records": 5,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 5,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 12,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 8.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 7,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 57.14,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 7,
+    "Source Supported Records": 5,
+    "Source Supported Field Rate": 71.43,
+    "Including Indexed / Quotation References": 5,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 7,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 14.29,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 7,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 14,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 7,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Bank Name": "Citystate Savings Bank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 23,
+    "Source Supported Records": 19,
+    "Source Supported Field Rate": 82.61,
+    "Including Indexed / Quotation References": 19,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 19,
+    "Source Supported Records": 19,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 19,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 19,
+    "Source Supported Records": 19,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 19,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 34,
+    "Source Supported Records": 24,
+    "Source Supported Field Rate": 70.59,
+    "Including Indexed / Quotation References": 24,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 37,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 8,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 8,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Bank Name": "EastWest Bank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 16,
+    "Source Supported Records": 16,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 16,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 11,
+    "Source Supported Records": 11,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 11,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 11,
+    "Source Supported Records": 11,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 11,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 17,
+    "Source Supported Records": 14,
+    "Source Supported Field Rate": 82.35,
+    "Including Indexed / Quotation References": 16,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 5,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 80.0,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 20,
+    "Source Supported Records": 8,
+    "Source Supported Field Rate": 40.0,
+    "Including Indexed / Quotation References": 8,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Bank Name": "Land Bank of the Philippines",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 10,
+    "Source Supported Records": 10,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 10,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 5,
+    "Source Supported Records": 5,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 5,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 5,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 80.0,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 18,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 22.22,
+    "Including Indexed / Quotation References": 10,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 12.5,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 12.5,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 5,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 60.0,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 12.5,
+    "Including Indexed / Quotation References": 8,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 12.5,
+    "Including Indexed / Quotation References": 7,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 19,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Bank Name": "Malayan Bank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 12,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 16.67,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 25.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 25.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 19,
+    "Source Supported Records": 7,
+    "Source Supported Field Rate": 36.84,
+    "Including Indexed / Quotation References": 7,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 19,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 10.53,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Bank Name": "Maybank Philippines",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 11,
+    "Source Supported Records": 7,
+    "Source Supported Field Rate": 63.64,
+    "Including Indexed / Quotation References": 7,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 10,
+    "Source Supported Records": 8,
+    "Source Supported Field Rate": 80.0,
+    "Including Indexed / Quotation References": 8,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 10,
+    "Source Supported Records": 7,
+    "Source Supported Field Rate": 70.0,
+    "Including Indexed / Quotation References": 7,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 29,
+    "Source Supported Records": 22,
+    "Source Supported Field Rate": 75.86,
+    "Including Indexed / Quotation References": 23,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 30,
+    "Source Supported Records": 15,
+    "Source Supported Field Rate": 50.0,
+    "Including Indexed / Quotation References": 15,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 15,
+    "Source Supported Records": 15,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 15,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Bank Name": "Metrobank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 16,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 18.75,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 13,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 13,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 13,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 13,
+    "Source Supported Records": 9,
+    "Source Supported Field Rate": 69.23,
+    "Including Indexed / Quotation References": 9,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 17,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 5.88,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 13,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Bank Name": "Philippine Business Bank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 10,
+    "Source Supported Records": 10,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 10,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 10,
+    "Source Supported Records": 10,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 10,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 10,
+    "Source Supported Records": 10,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 10,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 24,
+    "Source Supported Records": 10,
+    "Source Supported Field Rate": 41.67,
+    "Including Indexed / Quotation References": 10,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 24,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 14,
+    "Source Supported Records": 14,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 14,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Bank Name": "Philippine National Bank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 66.67,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 5,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 6,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 50.0,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Bank Name": "Philtrust Bank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 14,
+    "Source Supported Records": 11,
+    "Source Supported Field Rate": 78.57,
+    "Including Indexed / Quotation References": 11,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 10,
+    "Source Supported Records": 9,
+    "Source Supported Field Rate": 90.0,
+    "Including Indexed / Quotation References": 9,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 10,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 40.0,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 22,
+    "Source Supported Records": 22,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 22,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 8,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 8,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 6,
+    "Source Supported Field Rate": 75.0,
+    "Including Indexed / Quotation References": 6,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 4,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 75.0,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 25.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 37.5,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 27,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 14.81,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 37.5,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Bank Name": "Producers Bank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 12.5,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 9,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 11.11,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 10,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Bank Name": "PSBank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 18,
+    "Source Supported Records": 13,
+    "Source Supported Field Rate": 72.22,
+    "Including Indexed / Quotation References": 13,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 16,
+    "Source Supported Records": 13,
+    "Source Supported Field Rate": 81.25,
+    "Including Indexed / Quotation References": 13,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 16,
+    "Source Supported Records": 13,
+    "Source Supported Field Rate": 81.25,
+    "Including Indexed / Quotation References": 13,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 29,
+    "Source Supported Records": 18,
+    "Source Supported Field Rate": 62.07,
+    "Including Indexed / Quotation References": 18,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 11,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 11,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 11,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 11,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 11,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 31,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 3.23,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 11,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Bank Name": "Queen City Development Bank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 1,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 8,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 38,
+    "Source Supported Records": 34,
+    "Source Supported Field Rate": 89.47,
+    "Including Indexed / Quotation References": 34,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 50.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 50.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 38,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 28,
+    "Source Supported Records": 28,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 28,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 50.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Bank Name": "RCBC",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 100.0,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 66.67,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 11,
+    "Source Supported Records": 4,
+    "Source Supported Field Rate": 36.36,
+    "Including Indexed / Quotation References": 4,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 66.67,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 66.67,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 2,
+    "Source Supported Field Rate": 66.67,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 11,
+    "Source Supported Records": 3,
+    "Source Supported Field Rate": 27.27,
+    "Including Indexed / Quotation References": 3,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 5,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 20.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 3,
+    "Source Supported Records": 1,
+    "Source Supported Field Rate": 33.33,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Bank Name": "Security Bank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Minimum Opening Deposit",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Maintaining Balance",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Minimum Balance to Earn Interest",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Interest Rate",
+    "Applicable Catalog Records": 19,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Loan Amount",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Loan Term",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Deposit Placement Term",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Eligibility Requirements",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Documentary Requirements",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 2,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Transaction Fees",
+    "Applicable Catalog Records": 19,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 1,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Annual Credit Card Fee",
+    "Applicable Catalog Records": 15,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 15,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Processing Fees",
+    "Applicable Catalog Records": 2,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": 0.0,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Debit Card Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Bank Name": "UnionBank",
+    "Field": "Digital Banking Availability",
+    "Applicable Catalog Records": 0,
+    "Source Supported Records": 0,
+    "Source Supported Field Rate": null,
+    "Including Indexed / Quotation References": 0,
+    "Metric Interpretation": "Disclosure capture within collected catalog, not complete bank product universe or currentness verification"
+  }
+]

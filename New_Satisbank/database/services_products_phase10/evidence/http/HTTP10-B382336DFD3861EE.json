@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.chinabank.ph/accounts",
+  "Bank_IDs": [
+    "SB-012"
+  ],
+  "Source_Keys": [
+    "P4|W4B-2FB0647C3811"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "c8378a30723ca0b9366537758c9d66493dab9a2065522d8e8dd3c8126a16c887"
+  ],
+  "Evidence_ID": "HTTP10-B382336DFD3861EE",
+  "Access_UTC": "2026-11-29T10:27:39.488587+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.chinabank.ph/accounts",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-B382336DFD3861EE.html",
+  "Archive_SHA256": "8dc3409995f1d9a0c72ea1fdeb4d3843235fe8b7327ed0b6978d8df4a3dd5526",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-B382336DFD3861EE.txt",
+  "Text_SHA256": "79ab7ebc25e4898a8219bb9ed312f4ba368e5b7291a44d50a9a7c6ea6572e574",
+  "Bytes": 45764,
+  "Text_Characters": 4420,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

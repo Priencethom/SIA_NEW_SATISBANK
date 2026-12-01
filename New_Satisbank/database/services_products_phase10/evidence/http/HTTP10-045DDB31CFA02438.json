@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.pnb.com.ph/index.php/loans?tpl=1",
+  "Bank_IDs": [
+    "SB-026"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-045DDB31CFA02438",
+  "Access_UTC": "2026-11-29T10:27:38.846611+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.pnb.com.ph/index.php/loans?tpl=1",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Thu, 26 Nov 2026 02:11:01 GMT",
+  "HTTP_ETag": "\"6b079535-830b1\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-045DDB31CFA02438.html",
+  "Archive_SHA256": "e608522a314a7a7ab91f5cc056841891f9af14a1c6d0f4ec34473db0145605d9",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-045DDB31CFA02438.txt",
+  "Text_SHA256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+  "Bytes": 536753,
+  "Text_Characters": 1,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT"
+}

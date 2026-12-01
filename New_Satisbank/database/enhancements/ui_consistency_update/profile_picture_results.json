@@ -1,0 +1,553 @@
+{
+  "environment": "Disposable database; fictional owners; temporary private storage removed on exit",
+  "checks": [
+    {
+      "test": "No image before upload",
+      "expected": 404,
+      "actual": 404,
+      "passed": true
+    },
+    {
+      "test": "Anonymous photo requires sign-in",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "PNG photo.png upload",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "PNG opaque random key",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "PNG stored only in owner directory",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "PNG normalized WebP format",
+      "expected": "WEBP",
+      "actual": "WEBP",
+      "passed": true
+    },
+    {
+      "test": "PNG resized within 512",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "PNG private metadata stripped",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "PNG previous owned photo removed",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "PNG password/session unchanged",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "PNG own picture retrieval",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "PNG correct image content type",
+      "expected": "image/webp",
+      "actual": "image/webp",
+      "passed": true
+    },
+    {
+      "test": "PNG private no-store response",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG photo.jpg upload",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "JPEG opaque random key",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG stored only in owner directory",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG normalized WebP format",
+      "expected": "WEBP",
+      "actual": "WEBP",
+      "passed": true
+    },
+    {
+      "test": "JPEG resized within 512",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG private metadata stripped",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG previous owned photo removed",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG password/session unchanged",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG own picture retrieval",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "JPEG correct image content type",
+      "expected": "image/webp",
+      "actual": "image/webp",
+      "passed": true
+    },
+    {
+      "test": "JPEG private no-store response",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG photo.jpeg upload",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "JPEG opaque random key",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG stored only in owner directory",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG normalized WebP format",
+      "expected": "WEBP",
+      "actual": "WEBP",
+      "passed": true
+    },
+    {
+      "test": "JPEG resized within 512",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG private metadata stripped",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG previous owned photo removed",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG password/session unchanged",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "JPEG own picture retrieval",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "JPEG correct image content type",
+      "expected": "image/webp",
+      "actual": "image/webp",
+      "passed": true
+    },
+    {
+      "test": "JPEG private no-store response",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "WEBP photo.webp upload",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "WEBP opaque random key",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "WEBP stored only in owner directory",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "WEBP normalized WebP format",
+      "expected": "WEBP",
+      "actual": "WEBP",
+      "passed": true
+    },
+    {
+      "test": "WEBP resized within 512",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "WEBP private metadata stripped",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "WEBP previous owned photo removed",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "WEBP password/session unchanged",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "WEBP own picture retrieval",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "WEBP correct image content type",
+      "expected": "image/webp",
+      "actual": "image/webp",
+      "passed": true
+    },
+    {
+      "test": "WEBP private no-store response",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Own picture shown in Personal Information",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Other owner has no access to first user's image",
+      "expected": 404,
+      "actual": 404,
+      "passed": true
+    },
+    {
+      "test": "Photo owner/path injection rejected user_id=11",
+      "expected": 400,
+      "actual": 400,
+      "passed": true
+    },
+    {
+      "test": "Photo owner/path injection rejected id=11",
+      "expected": 400,
+      "actual": 400,
+      "passed": true
+    },
+    {
+      "test": "Photo owner/path injection rejected filename=photo.webp",
+      "expected": 400,
+      "actual": 400,
+      "passed": true
+    },
+    {
+      "test": "Photo owner/path injection rejected key=../photo.webp",
+      "expected": 400,
+      "actual": 400,
+      "passed": true
+    },
+    {
+      "test": "Missing upload CSRF rejected",
+      "expected": 400,
+      "actual": 400,
+      "passed": true
+    },
+    {
+      "test": "CSRF rejection preserves image and account",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "SVG rejected",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "SVG preserves row and files",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Disguised HTML rejected",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Disguised HTML preserves row and files",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Mismatched extension rejected",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Mismatched extension preserves row and files",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Traversal filename rejected",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Traversal filename preserves row and files",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Windows traversal rejected",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Windows traversal preserves row and files",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Truncated file rejected",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Truncated file preserves row and files",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Empty file rejected",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Empty file preserves row and files",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Unsupported MIME rejected",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Unsupported MIME preserves row and files",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Over two MB rejected",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Over two MB preserves row and files",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Over 16 megapixels rejected",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Over 16 megapixels preserves row and files",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Animated PNG rejected",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Animation rejection preserves row/files",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Request over multipart limit rejected",
+      "expected": 413,
+      "actual": 413,
+      "passed": true
+    },
+    {
+      "test": "Oversize request preserves row/files",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Personal validation runs before storing upload",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Personal validation leaves no orphan",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Form owner injection rejected",
+      "expected": 400,
+      "actual": 400,
+      "passed": true
+    },
+    {
+      "test": "Owner injection preserves both accounts",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Duplicate multipart file fields rejected",
+      "expected": 400,
+      "actual": 400,
+      "passed": true
+    },
+    {
+      "test": "Storage error returned as validation error",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Storage failure preserves existing picture and row",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Failed transaction handled safely",
+      "expected": 503,
+      "actual": 503,
+      "passed": true
+    },
+    {
+      "test": "Failed transaction rolls back account and removes new file",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "No temporary storage files remain",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Second owner upload succeeds",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "Second owner cannot receive first image",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Default public static path cannot expose private picture",
+      "expected": 404,
+      "actual": 404,
+      "passed": true
+    }
+  ],
+  "passed": 91,
+  "failed": 0
+}

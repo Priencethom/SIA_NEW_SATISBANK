@@ -1,0 +1,26 @@
+{% extends 'auth/base_auth.html' %}
+{% from 'auth/base_auth.html' import field with context %}
+{% block page_css %}<link rel="stylesheet" href="{{ url_for('static',filename='css/auth/register.css') }}">{% endblock %}
+{% block heading %}Create your account{% endblock %}
+{% block subtitle %}Discover banks that match your needs and preferences.{% endblock %}
+{% block content %}
+<form method="post" class="soft-card" data-password-form>
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    {% if errors %}<div class="alert error" role="alert" tabindex="-1"><p>Please check your account details.</p><ul>{% for message in errors.values() %}<li>{{ message }}</li>{% endfor %}</ul></div>{% endif %}
+    {{ field('full_name','Full Name','text','user','name',2,'Juan Dele Cruz',100) }}
+    {{ field('address','Address','text','map-pin','address-line1',5,'e.g. Macalong, Asingan, Pangasinan',255) }}
+    <small class="field-hint">Your address is private to your account.</small>
+    {{ field('email','Email Address','email','mail','email',0,'e.g. JuanDC@gmail.com',254) }}
+    {{ field('password','Password','password','lock','new-password',15,'Enter your password',256) }}
+    <div class="strength" aria-live="polite">
+        <meter id="password-strength" data-strength-for="password" min="0" max="4" value="0" aria-label="Password strength guidance"></meter>
+        <small data-strength-text>Use 15 to 256 characters. Choose a unique passphrase.</small>
+    </div>
+    {{ field('confirm_password','Confirm Password','password','lock','new-password',15,'Confirm your password',256) }}
+    <label class="check agreement"><input type="checkbox" name="terms" required {% if request.form.get('terms') %}checked{% endif %}>
+        <span>I agree to the <a target="_blank" rel="noopener" href="{{ url_for('terms_and_conditions') }}">Terms and Conditions</a> and <a target="_blank" rel="noopener" href="{{ url_for('privacy_policy') }}">Privacy Policy</a>.</span>
+    </label>
+    <button class="button primary" type="submit">Create Account <i class="ri-arrow-right-line" aria-hidden="true"></i></button>
+</form>
+<p class="centered">Already have an account? <a href="{{ url_for('login') }}">Log in</a></p>
+{% endblock %}

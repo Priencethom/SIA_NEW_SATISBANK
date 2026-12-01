@@ -1,0 +1,9 @@
+Metric,Count,Definition
+Claims reviewed,5458,"Every Phase6claim, including historical/unresolved/duplicates"
+Unique claims,5428,"Exact duplicate links retained, excluded only from status metrics"
+Phase7verified unique claims,1190,Official scoped value+sourcehash+locator+product identity; period gate on rates; published disclosure only
+Previouslyverified downgraded,1942,No longer counts as verified when support/semantic gates fail
+Bankclassificationconflicts,4,Official archived BSP vs unchanged canonical master
+Issues reassessed,13832,Overlapping cohorts retained; not unique missing financial facts
+FreshpublicGETattempts,48,Response archived; HTTP200doesnotmeanverified
+Database operational readiness,0,"No liveMySQLtest/import; adapter, review and evidence-validity requirements remain"

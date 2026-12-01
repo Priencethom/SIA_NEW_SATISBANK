@@ -1,0 +1,143 @@
+{# Shared layout: reusable input macro, page resources, branding panel, and page content. #}
+{# Child templates call field() to reuse labels, icons, and password controls. #}
+{% macro field(name, label, type='text', icon='user', autocomplete='', minimum=0, placeholder='', maximum=0) %}
+    <div class="field">
+        <label for="{{ name }}">{{ label }}</label>
+        <div class="input-wrap">
+            <i class="ri-{{ icon }}-line" aria-hidden="true"></i>
+            <input
+                id="{{ name }}"
+                name="{{ name }}"
+                type="{{ type }}"
+                autocomplete="{{ autocomplete }}"
+                placeholder="{{ placeholder }}"
+                {% if maximum %}maxlength="{{ maximum }}"{% endif %}
+                {% if minimum %}
+                    minlength="{{ minimum }}"
+                {% endif %}
+                {% if type != 'password' %}
+                    value="{{ request.form.get(name, '') }}"
+                {% endif %}
+                {% if name == 'full_name' and not maximum %}
+                    maxlength="100"
+                {% endif %}
+                required
+            >
+            {% if type == 'password' %}
+                <button class="password-toggle" type="button" data-password="{{ name }}" aria-label="Show {{ label|lower }}" aria-pressed="false">
+                    <i class="ri-eye-line" aria-hidden="true"></i>
+                </button>
+            {% endif %}
+        </div>
+    </div>
+{% endmacro %}
+<!doctype html>
+<html lang="en">
+
+    <!-- Page metadata and shared resources. -->
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>
+            {% block title %}
+                SatisBank 2.0
+            {% endblock %}
+        </title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css">
+        <link rel="stylesheet" href="{{ url_for('static',filename='css/auth/base_auth.css') }}">
+        {% block page_css %}
+        {% endblock %}
+        <script defer src="{{ url_for('static',filename='js/auth.js') }}"></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#auth-content">
+            Skip to content
+        </a>
+        <div class="auth-layout">
+
+            <!-- Left panel: system identity and feature cards. -->
+            <aside class="brand-panel">
+                <div class="geometry" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <a class="brand" href="{{ url_for('login') }}">
+                    <img src="{{ url_for('static',filename='images/logo1.png') }}" alt="">
+                    <span>
+                        SatisBank
+                        <b>2.0</b>
+                        <small>BANKING INSIGHTS, MADE PERSONAL</small>
+                    </span>
+                </a>
+                <div class="brand-story">
+                    <span class="eyebrow">
+                        Clarity. Confidence. Choice.
+                    </span>
+                    <h1>
+                        Smarter Banking.
+                        <br>
+                        <em>Better Decisions.</em>
+                    </h1>
+                    <p>
+                        Discover, compare, and evaluate banks through customer satisfaction, service quality, trust, and your own banking preferences.
+                    </p>
+                </div>
+                <div class="features">
+                    {% for icon,title,description in [
+                        ('scales-3','Bank Comparison','Compare banking services and customer satisfaction.'),
+                        ('bar-chart','Customer Satisfaction Analytics','Explore feedback, ratings, and banking trends.'),
+                        ('shield-check','Bank Safety Insights','Explore information on trust, safety, and security.'),
+                        ('map-pin','Nearby Banks','Find bank branches and discover your local options.')
+                    ] %}
+                        <article class="feature">
+                            <i class="ri-{{ icon }}-line" aria-hidden="true"></i>
+                            <h2>{{ title }}</h2>
+                            <p>
+                                {{ description }}
+                            </p>
+                        </article>
+                    {% endfor %}
+                </div>
+                <small class="brand-footer">An academic banking information and recommendation project.</small>
+            </aside>
+
+            <!-- Right panel: each child template supplies its heading and content. -->
+            <main id="auth-content" class="auth-panel">
+                <div class="auth-content {% block content_class %}{% endblock %}">
+                    <header class="page-heading">
+                        <h2>
+                            {% block heading %}
+                            {% endblock %}
+                        </h2>
+                        <p>
+                            {% block subtitle %}
+                            {% endblock %}
+                        </p>
+                    </header>
+                    {% for category,message in get_flashed_messages(with_categories=true) %}
+                        <div class="alert {{ category }}" role="alert">
+                            <i class="ri-information-line" aria-hidden="true"></i>
+                            {{ message }}
+                        </div>
+                    {% endfor %}
+                    {% block content %}
+                    {% endblock %}
+
+                    <!-- Shared links to the legal pages. -->
+                    <footer class="auth-footer">
+                        <a href="{{ url_for('privacy_policy') }}">
+                            Privacy Policy
+                        </a>
+                        <span>
+                            &#183;
+                        </span>
+                        <a href="{{ url_for('terms_and_conditions') }}">
+                            Terms and Conditions
+                        </a>
+                    </footer>
+                </div>
+            </main>
+        </div>
+    </body>
+</html>

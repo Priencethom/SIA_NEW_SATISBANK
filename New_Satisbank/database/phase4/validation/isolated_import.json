@@ -1,0 +1,1030 @@
+{
+  "batches": {
+    "service_taxonomy": "IMPORTED",
+    "service_aliases": "IMPORTED",
+    "bank_master": "IMPORTED",
+    "pangasinan_geographic_coverage": "IMPORTED",
+    "bank_classification": "IMPORTED",
+    "bank_official_profiles": "IMPORTED",
+    "operating_license_verification": "IMPORTED",
+    "digital_bank_coverage": "IMPORTED",
+    "bank_id_crosswalk": "IMPORTED",
+    "branch_presence_matrix": "IMPORTED",
+    "branch_candidates": "IMPORTED",
+    "bank_service_evidence": "IMPORTED",
+    "product_catalog": "IMPORTED",
+    "loan_product_details": "IMPORTED",
+    "product_mapping_crosswalk": "IMPORTED",
+    "interest_rates": "IMPORTED",
+    "fees_and_balances": "IMPORTED",
+    "onboarding_option_mappings": "IMPORTED",
+    "BSP_Secondary_Data": "IMPORTED",
+    "Synthetic_Responses": "IMPORTED",
+    "Synthetic_Metrics": "IMPORTED",
+    "Synthetic_Reviews": "IMPORTED"
+  },
+  "tests": {
+    "Invalid foreign key and transaction rollback": true,
+    "Failed row and reason logged": true,
+    "Database rejects QUARANTINED to STAGING": true,
+    "Database rejects DEMO ONLY to STAGING": true,
+    "Database rejects REFERENCE ONLY to STAGING": true,
+    "Retry of failed batch succeeded": true,
+    "Duplicate execution leaves every row unchanged": true,
+    "Encrypted backup restoration": true,
+    "Isolated authentication and onboarding flow": true,
+    "Account and preference content after auth test": true
+  },
+  "validation": {
+    "Schema and view definitions": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Original user, preference and migration records": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Dataset, frontend and Phase 3 checksums": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Batch cleaned/services_and_products/service_taxonomy.csv": {
+      "passed": true,
+      "actual": [
+        [
+          17
+        ]
+      ],
+      "expected": [
+        [
+          17
+        ]
+      ]
+    },
+    "Batch cleaned/services_and_products/service_aliases.csv": {
+      "passed": true,
+      "actual": [
+        [
+          42
+        ]
+      ],
+      "expected": [
+        [
+          42
+        ]
+      ]
+    },
+    "Batch cleaned/onboarding_mappings/bank_id_crosswalk.csv": {
+      "passed": true,
+      "actual": [
+        [
+          44
+        ]
+      ],
+      "expected": [
+        [
+          44
+        ]
+      ]
+    },
+    "Payload and lineage bank_id_crosswalk": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children bank_id_crosswalk": {
+      "passed": true,
+      "actual": 44,
+      "expected": 44
+    },
+    "Batch cleaned/bank_master_and_scope/bank_classification.csv": {
+      "passed": true,
+      "actual": [
+        [
+          49
+        ]
+      ],
+      "expected": [
+        [
+          49
+        ]
+      ]
+    },
+    "Payload and lineage bank_classification": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children bank_classification": {
+      "passed": true,
+      "actual": 49,
+      "expected": 49
+    },
+    "Batch cleaned/bank_master_and_scope/bank_master.csv": {
+      "passed": true,
+      "actual": [
+        [
+          49
+        ]
+      ],
+      "expected": [
+        [
+          49
+        ]
+      ]
+    },
+    "Payload and lineage bank_master": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children bank_master": {
+      "passed": true,
+      "actual": 49,
+      "expected": 49
+    },
+    "Batch cleaned/bank_master_and_scope/bank_official_profiles.csv": {
+      "passed": true,
+      "actual": [
+        [
+          49
+        ]
+      ],
+      "expected": [
+        [
+          49
+        ]
+      ]
+    },
+    "Payload and lineage bank_official_profiles": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children bank_official_profiles": {
+      "passed": true,
+      "actual": 49,
+      "expected": 49
+    },
+    "Batch cleaned/bank_master_and_scope/branch_presence_matrix.csv": {
+      "passed": true,
+      "actual": [
+        [
+          184
+        ]
+      ],
+      "expected": [
+        [
+          184
+        ]
+      ]
+    },
+    "Payload and lineage branch_presence_matrix": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children branch_presence_matrix": {
+      "passed": true,
+      "actual": 184,
+      "expected": 184
+    },
+    "Batch cleaned/bank_master_and_scope/digital_bank_coverage.csv": {
+      "passed": true,
+      "actual": [
+        [
+          6
+        ]
+      ],
+      "expected": [
+        [
+          6
+        ]
+      ]
+    },
+    "Payload and lineage digital_bank_coverage": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children digital_bank_coverage": {
+      "passed": true,
+      "actual": 6,
+      "expected": 6
+    },
+    "Batch cleaned/bank_master_and_scope/operating_license_verification.csv": {
+      "passed": true,
+      "actual": [
+        [
+          49
+        ]
+      ],
+      "expected": [
+        [
+          49
+        ]
+      ]
+    },
+    "Payload and lineage operating_license_verification": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children operating_license_verification": {
+      "passed": true,
+      "actual": 49,
+      "expected": 49
+    },
+    "Batch cleaned/bank_master_and_scope/pangasinan_geographic_coverage.csv": {
+      "passed": true,
+      "actual": [
+        [
+          48
+        ]
+      ],
+      "expected": [
+        [
+          48
+        ]
+      ]
+    },
+    "Payload and lineage pangasinan_geographic_coverage": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children pangasinan_geographic_coverage": {
+      "passed": true,
+      "actual": 48,
+      "expected": 48
+    },
+    "Batch cleaned/bank_master_and_scope/reference/d001_d006_completion.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/bank_master_and_scope/reference/data_quality_report.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/bank_master_and_scope/reference/sources_references.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/branches_and_locations/branch_candidates.csv": {
+      "passed": true,
+      "actual": [
+        [
+          207
+        ]
+      ],
+      "expected": [
+        [
+          207
+        ]
+      ]
+    },
+    "Payload and lineage branch_candidates": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children branch_candidates": {
+      "passed": true,
+      "actual": 207,
+      "expected": 207
+    },
+    "Batch cleaned/branches_and_locations/locality_evidence.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/branches_and_locations/reference/completion.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/branches_and_locations/reference/map_requirements.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/branches_and_locations/reference/sources_and_qa.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/secondary_data/BSP_Secondary_Data.csv": {
+      "passed": true,
+      "actual": [
+        [
+          10
+        ]
+      ],
+      "expected": [
+        [
+          10
+        ]
+      ]
+    },
+    "Payload and lineage BSP_Secondary_Data": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Batch cleaned/customer_satisfaction/reference/Ethics_and_Privacy.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/customer_satisfaction/reference/Provenance_Checks.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/customer_satisfaction/reference/Questionnaire.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/customer_satisfaction/reference/README.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/customer_satisfaction/quarantined/Unverified_Metrics.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/customer_satisfaction/quarantined/Unverified_Responses.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/customer_satisfaction/quarantined/Unverified_Reviews.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/customer_satisfaction/synthetic_demo/Synthetic_Metrics.csv": {
+      "passed": true,
+      "actual": [
+        [
+          150
+        ]
+      ],
+      "expected": [
+        [
+          150
+        ]
+      ]
+    },
+    "Payload and lineage Synthetic_Metrics": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Batch cleaned/customer_satisfaction/synthetic_demo/Synthetic_Responses.csv": {
+      "passed": true,
+      "actual": [
+        [
+          150
+        ]
+      ],
+      "expected": [
+        [
+          150
+        ]
+      ]
+    },
+    "Payload and lineage Synthetic_Responses": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Batch cleaned/customer_satisfaction/synthetic_demo/Synthetic_Reviews.csv": {
+      "passed": true,
+      "actual": [
+        [
+          130
+        ]
+      ],
+      "expected": [
+        [
+          130
+        ]
+      ]
+    },
+    "Payload and lineage Synthetic_Reviews": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Batch cleaned/services_and_products/bank_coverage.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/interest_rates_and_fees/fees_and_balances.csv": {
+      "passed": true,
+      "actual": [
+        [
+          96
+        ]
+      ],
+      "expected": [
+        [
+          96
+        ]
+      ]
+    },
+    "Payload and lineage fees_and_balances": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children fees_and_balances": {
+      "passed": true,
+      "actual": 96,
+      "expected": 96
+    },
+    "Batch cleaned/interest_rates_and_fees/interest_rates.csv": {
+      "passed": true,
+      "actual": [
+        [
+          362
+        ]
+      ],
+      "expected": [
+        [
+          362
+        ]
+      ]
+    },
+    "Payload and lineage interest_rates": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children interest_rates": {
+      "passed": true,
+      "actual": 362,
+      "expected": 362
+    },
+    "Batch cleaned/services_and_products/loan_product_details.csv": {
+      "passed": true,
+      "actual": [
+        [
+          69
+        ]
+      ],
+      "expected": [
+        [
+          69
+        ]
+      ]
+    },
+    "Payload and lineage loan_product_details": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children loan_product_details": {
+      "passed": true,
+      "actual": 69,
+      "expected": 69
+    },
+    "Batch cleaned/services_and_products/loan_types.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/pangasinan_lgu_matrix.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/pangasinan_lgu_summary.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/product_catalog.csv": {
+      "passed": true,
+      "actual": [
+        [
+          47
+        ]
+      ],
+      "expected": [
+        [
+          47
+        ]
+      ]
+    },
+    "Payload and lineage product_catalog": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children product_catalog": {
+      "passed": true,
+      "actual": 47,
+      "expected": 47
+    },
+    "Batch cleaned/services_and_products/reference/change_log.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/reference/completion.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/reference/data_dictionary.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/reference/data_quality_summary.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/reference/historical_offers.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/reference/newly_collected_raw_data.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/reference/raw_earlier_rates.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/reference/raw_earlier_services.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/reference/raw_updated_rates.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/reference/raw_updated_services.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/reference/source_provenance.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/reference/validation.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/service_availability.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch cleaned/services_and_products/bank_service_evidence.csv": {
+      "passed": true,
+      "actual": [
+        [
+          1421
+        ]
+      ],
+      "expected": [
+        [
+          1421
+        ]
+      ]
+    },
+    "Payload and lineage bank_service_evidence": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children bank_service_evidence": {
+      "passed": true,
+      "actual": 1421,
+      "expected": 1421
+    },
+    "Batch cleaned/services_and_products/product_mapping_crosswalk.csv": {
+      "passed": true,
+      "actual": [
+        [
+          505
+        ]
+      ],
+      "expected": [
+        [
+          505
+        ]
+      ]
+    },
+    "Payload and lineage product_mapping_crosswalk": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children product_mapping_crosswalk": {
+      "passed": true,
+      "actual": 505,
+      "expected": 505
+    },
+    "Batch cleaned/onboarding_mappings/onboarding_option_mappings.csv": {
+      "passed": true,
+      "actual": [
+        [
+          127
+        ]
+      ],
+      "expected": [
+        [
+          127
+        ]
+      ]
+    },
+    "Payload and lineage onboarding_option_mappings": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Typed children onboarding_option_mappings": {
+      "passed": true,
+      "actual": 127,
+      "expected": 127
+    },
+    "Batch metadata/data_dictionary.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch metadata/data_quality_report.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch metadata/dataset_manifest.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Batch metadata/sources_and_references.csv": {
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    "Table sb_dataset_registry": {
+      "passed": true,
+      "actual": 57,
+      "expected": 57
+    },
+    "Table sb_source_evidence": {
+      "passed": true,
+      "actual": 13,
+      "expected": 13
+    },
+    "Table sb_service_categories": {
+      "passed": true,
+      "actual": 17,
+      "expected": 17
+    },
+    "Table sb_service_aliases": {
+      "passed": true,
+      "actual": 42,
+      "expected": 42
+    },
+    "Table sb_bank_identities": {
+      "passed": true,
+      "actual": 49,
+      "expected": 49
+    },
+    "Table sb_bank_aliases": {
+      "passed": true,
+      "actual": 44,
+      "expected": 44
+    },
+    "Table sb_legacy_bank_crosswalk": {
+      "passed": true,
+      "actual": 44,
+      "expected": 44
+    },
+    "Table sb_localities": {
+      "passed": true,
+      "actual": 48,
+      "expected": 48
+    },
+    "Table sb_stage_branch_candidates": {
+      "passed": true,
+      "actual": 207,
+      "expected": 207
+    },
+    "Table sb_stage_service_evidence": {
+      "passed": true,
+      "actual": 1421,
+      "expected": 1421
+    },
+    "Table sb_stage_products": {
+      "passed": true,
+      "actual": 116,
+      "expected": 116
+    },
+    "Table sb_product_mapping_decisions": {
+      "passed": true,
+      "actual": 505,
+      "expected": 505
+    },
+    "Table sb_stage_rates": {
+      "passed": true,
+      "actual": 362,
+      "expected": 362
+    },
+    "Table sb_stage_fees": {
+      "passed": true,
+      "actual": 96,
+      "expected": 96
+    },
+    "Table sb_onboarding_option_mappings": {
+      "passed": true,
+      "actual": 127,
+      "expected": 127
+    },
+    "Table sb_demo_responses": {
+      "passed": true,
+      "actual": 150,
+      "expected": 150
+    },
+    "Table sb_demo_metrics": {
+      "passed": true,
+      "actual": 150,
+      "expected": 150
+    },
+    "Table sb_demo_reviews": {
+      "passed": true,
+      "actual": 130,
+      "expected": 130
+    },
+    "Table sb_secondary_indicators": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_confirmed_map_locations": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_operational_banks": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_operational_branches": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_operational_fees": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_operational_products": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_operational_profiles": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_operational_rates": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_operational_services": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_public_banks": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_public_fees": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_public_products": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_public_rates": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Release sb_public_services": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Unknown bank operation": {
+      "passed": true,
+      "actual": 49,
+      "expected": 49
+    },
+    "Unlocated branches": {
+      "passed": true,
+      "actual": 207,
+      "expected": 207
+    },
+    "EastWest listing only": {
+      "passed": true,
+      "actual": 8,
+      "expected": 8
+    },
+    "BDO dated notice only": {
+      "passed": true,
+      "actual": 15,
+      "expected": 15
+    },
+    "Unresolved legacy IDs": {
+      "passed": true,
+      "actual": 5,
+      "expected": 5
+    },
+    "Unsupported Q3": {
+      "passed": true,
+      "actual": 30,
+      "expected": 30
+    },
+    "Importance weights": {
+      "passed": true,
+      "actual": 15,
+      "expected": 15
+    },
+    "Undisclosed fees numeric NULL": {
+      "passed": true,
+      "actual": 71,
+      "expected": 71
+    },
+    "Secondary staging": {
+      "passed": true,
+      "actual": 10,
+      "expected": 10
+    },
+    "No verified banking claims": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "No verified source records": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "No excluded batches": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "No demo payload in staging": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Synthetic metric ownership": {
+      "passed": true,
+      "actual": 150,
+      "expected": 150
+    },
+    "Canonical presence pairs": {
+      "passed": true,
+      "actual": 184,
+      "expected": 184
+    },
+    "Unresolved legacy values": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Product ownership rates": {
+      "passed": true,
+      "actual": 27,
+      "expected": 27
+    },
+    "Unresolved rates": {
+      "passed": true,
+      "actual": 335,
+      "expected": 335
+    },
+    "Product ownership fees": {
+      "passed": true,
+      "actual": 32,
+      "expected": 32
+    },
+    "Unresolved fees": {
+      "passed": true,
+      "actual": 64,
+      "expected": 64
+    },
+    "Numeric values including NULL and zero fees_and_balances": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Numeric values including NULL and zero interest_rates": {
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    "Availability Available": {
+      "passed": true,
+      "actual": 289,
+      "expected": 289
+    },
+    "Availability Not Available": {
+      "passed": true,
+      "actual": 18,
+      "expected": 18
+    },
+    "Availability Unknown": {
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    "Availability Unverified": {
+      "passed": true,
+      "actual": 1114,
+      "expected": 1114
+    }
+  },
+  "counts": {
+    "sb_bank_aliases": 44,
+    "sb_bank_identities": 49,
+    "sb_confirmed_map_locations": 0,
+    "sb_dataset_registry": 57,
+    "sb_demo_metrics": 150,
+    "sb_demo_responses": 150,
+    "sb_demo_reviews": 130,
+    "sb_import_batches": 22,
+    "sb_import_errors": 1,
+    "sb_legacy_bank_crosswalk": 44,
+    "sb_localities": 48,
+    "sb_onboarding_option_mappings": 127,
+    "sb_operational_banks": 0,
+    "sb_operational_branches": 0,
+    "sb_operational_fees": 0,
+    "sb_operational_products": 0,
+    "sb_operational_profiles": 0,
+    "sb_operational_rates": 0,
+    "sb_operational_services": 0,
+    "sb_product_mapping_decisions": 505,
+    "sb_public_banks": 0,
+    "sb_public_fees": 0,
+    "sb_public_products": 0,
+    "sb_public_rates": 0,
+    "sb_public_services": 0,
+    "sb_saved_banks": 0,
+    "sb_schema_migrations": 1,
+    "sb_secondary_indicators": 0,
+    "sb_service_aliases": 42,
+    "sb_service_categories": 17,
+    "sb_source_evidence": 13,
+    "sb_source_files": 58,
+    "sb_stage_bank_evidence": 202,
+    "sb_stage_branch_candidates": 207,
+    "sb_stage_fees": 96,
+    "sb_stage_presence": 232,
+    "sb_stage_products": 116,
+    "sb_stage_rates": 362,
+    "sb_stage_records": 3322,
+    "sb_stage_service_evidence": 1421,
+    "user_preferences": 1,
+    "users": 5
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "algorithm": "Deterministic weighted content-based recommendation",
+  "configuration": "7.1",
+  "dimensions": 6,
+  "registry_entries": 30,
+  "release_structure_assessors": 22,
+  "verified_measurement_adapter_entries": 3,
+  "unsupported_structural_entries": 5,
+  "coverage_threshold": 70,
+  "minimum_assessable_criteria": 2,
+  "eligible_live_banks": 0,
+  "actual_live_recommendations": 0,
+  "isolated_algorithm_scenarios": 18,
+  "isolated_integration_scenarios": 7,
+  "authentication_regression_flows": 1,
+  "checks_passed": 72,
+  "checks_failed": 0,
+  "users_before": 5,
+  "users_after": 5,
+  "preferences_before": 1,
+  "preferences_after": 1
+}

@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.aub.com.ph/",
+  "Bank_IDs": [
+    "SB-002"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-4A58F72E1E5971FD",
+  "Access_UTC": "2026-11-29T10:28:33.412833+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.aub.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-4A58F72E1E5971FD.html",
+  "Archive_SHA256": "330832ebc2d572b7858256717aceb39a812d22ab83ea659a287732d1a6a79fca",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-4A58F72E1E5971FD.txt",
+  "Text_SHA256": "8e7362b2ad0940cf9d36fbf02baaa23f7e4b41b473bbf28d03dd86173530d8af",
+  "Bytes": 67321,
+  "Text_Characters": 3288,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

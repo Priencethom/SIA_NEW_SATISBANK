@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "Restored backup matched schema and records": true,
+    "All live row and schema fingerprints unchanged": true,
+    "All earlier backups, datasets and other existing files unchanged": true,
+    "Phase 5 backup checksum": true,
+    "Existing preference readable": true,
+    "Live bank identities": true,
+    "Live service categories": true
+  },
+  "changed": [
+    "auth.py",
+    "static/css/auth/survey.css",
+    "static/js/auth.js",
+    "templates/auth/survey.html",
+    "test_auth.py"
+  ],
+  "counts": {
+    "users": 5,
+    "user_preferences": 1
+  }
+}

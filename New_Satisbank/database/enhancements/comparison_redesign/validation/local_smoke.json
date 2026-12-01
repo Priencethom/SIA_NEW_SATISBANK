@@ -1,0 +1,16 @@
+{
+  "passed": 9,
+  "failed": 0,
+  "checks": {
+    "initial response": true,
+    "initial bank count": true,
+    "initial canonical categories": true,
+    "two response": true,
+    "two bank count": true,
+    "two canonical categories": true,
+    "three response": true,
+    "three bank count": true,
+    "three canonical categories": true
+  },
+  "policy": "Guest cookies held in memory only; live records are read, never modified."
+}

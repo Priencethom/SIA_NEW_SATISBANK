@@ -1,0 +1,667 @@
+{
+  "version": "V003_001",
+  "tables": [
+    {
+      "name": "sb_schema_migrations",
+      "purpose": "Version ledger; Phase 3 inserts migration metadata only"
+    },
+    {
+      "name": "sb_dataset_registry",
+      "purpose": "Future manifest-backed registration; not authorization to import"
+    },
+    {
+      "name": "sb_source_files",
+      "purpose": "Immutable path/hash lineage for CSVs, documents and captured sources"
+    },
+    {
+      "name": "sb_import_batches",
+      "purpose": "Readiness and cohort routing; quarantined imports and direct operational imports disallowed"
+    },
+    {
+      "name": "sb_import_errors",
+      "purpose": "Row-level import/validation monitoring"
+    },
+    {
+      "name": "sb_source_evidence",
+      "purpose": "Field-scoped, dated evidence; locator and historical closure cannot prove current operation"
+    },
+    {
+      "name": "sb_stage_records",
+      "purpose": "Shared typed staging envelope with immutable row/hash lineage; no demo or quarantined payloads"
+    },
+    {
+      "name": "sb_bank_identities",
+      "purpose": "Canonical SB identity registry; no presumption of confirmed active bank status"
+    },
+    {
+      "name": "sb_bank_aliases",
+      "purpose": "Unresolved aliases/legacy IDs preserve NULL canonical identity; no updates to existing preferences"
+    },
+    {
+      "name": "sb_legacy_bank_crosswalk",
+      "purpose": "Unresolved aliases/legacy IDs preserve NULL canonical identity; no updates to existing preferences"
+    },
+    {
+      "name": "sb_service_categories",
+      "purpose": "Controlled taxonomy only; does not assert bank availability"
+    },
+    {
+      "name": "sb_service_aliases",
+      "purpose": "Explicit controlled-service alias relationships"
+    },
+    {
+      "name": "sb_onboarding_option_mappings",
+      "purpose": "Future option compatibility; importance weights are preferences, unsupported labels retained"
+    },
+    {
+      "name": "sb_localities",
+      "purpose": "Locality vocabulary; municipality centers are never branch coordinates"
+    },
+    {
+      "name": "sb_stage_bank_evidence",
+      "purpose": "Unverified master/classification/profile/license evidence"
+    },
+    {
+      "name": "sb_stage_branch_candidates",
+      "purpose": "207 nullable-coordinate candidate slots; evidence dimensions remain independent"
+    },
+    {
+      "name": "sb_stage_service_evidence",
+      "purpose": "Four-state source availability with nullable broad/unsupported category mappings"
+    },
+    {
+      "name": "sb_stage_products",
+      "purpose": "Unverified catalog and loan information; preserves original product identities"
+    },
+    {
+      "name": "sb_stage_rates",
+      "purpose": "Unverified scoped financial facts; mapping correctness does not verify financial terms"
+    },
+    {
+      "name": "sb_stage_fees",
+      "purpose": "Unverified scoped financial facts; mapping correctness does not verify financial terms"
+    },
+    {
+      "name": "sb_stage_presence",
+      "purpose": "Reported locality counts stay separate from verified locations"
+    },
+    {
+      "name": "sb_product_mapping_decisions",
+      "purpose": "505 catalog/rate/fee crosswalk decisions; unresolved relationships retain NULL"
+    },
+    {
+      "name": "sb_operational_banks",
+      "purpose": "Active-bank release requires bank-specific current-operation proof"
+    },
+    {
+      "name": "sb_operational_profiles",
+      "purpose": "Reviewed profile subset, distinct from raw incomplete assertions"
+    },
+    {
+      "name": "sb_operational_services",
+      "purpose": "Verified availability; taxonomy membership does not imply availability"
+    },
+    {
+      "name": "sb_operational_products",
+      "purpose": "Verified product release requires independent term evidence and same-bank identity"
+    },
+    {
+      "name": "sb_operational_rates",
+      "purpose": "Verified scoped disclosures; missing/undisclosed amounts stay NULL, never default zero"
+    },
+    {
+      "name": "sb_operational_fees",
+      "purpose": "Verified scoped disclosures; missing/undisclosed amounts stay NULL, never default zero"
+    },
+    {
+      "name": "sb_operational_branches",
+      "purpose": "Map release requires independent verified current-operation and coordinate evidence"
+    },
+    {
+      "name": "sb_saved_banks",
+      "purpose": "Unique user/bank saves; no integration with existing frontend in Phase 3"
+    },
+    {
+      "name": "sb_demo_responses",
+      "purpose": "Physically separate synthetic cohort; cannot act as verified research"
+    },
+    {
+      "name": "sb_demo_metrics",
+      "purpose": "Physically separate synthetic cohort; cannot act as verified research"
+    },
+    {
+      "name": "sb_demo_reviews",
+      "purpose": "Physically separate synthetic cohort; cannot act as verified research"
+    },
+    {
+      "name": "sb_secondary_indicators",
+      "purpose": "National historical series remains separate from individual bank satisfaction"
+    }
+  ],
+  "views": {
+    "sb_public_banks": "SELECT b.bank_id,b.official_name,b.bank_classification,b.institution_presence FROM sb_bank_identities b JOIN sb_operational_banks o ON o.bank_id=b.bank_id JOIN sb_source_evidence e ON e.evidence_id=o.evidence_id WHERE b.current_operating_status='CONFIRMED_ACTIVE' AND o.verified_on<=CURRENT_DATE() AND o.valid_until>=CURRENT_DATE() AND e.verified_on<=CURRENT_DATE() AND e.valid_until>=CURRENT_DATE()",
+    "sb_public_products": "SELECT t.* FROM sb_operational_products t JOIN sb_public_banks b ON b.bank_id=t.bank_id JOIN sb_source_evidence e ON e.evidence_id=t.evidence_id WHERE t.verified_on<=CURRENT_DATE() AND t.valid_until>=CURRENT_DATE() AND e.verified_on<=CURRENT_DATE() AND e.valid_until>=CURRENT_DATE()",
+    "sb_public_services": "SELECT t.* FROM sb_operational_services t JOIN sb_public_banks b ON b.bank_id=t.bank_id JOIN sb_source_evidence e ON e.evidence_id=t.evidence_id WHERE t.verified_on<=CURRENT_DATE() AND t.valid_until>=CURRENT_DATE() AND e.verified_on<=CURRENT_DATE() AND e.valid_until>=CURRENT_DATE()",
+    "sb_public_rates": "SELECT t.* FROM sb_operational_rates t JOIN sb_public_banks b ON b.bank_id=t.bank_id JOIN sb_source_evidence e ON e.evidence_id=t.evidence_id WHERE t.verified_on<=CURRENT_DATE() AND t.valid_until>=CURRENT_DATE() AND e.verified_on<=CURRENT_DATE() AND e.valid_until>=CURRENT_DATE() AND (t.scope_type<>'PRODUCT' OR EXISTS (SELECT 1 FROM sb_public_products p WHERE p.product_id=t.product_id AND p.bank_id=t.bank_id))",
+    "sb_public_fees": "SELECT t.* FROM sb_operational_fees t JOIN sb_public_banks b ON b.bank_id=t.bank_id JOIN sb_source_evidence e ON e.evidence_id=t.evidence_id WHERE t.verified_on<=CURRENT_DATE() AND t.valid_until>=CURRENT_DATE() AND e.verified_on<=CURRENT_DATE() AND e.valid_until>=CURRENT_DATE() AND (t.scope_type<>'PRODUCT' OR EXISTS (SELECT 1 FROM sb_public_products p WHERE p.product_id=t.product_id AND p.bank_id=t.bank_id))",
+    "sb_confirmed_map_locations": "SELECT t.branch_id,t.bank_id,t.branch_name,t.street_address,t.latitude,t.longitude,t.lgu_id FROM sb_operational_branches t JOIN sb_public_banks b ON b.bank_id=t.bank_id JOIN sb_source_evidence o ON o.evidence_id=t.evidence_id JOIN sb_source_evidence c ON c.evidence_id=t.coordinate_evidence_id WHERE t.map_release='APPROVED' AND t.facility_type='BRANCH' AND t.current_operating_status='CONFIRMED_ACTIVE' AND t.coordinate_status='VERIFIED' AND t.latitude IS NOT NULL AND t.longitude IS NOT NULL AND t.verified_on<=CURRENT_DATE() AND t.valid_until>=CURRENT_DATE() AND o.verified_on<=CURRENT_DATE() AND o.valid_until>=CURRENT_DATE() AND c.verified_on<=CURRENT_DATE() AND c.valid_until>=CURRENT_DATE()"
+  },
+  "relationships": [
+    [
+      "sb_dataset_registry",
+      "sb_import_batches",
+      "dataset_id,readiness_status,data_class",
+      "dataset_id,readiness_status,data_class"
+    ],
+    [
+      "sb_import_batches",
+      "sb_import_errors",
+      "batch_id",
+      "batch_id"
+    ],
+    [
+      "sb_source_files",
+      "sb_source_evidence",
+      "source_file_id",
+      "source_file_id"
+    ],
+    [
+      "sb_import_batches",
+      "sb_stage_records",
+      "batch_id,dataset_id,target_layer,data_class",
+      "batch_id,dataset_id,target_layer,data_class"
+    ],
+    [
+      "sb_source_files",
+      "sb_stage_records",
+      "source_file_id,source_file,source_sha256",
+      "source_file_id,source_file,source_sha256"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_stage_records",
+      "source_evidence_id",
+      "evidence_id"
+    ],
+    [
+      "sb_stage_records",
+      "sb_bank_identities",
+      "stage_id",
+      "stage_id"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_bank_aliases",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_stage_records",
+      "sb_bank_aliases",
+      "stage_id",
+      "stage_id"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_legacy_bank_crosswalk",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_stage_records",
+      "sb_legacy_bank_crosswalk",
+      "stage_id",
+      "stage_id"
+    ],
+    [
+      "sb_service_categories",
+      "sb_service_aliases",
+      "service_id",
+      "service_id"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_onboarding_option_mappings",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_service_categories",
+      "sb_onboarding_option_mappings",
+      "service_id",
+      "service_id"
+    ],
+    [
+      "sb_stage_records",
+      "sb_onboarding_option_mappings",
+      "stage_id",
+      "stage_id"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_stage_bank_evidence",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_stage_records",
+      "sb_stage_bank_evidence",
+      "stage_id,entity_type",
+      "stage_id,entity_type"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_stage_branch_candidates",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_localities",
+      "sb_stage_branch_candidates",
+      "lgu_id",
+      "lgu_id"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_stage_branch_candidates",
+      "locator_evidence_id",
+      "evidence_id"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_stage_branch_candidates",
+      "closure_evidence_id",
+      "evidence_id"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_stage_branch_candidates",
+      "current_operation_evidence_id",
+      "evidence_id"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_stage_branch_candidates",
+      "coordinate_evidence_id",
+      "evidence_id"
+    ],
+    [
+      "sb_stage_records",
+      "sb_stage_branch_candidates",
+      "stage_id,entity_type",
+      "stage_id,entity_type"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_stage_service_evidence",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_service_categories",
+      "sb_stage_service_evidence",
+      "service_id",
+      "service_id"
+    ],
+    [
+      "sb_stage_records",
+      "sb_stage_service_evidence",
+      "stage_id,entity_type",
+      "stage_id,entity_type"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_stage_products",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_service_categories",
+      "sb_stage_products",
+      "service_id",
+      "service_id"
+    ],
+    [
+      "sb_stage_records",
+      "sb_stage_products",
+      "stage_id,entity_type",
+      "stage_id,entity_type"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_stage_rates",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_service_categories",
+      "sb_stage_rates",
+      "service_id",
+      "service_id"
+    ],
+    [
+      "sb_stage_products",
+      "sb_stage_rates",
+      "product_id,bank_id",
+      "product_id,bank_id"
+    ],
+    [
+      "sb_stage_records",
+      "sb_stage_rates",
+      "stage_id,entity_type",
+      "stage_id,entity_type"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_stage_fees",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_service_categories",
+      "sb_stage_fees",
+      "service_id",
+      "service_id"
+    ],
+    [
+      "sb_stage_products",
+      "sb_stage_fees",
+      "product_id,bank_id",
+      "product_id,bank_id"
+    ],
+    [
+      "sb_stage_records",
+      "sb_stage_fees",
+      "stage_id,entity_type",
+      "stage_id,entity_type"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_stage_presence",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_localities",
+      "sb_stage_presence",
+      "lgu_id",
+      "lgu_id"
+    ],
+    [
+      "sb_stage_records",
+      "sb_stage_presence",
+      "stage_id,entity_type",
+      "stage_id,entity_type"
+    ],
+    [
+      "sb_stage_records",
+      "sb_product_mapping_decisions",
+      "stage_id",
+      "stage_id"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_product_mapping_decisions",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_stage_products",
+      "sb_product_mapping_decisions",
+      "product_id,bank_id",
+      "product_id,bank_id"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_operational_banks",
+      "bank_id,current_operating_status",
+      "bank_id,current_operating_status"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_operational_banks",
+      "evidence_id,evidence_scope,evidence_status,bank_id",
+      "evidence_id,evidence_scope,verification_status,subject_bank_id"
+    ],
+    [
+      "sb_operational_banks",
+      "sb_operational_profiles",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_stage_records",
+      "sb_operational_profiles",
+      "stage_id",
+      "stage_id"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_operational_profiles",
+      "evidence_id,evidence_scope,evidence_status,bank_id",
+      "evidence_id,evidence_scope,verification_status,subject_bank_id"
+    ],
+    [
+      "sb_operational_banks",
+      "sb_operational_services",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_service_categories",
+      "sb_operational_services",
+      "service_id",
+      "service_id"
+    ],
+    [
+      "sb_stage_service_evidence",
+      "sb_operational_services",
+      "stage_id,bank_id",
+      "stage_id,bank_id"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_operational_services",
+      "evidence_id,evidence_scope,evidence_status,bank_id",
+      "evidence_id,evidence_scope,verification_status,subject_bank_id"
+    ],
+    [
+      "sb_operational_banks",
+      "sb_operational_products",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_stage_products",
+      "sb_operational_products",
+      "product_id,bank_id",
+      "product_id,bank_id"
+    ],
+    [
+      "sb_stage_products",
+      "sb_operational_products",
+      "stage_id,product_id,bank_id",
+      "stage_id,product_id,bank_id"
+    ],
+    [
+      "sb_service_categories",
+      "sb_operational_products",
+      "service_id",
+      "service_id"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_operational_products",
+      "evidence_id,evidence_scope,evidence_status,bank_id",
+      "evidence_id,evidence_scope,verification_status,subject_bank_id"
+    ],
+    [
+      "sb_operational_banks",
+      "sb_operational_rates",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_operational_products",
+      "sb_operational_rates",
+      "product_id,bank_id",
+      "product_id,bank_id"
+    ],
+    [
+      "sb_service_categories",
+      "sb_operational_rates",
+      "service_id",
+      "service_id"
+    ],
+    [
+      "sb_stage_rates",
+      "sb_operational_rates",
+      "stage_id,bank_id",
+      "stage_id,bank_id"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_operational_rates",
+      "evidence_id,evidence_scope,evidence_status,bank_id",
+      "evidence_id,evidence_scope,verification_status,subject_bank_id"
+    ],
+    [
+      "sb_operational_banks",
+      "sb_operational_fees",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_operational_products",
+      "sb_operational_fees",
+      "product_id,bank_id",
+      "product_id,bank_id"
+    ],
+    [
+      "sb_service_categories",
+      "sb_operational_fees",
+      "service_id",
+      "service_id"
+    ],
+    [
+      "sb_stage_fees",
+      "sb_operational_fees",
+      "stage_id,bank_id",
+      "stage_id,bank_id"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_operational_fees",
+      "evidence_id,evidence_scope,evidence_status,bank_id",
+      "evidence_id,evidence_scope,verification_status,subject_bank_id"
+    ],
+    [
+      "sb_operational_banks",
+      "sb_operational_branches",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_stage_branch_candidates",
+      "sb_operational_branches",
+      "candidate_stage_id,bank_id",
+      "stage_id,bank_id"
+    ],
+    [
+      "sb_localities",
+      "sb_operational_branches",
+      "lgu_id",
+      "lgu_id"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_operational_branches",
+      "coordinate_evidence_id,coordinate_evidence_scope,coordinate_evidence_status,bank_id",
+      "evidence_id,evidence_scope,verification_status,subject_bank_id"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_operational_branches",
+      "evidence_id,evidence_scope,evidence_status,bank_id",
+      "evidence_id,evidence_scope,verification_status,subject_bank_id"
+    ],
+    [
+      "users",
+      "sb_saved_banks",
+      "user_id",
+      "id"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_saved_banks",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_demo_responses",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_demo_responses",
+      "sb_demo_metrics",
+      "respondent_id",
+      "respondent_id"
+    ],
+    [
+      "sb_bank_identities",
+      "sb_demo_reviews",
+      "bank_id",
+      "bank_id"
+    ],
+    [
+      "sb_import_batches",
+      "sb_demo_responses",
+      "batch_id,target_layer,data_class",
+      "batch_id,target_layer,data_class"
+    ],
+    [
+      "sb_source_files",
+      "sb_demo_responses",
+      "source_file_id,source_file,source_sha256",
+      "source_file_id,source_file,source_sha256"
+    ],
+    [
+      "sb_import_batches",
+      "sb_demo_metrics",
+      "batch_id,target_layer,data_class",
+      "batch_id,target_layer,data_class"
+    ],
+    [
+      "sb_source_files",
+      "sb_demo_metrics",
+      "source_file_id,source_file,source_sha256",
+      "source_file_id,source_file,source_sha256"
+    ],
+    [
+      "sb_import_batches",
+      "sb_demo_reviews",
+      "batch_id,target_layer,data_class",
+      "batch_id,target_layer,data_class"
+    ],
+    [
+      "sb_source_files",
+      "sb_demo_reviews",
+      "source_file_id,source_file,source_sha256",
+      "source_file_id,source_file,source_sha256"
+    ],
+    [
+      "sb_stage_records",
+      "sb_secondary_indicators",
+      "stage_id",
+      "stage_id"
+    ],
+    [
+      "sb_source_evidence",
+      "sb_secondary_indicators",
+      "evidence_id,evidence_scope,evidence_status",
+      "evidence_id,evidence_scope,verification_status"
+    ]
+  ]
+}

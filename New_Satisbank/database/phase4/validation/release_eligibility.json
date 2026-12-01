@@ -1,0 +1,19 @@
+{
+  "rows": {
+    "sb_confirmed_map_locations": 0,
+    "sb_operational_banks": 0,
+    "sb_operational_branches": 0,
+    "sb_operational_fees": 0,
+    "sb_operational_products": 0,
+    "sb_operational_profiles": 0,
+    "sb_operational_rates": 0,
+    "sb_operational_services": 0,
+    "sb_public_banks": 0,
+    "sb_public_fees": 0,
+    "sb_public_products": 0,
+    "sb_public_rates": 0,
+    "sb_public_services": 0,
+    "sb_secondary_indicators": 0
+  },
+  "decision": "Withhold every banking release. Current scoped verification and separate promotion approval are required."
+}

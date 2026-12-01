@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.rcbc.com/loans",
+  "Bank_IDs": [
+    "SB-031"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-B074BA4A64C46A86",
+  "Access_UTC": "2026-11-29T10:27:39.228479+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.rcbc.com/loans",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-B074BA4A64C46A86.html",
+  "Archive_SHA256": "7c2242a078b1b91ffa9bc27490679fa797b4e7701deb391ba52866461fbef8aa",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-B074BA4A64C46A86.txt",
+  "Text_SHA256": "c4d88051c7a7910f2e101bf18d24febea900e8fd570b066e53b5bbb8967aa42e",
+  "Bytes": 250333,
+  "Text_Characters": 5007,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

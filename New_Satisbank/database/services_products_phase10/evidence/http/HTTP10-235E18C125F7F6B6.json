@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.eastwestbanker.com/cards/debit-cards/visa-platinum-debit-card",
+  "Bank_IDs": [
+    "SB-016"
+  ],
+  "Source_Keys": [
+    "P4|S4-235E18C125F7"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "09a81f081784edbc7cfa34a2cd7f3c2c0fb934e42fcad481462cdaa39f63a3ae"
+  ],
+  "Evidence_ID": "HTTP10-235E18C125F7F6B6",
+  "Access_UTC": "2026-11-29T10:28:14.981601+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.eastwestbanker.com/cards/debit-cards/visa-platinum-debit-card",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:22:38 GMT",
+  "HTTP_ETag": "\"1795947758\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-235E18C125F7F6B6.html",
+  "Archive_SHA256": "86cf786874716acd1eee74473fbd18bcc2108e3e4089cf61f7099444cecadbe2",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-235E18C125F7F6B6.txt",
+  "Text_SHA256": "ef589e6103752abd14a9aa8a1fe2ade5aaacfc593055ad103e9e5eaf31ec5188",
+  "Bytes": 219108,
+  "Text_Characters": 16337,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,1532 @@
+[
+  {
+    "Source ID": "S4-4A58F72E1E59",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-4A58F72E1E59.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-3BDAD5D755A8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3BDAD5D755A8.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-C5EC1E567CC3",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-B9E5AC4D0ADD",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-EF17DB52632C",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-3A8EA80AE093",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3A8EA80AE093.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-181390D26788",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-181390D26788.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-82AD3F1E5225",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-82AD3F1E5225.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-DCF745D9846B",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-40B8653A629B",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-B382336DFD38",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-99CF4889C8C8",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-EDDB38EA92A0",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-EDDB38EA92A0.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-E6836BF58442",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E6836BF58442.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B94C6A3EE180",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B94C6A3EE180.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-4620817ADA0F",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-4620817ADA0F.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-906015F94F58",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-906015F94F58.pdf",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-7F142437F2A5",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7F142437F2A5.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-11FA2251AFB2",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-11FA2251AFB2.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-CBDB1EEFCFAC",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CBDB1EEFCFAC.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B83B6517FE6E",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B83B6517FE6E.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-7B604ACFD024",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7B604ACFD024.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-199E019DB200",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-199E019DB200.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-A5977D764193",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A5977D764193.pdf",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B4A83D4FD517",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B4A83D4FD517.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-5F243EF46C50",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-5F243EF46C50.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-A477BBA33B80",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A477BBA33B80.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-6300B55E36BB",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-B85E99327659",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B85E99327659.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F5515866863E",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F5515866863E.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-1A39E62982FF",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1A39E62982FF.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-9DE4AF9E544D",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9DE4AF9E544D.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-8DE4024F2693",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8DE4024F2693.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-843F44F3185E",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-843F44F3185E.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F563EDADC782",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F563EDADC782.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-0CE7C94ED0C8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-0CE7C94ED0C8.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F290E33CB2E5",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F290E33CB2E5.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-8787795A1536",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8787795A1536.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-53C34D15083A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-53C34D15083A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-35DD84F0F423",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-35DD84F0F423.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-595D9275F675",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-595D9275F675.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-521D5FD75835",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-521D5FD75835.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F8F6B2B3CFBB",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F8F6B2B3CFBB.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-7E5DC49EDA4A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7E5DC49EDA4A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-9BB7D2B30C71",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9BB7D2B30C71.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-2D561062BE95",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2D561062BE95.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-00A93D29016C",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-00A93D29016C.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-ACE2040465E5",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-ACE2040465E5.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B009D3F3397D",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B009D3F3397D.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-5E7E673EC884",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-5E7E673EC884.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-DC2017BE1A7A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DC2017BE1A7A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-82987B5CA841",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-82987B5CA841.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-FF4B8AE7FE22",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-FF4B8AE7FE22.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-9A35F9E84BE7",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9A35F9E84BE7.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-97F258284CB8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-97F258284CB8.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-BAC6D489E0A9",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BAC6D489E0A9.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-ACA62E4FC1CC",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-ACA62E4FC1CC.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F8516129E82B",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F8516129E82B.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-C0E96C9B1F34",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C0E96C9B1F34.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-55B58B85F936",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-55B58B85F936.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-5D066048142D",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-5D066048142D.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-8C59773B54C4",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8C59773B54C4.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B49F95D9FA51",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B49F95D9FA51.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-530274A718DC",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-530274A718DC.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B1ED2386293F",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B1ED2386293F.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-516CC2DAECA9",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-516CC2DAECA9.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-FB7E90989A24",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-FB7E90989A24.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-D268DEA64C83",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-D268DEA64C83.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-801961555480",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-801961555480.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-2FF6EFB4A4F8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2FF6EFB4A4F8.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-75AD03DE8512",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-75AD03DE8512.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-3A06D7E739F4",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3A06D7E739F4.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-A01E4CB86CBF",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A01E4CB86CBF.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-C66C9B9B753A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C66C9B9B753A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F6B7D86CE93E",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F6B7D86CE93E.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-11470AB77B3E",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-11470AB77B3E.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-93E29020C72A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-93E29020C72A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-1552355F729F",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1552355F729F.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-2E2BFD3072B6",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2E2BFD3072B6.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-DBC78D997525",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DBC78D997525.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-BAC8BB8217B9",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BAC8BB8217B9.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-2ADDD9F8CE2D",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2ADDD9F8CE2D.pdf",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-A99B1A196B87",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A99B1A196B87.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-30A7D32364BF",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-30A7D32364BF.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-110764C44E48",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-110764C44E48.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-8997336E9DD7",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8997336E9DD7.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-A78C3790002A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A78C3790002A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-DAE1D2248CDE",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DAE1D2248CDE.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-647551E88213",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-647551E88213.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-2503F66BC617",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2503F66BC617.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-C263998E401D",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C263998E401D.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F3BD553FB0FB",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F3BD553FB0FB.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-D8D2B009BC4C",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-D8D2B009BC4C.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B5A1C7987ADD",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B5A1C7987ADD.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-1C4A84059418",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1C4A84059418.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-81EBEAEE2091",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-81EBEAEE2091.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-A9A0E549949E",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A9A0E549949E.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-3CC614FEF5EF",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3CC614FEF5EF.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-E63196859810",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E63196859810.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-1B4E8577DFD8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1B4E8577DFD8.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B8EF4BDFE431",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B8EF4BDFE431.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-96064CB2653F",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-96064CB2653F.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-DF9FD44E0562",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DF9FD44E0562.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-1C092DA1FFF1",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1C092DA1FFF1.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-13D5FDE9B559",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-13D5FDE9B559.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-C83325988949",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C83325988949.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-FA01632F3EC8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-FA01632F3EC8.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F5A0BA68646A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F5A0BA68646A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-235E18C125F7",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-235E18C125F7.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-46C80C48D6D4",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-46C80C48D6D4.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-6B92330CF217",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6B92330CF217.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-BC926CC3B19E",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BC926CC3B19E.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-42C1E9CA796A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-42C1E9CA796A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B3F2F946A035",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B3F2F946A035.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-CBFBEF3BDC46",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CBFBEF3BDC46.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-DC261FE012C5",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DC261FE012C5.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F3FB0C65D490",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F3FB0C65D490.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-25DDEE637FDF",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-25DDEE637FDF.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F3E83B33EF9C",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F3E83B33EF9C.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-1AA1B87502A1",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1AA1B87502A1.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-9A3D7436D399",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9A3D7436D399.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-01D341B18E92",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-01D341B18E92.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-C1C3924060A9",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C1C3924060A9.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-00E52DAC6BE4",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-00E52DAC6BE4.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F7C687D75BE7",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F7C687D75BE7.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F661AF3C95E4",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F661AF3C95E4.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B4FBC51BC495",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B4FBC51BC495.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-8E7EBDD5B7CF",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8E7EBDD5B7CF.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-933726C33B8C",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-933726C33B8C.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-E9104A5FDC0C",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E9104A5FDC0C.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-4E9B91733285",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-4E9B91733285.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-71A63F218F92",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-71A63F218F92.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-7DDA7EA71805",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7DDA7EA71805.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-625A4C5C7D04",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-625A4C5C7D04.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B695AB238AE5",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B695AB238AE5.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-5A66C51FBE11",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-5A66C51FBE11.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-7AD3E4F5FE8E",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7AD3E4F5FE8E.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-50688628E7A4",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-50688628E7A4.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-2DD09275EACF",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2DD09275EACF.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-037B27234CBC",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-037B27234CBC.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-CCDEF6CCE63B",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CCDEF6CCE63B.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-31C60C8AE093",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-31C60C8AE093.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-BDCD05DC94D5",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BDCD05DC94D5.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F0858AE01F86",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F0858AE01F86.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-6FCE0301CA01",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6FCE0301CA01.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-9F9651638FDF",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9F9651638FDF.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-84B7E65C1F12",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-84B7E65C1F12.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-495EB95FD508",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-43456E6EB4B4",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-43456E6EB4B4.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-E44804E33A6E",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-B074BA4A64C4",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-E9712CFB7947",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-465120388BF9",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-8DE18D07794D",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-96C45EF2AD62",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-4C6EA89AD045",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-3411A255B3C2",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-741385CCA15C",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-DD319810F8AA",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DD319810F8AA.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-900E7EEBA4E8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-900E7EEBA4E8.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-73C6AFD0D91A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-73C6AFD0D91A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-16A839CC3ECD",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-16A839CC3ECD.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-8BE88D591A28",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8BE88D591A28.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-00F58F64FC20",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-00F58F64FC20.pdf",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-DD4596FB16B6",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-97CFF2B3DCF4",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-97CFF2B3DCF4.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-C25C8A9007B8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C25C8A9007B8.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-625B774E162A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-625B774E162A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-62F84A1EFA47",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-62F84A1EFA47.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-E27CE28A80C1",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E27CE28A80C1.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-3998FEBA6363",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3998FEBA6363.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F39B6DA6F157",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F39B6DA6F157.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-6FB55E81A794",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6FB55E81A794.pdf",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-7EC937297470",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7EC937297470.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-955C69E7CF26",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-955C69E7CF26.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-CF8F633886F8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CF8F633886F8.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-CB1646652BD4",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CB1646652BD4.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-E248D1D59CC1",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E248D1D59CC1.pdf",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B42675B37C81",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B42675B37C81.pdf",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-C507E3CD09F1",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C507E3CD09F1.pdf",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-517F71FB0916",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-517F71FB0916.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-D60B9A056966",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-D60B9A056966.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-15F84933F887",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-15F84933F887.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-BA8F024B2341",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BA8F024B2341.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-4C2C5EBCC2A9",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-4C2C5EBCC2A9.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-90BD1E48C898",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-90BD1E48C898.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-AC01A87D3F2A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-AC01A87D3F2A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-56EFF6F53616",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-56EFF6F53616.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F2A795B5AAE0",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-8705FEF352B9",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-1EF0ED154660",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-949E0CF2A9BD",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-8A575923E46E",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-12E5854903CE",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-B02406D53389",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-7E9E70FBB8B4",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-EE11DE653164",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-E62218123DBE",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-9A6B35530F4E",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-D59B03561DA2",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-2F564E0AB447",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2F564E0AB447.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-11E03ADE7055",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-B6F6FA134DCD",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-79A2F955EFC4",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-5D0D5426E21A",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-2AAA006A613B",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-8534C781CC12",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-062F15261A91",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-93210C9E0BC8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-93210C9E0BC8.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-60A302455CC0",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-60A302455CC0.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-824F41104489",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-0C7B077BF956",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-0C7B077BF956.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-9DFA8FF3BC9C",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9DFA8FF3BC9C.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-6228FB00702B",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6228FB00702B.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-E0AD89D51E2D",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E0AD89D51E2D.bin",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-62A6D19A5F3C",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-62A6D19A5F3C.bin",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-9742DA4F53F4",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9742DA4F53F4.bin",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-79FC475F7C8C",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-79FC475F7C8C.bin",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F552C73F3C95",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F552C73F3C95.bin",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-35D709CA0A26",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-35D709CA0A26.bin",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-000BD343E393",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-000BD343E393.bin",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-00A566ACE3E2",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-00A566ACE3E2.pdf",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-3AAD4AFEC5F2",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3AAD4AFEC5F2.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-CAE9243ED8EA",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CAE9243ED8EA.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-C63B27A9F085",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C63B27A9F085.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-3282151688A1",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3282151688A1.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-EF67BC42CD00",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-2F33C53BDFE9",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-F7105E9A2C2E",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-07A6659D7AC3",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-2910108EC6C9",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-88C258D6EC37",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-88C258D6EC37.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-E41EABD6650A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E41EABD6650A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-123B2C496397",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-352080016267",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-CD6AF6209E26",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CD6AF6209E26.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-A9DCDDB22900",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-1B8A78363C16",
+    "File": null,
+    "Result": "NO_ARCHIVE_REQUEST_FAILED"
+  },
+  {
+    "Source ID": "S4-EF8FFA752E6C",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-EF8FFA752E6C.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-82541C23F933",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-82541C23F933.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-A96FA2F86C30",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A96FA2F86C30.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-64B2BC752B4A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-64B2BC752B4A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-E26CF5534076",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E26CF5534076.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-731BDCF35317",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-731BDCF35317.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-B35D755D34F4",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B35D755D34F4.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-5ADA19875201",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-5ADA19875201.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-3A5830025DCE",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3A5830025DCE.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-6CC1B45C63DA",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6CC1B45C63DA.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-D10DD2AA699F",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-D10DD2AA699F.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-6DFC68A0F8E2",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6DFC68A0F8E2.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-9FF886CDAE40",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9FF886CDAE40.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-C06B9B93A4E0",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C06B9B93A4E0.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-134EB50811CC",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-134EB50811CC.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F5A7B73443F2",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F5A7B73443F2.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-78E09DAC401A",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-78E09DAC401A.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-A2BCC0D9EAB7",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A2BCC0D9EAB7.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-F3FD462D15B3",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F3FD462D15B3.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-AEB12C220067",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-AEB12C220067.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-E4D826FF9948",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E4D826FF9948.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-4C477D5E5C45",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-4C477D5E5C45.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-0FFF2D9B47EC",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-0FFF2D9B47EC.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "S4-E6919CE70D4F",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E6919CE70D4F.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4-011AC05A4B27",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_018_financial_sections.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-66839CBFC8AE",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-66839CBFC8AE.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-17C0A0AF1036",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-17C0A0AF1036.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-94B11FC2B487",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-94B11FC2B487.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-9948FAB7D6C6",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-9948FAB7D6C6.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-0BFC91F117ED",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-0BFC91F117ED.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-65BD4E059575",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-65BD4E059575.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-C9BE71A92FC1",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-C9BE71A92FC1.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-58955758FEC8",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-58955758FEC8.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-5635D17A6BA8",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-5635D17A6BA8.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-8F912076092F",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-8F912076092F.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-EAFDFF9064DE",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-EAFDFF9064DE.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-D20DCB563EB5",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-D20DCB563EB5.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-D9EDF53D6E5C",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-D9EDF53D6E5C.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-CBDB502AD7E0",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-CBDB502AD7E0.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-DEBFA446C2E3",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-DEBFA446C2E3.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-2FB0647C3811",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-2FB0647C3811.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-E779C29A78D6",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-E779C29A78D6.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-634966763757",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-634966763757.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-0E3B37C03702",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-0E3B37C03702.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-A9318256182E",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-A9318256182E.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-18ACAAF725D9",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-18ACAAF725D9.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-95CEF5395102",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-95CEF5395102.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-81177AFA6028",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-81177AFA6028.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-ABEE2461BCE3",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-ABEE2461BCE3.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-54A576F959A0",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-54A576F959A0.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-B2068247F982",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-B2068247F982.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-BEB2F5F676F6",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-BEB2F5F676F6.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-F2724AA45D17",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-F2724AA45D17.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-0B5A56319E76",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-0B5A56319E76.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-B59F83A0E653",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-B59F83A0E653.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-32439078D9C4",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-32439078D9C4.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-90425235D8CD",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-90425235D8CD.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-3CFEDFBD6E60",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-3CFEDFBD6E60.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-0F3D0A8CE51E",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-0F3D0A8CE51E.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-3E01B7DD265A",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-3E01B7DD265A.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "W4B-5EE109100F17",
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-5EE109100F17.txt",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "SRC-F579DAE88D81",
+    "File": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F579DAE88D81.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "SRC-EF2FE5EEF36F",
+    "File": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-EF2FE5EEF36F.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "SRC-31345C336170",
+    "File": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-31345C336170.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "SRC-B5132636B7B5",
+    "File": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-B5132636B7B5.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "SRC-5794FF258FF8",
+    "File": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-5794FF258FF8.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "SRC-F9204B1B1A5C",
+    "File": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F9204B1B1A5C.html",
+    "Result": "PASS"
+  },
+  {
+    "Source ID": "SRC-0072AC89E332",
+    "File": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-0072AC89E332.html",
+    "Result": "PASS"
+  }
+]

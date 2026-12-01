@@ -1,0 +1,12 @@
+{
+  "Result": "PASS",
+  "Method": "Rebuild from retained evidence; compare model and ID registry SHA256",
+  "Before": {
+    "datasets\\03_Cleaned_Data\\Phase_05_Digital_Banks\\PHASE05_MODEL.json": "9765893014c8ed711345b0b1e81580dc614b405d04b82766811a034a6e8a4475",
+    "datasets\\03_Cleaned_Data\\Phase_05_Digital_Banks\\PRODUCT_ID_REGISTRY.json": "37c771800b1fd3f8399f8ec896b9e6558f28616123708ae091c1eb9b5b9fb126"
+  },
+  "After": {
+    "datasets\\03_Cleaned_Data\\Phase_05_Digital_Banks\\PHASE05_MODEL.json": "9765893014c8ed711345b0b1e81580dc614b405d04b82766811a034a6e8a4475",
+    "datasets\\03_Cleaned_Data\\Phase_05_Digital_Banks\\PRODUCT_ID_REGISTRY.json": "37c771800b1fd3f8399f8ec896b9e6558f28616123708ae091c1eb9b5b9fb126"
+  }
+}

@@ -1,0 +1,25 @@
+
+required name=search_term_string
+https://www.landbank.com/search?q={search_term_string}
+SearchAction
+https://www.landbank.com/#organization
+LANDBANK
+https://www.landbank.com/
+https://www.landbank.com/#website
+WebSite
+Filipino
+English
+PH
+customer service
++63-2-8405-7000
+ContactPoint
+https://www.instagram.com/landbankofficial/
+https://www.linkedin.com/company/landbank-of-the-philippines/
+https://x.com/LBP_Official
+https://www.facebook.com/landbankofficial
+https://www.landbank.com/assets/landbank-logo.png
+https://www.landbank.com/
+LANDBANK
+https://www.landbank.com/#organization
+GovernmentOrganization
+https://schema.org

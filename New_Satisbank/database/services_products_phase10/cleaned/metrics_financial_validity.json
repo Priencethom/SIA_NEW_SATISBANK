@@ -1,0 +1,26 @@
+[
+  {
+    "Dataset": "Rates",
+    "Rows": 455,
+    "Stored Effective Dates": 78,
+    "Explicit Effective-Date Semantics Supported": 5,
+    "Current Scoped Value Reconfirmed": 48,
+    "Fact Packages Ready For Review": 5,
+    "Current Operational Financial Validity Confirmed": 0,
+    "Current Financial Validity Rate": 0,
+    "Operationally Released": 0,
+    "Meaning": "Dated/current source-term support remains distinct from human operational review and approved validity."
+  },
+  {
+    "Dataset": "Fees and Balances",
+    "Rows": 558,
+    "Stored Effective Dates": 25,
+    "Explicit Effective-Date Semantics Supported": 0,
+    "Current Scoped Value Reconfirmed": 250,
+    "Fact Packages Ready For Review": 0,
+    "Current Operational Financial Validity Confirmed": 0,
+    "Current Financial Validity Rate": 0,
+    "Operationally Released": 0,
+    "Meaning": "Dated/current source-term support remains distinct from human operational review and approved validity."
+  }
+]

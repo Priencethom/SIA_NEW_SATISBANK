@@ -1,0 +1,35 @@
+{
+  "URL": "https://uniondigitalbank.io/en/products-time-deposit",
+  "Bank_IDs": [
+    "SB-048"
+  ],
+  "Source_Keys": [
+    "P5|S5-8647CBB9D1B2"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "7443c1493642487bfa8383c98798502ee17e39fc24cc77d4e0e0dc30e21b5799"
+  ],
+  "Evidence_ID": "HTTP10-8647CBB9D1B2A7BB",
+  "Access_UTC": "2026-11-29T10:27:50.893370+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://uniondigitalbank.io/en/products-time-deposit",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Fri, 27 Nov 2026 03:53:05 GMT",
+  "HTTP_ETag": "\"ba170cc28820a4368a60ffff1692b642\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-8647CBB9D1B2A7BB.html",
+  "Archive_SHA256": "7443c1493642487bfa8383c98798502ee17e39fc24cc77d4e0e0dc30e21b5799",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-8647CBB9D1B2A7BB.txt",
+  "Text_SHA256": "7ce562bd77b132062db0920ba139a14e30e66f1f6218ddab892580f77b6e88c0",
+  "Bytes": 47644,
+  "Text_Characters": 20247,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,29 @@
+C1: Loan calculator
+C2: Plan your loan today
+C3: Estimate your monthly payments and total loan cost interactively.
+C4: Loan Product
+C5: Loan Amount (PHP)
+C6: Min: ₱0
+C7: Max: ₱0
+C8: Payment Term
+C9: 6 Mos
+C10: 1 Year
+C11: 2 Years
+C12: 3 Years
+C13: Fixed Rate: 15% per annum
+C14: Standard fixed rate applies to all listed financial products for easy planning.
+C15: Calculate Loan
+C16: Monthly Estimate
+C17: Monthly Installment
+C18: ₱0.00
+C19: Principal
+C20: ₱0.00
+C21: Term
+C22: 36 months
+C23: Interest Rate
+C24: 15.00%
+C25: Total Interest
+C26: ₱0.00
+C27: Total Payable
+C28: ₱0.00
+C29: *Quoted loan amount and monthly amortization are indicative only. Final loan amount, monthly amortization, and applied rate shall be confirmed in your loan documents upon loan approval. Final loan approval is subject to submission of required documents and the Bank’s policies.

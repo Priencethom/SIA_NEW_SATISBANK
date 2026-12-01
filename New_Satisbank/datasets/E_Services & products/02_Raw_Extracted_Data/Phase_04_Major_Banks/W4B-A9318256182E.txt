@@ -1,0 +1,61 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_016_detail_sections.txt SHA256: c44176dee10832d64f939bdf9dc40cbb768830db1b2314bc85cf92913119c00d
+
+Loans | AutoPlus | Chinabank Philippines | Chinabank Website (https://www.chinabank.ph/loans-autoplus)
+citeturn97view3 [wordlim: 200] Crawled: 4 days ago; Content type: text/html; Source: open({"ref_id":"turn96view7","lineno":32}); Total lines: 181
+L18:   * 【1†ABOUT US】
+L19:   * 【2†CONTACT US】
+L20:   * 【3†PERSONAL】
+L21:     * 【5†SAVE】
+L22:     * 【6†CARDS】
+L23:     * 【7†BORROW】
+L24:     * 【8†INVEST】
+L25:     * 【9†PROTECT】
+L26:     * 【10†CHANNELS】
+L27:     * 【11†LOG IN†digital.chinabank.ph】
+L28:   * 【4†BUSINESS】
+L29: 
+L30: 【12†Promos】 【13†Eligibilities and Requirements】 【13†Features】 【14†Calculator】
+L31: ##
+L32: 
+L33: ###
+L34: 
+L35: 【15†Image】
+L36: 
+L37: ### Affordable Downpayment
+L38: 
+L39: Loan up to 80% of the vehicle's selling price if Brand New or 70% of the appraised value if pre-owned.
+L40: 
+L41: 【16†Image】
+L42: 
+L43: ### Low Interest Rates
+L44: 
+L45: Monthly payments are easy on the pocket with our low interest rates.
+L46: 
+L47: 【17†Image】
+L48: 
+L49: ### Easy Payment Options
+L50: 
+L51: Make payments easy via auto debit arrangement or post-dated checks.
+L52: 
+L53: Application
+L54: ### Ready to own your dream car?
+L55: 
+L56: Visit the nearest Chinabank Branch or Consumer Loans Center to get started with your loan application.
+L57: 
+L58: 【18†Locate Us】
+L59: 
+L60: ##
+L61: 
+L62: ###
+L63: 
+L64: 【19†Consumer Loans Centers】
+L65: 
+L66: 【20†Fees and Charges】
+L67: 
+L68: 【21†Downloadable Forms】
+L69: 
+L70: 【18†Branch Locator】
+L71: 
+L72: Blog and Related Articles
+L73: ### Four to-dos to gauge your car loan readiness
+L74: Commuting to and from work can be such a hassle,not enough public transportation, long lines at the bus or MRT station, steep Grab/cab fare during rush hour. The road situation is so back to normal that you wish you have a car. Even if traffic is bad, at least you'll be comfy behind the wheel, listening to your favorite music.

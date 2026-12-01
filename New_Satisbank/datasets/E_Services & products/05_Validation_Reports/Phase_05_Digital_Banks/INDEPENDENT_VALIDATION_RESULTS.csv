@@ -1,0 +1,24 @@
+Test,Result,Detail
+Official table numeric match: UD Time Deposit,PASS,16 extracted numeric cells compared in original tenor/balance order
+Official table numeric match: Time Deposit (Corporate),PASS,8 extracted numeric cells compared in original tenor/balance order
+Official table numeric match: UD Save Account,PASS,Reparsed original embedded HTML table
+Official table numeric match: Savings Account (Corporate),PASS,Reparsed original embedded HTML table
+Tonik current TD base from source table,PASS,Reparsed published base before conditional+1%
+Tonik outgoing transfer fee columns,PASS,"Fee column, not amount limit, used for PHP8"
+Maya dated promo source and 6.5% fourth tier,PASS,"Original linked dated campaign, including easily misread fourth marginal tier"
+UNO card deposit distinct from opening minimum,PASS,Card-specific activation amount/date is not inherited by savings rate/opening requirement
+No savings/TD bonus double counting,PASS,Expired UNO bonus retained only in historical/promotional rows
+Unresolved maximum not assigned a numeric cap,PASS,"Conflicting1M/500k maximum is textual/flagged, not a fabricated resolved number"
+No unknown fee coerced to zero,PASS,"PESONet availability does not establish fee; unresolved fee remains absent, not zero"
+Research file inventory excludes app files,PASS,Artifacts restricted to dataset research stages
+Final workbook archive validity,PASS,XLSX ZIP CRC and content types
+Final workbook content matches JSON records,PASS,All model tables including integrity read back
+No executable formula cells,PASS,All copied source strings literal
+Every model cell survives XLSX round-trip,PASS,"No truncated values, Unicode loss or numeric changes"
+Original and Phase4 input hashes still match,PASS,Five pre-existing input files
+No failed direct HTTP source used as sole curated evidence,PASS,UNO browser captures explicitly separated from blocked direct requests
+Evidence link and locator: Products,PASS,"Official URL, source archive and locator required"
+Evidence link and locator: Product_Facts,PASS,"Official URL, source archive and locator required"
+Evidence link and locator: All_Rate_Records,PASS,"Official URL, source archive and locator required"
+Evidence link and locator: Fee_Records,PASS,"Official URL, source archive and locator required"
+Evidence link and locator: Service_Availability,PASS,"Official URL, source archive and locator required"

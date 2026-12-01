@@ -1,0 +1,26 @@
+{
+  "1366": {
+    "layout": true,
+    "required": true,
+    "search": true,
+    "manual": true,
+    "prospective": true,
+    "exclusive": true,
+    "access": true,
+    "review": true,
+    "back": true,
+    "browser_save_redirect": true
+  },
+  "390": {
+    "layout": true,
+    "required": true,
+    "search": true,
+    "manual": true,
+    "prospective": true,
+    "exclusive": true,
+    "access": true,
+    "review": true,
+    "back": true,
+    "browser_save_redirect": true
+  }
+}

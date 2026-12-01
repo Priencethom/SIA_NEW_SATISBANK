@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.metrobank.com.ph/personal/accounts/savings/passbook-regular-savings-account",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [
+    "P4|S4-625A4C5C7D04"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "c71e298de2fd6425befb13bb9dd1b0cc22e3badb4da765d9998d58e4a28b2f64"
+  ],
+  "Evidence_ID": "HTTP10-625A4C5C7D0451F0",
+  "Access_UTC": "2026-11-29T10:27:43.660196+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/personal/accounts/savings/passbook-regular-savings-account",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"rmkmz9lkax2hnw\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-625A4C5C7D0451F0.html",
+  "Archive_SHA256": "242b1f2dd9d9f40eb24d81b374103d759ea492a47f5786d49acbfa7fc32fd987",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-625A4C5C7D0451F0.txt",
+  "Text_SHA256": "1e122857cb6636be966783491e7b15f7c3530b7b663bb35b81c40fb4cf9d2ead",
+  "Bytes": 116235,
+  "Text_Characters": 42957,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

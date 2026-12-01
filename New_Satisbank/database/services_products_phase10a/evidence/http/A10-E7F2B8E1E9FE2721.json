@@ -1,0 +1,15 @@
+{
+  "URL": "https://tonikbank.com/faq/account-opening",
+  "Evidence_ID": "A10-E7F2B8E1E9FE2721",
+  "Access_UTC": "2026-11-29T11:49:50.488534+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 404,
+  "Final_URL": "https://tonikbank.com/faq/account-opening",
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 11:49:51 GMT",
+  "Fetch_Result": "HTTP_404_UNAVAILABLE",
+  "Error_Type": "HTTPError"
+}

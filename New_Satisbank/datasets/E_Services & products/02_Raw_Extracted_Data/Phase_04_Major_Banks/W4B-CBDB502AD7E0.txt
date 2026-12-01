@@ -1,0 +1,84 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_023_final_details.txt SHA256: be3be1067788f78452cfaba9b6e6a7b5d82f3f7526d7a3779658dede1b93818d
+Loan Products - China Bank Savings (https://www.cbs.com.ph/Loan_Products.aspx)
+citeturn104view0 [wordlim: 200] Crawled: 6 days ago; Content type: text/html; Source: open({"ref_id":"https://www.cbs.com.ph/Loan_Products.aspx","lineno":null}); Total lines: 81
+L0:   * 【0†PERSONAL】
+L1:     * 【1†Deposit Products】
+L2:       * 【2†Savings Accounts】
+L3:         * 【3†Easi-Save Basic】
+L4:         * 【4†Easi-Save ATM】
+L5:         * 【5†CBS My First Million】
+L6:         * 【6†Easi-Save for Kids】
+L7:         * 【7†US Dollar Savings】
+L8:         * 【8†Basic Deposit】
+L9:         * 【9†APD Savings】
+L10:       * 【10†Checking Accounts】
+L11:         * 【11†Easi-Checking Basic】
+L12:         * 【12†Easi-Checking】
+L13:         * 【13†CheckMate】
+L14:     * 【14†Loan Products】
+L15:       * 【15†Consumer Loans】
+L16:         * 【16†Easi-Funds Personal Loan】
+L17:         * 【17†Easi-Livin' Home Loan】
+L18:         * 【18†Easi-Drivin' Auto Loan】
+L19:         * 【19†Easi-Funds Salary Loan】
+L20:       * 【20†Easi-APDS Loan】
+L21:   * 【0†BUSINESS】
+L22:     * 【21†SME Biz Loan】
+L23:       * 【22†Term Loan】
+L24:       * 【23†Revolving Promissory Note Line】
+L25:       * 【24†Check Discounting Line】
+L26:       * 【25†Invoice Financing】
+L27:       * 【26†Floor Stock Financing】
+L28:       * 【27†Domestic Standby Letter of Credit】
+L29:       * 【28†Project Financing / Development Loan】
+L30:       * 【29†CTS Receivables Financing with Recourse】
+L31:     * 【30†SmallBiz Loan】
+L32:       * 【31†SmallBiz Term Loan】
+L33:       * 【32†SmallBiz Revolving Promissory Note Line】
+L34:       * 【33†SmallBiz Revolving Credit Line (Check Driven)】
+L35:     * 【34†Cash Management Services】
+L36:       * 【35†Bills Payment System】
+L37:       * 【36†Deposit Pick-Up Arrangement】
+L38:       * 【37†Online Payroll Upload】
+L39:       * 【38†Check Write Software】
+L40:       * 【39†End to End Payroll Software】
+L41:       * 【40†Direct Buyers Checking Account】
+L42:       * 【41†Post Dated Check Warehousing】
+L43:       * 【42†Easi-Padala】
+L44:   * 【43†MONEY MADE EASY】
+L45:   *     * [Input]
+L46: # Loans
+L47: #### Our personal loan products will help you achieve your dreams-whether it’s a loan to finance a new car, to make home improvements or consolidate debts, we can help you get the money you need – when you need it.
+L48: 
+L49: CONSUMER LOAN
+L50: 
+L51: 【18†Easi-Drivin' Auto Loan】
+L52: 
+L53: Our Easi-Drivin’ Auto Loan makes owning your first car a breeze. Whether buying a brand new car or a pre-owned vehicle...
+L54: 
+L55: 【17†Easi-Livin’ Home Loan】
+L56: Our Easi-Livin’ Home Loan makes moving in to your dream house a reality. It can be used for lot or home purchase...
+L57: 
+L58: 【16†Easi-Funds Personal Loan】
+L59: 
+L60: Easi-Funds Personal Loan is a cash loan with no collateral. It gives you access to cash, quickly.
+L61: 
+L62: 【19†Easi-Funds Salary Loan】
+L63: 
+L64: Give your loyal employees an additional benefit with Easi-Funds Salary Loan. It is available to all accredited companies.
+L65: 
+L66: * * *
+L67: 
+L68: EASI-APDS LOAN
+L69: 
+L70: 【20†Easi-APDS Loan】
+L71: Easi-APDS Loan is a non-collateral loan program offered to public school teachers and non-teaching...
+L72: 
+L73:   * For your banking concerns, please call us at (02) 8988-9555 Monday to Friday: 8:30 AM – 5:30 PM, Manila time; or BSP Financial Consumer Protection Department at (02) 8708-7087.
+L74: For ATM card related concerns, you may call our 24/7 ATM Center at (02) 8884-7878 or 8884-7622.
+L75: 
+L76: Copyright 2020. China Bank Savings. All rights reserved.
+L77: 
+L78: [Button: ^]
+L79: 
+L80: 【44†Image: Clickable Image】

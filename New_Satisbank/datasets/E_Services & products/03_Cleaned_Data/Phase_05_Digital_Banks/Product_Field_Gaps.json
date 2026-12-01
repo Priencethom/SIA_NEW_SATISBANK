@@ -1,0 +1,1142 @@
+[
+  {
+    "Gap_ID": "G5-1C99B2215F39",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0691",
+    "Field": "Minimum opening deposit",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/account-terms-and-conditions"
+  },
+  {
+    "Gap_ID": "G5-335E1A156564",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0691",
+    "Field": "Maintaining balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/account-terms-and-conditions"
+  },
+  {
+    "Gap_ID": "G5-81ABB16E55F8",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0691",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/account-terms-and-conditions"
+  },
+  {
+    "Gap_ID": "G5-24F0F6BF4D50",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0691",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/account-terms-and-conditions"
+  },
+  {
+    "Gap_ID": "G5-7ECDEFE30126",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0691",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/account-terms-and-conditions"
+  },
+  {
+    "Gap_ID": "G5-D28993D4453D",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0692",
+    "Field": "Account opening requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/help/goalsave/how-to-start-saving-with-goalsave"
+  },
+  {
+    "Gap_ID": "G5-888A72CE4A0F",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0692",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/help/goalsave/how-to-start-saving-with-goalsave"
+  },
+  {
+    "Gap_ID": "G5-0869F4F3FF5B",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0692",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/help/goalsave/how-to-start-saving-with-goalsave"
+  },
+  {
+    "Gap_ID": "G5-09D7B2A60BC2",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0693",
+    "Field": "Maintaining balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/save-and-invest/"
+  },
+  {
+    "Gap_ID": "G5-F1798F3D6558",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0693",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/save-and-invest/"
+  },
+  {
+    "Gap_ID": "G5-1FDAD91C4BE7",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0693",
+    "Field": "Account opening requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/save-and-invest/"
+  },
+  {
+    "Gap_ID": "G5-3E207A87520F",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0693",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/save-and-invest/"
+  },
+  {
+    "Gap_ID": "G5-DFE1B00DA671",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0693",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/save-and-invest/"
+  },
+  {
+    "Gap_ID": "G5-283D9CFDC191",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0694",
+    "Field": "Loan amount",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/moretyme"
+  },
+  {
+    "Gap_ID": "G5-91F9DCB34C2A",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0694",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/moretyme"
+  },
+  {
+    "Gap_ID": "G5-B408E9D905FA",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0694",
+    "Field": "Documentary requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/moretyme"
+  },
+  {
+    "Gap_ID": "G5-EFF2DD1558A0",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0694",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.gotyme.com.ph/moretyme"
+  },
+  {
+    "Gap_ID": "G5-2FA4906E12CA",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0032",
+    "Field": "Maintaining balance",
+    "Status": "TERMS_REQUIRE_CONFIRMATION",
+    "Action": "Review conditional/conflicted fact and request bank confirmation",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/savings/"
+  },
+  {
+    "Gap_ID": "G5-5E59116AF5E6",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0032",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.mayabank.ph/savings/"
+  },
+  {
+    "Gap_ID": "G5-9F5187D27C36",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0032",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.mayabank.ph/savings/"
+  },
+  {
+    "Gap_ID": "G5-B199303853AA",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0032",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/savings/"
+  },
+  {
+    "Gap_ID": "G5-163D562FBCA5",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0033",
+    "Field": "Maintaining balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/time-deposit-plus/"
+  },
+  {
+    "Gap_ID": "G5-306F90B4B63D",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0033",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.mayabank.ph/time-deposit-plus/"
+  },
+  {
+    "Gap_ID": "G5-D6D59BB66F15",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0033",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/time-deposit-plus/"
+  },
+  {
+    "Gap_ID": "G5-901C824DDF0E",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0034",
+    "Field": "Minimum opening deposit",
+    "Status": "CAMPAIGN_CONDITION_ONLY",
+    "Action": "Review conditional/conflicted fact and request bank confirmation",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/savings/personal-goals/"
+  },
+  {
+    "Gap_ID": "G5-C8DD7387FC04",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0034",
+    "Field": "Maintaining balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/savings/personal-goals/"
+  },
+  {
+    "Gap_ID": "G5-06FF995357E1",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0034",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.mayabank.ph/savings/personal-goals/"
+  },
+  {
+    "Gap_ID": "G5-72D0DFFA677C",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0034",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/savings/personal-goals/"
+  },
+  {
+    "Gap_ID": "G5-467E2DEC9EA9",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0695",
+    "Field": "Minimum opening deposit",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/business-deposit/"
+  },
+  {
+    "Gap_ID": "G5-5183F10A877F",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0695",
+    "Field": "Maintaining balance",
+    "Status": "TERMS_REQUIRE_CONFIRMATION",
+    "Action": "Review conditional/conflicted fact and request bank confirmation",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/business-deposit/"
+  },
+  {
+    "Gap_ID": "G5-30FBEEB10FB1",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0695",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.mayabank.ph/business-deposit/"
+  },
+  {
+    "Gap_ID": "G5-11D698970D16",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0695",
+    "Field": "Account opening requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/business-deposit/"
+  },
+  {
+    "Gap_ID": "G5-2E62DB6F67D2",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0695",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.mayabank.ph/business-deposit/"
+  },
+  {
+    "Gap_ID": "G5-52D981D155EB",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0695",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/business-deposit/"
+  },
+  {
+    "Gap_ID": "G5-FF2E1EE2D535",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0696",
+    "Field": "Loan amount",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/credit/"
+  },
+  {
+    "Gap_ID": "G5-5C4CFD258FDA",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0696",
+    "Field": "Documentary requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/credit/"
+  },
+  {
+    "Gap_ID": "G5-B7A738907294",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0696",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/credit/"
+  },
+  {
+    "Gap_ID": "G5-8FB906ADDB3D",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0697",
+    "Field": "Documentary requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/personal-loan/"
+  },
+  {
+    "Gap_ID": "G5-771B345E44AF",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0697",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/personal-loan/"
+  },
+  {
+    "Gap_ID": "G5-9FFCF0581A3C",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0698",
+    "Field": "Documentary requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/flexi-loan/"
+  },
+  {
+    "Gap_ID": "G5-0A515FEA6BEB",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0698",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/flexi-loan/"
+  },
+  {
+    "Gap_ID": "G5-679134BFEC51",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0699",
+    "Field": "Loan amount",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/samsung-loan/"
+  },
+  {
+    "Gap_ID": "G5-4764CB863D62",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0699",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.mayabank.ph/samsung-loan/"
+  },
+  {
+    "Gap_ID": "G5-152464BE4554",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0699",
+    "Field": "Documentary requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/samsung-loan/"
+  },
+  {
+    "Gap_ID": "G5-B877F1413B07",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0699",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/samsung-loan/"
+  },
+  {
+    "Gap_ID": "G5-B2D2DB20FAAB",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0700",
+    "Field": "Loan amount",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/landers-loan/"
+  },
+  {
+    "Gap_ID": "G5-2570660A405B",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0700",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.mayabank.ph/landers-loan/"
+  },
+  {
+    "Gap_ID": "G5-11575A71CA16",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0700",
+    "Field": "Documentary requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/landers-loan/"
+  },
+  {
+    "Gap_ID": "G5-FDB3A5C45C51",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0700",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.mayabank.ph/landers-loan/"
+  },
+  {
+    "Gap_ID": "G5-094958E64AC7",
+    "Bank_ID": "SB-046",
+    "Product_ID": "PRD-0701",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.ofbank.com.ph/products-services/deposits/ofbank-visa-debit-card"
+  },
+  {
+    "Gap_ID": "G5-BEF811A2DF71",
+    "Bank_ID": "SB-046",
+    "Product_ID": "PRD-0701",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.ofbank.com.ph/products-services/deposits/ofbank-visa-debit-card"
+  },
+  {
+    "Gap_ID": "G5-C9FF10557220",
+    "Bank_ID": "SB-046",
+    "Product_ID": "PRD-0702",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.ofbank.com.ph/products-services/deposits/ofbank-regular-debit-card"
+  },
+  {
+    "Gap_ID": "G5-E4A06CDDA2D3",
+    "Bank_ID": "SB-046",
+    "Product_ID": "PRD-0702",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.ofbank.com.ph/products-services/deposits/ofbank-regular-debit-card"
+  },
+  {
+    "Gap_ID": "G5-7E34C46390ED",
+    "Bank_ID": "SB-046",
+    "Product_ID": "PRD-0703",
+    "Field": "Minimum opening deposit",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.ofbank.com.ph/products-services/deposits/yanisaver"
+  },
+  {
+    "Gap_ID": "G5-D8FAA840655A",
+    "Bank_ID": "SB-046",
+    "Product_ID": "PRD-0703",
+    "Field": "Maintaining balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.ofbank.com.ph/products-services/deposits/yanisaver"
+  },
+  {
+    "Gap_ID": "G5-67F9F288FE00",
+    "Bank_ID": "SB-046",
+    "Product_ID": "PRD-0703",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.ofbank.com.ph/products-services/deposits/yanisaver"
+  },
+  {
+    "Gap_ID": "G5-FE55DCFDB411",
+    "Bank_ID": "SB-046",
+    "Product_ID": "PRD-0703",
+    "Field": "Account opening requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.ofbank.com.ph/products-services/deposits/yanisaver"
+  },
+  {
+    "Gap_ID": "G5-3AE4DF416FE2",
+    "Bank_ID": "SB-046",
+    "Product_ID": "PRD-0703",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.ofbank.com.ph/products-services/deposits/yanisaver"
+  },
+  {
+    "Gap_ID": "G5-6FF881EC9AC1",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0704",
+    "Field": "Minimum opening deposit",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/tonik-account"
+  },
+  {
+    "Gap_ID": "G5-944496869C3D",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0704",
+    "Field": "Maintaining balance",
+    "Status": "NOT_VERIFIED_BALANCE_FEE_DISTINCTION",
+    "Action": "Review conditional/conflicted fact and request bank confirmation",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/tonik-account"
+  },
+  {
+    "Gap_ID": "G5-0C80F6EFD797",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0704",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/tonik-account"
+  },
+  {
+    "Gap_ID": "G5-3DA004B156A3",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0704",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/tonik-account"
+  },
+  {
+    "Gap_ID": "G5-630B6C8D486F",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0705",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/stashes"
+  },
+  {
+    "Gap_ID": "G5-014D75F678A2",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0705",
+    "Field": "Account opening requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/stashes"
+  },
+  {
+    "Gap_ID": "G5-7A4CC63C017E",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0705",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/stashes"
+  },
+  {
+    "Gap_ID": "G5-35484E2C5297",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0705",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/stashes"
+  },
+  {
+    "Gap_ID": "G5-CF26B56AAD93",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0706",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/group-stash"
+  },
+  {
+    "Gap_ID": "G5-11C9E64BE921",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0706",
+    "Field": "Account opening requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/group-stash"
+  },
+  {
+    "Gap_ID": "G5-A85077CE33E6",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0706",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/group-stash"
+  },
+  {
+    "Gap_ID": "G5-CACA69282526",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0706",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/group-stash"
+  },
+  {
+    "Gap_ID": "G5-A79673E73041",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0036",
+    "Field": "Maintaining balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/time-deposit"
+  },
+  {
+    "Gap_ID": "G5-AFE7B7D05E1A",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0036",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/time-deposit"
+  },
+  {
+    "Gap_ID": "G5-140F95E70B4F",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0036",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/time-deposit"
+  },
+  {
+    "Gap_ID": "G5-8BB9E035930D",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0036",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://tonikbank.com/savings-cards/time-deposit"
+  },
+  {
+    "Gap_ID": "G5-2FA86A88699D",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0038",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://tonikbank.com/loans"
+  },
+  {
+    "Gap_ID": "G5-1DE012AD4F21",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0037",
+    "Field": "Documentary requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://tonikbank.com/shop-installment-loan"
+  },
+  {
+    "Gap_ID": "G5-4745A1EE6D4E",
+    "Bank_ID": "SB-047",
+    "Product_ID": "PRD-0037",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://tonikbank.com/shop-installment-loan"
+  },
+  {
+    "Gap_ID": "G5-8497888E9AD5",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0039",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/products-savings"
+  },
+  {
+    "Gap_ID": "G5-ABCC847A9D5A",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0039",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/products-savings"
+  },
+  {
+    "Gap_ID": "G5-CD941C1FB0A7",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0040",
+    "Field": "Maintaining balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/products-time-deposit"
+  },
+  {
+    "Gap_ID": "G5-07909A969728",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0040",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/products-time-deposit"
+  },
+  {
+    "Gap_ID": "G5-096F28E1D60F",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0040",
+    "Field": "Account opening requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/products-time-deposit"
+  },
+  {
+    "Gap_ID": "G5-FBBDC54C0065",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0040",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/products-time-deposit"
+  },
+  {
+    "Gap_ID": "G5-3358BCA84759",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0040",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/products-time-deposit"
+  },
+  {
+    "Gap_ID": "G5-B3A60E6AE55C",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0707",
+    "Field": "Minimum opening deposit",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-1F50AEBA7523",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0707",
+    "Field": "Maintaining balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-334D50215D4E",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0707",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-66C1E3198CB1",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0707",
+    "Field": "Account opening requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-0300CBF539D4",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0707",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-777B6A3360C8",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0707",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-A629D2F39935",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0708",
+    "Field": "Minimum opening deposit",
+    "Status": "RATE_BAND_NOT_ASSUMED_OPENING_MINIMUM",
+    "Action": "Review conditional/conflicted fact and request bank confirmation",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-9FC316D30229",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0708",
+    "Field": "Maintaining balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-910BE4AF4AD1",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0708",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-881AD33EBC50",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0708",
+    "Field": "Account opening requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-A7543CF9EE62",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0708",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-C5E949D317D7",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0708",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-BE4A8A4204EC",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0709",
+    "Field": "Loan amount",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/faqs"
+  },
+  {
+    "Gap_ID": "G5-450FA536CCA0",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0709",
+    "Field": "Documentary requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/faqs"
+  },
+  {
+    "Gap_ID": "G5-FCABFF78EEDC",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0709",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/faqs"
+  },
+  {
+    "Gap_ID": "G5-932AFB30A781",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0710",
+    "Field": "Loan amount",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-5B698C4A98EE",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0710",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-5623B63BA1FB",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0710",
+    "Field": "Documentary requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-74BACCDAEDD6",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0710",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://uniondigitalbank.io/en/product-rates-fees"
+  },
+  {
+    "Gap_ID": "G5-7319EAC3AE84",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0042",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.uno.bank/savings-account/"
+  },
+  {
+    "Gap_ID": "G5-45F6300AD03C",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0042",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.uno.bank/savings-account/"
+  },
+  {
+    "Gap_ID": "G5-2C2C64602AA0",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0043",
+    "Field": "Maintaining balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.uno.bank/time-deposit/"
+  },
+  {
+    "Gap_ID": "G5-17A07D0B1024",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0043",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.uno.bank/time-deposit/"
+  },
+  {
+    "Gap_ID": "G5-44986EDB4510",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0043",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.uno.bank/time-deposit/"
+  },
+  {
+    "Gap_ID": "G5-52D16E83FD07",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0043",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.uno.bank/time-deposit/"
+  },
+  {
+    "Gap_ID": "G5-41C7FFB71896",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0044",
+    "Field": "Maintaining balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.uno.bank/time-deposit/"
+  },
+  {
+    "Gap_ID": "G5-233B39778772",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0044",
+    "Field": "Maximum eligible balance",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.uno.bank/time-deposit/"
+  },
+  {
+    "Gap_ID": "G5-F9E4E08E81DC",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0044",
+    "Field": "Eligibility requirements",
+    "Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Action": "Obtain product-specific official terms; parent-account eligibility not inherited automatically",
+    "Priority": "High",
+    "Suggested_Official_URL": "https://www.uno.bank/time-deposit/"
+  },
+  {
+    "Gap_ID": "G5-1618B0283D02",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0044",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.uno.bank/time-deposit/"
+  },
+  {
+    "Gap_ID": "G5-72A16BBB6BBC",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0711",
+    "Field": "Product effective date",
+    "Status": "NOT_PUBLICLY_DISCLOSED",
+    "Action": "Request product effective date; do not substitute web access/upload date or a card/rate date",
+    "Priority": "Medium",
+    "Suggested_Official_URL": "https://www.uno.bank/loans/"
+  }
+]

@@ -1,0 +1,6 @@
+﻿{% extends 'module_base.html' %}{% from 'module_parts.html' import preference_summary %}
+{% block content %}<div class="module-content"><section class="module-card"><h2>{{ account.full_name or username }}</h2><p>{{ account.email or 'Email unavailable' }}</p><p>Account created {{ account.created_at }}</p></section>
+<section class="module-card"><h2>Your banking preferences</h2>{{ preference_summary(preferences) }}
+<p>Onboarding {{ 'complete' if preferences.completed else 'incomplete' }} · Last saved {{ preferences.updated_at or 'No saved record' }}</p>
+<a class="module-button" href="{{ url_for('survey') }}">Review and update banking preferences</a></section></div>{% endblock %}
+

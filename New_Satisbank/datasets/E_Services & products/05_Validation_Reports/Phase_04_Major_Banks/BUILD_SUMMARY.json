@@ -1,0 +1,71 @@
+{
+  "Banks": 23,
+  "Products": 467,
+  "Claims": 1828,
+  "Variants": 287,
+  "Applicable_Gaps": 1304,
+  "Validation_Pass": 45,
+  "Validation_Fail": 0,
+  "Workbook": "datasets/05_Validation_Reports/Phase_04_Major_Banks/PHASE_04_MAJOR_BANKS.xlsx",
+  "Workbook_Bytes": 848841,
+  "Metrics": [
+    {
+      "Metric": "Canonical bank investigation coverage",
+      "Numerator": 23,
+      "Denominator": 23,
+      "Percent": 100.0,
+      "Definition": "At least one researched catalog/evidence record; not all products or fields complete"
+    },
+    {
+      "Metric": "Product bank-ID mapping",
+      "Numerator": 467,
+      "Denominator": 467,
+      "Percent": 100.0,
+      "Definition": "Every catalog record uses an existing canonical bank ID"
+    },
+    {
+      "Metric": "Field disclosure capture",
+      "Numerator": 852,
+      "Denominator": 2156,
+      "Percent": 39.52,
+      "Definition": "Applicable collected product fields with substantive published source support; excludes indexed-only and unresolved quotation/checklist references"
+    },
+    {
+      "Metric": "Claim evidence-file linkage",
+      "Numerator": 1828,
+      "Denominator": 1828,
+      "Percent": 100.0,
+      "Definition": "Source file/hash attached, including limited/datetime-qualified evidence; not independent truth/currentness verification"
+    },
+    {
+      "Metric": "Claim substantive source evidence",
+      "Numerator": 1696,
+      "Denominator": 1828,
+      "Percent": 92.78,
+      "Definition": "Excludes indexed-only excerpts, reference-only checklists and bank-quote placeholders; dated facts remain dated"
+    },
+    {
+      "Metric": "Explicit product effective-date disclosure",
+      "Numerator": 42,
+      "Denominator": 467,
+      "Percent": 8.99,
+      "Definition": "A captured effective date; absence remains unknown, never replaced by access date"
+    },
+    {
+      "Metric": "Current complete product-universe coverage",
+      "Numerator": null,
+      "Denominator": null,
+      "Percent": null,
+      "Definition": "Not calculable: no authoritative complete present product denominator, and some bank sites are inaccessible"
+    },
+    {
+      "Metric": "Independent present-day tariff verification",
+      "Numerator": null,
+      "Denominator": null,
+      "Percent": null,
+      "Definition": "Not asserted; public evidence is not a live personalized quotation or bank confirmation"
+    }
+  ],
+  "Semantic_Rebuild_Artifacts_Unchanged": 5,
+  "Database_Activity": "No connections, queries, imports, writes or schema changes"
+}

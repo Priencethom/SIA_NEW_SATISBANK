@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.ofbank.com.ph/",
+  "Bank_IDs": [
+    "SB-046"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-516DD5BEBEB560E7",
+  "Access_UTC": "2026-11-29T10:28:39.359696+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ofbank.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-516DD5BEBEB560E7.html",
+  "Archive_SHA256": "0b9ca1a4a16dc980d2411c07ac25e36367b8e8ee58c101a9ef5cc53d7a75c018",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-516DD5BEBEB560E7.txt",
+  "Text_SHA256": "ec3b378ac99074409a6019bb67af5d7b364d755c676413e3acfceb90d806ea24",
+  "Bytes": 117073,
+  "Text_Characters": 7626,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

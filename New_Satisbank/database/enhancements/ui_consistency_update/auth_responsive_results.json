@@ -1,0 +1,150 @@
+{
+  "checks": [
+    {
+      "test": "1366 /privacy-policy no page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /privacy-policy no JS errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "1366 /terms-and-conditions no page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /terms-and-conditions no JS errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "1366 /survey?edit=1&return_to=profile no page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /survey?edit=1&return_to=profile no JS errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "1366 standalone wizard initializes",
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "test": "1366 standalone wizard advances",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /privacy-policy no page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /privacy-policy no JS errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "768 /terms-and-conditions no page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /terms-and-conditions no JS errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "768 /survey?edit=1&return_to=profile no page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /survey?edit=1&return_to=profile no JS errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "768 standalone wizard initializes",
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "test": "768 standalone wizard advances",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /privacy-policy no page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /privacy-policy no JS errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "390 /terms-and-conditions no page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /terms-and-conditions no JS errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "390 /survey?edit=1&return_to=profile no page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /survey?edit=1&return_to=profile no JS errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "390 standalone wizard initializes",
+      "expected": "true",
+      "actual": "true",
+      "passed": true
+    },
+    {
+      "test": "390 standalone wizard advances",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    }
+  ],
+  "passed": 24,
+  "failed": 0
+}

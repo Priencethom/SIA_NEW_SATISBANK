@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.mayabank.ph/flexi-loan/",
+  "Bank_IDs": [
+    "SB-045"
+  ],
+  "Source_Keys": [
+    "P5|S5-ABC4326E8386"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "0cef3fc55973434d2c188250c80ba22eee64f8907d61121215855044fcfb0173"
+  ],
+  "Evidence_ID": "HTTP10-ABC4326E8386D571",
+  "Access_UTC": "2026-11-29T10:28:30.851284+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.mayabank.ph/flexi-loan/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:28:31 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-ABC4326E8386D571.html",
+  "Archive_SHA256": "95a2e091b429f272e7128a4e863ea8529cb34cba03effc4b524726970d2181c1",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-ABC4326E8386D571.txt",
+  "Text_SHA256": "8efab81c34600925f5da5a742691dd8dd9d84a1ae08f6758968f466a04ea0eea",
+  "Bytes": 223402,
+  "Text_Characters": 12206,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

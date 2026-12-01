@@ -1,0 +1,122 @@
+{
+  "1920-current .top-header": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "1920-current .sidebar": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "1920-manual .top-header": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "1920-manual .sidebar": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "1366-current .top-header": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "1366-current .sidebar": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "1366-manual .top-header": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "1366-manual .sidebar": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "768-current .top-header": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "768-current .sidebar": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "768-manual .top-header": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "768-manual .sidebar": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "390-current .top-header": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "390-current .sidebar": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "390-manual .top-header": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "390-manual .sidebar": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "360-current .top-header": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "360-current .sidebar": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "360-manual .top-header": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  },
+  "360-manual .sidebar": {
+    "dom_styles_geometry_preserved": true,
+    "exact_pixels": true,
+    "max_rgb_delta": 0,
+    "scope": "Shared sidebar interior or header controls only; required page purpose wording excluded. Offline captures block existing third-party icon font; source remains unchanged."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "phase9_exact_match": true,
+  "staging_counts": {
+    "sb_stage_products": 605,
+    "sb_sp_product_versions": 517,
+    "sb_stage_rates": 455,
+    "sb_stage_fees": 558,
+    "sb_stage_service_evidence": 1615,
+    "sb_stage_bank_evidence": 251,
+    "sb_source_evidence": 1956
+  },
+  "protected_counts": {
+    "users": 8,
+    "user_preferences": 2,
+    "sb_saved_banks": 2,
+    "sb_saved_comparisons": 1,
+    "sb_bank_identities": 49,
+    "sb_service_categories": 17
+  },
+  "operational_counts": {
+    "sb_confirmed_map_locations": 0,
+    "sb_operational_banks": 0,
+    "sb_operational_branches": 0,
+    "sb_operational_fees": 0,
+    "sb_operational_products": 0,
+    "sb_operational_profiles": 0,
+    "sb_operational_rates": 0,
+    "sb_operational_services": 0,
+    "sb_public_banks": 0,
+    "sb_public_fees": 0,
+    "sb_public_products": 0,
+    "sb_public_rates": 0,
+    "sb_public_services": 0
+  },
+  "files_pinned": 4972
+}

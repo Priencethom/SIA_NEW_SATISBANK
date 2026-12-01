@@ -1,0 +1,7 @@
+Entity Type,Phase10 Human Review Ready,Phase10 Conditional Complete Graph,Phase10A Targeted Candidate Rows,Phase10A Human Review Ready,Phase10A Conditional Dependency Ready,Phase10A Actual Operational Eligible,Actual Operational Eligibility Percentage,Meaning
+BANK,0,0,49,34,34,0,0,Conditional on every missing genuine source/reviewer/date/category/canonical-status approval; no synthetic VERIFIED promotion or live writer.
+PROFILE,0,0,49,49,34,0,0,Conditional on every missing genuine source/reviewer/date/category/canonical-status approval; no synthetic VERIFIED promotion or live writer.
+PRODUCT,54,0,59,56,54,0,0,Conditional on every missing genuine source/reviewer/date/category/canonical-status approval; no synthetic VERIFIED promotion or live writer.
+SERVICE,0,0,35,35,33,0,0,Conditional on every missing genuine source/reviewer/date/category/canonical-status approval; no synthetic VERIFIED promotion or live writer.
+RATE,5,0,31,6,6,0,0,Conditional on every missing genuine source/reviewer/date/category/canonical-status approval; no synthetic VERIFIED promotion or live writer.
+FEE,0,0,75,0,0,0,0,Conditional on every missing genuine source/reviewer/date/category/canonical-status approval; no synthetic VERIFIED promotion or live writer.

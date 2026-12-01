@@ -1,0 +1,11 @@
+﻿{% extends 'module_base.html' %}
+{% block content %}<div class="module-content"><section class="module-card"><h2>Your saved banks</h2>
+<p>Bookmarks identify banks you want to revisit. Operating status may be unconfirmed.</p>
+<form method="post" class="filter-grid"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="action" value="save">
+<label>Bank<select name="bank">{% for b in banks %}<option value="{{ b.bank_id }}">{{ b.official_name }}</option>{% endfor %}</select></label><button class="module-button">Save bank</button></form>
+{% for bank in saved %}<article class="fact"><h3><a href="{{ url_for('bankProfile',bank=bank.bank_id) }}">{{ bank.official_name }}</a></h3>
+<a href="{{ url_for('comparison') }}" data-add-comparison="{{ bank.bank_id }}">Add to Comparison</a>
+<form method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="bank" value="{{ bank.bank_id }}"><input type="hidden" name="action" value="remove"><button class="module-button secondary">Remove bookmark</button></form></article>
+{% else %}<p class="empty-state">You have no saved banks yet.</p>{% endfor %}<p data-comparison-status role="status"></p>
+</section></div>{% endblock %}
+

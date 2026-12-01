@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.metrobank.com.ph/personal/accounts/savings",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-B83B6517FE6E7356",
+  "Access_UTC": "2026-11-29T10:27:37.545061+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/personal/accounts/savings",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"wpkcahq0lq3ypi\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-B83B6517FE6E7356.html",
+  "Archive_SHA256": "a6cbe2294d47ebfd1451a15d5a622ef660426e7ed999ae90150c7db6732c61dc",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-B83B6517FE6E7356.txt",
+  "Text_SHA256": "441ae3b38ac81bf7e46bbaa450d2907975942ec24168c225b4651b56acfba3cd",
+  "Bytes": 184968,
+  "Text_Characters": 61528,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

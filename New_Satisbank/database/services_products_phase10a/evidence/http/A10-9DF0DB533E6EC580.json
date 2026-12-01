@@ -1,0 +1,33 @@
+{
+  "URL": "https://www.mayabank.ph/",
+  "Bank_IDs": [
+    "SB-045"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "A10-9DF0DB533E6EC580",
+  "Access_UTC": "2026-11-29T10:28:39.180239+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.mayabank.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:22:20 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-9DF0DB533E6EC580.html",
+  "Archive_SHA256": "dbdd83894556a97247cb874a4523a0b4f2a692f531ff9a3bcd0de1811a16a1a7",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-9DF0DB533E6EC580.txt",
+  "Text_SHA256": "39b05177049953d65a4bf7f36eb1208648a3de76ee4e5f8a550c8956bde4b8b0",
+  "Bytes": 255267,
+  "Text_Characters": 10345,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-9DF0DB533E6EC580",
+  "Original Phase10 URL": "https://www.mayabank.ph/"
+}

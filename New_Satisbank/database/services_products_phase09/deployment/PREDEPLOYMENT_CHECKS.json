@@ -1,0 +1,182 @@
+{
+  "passed": 26,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "Reviewed migration/importer/helper/package and all Phase 8 checksums match",
+      "result": "PASS",
+      "detail": {
+        "package_sha256": "b0ee5339af242755db9e8221a147b04b638f206499a3b92d271f2e8d4c3f430d",
+        "migration_sha256": "1ad55d3880e35e4134aa827baff36f4a681a9ce694000b2ad0b4b4cb688f2136",
+        "importer_sha256": "e7815a745b3f447cdcb21b769901bed9f9ebb06c37949245698660ed8dadc17f",
+        "helper_sha256": "4d0f10d88b0389831b7e34cfe00063d5ab3f7057a1113e4784081c3d9666e040",
+        "phase8_files_checked": 57
+      }
+    },
+    {
+      "check": "Live schemas and records match reviewed baseline exactly",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All required preserved record counts match",
+      "result": "PASS",
+      "detail": {
+        "users": 8,
+        "user_preferences": 2,
+        "sb_saved_banks": 2,
+        "sb_saved_comparisons": 1,
+        "sb_bank_identities": 49,
+        "sb_service_categories": 17
+      }
+    },
+    {
+      "check": "All 72 integration checks rerun after test-output configuration changes",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No unexplained changes in reviewed artifacts",
+      "result": "PASS",
+      "detail": [
+        "scripts/test_integration.py"
+      ]
+    },
+    {
+      "check": "Original test harness retained with reviewed checksum",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Fresh protected checkpoint matches reviewed data/schema",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Fresh protected checkpoint checksum verified",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Selected checkpoint restores exactly in an isolated database",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Complete native definitions, indexes, checks and FKs captured for all three tables",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Unexpected index is rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Missing foreign key is rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Changed complete column definition is rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Import lock held before final isolated baseline check",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Application-owned write tables are protected by READ locks",
+      "result": "PASS",
+      "detail": {
+        "protected_tables": [
+          "sb_bank_aliases",
+          "sb_bank_identities",
+          "sb_demo_metrics",
+          "sb_demo_responses",
+          "sb_demo_reviews",
+          "sb_import_errors",
+          "sb_legacy_bank_crosswalk",
+          "sb_localities",
+          "sb_onboarding_option_mappings",
+          "sb_operational_banks",
+          "sb_operational_branches",
+          "sb_operational_fees",
+          "sb_operational_products",
+          "sb_operational_profiles",
+          "sb_operational_rates",
+          "sb_operational_services",
+          "sb_product_mapping_decisions",
+          "sb_saved_banks",
+          "sb_saved_comparisons",
+          "sb_schema_migrations",
+          "sb_secondary_indicators",
+          "sb_service_aliases",
+          "sb_service_categories",
+          "sb_stage_branch_candidates",
+          "sb_stage_presence",
+          "user_preferences",
+          "users"
+        ],
+        "guard_connection_id": 143
+      }
+    },
+    {
+      "check": "Final baseline under locks is exact",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Concurrent writer blocked on sb_saved_banks",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Concurrent writer blocked on sb_saved_comparisons",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Concurrent writer blocked on user_preferences",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Concurrent writer blocked on users",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Migration succeeds under application write protection",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Approved staging import succeeds under write protection",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Outer import lock survives nested importer lock",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Rehearsal satisfies complete preservation/count/FK/release checks",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Repeat import under write barrier is an exact no-op",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Rollback succeeds under the same write protection",
+      "result": "PASS",
+      "detail": null
+    }
+  ]
+}

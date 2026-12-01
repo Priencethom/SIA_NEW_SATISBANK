@@ -1,0 +1,1678 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+        Bayanihan Bank | Official Website    </title>
+
+    <!-- SEO META TAGS -->
+    <meta name="description"
+        content="Welcome to Bayanihan Bank. Discover our financial services, programs, and solutions.">
+
+    <!-- ALLOW GOOGLE INDEXING -->
+    <meta name="robots" content="index, follow">
+
+    <!-- CANONICAL URL -->
+    <link rel="canonical"
+        href="https://bayanihanbank.com/">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bayanihan Bank">
+
+    <meta property="og:title"
+        content="Bayanihan Bank | Official Website">
+
+    <meta property="og:description"
+        content="Welcome to Bayanihan Bank. Discover our financial services, programs, and solutions.">
+
+    <meta property="og:url"
+        content="https://bayanihanbank.com/">
+
+    <link rel="icon" href="assets/bbnk-icon/bayanihan.ico">
+
+    <!-- PRECONNECT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+
+    <!-- BOOTSTRAP 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- BOOTSTRAP ICONS -->
+    <link rel="preload"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        as="style"
+        onload="this.onload=null;this.rel='stylesheet'" />
+
+    <noscript>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    </noscript>
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- YOUR STYLESHEET -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<!-- ========== NAVBAR ========== -->
+<nav id="mainNavbar" style="z-index: 999;">
+  <a class="logo" href="home"> 
+    <img src="assets/bbnk-icon/logo1.png" alt="Bayanihan Bank" class="logo-img" />
+  </a>
+  <ul class="nav-links">
+    <li>
+      <a href="#services">About us
+        <svg class="chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="1,3 5,7 9,3" />
+        </svg>
+      </a>
+      <ul class="dropdown">
+        <li><a href="mission">Our Mission</a></li>
+        <li><a href="story">Our Story</a></li>
+        <li><a href="people">Our People</a></li>
+        <li><a href="clients">Our Clients</a></li>
+        <li><a href="scholars">Our Scholars</a></li>
+        <li><a href="community">Our Community</a></li>
+
+      </ul>
+    </li>
+    <li>
+      <a href="#">Our Services
+        <svg class="chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="1,3 5,7 9,3" />
+        </svg>
+      </a>
+      <ul class="dropdown">
+        <li><a href="loans">Loans</a></li>
+        <li><a href="savings">Savings</a></li>
+        <li><a href="branches">Locations</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="balitang-bayanihan">Balitang Bayanihan</a>
+    </li>
+     <li>
+      <a href="careers">Careers</a>
+    </li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-search" aria-label="Search" onclick="openModal('searchModal')" id="navSearchBtn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <circle cx="11" cy="11" r="8" />
+        <path d="m21 21-4.35-4.35" />
+      </svg>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+ 
+<!-- SEARCH MODAL -->
+<div class="modal-overlay" id="searchModal" role="dialog" aria-modal="true" aria-label="Search">
+  <div class="modal-backdrop" onclick="closeModal('searchModal')"></div>
+  <div class="modal-panel">
+    <button class="modal-close" onclick="closeModal('searchModal')" aria-label="Close search">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </button>
+    <h2>Explore our site.</h2>
+    <label class="modal-label" for="siteSearch">Search</label>
+    <input class="modal-input" id="siteSearch" type="text" placeholder="" autocomplete="off" />
+    <button class="modal-btn" onclick="alert('Searching...')">VIEW RESULTS</button>
+  </div>
+</div>
+
+<div class="mobile-backdrop" id="mobileBackdrop"></div>
+<!-- MOBILE MENU DRAWER -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation menu">
+  <nav class="mobile-nav" style="padding-left: 0px;padding-right: 0px;">
+    <div class="mobile-header">
+      <a class="mobile-header-logo" href="home">
+        <img src="assets/bbnk-icon/logo1.png" alt="Bayanihan Bank"
+          class="mobile-logo-img" />
+      </a>
+      <button class="mobile-close" onclick="closeMobileMenu()" aria-label="Close menu">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav-body">
+      <!-- About us -->
+      <div class="mobile-item">
+        <button class="mobile-toggle" aria-expanded="false">
+          <span style="display:flex;align-items:center;gap:10px;">
+            About us
+          </span>
+          <svg class="mobile-chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="1,3 5,7 9,3" />
+          </svg>
+        </button>
+        <ul class="mobile-dropdown">
+          <li><a href="mission" onclick="closeMobileMenu()">Our Mission</a></li>
+          <li><a href="story" onclick="closeMobileMenu()">Our Story</a></li>
+          <li><a href="people" onclick="closeMobileMenu()">Our People</a></li>
+          <li><a href="clients" onclick="closeMobileMenu()">Our Clients</a></li>
+          <li><a href="scholars" onclick="closeMobileMenu()">Our Scholars</a></li>
+          <li><a href="community" onclick="closeMobileMenu()">Our Community</a></li>
+        </ul>
+      </div>
+
+      <!-- Our Services -->
+      <div class="mobile-item">
+        <button class="mobile-toggle" aria-expanded="false">
+          <span style="display:flex;align-items:center;gap:10px;">
+            Our Services
+          </span>
+          <svg class="mobile-chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="1,3 5,7 9,3" />
+          </svg>
+        </button>
+        <ul class="mobile-dropdown">
+          <li><a href="loans" onclick="closeMobileMenu()">Loans</a></li>
+          <li><a href="savings" onclick="closeMobileMenu()">Savings</a></li>
+          <li><a href="branches" onclick="closeMobileMenu()">Locations</a></li>
+        </ul>
+      </div>
+
+      <!-- Balitang Bayanihan -->
+      <div class="mobile-item">
+        <a class="mobile-direct-link" href="balitang-bayanihan" onclick="closeMobileMenu()">Balitang Bayanihan</a>
+      </div>
+
+      <!-- Careers -->
+      <div class="mobile-item">
+        <a class="mobile-direct-link" href="careers" onclick="closeMobileMenu()">Careers</a>
+      </div>
+
+    </div>
+
+    <div class="mobile-footer">
+      <p class="mobile-footer-info">PDIC-Insured · BSP Regulated · © 2026 Bayanihan Bank Inc.</p>
+    </div>
+  </nav>
+</div>
+<!-- PAGE CONTENT -->
+
+<style>
+    :root {
+        /* HERO SECTION */
+        --fs-hero-title: clamp(2.5rem, 3.47vw, 9rem);
+        --fs-hero-subtitle: 25px;
+        --fs-hero-eyebrow: clamp(0.65rem, 0.72vw, 1rem);
+
+        /* SECTION TITLES & HEADINGS */
+        --fs-section-title: clamp(2rem, 3.5vw, 3rem);
+        --fs-section-title-impact: clamp(2rem, 3.33vw, 6rem);
+        --fs-section-title-service: clamp(2rem, 3.33vw, 6rem);
+
+        /* SECTION CONTENT */
+        --fs-section-head: 25px;
+        --fs-section-body: 20px;
+        --fs-section-label: 0.7rem;
+
+        /* SERVICE CARDS */
+        --fs-service-card-title: 22px;
+        --fs-service-card-text: 20px;
+        --fs-service-card-link: 15px;
+
+        /* BUTTONS & CTAs */
+        --fs-btn-hero: clamp(0.8rem, 0.94vw, 1.05rem);
+
+        /* PAGE-LEVEL VARS (Color & Font) */
+        --clr-green-primary: #01403c;
+        --clr-green-dark: #012b28;
+        --clr-green-light: #025c56;
+        --clr-black: #000000;
+        --clr-gold: #FBB040;
+        --clr-white: #ffffff;
+        --clr-cream: #f8f8f6;
+        --clr-off-white: #f5f8f7;
+        --clr-text-dark: #1a1a1a;
+        --clr-text-muted: #4d5e5c;
+        --font-display: 'Poppins', sans-serif;
+        --font-body: 'Poppins', sans-serif;
+        --transition-base: 0.35s ease;
+        --navbar-height: 80px;
+
+        /* Navbar / footer vars (from style.css) */
+        --green-dark: #01403c;
+        --green-mid: #015c55;
+        --green-btn: #01574f;
+        --green-accent: #01574f;
+        --teal-bright: #33ead3;
+        --black: #393e41;
+        --white: #ffffff;
+        --gray-light: #f4f4f4;
+        --text-muted-css: #ccc;
+        --yellow: #FBB040;
+        --teal-mid: #548d87;
+        --dark-gray: #393e41;
+
+        --standard-spacing: 1.5;
+        --standard-title: 22px;
+        --standard-desc: 20px;
+    }
+
+    /* ========== MOBILE TYPOGRAPHY VARIABLES ========== */
+    /* Applied only on small screens (max-width: 575px) */
+    @media (max-width: 575px) {
+        :root {
+            /* HERO SECTION - Mobile */
+            --fs-hero-title: 2.2rem;
+            --fs-hero-subtitle: 1.25rem;
+            --fs-hero-eyebrow: 0.65rem;
+
+            /* SECTION TITLES & HEADINGS - Mobile */
+            --fs-section-title: 1.5rem;
+            --fs-section-title-impact: 1.75rem;
+            --fs-section-title-service: 1.75rem;
+
+            /* SECTION CONTENT - Mobile */
+            --fs-section-head: 1.125rem;
+            --fs-section-body: 1rem;
+            --fs-section-label: 0.65rem;
+
+            /* SERVICE CARDS - Mobile */
+            --fs-service-card-title: 1.3rem;
+            --fs-service-card-text: 1rem;
+            --fs-service-card-link: 0.85rem;
+
+            /* BUTTONS & CTAs - Mobile */
+            --fs-btn-hero: 0.875rem;
+        }
+    }
+
+    /* ========== EXTRA SMALL SCREENS ========== */
+    /* For devices smaller than 480px */
+    @media (max-width: 480px) {
+        :root {
+            /* HERO SECTION - Extra Small */
+            --fs-hero-title: 2.1rem;
+            --fs-hero-subtitle: 1.1rem;
+            --fs-hero-eyebrow: 0.6rem;
+
+            /* SECTION TITLES & HEADINGS - Extra Small */
+            --fs-section-title: 1.35rem;
+            --fs-section-title-impact: 1.5rem;
+            --fs-section-title-service: 1.5rem;
+
+            /* SECTION CONTENT - Extra Small */
+            --fs-section-head: 1.3rem;
+            --fs-section-body: 1rem;
+            --fs-section-label: 0.6rem;
+
+            /* SERVICE CARDS - Extra Small */
+            --fs-service-card-title: 1.25rem;
+            --fs-service-card-text: 1rem;
+            --fs-service-card-link: 0.8rem;
+
+            /* BUTTONS & CTAs - Extra Small */
+            --fs-btn-hero: 0.8rem;
+        }
+    }
+
+    /* ===========================
+   RESET / BASE
+    =========================== */
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    img {
+        max-width: 100%;
+        display: block;
+    }
+
+    html {
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+    }
+
+    body {
+        font-family: var(--font-body);
+        color: var(--clr-text-dark);
+        background: var(--clr-white);
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        text-rendering: optimizeLegibility;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        font-family: var(--font-display);
+        line-height: 1.15;
+    }
+
+    /* ===========================
+   HERO — VIDEO BACKGROUND
+    =========================== */
+    .hero-section {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        min-height: 600px;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+    }
+
+    .hero-video-wrap {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+    }
+
+    .hero-video-wrap video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .hero-video-fallback {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg,
+                #012f2c 0%,
+                #01403c 50%,
+                #01665f 100%);
+        z-index: -1;
+    }
+
+    .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to right,
+                rgba(1, 64, 60, 0.39) 0%,
+                rgba(1, 64, 60, 0.45) 60%,
+                rgba(1, 64, 60, 0.15) 100%);
+        z-index: 1;
+    }
+
+    .hero-bottom-fade {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 40px;
+        background: linear-gradient(to top, var(--clr-off-white), transparent);
+        z-index: 2;
+    }
+
+    @keyframes heroReveal {
+        0% {
+            opacity: 0;
+            transform: translateY(24px);
+        }
+
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 3;
+        padding: 0 clamp(2rem, 5vw, 8rem);
+        max-width: min(1600px, 96vw);
+        margin: 0 auto;
+        width: 100%;
+        padding-top: var(--navbar-height);
+        opacity: 0;
+        animation: heroReveal 1s ease forwards;
+        animation-delay: 2s;
+    }
+
+    .hero-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: var(--fs-hero-eyebrow);
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--clr-gold);
+        margin-bottom: 1.25rem;
+    }
+
+    .hero-eyebrow-line {
+        width: 32px;
+        height: 1px;
+        background: var(--clr-gold);
+    }
+
+    /* ═══ HERO HEADING WITH RESPONSIVE TYPOGRAPHY ═══ */
+    .hero-heading {
+        font-size: var(--fs-hero-title);
+        font-weight: 700;
+        color: var(--clr-white);
+        line-height: 1.08;
+        margin-bottom: 1.5rem;
+    }
+
+    .hero-heading span {
+        color: var(--clr-gold);
+    }
+
+    /* ═══ HERO SUBTEXT WITH RESPONSIVE TYPOGRAPHY ═══ */
+    .hero-subtext {
+        font-size: var(--fs-hero-subtitle);
+        color: rgba(255, 255, 255, 0.78);
+        line-height: 1.7;
+        margin-bottom: 2.5rem;
+        font-weight: 600;
+    }
+
+    .hero-cta-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        align-items: center;
+    }
+
+    /* ═══ HERO PRIMARY BUTTON WITH RESPONSIVE TYPOGRAPHY ═══ */
+    .btn-hero-primary {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: var(--clr-green-primary);
+        color: var(--clr-white);
+        font-family: var(--font-body);
+        font-size: var(--fs-btn-hero);
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        border: 2px solid var(--clr-green-light);
+        padding: clamp(0.7rem, 0.94vw, 1.05rem) clamp(1.5rem, 2.22vw, 2.8rem);
+        border-radius: 20px;
+        text-decoration: none;
+        transition: all var(--transition-base);
+    }
+
+    .btn-hero-primary:hover {
+        background: var(--clr-green-light);
+        border-color: var(--clr-green-light);
+        color: var(--clr-white);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(26, 107, 60, 0.4);
+    }
+
+    .btn-hero-outline {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: transparent;
+        color: var(--clr-white);
+        font-family: var(--font-body);
+        font-size: var(--fs-btn-hero);
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        border: 2px solid rgba(255, 255, 255, 0.45);
+        padding: clamp(0.7rem, 0.94vw, 1.05rem) clamp(1.5rem, 2.22vw, 2.8rem);
+        border-radius: 20px;
+        text-decoration: none;
+        transition: all var(--transition-base);
+    }
+
+    .btn-hero-outline:hover {
+        background: rgba(255, 255, 255, 0.12);
+        border-color: rgba(255, 255, 255, 0.75);
+        color: var(--clr-white);
+    }
+
+    .btn-hero-outline-gold {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: transparent;
+        color: var(--clr-black);
+        font-family: var(--font-body);
+        font-size: var(--fs-btn-hero);
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        border: 2px solid var(--clr-gold);
+        padding: clamp(0.7rem, 0.94vw, 1.05rem) clamp(1.5rem, 2.22vw, 2.8rem);
+        border-radius: 20px;
+        text-decoration: none;
+        transition: all var(--transition-base);
+    }
+
+    .btn-hero-outline-gold:hover {
+        background: transparent;
+        border-color: var(--clr-gold);
+        color: var(--clr-gold);
+    }
+
+    .hero-scroll-hint {
+        position: absolute;
+        bottom: 2.5rem;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 3;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.35rem;
+        color: rgba(255, 255, 255, 0.5);
+        font-size: 0.65rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+
+        0%,
+        100% {
+            transform: translateX(-50%) translateY(0);
+        }
+
+        50% {
+            transform: translateX(-50%) translateY(6px);
+        }
+    }
+
+    /* ===========================
+   SECTION SHARED
+    =========================== */
+    .section-padding {
+        padding: clamp(3rem, 5vw, 5.5rem) 0;
+    }
+
+    .section-label {
+        font-size: var(--fs-section-label);
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--clr-green-primary);
+        margin-bottom: 0.75rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .section-label::before {
+        content: '';
+        display: inline-block;
+        width: 24px;
+        height: 2px;
+        background: var(--clr-green-primary);
+        border-radius: 2px;
+    }
+
+    /* ═══ SECTION TITLE WITH RESPONSIVE TYPOGRAPHY ═══ */
+    .section-title {
+        font-size: var(--fs-section-title);
+        font-weight: 700;
+        color: var(--clr-green-dark);
+        line-height: 1.15;
+        margin-bottom: 1.25rem;
+    }
+
+    /* ═══ SECTION TITLE IMPACT WITH RESPONSIVE TYPOGRAPHY ═══ */
+    .section-title-impact {
+        font-size: var(--fs-section-title-impact);
+        font-weight: 700;
+        color: var(--clr-green-primary);
+        line-height: 1.15;
+        margin-bottom: 1.25rem;
+    }
+
+    /* ═══ SECTION TITLE SERVICE WITH RESPONSIVE TYPOGRAPHY ═══ */
+    .section-title-service {
+        font-size: var(--fs-section-title-service);
+        font-weight: 700;
+        color: var(--clr-green-primary);
+        line-height: 1.15;
+        margin-bottom: 1.25rem;
+    }
+
+    /* ═══ SECTION HEAD WITH RESPONSIVE TYPOGRAPHY ═══ */
+    .section-head {
+        font-size: var(--fs-section-head);
+        font-weight: 600;
+        color: var(--clr-gold);
+        line-height: 1.1;
+    }
+
+    .section-caption {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--clr-off-white);
+        line-height: 1.5;
+    }
+
+    /* ═══ SECTION BODY WITH RESPONSIVE TYPOGRAPHY ═══ */
+    .section-body {
+        font-size: var(--fs-section-body);
+        color: var(--clr-black);
+        line-height: var(--standard-spacing);
+        text-align: justify;
+    }
+
+    /* ===========================
+   SERVICES SECTION
+    =========================== */
+    .services-section {
+        background: var(--clr-cream);
+    }
+
+    .service-card {
+        background: var(--clr-white);
+        border-radius: 16px;
+        padding: 0;
+        height: 100%;
+        border: 1px solid rgba(0, 0, 0, 0.06);
+        transition: transform var(--transition-base), box-shadow var(--transition-base);
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .service-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 4px;
+        height: 100%;
+        background: var(--clr-green-primary);
+        transform: scaleY(0);
+        transform-origin: bottom;
+        transition: transform var(--transition-base);
+        z-index: 1;
+    }
+
+    .service-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 20px 48px rgba(26, 107, 60, 0.18);
+    }
+
+    /* Image wrapper — matches actual image ratio 700×500 */
+    .service-card .card-img-wrap {
+        width: 100%;
+        aspect-ratio: 700 / 500;
+        overflow: hidden;
+        flex-shrink: 0;
+    }
+
+    .service-card .card-img-top {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        display: block;
+    }
+
+    /* Body gets the padding instead of the card */
+    .service-card .card-body {
+        padding: clamp(1.25rem, 2vw, 2.5rem) clamp(1.25rem, 2vw, 2.5rem) clamp(1.5rem, 2.2vw, 2.8rem);
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .service-card-icon {
+        width: 56px;
+        height: 56px;
+        background: linear-gradient(135deg, var(--clr-green-primary), var(--clr-green-light));
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        color: var(--clr-white);
+        margin-bottom: 1.25rem;
+    }
+
+    /* ═══ SERVICE CARD TITLE WITH RESPONSIVE TYPOGRAPHY ═══ */
+    .service-card-title {
+        font-family: var(--font-display);
+        font-size: var(--fs-service-card-title);
+        font-weight: 700;
+        margin-bottom: 0.6rem;
+        color: var(--clr-green-primary);
+    }
+
+    /* ═══ SERVICE CARD TEXT WITH RESPONSIVE TYPOGRAPHY ═══ */
+    .service-card-text {
+        font-size: var(--fs-service-card-text);
+        color: var(--clr-text-dark);
+        line-height: var(--standard-spacing);
+        text-align: justify;
+    }
+
+    .service-card-text span {
+        font-size: var(--fs-service-card-text);
+        font-weight: 700;
+        font-style: italic;
+        color: var(--clr-text-dark);
+    }
+
+    /* ═══ SERVICE CARD LINK WITH RESPONSIVE TYPOGRAPHY ═══ */
+    .service-card-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        color: var(--clr-green-primary);
+        font-size: var(--fs-service-card-link);
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-decoration: none;
+        margin-top: auto;
+        padding-top: 1.25rem;
+        transition: gap var(--transition-base), color var(--transition-base);
+    }
+
+    .service-card-link:hover {
+        gap: 0.6rem;
+        color: var(--clr-gold);
+    }
+
+    .card-img-link {
+        display: block;
+        text-decoration: none;
+        overflow: hidden;
+    }
+
+    .card-img-link img {
+        transition: transform 0.4s ease;
+    }
+
+    .card-img-link:hover img {
+        transform: scale(1.05);
+    }
+
+    /* ===========================
+   ABOUT SECTION
+    =========================== */
+    .about-section {
+        background: var(--clr-white);
+    }
+
+    .about-image-wrap {
+        position: relative;
+        border-radius: 20px;
+        overflow: hidden;
+        aspect-ratio: 4/3;
+        background: linear-gradient(135deg, var(--clr-green-dark) 0%, var(--clr-green-primary) 100%);
+    }
+
+    .about-image-placeholder {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .about-image-placeholder i {
+        font-size: 5rem;
+        color: rgba(255, 255, 255, 0.2);
+    }
+
+    .about-badge {
+        position: absolute;
+        bottom: 1.5rem;
+        right: 1.5rem;
+        background: var(--clr-gold);
+        color: var(--clr-white);
+        padding: 0.75rem 1.25rem;
+        border-radius: 12px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-align: center;
+        line-height: 1.4;
+    }
+
+    .about-image-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to top, rgba(10, 35, 18, 0.5) 0%, transparent 60%);
+    }
+
+    /* ===========================
+   REVEAL ANIMATIONS
+    =========================== */
+    .reveal {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: revealIn 0.8s ease forwards;
+    }
+
+    .reveal-delay-1 {
+        animation-delay: 0.1s;
+    }
+
+    .reveal-delay-2 {
+        animation-delay: 0.2s;
+    }
+
+    @keyframes revealIn {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* ===========================
+   RESPONSIVE OPTIMIZATIONS
+    =========================== */
+    @media (max-width: 768px) {
+
+        /* Prevent text overflow on mobile */
+        .hero-heading {
+            word-break: break-word;
+            hyphens: auto;
+        }
+
+        .hero-subtext {
+            word-break: break-word;
+            hyphens: auto;
+        }
+
+        .section-title,
+        .section-title-impact,
+        .section-title-service {
+            word-break: break-word;
+            hyphens: auto;
+        }
+
+        .service-card-title {
+            word-break: break-word;
+            hyphens: auto;
+        }
+
+        .service-card-text {
+            text-align: left;
+        }
+
+        .section-body {
+            text-align: left;
+        }
+
+        /* Reduce hero section min-height on mobile */
+        .hero-section {
+            min-height: 500px;
+        }
+
+
+        /* Adjust button padding on mobile */
+        .btn-hero-primary,
+        .btn-hero-outline,
+        .btn-hero-outline-gold {
+            padding: 0.6rem 1.2rem;
+        }
+    }
+
+    @media (max-width: 480px) {
+
+        /* Extra spacing adjustments for very small screens */
+        .hero-heading {
+            margin-bottom: 1rem;
+        }
+
+        .hero-subtext {
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-cta-group {
+            gap: 0.75rem;
+        }
+
+        .btn-hero-primary,
+        .btn-hero-outline,
+        .btn-hero-outline-gold {
+            padding: 0.5rem 1rem;
+            white-space: nowrap;
+        }
+
+        .section-title,
+        .section-title-impact,
+        .section-title-service {
+            margin-bottom: 1rem;
+        }
+
+        .section-body {
+            margin-bottom: 1rem;
+        }
+
+        .service-card .card-body {
+            padding: 1rem;
+        }
+
+    }
+
+    /* Mobile text: visible on small screens, hidden on larger */
+    .text-mobile {
+        display: block;
+    }
+
+    .text-desktop {
+        display: none;
+    }
+
+    /* Desktop text: hidden on small screens, visible on larger */
+    @media (min-width: 768px) {
+        .text-mobile {
+            display: none;
+        }
+
+        .text-desktop {
+            display: block;
+        }
+    }
+
+    /* DYNAMIC MOBILE BREAK LOGIC */
+    .mobile-br {
+        display: none;
+    }
+
+    @media (max-width: 767px) {
+        .mobile-br {
+            display: inline;
+        }
+    }
+</style>
+
+<!-- ========== HERO SECTION ========== -->
+<section class="hero-section" id="home">
+    <div class="hero-video-wrap">
+        <div class="hero-video-fallback"></div>
+
+        <video id="heroVideo" autoplay muted loop playsinline preload="none">
+            <source src="assets/video/hero-bg.webm" type="video/webm" />
+        </video>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content container-xl">
+        <div class="row justify-content-center">
+            <div class="text-center">
+                <h1 class="hero-heading">
+                    Banking the <span>Everyday Filipino Hero</span>                </h1>
+                <p class="hero-subtext">
+                    Our goal is to reach as far across the Philippines 
+<br>– and as deep into its farthest-flung communities – 
+<br>until every Filipino has access to quality, compassionate banking.                </p>
+                <div class="hero-cta-group justify-content-center">
+                                            <a href="mission" class="btn-hero-primary">
+                            OUR MISSION <i class="bi bi-arrow-right"></i>
+                        </a>
+                                            <a href="story" class="btn-hero-primary">
+                            OUR STORY <i class="bi bi-arrow-right"></i>
+                        </a>
+                                            <a href="people" class="btn-hero-primary">
+                            Our PEOPLE <i class="bi bi-arrow-right"></i>
+                        </a>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+    function playHeroVideo() {
+        const heroVideo = document.getElementById('heroVideo');
+        if (!heroVideo) return;
+
+        heroVideo.play().catch(() => {
+            // Ignore autoplay interruptions or browser restrictions.
+        });
+    }
+
+    function setHeroVideo() {
+        const heroVideo = document.getElementById('heroVideo');
+        const source = heroVideo?.querySelector('source');
+
+        if (!heroVideo || !source) return;
+
+        const isMobile = window.innerWidth <= 768;
+        const videoDesktop = 'assets/video/hero-bg.webm';
+        const videoMobile = 'assets/video/back-video-home_1782800301.webm';
+        const targetSrc = isMobile ? videoMobile : videoDesktop;
+        const currentSrc = new URL(source.getAttribute('src') || '', window.location.href).pathname;
+        const nextSrc = new URL(targetSrc, window.location.href).pathname;
+
+        if (currentSrc !== nextSrc) {
+            source.setAttribute('src', targetSrc);
+            heroVideo.load();
+            heroVideo.addEventListener('canplaythrough', playHeroVideo, {
+                once: true
+            });
+            return;
+        }
+
+        playHeroVideo();
+    }
+
+    // Set initial video on page load
+    document.addEventListener('DOMContentLoaded', setHeroVideo);
+
+    // Update video on window resize
+    window.addEventListener('resize', setHeroVideo);
+</script>
+
+<!-- ========== OUR SERVICES SECTION ========== -->
+<section class="services-section section-padding" id="services" style="padding-top: 30px!important;">
+    <div class="container-xl">
+        <div class="row mb-4">
+            <div class="col-12 text-center">
+                <h2 class="section-title-service reveal reveal-delay-1">Our Services</h2>
+                 <p class="section-body mx-auto text-center reveal reveal-delay-2 text-mobile">
+                    We go where we are needed most, providing accessible and efficient capital and financial services
+                    at flexible terms to support you throughout your personal and professional journey.
+                </p>
+                <p class="section-body mx-auto text-center reveal reveal-delay-2 text-desktop">
+                    We go where we are needed most, providing accessible and efficient capital and financial services <br>
+                    at flexible terms to support you throughout your personal and professional journey.
+                </p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+                            <div class="col-12 col-sm-6 col-lg-4 reveal reveal-delay-1">
+                    <div class="service-card">
+
+                        <a href="loans" class="card-img-link">
+                            <div class="card-img-wrap">
+                                <img src="assets/images/our_service/viber_image_2026-07-14_09-08-40-147_1783994186.jpg"
+                                    class="card-img-top"
+                                    alt="Loans"
+                                    width="auto">
+                            </div>
+                        </a>
+
+                        <div class="card-body">
+                            <h5 class="service-card-title">Loans</h5>
+                            <p class="service-card-text">
+                                Designed to meet your needs at every stage. From family beginnings to business ventures and life changes, we are committed to see you through each milestone.                            </p>
+
+                            <a href="loans" class="service-card-link">
+                                Learn More <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-12 col-sm-6 col-lg-4 reveal reveal-delay-1">
+                    <div class="service-card">
+
+                        <a href="savings" class="card-img-link">
+                            <div class="card-img-wrap">
+                                <img src="assets/images/our_service/viber_image_2026-07-14_09-08-57-509_1783994186.jpg"
+                                    class="card-img-top"
+                                    alt="Savings"
+                                    width="auto">
+                            </div>
+                        </a>
+
+                        <div class="card-body">
+                            <h5 class="service-card-title">Savings</h5>
+                            <p class="service-card-text">
+                                Grow your hard-earned money safely and securely. Start the habit and build your future with us.                            </p>
+
+                            <a href="savings" class="service-card-link">
+                                Learn More <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-12 col-sm-6 col-lg-4 reveal reveal-delay-1">
+                    <div class="service-card">
+
+                        <a href="branches" class="card-img-link">
+                            <div class="card-img-wrap">
+                                <img src="assets/images/our_service/viber_image_2026-07-14_09-54-16-017_1783994186.jpg"
+                                    class="card-img-top"
+                                    alt="Branches"
+                                    width="auto">
+                            </div>
+                        </a>
+
+                        <div class="card-body">
+                            <h5 class="service-card-title">Locations</h5>
+                            <p class="service-card-text">
+                                29 offices strong and growing: From Quezon Province to Camarines Norte, we are bringing our <span>Bayanihan brand of banking</span> closer to you and your community.                            </p>
+
+                            <a href="branches" class="service-card-link">
+                                Learn More <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                    </div>
+    </div>
+</section>
+
+<!-- ========== OUR IMPACT SECTION ========== -->
+<section class="about-section section-padding" id="about">
+    <div class="container-xl">
+        <div class="row align-items-center g-5">
+
+            <div class="col-md-7 col-lg-7 reveal">
+                <!-- Carousel -->
+                <div id="mainCarousel" class="carousel slide shadow rounded overflow-hidden" data-bs-ride="carousel">
+
+                    <!-- Indicators -->
+                    <div class="carousel-indicators">
+                                                    <button type="button"
+                                data-bs-target="#mainCarousel"
+                                data-bs-slide-to="0"
+                                class="active">
+                            </button>
+                                                    <button type="button"
+                                data-bs-target="#mainCarousel"
+                                data-bs-slide-to="1"
+                                class="">
+                            </button>
+                                                    <button type="button"
+                                data-bs-target="#mainCarousel"
+                                data-bs-slide-to="2"
+                                class="">
+                            </button>
+                                                    <button type="button"
+                                data-bs-target="#mainCarousel"
+                                data-bs-slide-to="3"
+                                class="">
+                            </button>
+                                                    <button type="button"
+                                data-bs-target="#mainCarousel"
+                                data-bs-slide-to="4"
+                                class="">
+                            </button>
+                                                    <button type="button"
+                                data-bs-target="#mainCarousel"
+                                data-bs-slide-to="5"
+                                class="">
+                            </button>
+                                            </div>
+
+                    <!-- Slides -->
+                    <div class="carousel-inner">
+                                                    <div class="carousel-item active">
+                                <img
+                                    src="assets/images/crousel_impact/scholar.jpg"
+                                    class="d-block w-100"
+                                    alt="Community photo 0"
+                                    fetchpriority="high" />
+                            </div>
+                                                    <div class="carousel-item ">
+                                <img
+                                    src="assets/images/crousel_impact/scholar-2.jpg"
+                                    class="d-block w-100"
+                                    alt="Community photo 1"
+                                    fetchpriority="high" />
+                            </div>
+                                                    <div class="carousel-item ">
+                                <img
+                                    src="assets/images/crousel_impact/farmer.jpg"
+                                    class="d-block w-100"
+                                    alt="Community photo 2"
+                                     />
+                            </div>
+                                                    <div class="carousel-item ">
+                                <img
+                                    src="assets/images/crousel_impact/transportation.jpg"
+                                    class="d-block w-100"
+                                    alt="Community photo 3"
+                                     />
+                            </div>
+                                                    <div class="carousel-item ">
+                                <img
+                                    src="assets/images/crousel_impact/events.png"
+                                    class="d-block w-100"
+                                    alt="Community photo 4"
+                                     />
+                            </div>
+                                                    <div class="carousel-item ">
+                                <img
+                                    src="assets/images/crousel_impact/employee.jpg"
+                                    class="d-block w-100"
+                                    alt="Community photo 5"
+                                     />
+                            </div>
+                                            </div>
+
+                    <!-- Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-5 col-lg-5 our-impact reveal reveal-delay-2">
+                <h2 class="section-title-impact">Stories of Impact</h2>
+                
+                <!-- DYNAMIC SUBTITLE WITH MOBILE BREAK -->
+                <p class="section-head">
+                    Kwentong Bayani,<br class="mobile-br"> Kwentong Bayanihan                </p>
+
+                <p class="section-body" style="margin-bottom: 30px!important;">
+                    We are proud to stand with each one of our everyday heroes – in every life stage, through thick and thin – and help them reach their goals.                </p>
+                                    <a href="clients" class="btn-hero-outline-gold mb-3">
+                        Our Clients <i class="bi bi-arrow-right"></i>
+                    </a>
+                    <br>
+                                    <a href="scholars" class="btn-hero-outline-gold mb-3">
+                        Our Scholars <i class="bi bi-arrow-right"></i>
+                    </a>
+                    <br>
+                                    <a href="community" class="btn-hero-outline-gold mb-3">
+                        Our Community <i class="bi bi-arrow-right"></i>
+                    </a>
+                    <br>
+                            </div>
+        </div>
+    </div>
+</section>
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // ── Modal open/close ──
+  function openModal(id) {
+    const modal = document.getElementById(id);
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => {
+      const inp = modal.querySelector('input, select');
+      if (inp) inp.focus();
+    }, 350);
+  }
+
+  function closeModal(id) {
+    document.getElementById(id).classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  // Close modals & menus on Escape
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      topItems.forEach(i => i.classList.remove('open'));
+      closeMobileMenu();
+      closeModal('searchModal');
+    }
+  });
+
+  // ── Navbar scroll effect ──
+  const navbar = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 20);
+  }, {
+    passive: true
+  });
+
+  // ── Desktop Dropdown (click-based) ──
+  const topItems = document.querySelectorAll('.nav-links > li');
+
+  topItems.forEach(item => {
+    const trigger = item.querySelector(':scope > a');
+    const dropdown = item.querySelector(':scope > .dropdown');
+    if (!trigger || !dropdown) return;
+
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      const isOpen = item.classList.contains('open');
+      topItems.forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Sub-dropdown click
+  document.querySelectorAll('.dropdown li').forEach(li => {
+    const subTrigger = li.querySelector(':scope > a');
+    const subDrop = li.querySelector(':scope > .sub-dropdown');
+    if (!subTrigger || !subDrop) return;
+
+    subTrigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const isOpen = li.classList.contains('open');
+      li.closest('.dropdown').querySelectorAll('li').forEach(i => i.classList.remove('open'));
+      if (!isOpen) li.classList.add('open');
+    });
+  });
+
+  // Close dropdowns when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.nav-links')) {
+      topItems.forEach(i => i.classList.remove('open'));
+    }
+  });
+
+  // ── Hamburger / Mobile Menu ──
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const mobileBackdrop = document.getElementById('mobileBackdrop');
+
+  function openMobileMenu() {
+    hamburger.classList.add('open');
+    hamburger.setAttribute('aria-expanded', 'true');
+    mobileBackdrop.style.display = 'block';
+    mobileMenu.style.display = 'flex';
+    mobileMenu.style.pointerEvents = 'all';
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        mobileMenu.classList.add('open');
+        mobileBackdrop.classList.add('open');
+      });
+    });
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeMobileMenu() {
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    mobileMenu.classList.remove('open');
+    mobileBackdrop.classList.remove('open');
+    document.body.style.overflow = '';
+    setTimeout(() => {
+      mobileMenu.style.display = 'none';
+      mobileMenu.style.pointerEvents = '';
+      mobileBackdrop.style.display = 'none';
+    }, 300);
+  }
+
+  hamburger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    hamburger.classList.contains('open') ? closeMobileMenu() : openMobileMenu();
+  });
+
+  mobileBackdrop.addEventListener('click', closeMobileMenu);
+
+  // ── Mobile accordion toggles ──
+  document.querySelectorAll('.mobile-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.mobile-item');
+      const panel = item.querySelector('.mobile-dropdown');
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+      document.querySelectorAll('.mobile-toggle').forEach(b => {
+        b.setAttribute('aria-expanded', 'false');
+        b.closest('.mobile-item').querySelector('.mobile-dropdown').classList.remove('open');
+      });
+
+      if (!isOpen) {
+        btn.setAttribute('aria-expanded', 'true');
+        panel.classList.add('open');
+      }
+    });
+  });
+
+  document.querySelectorAll('.mobile-sub-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const panel = btn.nextElementSibling;
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+      btn.closest('.mobile-dropdown').querySelectorAll('.mobile-sub-toggle').forEach(b => {
+        b.setAttribute('aria-expanded', 'false');
+        if (b.nextElementSibling) b.nextElementSibling.classList.remove('open');
+      });
+
+      if (!isOpen) {
+        btn.setAttribute('aria-expanded', 'true');
+        panel.classList.add('open');
+      }
+    });
+  });
+
+  // ── Scroll reveal ──
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        revealObserver.unobserve(e.target);
+      }
+    });
+  }, {
+    threshold: 0.10
+  });
+
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+</script><!-- ========== FOOTER ========== -->
+<footer>
+  <div class="footer-top">
+    <!-- BRAND -->
+    <div class="footer-brand mb-3">
+      <img src="assets/bbnk-icon/BB_Logo_White.png" alt="Bayanihan Bank"
+        class="footer-logo-img" />
+      <div class="footer-socials">
+        <a class="social-icon" href="https://www.linkedin.com/company/bayanihan-bank/about/" target="_blank" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a class="social-icon" href="https://www.facebook.com/BayanihanBank" target="_blank" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+          </svg>
+        </a>
+        <a class="social-icon" href="https://www.tiktok.com/@bayanihan.bank?is_from_webapp=1&sender_device=pc" target="_blank" aria-label="Tiktok">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-tiktok" viewBox="0 0 16 16">
+            <path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <details class="footer-details" open>
+        <summary>
+          <svg class="footer-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="2,4 6,8 10,4"></polyline>
+          </svg>
+        </summary>
+        <div class="footer-details-content">
+          <ul>
+            <li><a href="mission">About Us</a></li>
+            <li><a href="branches">Locations</a></li>
+            <li><a href="#" class="footer-contact-trigger" data-bs-toggle="modal" data-bs-target="#contactModal">Contact Us</a></li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <details class="footer-details" open>
+        <summary>
+          <svg class="footer-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="2,4 6,8 10,4"></polyline>
+          </svg>
+        </summary>
+        <div class="footer-details-content">
+          <ul>
+            <li><a href="balitang-bayanihan">Stay Informed</a></li>
+            <li><a href="careers">Career Opportunities</a></li>
+            <li><a href="holiday-schedule">Holiday Schedule</a></li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <!-- LEGAL -->
+    <div class="footer-col">
+      <details class="footer-details" open>
+        <summary>
+          <svg class="footer-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="2,4 6,8 10,4"></polyline>
+          </svg>
+        </summary>
+        <div class="footer-details-content">
+          <ul>
+            <li><a href="data-privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER BOTTOM ========== -->
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+
+      <!-- Regulatory Badge Images -->
+      <div class="footer-reg-badges">
+        <img src="assets/images/footer/npc_img.png" alt="DPO/DPS Registered" class="footer-reg-img" />
+        
+        <!-- for new additional image logo uncomment this line
+        <img src="assets/images/footer/npc_img.png" alt="DPO/DPS Registered" class="footer-reg-img" /> -->
+        
+              </div>
+
+      <!-- Regulatory Text -->
+      <div class="footer-reg-text">
+        <p>Bayanihan Bank is an active member of <a href="https://www.bancnetonline.com" target="_blank" rel="noopener noreferrer">BancNet</a></p>
+                <p>Bayanihan Bank is regulated by the Bangko Sentral ng Pilipinas &nbsp;
+          <a href="https://www.bsp.gov.ph" target="_blank" rel="noopener noreferrer">https://www.bsp.gov.ph</a>
+        </p>
+      </div>
+
+      <!-- Copyright -->
+      <span class="copyright">&#169; 2026 Bayanihan Bank Inc.</span>
+
+    </div>
+  </div>
+</footer>
+
+<!-- ========== CONTACT US MODAL ========== -->
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content contact-modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header contact-modal-header">
+        <!-- Icon Box -->
+        <div class="contact-modal-icon-box">
+          <i class="bi bi-link-45deg" style="font-size: 2.5rem; color: white"></i>
+        </div>
+        <!-- Title Group -->
+        <div class="contact-modal-title-group">
+          <h5 class="modal-title" id="contactModalLabel">Get in Touch</h5>
+          <div class="contact-modal-badge">
+            <span class="contact-modal-badge-dot"></span>
+            We'd love to hear from you
+          </div>
+        </div>
+        <!-- Close -->
+        <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--clr-gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <style>
+          .btn-close-custom {
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s ease;
+          }
+          .btn-close-custom:hover {
+            transform: scale(1.1);
+          }
+        </style>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="modal-body contact-modal-body">
+        <p class="contact-section-title">Ways to Reach Us</p>
+        <div class="contact-section-divider"></div>
+
+        <div class="contact-items-list">
+
+          <!-- Email Card -->
+          <a href="mailto:concerns@bayanihanbank.com" class="contact-item-card">
+            
+            <div class="contact-item-icon-wrap">
+              <i class="bi bi-envelope-fill"></i>
+            </div>
+            <div class="contact-item-content">
+              <p class="contact-item-label">Email Us</p>
+              <p class="contact-item-value">concerns@bayanihanbank.com</p>
+            </div>
+            <svg class="contact-item-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+
+          <!-- Facebook Card -->
+          <a href="https://www.facebook.com/BayanihanBank" target="_blank" class="contact-item-card">
+            
+            <div class="contact-item-icon-wrap">
+              <i class="bi bi-facebook"></i>
+            </div>
+            <div class="contact-item-content">
+              <p class="contact-item-label">Facebook Page</p>
+              <p class="contact-item-value">www.facebook.com/BayanihanBank</p>
+            </div>
+            <svg class="contact-item-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+
+          <!-- LinkedIn Card -->
+          <a href="https://www.linkedin.com/company/bayanihan-bank/about/" target="_blank" class="contact-item-card">
+            
+            <div class="contact-item-icon-wrap">
+              <i class="bi bi-linkedin"></i>
+            </div>
+            <div class="contact-item-content">
+              <p class="contact-item-label">LinkedIn</p>
+              <p class="contact-item-value">www.linkedin.com/company/bayanihan-bank</p>
+            </div>
+            <svg class="contact-item-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>

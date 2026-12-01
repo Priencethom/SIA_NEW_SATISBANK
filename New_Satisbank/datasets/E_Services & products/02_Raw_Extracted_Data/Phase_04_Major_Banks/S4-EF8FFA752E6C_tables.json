@@ -1,0 +1,275 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Fees & Charges",
+    "Rows": [
+      [
+        "Monthly Interest Rate",
+        "3.00%"
+      ],
+      [
+        "Retail Monthly Effective Interest Rate",
+        "3.00%"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Fees & Charges",
+    "Rows": [
+      [
+        "First Year Membership Fee",
+        "WAIVED"
+      ],
+      [
+        "Cash Advance Fee",
+        "₱200 / US$3"
+      ],
+      [
+        "Late Payment Fee",
+        "₱1,000 / US$20 or the unpaid minimum amount due, whichever is lower"
+      ],
+      [
+        "Over Limit",
+        "₱600/US$12 to be charged at any time when the outstanding balance plus unbilled installment exceeds the permanent credit limit. The Over Limit Fee will be charged once within the statement cycle."
+      ],
+      [
+        "Card Replacement Fee",
+        "₱500 / US$10 ₱1,000 for RCBC Visa Infinite and RCBC World Mastercard"
+      ],
+      [
+        "Refund Processing Fee",
+        "₱150 / US$3 for every refund request of any overpayment"
+      ],
+      [
+        "Returned Check Fee",
+        "₱1,500 / US$30"
+      ],
+      [
+        "Re-Print Fee",
+        "₱100 for every re-print of paper statement"
+      ],
+      [
+        "Bank Certification Fee",
+        "₱150 / US$3 per copy including delivery fee"
+      ],
+      [
+        "Invoice Retrieval Fee",
+        "₱300 / US$6"
+      ],
+      [
+        "Dormancy Fee",
+        "₱200 per month to be charged to: a) active accounts with negative balances and no activity for 24 months, b) blocked/closed accounts with negative balances and no activity for 3 months"
+      ],
+      [
+        "InstaCard Cancellation Fee",
+        "₱300 / US$10"
+      ],
+      [
+        "Unli Installment Processing Fee",
+        "If done via the RCBC Pulz app: None. Subject to the prevailing interest rate. Effective October 30, 2026 , all Unli 0% and Unli Installment conversions will only be processed through the RCBC Pulz app. Conversions will no longer be available via customer service hotline or web forms."
+      ],
+      [
+        "Unli 0% Processing Fee",
+        "If done via the RCBC Pulz app • ₱100 for each transaction below ₱10,000; or • ₱200 for each transaction amounting to ₱10,000 - below ₱20,000 • 1% of the transaction amount for purchases ₱20,000 and up Effective October 30, 2026 , all Unli 0% and Unli Installment conversions will only be processed through the RCBC Pulz app. Conversions will no longer be available via customer service hotline or web forms."
+      ],
+      [
+        "UnliPay Processing Fee",
+        "3% of the transaction amount or ₱50, whichever is higher"
+      ],
+      [
+        "InstaCash Processing Fee",
+        "• ₱500 • A reprocessing fee of ₱150 if with error in Recipient Account details Not available for Corporate Accounts & Dollar Mastercard)"
+      ],
+      [
+        "Balance Transfer Processing Fee",
+        "₱500 (Facility not available for Corporate Accounts & Dollar Mastercard)"
+      ],
+      [
+        "Balance Conversion Processing Fee",
+        "₱500 (Facility not available for Corporate Accounts & Dollar Mastercard)"
+      ],
+      [
+        "Installment Pre-Termination Fee",
+        "5% of the unpaid principal amount or ₱500, whichever is higher"
+      ],
+      [
+        "Quasi-Cash Fee (for products like money transfer, prepaid card/virtual account loading, tax payments, securities investments, etc.)",
+        "5% of the amount transacted. For the list of quasi cash merchant categories, click here ."
+      ],
+      [
+        "Gaming / Casino Service Fee",
+        "5% of every transaction or ₱1,000/US$25  whichever is higher"
+      ],
+      [
+        "Service Fee for Foreign Currency Transactions",
+        "For Peso Cards, all foreign currency transactions which are charged using the local currency shall be converted to Philippine Peso subject to a Service Fee of 3.5% which represents the Mastercard/Visa/JCB/UnionPay assessment fees and the Bank's service fee.   Transactions in Australian Dollar, Canadian Dollar, Euro, Hong Kong Dollar, Japanese Yen, Korean Won, Singapore Dollar, Thailand Baht, UK Pound Sterling, and US Dollar shall be converted to Philippine Peso using the foreign exchange selling rate of Rizal Commercial Banking Corporation on transaction posting date.  All other transaction denominations other than the aforementioned shall be converted using the Mastercard/Visa/JCB/UnionPay currency conversion rate on transaction posting date. For foreign currency transactions converted to Philippine Peso at point of sale, whether executed in the Philippines, abroad or online, a  Foreign Currency Conversion Service Fee of 2.25% shall be applied to transactions amounting to ₱1,000 and up, or its foreign currency equivalent. For Dollar Cards, all foreign currency transactions which are charged using the local currency shall be converted to US Dollar subject to a Service Fee of 3.5% which represents the Mastercard assessment fees and the Bank's service fee. For foreign currency transactions converted to US Dollar at point of sale, whether executed in the Philippines, abroad, or online, a Foreign Currency Conversion Service Fee of 2.25% shall be applied to transactions amounting to US$20 and up, or its foreign currency equivalent."
+      ],
+      [
+        "Minimum Amount Due",
+        "(Total Statement Balance – Transactions Posted on the Current Statement - Amount Past Due – Current Late Charge) * 3% + (Amount Past Due + Current Late Charge + Current Over Limit Amount) OR ₱500/US$15 (for Dollar Cards) whichever is higher. For Peso Cards For Minimum Amount Due between Php500 – Php1,000, the Minimum Amount Due will be rounded down to the nearest multiple of Php100. For Minimum Amount Due between Php1,000 – Php3,000, the Minimum Amount Due will be rounded down to the nearest multiple of Php500. For Minimum Amount Due above Php3,000, the Minimum Amount Due will be rounded down to the nearest multiple of Php1,000. For Dollar Cards For Minimum Amount Due between US$15 – US$100, the Minimum Amount Due will be rounded down to the nearest multiple of US$1. For Minimum Amount Due above US$100, the Minimum Amount Due will be rounded down to the nearest multiple of US$10."
+      ],
+      [
+        "If you pay any amount less than the Closing Balance/Total Amount Due or make a cash advance transaction, interest charge at the interest rate of your card will be computed on the Daily Outstanding Balance of your account (including any fixed monthly installment amount/s) from the date of the transactions until the end of the current statement period."
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": "Fees & Charges",
+    "Rows": [
+      [
+        "Purchase or Principal Amount",
+        "P20,000"
+      ],
+      [
+        "Payment Amount",
+        "5% of total outstanding balance rounded-off to the nearest peso"
+      ],
+      [
+        "Payment Timing",
+        "25 day after statement date"
+      ],
+      [
+        "Monthly Effective Interest Rate",
+        "3.00%"
+      ]
+    ]
+  },
+  {
+    "Table": 4,
+    "Heading": "Fees & Charges",
+    "Rows": [
+      [
+        "Month",
+        "Outstanding Principal",
+        "Interest",
+        "Payment",
+        "Outstanding Balance"
+      ],
+      [
+        "1",
+        "P20,000.00",
+        "-",
+        "-",
+        "P20,000.00"
+      ],
+      [
+        "2",
+        "P20,000.00",
+        "P575.00",
+        "P1,000.00",
+        "P19,575.00"
+      ],
+      [
+        "3",
+        "P19,000.00",
+        "P581.38",
+        "P979.00",
+        "P19,177.38"
+      ],
+      [
+        "4",
+        "P18,596.00",
+        "P587.79",
+        "P959.00",
+        "P18,806.16"
+      ],
+      [
+        "5",
+        "P18,218.38",
+        "P558.54",
+        "P941.00",
+        "P18,423.70"
+      ],
+      [
+        "6",
+        "P17,865.16",
+        "P564.68",
+        "P922.00",
+        "P18,066.38"
+      ]
+    ]
+  },
+  {
+    "Table": 5,
+    "Heading": "Fees & Charges",
+    "Rows": [
+      [
+        "Cash Advance Amount",
+        "P20,000"
+      ],
+      [
+        "Cash Advance Fee",
+        "P200"
+      ],
+      [
+        "Payment Amount",
+        "5% of total outstanding balance rounded-off to the nearest peso"
+      ],
+      [
+        "Payment Timing",
+        "25 day after statement date"
+      ],
+      [
+        "Monthly Effective Interest Rate",
+        "3.16%"
+      ]
+    ]
+  },
+  {
+    "Table": 6,
+    "Heading": "Fees & Charges",
+    "Rows": [
+      [
+        "Month",
+        "Outstanding Principal",
+        "Interest & Fees",
+        "Payment",
+        "Outstanding Balance"
+      ],
+      [
+        "1",
+        "P20,000.00",
+        "P806.00",
+        "-",
+        "P20,806.00"
+      ],
+      [
+        "2",
+        "P20,000.00",
+        "P598.17",
+        "P1,041.00",
+        "P20,363.17"
+      ],
+      [
+        "3",
+        "P19,565.00",
+        "P604.78",
+        "P1,019.00",
+        "P19,948.95"
+      ],
+      [
+        "4",
+        "P19,144.17",
+        "P611.43",
+        "P998.00",
+        "P19,562.38"
+      ],
+      [
+        "5",
+        "P18,750.95",
+        "P581.00",
+        "P979.00",
+        "P19,164.38"
+      ],
+      [
+        "6",
+        "P18,383.38",
+        "P587.38",
+        "P959.00",
+        "P18,792.76"
+      ]
+    ]
+  }
+]

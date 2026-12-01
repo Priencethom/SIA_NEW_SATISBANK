@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.aub.com.ph/deposit/timeDeposit",
+  "Bank_IDs": [
+    "SB-002"
+  ],
+  "Source_Keys": [
+    "P6|WB-AUB"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "8e50044b76123ad3014c69ff9113f3530045297afb864219ff0b1022fd78326f"
+  ],
+  "Evidence_ID": "HTTP10-22F5C3C2DB939D85",
+  "Access_UTC": "2026-11-29T10:27:42.440395+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.aub.com.ph/deposit/timeDeposit",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-22F5C3C2DB939D85.html",
+  "Archive_SHA256": "b546ee06c586d21266fb99c406802a232779291caab3aa2dcbd506b3f4d41ada",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-22F5C3C2DB939D85.txt",
+  "Text_SHA256": "64fc7b2029d0032c64d4de91b7df7e3d3ab21f10d7d88a70c00da448a45e0730",
+  "Bytes": 48592,
+  "Text_Characters": 4203,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

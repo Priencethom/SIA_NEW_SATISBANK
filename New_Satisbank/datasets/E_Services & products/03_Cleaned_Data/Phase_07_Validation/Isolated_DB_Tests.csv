@@ -1,0 +1,5 @@
+Test,Result,Meaning
+All canonical banks/products/claims satisfy isolated PK/FKs,PASS,"Logical schema relationships, not liveMySQL engine/DDL equivalence"
+Duplicate fact PK rejected,PASS,Negative integrity test
+Cross-bank product FK rejected,PASS,Negative ownership test
+Unknown product FK rejected,PASS,Negative foreign-key test

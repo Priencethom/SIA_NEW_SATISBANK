@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.bdo.com.ph/bdonetworkbank/deposits",
+  "Bank_IDs": [
+    "SB-006"
+  ],
+  "Source_Keys": [
+    "P4|W4B-9948FAB7D6C6"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "a1e10164ca95fc793e96e3ca895f214fb3aa3e396512e246026516e092cc7200"
+  ],
+  "Evidence_ID": "HTTP10-2F33C53BDFE937F6",
+  "Access_UTC": "2026-11-29T10:27:51.217570+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bdo.com.ph/bdonetworkbank/deposits",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sat, 28 Nov 2026 00:00:09 GMT",
+  "HTTP_ETag": "\"88bee-6614adc305414-gzip\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-2F33C53BDFE937F6.html",
+  "Archive_SHA256": "9f55c020f973f89a481081f3af396afdaf59401f993982d3528da1613fbc9603",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-2F33C53BDFE937F6.txt",
+  "Text_SHA256": "ca774c7fb0b01bf7720bc9b589fe7edf72771ec11dbd2635c90ca680eb1373b3",
+  "Bytes": 561075,
+  "Text_Characters": 18889,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

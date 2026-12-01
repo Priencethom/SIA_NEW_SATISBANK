@@ -1,0 +1,40 @@
+check,status,detail
+provisional_banks staged row count,PASS,49
+provisional_services staged row count,PASS,15
+observed_localities staged row count,PASS,48
+synthetic_customer_survey_responses staged row count,PASS,500
+customer_reviews_synthetic staged row count,PASS,392
+bsp_secondary_data staged row count,PASS,81
+bank_rankings staged row count,PASS,34
+bank_satisfaction_summary staged row count,PASS,49
+bank_sentiment_summary staged row count,PASS,49
+customer_banking_preferences staged row count,PASS,500
+customer_digital_banking staged row count,PASS,350
+customer_loyalty staged row count,PASS,350
+customer_satisfaction_metrics staged row count,PASS,500
+customer_service_quality staged row count,PASS,350
+customer_trust_security staged row count,PASS,350
+existing_client_responses staged row count,PASS,350
+prospective_client_responses staged row count,PASS,150
+service_satisfaction_summary staged row count,PASS,28
+respondent_service_links staged row count,PASS,2591
+all staged foreign keys valid,PASS,
+SQLite integrity,PASS,
+cs10_demo_bank_profile view count,PASS,49
+cs10_demo_rankings view count,PASS,34
+cs10_official_context view count,PASS,81
+cs10_demo_existing_satisfaction view count,PASS,345
+cs10_demo_reviews view count,PASS,392
+cs10_demo_preferences view count,PASS,500
+all 49 demo banks accessible,PASS,
+comparison query supports selected IDs,PASS,
+prospective excluded from satisfaction,PASS,
+no operational recommendation data,PASS,
+secondary facts not joinable as customer banks,PASS,
+unverified records absent from stage,PASS,
+invalid respondent FK rejected,PASS,
+rollback preserves links,PASS,
+second import blocked (no duplication),PASS,
+second attempt preserves survey rows,PASS,
+transaction rollback restores ranks,PASS,
+missing digital ratings remain NULL,PASS,

@@ -1,0 +1,3738 @@
+[
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Savings Account Plus",
+    "Product ID": "PRD-0268",
+    "Registry Key": "SB-004|savingsaccountplus",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Savings Account with Passbook",
+    "Product ID": "PRD-0269",
+    "Registry Key": "SB-004|savingsaccountwithpassbook",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Savings Account with ATM Debit Card",
+    "Product ID": "PRD-0025",
+    "Registry Key": "SB-004|savingsaccountwithatmdebitcard",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "SikapPinoy",
+    "Product ID": "PRD-0270",
+    "Registry Key": "SB-004|sikappinoy",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Junior Smart Savers",
+    "Product ID": "PRD-0271",
+    "Registry Key": "SB-004|juniorsmartsavers",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "US Dollar Savings Account",
+    "Product ID": "PRD-0272",
+    "Registry Key": "SB-004|usdollarsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Euro Savings Account",
+    "Product ID": "PRD-0273",
+    "Registry Key": "SB-004|eurosavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Yuan Savings Account",
+    "Product ID": "PRD-0274",
+    "Registry Key": "SB-004|yuansavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Mastercard EMV Debit Card",
+    "Product ID": "PRD-0275",
+    "Registry Key": "SB-004|mastercardemvdebitcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Auto Loan",
+    "Product ID": "PRD-0276",
+    "Registry Key": "SB-004|autoloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Home Loan",
+    "Product ID": "PRD-0277",
+    "Registry Key": "SB-004|homeloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Salary Loan",
+    "Product ID": "PRD-0026",
+    "Registry Key": "SB-004|salaryloan",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "BankCom Classic Mastercard",
+    "Product ID": "PRD-0027",
+    "Registry Key": "SB-004|bankcomclassicmastercard",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "BankCom Gold Mastercard",
+    "Product ID": "PRD-0278",
+    "Registry Key": "SB-004|bankcomgoldmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "BankCom Platinum Mastercard",
+    "Product ID": "PRD-0279",
+    "Registry Key": "SB-004|bankcomplatinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "BankCom World Mastercard",
+    "Product ID": "PRD-0280",
+    "Registry Key": "SB-004|bankcomworldmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Cash Installment Card",
+    "Product ID": "PRD-0281",
+    "Registry Key": "SB-004|cashinstallmentcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "#SaveUp",
+    "Product ID": "PRD-0007",
+    "Registry Key": "SB-009|saveup",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "#MySaveUp",
+    "Product ID": "PRD-0282",
+    "Registry Key": "SB-009|mysaveup",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Jumpstart",
+    "Product ID": "PRD-0283",
+    "Registry Key": "SB-009|jumpstart",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Jumpstart Savings",
+    "Product ID": "PRD-0284",
+    "Registry Key": "SB-009|jumpstartsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Maxi-Saver",
+    "Product ID": "PRD-0285",
+    "Registry Key": "SB-009|maxisaver",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Maxi One",
+    "Product ID": "PRD-0286",
+    "Registry Key": "SB-009|maxione",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Regular Checking",
+    "Product ID": "PRD-0287",
+    "Registry Key": "SB-009|regularchecking",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Pamana Padala",
+    "Product ID": "PRD-0288",
+    "Registry Key": "SB-009|pamanapadala",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Pamana Savings",
+    "Product ID": "PRD-0289",
+    "Registry Key": "SB-009|pamanasavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "US Dollar Savings (USD)",
+    "Product ID": "PRD-0290",
+    "Registry Key": "SB-009|usdollarsavingsusd",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Direct Deposit US Pension with Passbook",
+    "Product ID": "PRD-0291",
+    "Registry Key": "SB-009|directdeposituspensionwithpassbook",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Regular Savings",
+    "Product ID": "PRD-0292",
+    "Registry Key": "SB-009|regularsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Personal Loan",
+    "Product ID": "PRD-0008",
+    "Registry Key": "SB-009|bpipersonalloan",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Auto Loan",
+    "Product ID": "PRD-0293",
+    "Registry Key": "SB-009|bpiautoloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Housing Loan",
+    "Product ID": "PRD-0294",
+    "Registry Key": "SB-009|bpihousingloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Signature Card",
+    "Product ID": "PRD-0295",
+    "Registry Key": "SB-009|bpisignaturecard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Robinsons Cashback Card",
+    "Product ID": "PRD-0296",
+    "Registry Key": "SB-009|robinsonscashbackcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Platinum Rewards Card",
+    "Product ID": "PRD-0297",
+    "Registry Key": "SB-009|bpiplatinumrewardscard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Gold Rewards Card",
+    "Product ID": "PRD-0298",
+    "Registry Key": "SB-009|bpigoldrewardscard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Amore Cashback Card",
+    "Product ID": "PRD-0299",
+    "Registry Key": "SB-009|bpiamorecashbackcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Rewards Card",
+    "Product ID": "PRD-0009",
+    "Registry Key": "SB-009|bpirewardscard",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Petron BPI Card",
+    "Product ID": "PRD-0300",
+    "Registry Key": "SB-009|petronbpicard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Edge Card",
+    "Product ID": "PRD-0301",
+    "Registry Key": "SB-009|bpiedgecard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Family Credit Card",
+    "Product ID": "PRD-0302",
+    "Registry Key": "SB-009|bpifamilycreditcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Corporate Card",
+    "Product ID": "PRD-0303",
+    "Registry Key": "SB-009|bpicorporatecard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI eCredit Card",
+    "Product ID": "PRD-0304",
+    "Registry Key": "SB-009|bpiecreditcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Omni Card",
+    "Product ID": "PRD-0305",
+    "Registry Key": "SB-009|bpiomnicard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Free+ Card",
+    "Product ID": "PRD-0306",
+    "Registry Key": "SB-009|bpifreecard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Debit Mastercard",
+    "Product ID": "PRD-0307",
+    "Registry Key": "SB-009|bpidebitmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Regular Savings",
+    "Product ID": "PRD-0308",
+    "Registry Key": "SB-016|regularsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Passbook Savings",
+    "Product ID": "PRD-0309",
+    "Registry Key": "SB-016|passbooksavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Passbook Savings with Debit Card",
+    "Product ID": "PRD-0310",
+    "Registry Key": "SB-016|passbooksavingswithdebitcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Kiddie Savings",
+    "Product ID": "PRD-0311",
+    "Registry Key": "SB-016|kiddiesavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Regular Checking",
+    "Product ID": "PRD-0312",
+    "Registry Key": "SB-016|regularchecking",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Cheque Max",
+    "Product ID": "PRD-0313",
+    "Registry Key": "SB-016|chequemax",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "ChequeMax Rewards",
+    "Product ID": "PRD-0314",
+    "Registry Key": "SB-016|chequemaxrewards",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Super Checking",
+    "Product ID": "PRD-0315",
+    "Registry Key": "SB-016|superchecking",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Super Saver",
+    "Product ID": "PRD-0316",
+    "Registry Key": "SB-016|supersaver",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "US Dollar SuperSaver",
+    "Product ID": "PRD-0317",
+    "Registry Key": "SB-016|usdollarsupersaver",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "US Dollar Savings",
+    "Product ID": "PRD-0318",
+    "Registry Key": "SB-016|usdollarsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Chinese Yuan Savings",
+    "Product ID": "PRD-0319",
+    "Registry Key": "SB-016|chineseyuansavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Euro Savings**",
+    "Product ID": "PRD-0320",
+    "Registry Key": "SB-016|eurosavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Japanese Yen Savings**",
+    "Product ID": "PRD-0321",
+    "Registry Key": "SB-016|japaneseyensavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Singaporean Dollar Savings**",
+    "Product ID": "PRD-0322",
+    "Registry Key": "SB-016|singaporeandollarsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "British Pound Savings Account",
+    "Product ID": "PRD-0323",
+    "Registry Key": "SB-016|britishpoundsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Australian Dollar Savings Account",
+    "Product ID": "PRD-0324",
+    "Registry Key": "SB-016|australiandollarsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Hongkong Dollar Savings Account",
+    "Product ID": "PRD-0325",
+    "Registry Key": "SB-016|hongkongdollarsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "New Zealand Dollar Savings Account",
+    "Product ID": "PRD-0326",
+    "Registry Key": "SB-016|newzealanddollarsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Peso Time Deposit",
+    "Product ID": "PRD-0327",
+    "Registry Key": "SB-016|pesotimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Online Peso Time Deposit",
+    "Product ID": "PRD-0328",
+    "Registry Key": "SB-016|onlinepesotimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Long Term PhP Time Deposit",
+    "Product ID": "PRD-0329",
+    "Registry Key": "SB-016|longtermphptimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "USD Time Deposit",
+    "Product ID": "PRD-0330",
+    "Registry Key": "SB-016|usdtimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Personal Loan",
+    "Product ID": "PRD-0331",
+    "Registry Key": "SB-016|personalloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Auto Loan",
+    "Product ID": "PRD-0332",
+    "Registry Key": "SB-016|autoloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Home Loan",
+    "Product ID": "PRD-0333",
+    "Registry Key": "SB-016|homeloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Platinum Mastercard",
+    "Product ID": "PRD-0334",
+    "Registry Key": "SB-016|platinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Priority Visa Infinite",
+    "Product ID": "PRD-0335",
+    "Registry Key": "SB-016|priorityvisainfinite",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "foodpanda Visa",
+    "Product ID": "PRD-0336",
+    "Registry Key": "SB-016|foodpandavisa",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Visa Platinum",
+    "Product ID": "PRD-0337",
+    "Registry Key": "SB-016|visaplatinum",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "EveryDay Titanium Mastercard",
+    "Product ID": "PRD-0338",
+    "Registry Key": "SB-016|everydaytitaniummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "JCB Gold",
+    "Product ID": "PRD-0339",
+    "Registry Key": "SB-016|jcbgold",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Dolce Vita Titanium Mastercard",
+    "Product ID": "PRD-0340",
+    "Registry Key": "SB-016|dolcevitatitaniummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "EastWest Puregold Always Panalo Visa",
+    "Product ID": "PRD-0341",
+    "Registry Key": "SB-016|eastwestpuregoldalwayspanalovisa",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Visa Debit Card",
+    "Product ID": "PRD-0342",
+    "Registry Key": "SB-016|visadebitcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Visa Infinite Debit Card",
+    "Product ID": "PRD-0343",
+    "Registry Key": "SB-016|visainfinitedebitcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-016",
+    "Official Product Name": "Visa Platinum Debit Card",
+    "Product ID": "PRD-0344",
+    "Registry Key": "SB-016|visaplatinumdebitcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "eSavings",
+    "Product ID": "PRD-0345",
+    "Registry Key": "SB-023|esavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Regular Savings Account with Debit Card",
+    "Product ID": "PRD-0004",
+    "Registry Key": "SB-023|regularsavingsaccountwithdebitcard",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Regular Savings Account with Passbook",
+    "Product ID": "PRD-0346",
+    "Registry Key": "SB-023|regularsavingsaccountwithpassbook",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Spark Savings Account",
+    "Product ID": "PRD-0347",
+    "Registry Key": "SB-023|sparksavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Fun Savers Club",
+    "Product ID": "PRD-0348",
+    "Registry Key": "SB-023|funsaversclub",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "US Pensioner Savings Account",
+    "Product ID": "PRD-0349",
+    "Registry Key": "SB-023|uspensionersavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "SSS Pensioner Savings Account",
+    "Product ID": "PRD-0350",
+    "Registry Key": "SB-023|ssspensionersavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "OFW Savings Account",
+    "Product ID": "PRD-0351",
+    "Registry Key": "SB-023|ofwsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "USD Savings Account",
+    "Product ID": "PRD-0352",
+    "Registry Key": "SB-023|usdsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Checking Account",
+    "Product ID": "PRD-0353",
+    "Registry Key": "SB-023|checkingaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Time Deposit Account",
+    "Product ID": "PRD-0354",
+    "Registry Key": "SB-023|timedepositaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Metrobank Debit Mastercard",
+    "Product ID": "PRD-0355",
+    "Registry Key": "SB-023|metrobankdebitmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Home Loan",
+    "Product ID": "PRD-0356",
+    "Registry Key": "SB-023|homeloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Car Loan",
+    "Product ID": "PRD-0357",
+    "Registry Key": "SB-023|carloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Personal Loan",
+    "Product ID": "PRD-0005",
+    "Registry Key": "SB-023|personalloan",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Titanium Mastercard",
+    "Product ID": "PRD-0358",
+    "Registry Key": "SB-023|titaniummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Rewards Plus Visa",
+    "Product ID": "PRD-0359",
+    "Registry Key": "SB-023|rewardsplusvisa",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Toyota Card",
+    "Product ID": "PRD-0360",
+    "Registry Key": "SB-023|toyotacard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Toyota Platinum Card",
+    "Product ID": "PRD-0361",
+    "Registry Key": "SB-023|toyotaplatinumcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Cashback Visa",
+    "Product ID": "PRD-0362",
+    "Registry Key": "SB-023|cashbackvisa",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Platinum Mastercard",
+    "Product ID": "PRD-0363",
+    "Registry Key": "SB-023|platinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Travel Platinum Visa",
+    "Product ID": "PRD-0364",
+    "Registry Key": "SB-023|travelplatinumvisa",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Femme Signature Visa",
+    "Product ID": "PRD-0365",
+    "Registry Key": "SB-023|femmesignaturevisa",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "World Mastercard",
+    "Product ID": "PRD-0366",
+    "Registry Key": "SB-023|worldmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "PSBank Credit Mastercard",
+    "Product ID": "PRD-0367",
+    "Registry Key": "SB-023|psbankcreditmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "M Free Mastercard",
+    "Product ID": "PRD-0006",
+    "Registry Key": "SB-023|mfreemastercard",
+    "Mapping Basis": "Explicit alias: original Metrobank M Free Card = issuer M Free Mastercard",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Travel Signature Visa",
+    "Product ID": "PRD-0369",
+    "Registry Key": "SB-023|travelsignaturevisa",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Metrobank Dollar Mastercard",
+    "Product ID": "PRD-0370",
+    "Registry Key": "SB-023|metrobankdollarmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "ICON",
+    "Product ID": "PRD-0371",
+    "Registry Key": "SB-023|icon",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-023",
+    "Official Product Name": "Hype Mastercard and Hype Visa (formerly Vantage Mastercard and Vantage Visa)",
+    "Product ID": "PRD-0372",
+    "Registry Key": "SB-023|hypemastercardandhypevisaformerlyvantagemastercardandvantagevisa",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Official Product Name": "Savings Account",
+    "Product ID": "PRD-0373",
+    "Registry Key": "SB-013|savingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Official Product Name": "Checking Account",
+    "Product ID": "PRD-0374",
+    "Registry Key": "SB-013|checkingaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Official Product Name": "Fixed Rate Time Deposit Account",
+    "Product ID": "PRD-0375",
+    "Registry Key": "SB-013|fixedratetimedepositaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Official Product Name": "Floating Rate Time Deposit Account",
+    "Product ID": "PRD-0376",
+    "Registry Key": "SB-013|floatingratetimedepositaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Official Product Name": "Teachers' Salary Loan",
+    "Product ID": "PRD-0377",
+    "Registry Key": "SB-013|teacherssalaryloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Official Product Name": "GSIS and SSS Pensionado Loan",
+    "Product ID": "PRD-0378",
+    "Registry Key": "SB-013|gsisandssspensionadoloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Official Product Name": "Motorcycle Loan",
+    "Product ID": "PRD-0379",
+    "Registry Key": "SB-013|motorcycleloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Official Product Name": "CitySavings Mobile App",
+    "Product ID": "PRD-0380",
+    "Registry Key": "SB-013|citysavingsmobileapp",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-013",
+    "Official Product Name": "Power Savings",
+    "Product ID": "PRD-0046",
+    "Registry Key": "SB-013|powersavings",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "Peso Passbook Savings Account",
+    "Product ID": "PRD-0381",
+    "Registry Key": "SB-014|pesopassbooksavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "Peso ATM Savings Account",
+    "Product ID": "PRD-0382",
+    "Registry Key": "SB-014|pesoatmsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "Students Savers Beginners Club",
+    "Product ID": "PRD-0383",
+    "Registry Key": "SB-014|studentssaversbeginnersclub",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "Student Savers Teen Card",
+    "Product ID": "PRD-0384",
+    "Registry Key": "SB-014|studentsaversteencard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "Dollar Savings Account",
+    "Product ID": "PRD-0385",
+    "Registry Key": "SB-014|dollarsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "Auto Loan",
+    "Product ID": "PRD-0386",
+    "Registry Key": "SB-014|autoloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "Truck/Heavy Equipment Loan",
+    "Product ID": "PRD-0387",
+    "Registry Key": "SB-014|truckheavyequipmentloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "Home Loan",
+    "Product ID": "PRD-0388",
+    "Registry Key": "SB-014|homeloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "Commercial Loan",
+    "Product ID": "PRD-0389",
+    "Registry Key": "SB-014|commercialloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "Jewelry Loan",
+    "Product ID": "PRD-0390",
+    "Registry Key": "SB-014|jewelryloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "Salary Loan",
+    "Product ID": "PRD-0391",
+    "Registry Key": "SB-014|salaryloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "Back-To-Back Loan",
+    "Product ID": "PRD-0392",
+    "Registry Key": "SB-014|backtobackloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "CITY CASH ATM card",
+    "Product ID": "PRD-0393",
+    "Registry Key": "SB-014|citycashatmcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-014",
+    "Official Product Name": "BancNet Online",
+    "Product ID": "PRD-0394",
+    "Registry Key": "SB-014|bancnetonline",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "MSB Kabuhayan Saver Account",
+    "Product ID": "PRD-0395",
+    "Registry Key": "SB-021|msbkabuhayansaveraccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "MSB Junior Saver Account",
+    "Product ID": "PRD-0396",
+    "Registry Key": "SB-021|msbjuniorsaveraccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "MSB Preferred Peso Checking Account",
+    "Product ID": "PRD-0397",
+    "Registry Key": "SB-021|msbpreferredpesocheckingaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "MSB Preferred Peso Saver Account",
+    "Product ID": "PRD-0398",
+    "Registry Key": "SB-021|msbpreferredpesosaveraccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "MSB US Dollar Saver Account",
+    "Product ID": "PRD-0399",
+    "Registry Key": "SB-021|msbusdollarsaveraccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "Flexi Time Deposit",
+    "Product ID": "PRD-0400",
+    "Registry Key": "SB-021|flexitimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "High-Five Time Deposit",
+    "Product ID": "PRD-0401",
+    "Registry Key": "SB-021|highfivetimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "Advanced Saver",
+    "Product ID": "PRD-0402",
+    "Registry Key": "SB-021|advancedsaver",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "Maxi Saver",
+    "Product ID": "PRD-0403",
+    "Registry Key": "SB-021|maxisaver",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "Dollar Time Deposit",
+    "Product ID": "PRD-0404",
+    "Registry Key": "SB-021|dollartimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "Personal Loan",
+    "Product ID": "PRD-0405",
+    "Registry Key": "SB-021|personalloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "Motorcycle Loan",
+    "Product ID": "PRD-0406",
+    "Registry Key": "SB-021|motorcycleloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "Auto Loan",
+    "Product ID": "PRD-0407",
+    "Registry Key": "SB-021|autoloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "Jewelry Loan",
+    "Product ID": "PRD-0408",
+    "Registry Key": "SB-021|jewelryloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "Housing Loan",
+    "Product ID": "PRD-0409",
+    "Registry Key": "SB-021|housingloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "Business Loan",
+    "Product ID": "PRD-0410",
+    "Registry Key": "SB-021|businessloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "Transport Loan",
+    "Product ID": "PRD-0411",
+    "Registry Key": "SB-021|transportloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "Group Salary Loan",
+    "Product ID": "PRD-0412",
+    "Registry Key": "SB-021|groupsalaryloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-021",
+    "Official Product Name": "MSB Mobile Banking",
+    "Product ID": "PRD-0413",
+    "Registry Key": "SB-021|msbmobilebanking",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Peso Fixed Deposit",
+    "Product ID": "PRD-0414",
+    "Registry Key": "SB-025|pesofixeddeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "FCDU Rates",
+    "Product ID": "PRD-0415",
+    "Registry Key": "SB-025|fcdurates",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Hi-5",
+    "Product ID": "PRD-0416",
+    "Registry Key": "SB-025|hi5",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "PBB Internet Banking",
+    "Product ID": "PRD-0417",
+    "Registry Key": "SB-025|pbbinternetbanking",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Auto Loan",
+    "Product ID": "PRD-0418",
+    "Registry Key": "SB-025|autoloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Salary Loan",
+    "Product ID": "PRD-0419",
+    "Registry Key": "SB-025|salaryloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Housing Loan",
+    "Product ID": "PRD-0420",
+    "Registry Key": "SB-025|housingloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Makaguro Loan",
+    "Product ID": "PRD-0421",
+    "Registry Key": "SB-025|makaguroloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Bills Purchase Line",
+    "Product ID": "PRD-0422",
+    "Registry Key": "SB-025|billspurchaseline",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Discounting Line",
+    "Product ID": "PRD-0423",
+    "Registry Key": "SB-025|discountingline",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Omnibus Line",
+    "Product ID": "PRD-0424",
+    "Registry Key": "SB-025|omnibusline",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Loan Line",
+    "Product ID": "PRD-0425",
+    "Registry Key": "SB-025|loanline",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Term Loan",
+    "Product ID": "PRD-0426",
+    "Registry Key": "SB-025|termloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Agri Loan",
+    "Product ID": "PRD-0427",
+    "Registry Key": "SB-025|agriloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Franchise Financing",
+    "Product ID": "PRD-0428",
+    "Registry Key": "SB-025|franchisefinancing",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Project Financing",
+    "Product ID": "PRD-0429",
+    "Registry Key": "SB-025|projectfinancing",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-025",
+    "Official Product Name": "Real Estate Financing",
+    "Product ID": "PRD-0430",
+    "Registry Key": "SB-025|realestatefinancing",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Regular Savings with Passbook",
+    "Product ID": "PRD-0431",
+    "Registry Key": "SB-030|regularsavingswithpassbook",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Regular Savings with Passbook and ATM",
+    "Product ID": "PRD-0432",
+    "Registry Key": "SB-030|regularsavingswithpassbookandatm",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Speed Card ATM",
+    "Product ID": "PRD-0433",
+    "Registry Key": "SB-030|speedcardatm",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Star Savers ATM",
+    "Product ID": "PRD-0434",
+    "Registry Key": "SB-030|starsaversatm",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "SSS Pension",
+    "Product ID": "PRD-0435",
+    "Registry Key": "SB-030|ssspension",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Business Payroll",
+    "Product ID": "PRD-0436",
+    "Registry Key": "SB-030|businesspayroll",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Business Checking with Statement",
+    "Product ID": "PRD-0437",
+    "Registry Key": "SB-030|businesscheckingwithstatement",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Business CA with ATM",
+    "Product ID": "PRD-0438",
+    "Registry Key": "SB-030|businesscawithatm",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Business Interest Checking with Statement",
+    "Product ID": "PRD-0439",
+    "Registry Key": "SB-030|businessinterestcheckingwithstatement",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Business Interest Checking with Statement and ATM",
+    "Product ID": "PRD-0440",
+    "Registry Key": "SB-030|businessinterestcheckingwithstatementandatm",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Business Interest Checking with Passbook",
+    "Product ID": "PRD-0441",
+    "Registry Key": "SB-030|businessinterestcheckingwithpassbook",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Business Interest Checking with Passbook and ATM",
+    "Product ID": "PRD-0442",
+    "Registry Key": "SB-030|businessinterestcheckingwithpassbookandatm",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Foreign Savings Account",
+    "Product ID": "PRD-0443",
+    "Registry Key": "SB-030|foreignsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Foreign Time Certificate of Deposits",
+    "Product ID": "PRD-0444",
+    "Registry Key": "SB-030|foreigntimecertificateofdeposits",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Peso Time Deposits",
+    "Product ID": "PRD-0445",
+    "Registry Key": "SB-030|pesotimedeposits",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "CERTIFIED GOLD SAVINGS",
+    "Product ID": "PRD-0446",
+    "Registry Key": "SB-030|certifiedgoldsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "CERTIFIED GOLD SAVINGS FLEXI",
+    "Product ID": "PRD-0447",
+    "Registry Key": "SB-030|certifiedgoldsavingsflexi",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Maximizer with Passbook (MAX)",
+    "Product ID": "PRD-0448",
+    "Registry Key": "SB-030|maximizerwithpassbookmax",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Business Loan/Line",
+    "Product ID": "PRD-0449",
+    "Registry Key": "SB-030|businessloanline",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Business Equity Loan",
+    "Product ID": "PRD-0450",
+    "Registry Key": "SB-030|businessequityloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Industrial Loan",
+    "Product ID": "PRD-0451",
+    "Registry Key": "SB-030|industrialloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Check Rediscounting",
+    "Product ID": "PRD-0452",
+    "Registry Key": "SB-030|checkrediscounting",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Standby Letters of Credit",
+    "Product ID": "PRD-0453",
+    "Registry Key": "SB-030|standbylettersofcredit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Term Loan",
+    "Product ID": "PRD-0454",
+    "Registry Key": "SB-030|termloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Real Estate Loan",
+    "Product ID": "PRD-0455",
+    "Registry Key": "SB-030|realestateloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Agricultural Loan",
+    "Product ID": "PRD-0456",
+    "Registry Key": "SB-030|agriculturalloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Salary Loan",
+    "Product ID": "PRD-0457",
+    "Registry Key": "SB-030|salaryloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Car Financing",
+    "Product ID": "PRD-0458",
+    "Registry Key": "SB-030|carfinancing",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Housing Loan",
+    "Product ID": "PRD-0459",
+    "Registry Key": "SB-030|housingloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "Multi-Purpose Loan",
+    "Product ID": "PRD-0460",
+    "Registry Key": "SB-030|multipurposeloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-030",
+    "Official Product Name": "QUEENBANK MOBILE APP",
+    "Product ID": "PRD-0461",
+    "Registry Key": "SB-030|queenbankmobileapp",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Official Product Name": "AUB Easy MasterCard",
+    "Product ID": "PRD-0462",
+    "Registry Key": "SB-002|aubeasymastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Official Product Name": "AUB Classic MasterCard",
+    "Product ID": "PRD-0463",
+    "Registry Key": "SB-002|aubclassicmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Official Product Name": "AUB Gold MasterCard",
+    "Product ID": "PRD-0464",
+    "Registry Key": "SB-002|aubgoldmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Official Product Name": "AUB Platinum MasterCard",
+    "Product ID": "PRD-0465",
+    "Registry Key": "SB-002|aubplatinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Official Product Name": "Preferred Peso Savings",
+    "Product ID": "PRD-0466",
+    "Registry Key": "SB-002|preferredpesosavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Official Product Name": "Preferred Peso Savings Plus",
+    "Product ID": "PRD-0467",
+    "Registry Key": "SB-002|preferredpesosavingsplus",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Official Product Name": "Starter Savings",
+    "Product ID": "PRD-0468",
+    "Registry Key": "SB-002|startersavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Official Product Name": "Preferred Peso Checking",
+    "Product ID": "PRD-0469",
+    "Registry Key": "SB-002|preferredpesochecking",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-002",
+    "Official Product Name": "AUB's Preferred Home Loan",
+    "Product ID": "PRD-0470",
+    "Registry Key": "SB-002|aubspreferredhomeloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Regular Savings Passbook",
+    "Product ID": "PRD-0471",
+    "Registry Key": "SB-006|regularsavingspassbook",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Young PeraSavers",
+    "Product ID": "PRD-0472",
+    "Registry Key": "SB-006|youngperasavers",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Optimum Savings",
+    "Product ID": "PRD-0473",
+    "Registry Key": "SB-006|optimumsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Kabayan Peso Savings",
+    "Product ID": "PRD-0474",
+    "Registry Key": "SB-006|kabayanpesosavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Pinoy Savings",
+    "Product ID": "PRD-0475",
+    "Registry Key": "SB-006|pinoysavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Primo Savings",
+    "Product ID": "PRD-0476",
+    "Registry Key": "SB-006|primosavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Payroll Zero",
+    "Product ID": "PRD-0477",
+    "Registry Key": "SB-006|payrollzero",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Regular Checking Account",
+    "Product ID": "PRD-0478",
+    "Registry Key": "SB-006|regularcheckingaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Automatic Transfer Account",
+    "Product ID": "PRD-0479",
+    "Registry Key": "SB-006|automatictransferaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Regular Time Deposit",
+    "Product ID": "PRD-0480",
+    "Registry Key": "SB-006|regulartimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "2-Year Time Deposit",
+    "Product ID": "PRD-0045",
+    "Registry Key": "SB-006|2yeartimedeposit",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Salary Loan",
+    "Product ID": "PRD-0481",
+    "Registry Key": "SB-006|salaryloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Negosyante Loan",
+    "Product ID": "PRD-0482",
+    "Registry Key": "SB-006|negosyanteloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Kabayan Loan",
+    "Product ID": "PRD-0483",
+    "Registry Key": "SB-006|kabayanloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Pabahay Loan",
+    "Product ID": "PRD-0484",
+    "Registry Key": "SB-006|pabahayloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-006",
+    "Official Product Name": "Personal Online Banking (POB)",
+    "Product ID": "PRD-0485",
+    "Registry Key": "SB-006|personalonlinebankingpob",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Official Product Name": "ATM Savings",
+    "Product ID": "PRD-0486",
+    "Registry Key": "SB-007|atmsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Official Product Name": "BDO Personal Loan",
+    "Product ID": "PRD-0487",
+    "Registry Key": "SB-007|bdopersonalloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Official Product Name": "BDO Home Loan",
+    "Product ID": "PRD-0488",
+    "Registry Key": "SB-007|bdohomeloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Official Product Name": "BDO Auto Loan",
+    "Product ID": "PRD-0489",
+    "Registry Key": "SB-007|bdoautoloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Official Product Name": "Peso Time Deposit",
+    "Product ID": "PRD-0047",
+    "Registry Key": "SB-007|pesotimedeposit",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Official Product Name": "Peso Checking Accounts",
+    "Product ID": "PRD-0490",
+    "Registry Key": "SB-007|pesocheckingaccounts",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Official Product Name": "Smart Checking Accounts",
+    "Product ID": "PRD-0491",
+    "Registry Key": "SB-007|smartcheckingaccounts",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Official Product Name": "BDO Online Mobile App",
+    "Product ID": "PRD-0492",
+    "Registry Key": "SB-007|bdoonlinemobileapp",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Official Product Name": "BDO Pay Mobile App",
+    "Product ID": "PRD-0493",
+    "Registry Key": "SB-007|bdopaymobileapp",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Official Product Name": "ShopMore Mastercard",
+    "Product ID": "PRD-0494",
+    "Registry Key": "SB-007|shopmoremastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Official Product Name": "Bench Mastercard",
+    "Product ID": "PRD-0495",
+    "Registry Key": "SB-007|benchmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-007",
+    "Official Product Name": "Diners Club International",
+    "Product ID": "PRD-0496",
+    "Registry Key": "SB-007|dinersclubinternational",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Easi-Save Basic",
+    "Product ID": "PRD-0497",
+    "Registry Key": "SB-011|easisavebasic",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Easi-Save ATM",
+    "Product ID": "PRD-0498",
+    "Registry Key": "SB-011|easisaveatm",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "CBS My First Million",
+    "Product ID": "PRD-0499",
+    "Registry Key": "SB-011|cbsmyfirstmillion",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Easi-Save for Kids",
+    "Product ID": "PRD-0500",
+    "Registry Key": "SB-011|easisaveforkids",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "US Dollar Savings",
+    "Product ID": "PRD-0501",
+    "Registry Key": "SB-011|usdollarsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Basic Deposit",
+    "Product ID": "PRD-0502",
+    "Registry Key": "SB-011|basicdeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "APD Savings",
+    "Product ID": "PRD-0503",
+    "Registry Key": "SB-011|apdsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Easi-Checking Basic",
+    "Product ID": "PRD-0504",
+    "Registry Key": "SB-011|easicheckingbasic",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Easi-Checking",
+    "Product ID": "PRD-0505",
+    "Registry Key": "SB-011|easichecking",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "CheckMate",
+    "Product ID": "PRD-0506",
+    "Registry Key": "SB-011|checkmate",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "US Dollar Time Deposit",
+    "Product ID": "PRD-0507",
+    "Registry Key": "SB-011|usdollartimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Easi-Earn Time Deposit",
+    "Product ID": "PRD-0508",
+    "Registry Key": "SB-011|easiearntimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Easi-Funds Personal Loan",
+    "Product ID": "PRD-0509",
+    "Registry Key": "SB-011|easifundspersonalloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Easi-Livin' Home Loan",
+    "Product ID": "PRD-0510",
+    "Registry Key": "SB-011|easilivinhomeloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Easi-Drivin' Auto Loan",
+    "Product ID": "PRD-0511",
+    "Registry Key": "SB-011|easidrivinautoloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Easi-Funds Salary Loan",
+    "Product ID": "PRD-0512",
+    "Registry Key": "SB-011|easifundssalaryloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Easi-APDS Loan",
+    "Product ID": "PRD-0513",
+    "Registry Key": "SB-011|easiapdsloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Check Discounting Line",
+    "Product ID": "PRD-0514",
+    "Registry Key": "SB-011|checkdiscountingline",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Invoice Financing",
+    "Product ID": "PRD-0515",
+    "Registry Key": "SB-011|invoicefinancing",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Domestic Standby Letter of Credit",
+    "Product ID": "PRD-0516",
+    "Registry Key": "SB-011|domesticstandbyletterofcredit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "Project Financing / Development Loan",
+    "Product ID": "PRD-0517",
+    "Registry Key": "SB-011|projectfinancingdevelopmentloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-011",
+    "Official Product Name": "CTS Receivables Financing with Recourse",
+    "Product ID": "PRD-0518",
+    "Registry Key": "SB-011|ctsreceivablesfinancingwithrecourse",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "CBC ATM Savings",
+    "Product ID": "PRD-0022",
+    "Registry Key": "SB-012|cbcatmsavings",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "CBC Passbook Savings",
+    "Product ID": "PRD-0519",
+    "Registry Key": "SB-012|cbcpassbooksavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "CBC Young Savers",
+    "Product ID": "PRD-0520",
+    "Registry Key": "SB-012|cbcyoungsavers",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "CBC MoneyPlus Savings",
+    "Product ID": "PRD-0521",
+    "Registry Key": "SB-012|cbcmoneyplussavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "CBC Premium Savings Account",
+    "Product ID": "PRD-0522",
+    "Registry Key": "SB-012|cbcpremiumsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "CBC Check Plus",
+    "Product ID": "PRD-0523",
+    "Registry Key": "SB-012|cbccheckplus",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "CBC Regular Time Deposit",
+    "Product ID": "PRD-0524",
+    "Registry Key": "SB-012|cbcregulartimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "CBC Diamond Savings",
+    "Product ID": "PRD-0525",
+    "Registry Key": "SB-012|cbcdiamondsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "Chinabank HomePlus",
+    "Product ID": "PRD-0526",
+    "Registry Key": "SB-012|chinabankhomeplus",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "Chinabank AutoPlus",
+    "Product ID": "PRD-0527",
+    "Registry Key": "SB-012|chinabankautoplus",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "Chinabank SalaryPlus",
+    "Product ID": "PRD-0528",
+    "Registry Key": "SB-012|chinabanksalaryplus",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "Chinabank World Mastercard",
+    "Product ID": "PRD-0529",
+    "Registry Key": "SB-012|chinabankworldmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "Chinabank Cash Rewards Mastercard",
+    "Product ID": "PRD-0530",
+    "Registry Key": "SB-012|chinabankcashrewardsmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "Chinabank Platinum Mastercard",
+    "Product ID": "PRD-0531",
+    "Registry Key": "SB-012|chinabankplatinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "Chinabank Freedom Mastercard",
+    "Product ID": "PRD-0532",
+    "Registry Key": "SB-012|chinabankfreedommastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "Chinabank Prime Mastercard",
+    "Product ID": "PRD-0533",
+    "Registry Key": "SB-012|chinabankprimemastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "My CBC App",
+    "Product ID": "PRD-0534",
+    "Registry Key": "SB-012|mycbcapp",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-012",
+    "Official Product Name": "My CBC Online",
+    "Product ID": "PRD-0535",
+    "Registry Key": "SB-012|mycbconline",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "REGULAR CURRENT ACCOUNT",
+    "Product ID": "PRD-0536",
+    "Registry Key": "SB-020|regularcurrentaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "CURRENT ACCOUNT with ATM Access",
+    "Product ID": "PRD-0537",
+    "Registry Key": "SB-020|currentaccountwithatmaccess",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "Peso E.A.S.Y Check",
+    "Product ID": "PRD-0538",
+    "Registry Key": "SB-020|pesoeasycheck",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "Peso E.A.S.Y Check with ATM Access",
+    "Product ID": "PRD-0539",
+    "Registry Key": "SB-020|pesoeasycheckwithatmaccess",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "REGULAR PASSBOOK SAVINGS ACCOUNT",
+    "Product ID": "PRD-0540",
+    "Registry Key": "SB-020|regularpassbooksavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "SAVINGS ACCOUNT with ATM Access",
+    "Product ID": "PRD-0013",
+    "Registry Key": "SB-020|savingsaccountwithatmaccess",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "US DOLLAR SAVINGS ACCOUNT",
+    "Product ID": "PRD-0541",
+    "Registry Key": "SB-020|usdollarsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "EURO SAVINGS ACCOUNT",
+    "Product ID": "PRD-0542",
+    "Registry Key": "SB-020|eurosavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "LANDBANK PISO ACCOUNT",
+    "Product ID": "PRD-0543",
+    "Registry Key": "SB-020|landbankpisoaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "Peso Time Deposit",
+    "Product ID": "PRD-0544",
+    "Registry Key": "SB-020|pesotimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "US Dollar Time Deposit",
+    "Product ID": "PRD-0545",
+    "Registry Key": "SB-020|usdollartimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "High-Yield US Dollar Time Deposit (HYUSDTD)",
+    "Product ID": "PRD-0546",
+    "Registry Key": "SB-020|highyieldusdollartimedeposithyusdtd",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "LANDBANK GreenGrowth Deposit",
+    "Product ID": "PRD-0547",
+    "Registry Key": "SB-020|landbankgreengrowthdeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "EASY Savings Plus (ESP)",
+    "Product ID": "PRD-0548",
+    "Registry Key": "SB-020|easysavingsplusesp",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "LANDBANK OptiSaver",
+    "Product ID": "PRD-0549",
+    "Registry Key": "SB-020|landbankoptisaver",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "High-Yield Savings Account (HYSA)",
+    "Product ID": "PRD-0550",
+    "Registry Key": "SB-020|highyieldsavingsaccounthysa",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "LANDBANK Personal Loan",
+    "Product ID": "PRD-0551",
+    "Registry Key": "SB-020|landbankpersonalloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "Mobile Banking App (MBA)",
+    "Product ID": "PRD-0552",
+    "Registry Key": "SB-020|mobilebankingappmba",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "Digital Onboarding System (DOBS)",
+    "Product ID": "PRD-0553",
+    "Registry Key": "SB-020|digitalonboardingsystemdobs",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-020",
+    "Official Product Name": "Electronic Salary Loan (eSL)",
+    "Product ID": "PRD-0554",
+    "Registry Key": "SB-020|electronicsalaryloanesl",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "MP1 Savings Account",
+    "Product ID": "PRD-0555",
+    "Registry Key": "SB-022|mp1savingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "EzySave+",
+    "Product ID": "PRD-0556",
+    "Registry Key": "SB-022|ezysave",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Classic Savings Account",
+    "Product ID": "PRD-0557",
+    "Registry Key": "SB-022|classicsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Save'n Protect Savings Account",
+    "Product ID": "PRD-0558",
+    "Registry Key": "SB-022|savenprotectsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "US Dollar Savings Account",
+    "Product ID": "PRD-0559",
+    "Registry Key": "SB-022|usdollarsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Yippie & ImTeen Savings Account",
+    "Product ID": "PRD-0560",
+    "Registry Key": "SB-022|yippieimteensavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Classic Checking Account",
+    "Product ID": "PRD-0561",
+    "Registry Key": "SB-022|classiccheckingaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Business Checking Account",
+    "Product ID": "PRD-0562",
+    "Registry Key": "SB-022|businesscheckingaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Classic Time Deposit",
+    "Product ID": "PRD-0563",
+    "Registry Key": "SB-022|classictimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Special Savings Account",
+    "Product ID": "PRD-0564",
+    "Registry Key": "SB-022|specialsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "ADDvantage Flex",
+    "Product ID": "PRD-0565",
+    "Registry Key": "SB-022|addvantageflex",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "ADDvantage Fixed / Plus",
+    "Product ID": "PRD-0566",
+    "Registry Key": "SB-022|addvantagefixedplus",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Auto Loan",
+    "Product ID": "PRD-0567",
+    "Registry Key": "SB-022|autoloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "MaxiHome Loan",
+    "Product ID": "PRD-0568",
+    "Registry Key": "SB-022|maxihomeloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Personal Loan",
+    "Product ID": "PRD-0569",
+    "Registry Key": "SB-022|personalloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Classic",
+    "Product ID": "PRD-0570",
+    "Registry Key": "SB-022|classic",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Gold",
+    "Product ID": "PRD-0571",
+    "Registry Key": "SB-022|gold",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Platinum",
+    "Product ID": "PRD-0572",
+    "Registry Key": "SB-022|platinum",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-022",
+    "Official Product Name": "Visa Infinite",
+    "Product ID": "PRD-0573",
+    "Registry Key": "SB-022|visainfinite",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "REGULAR CHECKING CORPORATE",
+    "Product ID": "PRD-0574",
+    "Registry Key": "SB-026|regularcheckingcorporate",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "REGULAR CHECKING INDIVIDUAL",
+    "Product ID": "PRD-0575",
+    "Registry Key": "SB-026|regularcheckingindividual",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "PRIORITY CHECKING CORPORATE",
+    "Product ID": "PRD-0576",
+    "Registry Key": "SB-026|prioritycheckingcorporate",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "PRIORITY CHECKING INDIVIDUAL",
+    "Product ID": "PRD-0577",
+    "Registry Key": "SB-026|prioritycheckingindividual",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "PASSBOOK SAVINGS CORPORATE",
+    "Product ID": "PRD-0578",
+    "Registry Key": "SB-026|passbooksavingscorporate",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "USD PAYROLL SAVINGS PASSBOOK",
+    "Product ID": "PRD-0579",
+    "Registry Key": "SB-026|usdpayrollsavingspassbook",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "USD SAVINGS CORPORATE",
+    "Product ID": "PRD-0580",
+    "Registry Key": "SB-026|usdsavingscorporate",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "PASSBOOK SA REGULAR INDIVIDUAL",
+    "Product ID": "PRD-0581",
+    "Registry Key": "SB-026|passbooksaregularindividual",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "TOP SAVER CORPORATE",
+    "Product ID": "PRD-0582",
+    "Registry Key": "SB-026|topsavercorporate",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "TOP SAVER INDIVIDUAL",
+    "Product ID": "PRD-0583",
+    "Registry Key": "SB-026|topsaverindividual",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "Visa Classic",
+    "Product ID": "PRD-0012",
+    "Registry Key": "SB-026|visaclassic",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "Visa Gold",
+    "Product ID": "PRD-0584",
+    "Registry Key": "SB-026|visagold",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "Mabuhay Miles NOW Mastercard",
+    "Product ID": "PRD-0585",
+    "Registry Key": "SB-026|mabuhaymilesnowmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "Essentials Mastercard",
+    "Product ID": "PRD-0586",
+    "Registry Key": "SB-026|essentialsmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "Alturas Visa",
+    "Product ID": "PRD-0587",
+    "Registry Key": "SB-026|alturasvisa",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "Cashback Titanium Mastercard",
+    "Product ID": "PRD-0588",
+    "Registry Key": "SB-026|cashbacktitaniummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "Platinum Mastercard",
+    "Product ID": "PRD-0589",
+    "Registry Key": "SB-026|platinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "Mabuhay Miles Platinum Mastercard",
+    "Product ID": "PRD-0590",
+    "Registry Key": "SB-026|mabuhaymilesplatinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "Diamond UnionPay",
+    "Product ID": "PRD-0591",
+    "Registry Key": "SB-026|diamondunionpay",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "LSGHAA Platinum Mastercard",
+    "Product ID": "PRD-0592",
+    "Registry Key": "SB-026|lsghaaplatinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "Mabuhay Miles World Mastercard",
+    "Product ID": "PRD-0593",
+    "Registry Key": "SB-026|mabuhaymilesworldmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "World Elite Mastercard",
+    "Product ID": "PRD-0594",
+    "Registry Key": "SB-026|worldelitemastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "Ze-Lo Mastercard",
+    "Product ID": "PRD-0595",
+    "Registry Key": "SB-026|zelomastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-026",
+    "Official Product Name": "Cart Mastercard",
+    "Product ID": "PRD-0596",
+    "Registry Key": "SB-026|cartmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Official Product Name": "PESO CHECKING ACCOUNTS",
+    "Product ID": "PRD-0597",
+    "Registry Key": "SB-027|pesocheckingaccounts",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Official Product Name": "PESO SAVINGS ACCOUNTS",
+    "Product ID": "PRD-0598",
+    "Registry Key": "SB-027|pesosavingsaccounts",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Official Product Name": "PESO SAVINGS ATM ACCOUNTS",
+    "Product ID": "PRD-0599",
+    "Registry Key": "SB-027|pesosavingsatmaccounts",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Official Product Name": "PESO TIME DEPOSIT",
+    "Product ID": "PRD-0600",
+    "Registry Key": "SB-027|pesotimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Official Product Name": "Business Loans",
+    "Product ID": "PRD-0601",
+    "Registry Key": "SB-027|businessloans",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-027",
+    "Official Product Name": "Philtrust Online",
+    "Product ID": "PRD-0602",
+    "Registry Key": "SB-027|philtrustonline",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Official Product Name": "PSBank Flexi Personal Loan with Prime Rebate",
+    "Product ID": "PRD-0603",
+    "Registry Key": "SB-029|psbankflexipersonalloanwithprimerebate",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Official Product Name": "PSBank Peso Time Deposit",
+    "Product ID": "PRD-0604",
+    "Registry Key": "SB-029|psbankpesotimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Official Product Name": "PSBank Online",
+    "Product ID": "PRD-0605",
+    "Registry Key": "SB-029|psbankonline",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Official Product Name": "PSBank Kiddie and Teen Savings",
+    "Product ID": "PRD-0606",
+    "Registry Key": "SB-029|psbankkiddieandteensavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Official Product Name": "PSBank Peso Personal ATM Savings",
+    "Product ID": "PRD-0607",
+    "Registry Key": "SB-029|psbankpesopersonalatmsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Official Product Name": "PSBank Peso Passbook Savings",
+    "Product ID": "PRD-0608",
+    "Registry Key": "SB-029|psbankpesopassbooksavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Official Product Name": "PSBank USD Passbook Savings",
+    "Product ID": "PRD-0609",
+    "Registry Key": "SB-029|psbankusdpassbooksavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Official Product Name": "PSBank Peso OFW ATM Savings",
+    "Product ID": "PRD-0610",
+    "Registry Key": "SB-029|psbankpesoofwatmsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Official Product Name": "PSBank Peso Regular Checking",
+    "Product ID": "PRD-0611",
+    "Registry Key": "SB-029|psbankpesoregularchecking",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-029",
+    "Official Product Name": "PSBank Premium Peso Checking",
+    "Product ID": "PRD-0612",
+    "Registry Key": "SB-029|psbankpremiumpesochecking",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Digital Savings",
+    "Product ID": "PRD-0613",
+    "Registry Key": "SB-031|digitalsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "eWoman",
+    "Product ID": "PRD-0614",
+    "Registry Key": "SB-031|ewoman",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "RCBC GoSavers",
+    "Product ID": "PRD-0615",
+    "Registry Key": "SB-031|rcbcgosavers",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "RCBC Remittance",
+    "Product ID": "PRD-0616",
+    "Registry Key": "SB-031|rcbcremittance",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Regular Savings",
+    "Product ID": "PRD-0617",
+    "Registry Key": "SB-031|regularsavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "SSS Pensioner",
+    "Product ID": "PRD-0618",
+    "Registry Key": "SB-031|ssspensioner",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "RCBC OneAccount",
+    "Product ID": "PRD-0619",
+    "Registry Key": "SB-031|rcbconeaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Dragon Peso Savings",
+    "Product ID": "PRD-0620",
+    "Registry Key": "SB-031|dragonpesosavings",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Visa Infinite",
+    "Product ID": "PRD-0621",
+    "Registry Key": "SB-031|visainfinite",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "World Mastercard",
+    "Product ID": "PRD-0622",
+    "Registry Key": "SB-031|worldmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Visa Infinite (Dollar)",
+    "Product ID": "PRD-0623",
+    "Registry Key": "SB-031|visainfinitedollar",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Airmiles Visa Signature",
+    "Product ID": "PRD-0624",
+    "Registry Key": "SB-031|airmilesvisasignature",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Visa Platinum",
+    "Product ID": "PRD-0625",
+    "Registry Key": "SB-031|visaplatinum",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Black Platinum Mastercard (Peso)",
+    "Product ID": "PRD-0626",
+    "Registry Key": "SB-031|blackplatinummastercardpeso",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Black Platinum Mastercard (Dollar)",
+    "Product ID": "PRD-0627",
+    "Registry Key": "SB-031|blackplatinummastercarddollar",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Diamond Platinum Mastercard",
+    "Product ID": "PRD-0628",
+    "Registry Key": "SB-031|diamondplatinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "JCB Platinum",
+    "Product ID": "PRD-0629",
+    "Registry Key": "SB-031|jcbplatinum",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Hexagon Club Priority",
+    "Product ID": "PRD-0630",
+    "Registry Key": "SB-031|hexagonclubpriority",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Hexagon Club Privilege",
+    "Product ID": "PRD-0631",
+    "Registry Key": "SB-031|hexagonclubprivilege",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "UnionPay Diamond",
+    "Product ID": "PRD-0632",
+    "Registry Key": "SB-031|unionpaydiamond",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "YGC Rewards Plus Black Platinum",
+    "Product ID": "PRD-0633",
+    "Registry Key": "SB-031|ygcrewardsplusblackplatinum",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "YGC Rewards Plus Visa Gold",
+    "Product ID": "PRD-0634",
+    "Registry Key": "SB-031|ygcrewardsplusvisagold",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "YGC Rewards Plus Visa Classic",
+    "Product ID": "PRD-0635",
+    "Registry Key": "SB-031|ygcrewardsplusvisaclassic",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Flex Visa Gold",
+    "Product ID": "PRD-0636",
+    "Registry Key": "SB-031|flexvisagold",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Flex Visa",
+    "Product ID": "PRD-0637",
+    "Registry Key": "SB-031|flexvisa",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Gold JCB",
+    "Product ID": "PRD-0638",
+    "Registry Key": "SB-031|goldjcb",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Gold Mastercard",
+    "Product ID": "PRD-0639",
+    "Registry Key": "SB-031|goldmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Classic JCB",
+    "Product ID": "PRD-0640",
+    "Registry Key": "SB-031|classicjcb",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Classic Mastercard",
+    "Product ID": "PRD-0641",
+    "Registry Key": "SB-031|classicmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "AirAsia Platinum",
+    "Product ID": "PRD-0642",
+    "Registry Key": "SB-031|airasiaplatinum",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "AirAsia Classic",
+    "Product ID": "PRD-0643",
+    "Registry Key": "SB-031|airasiaclassic",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "ZALORA Credit Card",
+    "Product ID": "PRD-0644",
+    "Registry Key": "SB-031|zaloracreditcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Landmark Anson's Mastercard",
+    "Product ID": "PRD-0645",
+    "Registry Key": "SB-031|landmarkansonsmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "MANGO Mastercard",
+    "Product ID": "PRD-0646",
+    "Registry Key": "SB-031|mangomastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Corporate Card (Peso)",
+    "Product ID": "PRD-0647",
+    "Registry Key": "SB-031|corporatecardpeso",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Corporate Card (Dollar)",
+    "Product ID": "PRD-0648",
+    "Registry Key": "SB-031|corporatecarddollar",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Personal Loan",
+    "Product ID": "PRD-0017",
+    "Registry Key": "SB-031|personalloan",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-031",
+    "Official Product Name": "Salary Loan",
+    "Product ID": "PRD-0649",
+    "Registry Key": "SB-031|salaryloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Official Product Name": "All Access Account",
+    "Product ID": "PRD-0650",
+    "Registry Key": "SB-041|allaccessaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Official Product Name": "Easy Savings Account",
+    "Product ID": "PRD-0019",
+    "Registry Key": "SB-041|easysavingsaccount",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Official Product Name": "GoalSetter",
+    "Product ID": "PRD-0651",
+    "Registry Key": "SB-041|goalsetter",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Official Product Name": "World Mastercard",
+    "Product ID": "PRD-0652",
+    "Registry Key": "SB-041|worldmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Official Product Name": "Platinum Mastercard",
+    "Product ID": "PRD-0653",
+    "Registry Key": "SB-041|platinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Official Product Name": "Complete Cashback Platinum Mastercard",
+    "Product ID": "PRD-0654",
+    "Registry Key": "SB-041|completecashbackplatinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Official Product Name": "Gold Mastercard",
+    "Product ID": "PRD-0655",
+    "Registry Key": "SB-041|goldmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Official Product Name": "Wave Mastercard",
+    "Product ID": "PRD-0021",
+    "Registry Key": "SB-041|wavemastercard",
+    "Mapping Basis": "Existing exact or explicitly documented name alias",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Official Product Name": "Business Express Loan",
+    "Product ID": "PRD-0656",
+    "Registry Key": "SB-041|businessexpressloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Official Product Name": "Auto Loan",
+    "Product ID": "PRD-0657",
+    "Registry Key": "SB-041|autoloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-041",
+    "Official Product Name": "Home Loan",
+    "Product ID": "PRD-0658",
+    "Registry Key": "SB-041|homeloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "Personal Savings Account",
+    "Product ID": "PRD-0659",
+    "Registry Key": "SB-043|personalsavingsaccount",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "SSS QUICK CARD",
+    "Product ID": "PRD-0660",
+    "Registry Key": "SB-043|sssquickcard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Personal Loan",
+    "Product ID": "PRD-0661",
+    "Registry Key": "SB-043|unionbankpersonalloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "Home Loan",
+    "Product ID": "PRD-0662",
+    "Registry Key": "SB-043|homeloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Rewards Visa Platinum",
+    "Product ID": "PRD-0663",
+    "Registry Key": "SB-043|unionbankrewardsvisaplatinum",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Rewards Platinum Mastercard",
+    "Product ID": "PRD-0664",
+    "Registry Key": "SB-043|unionbankrewardsplatinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Cash Back Visa Platinum",
+    "Product ID": "PRD-0665",
+    "Registry Key": "SB-043|unionbankcashbackvisaplatinum",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Cash Back Titanium Mastercard",
+    "Product ID": "PRD-0666",
+    "Registry Key": "SB-043|unionbankcashbacktitaniummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Miles+ Visa Signature",
+    "Product ID": "PRD-0667",
+    "Registry Key": "SB-043|unionbankmilesvisasignature",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Miles+ World Mastercard",
+    "Product ID": "PRD-0668",
+    "Registry Key": "SB-043|unionbankmilesworldmastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Reserve Visa Infinite",
+    "Product ID": "PRD-0669",
+    "Registry Key": "SB-043|unionbankreservevisainfinite",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Reserve World Elite Mastercard",
+    "Product ID": "PRD-0670",
+    "Registry Key": "SB-043|unionbankreserveworldelitemastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank S&R Visa Platinum",
+    "Product ID": "PRD-0671",
+    "Registry Key": "SB-043|unionbanksrvisaplatinum",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Shell Power Visa Gold",
+    "Product ID": "PRD-0672",
+    "Registry Key": "SB-043|unionbankshellpowervisagold",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Shell Power Visa Platinum",
+    "Product ID": "PRD-0673",
+    "Registry Key": "SB-043|unionbankshellpowervisaplatinum",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Mercury Drug Visa Gold",
+    "Product ID": "PRD-0674",
+    "Registry Key": "SB-043|unionbankmercurydrugvisagold",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank Grab Platinum Mastercard",
+    "Product ID": "PRD-0675",
+    "Registry Key": "SB-043|unionbankgrabplatinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank U Platinum Mastercard",
+    "Product ID": "PRD-0676",
+    "Registry Key": "SB-043|unionbankuplatinummastercard",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-043",
+    "Official Product Name": "UnionBank U Visa Platinum",
+    "Product ID": "PRD-0677",
+    "Registry Key": "SB-043|unionbankuvisaplatinum",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Demand Deposit — Personal",
+    "Product ID": "PRD-0232",
+    "Registry Key": "SB-028|demanddepositpersonal",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Demand Deposit — Corporate",
+    "Product ID": "PRD-0233",
+    "Registry Key": "SB-028|demanddepositcorporate",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Demand Deposit with ATA — Personal",
+    "Product ID": "PRD-0234",
+    "Registry Key": "SB-028|demanddepositwithatapersonal",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Demand Deposit with ATA — Corporate",
+    "Product ID": "PRD-0235",
+    "Registry Key": "SB-028|demanddepositwithatacorporate",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Basic Deposit Account",
+    "Product ID": "PRD-0236",
+    "Registry Key": "SB-028|basicdepositaccount",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Regular Savings — Passbook",
+    "Product ID": "PRD-0237",
+    "Registry Key": "SB-028|regularsavingspassbook",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Regular Savings — ATM",
+    "Product ID": "PRD-0238",
+    "Registry Key": "SB-028|regularsavingsatm",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Corporate",
+    "Product ID": "PRD-0239",
+    "Registry Key": "SB-028|corporate",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Tiered Savings Deposit",
+    "Product ID": "PRD-0240",
+    "Registry Key": "SB-028|tieredsavingsdeposit",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Premium Peso Time Deposit",
+    "Product ID": "PRD-0241",
+    "Registry Key": "SB-028|premiumpesotimedeposit",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "5½ Year Time Deposit",
+    "Product ID": "PRD-0242",
+    "Registry Key": "SB-028|512yeartimedeposit",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Special Time Deposit Account",
+    "Product ID": "PRD-0243",
+    "Registry Key": "SB-028|specialtimedepositaccount",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "FCDU Savings Deposit",
+    "Product ID": "PRD-0244",
+    "Registry Key": "SB-028|fcdusavingsdeposit",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "FCDU Time Deposit",
+    "Product ID": "PRD-0245",
+    "Registry Key": "SB-028|fcdutimedeposit",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Agricultural Loan",
+    "Product ID": "PRD-0246",
+    "Registry Key": "SB-028|agriculturalloan",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Angat Negosyo Loan — Commercial & SME",
+    "Product ID": "PRD-0247",
+    "Registry Key": "SB-028|angatnegosyoloancommercialsme",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Teacher’s Salary Loan",
+    "Product ID": "PRD-0248",
+    "Registry Key": "SB-028|teacherssalaryloan",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Teacher’s Bonus Loan",
+    "Product ID": "PRD-0249",
+    "Registry Key": "SB-028|teachersbonusloan",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Auto Loan",
+    "Product ID": "PRD-0250",
+    "Registry Key": "SB-028|autoloan",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Housing Loan",
+    "Product ID": "PRD-0251",
+    "Registry Key": "SB-028|housingloan",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "LGU Salary Loan",
+    "Product ID": "PRD-0252",
+    "Registry Key": "SB-028|lgusalaryloan",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Cash Secured Loan",
+    "Product ID": "PRD-0253",
+    "Registry Key": "SB-028|cashsecuredloan",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "InstaPay",
+    "Product ID": "PRD-0254",
+    "Registry Key": "SB-028|instapay",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "PESONet",
+    "Product ID": "PRD-0255",
+    "Registry Key": "SB-028|pesonet",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "ECPay",
+    "Product ID": "PRD-0256",
+    "Registry Key": "SB-028|ecpay",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Western Union",
+    "Product ID": "PRD-0257",
+    "Registry Key": "SB-028|westernunion",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-028",
+    "Official Product Name": "Payroll Services",
+    "Product ID": "PRD-0258",
+    "Registry Key": "SB-028|payrollservices",
+    "Mapping Basis": "Phase 3 identity reused",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Auto Renew Time Deposit",
+    "Product ID": "PRD-0678",
+    "Registry Key": "SB-009|autorenewtimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Plan Ahead Time Deposit",
+    "Product ID": "PRD-0679",
+    "Registry Key": "SB-009|planaheadtimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "BPI Foreign Currency Time Deposit",
+    "Product ID": "PRD-0680",
+    "Registry Key": "SB-009|bpiforeigncurrencytimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Ka-Negosyo Credit Line",
+    "Product ID": "PRD-0681",
+    "Registry Key": "SB-009|kanegosyocreditline",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Ka-Negosyo SME Loan",
+    "Product ID": "PRD-0682",
+    "Registry Key": "SB-009|kanegosyosmeloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Ka-Negosyo Ready Loan",
+    "Product ID": "PRD-0683",
+    "Registry Key": "SB-009|kanegosyoreadyloan",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-009",
+    "Official Product Name": "Ka-Negosyo SME Loan for Property Acquisition",
+    "Product ID": "PRD-0684",
+    "Registry Key": "SB-009|kanegosyosmeloanforpropertyacquisition",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "One Passbook Investment Account (1PIA)",
+    "Product ID": "PRD-0685",
+    "Registry Key": "SB-004|onepassbookinvestmentaccount1pia",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Future Secure Time Deposit",
+    "Product ID": "PRD-0686",
+    "Registry Key": "SB-004|futuresecuretimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Regular Time Deposit",
+    "Product ID": "PRD-0687",
+    "Registry Key": "SB-004|regulartimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "One-year Time Deposit",
+    "Product ID": "PRD-0688",
+    "Registry Key": "SB-004|oneyeartimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "US Dollar Time Deposit",
+    "Product ID": "PRD-0689",
+    "Registry Key": "SB-004|usdollartimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  },
+  {
+    "Bank ID": "SB-004",
+    "Official Product Name": "Euro Time Deposit",
+    "Product ID": "PRD-0690",
+    "Registry Key": "SB-004|eurotimedeposit",
+    "Mapping Basis": "Phase 4 exact bank/name identity",
+    "Prior Generic Records": "Unmatched aggregates / unnamed records remain unmodified in Original References"
+  }
+]

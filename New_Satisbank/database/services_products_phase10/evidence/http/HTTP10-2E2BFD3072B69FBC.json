@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.citysavings.com.ph/deposits/time-deposit",
+  "Bank_IDs": [
+    "SB-013"
+  ],
+  "Source_Keys": [
+    "P4|S4-2E2BFD3072B6"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "d26d3a2244b0125e94f2bd1956744e9b88526a6251775830bf99b93911fee42f"
+  ],
+  "Evidence_ID": "HTTP10-2E2BFD3072B69FBC",
+  "Access_UTC": "2026-11-29T10:28:18.190208+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.citysavings.com.ph/deposits/time-deposit",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:28:18 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-2E2BFD3072B69FBC.html",
+  "Archive_SHA256": "d26d3a2244b0125e94f2bd1956744e9b88526a6251775830bf99b93911fee42f",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-2E2BFD3072B69FBC.txt",
+  "Text_SHA256": "2162d2282a7aca5aa0ca4971010b072571176b9fdde6723f59af9a315502f74e",
+  "Bytes": 53082,
+  "Text_Characters": 7164,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

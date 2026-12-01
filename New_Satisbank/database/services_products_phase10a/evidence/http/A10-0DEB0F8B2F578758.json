@@ -1,0 +1,38 @@
+{
+  "URL": "https://www.mayabank.ph/personal-loan/",
+  "Bank_IDs": [
+    "SB-045"
+  ],
+  "Source_Keys": [
+    "P5|S5-0DEB0F8B2F57"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "cfc600288990e0e21e1a15a55596b7e648bc438a97e9ad12f4d1bdb8a50aa696"
+  ],
+  "Evidence_ID": "A10-0DEB0F8B2F578758",
+  "Access_UTC": "2026-11-29T10:28:30.643819+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.mayabank.ph/personal-loan/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:25:47 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-0DEB0F8B2F578758.html",
+  "Archive_SHA256": "d1f13a0136f044ff11e574a3eb26133a362b6a1dc7b1ac93adc83da10284510d",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-0DEB0F8B2F578758.txt",
+  "Text_SHA256": "6924ec4a0bd4e3d8b09e8787090639f9fb721427fe00980742b3ffcb12df7319",
+  "Bytes": 265264,
+  "Text_Characters": 51187,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-0DEB0F8B2F578758",
+  "Original Phase10 URL": "https://www.mayabank.ph/personal-loan/"
+}

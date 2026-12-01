@@ -1,0 +1,194 @@
+[
+  {
+    "Dataset": "BDA source fields",
+    "Field": "Source_Bank",
+    "Substantive_Cells": 172,
+    "Denominator": 172,
+    "Rate": 1.0,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "BDA source fields",
+    "Field": "Product_Name",
+    "Substantive_Cells": 172,
+    "Denominator": 172,
+    "Rate": 1.0,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "BDA source fields",
+    "Field": "Contact",
+    "Substantive_Cells": 170,
+    "Denominator": 172,
+    "Rate": 0.9883720930232558,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "BDA source fields",
+    "Field": "Email",
+    "Substantive_Cells": 164,
+    "Denominator": 172,
+    "Rate": 0.9534883720930233,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "BDA source fields",
+    "Field": "Product_Source_Links",
+    "Substantive_Cells": 82,
+    "Denominator": 172,
+    "Rate": 0.47674418604651164,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "Demand source fields",
+    "Field": "Source_Bank",
+    "Substantive_Cells": 159,
+    "Denominator": 159,
+    "Rate": 1.0,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "Demand source fields",
+    "Field": "Source_Number",
+    "Substantive_Cells": 159,
+    "Denominator": 159,
+    "Rate": 1.0,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "Demand source fields",
+    "Field": "Section",
+    "Substantive_Cells": 159,
+    "Denominator": 159,
+    "Rate": 1.0,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "Transfer source fields",
+    "Field": "Source_Bank",
+    "Substantive_Cells": 444,
+    "Denominator": 444,
+    "Rate": 1.0,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "Transfer source fields",
+    "Field": "Client",
+    "Substantive_Cells": 444,
+    "Denominator": 444,
+    "Rate": 1.0,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "Transfer source fields",
+    "Field": "Rail",
+    "Substantive_Cells": 444,
+    "Denominator": 444,
+    "Rate": 1.0,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "Transfer source fields",
+    "Field": "Fee_Original",
+    "Substantive_Cells": 444,
+    "Denominator": 444,
+    "Rate": 1.0,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "Card source cells",
+    "Field": "Value_Original",
+    "Substantive_Cells": 293,
+    "Denominator": 468,
+    "Rate": 0.6260683760683761,
+    "Definition": "Content presence, not accuracy/currentness; card N/A/images excluded, explicit none/waiver retained"
+  },
+  {
+    "Dataset": "BDA",
+    "Field": "Publication_Date",
+    "Substantive_Cells": 0,
+    "Denominator": 172,
+    "Rate": 0,
+    "Definition": "Not established; demand has no product ID applicability. Card effective literals separate, not a whole-table effective date."
+  },
+  {
+    "Dataset": "BDA",
+    "Field": "Effective_Date",
+    "Substantive_Cells": 0,
+    "Denominator": 172,
+    "Rate": 0,
+    "Definition": "Not established; demand has no product ID applicability. Card effective literals separate, not a whole-table effective date."
+  },
+  {
+    "Dataset": "BDA",
+    "Field": "Product_ID",
+    "Substantive_Cells": 0,
+    "Denominator": 172,
+    "Rate": 0,
+    "Definition": "Not established; demand has no product ID applicability. Card effective literals separate, not a whole-table effective date."
+  },
+  {
+    "Dataset": "DEMAND",
+    "Field": "Publication_Date",
+    "Substantive_Cells": 0,
+    "Denominator": 159,
+    "Rate": 0,
+    "Definition": "Not established; demand has no product ID applicability. Card effective literals separate, not a whole-table effective date."
+  },
+  {
+    "Dataset": "DEMAND",
+    "Field": "Effective_Date",
+    "Substantive_Cells": 0,
+    "Denominator": 159,
+    "Rate": 0,
+    "Definition": "Not established; demand has no product ID applicability. Card effective literals separate, not a whole-table effective date."
+  },
+  {
+    "Dataset": "TRANSFER",
+    "Field": "Publication_Date",
+    "Substantive_Cells": 0,
+    "Denominator": 444,
+    "Rate": 0,
+    "Definition": "Not established; demand has no product ID applicability. Card effective literals separate, not a whole-table effective date."
+  },
+  {
+    "Dataset": "TRANSFER",
+    "Field": "Effective_Date",
+    "Substantive_Cells": 0,
+    "Denominator": 444,
+    "Rate": 0,
+    "Definition": "Not established; demand has no product ID applicability. Card effective literals separate, not a whole-table effective date."
+  },
+  {
+    "Dataset": "TRANSFER",
+    "Field": "Product_ID",
+    "Substantive_Cells": 0,
+    "Denominator": 444,
+    "Rate": 0,
+    "Definition": "Not established; demand has no product ID applicability. Card effective literals separate, not a whole-table effective date."
+  },
+  {
+    "Dataset": "CARD",
+    "Field": "Publication_Date",
+    "Substantive_Cells": 0,
+    "Denominator": 468,
+    "Rate": 0,
+    "Definition": "Not established; demand has no product ID applicability. Card effective literals separate, not a whole-table effective date."
+  },
+  {
+    "Dataset": "CARD",
+    "Field": "Effective_Date",
+    "Substantive_Cells": 0,
+    "Denominator": 468,
+    "Rate": 0,
+    "Definition": "Not established; demand has no product ID applicability. Card effective literals separate, not a whole-table effective date."
+  },
+  {
+    "Dataset": "CARD",
+    "Field": "Product_ID",
+    "Substantive_Cells": 0,
+    "Denominator": 468,
+    "Rate": 0,
+    "Definition": "Not established; demand has no product ID applicability. Card effective literals separate, not a whole-table effective date."
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "source": "database/services_products_phase09/scripts/test_integration.py",
+  "original_sha256": "d05cfe6b57d290e87289048d0574ce584de4f08d842148909c6a34033cefe6f4",
+  "adaptation": "OUT directory rebound to Phase 10 so Phase 9 reports/audit artifacts are never overwritten",
+  "assertions_unchanged": 72
+}

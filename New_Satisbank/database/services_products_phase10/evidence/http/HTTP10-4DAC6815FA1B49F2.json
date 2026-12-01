@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.ficobank.com/DepositProducts/h5ptda.htm",
+  "Bank_IDs": [
+    "SB-017"
+  ],
+  "Source_Keys": [
+    "P3|SRC-4DAC6815FA1B"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "f0bfffc5650d3d4f156ff141c67020dd4850a13c5f06ec7203b8468ccc8122cd"
+  ],
+  "Evidence_ID": "HTTP10-4DAC6815FA1B49F2",
+  "Access_UTC": "2026-11-29T10:28:05.878183+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ficobank.com/DepositProducts/h5ptda.htm",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Thu, 19 Mar 2026 07:10:51 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-4DAC6815FA1B49F2.html",
+  "Archive_SHA256": "f0bfffc5650d3d4f156ff141c67020dd4850a13c5f06ec7203b8468ccc8122cd",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-4DAC6815FA1B49F2.txt",
+  "Text_SHA256": "1305ee987fc78ad5d076054b6d1da4a87bd4ddd39c20c1242cb3ca07307fcd11",
+  "Bytes": 14120,
+  "Text_Characters": 2008,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

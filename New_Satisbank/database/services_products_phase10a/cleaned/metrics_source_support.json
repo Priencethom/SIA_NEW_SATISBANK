@@ -1,0 +1,58 @@
+[
+  {
+    "Measure": "Legacy original observations traceable",
+    "Phase10 Numerator": 0,
+    "Phase10A Numerator": 13,
+    "Denominator": 13,
+    "Phase10A Percentage": 1,
+    "Meaning": "Byte-identical original file recovered; URL/summary/source row matched. No status upgrade."
+  },
+  {
+    "Measure": "All inherited source evidence files locatable by pinned crosswalk",
+    "Phase10 Numerator": 1943,
+    "Phase10A Numerator": 1956,
+    "Denominator": 1956,
+    "Phase10A Percentage": 1,
+    "Meaning": "Recovery crosswalk resolves relocated file; stored live path not rewritten."
+  },
+  {
+    "Measure": "Source-supported current national operation packages",
+    "Phase10 Numerator": 0,
+    "Phase10A Numerator": 34,
+    "Denominator": 49,
+    "Phase10A Percentage": 0.6938775510204082,
+    "Meaning": "Phase9A findings reused/rechecked and connected; not34 newly discovered banks or human approvals."
+  },
+  {
+    "Measure": "Priority operation packages",
+    "Phase10 Numerator": 0,
+    "Phase10A Numerator": 17,
+    "Denominator": 18,
+    "Phase10A Percentage": 0.9444444444444444,
+    "Meaning": "GM Bank remains without sufficiently recent dated banking activity."
+  },
+  {
+    "Measure": "Dated PDIC membership-name matches",
+    "Phase10 Numerator": null,
+    "Phase10A Numerator": 49,
+    "Denominator": 49,
+    "Phase10A Percentage": 1,
+    "Meaning": "15April2026 listing; not a current solvency/branch-operation guarantee."
+  },
+  {
+    "Measure": "Human VERIFIED native source records",
+    "Phase10 Numerator": 0,
+    "Phase10A Numerator": 0,
+    "Denominator": 1956,
+    "Phase10A Percentage": 0,
+    "Meaning": "No actual reviewer/source/validity approvals invented."
+  },
+  {
+    "Measure": "Targeted URLs parseable",
+    "Phase10 Numerator": null,
+    "Phase10A Numerator": 95,
+    "Denominator": 98,
+    "Phase10A Percentage": 0.9693877551020408,
+    "Meaning": "Capture/extraction success only, not current financial verification."
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "status": "RECONCILED_FOR_PHASE9A_EXTERNAL_REVIEW; PHASE9B_NOT_STARTED",
+  "captured_at_utc": "2026-11-27T08:29:25.094877+00:00",
+  "historical_checks_passed": 43,
+  "historical_checks_failed": 4,
+  "historical_failures_preserved": true,
+  "current_checks_passed": 25,
+  "current_checks_failed": 0,
+  "current_counts": {
+    "users": 7,
+    "user_preferences": 2,
+    "sb_saved_banks": 1,
+    "sb_bank_identities": 49,
+    "sb_localities": 48
+  },
+  "historical_exceptions_accounted_for": 4,
+  "additional_document_representation_difference_accounted_for": true,
+  "unresolved_current_integrity_drift": 0,
+  "provenance_limits": [
+    "Initial account/logo actor attribution is not established; later accepted-state authorization and preservation are evidenced.",
+    "A Word file has differing package bytes with proven identical banking text and external links.",
+    "Historical report says three logos; saved variance JSON lists seven; accepted/current inventory has twelve."
+  ],
+  "human_bank_evidence_approvals": 0,
+  "live_promotions": 0,
+  "phase9b_started": false,
+  "checks": [
+    {
+      "check": "Original five account records preserved",
+      "passed": true,
+      "details": "Compared original fields in memory; new address column excluded."
+    },
+    {
+      "check": "Original preference preserved",
+      "passed": true,
+      "details": "No raw personal records or credential hashes exported."
+    },
+    {
+      "check": "Accepted seven-user/two-preference/one-bookmark state preserved",
+      "passed": true,
+      "details": "Explicit preservation authorization in user's enhancement-deployment request."
+    },
+    {
+      "check": "Current live state exactly matches accepted post-deployment snapshot",
+      "passed": true,
+      "details": "No subsequent unexplained live-record or schema changes."
+    },
+    {
+      "check": "Only separately approved address schema delta since Phase 9A",
+      "passed": true,
+      "details": "Original users DDL reproduced after removing address and AUTO_INCREMENT metadata."
+    },
+    {
+      "check": "All other Phase 9A schema objects unchanged",
+      "passed": true,
+      "details": "No table/index/view change beyond approved users.address."
+    },
+    {
+      "check": "All banking/reference/staging records preserved since Phase 9A",
+      "passed": true,
+      "details": "Bank identity, evidence, release, locality and imported rows unchanged."
+    },
+    {
+      "check": "Zero operational releases and map locations",
+      "passed": true,
+      "details": "No verified bank promotion; real recommendation inputs remain empty."
+    },
+    {
+      "check": "49 identities and 48 localities preserved",
+      "passed": true,
+      "details": "No ID remapping or locality changes."
+    },
+    {
+      "check": "Existing address values remain NULL",
+      "passed": true,
+      "details": "No address was fabricated."
+    },
+    {
+      "check": "Approved eleven application files match deployment",
+      "passed": true,
+      "details": "No new application modifications in final review."
+    },
+    {
+      "check": "Recommendation engine/configuration unchanged",
+      "passed": true,
+      "details": "Review performs no algorithm or onboarding changes."
+    },
+    {
+      "check": "All twelve accepted logos preserved",
+      "passed": true,
+      "details": "Preservation is proved from accepted pre-deployment state; earlier filenames are separately documented."
+    },
+    {
+      "check": "Historical Phase 9A files remain unchanged",
+      "passed": true,
+      "details": "Research outputs, 43/4 historical result and original baselines retained verbatim."
+    },
+    {
+      "check": "Phase 9A files match approved enhancement baseline",
+      "passed": true,
+      "details": "36 historical Phase 9 files unchanged."
+    },
+    {
+      "check": "Original Word source reference matches immutable Phase 9A checksum",
+      "passed": true,
+      "details": "Exact original bytes located read-only in DATA/FINAL; not copied into package."
+    },
+    {
+      "check": "Changed Word container preserves all banking text and links",
+      "passed": true,
+      "details": "294 paragraphs identical; OOXML package differs. Raw document not overwritten."
+    },
+    {
+      "check": "Only explained original-dataset representation differs",
+      "passed": true,
+      "details": "Every other original/cleaned/processed/metadata dataset checksum matches the original Phase 9A baseline."
+    },
+    {
+      "check": "All dataset bytes preserved since authorized pre-deployment snapshot",
+      "passed": true,
+      "details": "No dataset change caused by approved deployment or final review."
+    },
+    {
+      "check": "Approved schema and application changes independently documented",
+      "passed": true,
+      "details": "Application/schema approval is distinct from human bank-evidence approval or Phase 9B permission."
+    },
+    {
+      "check": "All 49 reviewed bank identities retained",
+      "passed": true,
+      "details": "Research source/as-of/access dates unchanged; no new bank research performed."
+    },
+    {
+      "check": "Research proposals remain unapproved",
+      "passed": true,
+      "details": "Software deployment authorization does not approve banking evidence."
+    },
+    {
+      "check": "Five unresolved live mappings not promoted",
+      "passed": true,
+      "details": "One historical successor proposal remains review-only."
+    },
+    {
+      "check": "Historical four failures preserved honestly",
+      "passed": true,
+      "details": "These are historical exact-equality failures, not overwritten or relabeled as passes."
+    },
+    {
+      "check": "Protected backup checksums verified",
+      "passed": true,
+      "details": "Phase 9A and fresh pre-deployment backups decrypted/parsed only in memory; excluded from ZIP."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+Object,Type,Existed Before,Before Records,After Records,Added Records,Original Schema Unchanged,Original Records Preserved
+sb_bank_aliases,BASE TABLE,True,44,44,0,True,True
+sb_bank_identities,BASE TABLE,True,49,49,0,True,True
+sb_confirmed_map_locations,VIEW,True,0,0,0,True,True
+sb_dataset_registry,BASE TABLE,True,57,58,1,True,True
+sb_demo_metrics,BASE TABLE,True,150,150,0,True,True
+sb_demo_responses,BASE TABLE,True,150,150,0,True,True
+sb_demo_reviews,BASE TABLE,True,130,130,0,True,True
+sb_import_batches,BASE TABLE,True,22,23,1,True,True
+sb_import_errors,BASE TABLE,True,0,0,0,True,True
+sb_legacy_bank_crosswalk,BASE TABLE,True,44,44,0,True,True
+sb_localities,BASE TABLE,True,48,48,0,True,True
+sb_onboarding_option_mappings,BASE TABLE,True,127,127,0,True,True
+sb_operational_banks,BASE TABLE,True,0,0,0,True,True
+sb_operational_branches,BASE TABLE,True,0,0,0,True,True
+sb_operational_fees,BASE TABLE,True,0,0,0,True,True
+sb_operational_products,BASE TABLE,True,0,0,0,True,True
+sb_operational_profiles,BASE TABLE,True,0,0,0,True,True
+sb_operational_rates,BASE TABLE,True,0,0,0,True,True
+sb_operational_services,BASE TABLE,True,0,0,0,True,True
+sb_product_mapping_decisions,BASE TABLE,True,505,505,0,True,True
+sb_public_banks,VIEW,True,0,0,0,True,True
+sb_public_fees,VIEW,True,0,0,0,True,True
+sb_public_products,VIEW,True,0,0,0,True,True
+sb_public_rates,VIEW,True,0,0,0,True,True
+sb_public_services,VIEW,True,0,0,0,True,True
+sb_saved_banks,BASE TABLE,True,2,2,0,True,True
+sb_saved_comparisons,BASE TABLE,True,1,1,0,True,True
+sb_schema_migrations,BASE TABLE,True,1,1,0,True,True
+sb_secondary_indicators,BASE TABLE,True,0,0,0,True,True
+sb_service_aliases,BASE TABLE,True,42,42,0,True,True
+sb_service_categories,BASE TABLE,True,17,17,0,True,True
+sb_source_evidence,BASE TABLE,True,13,1956,1943,True,True
+sb_source_files,BASE TABLE,True,58,280,222,True,True
+sb_sp_import_objects,BASE TABLE,False,0,5914,5914,AUTHORIZED NEW TABLE,True
+sb_sp_import_runs,BASE TABLE,False,0,1,1,AUTHORIZED NEW TABLE,True
+sb_sp_product_versions,BASE TABLE,False,0,517,517,AUTHORIZED NEW TABLE,True
+sb_stage_bank_evidence,BASE TABLE,True,202,251,49,True,True
+sb_stage_branch_candidates,BASE TABLE,True,207,207,0,True,True
+sb_stage_fees,BASE TABLE,True,96,558,462,True,True
+sb_stage_presence,BASE TABLE,True,232,232,0,True,True
+sb_stage_products,BASE TABLE,True,116,605,489,True,True
+sb_stage_rates,BASE TABLE,True,362,455,93,True,True
+sb_stage_records,BASE TABLE,True,3322,5265,1943,True,True
+sb_stage_service_evidence,BASE TABLE,True,1421,1615,194,True,True
+user_preferences,BASE TABLE,True,2,2,0,True,True
+users,BASE TABLE,True,8,8,0,True,True

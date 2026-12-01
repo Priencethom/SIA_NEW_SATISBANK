@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.gmbank.com.ph/deposit-details-microfinance-savings/",
+  "Bank_IDs": [
+    "SB-018"
+  ],
+  "Source_Keys": [
+    "P3|SRC-0C04ECA4ED3C"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "6a771b5a2e06b129f6a7b820869893af167d7d740fd0807e6e712897ced001ff"
+  ],
+  "Evidence_ID": "HTTP10-0C04ECA4ED3C3247",
+  "Access_UTC": "2026-11-29T10:27:52.962622+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.gmbank.com.ph/deposit-details-microfinance-savings/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-0C04ECA4ED3C3247.html",
+  "Archive_SHA256": "d9aea2e15c867611b4652d54d79c37abe5f68c476251d3411e33fe8d28f8d7c9",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-0C04ECA4ED3C3247.txt",
+  "Text_SHA256": "010fe27667f593bc838dce430f92490cc98dc837ec3e1ff0424fcd477e99c1b7",
+  "Bytes": 87932,
+  "Text_Characters": 4530,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

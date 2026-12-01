@@ -1,0 +1,11 @@
+{
+  "Cohort_Counts": {
+    "PHASE4_FIELD_GAPS": 1304,
+    "PHASE5_FIELD_GAPS": 114,
+    "PHASE3_BANK_REQUIREMENTS": 441,
+    "PHASE2_BANK_REQUIREMENTS": 343
+  },
+  "Source_Record_Support": "Exact product+field+Phase7VERIFIED only; no inferred product effective dates",
+  "Excel_Readback": "PASS",
+  "UTF8_CSV_Readback": "PASS"
+}

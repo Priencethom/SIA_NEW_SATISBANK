@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.securitybank.com/?p=4690117",
+  "Bank_IDs": [
+    "SB-041"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-AA9EF2D6905C46D5",
+  "Access_UTC": "2026-11-29T10:27:45.785003+00:00",
+  "Completed": true,
+  "HTTP_Status": 403,
+  "Final_URL": "https://www.securitybank.com/?p=4690117",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Fetch_Result": "HTTP_403_UNAVAILABLE"
+}

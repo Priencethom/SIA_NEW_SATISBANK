@@ -1,0 +1,122 @@
+[
+  {
+    "Bank ID": "SB-007",
+    "Original Product ID": "PRD-0001",
+    "Original Name": "Peso Savings Accounts",
+    "Candidate Phase4 IDs": "PRD-0486",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-007",
+    "Original Product ID": "PRD-0002",
+    "Original Name": "Unnamed / Unspecified Product",
+    "Candidate Phase4 IDs": "PRD-0487; PRD-0488; PRD-0489",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-007",
+    "Original Product ID": "PRD-0003",
+    "Original Name": "Secured Credit Card",
+    "Candidate Phase4 IDs": "PRD-0494; PRD-0495; PRD-0496",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-026",
+    "Original Product ID": "PRD-0010",
+    "Original Name": "Unnamed / Unspecified Product",
+    "Candidate Phase4 IDs": "PRD-0578; PRD-0579; PRD-0580; PRD-0581; PRD-0582; PRD-0583",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-026",
+    "Original Product ID": "PRD-0011",
+    "Original Name": "Personal Loan",
+    "Candidate Phase4 IDs": "",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-020",
+    "Original Product ID": "PRD-0014",
+    "Original Name": "Unnamed / Unspecified Product",
+    "Candidate Phase4 IDs": "PRD-0551",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-020",
+    "Original Product ID": "PRD-0015",
+    "Original Name": "LANDBANK Classic Credit Card",
+    "Candidate Phase4 IDs": "",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-031",
+    "Original Product ID": "PRD-0016",
+    "Original Name": "RCBC Basic Savings",
+    "Candidate Phase4 IDs": "PRD-0613; PRD-0614; PRD-0615; PRD-0616; PRD-0617; PRD-0618; PRD-0620",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-031",
+    "Original Product ID": "PRD-0018",
+    "Original Name": "Unnamed / Unspecified Product",
+    "Candidate Phase4 IDs": "PRD-0621; PRD-0622; PRD-0623; PRD-0624; PRD-0625; PRD-0626; PRD-0627; PRD-0628; PRD-0629; PRD-0630; PRD-0631; PRD-0632; PRD-0633; PRD-0634; PRD-0635; PRD-0636; PRD-0637; PRD-0638; PRD-0639; PRD-0640; PRD-0641; PRD-0642; PRD-0643; PRD-0644; PRD-0645; PRD-0646; PRD-0647; PRD-0648",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-041",
+    "Original Product ID": "PRD-0020",
+    "Original Name": "Personal Loan / Ready Cash",
+    "Candidate Phase4 IDs": "PRD-0656; PRD-0657; PRD-0658",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-012",
+    "Original Product ID": "PRD-0023",
+    "Original Name": "Unnamed / Unspecified Product",
+    "Candidate Phase4 IDs": "PRD-0526; PRD-0527; PRD-0528",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-012",
+    "Original Product ID": "PRD-0024",
+    "Original Name": "China Bank Credit Cards (Cash Installment terms)",
+    "Candidate Phase4 IDs": "PRD-0529; PRD-0530; PRD-0531; PRD-0532; PRD-0533",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-027",
+    "Original Product ID": "PRD-0028",
+    "Original Name": "Unnamed / Unspecified Product",
+    "Candidate Phase4 IDs": "PRD-0598; PRD-0599",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-027",
+    "Original Product ID": "PRD-0029",
+    "Original Name": "Personal Loans",
+    "Candidate Phase4 IDs": "PRD-0601",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  },
+  {
+    "Bank ID": "SB-027",
+    "Original Product ID": "PRD-0030",
+    "Original Name": "Unnamed / Unspecified Product",
+    "Candidate Phase4 IDs": "",
+    "Disposition": "REQUIRES_IDENTITY_REVIEW_NO_AUTO_MERGE",
+    "Reason": "Generic/aggregate/unnamed or unmatched legacy record; category resemblance is not product identity."
+  }
+]

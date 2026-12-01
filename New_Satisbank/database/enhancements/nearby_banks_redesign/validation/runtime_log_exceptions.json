@@ -1,0 +1,10 @@
+{
+  "database/enhancements/recommendations_redesign/validation/server_5000.log": {
+    "before_sha256": "31e648380d1e468e99dbdedac2885912159645763275d8a7665803840635a06a",
+    "after_sha256": "9917c2fcd93bbf8e9708d0cd92c9344818ae263d5c4b6a2b0f70cf5c9cf9d98b",
+    "append_only": true,
+    "baseline_bytes": 10184,
+    "appended_bytes": 3072,
+    "explanation": "Previously running local server appended runtime activity; historical bytes retained."
+  }
+}

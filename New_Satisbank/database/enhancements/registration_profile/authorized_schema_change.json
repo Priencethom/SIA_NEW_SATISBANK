@@ -1,0 +1,10 @@
+{
+  "approved_sql": "ALTER TABLE users ADD COLUMN address VARCHAR(255) NULL",
+  "applied_at": "2026-11-27T08:05:08.630227+00:00",
+  "user_approval": "Explicit conversation authorization",
+  "before_baseline": "pre_deployment_integrity_baseline.json",
+  "before_users_schema_sha256": "a8cf24ee65f8f63eaec741f6273f36e3d80432f1253b27005ce2fd66fa0941de",
+  "after_users_schema_sha256": "f880dfecee478eaef21e69bb08078c54589cc87180128b53d8774e578439acee",
+  "all_other_schema_hashes_match": true,
+  "existing_address_backfill": "NONE; original accounts remain NULL"
+}

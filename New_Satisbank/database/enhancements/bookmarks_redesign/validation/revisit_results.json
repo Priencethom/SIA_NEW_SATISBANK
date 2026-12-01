@@ -1,0 +1,15 @@
+{
+  "passed": 8,
+  "failed": 0,
+  "checks": {
+    "edge Back refresh profile": true,
+    "edge Back refresh recommendations": true,
+    "edge Back refresh dashboard": true,
+    "edge Back refresh comparison": true,
+    "chrome Back refresh profile": true,
+    "chrome Back refresh recommendations": true,
+    "chrome Back refresh dashboard": true,
+    "chrome Back refresh comparison": true
+  },
+  "scope": "Actual history.back in Edge/Chrome; removals in isolated DB emulate another screen, no live changes."
+}

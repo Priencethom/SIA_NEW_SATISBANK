@@ -1,0 +1,29 @@
+﻿check,result,details
+Bank Master unique IDs,PASS,49 rows
+Bank Master bank IDs,PASS,All bank IDs in bank master
+Product Catalog unique IDs,PASS,624 rows
+Product Catalog bank IDs,PASS,All bank IDs in bank master
+Loan Product Details unique IDs,PASS,202 rows
+Loan Product Details bank IDs,PASS,All bank IDs in bank master
+Interest Rates unique IDs,PASS,478 rows
+Interest Rates bank IDs,PASS,All bank IDs in bank master
+Fees and Balances unique IDs,PASS,575 rows
+Fees and Balances bank IDs,PASS,All bank IDs in bank master
+Source Provenance unique IDs,PASS,2626 rows
+Source Provenance bank IDs,PASS,All bank IDs in bank master
+Loan Product Details product FK,PASS,133 mapped; 69 null
+Interest Rates product FK,PASS,415 mapped; 63 null
+Fees and Balances product FK,PASS,447 mapped; 128 null
+Source Provenance product FK,PASS,1920 mapped; 706 null
+D012 Final Coverage,PASS,539/539 populated unique bank-category keys
+D013 Final Coverage,PASS,882/882 populated unique bank-category keys
+D014 Final Coverage,PASS,490/490 populated unique bank-category keys
+D015 Final Coverage,PASS,245/245 populated unique bank-category keys
+D016 Final Coverage,PASS,539/539 populated unique bank-category keys
+Rate numeric types,PASS,Unknown rates stay null; annual numeric columns require stated annual period
+Fee numeric types,PASS,Single explicit amounts only; original text retained
+Financial automation disabled,PASS,0 approved for automated financial use
+Source record links,PASS,Unresolved IDs retained in raw field; direct ID match is not evidence verification
+Source workbook preserved,PASS,Input is unchanged; audit/history remains in original workbook and existing evidence archive
+D018 review queue preserved,PASS,436 inherited review records
+Bank master count,PASS,49 canonical identities

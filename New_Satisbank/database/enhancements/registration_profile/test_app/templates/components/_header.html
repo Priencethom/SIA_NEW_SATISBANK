@@ -1,0 +1,94 @@
+<header class="top-header">
+    <div class="header-page-info">
+        <h1>{{ page_title }}</h1>
+        <p>{{ page_description }}</p>
+    </div>
+
+    <div class="header-actions">
+
+        <!-- Notifications -->
+        <div class="notification-wrapper" id="notificationWrapper">
+            <button
+                type="button"
+                class="notification-btn"
+                id="notificationButton"
+                aria-label="Open notifications"
+                aria-expanded="false"
+                aria-controls="notificationMenu"
+            >
+                <i class="ri-notification-3-line" aria-hidden="true"></i>
+
+            </button>
+
+            <section
+                class="notification-menu"
+                id="notificationMenu"
+                aria-label="Notifications"
+            >
+                <div class="notification-menu-header">
+                    <h2>Notifications</h2>
+                </div>
+
+                <p class="notification-description">No notifications are available.</p>
+
+
+            </section>
+        </div>
+
+        <!-- Profile shortcut -->
+        <a
+            href="{{ url_for('profile') }}"
+            class="profile-chip"
+            aria-label="Open profile"
+        >
+            <img
+                src="{{ url_for('static', filename='images/profile1.png') }}"
+                alt="Profile photo"
+                class="profile-avatar"
+            >
+            <span>{{ username | default('User', true) }}</span>
+        </a>
+    </div>
+</header>
+
+<script>
+    (() => {
+        const notificationWrapper = document.getElementById("notificationWrapper");
+        const notificationButton = document.getElementById("notificationButton");
+
+        if (!notificationWrapper || !notificationButton) return;
+
+        const closeNotifications = () => {
+            notificationWrapper.classList.remove("is-open");
+            notificationButton.setAttribute("aria-expanded", "false");
+            notificationButton.setAttribute("aria-label", "Open notifications");
+        };
+
+        const toggleNotifications = () => {
+            const isOpen = notificationWrapper.classList.toggle("is-open");
+            notificationButton.setAttribute("aria-expanded", String(isOpen));
+            notificationButton.setAttribute(
+                "aria-label",
+                isOpen ? "Close notifications" : "Open notifications"
+            );
+        };
+
+        notificationButton.addEventListener("click", (event) => {
+            event.stopPropagation();
+            toggleNotifications();
+        });
+
+        document.addEventListener("click", (event) => {
+            if (!notificationWrapper.contains(event.target)) {
+                closeNotifications();
+            }
+        });
+
+        document.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") {
+                closeNotifications();
+                notificationButton.focus();
+            }
+        });
+    })();
+</script>

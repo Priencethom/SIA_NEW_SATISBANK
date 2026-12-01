@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.malayanbank.com/Housing_Loan.html",
+  "Bank_IDs": [
+    "SB-021"
+  ],
+  "Source_Keys": [
+    "P4|S4-C1C3924060A9"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "b41d92c30e70785b54cf07e8da1cce976578c8a103883d6e73b766272f2587bc"
+  ],
+  "Evidence_ID": "HTTP10-C1C3924060A93872",
+  "Access_UTC": "2026-11-29T10:28:19.290941+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.malayanbank.com/Housing_Loan.html",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Thu, 22 Oct 2026 06:50:37 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-C1C3924060A93872.html",
+  "Archive_SHA256": "0fc3afa599fc61cd83beda247522266af80951214d6ae83d1d28d8db53ea64c0",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-C1C3924060A93872.txt",
+  "Text_SHA256": "62a5bd1ad0ca1fae4a17551508f8315a2a09ca983b4a2eb29b91587bc43cfae8",
+  "Bytes": 54520,
+  "Text_Characters": 4684,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

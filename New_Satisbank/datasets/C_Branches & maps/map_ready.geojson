@@ -1,0 +1,1355 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "NB-025",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.23703,
+          15.892756
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-025",
+        "bank_id": "SB-039",
+        "bank_name": "Rural Bank of Mangaldan",
+        "branch_name": "Rural Bank of Mangaldan Aguilar",
+        "municipality": "Aguilar",
+        "address": "Romulo Highway, Aguilar, Pangasinan 2415",
+        "phone": "(075) 523-0604",
+        "operating_hours": "Mon–Fri 8:30 AM–3:00 PM",
+        "record_status": "Official listing + embedded street view",
+        "coordinate_status": "Official linked street-view camera; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Rural+Bank+of+Mangaldan+Aguilar%2C+Romulo+Highway%2C+Aguilar%2C+Pangasinan+2415%2C+Philippines",
+        "branch_source_url": "https://www.rbmangaldaninc.com/ContactUs",
+        "coordinate_source_url": "https://www.google.com/maps/embed?pb=!4v1748309904556!6m8!1m7!1savTpuyq8NXF72ezcpfCDZQ!2m2!1d15.89275610163364!2d120.237029725269!3f233.77974712890136!4f4.249097416917252!5f0.7820865974627469"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-033",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.977328,
+          16.157688
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-033",
+        "bank_id": "SB-009",
+        "bank_name": "BPI",
+        "branch_name": "BPI Alaminos",
+        "municipality": "Alaminos City",
+        "address": "CSI Warehouse Club, Sadsaran-Poblacion, Alaminos City, Pangasinan 2404",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Official listing + public premises/map evidence",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=BPI+Alaminos%2C+CSI+Warehouse+Club%2C+Sadsaran-Poblacion%2C+Alaminos+City%2C+Pangasinan+2404%2C+Philippines",
+        "branch_source_url": "https://www.bpi.com.ph/about-bpi/news/branch-schedule",
+        "coordinate_source_url": "https://www.lookph.com/sual-pangasinan/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-022",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.98298,
+          16.15338
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-022",
+        "bank_id": "SB-024",
+        "bank_name": "Pangasinan Bank",
+        "branch_name": "Pangasinan Bank Alaminos",
+        "municipality": "Alaminos City",
+        "address": "30 Quezon Ave., Poblacion, Alaminos City, Pangasinan",
+        "phone": "(075) 529-5972",
+        "operating_hours": "",
+        "record_status": "Official listing + public map",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Pangasinan+Bank+Alaminos%2C+30+Quezon+Ave.%2C+Poblacion%2C+Alaminos+City%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.pangasinanbank.com/branches/",
+        "coordinate_source_url": "https://mapcarta.com/N5483755656"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-037",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.667891,
+          16.004963
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-037",
+        "bank_id": "SB-028",
+        "bank_name": "Producers Bank",
+        "branch_name": "Producers Bank Asingan",
+        "municipality": "Asingan",
+        "address": "G/F Cañadido Bldg., 94 Ramos St., Poblacion West, Asingan, Pangasinan 2439",
+        "phone": "075-523-0532",
+        "operating_hours": "",
+        "record_status": "Official listing + public premises/map evidence",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Producers+Bank+Asingan%2C+G%2FF+Ca%C3%B1adido+Bldg.%2C+94+Ramos+St.%2C+Poblacion+West%2C+Asingan%2C+Pangasinan+2439%2C+Philippines",
+        "branch_source_url": "https://www.producersbank.com.ph/branch-directory/",
+        "coordinate_source_url": "https://www.cybo.com/PH/asingan-pangasinan/banks/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-099",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6721719,
+          15.8980875
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-099",
+        "bank_id": "SB-035",
+        "bank_name": "Rural Bank of Balungao",
+        "branch_name": "Rural Bank of Balungao Balungao",
+        "municipality": "Balungao",
+        "address": "Adolfo St., Poblacion, Balungao, Pangasinan",
+        "phone": "(075) 583-8442",
+        "operating_hours": "",
+        "record_status": "Official or industry directory listing",
+        "coordinate_status": "Public Plus Code center; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Rural+Bank+of+Balungao+Balungao%2C+Adolfo+St.%2C+Poblacion%2C+Balungao%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://rbap.org/members/locate-rural-bank/luzon/region-1/pangasinan/",
+        "coordinate_source_url": "https://www.lookph.com/san-quintin-pangasinan/banks/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-064",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.458111,
+          15.806873
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-064",
+        "bank_id": "SB-028",
+        "bank_name": "Producers Bank",
+        "branch_name": "Producers Bank Bayambang",
+        "municipality": "Bayambang",
+        "address": "NIF Bldg., Rizal Ave., Poblacion Sur, Bayambang, Pangasinan",
+        "phone": "(075) 600-0679",
+        "operating_hours": "",
+        "record_status": "Official branch listing",
+        "coordinate_status": "Public map premises; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Producers+Bank+Bayambang%2C+NIF+Bldg.%2C+Rizal+Ave.%2C+Poblacion+Sur%2C+Bayambang%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.producersbank.com.ph/branch-directory/",
+        "coordinate_source_url": "https://nearme.3o9.in/stores/Philippines/Pangasinan/Bayambang/PRODUCERS%20BANK%20BAYAMBANG"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-106",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5920469,
+          16.0462625
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-106",
+        "bank_id": "SB-020",
+        "bank_name": "Land Bank of the Philippines",
+        "branch_name": "Land Bank of the Philippines Binalonan",
+        "municipality": "Binalonan",
+        "address": "Binalonan, Pangasinan",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Public branch listing; operation unconfirmed",
+        "coordinate_status": "Public Plus Code center; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Land+Bank+of+the+Philippines+Binalonan%2C+Binalonan%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.lookph.com/p/producers-bank-binalonan-f59dc.html",
+        "coordinate_source_url": "https://www.lookph.com/p/producers-bank-binalonan-f59dc.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-040",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.591195,
+          16.046195
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-040",
+        "bank_id": "SB-028",
+        "bank_name": "Producers Bank",
+        "branch_name": "Producers Bank Binalonan",
+        "municipality": "Binalonan",
+        "address": "Bayanmoto Gas Bldg., Mckinley St., Binalonan, Pangasinan 2436",
+        "phone": "(075) 529-5764",
+        "operating_hours": "",
+        "record_status": "Official locator listed",
+        "coordinate_status": "Public map premises; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Producers+Bank+Binalonan%2C+Bayanmoto+Gas+Bldg.%2C+Mckinley+St.%2C+Binalonan%2C+Pangasinan+2436%2C+Philippines",
+        "branch_source_url": "https://www.producersbank.com.ph/branch-directory/",
+        "coordinate_source_url": "https://nearme.3o9.in/stores/Philippines/Pangasinan/Binalonan/PRODUCERS%20BANK%20BINALONAN?id=API640063"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-024",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.591285,
+          16.045671
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-024",
+        "bank_id": "SB-039",
+        "bank_name": "Rural Bank of Mangaldan",
+        "branch_name": "Rural Bank of Mangaldan Binalonan",
+        "municipality": "Binalonan",
+        "address": "J.P. Rizal St., Poblacion, Binalonan, Pangasinan 2436",
+        "phone": "(075) 637-6243",
+        "operating_hours": "Mon–Fri 8:30 AM–3:00 PM",
+        "record_status": "Official listing + embedded street view",
+        "coordinate_status": "Official linked street-view camera; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Rural+Bank+of+Mangaldan+Binalonan%2C+J.P.+Rizal+St.%2C+Poblacion%2C+Binalonan%2C+Pangasinan+2436%2C+Philippines",
+        "branch_source_url": "https://www.rbmangaldaninc.com/ContactUs",
+        "coordinate_source_url": "https://www.google.com/maps/embed?pb=!4v1748309847709!6m8!1m7!1sFk7GX6NN4JQyoHV61DEEkg!2m2!1d16.04567093156648!2d120.5912850758686!3f250.7481369785655!4f-0.5516408910165751!5f0.7820865974627469"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-080",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.27708,
+          16.02241
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-080",
+        "bank_id": "SB-038",
+        "bank_name": "Rural Bank of Central Pangasinan",
+        "branch_name": "Rural Bank of Central Pangasinan Binmaley",
+        "municipality": "Binmaley",
+        "address": "RBCP Bldg., Brgy. Biec, Binmaley, Pangasinan",
+        "phone": "(075) 653-8115",
+        "operating_hours": "",
+        "record_status": "Official branch listing",
+        "coordinate_status": "Public map premises; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Rural+Bank+of+Central+Pangasinan+Binmaley%2C+RBCP+Bldg.%2C+Brgy.+Biec%2C+Binmaley%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://rbcentralpangasinan.com/loc-binmaley-branch",
+        "coordinate_source_url": "https://mapcarta.com/N12405095026"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DEMO-BR-006",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.34261,
+          16.04798
+        ]
+      },
+      "properties": {
+        "branch_id": "DEMO-BR-006",
+        "bank_id": "SB-002",
+        "bank_name": "Asia United Bank",
+        "branch_name": "Asia United Bank Dagupan",
+        "municipality": "Dagupan City",
+        "address": "Dagupan City, Pangasinan (street not confirmed)",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Public map only; needs review",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Asia+United+Bank+Dagupan%2C+Dagupan+City%2C+Pangasinan+%28street+not+confirmed%29%2C+Philippines",
+        "branch_source_url": "https://mapcarta.com/N9010446208",
+        "coordinate_source_url": "https://mapcarta.com/N9010446208"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-031",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.323266,
+          16.021088
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-031",
+        "bank_id": "SB-009",
+        "bank_name": "BPI",
+        "branch_name": "BPI Dagupan Lucao",
+        "municipality": "Dagupan City",
+        "address": "Lucao, Dagupan City, Pangasinan 2400",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Official listing + public premises/map evidence",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=BPI+Dagupan+Lucao%2C+Lucao%2C+Dagupan+City%2C+Pangasinan+2400%2C+Philippines",
+        "branch_source_url": "https://www.bpi.com.ph/about-bpi/news/branch-schedule",
+        "coordinate_source_url": "https://www.lookph.com/city-of-dagupan-pangasinan/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "BC-0203",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33874,
+          16.04031
+        ]
+      },
+      "properties": {
+        "branch_id": "BC-0203",
+        "bank_id": "SB-016",
+        "bank_name": "EastWest Bank",
+        "branch_name": "EastWest Dagupan-Perez",
+        "municipality": "Dagupan City",
+        "address": "Lot 194 D1-A & D1-B, Brgy. Pogo Chico, Perez Blvd, Dagupan City",
+        "phone": "(075) 522-2284 / (075) 522-9221",
+        "operating_hours": "",
+        "record_status": "Official listing + public map",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=EastWest+Dagupan-Perez%2C+Lot+194+D1-A+%26+D1-B%2C+Brgy.+Pogo+Chico%2C+Perez+Blvd%2C+Dagupan+City%2C+Philippines",
+        "branch_source_url": "https://www.eastwestbanker.com/store-and-atm-locator?page=61",
+        "coordinate_source_url": "https://mapcarta.com/W974112909"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-088",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33929,
+          16.04448
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-088",
+        "bank_id": "SB-022",
+        "bank_name": "Maybank Philippines",
+        "branch_name": "Maybank Dagupan",
+        "municipality": "Dagupan City",
+        "address": "290 A.B. Fernandez Ave., Dagupan City, Pangasinan",
+        "phone": "(075) 523-1194",
+        "operating_hours": "Mon–Fri 9 AM–4 PM",
+        "record_status": "Official branch listing",
+        "coordinate_status": "Public map premises; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Maybank+Dagupan%2C+290+A.B.+Fernandez+Ave.%2C+Dagupan+City%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.maybank.com.ph/en/customer-service/find-a-maybank-near-you.page",
+        "coordinate_source_url": "https://philippines.worldplaces.me/review/126496226-maybank.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DEMO-BR-005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.33657,
+          16.04436
+        ]
+      },
+      "properties": {
+        "branch_id": "DEMO-BR-005",
+        "bank_id": "SB-031",
+        "bank_name": "RCBC",
+        "branch_name": "RCBC Dagupan",
+        "municipality": "Dagupan City",
+        "address": "RCBC Building, AB Fernandez Avenue, Dagupan City, Pangasinan",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Official listing + public map",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=RCBC+Dagupan%2C+RCBC+Building%2C+AB+Fernandez+Avenue%2C+Dagupan+City%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.rcbc.com/branch-finder",
+        "coordinate_source_url": "https://mapcarta.com/W1058284123"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-107",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.23421,
+          16.02206
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-107",
+        "bank_id": "SB-007",
+        "bank_name": "BDO Unibank",
+        "branch_name": "BDO Unibank Lingayen",
+        "municipality": "Lingayen",
+        "address": "80 Avenida Rizal East, Poblacion, Lingayen, Pangasinan 2401",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Official directory + public GPS listing",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=BDO+Unibank+Lingayen%2C+80+Avenida+Rizal+East%2C+Poblacion%2C+Lingayen%2C+Pangasinan+2401%2C+Philippines",
+        "branch_source_url": "https://www.bdo.com.ph/content/dam/bdounibank/en-ph/remittance/cash-pick-up-directories/bdo-unibank-directory-as-of-feb-26-2026.pdf",
+        "coordinate_source_url": "https://philippines.worldplaces.me/review/85389771-bdo-unibank.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-090",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.233703,
+          16.021887
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-090",
+        "bank_id": "SB-020",
+        "bank_name": "Land Bank of the Philippines",
+        "branch_name": "LANDBANK Lingayen",
+        "municipality": "Lingayen",
+        "address": "Poblacion, Lingayen, Pangasinan",
+        "phone": "(075) 542-6931",
+        "operating_hours": "",
+        "record_status": "Public directory; operation unconfirmed",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=LANDBANK+Lingayen%2C+Poblacion%2C+Lingayen%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.bizippines.com/land-bank-of-the-philippines_616g-075-542-6931",
+        "coordinate_source_url": "https://azifind.com/business/ilocos-region/lingayen-pangasinan/landbank-lingayen-3915"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2335383,
+          16.0218655
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-108",
+        "bank_id": "SB-023",
+        "bank_name": "Metrobank",
+        "branch_name": "Metrobank Lingayen",
+        "municipality": "Lingayen",
+        "address": "Avenida Rizal East, Poblacion, Lingayen, Pangasinan",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Official report + public branch locator copy",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Metrobank+Lingayen%2C+Avenida+Rizal+East%2C+Poblacion%2C+Lingayen%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://web-assets.metrobank.com.ph/1776137354-metrobank_sec-17a-annual-report-12-31-25_04-14-26.pdf",
+        "coordinate_source_url": "https://www.scribd.com/document/850193892/1723012457-Branch-Locator-Generic-File-Saturday"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-097",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2361719,
+          16.0227625
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-097",
+        "bank_id": "SB-026",
+        "bank_name": "Philippine National Bank",
+        "branch_name": "Philippine National Bank Lingayen",
+        "municipality": "Lingayen",
+        "address": "Rizal Avenue East cor. Maramba Blvd., Lingayen, Pangasinan",
+        "phone": "(075) 542-6020",
+        "operating_hours": "",
+        "record_status": "Public branch directory + public premises listing; operation unconfirmed",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Philippine+National+Bank+Lingayen%2C+Rizal+Avenue+East+cor.+Maramba+Blvd.%2C+Lingayen%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://placesph.com/provinces/pangasinan/municipalities/lingayen/pnb-branch-pangasinan-lingayen",
+        "coordinate_source_url": "https://azifind.com/business/ilocos-region/lingayen-pangasinan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-095",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4147344,
+          15.9185125
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-095",
+        "bank_id": "SB-028",
+        "bank_name": "Producers Bank",
+        "branch_name": "Producers Bank Malasiqui",
+        "municipality": "Malasiqui",
+        "address": "Ramon Magsaysay St., Poblacion, Malasiqui, Pangasinan 2421",
+        "phone": "(075) 656-5464",
+        "operating_hours": "",
+        "record_status": "Official or industry directory listing",
+        "coordinate_status": "Public Plus Code center; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Producers+Bank+Malasiqui%2C+Ramon+Magsaysay+St.%2C+Poblacion%2C+Malasiqui%2C+Pangasinan+2421%2C+Philippines",
+        "branch_source_url": "https://www.producersbank.com.ph/branch-directory/",
+        "coordinate_source_url": "https://www.lookph.com/p/producers-bank-de3e7.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-076",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.41612,
+          15.91973
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-076",
+        "bank_id": "SB-038",
+        "bank_name": "Rural Bank of Central Pangasinan",
+        "branch_name": "Rural Bank of Central Pangasinan Malasiqui",
+        "municipality": "Malasiqui",
+        "address": "RBCP Bldg., Quezon Blvd., Malasiqui, Pangasinan",
+        "phone": "(075) 510-0733",
+        "operating_hours": "",
+        "record_status": "Official branch listing",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Rural+Bank+of+Central+Pangasinan+Malasiqui%2C+RBCP+Bldg.%2C+Quezon+Blvd.%2C+Malasiqui%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://rbcentralpangasinan.com/loc-malasiqui-branch",
+        "coordinate_source_url": "https://mapcarta.com/N9152610669"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-077",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.48487,
+          16.04468
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-077",
+        "bank_id": "SB-038",
+        "bank_name": "Rural Bank of Central Pangasinan",
+        "branch_name": "Rural Bank of Central Pangasinan Manaoag",
+        "municipality": "Manaoag",
+        "address": "RBCP Bldg., Rizal St., Manaoag, Pangasinan",
+        "phone": "(075) 654-7126",
+        "operating_hours": "",
+        "record_status": "Official branch listing",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Rural+Bank+of+Central+Pangasinan+Manaoag%2C+RBCP+Bldg.%2C+Rizal+St.%2C+Manaoag%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://rbcentralpangasinan.com/loc-manaoag-branch",
+        "coordinate_source_url": "https://mapcarta.com/N10009670301"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-023",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.403695,
+          16.06872
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-023",
+        "bank_id": "SB-039",
+        "bank_name": "Rural Bank of Mangaldan",
+        "branch_name": "Rural Bank of Mangaldan Branch",
+        "municipality": "Mangaldan",
+        "address": "J.L. De Guzman St., Poblacion, Mangaldan, Pangasinan 2432",
+        "phone": "(075) 637-6153",
+        "operating_hours": "Mon–Fri 8:30 AM–3:00 PM",
+        "record_status": "Official listing + embedded street view",
+        "coordinate_status": "Official linked street-view camera; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Rural+Bank+of+Mangaldan+Branch%2C+J.L.+De+Guzman+St.%2C+Poblacion%2C+Mangaldan%2C+Pangasinan+2432%2C+Philippines",
+        "branch_source_url": "https://www.rbmangaldaninc.com/ContactUs",
+        "coordinate_source_url": "https://www.google.com/maps/embed?pb=!4v1698639842302!6m8!1m7!1s6Lzzlxgo62HaI8aLsnMitw!2m2!1d16.06872036472206!2d120.4036953657032!3f161.49314322912508!4f-4.399877125791292!5f0.4000000000000002"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-043",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.294725,
+          15.79181
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-043",
+        "bank_id": "SB-028",
+        "bank_name": "Producers Bank",
+        "branch_name": "Producers Bank Mangatarem",
+        "municipality": "Mangatarem",
+        "address": "G/F C & D Bldg., Burgos St., Mangatarem, Pangasinan 2413",
+        "phone": "(075) 632-3405",
+        "operating_hours": "",
+        "record_status": "Official locator listed",
+        "coordinate_status": "Public map premises; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Producers+Bank+Mangatarem%2C+G%2FF+C+%26+D+Bldg.%2C+Burgos+St.%2C+Mangatarem%2C+Pangasinan+2413%2C+Philippines",
+        "branch_source_url": "https://www.producersbank.com.ph/branch-directory/",
+        "coordinate_source_url": "https://nearme.3o9.in/stores/Philippines/Pangasinan/Mangatarem/PRODUCERS%20BANK%20MANGATAREM?id=API641471"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-078",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.29442,
+          15.78962
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-078",
+        "bank_id": "SB-038",
+        "bank_name": "Rural Bank of Central Pangasinan",
+        "branch_name": "Rural Bank of Central Pangasinan Mangatarem",
+        "municipality": "Mangatarem",
+        "address": "RBCP Bldg., corner Zamora St., Mangatarem, Pangasinan",
+        "phone": "(075) 656-5106",
+        "operating_hours": "",
+        "record_status": "Official branch listing",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Rural+Bank+of+Central+Pangasinan+Mangatarem%2C+RBCP+Bldg.%2C+corner+Zamora+St.%2C+Mangatarem%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://rbcentralpangasinan.com/loc-mangatarem-branch",
+        "coordinate_source_url": "https://mapcarta.com/N8861781902"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-018",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.54335,
+          16.11525
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-018",
+        "bank_id": "SB-028",
+        "bank_name": "Producers Bank",
+        "branch_name": "Producers Bank Pozorrubio",
+        "municipality": "Pozorrubio",
+        "address": "Caballero St., Cablong, Pozorrubio, Pangasinan 2435",
+        "phone": "(075) 529-1425",
+        "operating_hours": "",
+        "record_status": "Official listing + public map",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Producers+Bank+Pozorrubio%2C+Caballero+St.%2C+Cablong%2C+Pozorrubio%2C+Pangasinan+2435%2C+Philippines",
+        "branch_source_url": "https://www.producersbank.com.ph/branch-directory/",
+        "coordinate_source_url": "https://ph.geoview.info/producers_bank%2C10130824444n"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-029",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5987571,
+          15.8831413
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-029",
+        "bank_id": "SB-009",
+        "bank_name": "BPI",
+        "branch_name": "BPI Rosales",
+        "municipality": "Rosales",
+        "address": "MacArthur Highway, Carmen West, Rosales, Pangasinan",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Official locator listed",
+        "coordinate_status": "Public map premises; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=BPI+Rosales%2C+MacArthur+Highway%2C+Carmen+West%2C+Rosales%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.bpi.com.ph/about-bpi/news/branch-schedule",
+        "coordinate_source_url": "https://www.lookph.com/p/bpi-rosales-branch-0bcd8.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-017",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.60009,
+          15.88023
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-017",
+        "bank_id": "SB-023",
+        "bank_name": "Metrobank",
+        "branch_name": "Metrobank Carmen Rosales",
+        "municipality": "Rosales",
+        "address": "MacArthur Highway, Rosales, Pangasinan 2441",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Public map only; needs review",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Metrobank+Carmen+Rosales%2C+MacArthur+Highway%2C+Rosales%2C+Pangasinan+2441%2C+Philippines",
+        "branch_source_url": "https://mapcarta.com/N8861653907",
+        "coordinate_source_url": "https://mapcarta.com/N8861653907"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-057",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.600422,
+          15.879988
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-057",
+        "bank_id": "SB-028",
+        "bank_name": "Producers Bank",
+        "branch_name": "Producers Bank Carmen",
+        "municipality": "Rosales",
+        "address": "MacArthur Highway, Carmen West, Rosales, Pangasinan",
+        "phone": "(075) 649-4454",
+        "operating_hours": "",
+        "record_status": "Official listing + public premises/map evidence",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Producers+Bank+Carmen%2C+MacArthur+Highway%2C+Carmen+West%2C+Rosales%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.producersbank.com.ph/branch-directory/",
+        "coordinate_source_url": "https://www.lookph.com/villasis-pangasinan/banks/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-016",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.63062,
+          15.89351
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-016",
+        "bank_id": "SB-028",
+        "bank_name": "Producers Bank",
+        "branch_name": "Producers Bank Rosales",
+        "municipality": "Rosales",
+        "address": "Rizal St., Zone II, Rosales, Pangasinan 2441",
+        "phone": "(075) 529-5766",
+        "operating_hours": "",
+        "record_status": "Official listing + public map",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Producers+Bank+Rosales%2C+Rizal+St.%2C+Zone+II%2C+Rosales%2C+Pangasinan+2441%2C+Philippines",
+        "branch_source_url": "https://www.producersbank.com.ph/branch-directory/",
+        "coordinate_source_url": "https://mapcarta.com/W275586984"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DEMO-BR-004",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.34606,
+          15.93194
+        ]
+      },
+      "properties": {
+        "branch_id": "DEMO-BR-004",
+        "bank_id": "SB-007",
+        "bank_name": "BDO Unibank",
+        "branch_name": "BDO Pangasinan - San Carlos",
+        "municipality": "San Carlos City",
+        "address": "San Carlos City, Pangasinan (street not confirmed)",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Official listing + public map",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=BDO+Pangasinan+-+San+Carlos%2C+San+Carlos+City%2C+Pangasinan+%28street+not+confirmed%29%2C+Philippines",
+        "branch_source_url": "https://www.applynow.bdo.com.ph/BDO_BranchCode/",
+        "coordinate_source_url": "https://mapcarta.com/N8153473682"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-054",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.345828,
+          15.923788
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-054",
+        "bank_id": "SB-028",
+        "bank_name": "Producers Bank",
+        "branch_name": "Producers Bank San Carlos City",
+        "municipality": "San Carlos City",
+        "address": "Palaris St., San Carlos City, Pangasinan 2420",
+        "phone": "(075) 531-3757",
+        "operating_hours": "",
+        "record_status": "Official listing + public premises/map evidence",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Producers+Bank+San+Carlos+City%2C+Palaris+St.%2C+San+Carlos+City%2C+Pangasinan+2420%2C+Philippines",
+        "branch_source_url": "https://www.producersbank.com.ph/branch-directory/",
+        "coordinate_source_url": "https://www.lookph.com/urbiztondo-pangasinan/banks/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-074",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.34538,
+          15.92353
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-074",
+        "bank_id": "SB-038",
+        "bank_name": "Rural Bank of Central Pangasinan",
+        "branch_name": "Rural Bank of Central Pangasinan San Carlos City",
+        "municipality": "San Carlos City",
+        "address": "RBCP Bldg., Palaris St., San Carlos City, Pangasinan",
+        "phone": "(075) 653-8117",
+        "operating_hours": "",
+        "record_status": "Official branch listing",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Rural+Bank+of+Central+Pangasinan+San+Carlos+City%2C+RBCP+Bldg.%2C+Palaris+St.%2C+San+Carlos+City%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://rbcentralpangasinan.com/loc-san-carlos-branch",
+        "coordinate_source_url": "https://mapcarta.com/N9261133685"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-019",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.09932,
+          16.06334
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-019",
+        "bank_id": "SB-003",
+        "bank_name": "Banco Sual",
+        "branch_name": "Banco Sual Sual",
+        "municipality": "Sual",
+        "address": "Diaz St., Poblacion, Sual, Pangasinan 2403",
+        "phone": "(075) 633-0417",
+        "operating_hours": "",
+        "record_status": "Association listing + public map",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Banco+Sual+Sual%2C+Diaz+St.%2C+Poblacion%2C+Sual%2C+Pangasinan+2403%2C+Philippines",
+        "branch_source_url": "https://rbap.org/members/locate-rural-bank/luzon/region-1/pangasinan/",
+        "coordinate_source_url": "https://mapcarta.com/W320333829"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-092",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.746915,
+          16.02796
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-092",
+        "bank_id": "SB-007",
+        "bank_name": "BDO Unibank",
+        "branch_name": "BDO Pangasinan – Tayug",
+        "municipality": "Tayug",
+        "address": "Quezon Street, Tayug, Pangasinan",
+        "phone": "(075) 572-3728",
+        "operating_hours": "",
+        "record_status": "Public directory; operation unconfirmed",
+        "coordinate_status": "Public map premises; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=BDO+Pangasinan+%E2%80%93+Tayug%2C+Quezon+Street%2C+Tayug%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.cybo.com/PH-biz/bdo-pangasinan-tayug-branch",
+        "coordinate_source_url": "https://nearme.3o9.in/stores/Philippines/Pangasinan/Tayug/BDO%20PANGASINAN%20%20TAYUG?id=API984934"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-084",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.7476406,
+          16.0272875
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-084",
+        "bank_id": "SB-008",
+        "bank_name": "BHF Rural Bank",
+        "branch_name": "BHF Rural Bank Tayug",
+        "municipality": "Tayug",
+        "address": "BHF Bldg., Mabini St., Poblacion, Tayug, Pangasinan",
+        "phone": "(075) 636-6804",
+        "operating_hours": "",
+        "record_status": "Official branch listing",
+        "coordinate_status": "Public Plus Code center; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=BHF+Rural+Bank+Tayug%2C+BHF+Bldg.%2C+Mabini+St.%2C+Poblacion%2C+Tayug%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.bhfruralbank.com/branches/",
+        "coordinate_source_url": "https://www.lookph.com/p/bhf-a-rural-bank-1a8f0.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-096",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.7453906,
+          16.0269625
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-096",
+        "bank_id": "SB-026",
+        "bank_name": "Philippine National Bank",
+        "branch_name": "Philippine National Bank Tayug",
+        "municipality": "Tayug",
+        "address": "Zaragoza St., Poblacion, Tayug, Pangasinan",
+        "phone": "(075) 572-4428",
+        "operating_hours": "",
+        "record_status": "Public branch listing; operation unconfirmed",
+        "coordinate_status": "Public Plus Code center; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Philippine+National+Bank+Tayug%2C+Zaragoza+St.%2C+Poblacion%2C+Tayug%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://placesph.com/provinces/pangasinan/municipalities/tayug/pnb-branch-pangasinan-tayug",
+        "coordinate_source_url": "https://www.google.com/maps/search/?api=1&query=Phil+National+Bank+Tayug&query_place_id=ChIJF8KU9bEZkTMR6AdmvsZhuCk"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-053",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.745453,
+          16.027438
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-053",
+        "bank_id": "SB-028",
+        "bank_name": "Producers Bank",
+        "branch_name": "Producers Bank Tayug",
+        "municipality": "Tayug",
+        "address": "Quezon Blvd. cor. Bonifacio St., Tayug, Pangasinan 2445",
+        "phone": "(075) 572-2821 / (075) 523-0468",
+        "operating_hours": "",
+        "record_status": "Official listing + public premises/map evidence",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Producers+Bank+Tayug%2C+Quezon+Blvd.+cor.+Bonifacio+St.%2C+Tayug%2C+Pangasinan+2445%2C+Philippines",
+        "branch_source_url": "https://www.producersbank.com.ph/branch-directory/",
+        "coordinate_source_url": "https://www.bizippines.com/producers-bank-tayug_10-075-572-4334"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.745269,
+          16.02964
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-026",
+        "bank_id": "SB-039",
+        "bank_name": "Rural Bank of Mangaldan",
+        "branch_name": "Rural Bank of Mangaldan Tayug",
+        "municipality": "Tayug",
+        "address": "Brgy. A, Poblacion, Tayug, Pangasinan 2445",
+        "phone": "(075) 510-6481",
+        "operating_hours": "Mon–Fri 8:30 AM–3:00 PM",
+        "record_status": "Official listing + embedded street view",
+        "coordinate_status": "Official linked street-view camera; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Rural+Bank+of+Mangaldan+Tayug%2C+Brgy.+A%2C+Poblacion%2C+Tayug%2C+Pangasinan+2445%2C+Philippines",
+        "branch_source_url": "https://www.rbmangaldaninc.com/ContactUs",
+        "coordinate_source_url": "https://www.google.com/maps/embed?pb=!4v1748309749012!6m8!1m7!1surT4Ai_b_oSS_o18V5HqEg!2m2!1d16.0296396245586!2d120.7452694181655!3f56.6355220695462!4f6.6657256143864885!5f0.7820865974627469"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-027",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.568047,
+          15.975913
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-027",
+        "bank_id": "SB-009",
+        "bank_name": "BPI",
+        "branch_name": "BPI Urdaneta Alexander",
+        "municipality": "Urdaneta City",
+        "address": "Alexander St. cor. Del Prado St., Urdaneta City, Pangasinan",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Official listing + public premises/map evidence",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=BPI+Urdaneta+Alexander%2C+Alexander+St.+cor.+Del+Prado+St.%2C+Urdaneta+City%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.bpi.com.ph/about-bpi/news/branch-schedule",
+        "coordinate_source_url": "https://www.lookph.com/laoac-pangasinan/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DEMO-BR-001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5723,
+          15.96948
+        ]
+      },
+      "properties": {
+        "branch_id": "DEMO-BR-001",
+        "bank_id": "SB-009",
+        "bank_name": "BPI",
+        "branch_name": "BPI Urdaneta McArthur",
+        "municipality": "Urdaneta City",
+        "address": "McArthur Highway, Brgy. Nancayasan, Urdaneta City, Pangasinan 2428",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Official listing + public map",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=BPI+Urdaneta+McArthur%2C+McArthur+Highway%2C+Brgy.+Nancayasan%2C+Urdaneta+City%2C+Pangasinan+2428%2C+Philippines",
+        "branch_source_url": "https://www.bpi.com.ph/about-bpi/news/branch-schedule",
+        "coordinate_source_url": "https://mapcarta.com/W301646381"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DEMO-BR-003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.57122,
+          15.97338
+        ]
+      },
+      "properties": {
+        "branch_id": "DEMO-BR-003",
+        "bank_id": "SB-012",
+        "bank_name": "China Banking Corp.",
+        "branch_name": "Chinabank Pangasinan-Urdaneta",
+        "municipality": "Urdaneta City",
+        "address": "EF Square Building, McArthur Highway, Poblacion, Urdaneta City, Pangasinan",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Official listing + public map",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Chinabank+Pangasinan-Urdaneta%2C+EF+Square+Building%2C+McArthur+Highway%2C+Poblacion%2C+Urdaneta+City%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.chinabank.ph/aab-branches",
+        "coordinate_source_url": "https://mapcarta.com/N8985960662"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-087",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.570984,
+          15.975613
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-087",
+        "bank_id": "SB-022",
+        "bank_name": "Maybank Philippines",
+        "branch_name": "Maybank Urdaneta",
+        "municipality": "Urdaneta City",
+        "address": "MacArthur Highway, Poblacion, Urdaneta City, Pangasinan",
+        "phone": "0917 552 7509",
+        "operating_hours": "Mon–Fri 9 AM–4 PM",
+        "record_status": "Official branch listing",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Maybank+Urdaneta%2C+MacArthur+Highway%2C+Poblacion%2C+Urdaneta+City%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.maybank.com.ph/en/customer-service/find-a-maybank-near-you.page",
+        "coordinate_source_url": "https://www.lookph.com/city-of-urdaneta-pangasinan/banks/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "DEMO-BR-002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.57164,
+          15.96934
+        ]
+      },
+      "properties": {
+        "branch_id": "DEMO-BR-002",
+        "bank_id": "SB-023",
+        "bank_name": "Metrobank",
+        "branch_name": "Metrobank Urdaneta",
+        "municipality": "Urdaneta City",
+        "address": "Urdaneta City, Pangasinan (street not confirmed)",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Public map only; needs review",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Metrobank+Urdaneta%2C+Urdaneta+City%2C+Pangasinan+%28street+not+confirmed%29%2C+Philippines",
+        "branch_source_url": "https://mapcarta.com/N4040253096",
+        "coordinate_source_url": "https://mapcarta.com/N4040253096"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-051",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.567547,
+          15.975913
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-051",
+        "bank_id": "SB-028",
+        "bank_name": "Producers Bank",
+        "branch_name": "Producers Bank Urdaneta City",
+        "municipality": "Urdaneta City",
+        "address": "Urduja Bldg., Alexander St., Poblacion, Urdaneta City, Pangasinan 2428",
+        "phone": "(075) 568-7207",
+        "operating_hours": "",
+        "record_status": "Official listing + public premises/map evidence",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Producers+Bank+Urdaneta+City%2C+Urduja+Bldg.%2C+Alexander+St.%2C+Poblacion%2C+Urdaneta+City%2C+Pangasinan+2428%2C+Philippines",
+        "branch_source_url": "https://www.producersbank.com.ph/branch-directory/",
+        "coordinate_source_url": "https://www.lookph.com/p/bpi-urdaneta-alexander-branch-7fefc.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-089",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.571578,
+          15.971862
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-089",
+        "bank_id": "SB-029",
+        "bank_name": "PSBank",
+        "branch_name": "PSBank Urdaneta",
+        "municipality": "Urdaneta City",
+        "address": "Poblacion, MacArthur Highway, Urdaneta City, Pangasinan",
+        "phone": "",
+        "operating_hours": "",
+        "record_status": "Official branch listing",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=PSBank+Urdaneta%2C+Poblacion%2C+MacArthur+Highway%2C+Urdaneta+City%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.psbank.com.ph/footer/advisories",
+        "coordinate_source_url": "https://www.cybo.com/PH/urdaneta-pangasinan/banks/"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-015",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5712,
+          15.97351
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-015",
+        "bank_id": "SB-031",
+        "bank_name": "RCBC",
+        "branch_name": "RCBC Urdaneta",
+        "municipality": "Urdaneta City",
+        "address": "E.F. Square Bldg., MacArthur Highway, Urdaneta City, Pangasinan",
+        "phone": "",
+        "operating_hours": "Mon–Fri 9:00 AM–4:00 PM",
+        "record_status": "Official listing + public map",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=RCBC+Urdaneta%2C+E.F.+Square+Bldg.%2C+MacArthur+Highway%2C+Urdaneta+City%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://www.rcbc.com/branch-finder/",
+        "coordinate_source_url": "https://mapcarta.com/N8985960664"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-079",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.5653,
+          15.97579
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-079",
+        "bank_id": "SB-038",
+        "bank_name": "Rural Bank of Central Pangasinan",
+        "branch_name": "Rural Bank of Central Pangasinan Urdaneta City",
+        "municipality": "Urdaneta City",
+        "address": "RBCP Bldg., Alexander St., Urdaneta City, Pangasinan",
+        "phone": "(075) 510-0735",
+        "operating_hours": "",
+        "record_status": "Official branch listing",
+        "coordinate_status": "Public map premises; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Rural+Bank+of+Central+Pangasinan+Urdaneta+City%2C+RBCP+Bldg.%2C+Alexander+St.%2C+Urdaneta+City%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://rbcentralpangasinan.com/loc-urdaneta-branch",
+        "coordinate_source_url": "https://mapcarta.com/N8980671831"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-020",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.58711,
+          15.9019
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-020",
+        "bank_id": "SB-019",
+        "bank_name": "Ilocos Consolidated Cooperative Bank",
+        "branch_name": "ICCB Villasis",
+        "municipality": "Villasis",
+        "address": "MacArthur Highway, Poblacion Zone 1, Villasis, Pangasinan",
+        "phone": "0970-791-9261",
+        "operating_hours": "Mon–Fri 9:00 AM–3:00 PM",
+        "record_status": "Official listing + public map",
+        "coordinate_status": "Public map; approximate",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=ICCB+Villasis%2C+MacArthur+Highway%2C+Poblacion+Zone+1%2C+Villasis%2C+Pangasinan%2C+Philippines",
+        "branch_source_url": "https://ichooseiccb.com/branches/",
+        "coordinate_source_url": "https://mapcarta.com/N10037564748"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NB-052",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.588953,
+          15.898987
+        ]
+      },
+      "properties": {
+        "branch_id": "NB-052",
+        "bank_id": "SB-028",
+        "bank_name": "Producers Bank",
+        "branch_name": "Producers Bank Villasis",
+        "municipality": "Villasis",
+        "address": "MacArthur Highway, Poblacion Zone II, Villasis, Pangasinan 2427",
+        "phone": "075-523-6025",
+        "operating_hours": "",
+        "record_status": "Official listing + public premises/map evidence",
+        "coordinate_status": "Approximate branch/premises pin",
+        "demo_pin": "1",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Producers+Bank+Villasis%2C+MacArthur+Highway%2C+Poblacion+Zone+II%2C+Villasis%2C+Pangasinan+2427%2C+Philippines",
+        "branch_source_url": "https://www.producersbank.com.ph/branch-directory/",
+        "coordinate_source_url": "https://www.lookph.com/p/producers-bank-villasis-branch-05d72.html"
+      }
+    }
+  ]
+}

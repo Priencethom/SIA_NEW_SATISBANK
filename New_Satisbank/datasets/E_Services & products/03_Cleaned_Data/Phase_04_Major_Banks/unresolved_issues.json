@@ -1,0 +1,191 @@
+[
+  {
+    "Issue ID": "P4I-00001",
+    "Bank ID": "SB-004",
+    "Product ID": null,
+    "Topic": "Starred credit-card fee alternatives",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Platinum/World tariff has starred alternatives; current applicable fee and footnote timing require bank confirmation."
+  },
+  {
+    "Issue ID": "P4I-00002",
+    "Bank ID": "SB-029",
+    "Product ID": null,
+    "Topic": "Co-branded issuer identity",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Metrobank tariff includes PSBank Credit Mastercard. Kept in issuer SB-023 evidence; not represented as a PSBank-issued credit product."
+  },
+  {
+    "Issue ID": "P4I-00003",
+    "Bank ID": "SB-013",
+    "Product ID": "PRD-0046",
+    "Topic": "Power Savings incomplete page",
+    "Status": "OPEN",
+    "Priority": "P2",
+    "Details": "Title is retrievable but product details are empty; no original terms overwritten."
+  },
+  {
+    "Issue ID": "P4I-00004",
+    "Bank ID": "SB-025",
+    "Product ID": null,
+    "Topic": "Deposit-detail and weekly-rate limitations",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Personal/Corporate deposit index has no complete terms in captured body. Weekly Nov23–27 rates cannot be treated as a Nov29 quote."
+  },
+  {
+    "Issue ID": "P4I-00005",
+    "Bank ID": "SB-030",
+    "Product ID": null,
+    "Topic": "Image rate dates",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Rates are visible in archived official images. URL year is not an effective date; current availability and tariff dates require bank inquiry."
+  },
+  {
+    "Issue ID": "P4I-00006",
+    "Bank ID": "SB-002",
+    "Product ID": null,
+    "Topic": "503 / indexed-only deposit and housing evidence",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Card tariff archived. Main-site deposit and housing details returned503/timeouts; indexed official excerpts are quarantined from current verification metrics."
+  },
+  {
+    "Issue ID": "P4I-00007",
+    "Bank ID": "SB-006",
+    "Product ID": null,
+    "Topic": "Legacy digital-service and TD terms",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "POB deactivated Aug3,2026.2-year TD rate requires branch quote; minimum placement update is June1,2026. Parent BDO data is not applied to this bank."
+  },
+  {
+    "Issue ID": "P4I-00008",
+    "Bank ID": "SB-007",
+    "Product ID": null,
+    "Topic": "Product listing / numerical detail gaps",
+    "Status": "OPEN",
+    "Priority": "P2",
+    "Details": "Deposit/checking/digital listing records without full product details remain detail-unverified; no assumed current fees or TD rates."
+  },
+  {
+    "Issue ID": "P4I-00009",
+    "Bank ID": "SB-011",
+    "Product ID": "PRD-0509",
+    "Topic": "Eligibility inconsistency",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Easi-Funds Personal Loan states locally employed eligibility but also includes self-employed documentation. Do not infer self-employed acceptance without bank confirmation."
+  },
+  {
+    "Issue ID": "P4I-00010",
+    "Bank ID": "SB-011",
+    "Product ID": null,
+    "Topic": "Dated CBS savings rates and inaccessible pages",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Index rate table says June1,2021; no assumption of currentness. Several product pages timed out; form-stripped text was empty but original full text retained."
+  },
+  {
+    "Issue ID": "P4I-00011",
+    "Bank ID": "SB-020",
+    "Product ID": null,
+    "Topic": "Dated deposit schedule / interactive site",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Schedule as of July1,2025; page3 hypothetical0.20% TD sample excluded from tariff claims. Current site shell cannot independently verify loan values.2026 citizen-charter fees also archived for comparison."
+  },
+  {
+    "Issue ID": "P4I-00012",
+    "Bank ID": "SB-022",
+    "Product ID": null,
+    "Topic": "Conflicting MP1 rate schedules",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Undated MP1 dedicated page advertises up to3.25% gross p.a.; general rate sheet is datedFeb2025 with different tiers. Retain both; do not silently pick a current quotation. Dec5,2026 daily-transfer limit announcements are future as ofNov29."
+  },
+  {
+    "Issue ID": "P4I-00013",
+    "Bank ID": "SB-026",
+    "Product ID": null,
+    "Topic": "Account conversion and dated card tariffs",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "FROM/TO directions preserved, affected groups can migrate both ways. Card tariff footerJuly2025; not a fresh availability confirmation. No contradictory conversion columns merged into a uniform current requirement."
+  },
+  {
+    "Issue ID": "P4I-00014",
+    "Bank ID": "SB-027",
+    "Product ID": null,
+    "Topic": "Legacy standalone personal loan not reverified",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Original PRD-0029 Personal Loans is preserved as an original reference. Current reviewed page describes business loans; not relabelled as an unsecured retail personal loan. Direct403 and obsolete annual-report404 recorded."
+  },
+  {
+    "Issue ID": "P4I-00015",
+    "Bank ID": "SB-029",
+    "Product ID": null,
+    "Topic": "Rates-page extraction limitation",
+    "Status": "OPEN",
+    "Priority": "P2",
+    "Details": "Rate landing page exposes tab labels without numerical tables. Do not manufacture figures from the tab names; Flexi product and March2026 form are separately evidenced."
+  },
+  {
+    "Issue ID": "P4I-00016",
+    "Bank ID": "SB-031",
+    "Product ID": null,
+    "Topic": "Rate notices and replaced card channels",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "RCBC Jul1,2026 TO-rate is distinguished from prior rate. Oct30,2026 advisory supersedes older hotline/web installment instructions; fees cannot be copied from2025 without this update."
+  },
+  {
+    "Issue ID": "P4I-00017",
+    "Bank ID": "SB-041",
+    "Product ID": null,
+    "Topic": "Unavailable card / old combined personal-loan record",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Gold andWave are currently unavailable on bank card index. OriginalPRD-0020 Personal Loan/ReadyCash is an ambiguous aggregate and is not replaced by an invented standalone loan."
+  },
+  {
+    "Issue ID": "P4I-00018",
+    "Bank ID": "SB-043",
+    "Product ID": null,
+    "Topic": "Indexed-only and inconsistent legacy FAQ",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Live fetch403/JSshell. Indexed FAQ contains legacy products and transferfee statements that differ across FAQ sections. Only explicitly sourced records retained; no claim of current tariff verification."
+  },
+  {
+    "Issue ID": "P4I-00019",
+    "Bank ID": "SB-028",
+    "Product ID": null,
+    "Topic": "Known Phase3 fee conflicts retained",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Producers InstaPay bankPHP25 versus BSPPhase2PHP10; BDA maintaining balance conflict retained in Phase3 source/issue evidence. Current branch tariff requires confirmation."
+  },
+  {
+    "Issue ID": "P4I-00020",
+    "Bank ID": "SB-009",
+    "Product ID": "PRD-0679",
+    "Topic": "Plan Ahead tax language requires reconfirmation",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "PlanAhead page uses tax-free marketing wording; no tax-exemption claim normalized as current. Consult bank for applicable present product terms; no legal assumption made."
+  },
+  {
+    "Issue ID": "P4I-00021",
+    "Bank ID": "SB-023",
+    "Product ID": "PRD-0350",
+    "Topic": "Malformed SSS pensioner interest rate",
+    "Status": "OPEN",
+    "Priority": "P1",
+    "Details": "Official page prints0.0.625%; other passages also conflict on maintaining-balance wording. Preserve original text; do not silently normalize to0.0625%."
+  }
+]

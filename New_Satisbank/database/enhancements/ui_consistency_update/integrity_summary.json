@@ -1,0 +1,18 @@
+{
+  "existing_files_before": 2243,
+  "files_after": 2434,
+  "authorized_existing_files_modified": 25,
+  "authorized_added_source_files": 8,
+  "unexpected_existing_content_changes": [],
+  "removed_paths": 145,
+  "identical_dataset_moves": 145,
+  "removed_application_files": [],
+  "new_dataset_2_files": 166,
+  "unreadable": [
+    "datasets_updated_2/original/~$D_Customer satisfaction.xlsx"
+  ],
+  "db_row_differences": [],
+  "db_schema_differences": [],
+  "original_objects": 43,
+  "current_objects": 43
+}

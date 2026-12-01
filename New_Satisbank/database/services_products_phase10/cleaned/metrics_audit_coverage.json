@@ -1,0 +1,51 @@
+[
+  {
+    "Table": "sb_stage_products",
+    "Expected": 605,
+    "Audited": 605,
+    "Audit Coverage": 1.0,
+    "Operational Release Is Not Inferred": true
+  },
+  {
+    "Table": "sb_sp_product_versions",
+    "Expected": 517,
+    "Audited": 517,
+    "Audit Coverage": 1.0,
+    "Operational Release Is Not Inferred": true
+  },
+  {
+    "Table": "sb_stage_rates",
+    "Expected": 455,
+    "Audited": 455,
+    "Audit Coverage": 1.0,
+    "Operational Release Is Not Inferred": true
+  },
+  {
+    "Table": "sb_stage_fees",
+    "Expected": 558,
+    "Audited": 558,
+    "Audit Coverage": 1.0,
+    "Operational Release Is Not Inferred": true
+  },
+  {
+    "Table": "sb_stage_service_evidence",
+    "Expected": 1615,
+    "Audited": 1615,
+    "Audit Coverage": 1.0,
+    "Operational Release Is Not Inferred": true
+  },
+  {
+    "Table": "sb_stage_bank_evidence",
+    "Expected": 251,
+    "Audited": 251,
+    "Audit Coverage": 1.0,
+    "Operational Release Is Not Inferred": true
+  },
+  {
+    "Table": "sb_source_evidence",
+    "Expected": 1956,
+    "Audited": 1956,
+    "Audit Coverage": 1.0,
+    "Operational Release Is Not Inferred": true
+  }
+]

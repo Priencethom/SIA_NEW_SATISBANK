@@ -1,0 +1,5 @@
+﻿Fact,Operator,Value,Currency,Source_URL,Page,As_Of,Access_Date,Scope
+Opening amount cap,LESS_THAN_OR_EQUAL,100,PHP,https://www.bsp.gov.ph/Lists/Directories/Attachments/18/BDA.pdf,1,Q2 2026,2026-11-28,BDA_CATEGORY_DEFINITION_ONLY_NOT_EXACT_BANK_SPECIFIC_TARIFF
+No maintaining balance,SOURCE_DEFINITION,,,https://www.bsp.gov.ph/Lists/Directories/Attachments/18/BDA.pdf,1,Q2 2026,2026-11-28,BDA_CATEGORY_DEFINITION_ONLY_NOT_EXACT_BANK_SPECIFIC_TARIFF
+No dormancy charges,SOURCE_DEFINITION,,,https://www.bsp.gov.ph/Lists/Directories/Attachments/18/BDA.pdf,1,Q2 2026,2026-11-28,BDA_CATEGORY_DEFINITION_ONLY_NOT_EXACT_BANK_SPECIFIC_TARIFF
+Simple identification requirements,SOURCE_DEFINITION,,,https://www.bsp.gov.ph/Lists/Directories/Attachments/18/BDA.pdf,1,Q2 2026,2026-11-28,BDA_CATEGORY_DEFINITION_ONLY_NOT_EXACT_BANK_SPECIFIC_TARIFF

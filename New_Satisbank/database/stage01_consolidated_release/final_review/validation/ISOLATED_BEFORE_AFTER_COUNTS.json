@@ -1,0 +1,232 @@
+{
+  "sb_bank_aliases": {
+    "before": 44,
+    "after": 44,
+    "delta": 0
+  },
+  "sb_bank_identities": {
+    "before": 49,
+    "after": 49,
+    "delta": 0
+  },
+  "sb_confirmed_map_locations": {
+    "before": 0,
+    "after": 0,
+    "delta": 0
+  },
+  "sb_dataset_registry": {
+    "before": 58,
+    "after": 58,
+    "delta": 0
+  },
+  "sb_demo_metrics": {
+    "before": 150,
+    "after": 150,
+    "delta": 0
+  },
+  "sb_demo_responses": {
+    "before": 150,
+    "after": 150,
+    "delta": 0
+  },
+  "sb_demo_reviews": {
+    "before": 130,
+    "after": 130,
+    "delta": 0
+  },
+  "sb_import_batches": {
+    "before": 23,
+    "after": 23,
+    "delta": 0
+  },
+  "sb_import_errors": {
+    "before": 0,
+    "after": 0,
+    "delta": 0
+  },
+  "sb_legacy_bank_crosswalk": {
+    "before": 44,
+    "after": 44,
+    "delta": 0
+  },
+  "sb_localities": {
+    "before": 48,
+    "after": 48,
+    "delta": 0
+  },
+  "sb_onboarding_option_mappings": {
+    "before": 127,
+    "after": 127,
+    "delta": 0
+  },
+  "sb_operational_banks": {
+    "before": 0,
+    "after": 34,
+    "delta": 34
+  },
+  "sb_operational_branches": {
+    "before": 0,
+    "after": 0,
+    "delta": 0
+  },
+  "sb_operational_fees": {
+    "before": 0,
+    "after": 0,
+    "delta": 0
+  },
+  "sb_operational_products": {
+    "before": 0,
+    "after": 49,
+    "delta": 49
+  },
+  "sb_operational_profiles": {
+    "before": 0,
+    "after": 34,
+    "delta": 34
+  },
+  "sb_operational_rates": {
+    "before": 0,
+    "after": 5,
+    "delta": 5
+  },
+  "sb_operational_services": {
+    "before": 0,
+    "after": 31,
+    "delta": 31
+  },
+  "sb_product_mapping_decisions": {
+    "before": 505,
+    "after": 505,
+    "delta": 0
+  },
+  "sb_public_banks": {
+    "before": 0,
+    "after": 34,
+    "delta": 34
+  },
+  "sb_public_fees": {
+    "before": 0,
+    "after": 0,
+    "delta": 0
+  },
+  "sb_public_products": {
+    "before": 0,
+    "after": 49,
+    "delta": 49
+  },
+  "sb_public_rates": {
+    "before": 0,
+    "after": 5,
+    "delta": 5
+  },
+  "sb_public_services": {
+    "before": 0,
+    "after": 31,
+    "delta": 31
+  },
+  "sb_saved_banks": {
+    "before": 2,
+    "after": 2,
+    "delta": 0
+  },
+  "sb_saved_comparisons": {
+    "before": 1,
+    "after": 1,
+    "delta": 0
+  },
+  "sb_schema_migrations": {
+    "before": 1,
+    "after": 1,
+    "delta": 0
+  },
+  "sb_secondary_indicators": {
+    "before": 0,
+    "after": 0,
+    "delta": 0
+  },
+  "sb_service_aliases": {
+    "before": 42,
+    "after": 42,
+    "delta": 0
+  },
+  "sb_service_categories": {
+    "before": 17,
+    "after": 17,
+    "delta": 0
+  },
+  "sb_source_evidence": {
+    "before": 1956,
+    "after": 2109,
+    "delta": 153
+  },
+  "sb_source_files": {
+    "before": 280,
+    "after": 335,
+    "delta": 55
+  },
+  "sb_sp_import_objects": {
+    "before": 5914,
+    "after": 5914,
+    "delta": 0
+  },
+  "sb_sp_import_runs": {
+    "before": 1,
+    "after": 1,
+    "delta": 0
+  },
+  "sb_sp_product_versions": {
+    "before": 517,
+    "after": 517,
+    "delta": 0
+  },
+  "sb_stage_bank_evidence": {
+    "before": 251,
+    "after": 251,
+    "delta": 0
+  },
+  "sb_stage_branch_candidates": {
+    "before": 207,
+    "after": 207,
+    "delta": 0
+  },
+  "sb_stage_fees": {
+    "before": 558,
+    "after": 558,
+    "delta": 0
+  },
+  "sb_stage_presence": {
+    "before": 232,
+    "after": 232,
+    "delta": 0
+  },
+  "sb_stage_products": {
+    "before": 605,
+    "after": 605,
+    "delta": 0
+  },
+  "sb_stage_rates": {
+    "before": 455,
+    "after": 455,
+    "delta": 0
+  },
+  "sb_stage_records": {
+    "before": 5265,
+    "after": 5265,
+    "delta": 0
+  },
+  "sb_stage_service_evidence": {
+    "before": 1615,
+    "after": 1615,
+    "delta": 0
+  },
+  "user_preferences": {
+    "before": 2,
+    "after": 2,
+    "delta": 0
+  },
+  "users": {
+    "before": 8,
+    "after": 8,
+    "delta": 0
+  }
+}

@@ -1,0 +1,50 @@
+Bank ID,Bank Name,Staged Product Rows,Publication Versions,Rate Rows,Fee Rows,Ready Fact Packages,Operational Eligible,Current Operation Parent Missing,Confirmed Pangasinan Product Availability
+SB-001,ASENSO Rural Bank of Bautista,0,0,1,0,0,0,True,False
+SB-002,Asia United Bank,15,10,9,9,0,0,True,False
+SB-003,Banco Sual,0,0,1,0,0,0,True,False
+SB-004,Bank of Commerce,24,18,2,31,1,0,True,False
+SB-005,Bayanihan Bank,0,0,1,0,0,0,True,False
+SB-006,BDO Network Bank,21,16,2,3,1,0,True,False
+SB-007,BDO Unibank,16,12,15,19,2,0,True,False
+SB-008,BHF Rural Bank,0,0,1,0,0,0,True,False
+SB-009,BPI,41,36,24,80,4,0,True,False
+SB-010,Camiling Rural Bank,0,0,1,0,0,0,True,False
+SB-011,China Bank Savings,29,22,5,6,1,0,True,False
+SB-012,China Banking Corp.,20,15,49,9,0,0,True,False
+SB-013,City Savings Bank,13,9,2,7,2,0,True,False
+SB-014,Citystate Savings Bank,13,13,2,5,0,0,True,False
+SB-015,CSFirst Bank,0,0,1,0,0,0,True,False
+SB-016,EastWest Bank,41,37,69,76,10,0,True,False
+SB-017,FICOBank,38,35,6,21,0,0,True,False
+SB-018,GM Bank,20,20,6,5,2,0,True,False
+SB-019,Ilocos Consolidated Cooperative Bank,0,0,1,0,0,0,True,False
+SB-020,Land Bank of the Philippines,23,18,18,45,0,0,True,False
+SB-021,Malayan Bank,21,18,1,10,6,0,True,False
+SB-022,Maybank Philippines,20,18,13,13,2,0,True,False
+SB-023,Metrobank,33,30,5,34,12,0,True,False
+SB-024,Pangasinan Bank,0,0,1,0,0,0,True,False
+SB-025,Philippine Business Bank,16,16,11,2,0,0,True,False
+SB-026,Philippine National Bank,19,16,7,16,0,0,True,False
+SB-027,Philtrust Bank,10,6,1,13,0,0,True,False
+SB-028,Producers Bank,27,26,4,15,0,0,True,False
+SB-029,PSBank,14,10,14,4,3,0,True,False
+SB-030,Queen City Development Bank,4,3,1,2,0,0,True,False
+SB-031,RCBC,44,39,57,42,2,0,True,False
+SB-032,Rural Bank of Alaminos,0,0,1,0,0,0,True,False
+SB-033,Rural Bank of Anda,0,0,1,0,0,0,True,False
+SB-034,Rural Bank of Angeles,12,12,4,13,0,0,True,False
+SB-035,Rural Bank of Balungao,0,0,1,0,0,0,True,False
+SB-036,Rural Bank of Bayambang,0,0,1,0,0,0,True,False
+SB-037,Rural Bank of Bolinao,0,0,1,0,0,0,True,False
+SB-038,Rural Bank of Central Pangasinan,0,0,1,0,0,0,True,False
+SB-039,Rural Bank of Mangaldan,3,0,1,2,0,0,True,False
+SB-040,Rural Bank of Rosario,0,0,1,0,0,0,True,False
+SB-041,Security Bank,16,13,59,17,0,0,True,False
+SB-042,Summit Bank,0,0,1,0,0,0,True,False
+SB-043,UnionBank,19,19,1,8,0,0,True,False
+SB-044,GoTyme Bank Corporation,5,4,3,9,1,0,True,False
+SB-045,"Maya Bank, Inc.",7,7,8,8,1,0,True,False
+SB-046,"Overseas Filipino Bank, Inc.",4,3,5,8,2,0,True,False
+SB-047,"Tonik Digital Bank, Inc.",7,6,15,3,6,0,True,False
+SB-048,Union Digital Bank,6,6,10,10,0,0,True,False
+SB-049,"UNObank, Inc.",4,4,10,13,1,0,True,False

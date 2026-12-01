@@ -1,0 +1,410 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_024_security_loan_details.txt SHA256: 3022c06263baab5626c109e40797438c9979e7a671ebb746fbd10a7b0c5aed98
+
+Home Loan | Approved In 5 Days | Housing Loan | Security Bank (https://www.securitybank.com/personal/loans/home-loan-housing-mortgage/)
+citeturn105view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.securitybank.com/personal/loans/home-loan-housing-mortgage/","lineno":205}); Total lines: 1500
+L77:     * 【72†About Us】
+L78:       * 【73†Company Overview】
+L79:       * 【74†Corporate Governance】
+L80:       * 【75†Company Disclosures】
+L81:       * 【76†What Matters To Us / Whistleblower Program】
+L82:       * 【77†Subsidiaries】
+L83:       * 【78†Investor Relations】
+L84:       * 【79†75th Anniversary】
+L93:       * 【87†eGiveCash】
+L94:     * 【88†Careers】
+L95:     * 【89†News】
+L96:     * 【90†Blog】
+L97: Login
+L98: 
+L99:   * 【91†Personal†retail.securitybank.com】
+L100:   * 【53†Business】
+L101: 
+L102:   * 【2†Personal】
+L103:   * 【44†Business】
+L104:   * 【71†Wealth】
+L105:   * About us
+L106:   * 【3†Accounts】
+L107:     * 【3†Overview】
+L108:     * 【4†Apply Online】
+L109:     * 【5†All Access Account】
+L110:     * 【6†Money Builder Account】
+L111:     * 【7†USD Savings Account】
+L112:     * 【8†Easy Savings Account】
+L113:     * 【9†GoalSetter】
+L114:     * 【10†Account Promos】
+L115:   * 【11†Gold Circle Membership】
+L116:   * 【12†Loans】
+L117:     * 【12†Overview】
+L118:     * 【13†Auto Loan】
+L119:     * 【14†Home Loan】
+L120:     * 【15†Repossessed Assets】
+L121:   * 【16†Cards】
+L122:     * 【16†Overview】
+L123:     * 【17†Apply Online†creditcardsapplication.securitybank.com】
+L124:     * 【18†Rebate Cards】
+L125:     * 【19†Rewards Cards】
+L126:     * 【20†Travel Cards】
+L127:     * 【21†Supplementary Card†creditcardsapplication.securitybank.com】
+L128:     * 【22†Promos】
+L129:     * 【23†BetterBanking Rewards】
+L130:     * 【24†Installments & Payments】
+L131:     * 【25†Payment Centers】
+L132:   * 【26†All-new Security Bank app】
+L133:   * 【27†Bank Advisories】
+L134:   * 【28†Investments】
+L135:     * 【28†Overview】
+L136:     * 【29†Trust Products】
+L137:     * 【30†Fixed Income Securities】
+L138:     * 【31†Time Deposit】
+L139:     * 【32†Bancassurance】
+L140:     * 【33†Security Bank Capital】
+L141:   * 【34†Online Services】
+L142:     * 【35†Bank Services】
+L143:     * 【36†Card Services】
+L144:     * 【37†Loans Services】
+L145:     * 【38†Card Application Status†creditcardsapplication.securitybank.com】
+L146:     * 【39†Auto Loan Application Status】
+L147:     * 【40†Case Status Inquiry】
+L148:     * 【41†Customer Info Update】
+L149:     * 【42†Online Booking Appointment†onlineappointment.securitybank.ph】
+L150:     * 【43†eSignature】
+L151:   * 【45†BusinessPlus Account】
+L152:   * 【46†Business Elite】
+L153:   * 【47†Corporate Card】
+L154:   * 【48†Loans】
+L155:     * 【49†Business Express Loan】
+L156:     * 【50†Business Mortgage Loan】
+L157:     * 【51†Business Working Capital】
+L158:     * 【52†Business Auto Financing】
+L159:   * 【53†Apps and Platforms】
+L160:     * 【54†DigiBanker Pro】
+L161:     * 【55†DigiBanker】
+L162:     * 【56†DigiBanker Application Form】
+L163:     * 【57†Case Status Inquiry】
+L164:   * 【58†Service Request Form】
+L165:   * 【59†Trade】
+L166:     * 【60†Trade and International Services】
+L167:     * 【61†Remittances and Foreign Transfers】
+L168:   * 【62†Market】
+L169:     * 【63†Trust Products】
+L170:     * 【64†Treasury Services】
+L171:     * 【65†Investment Banking】
+L172:   * 【66†Business Insurance】
+L173:   * 【67†Leasing】
+L174:   * 【68†Partners】
+L175:   * 【69†Book a Call】
+L176:   * 【70†Promos】
+L177:   * 【72†About Us】
+L178:     * 【73†Company Overview】
+L179:     * 【74†Corporate Governance】
+L180:     * 【75†Company Disclosures】
+L181:     * 【76†What Matters To Us / Whistleblower Program】
+L182:     * 【77†Subsidiaries】
+L183:     * 【78†Investor Relations】
+L184:     * 【79†75th Anniversary】
+L185:   * 【80†Sustainability】
+L186:     * 【81†Our Framework】
+L187:     * 【82†Security Bank Foundation Inc.】
+L188:     * 【83†Partnerships】
+L189:   * 【72†More Services】
+L190:     * 【84†Branches & ATMs】
+L191:     * 【85†Online Forms】
+L192:     * 【86†Online Banking】
+L193:     * 【87†eGiveCash】
+L194:   * 【88†Careers】
+L195:   * 【89†News】
+L196:   * 【90†Blog】
+L197: By continuing to browse, you give consent for cookies to be used. For more details please read our 【92†Privacy Notice.】 You can simply opt out by setting your browser to not receive any cookies from this website.
+L198: ## Get ready for your next big step with
+L199: Security Bank’s multi-purpose Home Loan
+L200: 
+L201: The key to your new home is within reach!
+L202: Explore what our Home Loan has to offer.
+L203: 
+L204: 【93†Apply online now】
+L205: 
+L206: ## Get ready for your next big step with
+L207: Security Bank’s multi-purpose Home Loan
+L208: 
+L209: The key to your new home is within reach!
+L210: Explore what our Home Loan has to offer.
+L211: 
+L212: 【93†Apply online now】
+L213: 
+L214: 
+L215: 
+L216: #### Loan up to 90%* of the appraised value
+L217: 
+L218: *based on the accredited developer’s selling price
+L219: 
+L220: 
+L221: #### Flexible payment terms
+L222: 
+L223: Choose payment terms that will suit your financial situation, payable up to 20 years.
+L224: 
+L225: 
+L226: 
+L227: 
+L228: 
+L229: 
+L230: 
+L231: 
+L232: 
+L233: #### Loan starts at PHP1,000,000
+L234: 
+L235: Get financing starting at a minimum of PHP1,000,000.
+L236: 
+L237: 
+L238: 
+L239: #### Fair income requirements
+L240: 
+L241: At least one borrower must have a Gross Monthly Income (GMI) of at least PHP 50,000.
+L242: 
+L243: 
+L244: 
+L245: #### Quick approval as fast as 5 banking days*
+L246: 
+L247: *Upon submission of complete documents.
+L248: ## Our home loan just got better
+L249: 
+L250: Get the keys to your dream home soon with our fast-approval home loan. Use our free home loan calculator to check how much you can borrow.
+L251: 
+L252: Looking to make the most of your home’s value? Borrow up to PHP 10,000,000 with our 【94†Home Equity Loan.】
+L253: 
+L254: You can also take advantage of our no-cash-out feature with our 【95†All-in Financing Offer】.
+L255:  | 1 Year  | 3 Years  | 5 Years
+L256: --- | --- | --- | ---
+L257: Regular Home Loan  | 7.25%  | 7.75%  | 8.25%
+L258: Home Equity Loan  | 7.25%  | 7.75%  | 8.25%
+L259: Solar Mortgage  | 7.00%  | 7.50%  | 8.00%
+L260: ### Eligibility
+L261: 
+L262:   * At least 21 years old, but not more than 65 years old upon loan maturity
+L263:   * At least one borrower must have a Gross Monthly Income (GMI) of at least PHP 50,000.
+L264: 
+L265: Has been continuously employed for at least 2 years
+L266: 
+L267:   * For the self-employed, must be operating a legitimate and profitable business for the last 3 years
+L268: ### Required documents
+L269: 
+L270:   * 【96†Home Loan Application Form】
+L271:   * 【97†List of Required Documents】
+L272:   * 【98†Special Power of Attorney (SPA)】
+L273:   * 【99†Authorization Letter Template for Property Collateral Verification and Tax Mapping】
+L274: 
+L275: ### Here’s what you can do with
+L276: our Home Loan to achieve
+L277: your dream home
+L278: 
+L279: We can help you cut through the hassles of buying, building, and renovating your house depending on your needs.
+L280: 
+L281: 【100†Image: What can you do with HL】
+L282: 
+L283: 
+L284: #### Buy
+L285: 
+L286: Fast track to owning your dream home sooner with our no hassle, streamlined application process!
+L287: 
+L288: 【101†】
+L289: 
+L290: #### 【101†Build】
+L291: 
+L292: Your vision, your style – we’ll help you turn your dream home design into the real thing, together.
+L293: 
+L294: 【102†】
+L295: 
+L296: #### 【102†Renovate】
+L297: 
+L298: Transform your home’s atmosphere by improving it or give it a fresh look before you sell.
+L299: 
+L300: 【94†】
+L301: 
+L302: #### 【94†Equity】
+L303: 
+L304: Unlock the potential of your home’s value by using it as collateral for your financial needs.
+L305: 
+L306: 【103†】
+L307: #### 【103†Solar Mortgage】
+L308: 
+L309: Thinking of switching to solar energy? Include the purchase of solar panels to your home loan.
+L310: 
+L311: 【95†】
+L312: 
+L313: #### 【95†Refinance】
+L314: 
+L315: Paying high interest rates with another bank? See how much you can save by switching to us!
+L316: 
+L317: ## How to apply for our housing loan?
+L318: 
+L319: #### 1
+L320: 
+L321: Check how much you can borrow using our 【104†home loan calculator】.
+L322: 
+L323: #### 2
+L324: 
+L325: Choose the loan that suits your needs.
+L326: 
+L327: #### 3
+L328: 
+L329: Complete our 【93†home loan online application form】.
+L330: 
+L331: #### 4
+L332: 
+L333: Wait for our confirmation.
+L334: #### 5
+L335: 
+L336: Get approved in as fast as 5 days*
+L337: 
+L338: *Upon submission of complete documents.
+L339: #### Compute your expenses with our Home Loan Calculator
+L340: 
+L341:   *   * My annual income is*
+L342: 
+L343: [Input]
+L344: 
+L345: Please enter a number greater than or equal to 600000.
+L346: 
+L347:   * This field is hidden when viewing the form
+L348: 
+L349: Monthly Income*
+L350: 
+L351: [Input]
+L352: 
+L353:   * Term Number*
+L354: 
+L355: [Input]
+L356: 
+L357:   * I want this loan for*
+L358: 
+L359: [Select]
+L360: 
+L361:   * My desired property is worth*
+L362: 
+L363: [Input]
+L364: 
+L365: Please enter a number greater than or equal to 1000000.
+L366:   * [Button: Calculate]
+L367:   * Reset
+L368:   * Quoted loan amount and monthly amortization below are indicative only and do not include applicable fees and charges. Please refer to the FAQs for information on other fees and charges. Computations displayed are based on a 1-year fixed interest rate of 7%. Final loan amount, monthly amortization and applied rate may vary depending on the Bank’s validation and evaluation. Information pertaining to these shall be confirmed in your loan documents upon loan approval.
+L369: Final loan approval shall be subject to the submission of required documents and the Bank's credit policies and procedures.
+L370:   * Onclick
+L371: 
+L372: [Input]
+L373: 
+L374:   *   *   * Down payment required*
+L375: 
+L376: [Input]
+L377: 
+L378:   * This field is hidden when viewing the form
+L379: 
+L380: Exponented*
+L381: 
+L382: [Input]
+L383: 
+L384:   * This field is hidden when viewing the form
+L385: 
+L386: 1-Exponented*
+L387: 
+L388: [Input]
+L389: 
+L390:   * You are eligible for a loan amount of*
+L391: 
+L392: [Input]
+L393: 
+L394:   * You are eligible for a loan amount of*
+L395: 
+L396: [Input]
+L397: 
+L398:   * Monthly payment*
+L399: 
+L400: [Input]
+L401: 
+L402:   * Monthly payment*
+L403: 
+L404: [Input]
+L405: 
+L406:   * This field is hidden when viewing the form
+L407: 
+L408: Did you know? With your level of income, you can actually afford a property worth*
+L409: [Input]
+L410: 
+L411:   * Sorry, the property you want is a bit much. Your annual income should be at least*
+L412: 
+L413: [Input]
+L414: 
+L415:   * Notification
+L416: 
+L417: [Input]
+L418: 
+L419:   * ## Your Computed Result
+L420: 
+L421:   *   *   * Down payment required*
+L422: 
+L423: [Input]
+L424: 
+L425:   * You are eligible for a loan amount of*
+L426: 
+L427: [Input]
+L428: 
+L429:   * Monthly payment*
+L430: 
+L431: [Input]
+L432: 
+L433:   * 【93†Apply Now】
+L434:   *   * Php*
+L435: 
+L436: [Input]
+L437: 
+L438:   *   *   * ## Send to my email
+L439: 
+L440:   * Hi, my name is*
+L441: 
+L442: [Input]
+L443: 
+L444:   * and my email address is*
+L445: 
+L446: [Input]
+L447:   * [Input]
+L448:   *   *   * [Input] [Input] [Input] [Input] [Input] [Input] [Input] [Input] [Input] [Input] [Input]
+L449: # Ready to apply for a Home Loan?
+L450: 
+L451: 【105†Apply online now】
+L452: 
+L453: #### For existing clients, you can refer and get incentives up to PHP8,000!
+L454: 
+L455: Step 1: Reach out to your branch of account.
+L456: 
+L457: Step 2:Get your unique referrer code and tool kit from your Security Bank Branch personnel.
+L458: 
+L459: Step 3: Your referral may access Home Loan applications 【106†here】.
+L460: 
+L461: Step 4: Check out the average turn around time for the processing of your referred loans below.
+L462: 
+L463: If you have any questions, click 【107†here】.
+L464: #### Accredited developers
+L465: 
+L466: 【108†Image: filinvest housing loan home loan mortgage philippines condo house and lot townhouse loan calculator rent to own】【108†Image: filinvest housing loan home loan mortgage philippines condo house and lot townhouse loan calculator rent to own】
+L467: 
+L468: ## Frequently asked questions
+L469: 
+L470: ##### I want to know your banking hours
+L471: 
+L472: For the latest update on branch information, such as operating hours, please refer to our updated branch directory, 【109†click here】
+L473: ##### What are the rates?
+L474: 
+L475:    | 1 year  | 3 years  | 5 years
+L476: Regular Home Loan  | 7.25%  | 7.75%  | 8.25%
+L477: Home Equity Loan  | 7.25%  | 7.75%  | 8.25%
+L478: Solar Mortgage  | 7.00%  | 7.50%  | 8.00%
+L479: 
+L480: ##### What does fixing period mean?
+L481: 
+L482: The fixing period is the number of years an approved interest rate will be applied to your loan. After the fixing period, your loan shall be repriced annually based on the prevailing repricing rate until the end of the loan term.
+L483: ##### How much can I borrow?
+L484: 
+L485: Your loanable amount, or the amount you can borrow is a percentage (%) of the property’s appraised value.
+L486: 
+L487:   * Up to 90% of selling price – if acquisition (primary use) from top-tier developers
+L488:   * Up to 80% of appraised value- if acquisition (primary use) from individual seller or non-top tier developers
+L489:   * Up to 60% of the selling price or appraised value – for investment/secondary home or if loan purpose is Home Equity and acquisition of a vacant lot
+

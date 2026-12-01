@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.eastwestbanker.com/store-and-atm-locator?page=15",
+  "Bank_IDs": [
+    "SB-016"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-3BF6EBDB82AACF80",
+  "Access_UTC": "2026-11-29T10:27:36.722691+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.eastwestbanker.com/store-and-atm-locator?page=15",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:27:37 GMT",
+  "HTTP_ETag": "\"1795948057\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-3BF6EBDB82AACF80.html",
+  "Archive_SHA256": "34a1a0fb598c47cda09f70440e7c847283c3ba70d155c290351073cd92be95e1",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-3BF6EBDB82AACF80.txt",
+  "Text_SHA256": "9ff93702751323c316182693bfe7b80f2623fd89d41e276c7c25109dcb082227",
+  "Bytes": 188078,
+  "Text_Characters": 12203,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

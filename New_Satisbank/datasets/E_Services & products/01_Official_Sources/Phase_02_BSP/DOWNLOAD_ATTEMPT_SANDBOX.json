@@ -1,0 +1,30 @@
+[
+  {
+    "source_id": "BSP_BDA",
+    "requested_url": "https://www.bsp.gov.ph/Lists/Directories/Attachments/18/BDA.pdf",
+    "status": "INACCESSIBLE",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.bsp.gov.ph', port=443): Max retries exceeded with url: /Lists/Directories/Attachments/18/BDA.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='www.bsp.gov.ph', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))",
+    "access_date": "2026-11-28"
+  },
+  {
+    "source_id": "BSP_DEMAND",
+    "requested_url": "https://www.bsp.gov.ph/Lists/Directories/Attachments/6/demand.pdf",
+    "status": "INACCESSIBLE",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.bsp.gov.ph', port=443): Max retries exceeded with url: /Lists/Directories/Attachments/6/demand.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='www.bsp.gov.ph', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))",
+    "access_date": "2026-11-28"
+  },
+  {
+    "source_id": "BSP_TRANSFER",
+    "requested_url": "https://www.bsp.gov.ph/PaymentAndSettlement/Fees.pdf",
+    "status": "INACCESSIBLE",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.bsp.gov.ph', port=443): Max retries exceeded with url: /PaymentAndSettlement/Fees.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='www.bsp.gov.ph', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))",
+    "access_date": "2026-11-28"
+  },
+  {
+    "source_id": "BSP_CARD",
+    "requested_url": "https://www.bsp.gov.ph/Pages/InclusiveFinance/TableOfFeesAndCharges.aspx",
+    "status": "INACCESSIBLE",
+    "error": "ConnectionError: HTTPSConnectionPool(host='www.bsp.gov.ph', port=443): Max retries exceeded with url: /Pages/InclusiveFinance/TableOfFeesAndCharges.aspx (Caused by NewConnectionError(\"HTTPSConnection(host='www.bsp.gov.ph', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))",
+    "access_date": "2026-11-28"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bsp.gov.ph/Lists/Directories/Attachments/3/trust1.pdf",
+  "Bank_IDs": [],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-ED395300FCB07C25",
+  "Access_UTC": "2026-11-29T10:28:43.784459+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bsp.gov.ph/Lists/Directories/Attachments/3/trust1.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Wed, 08 Apr 2026 06:52:53 GMT",
+  "HTTP_ETag": "\"{F82FB17E-1812-4570-9245-0E8C92E58E5B},1\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-ED395300FCB07C25.pdf",
+  "Archive_SHA256": "c20f1010a87eabacb732bf8e6ada4aa27b09c2f0d7a474ba103a53cc1e33c4ce",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-ED395300FCB07C25.txt",
+  "Text_SHA256": "afb0e374c3c16865681a4b4b23dda98c329510e37c6037059f68adafea50496e",
+  "Bytes": 84463,
+  "Text_Characters": 1548,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

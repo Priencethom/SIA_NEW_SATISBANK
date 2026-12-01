@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.ficobank.com/DepositProducts/cawat.htm",
+  "Bank_IDs": [
+    "SB-017"
+  ],
+  "Source_Keys": [
+    "P3|SRC-9DFD7B9D0EF1"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "ec7fce066ae89c98cc582e7419bdea82b7a03351271a83e889b3e9e3cf642760"
+  ],
+  "Evidence_ID": "HTTP10-9DFD7B9D0EF1962F",
+  "Access_UTC": "2026-11-29T10:28:05.759119+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ficobank.com/DepositProducts/cawat.htm",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Tue, 13 Aug 2024 03:56:13 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-9DFD7B9D0EF1962F.html",
+  "Archive_SHA256": "ec7fce066ae89c98cc582e7419bdea82b7a03351271a83e889b3e9e3cf642760",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-9DFD7B9D0EF1962F.txt",
+  "Text_SHA256": "d2541881c7102dd6225da8417816e8dce13f106fd3231da2449bb5e2407b1406",
+  "Bytes": 14157,
+  "Text_Characters": 2002,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

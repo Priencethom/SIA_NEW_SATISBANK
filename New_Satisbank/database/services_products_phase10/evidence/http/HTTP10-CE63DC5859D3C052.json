@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.gotyme.com.ph/",
+  "Bank_IDs": [
+    "SB-044"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-CE63DC5859D3C052",
+  "Access_UTC": "2026-11-29T10:28:38.950628+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.gotyme.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-CE63DC5859D3C052.html",
+  "Archive_SHA256": "8be57e7f3dafe2460aa43a3fd4ffaf8aa198ba734dd693a41f26491d9c7b77f8",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-CE63DC5859D3C052.txt",
+  "Text_SHA256": "b7e0636e3c89711a4caa6a6b3f6a45b50fe1cb71ee307281e2a764e215dc5414",
+  "Bytes": 125705,
+  "Text_Characters": 4331,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

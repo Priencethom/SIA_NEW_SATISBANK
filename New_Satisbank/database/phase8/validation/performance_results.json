@@ -1,0 +1,163 @@
+{
+  "platform": "Windows 11",
+  "python": "3.13.7",
+  "transport": "Flask in-process client and local MariaDB; sequential iterations",
+  "measurements": [
+    {
+      "operation": "Onboarding page",
+      "iterations": 3,
+      "minimum_ms": 16.523199854418635,
+      "median_ms": 16.805100021883845,
+      "maximum_ms": 19.92820017039776,
+      "mean_ms": 17.752166682233412,
+      "queries": [
+        9,
+        9,
+        9
+      ]
+    },
+    {
+      "operation": "Dashboard",
+      "iterations": 3,
+      "minimum_ms": 25.980300037190318,
+      "median_ms": 35.46839999035001,
+      "maximum_ms": 48.557500122115016,
+      "mean_ms": 36.668733383218445,
+      "queries": [
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "operation": "Comparison 3 banks",
+      "iterations": 3,
+      "minimum_ms": 28.173600090667605,
+      "median_ms": 30.67599982023239,
+      "maximum_ms": 37.23819996230304,
+      "mean_ms": 32.02926662440101,
+      "queries": [
+        21,
+        21,
+        21
+      ]
+    },
+    {
+      "operation": "Analytics verified",
+      "iterations": 3,
+      "minimum_ms": 12.13040016591549,
+      "median_ms": 13.994199922308326,
+      "maximum_ms": 15.89889987371862,
+      "mean_ms": 14.007833320647478,
+      "queries": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "operation": "Analytics synthetic",
+      "iterations": 3,
+      "minimum_ms": 31.334100058302283,
+      "median_ms": 35.29569995589554,
+      "maximum_ms": 47.00250015594065,
+      "mean_ms": 37.87743339004616,
+      "queries": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "operation": "Bank Profile",
+      "iterations": 3,
+      "minimum_ms": 16.55560010112822,
+      "median_ms": 20.453100092709064,
+      "maximum_ms": 25.54149995557964,
+      "mean_ms": 20.85006671647231,
+      "queries": [
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "operation": "Recommendations",
+      "iterations": 3,
+      "minimum_ms": 39.13710010237992,
+      "median_ms": 39.91679986938834,
+      "maximum_ms": 49.14239980280399,
+      "mean_ms": 42.732099924857415,
+      "queries": [
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "operation": "Nearby Banks",
+      "iterations": 3,
+      "minimum_ms": 15.910699963569641,
+      "median_ms": 17.694899812340736,
+      "maximum_ms": 17.957800067961216,
+      "mean_ms": 17.1877999479572,
+      "queries": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "operation": "Preference submission",
+      "iterations": 3,
+      "minimum_ms": 16.206400003284216,
+      "median_ms": 18.398799933493137,
+      "maximum_ms": 19.627599976956844,
+      "mean_ms": 18.077599971244734,
+      "queries": [
+        11,
+        11,
+        11
+      ]
+    },
+    {
+      "operation": "Login including CSRF page",
+      "iterations": 3,
+      "minimum_ms": 110.25799997150898,
+      "median_ms": 113.95599995739758,
+      "maximum_ms": 129.5968999620527,
+      "mean_ms": 117.93696663031976,
+      "queries": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "operation": "Recommendation input retrieval including connection",
+      "iterations": 3,
+      "minimum_ms": 17.983099911361933,
+      "median_ms": 19.91079980507493,
+      "maximum_ms": 22.883000085130334,
+      "mean_ms": 20.2589666005224,
+      "queries": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "operation": "Algorithm 1000 fictional candidates",
+      "iterations": 3,
+      "minimum_ms": 17.4538001883775,
+      "median_ms": 18.689700169488788,
+      "maximum_ms": 26.124299969524145,
+      "mean_ms": 20.755933442463476,
+      "queries": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

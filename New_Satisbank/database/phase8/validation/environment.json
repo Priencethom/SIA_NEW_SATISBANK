@@ -1,0 +1,27 @@
+{
+  "os": "Windows 11",
+  "python": "3.13.7",
+  "database": "10.4.32-MariaDB",
+  "runtime_libraries": {
+    "Flask": "3.1.2",
+    "Werkzeug": "3.1.3",
+    "mysql-connector-python": "26.7.0"
+  },
+  "test_libraries": {
+    "websocket-client": "1.9.2",
+    "beautifulsoup4": "4.14.3"
+  },
+  "configured_account_has_global_admin_grants": true,
+  "browsers": {
+    "Microsoft Edge": "tested",
+    "Google Chrome": "tested",
+    "Firefox": "unavailable"
+  },
+  "viewports": [
+    "1920x1080",
+    "1366x768",
+    "768x1024",
+    "390x844",
+    "360x800"
+  ]
+}

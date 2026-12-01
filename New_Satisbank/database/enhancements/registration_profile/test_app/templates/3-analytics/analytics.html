@@ -1,0 +1,25 @@
+﻿{% extends 'module_base.html' %}{% from 'module_parts.html' import research_empty,preference_summary %}
+{% block content %}<div class="module-content"><section class="module-card"><h2>Analytics filters</h2>
+<form method="get" class="filter-grid">
+<label>Data classification<select name="classification">{% for code,label in [('verified','Verified customer research'),('synthetic','Synthetic demonstration — activate'),('secondary','Official secondary indicators'),('preferences','My onboarding preferences')] %}<option value="{{ code }}" {% if code==classification %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label>
+<label>Bank<select name="bank"><option value="">All banks</option>{% for b in banks %}<option value="{{ b.bank_id }}" {% if request.args.get('bank')==b.bank_id %}selected{% endif %}>{{ b.official_name }}</option>{% endfor %}</select></label>
+<label>Service<select name="service"><option value="">All services</option>{% for c in categories %}<option value="{{ c.service_id }}" {% if request.args.get('service')==c.service_id %}selected{% endif %}>{{ c.service_name }}</option>{% endfor %}</select></label>
+<label>Respondent type<select name="respondent">{% for v in ['','Existing','Prospective'] %}<option {% if request.args.get('respondent','')==v %}selected{% endif %}>{{ v }}</option>{% endfor %}</select></label>
+<label>Reference year<input name="year" type="number" min="1900" max="2100" value="{{ request.args.get('year','') }}"></label>
+<button class="module-button">Apply filters</button></form></section>
+{% if classification=='synthetic' %}
+<section class="module-card demo"><h2>SYNTHETIC DATA — DEMONSTRATION ONLY</h2><p>Simulated responses and reviews are displayed separately from research and personal preferences.</p><p>{{ demo.notice }}</p>
+{% for metric in demo.metrics %}{% if metric.respondents %}<p>{{ metric.respondents }} synthetic respondents</p>
+{% for key in ['service_quality','trust_security','digital_banking','loyalty'] %}<label>{{ key|replace('_',' ')|title }} — {{ '%.2f'|format(metric[key]) if metric[key] is not none else 'Unavailable' }}
+{% if metric[key] is not none %}<meter min="1" max="5" value="{{ metric[key] }}">{{ metric[key] }}</meter>{% endif %}</label>{% endfor %}
+{% else %}<p>No synthetic responses match the filters.</p>{% endif %}{% endfor %}
+<h3>SYNTHETIC DATA — DEMONSTRATION ONLY · Respondents</h3>{% for row in demo.distribution %}<p>{{ row.client_type }} — {{ row.respondents }}</p>{% else %}<p>No matching distribution available.</p>{% endfor %}
+<h3>SYNTHETIC DATA — DEMONSTRATION ONLY · Review sentiment</h3>{% for row in demo.sentiment %}<p>{{ row.sentiment or 'Unknown' }} — {{ row.reviews }}</p>{% else %}<p>No linked review sentiment available.</p>{% endfor %}
+</section>
+{% elif classification=='secondary' %}<section class="module-card"><h2>Official secondary indicators</h2><p>National series are shown with their geography, unit and reference year.</p>
+{% for row in secondary %}<p>{{ row.indicator }} — {{ row.value_numeric if row.value_numeric is not none else row.value_raw }} {{ row.unit }} · {{ row.geography }} · {{ row.observation_year }}</p>{% if row.source_url|safe_http %}<a href="{{ row.source_url|safe_http }}">Source</a>{% endif %}{% else %}<p>No verified secondary indicators are eligible for these filters.</p>{% endfor %}</section>
+{% elif classification=='preferences' %}<section class="module-card"><h2>My private banking preferences</h2>{{ preference_summary(preferences) }}</section>
+{% else %}<section class="module-card"><h2>Verified customer research</h2>{{ research_empty() }}<p>Review sentiment and respondent distributions are unavailable.</p></section>{% endif %}
+{% if notice %}<p role="status">{{ notice }}</p>{% endif %}
+</div>{% endblock %}
+

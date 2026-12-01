@@ -1,0 +1,176 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_014_official_fallback.txt SHA256: 85b8d8e0baed266c905b7e7e9a2a3d00a967239c4152d880ecc88231718dce4b
+
+LOANS | Philtrust Bank Corporate Website (https://www.philtrustbank.com/services/loans?qt-requirements_for_loans=1)
+citeturn95view2 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({"ref_id":"https://www.philtrustbank.com/services/loans?qt-requirements_for_loans=1","lineno":null}); Total lines: 177
+L0: 【0†Skip to main content】
+L1: 
+L2: [Input]Menu Toggle menu visibility
+L3:   * 【1†Personal】
+L4:     * 【2†Philtrust Online】
+L5:       * 【3†Billls Payment】
+L6:       * 【4†Instapay】
+L7:       * 【5†PESONet】
+L8:     * 【6†Loans】
+L9:     * 【7†Savings & Deposits】
+L10:     * 【8†Personal Trust Services】
+L11:     * 【9†Other Services】
+L12:       * 【10†Safety Deposit Box】
+L13:   * 【1†Business】
+L14:     * 【6†Corporate Loans】
+L15:     * 【11†International Services】
+L16:     * 【12†Institutional Trust Services】
+L17:   * 【1†Our Bank】
+L18:     * 【13†Corporate Profile】
+L19:     * 【14†History】
+L20:     * 【15†Mission, Vision and Values】
+L21:     * 【16†The Management】
+L22:     * 【17†Organizational Chart】
+L23:     * 【18†Shareholding Structure】
+L24:     * 【19†Article of Incorporation, By-Laws and Amendments】
+L25:   * 【1†For Investors】
+L26:     * 【20†Corporate Governance】
+L27:     * 【21†Company Policies】
+L28:     * 【22†Company Disclosures】
+L29:   * 【23†  Branch Locator】
+L30:   * 【24†  Properties】
+L31:   * 【25†  Careers】
+L32:   * 【26†  LOGIN†www.philtrustbankonline.com】
+L33: # LOANS
+L34: 
+L35: For your financial requirements, we can help you with the following:
+L36: 
+L37:   * Working capital
+L38:   * Business expansion
+L39:   * Purchase , construction or renovation of real estate property
+L40:   * Export and Import financing
+L41:   * Investment
+L42: 
+L43: Among our credit facilities include:
+L44: 
+L45: We offer and package various types of business loans for your specific financing requirements.
+L46: 
+L47: Acceptable collaterals are:
+L48:   1. Real estate mortgage
+L49:   2. Hold-out on peso or dollar deposits maintained with our Bank
+L50:   3. Assignment of acceptable listed shares of stocks
+L51:   4. Assignment of acceptable country club shares, or
+L52:   5. Assignment of government securities.
+L53: ## Fees and Charges
+L54: Loans
+L55: 1. Appraisal Fee
+L56:     1.1 Real Estate
+L57:           a. Areas within Metro Manila Php2,500.00 Additional Php500.00 for each title submitted for appraisal. Additional Php1,000.00 for each collateral located within
+L58: the same subdivision or location. Additional Php2,000.00 for each collateral located far from
+L59: the first location and within the same city/province.
+L60:          b. Areas outside Metro Manila
+L61:              (with one day/office hours fieldwork) Php5,000.00 Additional Php500.00 for each collateral submitted for
+L62: appraisal. Additional Php1,000.00 for each collateral located within
+L63: the same subdivision or location. Additional Php2,000.00 for each collateral located far from
+L64: the first location and within the same city/province.
+L65:          c. Areas Outside Metro Manila (with overnight or more than one day fieldwork) Php5,000.00 Additional Php500.00 for each title submitted for appraisal. Additional Php1,500.00 for each collateral located within
+L66: the same subdivision or location. Additional Php2,500.00 for each collateral located far
+L67: from the first location and within the same city/province. Note: Plus airfare, hotel accommodation, gasoline
+L68: expenses and actual receipted incidental expenses.
+L69: Collecta
+L70:        d. Large parcels of land (several subdivision lots) Apply the above basic rates and additional charges
+L71: (on case-to-case basis)
+L72:             1.2 Chattel Mortgage
+L73:                     A. Machinery and Equipment
+L74:                           a.1 Areas within Metro Manila Php1,500.00 - Php3,000.00
+L75:                           a.2 Areas outside Metro Manila Php2,000 - Php4,000.00+Actual receipted expenses
+L76:                     B. Used car
+L77:                           b.1 Areas within Metro Manila Php1,500.00 - Php3,000.00
+L78:                           b.2 Areas outside Metro Manila
+L79:   Php2,000 - Php4,000.00+Actual receipted expenses
+L80: 2. Documentary Stamp
+L81:         a. On mortgage document When the amount secured does not exceed Php5,000.00 - Php40.00. On each Php5,000.00 or fractional
+L82: part thereof in excess of Php5,000.00 an additional tax
+L83: of Php20.00
+L84:         b. On debt instrument or promissory note Php1.50 on each Php200.00, or fraction part thereof on every
+L85: original issue of debt instruments of 1 year. For less than
+L86: 1 year, a proportional amount in accordance with the ratio of
+L87: its term in number of days to 365 days. (R.A.10963)
+L88: 3. Registration Fee Based on amount of mortgage per schedule of fees.
+L89: 4. Service Fee 2% per annum on principal outstanding in addition to
+L90: contracted loan interest rate.
+L91: 5. Penalty Charge In case any note/amortization and/or interest becomes past
+L92: due, a penalty charge of 2% per month shall be collected on
+L93: the outstanding principal from date of default until full payment
+L94: of the obligation.
+L95: 6. Certification Fee Php500.00 per Certification of Loan Credit Line and
+L96: Certification of payment
+L97: 7. Commitment Fee 1/4 of 1% of the Committed amount or Php2,500.00
+L98: whichever is higher.
+L99: 8. Cancellation of Mortgage Php500.00 for reissuance of Cancellation of Mortgage.
+L100: ## Requirements for Loans
+L101: 
+L102:   * 【27†Individual】
+L103:   * 【28†Corporation】
+L104: 
+L105: ### For Appraisal
+L106: 
+L107:   1. Application of Credit
+L108:   2. Customer Information Sheet
+L109:   3. 2"x2" Photos of Applicant
+L110:   4. Two Valid Photo-bearing Identification Cards issued and signed by Philippine Authority
+L111:   5. Certificate of Employment with Compensation
+L112:   6. Latest Income Tax Return
+L113:   7. DTI Registration for Single Properietorship
+L114:   8. Statement of Assets and Liabilities
+L115:   9. Latest Audited Financial Statement
+L116: 
+L117: 
+L118: 
+L119: ### Real Estate Collateral:
+
+
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_016_detail_sections.txt SHA256: c44176dee10832d64f939bdf9dc40cbb768830db1b2314bc85cf92913119c00d
+
+LOANS | Philtrust Bank Corporate Website (https://www.philtrustbank.com/services/loans?qt-requirements_for_loans=1)
+citeturn97view6 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({"ref_id":"turn95view2","lineno":100}); Total lines: 177
+L91: 5. Penalty Charge In case any note/amortization and/or interest becomes past
+L92: due, a penalty charge of 2% per month shall be collected on
+L93: the outstanding principal from date of default until full payment
+L94: of the obligation.
+L95: 6. Certification Fee Php500.00 per Certification of Loan Credit Line and
+L96: Certification of payment
+L100: ## Requirements for Loans
+L101: 
+L102:   * 【27†Individual】
+L103:   * 【28†Corporation】
+L104: 
+L105: ### For Appraisal
+L106: 
+L107:   1. Application of Credit
+L108:   2. Customer Information Sheet
+L109:   3. 2"x2" Photos of Applicant
+L110:   4. Two Valid Photo-bearing Identification Cards issued and signed by Philippine Authority
+L111:   5. Certificate of Employment with Compensation
+L112:   6. Latest Income Tax Return
+L113:   7. DTI Registration for Single Properietorship
+L114:   8. Statement of Assets and Liabilities
+L115:   9. Latest Audited Financial Statement
+L116: 
+L117: 
+L118: 
+L119: ### Real Estate Collateral:
+L120: ### (For Appraisal)
+L121: 
+L122:   1. Photocopy of Transfer Certificate of Title
+L123:   2. New Tax Declaration of Land and Improvement/s
+L124:   3. Updated Real Estate Tax Receipt
+L125:   4. Location Plan
+L126:   5. Authorization for Verification of Title with the Registry of Deed
+L127:   6. Authorization for Research of Tax Mapping and Site Location
+L128:   7. Appraisal Fee
+L129: ### (For Registration of Mortgage)
+L130: 
+L131:   1. Owner's Duplicate Transfer Certificate of Title
+L132:   2. Original / Certified True Copy of Tax Declaration of Land and Improvement/s
+L133:   3. Original Tax Clearance of Land and Improvement/s
+L134:   4. Photocopy of Taxpayer Identification Number (TIN)
+L135:   5. Insurance coverage/policies on the improvement endorse to Philtrust Bank and current year's official receipt of premium payment
+L136: 
+L137: ### Assignment of Deposit:
+L138: 
+L139:   1. Original Certificate of Deposit of Philtrust Bank

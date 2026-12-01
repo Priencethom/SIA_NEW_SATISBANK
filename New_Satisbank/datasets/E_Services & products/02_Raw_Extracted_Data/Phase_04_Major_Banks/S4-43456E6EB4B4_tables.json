@@ -1,0 +1,40 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Get a checking account that fits your needs",
+    "Rows": [
+      [
+        "Accounts",
+        "Minimum Initial Deposit",
+        "Interest Rate",
+        "Required ADB",
+        "Balance to Earn Interest",
+        "Features"
+      ],
+      [
+        "OneAccount High-yield savings and checking in one, maximizing your financial growth.",
+        "Depends on plan type",
+        "0.125%-3%",
+        "None",
+        "PHP 25,000",
+        "Customizable all-in-one account Option to avail of add-on feature:Free Withdrawal at Bancnet ATMs Comes with an ATM Card, Transaction Journal, and Checkbook"
+      ],
+      [
+        "Dragon Checking Elite checking account with higher interest rates and unlimited withdrawals.",
+        "PHP 25,000",
+        "0.125%-0.425%",
+        "PHP 25,000",
+        "PHP 50,000",
+        "Tiered interest rates Comes with an ATM Card, Checkbook and Transaction Journal"
+      ],
+      [
+        "eWoman Checking Tailored for women, combining practicality with rewarding features in a checking account.",
+        "PHP 35,000",
+        "None",
+        "PHP 35,000",
+        "None",
+        "Comes with an ATM Card, Checkbook and Transaction Journal"
+      ]
+    ]
+  }
+]

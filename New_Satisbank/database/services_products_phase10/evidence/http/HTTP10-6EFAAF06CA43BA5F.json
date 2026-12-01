@@ -1,0 +1,26 @@
+{
+  "URL": "https://www.cbs.com.ph/Loan_Products.aspx",
+  "Bank_IDs": [
+    "SB-011"
+  ],
+  "Source_Keys": [
+    "P4|W4B-CBDB502AD7E0"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "5b7ddf39ff6f6f74849eae2adac893c8064253f43701fd135be4459b4d12114f"
+  ],
+  "Evidence_ID": "HTTP10-6EFAAF06CA43BA5F",
+  "Access_UTC": "2026-11-29T10:28:21.722312+00:00",
+  "Completed": true,
+  "HTTP_Status": null,
+  "Final_URL": null,
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Fetch_Result": "NETWORK_OR_PARSE_FAILURE",
+  "Error_Type": "URLError"
+}

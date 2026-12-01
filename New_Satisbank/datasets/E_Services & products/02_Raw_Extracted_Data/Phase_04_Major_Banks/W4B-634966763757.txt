@@ -1,0 +1,71 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_016_detail_sections.txt SHA256: c44176dee10832d64f939bdf9dc40cbb768830db1b2314bc85cf92913119c00d
+
+Accounts | Peso Time Deposit | China Bank Philippines | Chinabank Website (https://www.chinabank.ph/accounts-peso-term)
+citeturn97view1 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({"ref_id":"turn96view5","lineno":38}); Total lines: 151
+L0: 【0†iframe†www.googletagmanager.com】
+L1: 
+L2:   * 【1†ABOUT US】
+L3:   * 【2†CONTACT US】
+L4:   *   * 【3†PERSONAL】
+L5:   * 【4†BUSINESS】
+L6: 
+L7: [Input: Search keyword] [Button: Search]
+L8: 
+L9: [Button: Close]
+L10: 
+L11:   * 【5†SAVE】
+L12:   * 【6†CARDS】
+L13:   * 【7†BORROW】
+L14:   * 【8†INVEST】
+L15:   * 【9†PROTECT】
+L16:   * 【10†CHANNELS】
+L17:   * 【11†LOG IN†digital.chinabank.ph】
+L18:   * 【1†ABOUT US】
+L19:   * 【2†CONTACT US】
+L20:   * 【3†PERSONAL】
+L21:     * 【5†SAVE】
+L22:     * 【6†CARDS】
+L23:     * 【7†BORROW】
+L24:     * 【8†INVEST】
+L25:     * 【9†PROTECT】
+L26:     * 【10†CHANNELS】
+L27:     * 【11†LOG IN†digital.chinabank.ph】
+L28:   * 【4†BUSINESS】
+L29: ## Choose an account that meets your needs.
+L30: 
+L31:   * 【12†Peso Savings Accounts】
+L32:   * 【13†Peso Checking Account】
+L33:   * 【14†Peso Term Deposits】
+L34:   * 【15†Remittance Accounts】
+L35:   * 【16†Foreign Currency Savings Accounts】
+L36:   * 【17†Foreign Currency Term Deposits】
+L37: 
+L38: [Select]
+L39: 
+L40: 【18†Image: DEPOSIT】
+L41: 
+L42: DEPOSIT
+L43: ### CBC Regular Time Deposit
+L44: 
+L45: Minimum Placement Requirement: P5,000
+L46: Minimum Tenor: 90 Days
+L47: Comes with: Certificate of Time Deposit
+L48: Interest Rate: Prevailing Interest Rate, p.a. subject to 20% withholding tax
+L49: Notes:
+L50: - All amount tiers and interest rates are subject to change without prior notice. Check the rates with your branch account or nearest Chinabank branch.
+L51: - Placement is subject to Documentary Stamps Tax (P1.50 for every P200 multiplied by the term, divided by 365 days
+L52: 
+L53: 【19†Check the Requirements】
+L54: 【20†Image: DEPOSIT】
+L55: 
+L56: DEPOSIT
+L57: ### CBC Diamond Savings
+L58: 
+L59: Minimum Placement: Php 5,000 for 90 days, or Php 50,000 for 30 days
+L60: Comes with: Passbook
+L61: Interest Rate: Prevailing Interest Rate, p.a., subject to 20% withholding tax
+L62: Notes:
+L63: - All amount tiers and rates are subject to change without prior notice. Please confirm current rates with your branch of account or nearest Chinabank branch.
+L64: - The Bank will shoulder the Documentary Stamp Tax (DST) if the placement remains until maturity.
+L65: 
+L66: 【19†Check the Requirements】

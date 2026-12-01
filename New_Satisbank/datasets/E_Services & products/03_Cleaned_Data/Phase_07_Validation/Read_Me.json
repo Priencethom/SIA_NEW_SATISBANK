@@ -1,0 +1,22 @@
+[
+  {
+    "Topic": "Verification",
+    "Meaning": "Verified is scoped officially published claim support, not filled cells or current product availability. New Phase7 status is separate from original Phase6state."
+  },
+  {
+    "Topic": "Unavailability",
+    "Meaning": "UNAVAILABLE refers to an explicit channel/product condition; UNRESOLVED or NOT_PUBLICLY_DISCLOSED are not non-offers. N/A remains separate."
+  },
+  {
+    "Topic": "Completeness",
+    "Meaning": "Exact Phase1 profiles/classifier plus normalized unknown-enum handling; presence and supported-field metrics separate. Granularity/record counts changed; no invented offered-product universe."
+  },
+  {
+    "Topic": "Original cohort",
+    "Meaning": "Fixed362rate/96fee mapping denominators retained; structural IDs and evidence-supported identities reported separately."
+  },
+  {
+    "Topic": "Database",
+    "Meaning": "Static savedMySQLschema and isolated in-memorySQLite relational tests only; no liveSQL, schema changes or import."
+  }
+]

@@ -1,0 +1,91 @@
+Bank_ID,Requirement,Capture_Status,Gap_Action
+SB-044,Digital savings accounts,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-044,Time deposits,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-044,Regular interest rates,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-044,Promotional savings rates,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-044,Interest tiers,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-044,Maximum eligible balances,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-044,Minimum opening deposits,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-044,Maintaining balances,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-044,Transaction/InstaPay/PESONet fees,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-044,Account opening requirements,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-044,Eligibility requirements,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-044,Digital loan products,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-044,Mobile banking features,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-044,Promotional conditions,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-044,Product/rate effective dates,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-045,Digital savings accounts,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Time deposits,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Regular interest rates,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Promotional savings rates,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Interest tiers,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Maximum eligible balances,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Minimum opening deposits,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Maintaining balances,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Transaction/InstaPay/PESONet fees,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Account opening requirements,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Eligibility requirements,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Digital loan products,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Mobile banking features,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-045,Promotional conditions,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-045,Product/rate effective dates,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-046,Digital savings accounts,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-046,Time deposits,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-046,Regular interest rates,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-046,Promotional savings rates,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-046,Interest tiers,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-046,Maximum eligible balances,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-046,Minimum opening deposits,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-046,Maintaining balances,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-046,Transaction/InstaPay/PESONet fees,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-046,Account opening requirements,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-046,Eligibility requirements,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-046,Digital loan products,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-046,Mobile banking features,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-046,Promotional conditions,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-046,Product/rate effective dates,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-047,Digital savings accounts,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Time deposits,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Regular interest rates,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Promotional savings rates,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Interest tiers,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Maximum eligible balances,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Minimum opening deposits,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Maintaining balances,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Transaction/InstaPay/PESONet fees,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Account opening requirements,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Eligibility requirements,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Digital loan products,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Mobile banking features,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Promotional conditions,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-047,Product/rate effective dates,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-048,Digital savings accounts,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-048,Time deposits,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-048,Regular interest rates,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-048,Promotional savings rates,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-048,Interest tiers,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-048,Maximum eligible balances,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-048,Minimum opening deposits,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-048,Maintaining balances,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-048,Transaction/InstaPay/PESONet fees,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-048,Account opening requirements,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-048,Eligibility requirements,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-048,Digital loan products,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-048,Mobile banking features,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-048,Promotional conditions,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability
+SB-048,Product/rate effective dates,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Digital savings accounts,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Time deposits,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Regular interest rates,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Promotional savings rates,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Interest tiers,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Maximum eligible balances,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Minimum opening deposits,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Maintaining balances,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Transaction/InstaPay/PESONet fees,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Account opening requirements,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Eligibility requirements,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Digital loan products,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Mobile banking features,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Promotional conditions,EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED,Read record-level status; reconcile conflicts before any import
+SB-049,Product/rate effective dates,NOT_ESTABLISHED_IN_REVIEWED_SOURCES,Request official current schedule/terms; do not invent or infer nonavailability

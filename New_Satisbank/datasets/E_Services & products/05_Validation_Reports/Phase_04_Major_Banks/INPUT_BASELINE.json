@@ -1,0 +1,22 @@
+{
+  "datasets/E_Services & products.xlsx": {
+    "bytes": 289681,
+    "sha256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347"
+  },
+  "datasets/06_Backup/Phase_01_Audit/B_Bank master & scope_REFERENCE_BACKUP.xlsx": {
+    "bytes": 85051,
+    "sha256": "92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541"
+  },
+  "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/PHASE_03_REPORT.md": {
+    "bytes": 19225,
+    "sha256": "28c36eb011ca54e53673e1c01ddbe935e6ed8d96a03b0d527ef4978e42826606"
+  },
+  "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/PHASE_03_RURAL_COOPERATIVE_BANKS.xlsx": {
+    "bytes": 438963,
+    "sha256": "d465ec48210da30a9920e611ce64d68405ab5044cf7aa53a342c54cdb9a9a15b"
+  },
+  "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/PRODUCT_ID_REGISTRY.json": {
+    "bytes": 9392,
+    "sha256": "fad7df2ddf1ecaed84f3ef150e6b660b9b7f8f6c3a0dd053a08169c7d6aaf12e"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parser": "pypdf",
+  "version": "7.2.0",
+  "scope": "Private Phase 10 tool directory; application requirements/environment unchanged",
+  "pdfs_processed": 20
+}

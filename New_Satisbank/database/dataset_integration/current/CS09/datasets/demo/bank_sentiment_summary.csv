@@ -1,0 +1,99 @@
+bank_id,bank_name,bank_classification,data_origin,review_count,positive_reviews,neutral_reviews,negative_reviews,positive_proportion,neutral_proportion,negative_proportion,avg_review_rating,client_comments_with_sentiment_label,positive_comments,neutral_comments,negative_comments,dominant_review_sentiment,evidence_note
+SB-001,ASENSO Rural Bank of Bautista,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-002,Asia United Bank,Commercial Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-003,Banco Sual,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-004,Bank of Commerce,Commercial Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-005,Bayanihan Bank,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-006,BDO Network Bank,Thrift Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-007,BDO Unibank,Universal Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-008,BHF Rural Bank,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-009,BPI,Universal Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-010,Camiling Rural Bank,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-011,China Bank Savings,Thrift Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-012,China Banking Corp.,Universal Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-013,City Savings Bank,Thrift Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-014,Citystate Savings Bank,Thrift Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-015,CSFirst Bank,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-016,EastWest Bank,Commercial Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-017,FICOBank,Cooperative Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-018,GM Bank,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-019,Ilocos Consolidated Cooperative Bank,Cooperative Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-020,Land Bank of the Philippines,Universal Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-021,Malayan Bank,Thrift Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-022,Maybank Philippines,Commercial Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-023,Metrobank,Universal Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-024,Pangasinan Bank,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-025,Philippine Business Bank,Thrift Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-026,Philippine National Bank,Universal Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-027,Philtrust Bank,Commercial Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-028,Producers Bank,Thrift Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-029,PSBank,Thrift Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-030,Queen City Development Bank,Thrift Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-031,RCBC,Universal Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-032,Rural Bank of Alaminos,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-033,Rural Bank of Anda,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-034,Rural Bank of Angeles,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-035,Rural Bank of Balungao,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-036,Rural Bank of Bayambang,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-037,Rural Bank of Bolinao,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-038,Rural Bank of Central Pangasinan,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-039,Rural Bank of Mangaldan,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-040,Rural Bank of Rosario,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-041,Security Bank,Universal Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-042,Summit Bank,Rural Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-043,UnionBank,Universal Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-044,GoTyme Bank Corporation,Digital Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-045,"Maya Bank, Inc.",Digital Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-046,"Overseas Filipino Bank, Inc.",Digital Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-047,"Tonik Digital Bank, Inc.",Digital Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-048,Union Digital Bank,Digital Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-049,"UNObank, Inc.",Digital Bank,VERIFIED_RESEARCH,0,0,0,0,,,,,0,0,0,0,Insufficient Data,No verified evidence
+SB-001,ASENSO Rural Bank of Bautista,Rural Bank,SYNTHETIC_DEMO,8,5,1,2,0.625,0.125,0.25,3.5,2,1,1,0,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-002,Asia United Bank,Commercial Bank,SYNTHETIC_DEMO,8,3,4,1,0.375,0.5,0.125,3.375,10,6,0,4,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-003,Banco Sual,Rural Bank,SYNTHETIC_DEMO,8,4,3,1,0.5,0.375,0.125,3.875,5,3,2,0,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-004,Bank of Commerce,Commercial Bank,SYNTHETIC_DEMO,8,3,3,2,0.375,0.375,0.25,3.25,4,1,2,1,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-005,Bayanihan Bank,Rural Bank,SYNTHETIC_DEMO,8,5,1,2,0.625,0.125,0.25,3.625,6,4,1,1,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-006,BDO Network Bank,Thrift Bank,SYNTHETIC_DEMO,8,2,3,3,0.25,0.375,0.375,2.875,3,2,0,1,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-007,BDO Unibank,Universal Bank,SYNTHETIC_DEMO,8,1,2,5,0.125,0.25,0.625,2.375,9,5,2,2,Negative,Synthetic labels (designed); small n per bank – demonstration only
+SB-008,BHF Rural Bank,Rural Bank,SYNTHETIC_DEMO,8,2,4,2,0.25,0.5,0.25,2.75,5,3,1,1,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-009,BPI,Universal Bank,SYNTHETIC_DEMO,8,3,3,2,0.375,0.375,0.25,3.25,6,4,1,1,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-010,Camiling Rural Bank,Rural Bank,SYNTHETIC_DEMO,8,2,4,2,0.25,0.5,0.25,3.25,7,3,4,0,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-011,China Bank Savings,Thrift Bank,SYNTHETIC_DEMO,8,1,3,4,0.125,0.375,0.5,2.625,6,4,1,1,Negative,Synthetic labels (designed); small n per bank – demonstration only
+SB-012,China Banking Corp.,Universal Bank,SYNTHETIC_DEMO,8,5,2,1,0.625,0.25,0.125,3.75,6,3,2,1,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-013,City Savings Bank,Thrift Bank,SYNTHETIC_DEMO,8,1,3,4,0.125,0.375,0.5,2.5,10,6,3,1,Negative,Synthetic labels (designed); small n per bank – demonstration only
+SB-014,Citystate Savings Bank,Thrift Bank,SYNTHETIC_DEMO,8,5,0,3,0.625,0,0.375,3.5,2,1,0,1,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-015,CSFirst Bank,Rural Bank,SYNTHETIC_DEMO,8,3,4,1,0.375,0.5,0.125,3.25,5,3,1,1,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-016,EastWest Bank,Commercial Bank,SYNTHETIC_DEMO,8,5,1,2,0.625,0.125,0.25,3.625,11,8,2,1,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-017,FICOBank,Cooperative Bank,SYNTHETIC_DEMO,8,4,4,0,0.5,0.5,0,3.875,6,2,2,2,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-018,GM Bank,Rural Bank,SYNTHETIC_DEMO,8,2,3,3,0.25,0.375,0.375,3.125,3,3,0,0,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-019,Ilocos Consolidated Cooperative Bank,Cooperative Bank,SYNTHETIC_DEMO,8,2,4,2,0.25,0.5,0.25,3,5,2,2,1,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-020,Land Bank of the Philippines,Universal Bank,SYNTHETIC_DEMO,8,2,4,2,0.25,0.5,0.25,3,9,5,1,3,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-021,Malayan Bank,Thrift Bank,SYNTHETIC_DEMO,8,5,2,1,0.625,0.25,0.125,3.625,3,1,1,1,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-022,Maybank Philippines,Commercial Bank,SYNTHETIC_DEMO,8,2,3,3,0.25,0.375,0.375,2.875,2,1,0,1,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-023,Metrobank,Universal Bank,SYNTHETIC_DEMO,8,2,5,1,0.25,0.625,0.125,3,4,4,0,0,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-024,Pangasinan Bank,Rural Bank,SYNTHETIC_DEMO,8,6,2,0,0.75,0.25,0,4.375,6,4,1,1,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-025,Philippine Business Bank,Thrift Bank,SYNTHETIC_DEMO,8,1,6,1,0.125,0.75,0.125,2.75,3,2,1,0,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-026,Philippine National Bank,Universal Bank,SYNTHETIC_DEMO,8,1,6,1,0.125,0.75,0.125,3,9,4,3,2,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-027,Philtrust Bank,Commercial Bank,SYNTHETIC_DEMO,8,3,2,3,0.375,0.25,0.375,3.25,9,4,1,4,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-028,Producers Bank,Thrift Bank,SYNTHETIC_DEMO,8,2,5,1,0.25,0.625,0.125,3.25,5,3,1,1,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-029,PSBank,Thrift Bank,SYNTHETIC_DEMO,8,2,4,2,0.25,0.5,0.25,3.25,4,3,1,0,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-030,Queen City Development Bank,Thrift Bank,SYNTHETIC_DEMO,8,4,2,2,0.5,0.25,0.25,3.5,8,4,1,3,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-031,RCBC,Universal Bank,SYNTHETIC_DEMO,8,4,1,3,0.5,0.125,0.375,3.125,13,7,3,3,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-032,Rural Bank of Alaminos,Rural Bank,SYNTHETIC_DEMO,8,3,3,2,0.375,0.375,0.25,3.25,7,3,0,4,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-033,Rural Bank of Anda,Rural Bank,SYNTHETIC_DEMO,8,6,1,1,0.75,0.125,0.125,4,3,0,3,0,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-034,Rural Bank of Angeles,Rural Bank,SYNTHETIC_DEMO,8,3,2,3,0.375,0.25,0.375,2.75,3,3,0,0,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-035,Rural Bank of Balungao,Rural Bank,SYNTHETIC_DEMO,8,7,0,1,0.875,0,0.125,4.25,4,3,0,1,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-036,Rural Bank of Bayambang,Rural Bank,SYNTHETIC_DEMO,8,3,3,2,0.375,0.375,0.25,3,4,4,0,0,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-037,Rural Bank of Bolinao,Rural Bank,SYNTHETIC_DEMO,8,6,1,1,0.75,0.125,0.125,3.875,3,2,0,1,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-038,Rural Bank of Central Pangasinan,Rural Bank,SYNTHETIC_DEMO,8,2,4,2,0.25,0.5,0.25,3.125,2,1,0,1,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-039,Rural Bank of Mangaldan,Rural Bank,SYNTHETIC_DEMO,8,0,5,3,0,0.625,0.375,2.75,7,5,0,2,Neutral,Synthetic labels (designed); small n per bank – demonstration only
+SB-040,Rural Bank of Rosario,Rural Bank,SYNTHETIC_DEMO,8,3,2,3,0.375,0.25,0.375,3.25,2,1,0,1,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-041,Security Bank,Universal Bank,SYNTHETIC_DEMO,8,4,3,1,0.5,0.375,0.125,3.375,6,5,0,1,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-042,Summit Bank,Rural Bank,SYNTHETIC_DEMO,8,2,1,5,0.25,0.125,0.625,2.75,2,1,1,0,Negative,Synthetic labels (designed); small n per bank – demonstration only
+SB-043,UnionBank,Universal Bank,SYNTHETIC_DEMO,8,2,1,5,0.25,0.125,0.625,2.5,8,3,2,3,Negative,Synthetic labels (designed); small n per bank – demonstration only
+SB-044,GoTyme Bank Corporation,Digital Bank,SYNTHETIC_DEMO,8,3,1,4,0.375,0.125,0.5,2.875,13,6,6,1,Negative,Synthetic labels (designed); small n per bank – demonstration only
+SB-045,"Maya Bank, Inc.",Digital Bank,SYNTHETIC_DEMO,8,4,3,1,0.5,0.375,0.125,3.375,22,10,5,7,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-046,"Overseas Filipino Bank, Inc.",Digital Bank,SYNTHETIC_DEMO,8,1,3,4,0.125,0.375,0.5,2.75,10,6,2,2,Negative,Synthetic labels (designed); small n per bank – demonstration only
+SB-047,"Tonik Digital Bank, Inc.",Digital Bank,SYNTHETIC_DEMO,8,3,2,3,0.375,0.25,0.375,2.875,10,9,1,0,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-048,Union Digital Bank,Digital Bank,SYNTHETIC_DEMO,8,6,2,0,0.75,0.25,0,4,7,3,2,2,Positive,Synthetic labels (designed); small n per bank – demonstration only
+SB-049,"UNObank, Inc.",Digital Bank,SYNTHETIC_DEMO,8,3,3,2,0.375,0.375,0.25,3.125,7,2,3,2,Positive,Synthetic labels (designed); small n per bank – demonstration only

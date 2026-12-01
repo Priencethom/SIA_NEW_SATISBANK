@@ -1,0 +1,50 @@
+[
+  {
+    "pair": "primary button",
+    "foreground": "#ffffff",
+    "background": "#0052cc",
+    "ratio": 6.821,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "heading on white",
+    "foreground": "#0052cc",
+    "background": "#ffffff",
+    "ratio": 6.821,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "primary text",
+    "foreground": "#102442",
+    "background": "#ffffff",
+    "ratio": 15.52,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "muted on white",
+    "foreground": "#556984",
+    "background": "#ffffff",
+    "ratio": 5.615,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "muted on canvas",
+    "foreground": "#556984",
+    "background": "#f4f6fa",
+    "ratio": 5.19,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "focus outline",
+    "foreground": "#0052cc",
+    "background": "#ffffff",
+    "ratio": 6.821,
+    "minimum": 3,
+    "passed": true
+  }
+]

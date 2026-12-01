@@ -1,0 +1,33 @@
+{
+  "passed": 22,
+  "failed": 0,
+  "checks": {
+    "edge localhost Profile": true,
+    "chrome localhost Profile": true,
+    "127.0.0.15000 private profile login guard": true,
+    "127.0.0.15000 current Profile JS": true,
+    "127.0.0.15000 scoped CSS": true,
+    "127.0.0.15001 private profile login guard": true,
+    "127.0.0.15001 current Profile JS": true,
+    "127.0.0.15001 scoped CSS": true,
+    "localhost5000 private profile login guard": true,
+    "localhost5000 current Profile JS": true,
+    "localhost5000 scoped CSS": true,
+    "localhost5001 private profile login guard": true,
+    "localhost5001 current Profile JS": true,
+    "localhost5001 scoped CSS": true,
+    "Python syntax profile_data.py": true,
+    "Python syntax modules.py": true,
+    "Python syntax auth.py": true,
+    "Python syntax account_profile.py": true,
+    "Profile JS syntax": true,
+    "no credential storage or console logging": true,
+    "all four existing template encoding checks": true,
+    "no credential hash values in test outputs": true
+  },
+  "versions": {
+    "edge": "Edg/158.0.4370.45",
+    "chrome": "Chrome/158.0.8127.37"
+  },
+  "policy": "Isolated localhost browser fixtures; live anonymous/static GETs only. No live profile data retrieval or mutation test account."
+}

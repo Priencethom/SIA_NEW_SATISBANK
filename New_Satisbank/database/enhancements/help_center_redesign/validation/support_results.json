@@ -1,0 +1,26 @@
+{
+  "passed": 19,
+  "failed": 0,
+  "checks": {
+    "empty missing message and no dead action": true,
+    "configured address actual value": true,
+    "mailto encoded address": true,
+    "only fixed subject no private body": true,
+    "no private account details": true,
+    "unsafe configuration rejected 0": true,
+    "unsafe configuration rejected 1": true,
+    "unsafe configuration rejected 2": true,
+    "unsafe configuration rejected 3": true,
+    "unsafe configuration rejected 4": true,
+    "unsafe configuration rejected 5": true,
+    "unsafe configuration rejected 6": true,
+    "unsafe configuration rejected 7": true,
+    "unsafe configuration rejected 8": true,
+    "unsafe configuration rejected 9": true,
+    "unsafe configuration rejected 10": true,
+    "whitespace trimmed": true,
+    "invalid rendered honestly": true,
+    "runtime config preserved": true
+  },
+  "live_configured": false
+}

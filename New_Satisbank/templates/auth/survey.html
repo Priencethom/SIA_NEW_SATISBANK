@@ -1,0 +1,160 @@
+{% extends 'auth/base_auth.html' %}
+{% block page_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/auth/survey.css') }}">
+{% endblock %}
+{% block content_class %}survey-content{% endblock %}
+{% block heading %}Let's personalize your banking experience{% endblock %}
+{% block subtitle %}Tell us about your banking needs and preferences.{% endblock %}
+
+{% macro choice(name, value, label, radio=false, searchable=false) %}
+    <label class="choice"{% if searchable %} data-bank="{{ label|lower }}"{% endif %}>
+        <input type="{{ 'radio' if radio else 'checkbox' }}" name="{{ name }}" value="{{ value }}"
+               {% if (answers.get(name)|string == value if radio else value in answers.get(name, [])) %}checked{% endif %}>
+        <span>{{ label }}</span>
+    </label>
+{% endmacro %}
+
+{% macro manual(name, label) %}
+    <div class="field manual" id="{{ name }}-field">
+        <label for="{{ name }}">{{ label }}</label>
+        <div class="input-wrap">
+            <input id="{{ name }}" name="{{ name }}" maxlength="120" value="{{ answers.get(name, '') }}">
+        </div>
+    </div>
+{% endmacro %}
+
+{% macro historical(name) %}
+    {% if answers.legacy.get(name) %}
+        <p class="helper legacy" data-legacy="{{ name }}">Previously saved {{ labels[name]|lower }}:
+            {{ answers.legacy[name]|join(', ') }}. Kept in your preference history.</p>
+    {% endif %}
+{% endmacro %}
+
+{% block content %}
+{% if session.get('survey_return_to')=='profile' %}<p class="helper"><a class="button secondary" href="{{ url_for('profile') }}">Cancel and Return to Profile</a></p>{% endif %}
+{% if not catalog or not answers %}
+    <section class="soft-card" role="alert">
+        <p>We couldn’t load your banking preferences. Your saved answers are safe.</p>
+        <a class="button secondary" href="{{ url_for('survey') }}">Retry survey</a>
+    </section>
+{% elif confirm %}
+    <form method="post" action="{{ url_for('survey') }}" class="soft-card">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input type="hidden" name="intent" value="save">
+        {% for name in ['client_type','other_bank','other_service','service_quality','trust_security','digital_banking'] %}
+            <input type="hidden" name="{{ name }}" value="{{ answers[name] }}">
+        {% endfor %}
+        {% for name in ['current_banks','services','preferences','accessibility'] %}
+            {% for value in answers[name] %}<input type="hidden" name="{{ name }}" value="{{ value }}">{% endfor %}
+        {% endfor %}
+        <h3>Review your preferences</h3>
+        <dl id="review">
+            {% for name,title in labels.items() %}
+                <dt>{{ title }}</dt>
+                <dd>{{ (summary[name] if summary[name] is string else summary[name]|join(', ')) or 'No current selection' }}</dd>
+            {% endfor %}
+        </dl>
+        {% for name in answers.legacy %}{{ historical(name) }}{% endfor %}
+        <div class="wizard-actions">
+            <button type="submit" class="button secondary" formaction="{{ url_for('survey', edit=1) }}">Edit answers</button>
+            <button type="submit" class="button primary">Save preferences</button>
+        </div>
+    </form>
+{% else %}
+    <form method="post" action="{{ url_for('survey') }}" class="soft-card" id="survey-form">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <input type="hidden" name="intent" value="review">
+        {% if errors %}
+            <div class="alert error" role="alert"><div>Please complete the questionnaire.
+                <ul>{% for error in errors %}<li>{{ error }}</li>{% endfor %}</ul>
+            </div></div>
+        {% endif %}
+        <div data-wizard-only hidden>
+            <p id="step-label" tabindex="-1" aria-live="polite">Banking Profile</p>
+            <progress id="survey-progress" max="4" value="1" aria-label="Questionnaire progress"></progress>
+            <nav class="step-indicators" aria-label="Questionnaire steps">
+                {% for title in ['Profile','Needs','Priorities','Access'] %}<span>{{ loop.index }} · {{ title }}</span>{% endfor %}
+            </nav>
+        </div>
+
+        <fieldset data-step><legend>1. Banking Profile</legend>
+            <fieldset><legend class="question">Are you an existing or prospective bank client?</legend>
+                <div class="choice-grid">
+                    {{ choice('client_type','existing','Existing bank client',true) }}
+                    {{ choice('client_type','prospective','Prospective bank client',true) }}
+                </div>
+            </fieldset>
+            <fieldset id="current-banks"><legend class="question">Which banks are you currently using?</legend>
+                <p class="helper">Choose all that apply. A catalog listing identifies a bank. Its current operating status may be unconfirmed.</p>
+                <div data-wizard-only hidden>
+                    <label for="bank-search">Search banks</label>
+                    <div class="input-wrap"><input id="bank-search" type="search" autocomplete="off" placeholder="Search the bank catalog"></div>
+                </div>
+                <div class="bank-options">
+                    {% for code,name in catalog.banks.items() %}{{ choice('current_banks',code,name,searchable=true) }}{% endfor %}
+                    {{ choice('current_banks','Other','Other',searchable=true) }}
+                </div>
+                {{ manual('other_bank','Other bank name') }}
+                {{ historical('current_banks') }}
+            </fieldset>
+        </fieldset>
+
+        <fieldset data-step><legend>2. Banking Needs</legend>
+            <fieldset><legend class="question">Which banking services are you interested in?</legend>
+                <p class="helper">Choose all that apply. Availability varies by bank.</p>
+                <div class="choice-grid">
+                    {% for code,name in catalog.services.items() %}{{ choice('services',code,name) }}{% endfor %}
+                    {{ choice('services','Other','Other (enter a service)') }}
+                    {{ choice('services','Not sure yet','Not sure yet') }}
+                </div>
+                {{ manual('other_service','Other service name') }}
+                {{ historical('services') }}
+            </fieldset>
+            <fieldset><legend class="question">What factors matter when choosing a bank?</legend>
+                <div class="choice-grid">
+                    {% for code,name in catalog.priorities.items() %}{{ choice('preferences',code,name) }}{% endfor %}
+                </div>
+                {{ historical('preferences') }}
+            </fieldset>
+        </fieldset>
+
+        <fieldset data-step><legend>3. Banking Priorities</legend>
+            <p class="helper">{% for label in scale %}{{ loop.index }} — {{ label }}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+            {% for name,question in [('service_quality','How important is service quality to you?'),('trust_security','How important are trust and security to you?'),('digital_banking','How important is digital banking to you?')] %}
+                <fieldset class="rating-group"><legend>{{ question }}</legend>
+                    <div class="rating">
+                        {% for label in scale %}
+                            <label class="choice"><input type="radio" name="{{ name }}" value="{{ loop.index }}"
+                                {% if answers.get(name)|string == loop.index|string %}checked{% endif %}>
+                                <span>{{ loop.index }}</span><span class="sr-only">{{ label }}</span></label>
+                        {% endfor %}
+                    </div>
+                </fieldset>
+            {% endfor %}
+        </fieldset>
+
+        <fieldset data-step><legend>4. Bank Accessibility</legend>
+            <fieldset><legend class="question">How do you prefer to access banking services?</legend>
+                <div class="choice-grid">{% for name in accessibility %}{{ choice('accessibility',name,name) }}{% endfor %}</div>
+                {{ historical('accessibility') }}
+            </fieldset>
+            <section data-wizard-only hidden>
+                <h3>Review your preferences</h3>
+                <dl id="review">
+                    {% for name,title in labels.items() %}<dt>{{ title }}</dt><dd data-review="{{ name }}"></dd>{% endfor %}
+                </dl>
+                {% for name,values in answers.legacy.items() %}{% if values %}
+                    <p class="helper">Saved history · {{ labels[name] }}: {{ values|join(', ') }}</p>
+                {% endif %}{% endfor %}
+            </section>
+        </fieldset>
+        <p id="wizard-error" class="error" role="alert" hidden></p>
+        <div class="wizard-actions">
+            <button class="button secondary" id="previous" type="button" hidden>Previous</button>
+            <button class="button primary" id="next" type="button" hidden>Next</button>
+            <button class="button primary" id="submit-preferences" type="submit">Review answers</button>
+        </div>
+    </form>
+{% endif %}
+{% endblock %}
+

@@ -1,0 +1,32 @@
+{
+  "URL": "https://www.aub.com.ph/investorRelationsServlet?fileDir=%2Faubph%2FInvestorRelations%2FAnnualReports%2F&fileName=aub_annualreport2012.pdf",
+  "Bank_IDs": [
+    "SB-002"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-7C33381862B486F6",
+  "Access_UTC": "2026-11-29T10:28:43.942842+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.aub.com.ph/investorRelationsServlet?fileDir=%2Faubph%2FInvestorRelations%2FAnnualReports%2F&fileName=aub_annualreport2012.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-7C33381862B486F6.pdf",
+  "Archive_SHA256": "a3b254d914cfcfb1dae2eb8fa492045f74f322de5bc89011dec659b51d84e3ed",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-7C33381862B486F6.txt",
+  "Text_SHA256": "9eafe9e11bae029d980ef04a0405207c443c8e8bcfb278d81b1cee498ef70b47",
+  "Bytes": 2273090,
+  "Text_Characters": 426964,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

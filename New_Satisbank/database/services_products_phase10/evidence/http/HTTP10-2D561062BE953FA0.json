@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bpi.com.ph/personal/cards/credit-cards",
+  "Bank_IDs": [
+    "SB-009"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-2D561062BE953FA0",
+  "Access_UTC": "2026-11-29T10:27:38.320777+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bpi.com.ph/personal/cards/credit-cards",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 04:31:47 GMT",
+  "HTTP_ETag": "\"6f0f2-66162c57211a0\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-2D561062BE953FA0.html",
+  "Archive_SHA256": "7f89852b2b01fce89726727eb27d62addb5b35e6bc9a9afeec80917b3b7ddb1a",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-2D561062BE953FA0.txt",
+  "Text_SHA256": "2f1a814072eef27127543f13514bb39808623f624dfd068c1a8c14db6938017a",
+  "Bytes": 454898,
+  "Text_Characters": 12589,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

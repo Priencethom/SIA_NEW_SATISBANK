@@ -1,0 +1,34 @@
+[
+  {
+    "File": "datasets/E_Services & products.xlsx",
+    "Before_SHA256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347",
+    "After_SHA256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347",
+    "Before_Bytes": 289681,
+    "After_Bytes": 289681,
+    "Status": "UNCHANGED"
+  },
+  {
+    "File": "datasets/06_Backup/Phase_01_Audit/B_Bank master & scope_REFERENCE_BACKUP.xlsx",
+    "Before_SHA256": "92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541",
+    "After_SHA256": "92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541",
+    "Before_Bytes": 85051,
+    "After_Bytes": 85051,
+    "Status": "UNCHANGED"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_01_Audit/PHASE_01_DATASET_AUDIT.xlsx",
+    "Before_SHA256": "f2566f8a68e9a6dc8d67a0371f5fb1017a0289b5c5b76a0a029288a27ce8cebe",
+    "After_SHA256": "f2566f8a68e9a6dc8d67a0371f5fb1017a0289b5c5b76a0a029288a27ce8cebe",
+    "Before_Bytes": 1998456,
+    "After_Bytes": 1998456,
+    "Status": "UNCHANGED"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_01_Audit/PHASE_01_REPORT.md",
+    "Before_SHA256": "509820196569d39d111df4b366c0c19aae26ee3338994b5a9db67d7d4c0cd9b5",
+    "After_SHA256": "509820196569d39d111df4b366c0c19aae26ee3338994b5a9db67d7d4c0cd9b5",
+    "Before_Bytes": 13143,
+    "After_Bytes": 13143,
+    "Status": "UNCHANGED"
+  }
+]

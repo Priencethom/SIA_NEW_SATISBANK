@@ -1,0 +1,74 @@
+[
+  {
+    "Requirement": "D012",
+    "Dataset": "Service Evidence",
+    "Rows": 1615,
+    "Banks With Records": 49,
+    "Bank Denominator": 49,
+    "Bank Coverage Rate": 1.0,
+    "Caveat": "Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts."
+  },
+  {
+    "Requirement": "D013",
+    "Dataset": "Named Loan Versions and Category References",
+    "Rows": 195,
+    "Banks With Records": 32,
+    "Bank Denominator": 49,
+    "Bank Coverage Rate": 0.6530612244897959,
+    "Caveat": "Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts."
+  },
+  {
+    "Requirement": "D014",
+    "Dataset": "Staged Products",
+    "Rows": 605,
+    "Banks With Records": 33,
+    "Bank Denominator": 49,
+    "Bank Coverage Rate": 0.673469387755102,
+    "Caveat": "Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts."
+  },
+  {
+    "Requirement": "D014",
+    "Dataset": "Named Product IDs",
+    "Rows": 536,
+    "Banks With Records": 32,
+    "Bank Denominator": 49,
+    "Bank Coverage Rate": 0.6530612244897959,
+    "Caveat": "Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts."
+  },
+  {
+    "Requirement": "D014",
+    "Dataset": "Supported Publication Versions",
+    "Rows": 517,
+    "Banks With Records": 32,
+    "Bank Denominator": 49,
+    "Bank Coverage Rate": 0.6530612244897959,
+    "Caveat": "Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts."
+  },
+  {
+    "Requirement": "D015",
+    "Dataset": "Staged Rates",
+    "Rows": 455,
+    "Banks With Records": 49,
+    "Bank Denominator": 49,
+    "Bank Coverage Rate": 1.0,
+    "Caveat": "Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts."
+  },
+  {
+    "Requirement": "D016",
+    "Dataset": "Staged Fee-Balance Records",
+    "Rows": 558,
+    "Banks With Records": 33,
+    "Bank Denominator": 49,
+    "Bank Coverage Rate": 0.673469387755102,
+    "Caveat": "Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts."
+  },
+  {
+    "Requirement": "D017",
+    "Dataset": "Source Evidence",
+    "Rows": 1956,
+    "Banks With Records": 49,
+    "Bank Denominator": 49,
+    "Bank Coverage Rate": 1.0,
+    "Caveat": "Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts."
+  }
+]

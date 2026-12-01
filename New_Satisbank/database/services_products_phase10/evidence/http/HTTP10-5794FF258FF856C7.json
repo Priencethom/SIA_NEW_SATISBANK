@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.producersbank.com.ph/other-services/",
+  "Bank_IDs": [
+    "SB-028"
+  ],
+  "Source_Keys": [
+    "P3|SRC-5794FF258FF8",
+    "P4|SRC-5794FF258FF8"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "fde521051666c2962c526ac4231c5962f0bb75677f1cfff011ab7e5cb015c52c"
+  ],
+  "Evidence_ID": "HTTP10-5794FF258FF856C7",
+  "Access_UTC": "2026-11-29T10:28:09.452059+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.producersbank.com.ph/other-services/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-5794FF258FF856C7.html",
+  "Archive_SHA256": "fdcf2aec65fe4ae261d37d944c563250e1e5725117a482c8bcc12370c8ee2d6a",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-5794FF258FF856C7.txt",
+  "Text_SHA256": "09d9f367a7bc0c7717bd24e3cbe18fd16819eca348be1f58a15fe3d9e1949f9b",
+  "Bytes": 57209,
+  "Text_Characters": 4172,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,227 @@
+[
+  {
+    "Check": "23 canonical banks in scope",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Canonical classifications preserved",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Every bank researched",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "All20 requirements for every bank",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "No duplicate product identity",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Unique active catalog product IDs",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "All catalog source IDs resolve",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "All claim product IDs resolve",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "All claim bank ownership agrees",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "All source locators supplied",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "No duplicate exact claims",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "All rates have basis field",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "All claims have access date",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Indexed-only values not in validated subset",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Malformed published rates excluded from validated subset",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Monthly membership fees retain monthly basis",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "All27 Producers identities reused",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Reused original IDs retain canonical owner",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Reserved excluded Phase3 newsletter ID unused",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Original master/source workbook/prior deliverables unchanged",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Every archived source file matches registered SHA256",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Curated claims use official bank URLs",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "BDONetwork claims stay in subsidiary URLs",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "BDO parent claims exclude Network Bank product URLs",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "CBS and Chinabank kept separate",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "EastWest Philippine identity only",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Maybank not confused with Maya",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "No monthly BDO membership fee labelled annual",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "PSBank Flexi preserves three different rate bases",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "CBS opening fee not flattened into opening deposit",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "PBB ended-week rates labelled expired",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Unavailable Security cards retained as unavailable",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Deactivated Network POB never positive current service",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "PNB FROM and TO directions preserved",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "No access date auto-filled as effective date",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Unknown fields are explicit, not empty numeric defaults",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "No generated coordinates or satisfaction scores",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Metrobank embedded JSON fee tables extracted",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "M Free reuses original PRD0006",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Every applicable unverified field has gap entry",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Research builders do not import app or database clients",
+    "Result": "PASS",
+    "Detail": "Import audit: ast, bs4, collections, csv, datetime, hashlib, json, openpyxl, pathlib, phase04_curate, phase04_model, phase04_more, phase04_refine, re, unicodedata, urllib, zipfile. Live DB state not independently queried."
+  },
+  {
+    "Check": "Workbook ZIP CRC valid",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Workbook readable and all24 sheets included",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Workbook row counts match exported datasets",
+    "Result": "PASS",
+    "Detail": ""
+  },
+  {
+    "Check": "Workbook has no source-derived formulas",
+    "Result": "PASS",
+    "Detail": ""
+  }
+]

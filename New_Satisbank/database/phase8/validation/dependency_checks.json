@@ -1,0 +1,14 @@
+[
+  {
+    "package": "Flask",
+    "requirement": "<4,>=3.1",
+    "installed": "3.1.2",
+    "satisfied": true
+  },
+  {
+    "package": "mysql-connector-python",
+    "requirement": "==26.7.0",
+    "installed": "26.7.0",
+    "satisfied": true
+  }
+]

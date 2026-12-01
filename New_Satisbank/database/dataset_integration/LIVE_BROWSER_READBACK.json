@@ -1,0 +1,31 @@
+{
+  "url": "http://127.0.0.1:5000",
+  "guest_only": true,
+  "checks": [
+    {
+      "page": "/dashboard",
+      "has_345_sample_size": true,
+      "demo_label": true
+    },
+    {
+      "page": "/analytics",
+      "no_js_exceptions": true,
+      "no_server_error": true,
+      "preferences_visible": true,
+      "secondary_rows": 81
+    },
+    {
+      "page": "/bank-profile?bank=SB-023",
+      "no_js_exceptions": true,
+      "no_server_error": true,
+      "source_reported_status_visible": true
+    },
+    {
+      "page": "/nearby-banks",
+      "no_js_exceptions": true,
+      "no_server_error": true,
+      "markers": 50
+    }
+  ],
+  "mobile_no_overflow": true
+}

@@ -1,0 +1,80 @@
+{% extends 'module_base.html' %}
+{% block page_css %}
+{{ super() }}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/6-general/profile.css') }}">
+<script defer src="{{ url_for('static',filename='js/profile.js') }}"></script>
+{% endblock %}
+{% macro field_error(name,id) %}<small id="{{ id }}-error" class="profile-field-error" data-profile-field-error {% if not profile_errors.get(name) %}hidden{% endif %}>{{ profile_errors.get(name,'') }}</small>{% endmacro %}
+{% macro password_field(id,name,label,minimum=0,required=true) %}
+<div class="profile-field"><label for="{{ id }}">{{ label }}</label><div class="profile-input profile-password">
+<input id="{{ id }}" name="{{ name }}" type="password" autocomplete="{{ 'new-password' if name in ['new_password','confirm_new_password'] else 'current-password' }}" maxlength="{{ profile_view.max_password }}" {% if minimum %}minlength="{{ minimum }}"{% endif %} {% if required %}required{% endif %} aria-describedby="{{ id }}-error" {% if profile_errors.get(name) %}aria-invalid="true"{% endif %}>
+<button type="button" data-profile-password="{{ id }}" aria-label="Show {{ label|lower }}" aria-pressed="false"><i class="ri-eye-line" aria-hidden="true"></i></button>
+</div>{{ field_error(name,id) }}</div>
+{% endmacro %}
+{% macro tags(values,empty='No selection provided.') %}
+{% if values %}<ul class="profile-tags">{% for value in values %}<li>{{ value }}</li>{% endfor %}</ul>{% else %}<p class="profile-muted">{{ empty }}</p>{% endif %}
+{% endmacro %}
+{% block content %}
+<div class="profile-content" data-profile data-profile-owner="{{ session.get('user_id','') }}" data-profile-feedback="{{ get_flashed_messages()|join(' ') }}" data-profile-dialog="{{ 'edit' if editing else 'password' if changing_password else '' }}" data-profile-requirement="1">
+{% if not profile_view.ready %}
+<section class="profile-card profile-empty" data-profile-card role="alert"><i class="ri-error-warning-line" aria-hidden="true"></i><h2>Unable to Load Profile</h2><p>{{ profile_view.error_message }}</p><a class="profile-button" href="{{ url_for('profile') }}">Retry</a></section>
+{% else %}
+    <section class="profile-card profile-overview" data-profile-card data-profile-requirement="2 3 4 8">
+        <span class="profile-initials" data-profile-initials role="img" aria-label="Profile initials {{ profile_view.initials }}">{{ profile_view.initials }}</span><div><h2>{{ account.full_name or 'Full name not provided' }}</h2><p>{{ account.email or 'Email not provided' }}</p><span class="profile-client-type">{{ profile_view.client_type }}</span></div>
+    </section>
+    <p class="profile-status" role="status" aria-live="polite" data-profile-status></p>
+    <section class="profile-card" data-profile-card data-profile-section="personal" data-profile-requirement="5 6 7" aria-labelledby="personal-heading">
+        <div class="profile-card-heading"><h2 id="personal-heading"><i class="ri-user-line" aria-hidden="true"></i>Personal Information</h2><a class="profile-button profile-secondary" href="{{ url_for('profile',edit=1) }}" data-edit-profile data-profile-open="edit"><i class="ri-edit-line" aria-hidden="true"></i>Edit Profile</a></div>
+        <dl class="profile-details"><div><dt>Full Name</dt><dd data-profile-name>{{ account.full_name or 'Full name not provided' }}</dd></div><div><dt>Email Address</dt><dd data-profile-email>{{ account.email or 'Email not provided' }}</dd></div><div class="profile-wide"><dt>Address</dt><dd data-profile-address>{{ account.address or 'Address not provided' }}</dd></div></dl>
+    </section>
+    <section class="profile-card" data-profile-card data-profile-section="preferences" data-profile-requirement="9 10 11 12 13 14 15 16 17" aria-labelledby="preferences-heading">
+        <div class="profile-card-heading"><div><h2 id="preferences-heading"><i class="ri-survey-line" aria-hidden="true"></i>Banking Preferences</h2><p class="profile-muted">Review the banking preferences used to personalize your recommendations.</p></div></div>
+        {% if profile_view.has_preferences %}
+        <div class="profile-preferences">
+            <div><h3>Client Type</h3><p>{{ profile_view.client_type }}</p></div>
+            <div><h3>Current Banks</h3>{% if profile_view.prospective %}<p>Not Currently a Bank Client</p>{% else %}{{ tags(profile_view.groups.current_banks,'Current bank information is incomplete or unavailable.') }}{% endif %}</div>
+            <div><h3>Preferred Banking Services</h3>{{ tags(profile_view.groups.services) }}</div>
+            <div><h3>Important Banking Factors</h3>{{ tags(profile_view.groups.preferences) }}</div>
+        </div>
+        {% else %}<p class="profile-note">No banking preferences are available yet.</p>{% endif %}
+        <div class="profile-importance"><h3>Banking Importance Ratings</h3><div class="profile-rating-grid">
+            {% for rating in profile_view.ratings %}<div class="profile-rating"><div><h4>{{ rating.label }}</h4><span>{{ (rating.value|string+'/5') if rating.value is not none else 'N/A' }}</span></div>{% if rating.value is not none %}<div class="profile-progress" role="progressbar" aria-label="{{ rating.label }}" aria-valuemin="1" aria-valuemax="5" aria-valuenow="{{ rating.value }}" aria-valuetext="{{ rating.value }} out of 5 importance" data-profile-rating="{{ rating.key }}"><span style="width:{{ rating.percent }}%"></span></div>{% else %}<p class="profile-muted">Importance rating not provided.</p>{% endif %}</div>{% endfor %}
+        </div><p class="profile-muted">These ratings reflect importance to you. They are not customer satisfaction ratings, bank performance or recommendation scores.</p></div>
+        {% if profile_view.has_preferences %}<div class="profile-access"><h3>Preferred Banking Access</h3>{{ tags(profile_view.groups.accessibility) }}</div>{% endif %}
+        {% if profile_view.history %}<details class="profile-history"><summary>Previously Saved Answers Requiring Review</summary>{% for key,values in profile_view.history.items() %}<h4>{{ key|replace('_',' ')|title }}</h4>{{ tags(values) }}{% endfor %}<p class="profile-muted">Your original answers are retained. Unsupported selections do not become verified bank facts.</p></details>{% endif %}
+        <div class="profile-preferences-footer"><p class="profile-muted">Last updated: {% if profile_view.saved_iso %}<time datetime="{{ profile_view.saved_iso }}">{{ profile_view.saved_display }}</time>{% else %}Date unavailable{% endif %}</p><a class="profile-button" href="{{ url_for('survey',edit=1,return_to='profile') }}"><i class="ri-clipboard-line" aria-hidden="true"></i>Update Onboarding Questionnaire</a></div>
+    </section>
+    <section class="profile-card" data-profile-card data-profile-section="settings" data-profile-requirement="18 19" aria-labelledby="settings-heading">
+        <div class="profile-card-heading"><h2 id="settings-heading"><i class="ri-settings-3-line" aria-hidden="true"></i>Account Settings</h2></div><div class="profile-settings"><div><h3><i class="ri-lock-line" aria-hidden="true"></i>Password and Security</h3><p class="profile-muted">Manage your account password.</p></div><a class="profile-button profile-secondary" href="{{ url_for('profile',password=1) }}" data-profile-open="password"><i class="ri-lock-password-line" aria-hidden="true"></i>Change Password</a></div>
+    </section>
+    <dialog class="profile-dialog" data-profile-edit aria-labelledby="profile-edit-title" aria-describedby="profile-edit-description" data-profile-requirement="21">
+        <form method="post" action="{{ url_for('profile') }}" data-profile-form="edit">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="profile_action" value="edit_profile">
+            <button type="button" class="profile-dialog-close" data-profile-cancel aria-label="Close Edit Profile">×</button>
+            <h2 id="profile-edit-title">Edit Profile</h2><p id="profile-edit-description" class="profile-muted">Update your personal information.</p>
+            <div class="profile-alert" data-profile-form-errors role="alert" {% if not (editing and profile_errors) %}hidden{% endif %}>{% if editing %}{% for error in profile_errors.values() %}<p>{{ error }}</p>{% endfor %}{% endif %}</div>
+            <div class="profile-field"><label for="profile_full_name">Full Name</label><div class="profile-input"><input id="profile_full_name" name="full_name" value="{{ profile_values.full_name or '' }}" autocomplete="name" minlength="2" maxlength="100" required aria-describedby="profile_full_name-error" {% if profile_errors.get('full_name') %}aria-invalid="true"{% endif %}></div>{{ field_error('full_name','profile_full_name') }}</div>
+            <div class="profile-field"><label for="profile_email">Email Address</label><div class="profile-input"><input id="profile_email" name="email" type="email" value="{{ profile_values.email or '' }}" autocomplete="email" maxlength="254" required aria-describedby="profile_email-error" {% if profile_errors.get('email') %}aria-invalid="true"{% endif %}></div>{{ field_error('email','profile_email') }}</div>
+            <div class="profile-field"><label for="profile_address">Address</label><div class="profile-input"><input id="profile_address" name="address" value="{{ profile_values.address or '' }}" autocomplete="address-line1" minlength="5" maxlength="255" {% if account.address %}required{% endif %} aria-describedby="profile_address-error profile-address-note" {% if profile_errors.get('address') %}aria-invalid="true"{% endif %}></div>{{ field_error('address','profile_address') }}<small id="profile-address-note" class="profile-muted">Your residential address stays private and is not used to detect your current location.{% if not account.address %} You may leave the historical missing address unchanged.{% endif %}</small></div>
+            <div data-profile-email-verification hidden>{{ password_field('email_current_password','current_password','Current Password',required=false) }}<p class="profile-muted">Verify your current password to change your login email.</p></div>
+            <div class="profile-actions"><button type="button" class="profile-button profile-secondary" data-profile-cancel>Cancel</button><button class="profile-button" type="submit">Save Changes</button></div>
+        </form>
+    </dialog>
+    <dialog class="profile-dialog" data-profile-password-dialog aria-labelledby="profile-password-title" aria-describedby="profile-password-description" data-profile-requirement="20">
+        <form method="post" action="{{ url_for('profile') }}" data-profile-form="password" data-password-form>
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="profile_action" value="change_password">
+            <button type="button" class="profile-dialog-close" data-profile-cancel aria-label="Close Change Password">×</button>
+            <h2 id="profile-password-title"><i class="ri-lock-line" aria-hidden="true"></i>Change Password</h2><p id="profile-password-description" class="profile-muted">Enter your current password and choose a new password.</p>
+            <div class="profile-alert" data-profile-form-errors role="alert" {% if not (changing_password and profile_errors) %}hidden{% endif %}>{% if changing_password %}{% for error in profile_errors.values() %}<p>{{ error }}</p>{% endfor %}{% endif %}</div>
+            {{ password_field('current_password','current_password','Current Password') }}
+            {{ password_field('new_password','new_password','New Password',profile_view.min_password) }}
+            {{ password_field('confirm_new_password','confirm_new_password','Confirm New Password',profile_view.min_password) }}
+            <p class="profile-muted">Use {{ profile_view.min_password }} to {{ profile_view.max_password }} characters. Choose a unique passphrase; common or repeated-character passwords are rejected.</p><p class="profile-muted">Other signed-in sessions are signed out after a password change.</p>
+            <div class="profile-actions"><button type="button" class="profile-button profile-secondary" data-profile-cancel>Cancel</button><button class="profile-button" type="submit">Update Password</button></div>
+        </form>
+    </dialog>
+    <script type="application/json" id="profile-account-data">{{ dict(full_name=account.full_name or '',email=account.email or '',address=account.address or '')|tojson }}</script>
+    <noscript><p class="profile-note">JavaScript is needed for the dialog and visibility controls. Profile information and the existing questionnaire remain available.</p></noscript>
+{% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.aub.com.ph/deposit/savings",
+  "Bank_IDs": [
+    "SB-002"
+  ],
+  "Source_Keys": [
+    "P4|W4B-66839CBFC8AE"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "bd2cd2f99dc31de9512dadca43982479ae3ad4c386d8161978873bcc622ec704"
+  ],
+  "Evidence_ID": "HTTP10-DD319810F8AAAE91",
+  "Access_UTC": "2026-11-29T10:27:42.159948+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.aub.com.ph/deposit/savings",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-DD319810F8AAAE91.html",
+  "Archive_SHA256": "33cab3f6d074093ca140f7be27086cdefa6996a470b866567f41cc5759b42c5e",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-DD319810F8AAAE91.txt",
+  "Text_SHA256": "0fbf47748cb546c04666b5f12b75e1f25a192aa4383b541f15a917387e0a0b77",
+  "Bytes": 61238,
+  "Text_Characters": 6939,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

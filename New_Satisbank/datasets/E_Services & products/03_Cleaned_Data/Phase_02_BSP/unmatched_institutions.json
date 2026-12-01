@@ -1,0 +1,3002 @@
+[
+  {
+    "Source": "BDA",
+    "Name": "Al-Amanah Islamic Invt. Bank of the Philippines",
+    "Reference": "BDA-P1-N1",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-020",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Philippine Bank of Communications",
+    "Reference": "BDA-P1-N6",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Philippine Veterans Bank",
+    "Reference": "BDA-P1-N7",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-025;SB-029",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "1st Valley Bank, Inc. (a Development Bank)",
+    "Reference": "BDA-P1-N8",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Bangko Kabayan, Inc. (A Private Development Bank)",
+    "Reference": "BDA-P1-N9",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Bank of Makati (A Savings Bank), Inc.",
+    "Reference": "BDA-P1-N10",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-021",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "BPI Direct BanKO, Inc., A Savings Bank",
+    "Reference": "BDA-P1-N11",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Card SME Bank, Inc., A Thrift Bank (CARD Group)",
+    "Reference": "BDA-P1-N12",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Cordillera Savings Bank, Inc.",
+    "Reference": "BDA-P1-N14",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013;SB-014",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Dumaguete City Development Bank, Inc.",
+    "Reference": "BDA-P1-N15",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-030",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "First Consolidated Bank, Inc. (A Private Development Bank)",
+    "Reference": "BDA-P1-N16",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Legazpi Savings Bank, Inc.",
+    "Reference": "BDA-P1-N17",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Life Savings Bank",
+    "Reference": "BDA-P1-N18",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013;SB-014;SB-029",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "LOLC Bank Phils., Inc. (Thrift Bank) (Formerly Inter-Asia Development Bank)",
+    "Reference": "BDA-P1-N19",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Northpoint Development Bank, Inc.",
+    "Reference": "BDA-P1-N20",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Penbank, Inc. (A Private Development Bank) (Formerly Peninsula RB Inc)",
+    "Reference": "BDA-P1-N21",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Rizal Micro Bank Inc - A Thirft Bank of RCBC",
+    "Reference": "BDA-P1-N23",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Sterling Bank of Asia, Inc. (A Savings Bank)",
+    "Reference": "BDA-P1-N24",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Sun Savings Bank, Inc",
+    "Reference": "BDA-P1-N25",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013;SB-014;SB-021",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "UCPB Savings Bank",
+    "Reference": "BDA-P1-N26",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Advance Credit Bank (A Rural Bank) Corp.",
+    "Reference": "BDA-P2-N27",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Agribusiness Banking Corporation - A Rural Bank",
+    "Reference": "BDA-P2-N28",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Agricultural Bank of the Philippines, Inc. A Rural Bank",
+    "Reference": "BDA-P2-N29",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Aliaga Farmers Rural Bank, Inc",
+    "Reference": "BDA-P2-N30",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "ARDCIBank, Inc A Rural Bank",
+    "Reference": "BDA-P2-N31",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "AuroraBank (A Microfinance-Oriented Rural Bank), Inc",
+    "Reference": "BDA-P2-N32",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Balanga Rural Bank, Inc.",
+    "Reference": "BDA-P2-N33",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-008;SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Banco Bakun, Inc. (A Rural Bank)",
+    "Reference": "BDA-P2-N34",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Banco Nuestra Señora del Pilar, Inc (A Rural Bank)",
+    "Reference": "BDA-P2-N35",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Banco San Vicente, Inc (A Rural Bank)",
+    "Reference": "BDA-P2-N36",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Banco Santiago de Libon, Inc",
+    "Reference": "BDA-P2-N37",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Bangko Mabuhay (A Rural Bank), Inc",
+    "Reference": "BDA-P2-N38",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Bangko Magsaysay (Isabela), Inc - A Rural Bank",
+    "Reference": "BDA-P2-N39",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Bank of Hope, Inc. (A Rural Bank)",
+    "Reference": "BDA-P2-N40",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Bannawag Rural Bank",
+    "Reference": "BDA-P2-N41",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Benguet Center Bank Inc A RB",
+    "Reference": "BDA-P2-N43",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Biñan Rural Bank Inc",
+    "Reference": "BDA-P2-N45",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-008;SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "BINHI Rural Bank, Inc (Formerly: Rural Bank of Balingasag (Misamis Oriental) INC)",
+    "Reference": "BDA-P2-N46",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "BOF Inc (A Rural Bank)",
+    "Reference": "BDA-P2-N47",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-008;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Butuan City Rural Bank, Inc",
+    "Reference": "BDA-P2-N48",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Camalig Bank Inc (A Rural Bank)",
+    "Reference": "BDA-P2-N49",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-010;SB-015;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "CARD Bank, Inc. (A Microfinance-Oriented Rural Bank) (CARD Group)",
+    "Reference": "BDA-P2-N51",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "CARD MRI Rizal Bank, Inc., (A Microfinance-Oriented RB)",
+    "Reference": "BDA-P2-N52",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Caritas Banco ng Masa Inc (A Rural Bank)",
+    "Reference": "BDA-P2-N53",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Cavite United Rural Bank",
+    "Reference": "BDA-P2-N54",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Cebuana Lhuillier RB Inc",
+    "Reference": "BDA-P2-N55",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Century Rural Bank, Inc.",
+    "Reference": "BDA-P2-N56",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Community Rural Bank of San Gabriel (La Union), Inc",
+    "Reference": "BDA-P2-N57",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Dungganon Bank (A Microfinance Rural Bank) Inc",
+    "Reference": "BDA-P3-N58",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Enterprise Bank Inc (A Rural Bank)",
+    "Reference": "BDA-P3-N59",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "First Imperial Business Bank, Inc. (A Rural Bank)",
+    "Reference": "BDA-P3-N60",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "First Integrity Bank, Inc. (Rural Bank of Bailen)",
+    "Reference": "BDA-P3-N61",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "First Mindoro Microfinance Rural Bank, Inc.",
+    "Reference": "BDA-P3-N62",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "First Philippine Partners Bank Inc (A Rural Bank)",
+    "Reference": "BDA-P3-N63",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "First United Farmers RB Inc",
+    "Reference": "BDA-P3-N64",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Golden Rural Bank of the Philippines Inc",
+    "Reference": "BDA-P3-N65",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-020",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Guagua Rural Bank Inc",
+    "Reference": "BDA-P3-N66",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-008;SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Innovative Bank Inc (A Rural Bank)",
+    "Reference": "BDA-P3-N67",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Janiuay Rural Bank, Inc.",
+    "Reference": "BDA-P3-N68",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Lagawe Highlands RB Inc",
+    "Reference": "BDA-P3-N69",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Lifebank - A Rural Bank",
+    "Reference": "BDA-P3-N70",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Limcoma Rural Bank Inc",
+    "Reference": "BDA-P3-N71",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Lipa Bank Inc (A RB)",
+    "Reference": "BDA-P3-N72",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Mactan Rural Bank (Lapu-Lapu City) Inc",
+    "Reference": "BDA-P3-N73",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Mallig Plains Rural Bank (Isabela) Inc",
+    "Reference": "BDA-P3-N74",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Masagana Rural Bank (Gen Natividad NE) Inc",
+    "Reference": "BDA-P3-N75",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Money Mall RB Inc",
+    "Reference": "BDA-P3-N76",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Mt Carmel Rural Bank Inc",
+    "Reference": "BDA-P3-N77",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "MVSM Bank (A Rural Bank Since 1953), Inc.",
+    "Reference": "BDA-P3-N78",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "New RB of Agoncillo Inc",
+    "Reference": "BDA-P3-N79",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "New RB of San Leonardo (N.E.) Inc",
+    "Reference": "BDA-P3-N80",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Network Consolidated Cooperative Bank",
+    "Reference": "BDA-P3-N81",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-019",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "North Pacific Banking Corporation (A RB of Sta Maria Isa",
+    "Reference": "BDA-P3-N82",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "One Cooperative Bank",
+    "Reference": "BDA-P3-N83",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "One Unified Rural Bank of Cavite, Inc. (Doing Business Under the Name and Style of \"OUR Bank\")",
+    "Reference": "BDA-P4-N84",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Partner Rural Bank (Cotabato) Inc",
+    "Reference": "BDA-P4-N86",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "People's Hawak Kamay, Inc.",
+    "Reference": "BDA-P4-N87",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "People's RB (Gen Santos City) Inc",
+    "Reference": "BDA-P4-N88",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Pioneer Bank (A Rural Bank) Inc",
+    "Reference": "BDA-P4-N89",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-024",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Planbank \"RB of Canlubang Planters Inc\"",
+    "Reference": "BDA-P4-N90",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Quezon Capital RB Inc",
+    "Reference": "BDA-P4-N91",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Rang-Ay Bank (A Rural Bank), Inc.",
+    "Reference": "BDA-P4-N92",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-024",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Banco Abucay (A Rural Bank)",
+    "Reference": "BDA-P4-N93",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Angat (Bulacan) Inc",
+    "Reference": "BDA-P4-N95",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-033;SB-034;SB-039",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Angono Inc",
+    "Reference": "BDA-P4-N96",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-035;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Antipolo Inc",
+    "Reference": "BDA-P4-N97",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-037;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Barili (Cebu) Inc",
+    "Reference": "BDA-P4-N99",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-035;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Bay Inc",
+    "Reference": "BDA-P4-N100",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-033;SB-036;SB-037",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Cabugao (Ilocos Sur) Inc",
+    "Reference": "BDA-P4-N102",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Cauayan Inc",
+    "Reference": "BDA-P4-N103",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-033;SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Digos Inc",
+    "Reference": "BDA-P4-N105",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-037;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Dolores (Quezon) Inc",
+    "Reference": "BDA-P4-N106",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Dona Remedios Trinidad (Bulacan) Inc",
+    "Reference": "BDA-P4-N107",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Donsol (Sorsogon) Inc",
+    "Reference": "BDA-P4-N108",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of El Salvador (Misamis Oriental) Inc",
+    "Reference": "BDA-P4-N109",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of General Luna (Quezon) Inc",
+    "Reference": "BDA-P4-N110",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Hilongos Inc",
+    "Reference": "BDA-P5-N111",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-035",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Hindang (Leyte) Inc",
+    "Reference": "BDA-P5-N112",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Irosin, Inc.",
+    "Reference": "BDA-P5-N113",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-037;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Jose Panganiban (Camarines Norte), Inc.",
+    "Reference": "BDA-P5-N114",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Lebak (Sultan Kudarat) Inc",
+    "Reference": "BDA-P5-N115",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Liloy (Zamboanga del Norte), Inc.",
+    "Reference": "BDA-P5-N116",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Lopez Jaena (Misamis Occidental) Inc",
+    "Reference": "BDA-P5-N117",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Madridejos (Cebu) Inc",
+    "Reference": "BDA-P5-N118",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Manukan (Zamboanga Del Norte) Inc",
+    "Reference": "BDA-P5-N120",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Mati Inc",
+    "Reference": "BDA-P5-N121",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-033;SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Midsayap Inc",
+    "Reference": "BDA-P5-N122",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Montalban Inc",
+    "Reference": "BDA-P5-N123",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-038;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Padre Garcia Inc",
+    "Reference": "BDA-P5-N124",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-033",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Pilar (Bataan) Inc",
+    "Reference": "BDA-P5-N125",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Pilar (Sorsogon) Inc",
+    "Reference": "BDA-P5-N126",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Porac (Pampanga) Inc",
+    "Reference": "BDA-P5-N127",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-033;SB-036",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Quezon (Nueva Ecija) Inc",
+    "Reference": "BDA-P5-N128",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Rizal (Zamboanga del Norte) Inc",
+    "Reference": "BDA-P5-N129",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of San Jose (Camarines Sur) Inc",
+    "Reference": "BDA-P5-N130",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of San Mateo (Isabela) Inc",
+    "Reference": "BDA-P5-N131",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of San Narciso Inc",
+    "Reference": "BDA-P5-N132",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Solano (Nueva Vizcaya) Inc",
+    "Reference": "BDA-P5-N133",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Sta Ignacia Inc",
+    "Reference": "BDA-P5-N134",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-039;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Sta. Maria (Ilocos Sur) Inc",
+    "Reference": "BDA-P5-N135",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RB of Sta. Rosa de Lima (Paniqui Tarlac) Inc",
+    "Reference": "BDA-P5-N136",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "RBT Bank Inc A Rural Bank",
+    "Reference": "BDA-P5-N137",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Rural Bank of Apalit, Inc.",
+    "Reference": "BDA-P5-N139",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-034;SB-039",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Rural Bank of Bayombong, Inc.",
+    "Reference": "BDA-P5-N140",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-036",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Rural Bank of Compostela (COMVAL) Inc",
+    "Reference": "BDA-P5-N141",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Rural Bank of La Paz, Inc",
+    "Reference": "BDA-P5-N142",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-033;SB-037",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Rural Bank of Lucban (Quezon), Inc.",
+    "Reference": "BDA-P5-N143",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Rural Bank of Mauban (Quezon), Inc.",
+    "Reference": "BDA-P5-N144",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Rural Bank of Medina (Misamis Oriental), Inc",
+    "Reference": "BDA-P6-N145",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Rural Bank of Paracale (Camarines Norte), Inc.",
+    "Reference": "BDA-P6-N146",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Rural Bank of Placer (Surigao del Norte), Inc.",
+    "Reference": "BDA-P6-N147",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Rural Bank of Sampaloc (Quezon), Inc.",
+    "Reference": "BDA-P6-N149",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Salug Valley RB Inc",
+    "Reference": "BDA-P6-N150",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Saviour Rural Bank Inc",
+    "Reference": "BDA-P6-N151",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Silahis Bank Inc (A Rural Bank)",
+    "Reference": "BDA-P6-N152",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "South Bank (A Rural Bank) Inc",
+    "Reference": "BDA-P6-N153",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-024;SB-042",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "TopBank Philippines, Inc. (A Rural Bank)",
+    "Reference": "BDA-P6-N154",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Unilink Bank Inc ( A RB)",
+    "Reference": "BDA-P6-N155",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Universal RB of Lopez (Quezon) Inc",
+    "Reference": "BDA-P6-N156",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Utility Bank Inc (A RB)",
+    "Reference": "BDA-P6-N157",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Village Bank Inc (A Rural Bank)",
+    "Reference": "BDA-P6-N158",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Cooperative Bank of Cagayan",
+    "Reference": "BDA-P6-N159",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Cooperative Bank of Cotabato",
+    "Reference": "BDA-P6-N160",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Cooperative Bank of La Union",
+    "Reference": "BDA-P6-N161",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Cooperative Bank of Negros Oriental",
+    "Reference": "BDA-P6-N162",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Cooperative Bank of Nueva Vizcaya",
+    "Reference": "BDA-P6-N163",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Cooperative Bank of Palawan",
+    "Reference": "BDA-P6-N164",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Cooperative Bank of Zambales",
+    "Reference": "BDA-P6-N165",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Mindanao Consolidated Cooperative Bank",
+    "Reference": "BDA-P7-N168",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-019",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "National Teachers and Employees Cooperative Bank",
+    "Reference": "BDA-P7-N169",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Negros Cooperative Bank",
+    "Reference": "BDA-P7-N170",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "BDA",
+    "Name": "Occidental Mindoro Cooperative Bank",
+    "Reference": "BDA-P7-N171",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "AllBank (A Thrift Bank), Inc.",
+    "Reference": "DEMAND-P1-THRIFT-1",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Bangko Kabayan, Inc. (A Private Development Bank)",
+    "Reference": "DEMAND-P1-THRIFT-2",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Bank of Makati (A Savings Bank), Inc.",
+    "Reference": "DEMAND-P1-THRIFT-3",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-021",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "BPI Direct BanKO, Inc., A Savings Bank",
+    "Reference": "DEMAND-P1-THRIFT-4",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Card SME Bank Inc., A Thrift Bank",
+    "Reference": "DEMAND-P1-THRIFT-5",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Century Savings Bank Corporation",
+    "Reference": "DEMAND-P1-THRIFT-6",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-028;SB-041",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Dumaguete City Development Bank, Inc.",
+    "Reference": "DEMAND-P1-THRIFT-9",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-030",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Equicom Savings Bank, Inc.",
+    "Reference": "DEMAND-P1-THRIFT-10",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "First Consolidated Bank, Inc. (A Private Development Bank)",
+    "Reference": "DEMAND-P1-THRIFT-11",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Hiyas Banking Corporation",
+    "Reference": "DEMAND-P1-THRIFT-12",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-012;SB-016;SB-044",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "ISLA Bank (A Thrift Bank), Inc.",
+    "Reference": "DEMAND-P1-THRIFT-13",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "LOLC Bank Philippines Incorporated (A Thrift Bank)",
+    "Reference": "DEMAND-P1-THRIFT-14",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Luzon Development Bank",
+    "Reference": "DEMAND-P1-THRIFT-15",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-030",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Makiling Development Bank Corporation",
+    "Reference": "DEMAND-P1-THRIFT-16",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Pacific Ace Savings Bank, Inc.",
+    "Reference": "DEMAND-P1-THRIFT-18",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013;SB-014",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Penbank, Inc. (A Private Development Bank)",
+    "Reference": "DEMAND-P1-THRIFT-19",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "RCBC Microbank - A Thrift Bank Inc.",
+    "Reference": "DEMAND-P1-THRIFT-24",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Sterling Bank of Asia, Inc. (A Savings Bank)",
+    "Reference": "DEMAND-P1-THRIFT-25",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "UCPB Savings Bank",
+    "Reference": "DEMAND-P1-THRIFT-26",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "University Savings Bank, Inc.",
+    "Reference": "DEMAND-P1-THRIFT-27",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013;SB-014",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Wealth Development Bank Corporation",
+    "Reference": "DEMAND-P1-THRIFT-28",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Yuanta Savings Bank Philippines, Inc.",
+    "Reference": "DEMAND-P1-THRIFT-29",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-022",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Agricultural Bank of the Philippines, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-1",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Aliaga Farmers Rural Bank, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-2",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Aspac Rural Bank, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-3",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-008",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Balanga Rural Bank, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-4",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-008;SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Banco Abucay, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-5",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Banco de Mindoro, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-6",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Banco Mexico, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-7",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Banco San Jose (Camsur) Inc. A Rural Bank",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-8",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Bangko Mabuhay (A Rural Bank), Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-9",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Bank of Ormoc, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-10",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Bankways, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-11",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Batangas Rural Bank for Cooperatives, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-12",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Benguet Center Bank, Inc. A Rural Bank",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-13",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Biñan Rural Bank, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-14",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-008;SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "BOF, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-15",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-008;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Butuan City Rural Bank, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-16",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Camalig Bank, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-17",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-010;SB-015;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Cantilan Bank, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-18",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-024",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Card Bank, Inc. (A Microfinance - Oriented Rural Bank)",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-19",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "CARD MRI Rizal Bank, Inc., A Microfinance-Oriented Rural Bank",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-20",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Cebuana Lhuillier Rural Bank, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-21",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Century Rural Bank, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-22",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Classic Rural Bank, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-23",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Community Rural Bank of Dapitan City, Incorporated",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-24",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Cooperative Bank of Cebu",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-25",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Cooperative Bank of Quezon Province",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-26",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Top Bank Philippines, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-27",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Diamond Rural Bank, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-29",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Dumaguete Rural Bank, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-30",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "East West Rural Bank, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-31",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-016",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Enterprise Capital Bank, Inc. (Taguig Rural Bank)",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-32",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Entrepreneur Rural Bank, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-33",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "FBC First Bank of Calaca, Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-34",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Filidian Rural Bank of Antipolo Inc.",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-35",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "First Community Bank, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P1-RURAL_COOPERATIVE-36",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "First United Farmers Rural Bank, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-38",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Gateway Rural Bank, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-39",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Guagua Rural Bank, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-41",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-008;SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Imus Rural Bank, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-42",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-008;SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Innovative Bank Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-43",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Key Rural Bank, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-44",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-008",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Laguna Prestige Banking Corporation, (A Rural Bank)",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-45",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Limcoma Rural Bank, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-46",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Lipa Bank, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-47",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Malarayat Rural Bank, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-48",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Mallig Plains Rural Bank (Isabela), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-49",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Marayo Bank, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-50",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Maribank Philippines Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-51",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-022",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Mindanao Consolidated Cooperative Bank",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-52",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-019",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "MVSM Bank (A Rural Bank Since 1953) Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-53",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "National Teachers & Employees Cooperative Bank",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-54",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Network Consolidated Cooperative Bank",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-55",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-019",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "New Rural Bank of San Leonardo (Nueva Ecija), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-56",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "North Pacific Banking Corporation (A Rural Bank)",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-57",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "One Unified Rural Bank of Cavite Incorporated",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-58",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Own Bank, The Rural Bank of Cavite City, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-59",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Panguil Bay Rural Bank of Ozamiz, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-60",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Partner Rural Bank (Cotabato), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-61",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Planbank \"Rural Bank of Canlubang Planters, Inc.\"",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-62",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Progressive Rural Bank, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-63",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Quezon Capital Rural Bank, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-64",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rang-Ay Bank, Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-65",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-018;SB-024",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Angono, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-68",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-035;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Antipolo, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-69",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-037;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Apalit, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-70",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-034;SB-039",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Baco (Oriental Mindoro), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-71",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Bacolod City, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-72",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-037",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Bacong (Negros Oriental), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-73",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Baguio, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-74",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-035;SB-037",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Bambang (Nueva Vizcaya), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-75",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-036",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Bauang, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-76",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-035;SB-036",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Bayombong, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-77",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-036",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Cardona (Rizal), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-78",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Cauayan, Incorporated",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-79",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-033;SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Compostela (COMVAL), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-81",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Digos, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-82",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034;SB-037;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Dulag (Leyte), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-83",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Iloilo City, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-84",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Infanta, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-85",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-033;SB-034;SB-039",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Jaen, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-86",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-033;SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Jose Panganiban (Camarines Norte), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-87",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Liloy (Zamboanga Del Norte), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-88",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Lipa City (Batangas), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-89",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-033;SB-037;SB-038",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Lucban (Quezon), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-90",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Maria Aurora (Aurora), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-92",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Mati, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-93",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-033;SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Midsayap, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-94",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Montalban, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-95",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-038;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Naic, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-96",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-033;SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Padre Garcia, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-97",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-033",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Paete, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-98",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-033;SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Pilar (Bataan), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-99",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Porac (Pampanga), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-100",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-033;SB-036",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Rizal (Laguna), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-101",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-035;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Rizal (Zamboanga Del Norte), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-102",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Sagay, Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-104",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-034;SB-039",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of San Mateo (Isabela), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-105",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of San Pascual (Obando, Bulacan), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-106",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of San Rafael (Bulacan), Inc.",
+    "Reference": "DEMAND-P2-RURAL_COOPERATIVE-107",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-033",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Solano (Nueva Vizcaya), Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-108",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Tangub City, (Mis. Occ.) Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-109",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Tanjay, Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-110",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-033;SB-034",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Rural Bank of Villaverde (Nueva Vizcaya), Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-111",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Salmon Bank (A Rural Bank) Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-112",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-024",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "San Bartolome Rural Bank, Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-113",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Saviour Rural Bank, Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-114",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "SG Bank - A Rural bank Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-115",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-008;SB-024",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Silahis Bank Inc (A Rural Bank)",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-116",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "South Bank (A Rural Bank), Incorporated",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-117",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-024;SB-042",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Southeast Country Bank Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-118",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Sta. Maria Rural Bank, Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-119",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Summit Rural Bank of Lipa City, Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-121",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-042",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Sunrise Rural Bank (Rosario, Batangas), Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-122",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Tamaraw Rural Bank, Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-123",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "The Country Bank Rural Bank of Bongabong Or. Mindoro, Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-124",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Towncall Rural Bank, Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-126",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "TRBank Inc. (A Rural Bank)",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-127",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Universal Rural Bank of Lopez (Quezon), Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-128",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Zambales Rural Bank, Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-129",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-008;SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "DEMAND",
+    "Name": "Zamboanga City Rural Bank, Inc.",
+    "Reference": "DEMAND-P3-RURAL_COOPERATIVE-130",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "CTBC Bank (Philippines) Corporation",
+    "Reference": "TRANSFER-P1-T2-R9",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "The Hongkong & Shanghai Banking Corporation",
+    "Reference": "TRANSFER-P1-T2-R17",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "CIMB Bank Philippines Inc.",
+    "Reference": "TRANSFER-P1-T2-R19",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-022",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Development Bank of the Philippines",
+    "Reference": "TRANSFER-P1-T2-R20",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-020;SB-043",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Philippine Veterans Bank",
+    "Reference": "TRANSFER-P1-T2-R21",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-025;SB-029",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Philippine Bank of Communications",
+    "Reference": "TRANSFER-P1-T2-R23",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "AllBank (A Thrift Bank), Inc.",
+    "Reference": "TRANSFER-P1-T2-R25",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "BPI Direct BanKO, Inc., A Savings Bank",
+    "Reference": "TRANSFER-P1-T2-R27",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Equicom Savings Bank, Inc.",
+    "Reference": "TRANSFER-P1-T2-R30",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Biñan Rural Bank, Inc.",
+    "Reference": "TRANSFER-P1-T2-R35",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-008;SB-010",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Laguna Prestige Banking Corporation (A Rural Bank)",
+    "Reference": "TRANSFER-P1-T2-R36",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "North Star Bank (A Rural Bank) Inc.",
+    "Reference": "TRANSFER-P1-T2-R37",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Rural Bank of Montalban, Inc.",
+    "Reference": "TRANSFER-P2-T2-R3",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-038;SB-040",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Rural Bank of Porac (Pampanga), Inc.",
+    "Reference": "TRANSFER-P2-T2-R4",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-032;SB-033;SB-036",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "East West Rural Bank, Inc.",
+    "Reference": "TRANSFER-P2-T2-R5",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-016",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Own Bank, The Rural Bank of Cavite City, Inc.",
+    "Reference": "TRANSFER-P2-T2-R6",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Netbank (A Rural Bank), Inc.",
+    "Reference": "TRANSFER-P2-T2-R7",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-003;SB-008;SB-024",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "MariBank Philippines Inc.",
+    "Reference": "TRANSFER-P2-T2-R9",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-022",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "CIS Bayad Center, Incorporated",
+    "Reference": "TRANSFER-P2-T2-R16",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "ShopeePay Philippines, Incorporated",
+    "Reference": "TRANSFER-P2-T2-R17",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-022",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "DCPAY Philippines, Incorporated",
+    "Reference": "TRANSFER-P2-T2-R18",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-022",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Maya Philippines, Incorporated",
+    "Reference": "TRANSFER-P2-T2-R19",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-022",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Citibank, N.A",
+    "Reference": "TRANSFER-P2-T3-R8",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "JP Morgan Chase Bank, N.A.",
+    "Reference": "TRANSFER-P2-T3-R9",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Australia and New Zealand Banking Group Limited",
+    "Reference": "TRANSFER-P2-T3-R10",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Bank of China (Hongkong) Limited-Manila Branch",
+    "Reference": "TRANSFER-P3-T2-R4",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Standard Chartered Bank",
+    "Reference": "TRANSFER-P3-T2-R5",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Mizuho Bank, Ltd. - Manila Branch",
+    "Reference": "TRANSFER-P3-T2-R6",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Deutsche Bank AG",
+    "Reference": "TRANSFER-P3-T2-R7",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Al-Amanah Islamic Investment Bank of the Philippines",
+    "Reference": "TRANSFER-P3-T2-R8",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Bank of America, N.A.",
+    "Reference": "TRANSFER-P3-T2-R9",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Industrial and Commercial Bank of China Limited - Manila Branch",
+    "Reference": "TRANSFER-P3-T2-R10",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "United Overseas Bank Limited, Manila Branch",
+    "Reference": "TRANSFER-P3-T2-R11",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Industrial Bank of Korea Manila Branch",
+    "Reference": "TRANSFER-P3-T2-R12",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Cathay United Bank Co., LTD. - Manila Branch",
+    "Reference": "TRANSFER-P3-T2-R13",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "MUFG Bank, Ltd.",
+    "Reference": "TRANSFER-P3-T2-R14",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Sumitomo Mitsui Banking Corporation-Manila Branch",
+    "Reference": "TRANSFER-P3-T2-R15",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "KEB Hana Bank - Manila Branch",
+    "Reference": "TRANSFER-P3-T2-R16",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Mega International Commercial Bank Co., Ltd.",
+    "Reference": "TRANSFER-P3-T2-R17",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "CARD SME Bank, Inc. A Thrift Bank",
+    "Reference": "TRANSFER-P3-T2-R19",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Sun Savings Bank, Inc.",
+    "Reference": "TRANSFER-P3-T2-R21",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013;SB-014;SB-021",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Wealth Development Bank Corporation",
+    "Reference": "TRANSFER-P3-T2-R22",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "ISLA Bank (A Thrift Bank), Inc.",
+    "Reference": "TRANSFER-P3-T2-R23",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Sterling Bank of Asia, Inc. (A Savings Bank)",
+    "Reference": "TRANSFER-P3-T2-R24",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "UCPB Savings Bank",
+    "Reference": "TRANSFER-P3-T2-R25",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Pacific Ace Savings Bank, Inc.",
+    "Reference": "TRANSFER-P3-T2-R26",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-013;SB-014",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Yuanta Savings Bank Philippines, Inc.",
+    "Reference": "TRANSFER-P3-T2-R27",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-022",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Bank of Makati (A Savings Bank), Inc.",
+    "Reference": "TRANSFER-P3-T2-R28",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-021",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "CARD MRI Rizal Bank, Inc., A Microfinance-Oriented Rural Bank",
+    "Reference": "TRANSFER-P3-T2-R30",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Dungganon Bank (A Rural Bank), Inc.",
+    "Reference": "TRANSFER-P3-T2-R31",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-024",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Rural Bank of Guinobatan, Inc.",
+    "Reference": "TRANSFER-P3-T2-R32",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-033",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "New Rural Bank of San Leonardo (Nueva Ecija), Inc.",
+    "Reference": "TRANSFER-P3-T2-R33",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Cantilan Bank, Inc. (A Rural Bank)",
+    "Reference": "TRANSFER-P3-T2-R35",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-024",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Cebuana Lhuillier Rural Bank, Inc.",
+    "Reference": "TRANSFER-P4-T2-R3",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Rang-Ay Bank, Inc. (A Rural Bank)",
+    "Reference": "TRANSFER-P4-T2-R4",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015;SB-018;SB-024",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "BOF, Inc. (A Rural Bank)",
+    "Reference": "TRANSFER-P4-T2-R5",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-008;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Malarayat Rural Bank, Inc.",
+    "Reference": "TRANSFER-P4-T2-R6",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Innovative Bank Inc. (A Rural Bank)",
+    "Reference": "TRANSFER-P4-T2-R7",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Camalig Bank, Inc. (A Rural Bank)",
+    "Reference": "TRANSFER-P4-T2-R8",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-010;SB-015;SB-018",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "PPS-PEPP Financial Services Corporation (PalawanPay)",
+    "Reference": "TRANSFER-P4-T2-R12",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "MarcoPay Incorporated",
+    "Reference": "TRANSFER-P4-T2-R13",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "TayoCash Incorporated",
+    "Reference": "TRANSFER-P4-T2-R14",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Easypay Global EMI Corporation",
+    "Reference": "TRANSFER-P4-T2-R15",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Gpay Network PH, Incorporated (Grabpay)",
+    "Reference": "TRANSFER-P4-T2-R16",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "G-Xchange, Incorporated (GXI)",
+    "Reference": "TRANSFER-P4-T2-R17",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Omni Pay Incorporated",
+    "Reference": "TRANSFER-P4-T2-R18",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "I-Remit, Incorporated",
+    "Reference": "TRANSFER-P4-T2-R19",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Lulu Financial Services (Phils.), Inc.",
+    "Reference": "TRANSFER-P4-T2-R20",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "PayMongo Payments Inc",
+    "Reference": "TRANSFER-P4-T2-R21",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Philippine Digital Asset Exchange (PDAX), Inc.",
+    "Reference": "TRANSFER-P4-T2-R22",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "SpeedyPay, Incorporated",
+    "Reference": "TRANSFER-P4-T2-R23",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Starpay Corporation",
+    "Reference": "TRANSFER-P4-T2-R24",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Infoserve, Incorporated",
+    "Reference": "TRANSFER-P4-T2-R25",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "USSC Money Services Incorporated",
+    "Reference": "TRANSFER-P4-T2-R26",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Traxion Pay Incorporated",
+    "Reference": "TRANSFER-P4-T2-R27",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "TRANSFER",
+    "Name": "Wise Pilipinas Incorporated",
+    "Reference": "TRANSFER-P4-T2-R28",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "CARD",
+    "Name": "CITIBANK",
+    "Reference": "CARD-L2-6-C6",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "SB-015",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "CARD",
+    "Name": "EQB",
+    "Reference": "CARD-L2-6-C8",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "CARD",
+    "Name": "HOME CREDIT",
+    "Reference": "CARD-L2-6-C9",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "CARD",
+    "Name": "HSBC",
+    "Reference": "CARD-L2-6-C10",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  },
+  {
+    "Source": "CARD",
+    "Name": "ROBINSONS BANK",
+    "Reference": "CARD-L2-6-C16",
+    "Status": "UNMATCHED_OR_AMBIGUOUS",
+    "Candidate_IDs_REVIEW_ONLY": "",
+    "Reason": "Outside canonical scope or unresolved identity; fuzzy proposals not accepted; no parent/successor inference"
+  }
+]

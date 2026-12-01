@@ -1,0 +1,25 @@
+{
+  "relative_dataset_path": "datasets/original/A_Final_Pangasinan_Banks.docx",
+  "baseline_original_sha256": "a9117459467346a8c393999074a01ed7994bb9671e84b3de4adb5e36d86d7e9a",
+  "enhancement_initial_sha256": "a9117459467346a8c393999074a01ed7994bb9671e84b3de4adb5e36d86d7e9a",
+  "pre_deployment_sha256": "9e5f5df46839fc2c10d8232dea88a4b2a199d2de78748149d21f19007fcfa543",
+  "current_sha256": "9e5f5df46839fc2c10d8232dea88a4b2a199d2de78748149d21f19007fcfa543",
+  "original_reference_relative_to_project": "../../DATA/FINAL/A_Final_Pangasinan_Banks.docx",
+  "original_reference_sha256": "a9117459467346a8c393999074a01ed7994bb9671e84b3de4adb5e36d86d7e9a",
+  "reference_matches_phase9_original": true,
+  "paragraph_count_original": 294,
+  "paragraph_count_current": 294,
+  "paragraphs_identical": true,
+  "all_nonempty_word_text_identical": true,
+  "external_link_targets_identical": true,
+  "normalized_content_sha256": "0decea1d0240832657c4a176abf97411b2aa0838be1033c2548f51c89031e94b",
+  "added_container_members": [
+    "word/webSettings.xml"
+  ],
+  "removed_container_members": [
+    "docProps/custom.xml",
+    "word/endnotes.xml",
+    "word/footnotes.xml"
+  ],
+  "conclusion": "Binary OOXML representation changed between enhancement preparation and pre-deployment; all paragraph text, all nonempty Word text parts and external links unchanged. No dataset restored or modified."
+}

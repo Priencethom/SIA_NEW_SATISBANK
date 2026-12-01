@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.cbs.com.ph/personal/deposit_products/savings_accounts/Easi_Save_Basic.aspx",
+  "Bank_IDs": [
+    "SB-011"
+  ],
+  "Source_Keys": [
+    "P4|S4-62F84A1EFA47"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "af37df2c2f1b3d5fa70b5ed9faf0c5404809fda98eb4c37bb6e279d505ac164e"
+  ],
+  "Evidence_ID": "HTTP10-62F84A1EFA47208D",
+  "Access_UTC": "2026-11-29T10:28:21.306825+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.cbs.com.ph/personal/deposit_products/savings_accounts/Easi_Save_Basic.aspx",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-62F84A1EFA47208D.html",
+  "Archive_SHA256": "af37df2c2f1b3d5fa70b5ed9faf0c5404809fda98eb4c37bb6e279d505ac164e",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-62F84A1EFA47208D.txt",
+  "Text_SHA256": "44c9415559c1df194b19e7d5de5b7c2322023f1ebc6b3b30ef4e08908a362df2",
+  "Bytes": 29560,
+  "Text_Characters": 2459,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

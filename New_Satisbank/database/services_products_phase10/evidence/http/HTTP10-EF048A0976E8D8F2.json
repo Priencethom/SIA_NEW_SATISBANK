@@ -1,0 +1,20 @@
+{
+  "URL": "https://uno.bank/",
+  "Bank_IDs": [
+    "SB-049"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-EF048A0976E8D8F2",
+  "Access_UTC": "2026-11-29T10:28:41.788995+00:00",
+  "Completed": true,
+  "HTTP_Status": 403,
+  "Final_URL": "https://uno.bank/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Fetch_Result": "HTTP_403_UNAVAILABLE"
+}

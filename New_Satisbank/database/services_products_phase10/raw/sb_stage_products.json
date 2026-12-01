@@ -1,0 +1,6052 @@
+[
+  {
+    "stage_id": 2107,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0001",
+    "bank_id": "SB-007",
+    "product_name": "Peso Savings Accounts",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2108,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0002",
+    "bank_id": "SB-007",
+    "product_name": "Unnamed / Unspecified Product",
+    "service_id": null,
+    "raw_category": "Loan",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2109,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0003",
+    "bank_id": "SB-007",
+    "product_name": "Secured Credit Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "Credit Card",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2110,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0004",
+    "bank_id": "SB-023",
+    "product_name": "Regular Savings Account with Debit Card",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2111,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0005",
+    "bank_id": "SB-023",
+    "product_name": "Personal Loan",
+    "service_id": null,
+    "raw_category": "Loan",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2112,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0006",
+    "bank_id": "SB-023",
+    "product_name": "Metrobank M Free Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "Credit Card",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2113,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0007",
+    "bank_id": "SB-009",
+    "product_name": "BPI #SaveUp (Save-Up) Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2114,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0008",
+    "bank_id": "SB-009",
+    "product_name": "BPI Personal Loan (Regular Loan)",
+    "service_id": null,
+    "raw_category": "Loan",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2115,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0009",
+    "bank_id": "SB-009",
+    "product_name": "BPI Rewards Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "Credit Card",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2116,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0010",
+    "bank_id": "SB-026",
+    "product_name": "Unnamed / Unspecified Product",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2117,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0011",
+    "bank_id": "SB-026",
+    "product_name": "Personal Loan",
+    "service_id": null,
+    "raw_category": "Loan",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2118,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0012",
+    "bank_id": "SB-026",
+    "product_name": "PNB Visa Classic",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "Credit Card",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2119,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0013",
+    "bank_id": "SB-020",
+    "product_name": "Savings Account with ATM Access",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2120,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0014",
+    "bank_id": "SB-020",
+    "product_name": "Unnamed / Unspecified Product",
+    "service_id": null,
+    "raw_category": "Loan",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2121,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0015",
+    "bank_id": "SB-020",
+    "product_name": "LANDBANK Classic Credit Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "Credit Card",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2122,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0016",
+    "bank_id": "SB-031",
+    "product_name": "RCBC Basic Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2123,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0017",
+    "bank_id": "SB-031",
+    "product_name": "Personal Loan",
+    "service_id": null,
+    "raw_category": "Loan",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2124,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0018",
+    "bank_id": "SB-031",
+    "product_name": "Unnamed / Unspecified Product",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "Credit Card",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2125,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0019",
+    "bank_id": "SB-041",
+    "product_name": "Easy Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2126,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0020",
+    "bank_id": "SB-041",
+    "product_name": "Personal Loan / Ready Cash",
+    "service_id": null,
+    "raw_category": "Loan",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2127,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0021",
+    "bank_id": "SB-041",
+    "product_name": "Security Bank Wave Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "Credit Card",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2128,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0022",
+    "bank_id": "SB-012",
+    "product_name": "CBC ATM Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2129,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0023",
+    "bank_id": "SB-012",
+    "product_name": "Unnamed / Unspecified Product",
+    "service_id": null,
+    "raw_category": "Loan",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2130,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0024",
+    "bank_id": "SB-012",
+    "product_name": "China Bank Credit Cards (Cash Installment terms)",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "Credit Card",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2131,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0025",
+    "bank_id": "SB-004",
+    "product_name": "Savings Account with ATM Debit Card",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2132,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0026",
+    "bank_id": "SB-004",
+    "product_name": "Salary Loan",
+    "service_id": null,
+    "raw_category": "Loan",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2133,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0027",
+    "bank_id": "SB-004",
+    "product_name": "BankCom Classic Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "Credit Card",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2134,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0028",
+    "bank_id": "SB-027",
+    "product_name": "Unnamed / Unspecified Product",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2135,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0029",
+    "bank_id": "SB-027",
+    "product_name": "Personal Loans",
+    "service_id": null,
+    "raw_category": "Loan",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2136,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0030",
+    "bank_id": "SB-027",
+    "product_name": "Unnamed / Unspecified Product",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "Credit Card",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2137,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0031",
+    "bank_id": "SB-044",
+    "product_name": "Go Save",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2138,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0032",
+    "bank_id": "SB-045",
+    "product_name": "Maya Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2139,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0033",
+    "bank_id": "SB-045",
+    "product_name": "Time Deposit Plus",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "Time Deposit",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2140,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0034",
+    "bank_id": "SB-045",
+    "product_name": "Personal Goals",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2141,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0035",
+    "bank_id": "SB-047",
+    "product_name": "Tonik Account and Stashes (Solo / Group)",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2142,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0036",
+    "bank_id": "SB-047",
+    "product_name": "Tonik Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "Time Deposit",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2143,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0037",
+    "bank_id": "SB-047",
+    "product_name": "Tonik Shop Installment Loan",
+    "service_id": null,
+    "raw_category": "Loan",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2144,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0038",
+    "bank_id": "SB-047",
+    "product_name": "Tonik Credit Builder Loan",
+    "service_id": null,
+    "raw_category": "Loan",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2145,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0039",
+    "bank_id": "SB-048",
+    "product_name": "UD Save",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2146,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0040",
+    "bank_id": "SB-048",
+    "product_name": "UD Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "Time Deposit",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2147,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0041",
+    "bank_id": "SB-046",
+    "product_name": "OFBank Debit Card Savings (Regular / Visa Debit)",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2148,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0042",
+    "bank_id": "SB-049",
+    "product_name": "#UNOready",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2149,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0043",
+    "bank_id": "SB-049",
+    "product_name": "#UNOboost",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "Time Deposit",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2150,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0044",
+    "bank_id": "SB-049",
+    "product_name": "#UNOearn",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "Time Deposit",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2151,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0045",
+    "bank_id": "SB-006",
+    "product_name": "2-Year Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "Time Deposit",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2152,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0046",
+    "bank_id": "SB-013",
+    "product_name": "Power Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "Savings",
+    "product_status_raw": "Not Verified"
+  },
+  {
+    "stage_id": 2153,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0047",
+    "bank_id": "SB-007",
+    "product_name": "Peso Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "Time Deposit",
+    "product_status_raw": "Partially Verified"
+  },
+  {
+    "stage_id": 2154,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-002",
+    "product_name": "Asia United Bank — Salary Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Salary Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2155,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-002",
+    "product_name": "Asia United Bank — Auto Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Auto Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2156,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-002",
+    "product_name": "Asia United Bank — Housing or Home Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Housing or Home Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2157,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-002",
+    "product_name": "Asia United Bank — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2158,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-002",
+    "product_name": "Asia United Bank — Trade Finance (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Trade Finance",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2159,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-004",
+    "product_name": "Bank of Commerce — Salary Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Salary Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2160,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-004",
+    "product_name": "Bank of Commerce — Auto Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Auto Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2161,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-004",
+    "product_name": "Bank of Commerce — Housing or Home Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Housing or Home Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2162,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-004",
+    "product_name": "Bank of Commerce — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2163,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-004",
+    "product_name": "Bank of Commerce — Credit Card Cash Installment (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Credit Card Cash Installment",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2164,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-006",
+    "product_name": "BDO Network Bank — Personal Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Personal Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2165,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-006",
+    "product_name": "BDO Network Bank — Auto Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Auto Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2166,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-006",
+    "product_name": "BDO Network Bank — Housing or Home Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Housing or Home Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2167,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-006",
+    "product_name": "BDO Network Bank — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2168,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-006",
+    "product_name": "BDO Network Bank — OFW Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "OFW Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2169,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-007",
+    "product_name": "BDO Unibank — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2170,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-009",
+    "product_name": "BPI — Personal Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Personal Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2171,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-009",
+    "product_name": "BPI — Housing or Home Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Housing or Home Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2172,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-009",
+    "product_name": "BPI — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2173,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-009",
+    "product_name": "BPI — Microfinance Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Microfinance Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2174,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-009",
+    "product_name": "BPI — Credit Card Cash Installment (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Credit Card Cash Installment",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2175,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-011",
+    "product_name": "China Bank Savings — Personal Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Personal Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2176,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-011",
+    "product_name": "China Bank Savings — Salary Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Salary Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2177,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-011",
+    "product_name": "China Bank Savings — Pension Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Pension Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2178,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-011",
+    "product_name": "China Bank Savings — Teacher's Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Teacher's Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2179,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-011",
+    "product_name": "China Bank Savings — Auto Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Auto Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2180,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-011",
+    "product_name": "China Bank Savings — Housing or Home Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Housing or Home Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2181,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-011",
+    "product_name": "China Bank Savings — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2182,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-012",
+    "product_name": "China Banking Corp. — Auto Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Auto Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2183,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-012",
+    "product_name": "China Banking Corp. — Housing or Home Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Housing or Home Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2184,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-012",
+    "product_name": "China Banking Corp. — Credit Card Cash Installment (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Credit Card Cash Installment",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2185,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-013",
+    "product_name": "City Savings Bank — Salary Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Salary Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2186,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-013",
+    "product_name": "City Savings Bank — Pension Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Pension Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2187,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-013",
+    "product_name": "City Savings Bank — Teacher's Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Teacher's Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2188,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-013",
+    "product_name": "City Savings Bank — Motorcycle Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Motorcycle Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2189,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-016",
+    "product_name": "EastWest Bank — Personal Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Personal Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2190,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-016",
+    "product_name": "EastWest Bank — Auto Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Auto Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2191,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-016",
+    "product_name": "EastWest Bank — Housing or Home Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Housing or Home Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2192,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-016",
+    "product_name": "EastWest Bank — Microfinance Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Microfinance Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2193,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-017",
+    "product_name": "FICOBank — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2194,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-017",
+    "product_name": "FICOBank — Agricultural Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Agricultural Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2195,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-017",
+    "product_name": "FICOBank — Microfinance Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Microfinance Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2196,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-020",
+    "product_name": "Land Bank of the Philippines — Housing or Home Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Housing or Home Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2197,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-020",
+    "product_name": "Land Bank of the Philippines — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2198,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-020",
+    "product_name": "Land Bank of the Philippines — Agricultural Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Agricultural Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2199,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-021",
+    "product_name": "Malayan Bank — Personal Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Personal Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2200,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-021",
+    "product_name": "Malayan Bank — Secured Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Secured Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2201,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-021",
+    "product_name": "Malayan Bank — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2202,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-022",
+    "product_name": "Maybank Philippines — Personal Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Personal Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2203,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-022",
+    "product_name": "Maybank Philippines — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2204,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-023",
+    "product_name": "Metrobank — Personal Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Personal Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2205,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-023",
+    "product_name": "Metrobank — Auto Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Auto Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2206,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-023",
+    "product_name": "Metrobank — Housing or Home Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Housing or Home Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2207,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-026",
+    "product_name": "Philippine National Bank — Trade Finance (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Trade Finance",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2208,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-027",
+    "product_name": "Philtrust Bank — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2209,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-028",
+    "product_name": "Producers Bank — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2210,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-029",
+    "product_name": "PSBank — Auto Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Auto Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2211,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-029",
+    "product_name": "PSBank — Housing or Home Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Housing or Home Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2212,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-029",
+    "product_name": "PSBank — Secured Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Secured Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2213,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-029",
+    "product_name": "PSBank — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2214,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-030",
+    "product_name": "Queen City Development Bank — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2215,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-031",
+    "product_name": "RCBC — Personal Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Personal Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2216,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-031",
+    "product_name": "RCBC — Auto Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Auto Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2217,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-031",
+    "product_name": "RCBC — Microfinance Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Microfinance Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2218,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-039",
+    "product_name": "Rural Bank of Mangaldan — Business Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Business Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2219,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-039",
+    "product_name": "Rural Bank of Mangaldan — Agricultural Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Agricultural Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2220,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-039",
+    "product_name": "Rural Bank of Mangaldan — Microfinance Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Microfinance Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2221,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-041",
+    "product_name": "Security Bank — Personal Loan (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Personal Loan",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 2222,
+    "entity_type": "PRODUCT",
+    "product_id": null,
+    "bank_id": "SB-041",
+    "product_name": "Security Bank — Credit Card Cash Installment (Category Disclosure)",
+    "service_id": null,
+    "raw_category": "Credit Card Cash Installment",
+    "product_status_raw": null
+  },
+  {
+    "stage_id": 3400,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0147",
+    "bank_id": "SB-018",
+    "product_name": "Easy Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_BASIC",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3401,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0148",
+    "bank_id": "SB-018",
+    "product_name": "Regular Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3402,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0149",
+    "bank_id": "SB-018",
+    "product_name": "Silver Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3403,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0150",
+    "bank_id": "SB-018",
+    "product_name": "Microfinance Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3404,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0151",
+    "bank_id": "SB-018",
+    "product_name": "Regular Checking",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3405,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0152",
+    "bank_id": "SB-018",
+    "product_name": "Combo Checking",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3406,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0153",
+    "bank_id": "SB-018",
+    "product_name": "Gold Checking",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3407,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0154",
+    "bank_id": "SB-018",
+    "product_name": "Time Deposit Account",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3408,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0155",
+    "bank_id": "SB-018",
+    "product_name": "Agricultural Financing",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3409,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0156",
+    "bank_id": "SB-018",
+    "product_name": "Capital Investment or Expansion",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3410,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0157",
+    "bank_id": "SB-018",
+    "product_name": "Tulong sa Magsasaka Program (TMP)",
+    "service_id": "SVC_MICROFINANCE",
+    "raw_category": "LOAN_MICROFINANCE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3411,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0158",
+    "bank_id": "SB-018",
+    "product_name": "Agricultural Machinery",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3412,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0159",
+    "bank_id": "SB-018",
+    "product_name": "Livestock Loan",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3413,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0160",
+    "bank_id": "SB-018",
+    "product_name": "Climate Control System (Poultry Broiler)",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3414,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0161",
+    "bank_id": "SB-018",
+    "product_name": "Business / Negosyo Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3415,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0162",
+    "bank_id": "SB-018",
+    "product_name": "Alalay Sa Ating Pag-unlad Loan (ASAP)",
+    "service_id": "SVC_MICROFINANCE",
+    "raw_category": "LOAN_MICROFINANCE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3416,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0163",
+    "bank_id": "SB-018",
+    "product_name": "ASENSO Plus Program",
+    "service_id": "SVC_MICROFINANCE",
+    "raw_category": "LOAN_MICROFINANCE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3417,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0164",
+    "bank_id": "SB-018",
+    "product_name": "Multi-Purpose Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3418,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0165",
+    "bank_id": "SB-018",
+    "product_name": "Motor-Vehicle Loan",
+    "service_id": null,
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3419,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0166",
+    "bank_id": "SB-018",
+    "product_name": "Housing Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3420,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0167",
+    "bank_id": "SB-017",
+    "product_name": "Ordinary Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3421,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0168",
+    "bank_id": "SB-017",
+    "product_name": "Savings Account with Auto-Transfer",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3422,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0169",
+    "bank_id": "SB-017",
+    "product_name": "Basic Deposit Account",
+    "service_id": null,
+    "raw_category": "DEPOSIT_BASIC",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3423,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0170",
+    "bank_id": "SB-017",
+    "product_name": "Time Deposit Account",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3424,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0171",
+    "bank_id": "SB-017",
+    "product_name": "Smart Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3425,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0172",
+    "bank_id": "SB-017",
+    "product_name": "Checking Account",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3426,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0173",
+    "bank_id": "SB-017",
+    "product_name": "Checking Account with Auto-Transfer",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3427,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0174",
+    "bank_id": "SB-017",
+    "product_name": "Bigtime Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3428,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0175",
+    "bank_id": "SB-017",
+    "product_name": "High-5 Plus Time Deposit Account",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3429,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0176",
+    "bank_id": "SB-017",
+    "product_name": "High-Value Flex Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3430,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0177",
+    "bank_id": "SB-017",
+    "product_name": "Pangarap Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3431,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0178",
+    "bank_id": "SB-017",
+    "product_name": "Agricultural Loan",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3432,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0179",
+    "bank_id": "SB-017",
+    "product_name": "Todo Ani Loan",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3433,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0181",
+    "bank_id": "SB-017",
+    "product_name": "Bridge Financing for Seed Growers",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3434,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0182",
+    "bank_id": "SB-017",
+    "product_name": "Jewelry Loan",
+    "service_id": null,
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3435,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0183",
+    "bank_id": "SB-017",
+    "product_name": "Multi-Purpose Loan",
+    "service_id": null,
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3436,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0184",
+    "bank_id": "SB-017",
+    "product_name": "Commercial Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3437,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0185",
+    "bank_id": "SB-017",
+    "product_name": "Todo Negosyo Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3438,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0186",
+    "bank_id": "SB-017",
+    "product_name": "Farm Machinery Financing",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3439,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0187",
+    "bank_id": "SB-017",
+    "product_name": "Standby Credit Line",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3440,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0188",
+    "bank_id": "SB-017",
+    "product_name": "Check Rediscounting Line",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3441,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0189",
+    "bank_id": "SB-017",
+    "product_name": "Kabayan Enterprise Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3442,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0190",
+    "bank_id": "SB-017",
+    "product_name": "Truck Financing",
+    "service_id": null,
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3443,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0191",
+    "bank_id": "SB-017",
+    "product_name": "Professional Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3444,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0192",
+    "bank_id": "SB-017",
+    "product_name": "Inter-Branch Cash Deposit",
+    "service_id": null,
+    "raw_category": "SERVICE_PAYMENT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3445,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0193",
+    "bank_id": "SB-017",
+    "product_name": "Inter-Branch Cash Withdrawal",
+    "service_id": null,
+    "raw_category": "SERVICE_PAYMENT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3446,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0194",
+    "bank_id": "SB-017",
+    "product_name": "Inter-Branch Loan Payment",
+    "service_id": null,
+    "raw_category": "SERVICE_PAYMENT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3447,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0195",
+    "bank_id": "SB-017",
+    "product_name": "Inter-Branch Fund Transfer",
+    "service_id": null,
+    "raw_category": "SERVICE_PAYMENT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3448,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0196",
+    "bank_id": "SB-017",
+    "product_name": "ECPay Payment Services",
+    "service_id": null,
+    "raw_category": "SERVICE_PAYMENT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3449,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0197",
+    "bank_id": "SB-017",
+    "product_name": "Online Money Transfer",
+    "service_id": null,
+    "raw_category": "SERVICE_PAYMENT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3450,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0198",
+    "bank_id": "SB-017",
+    "product_name": "Western Union Money Transfer",
+    "service_id": "SVC_REMITTANCE",
+    "raw_category": "SERVICE_REMITTANCE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3451,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0199",
+    "bank_id": "SB-017",
+    "product_name": "GCash Money Transfer",
+    "service_id": "SVC_REMITTANCE",
+    "raw_category": "SERVICE_REMITTANCE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3452,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0200",
+    "bank_id": "SB-017",
+    "product_name": "Project i2i",
+    "service_id": "SVC_REMITTANCE",
+    "raw_category": "SERVICE_REMITTANCE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3453,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0202",
+    "bank_id": "SB-034",
+    "product_name": "REGULAR SAVINGS ACCOUNT",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3454,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0203",
+    "bank_id": "SB-034",
+    "product_name": "BASIC DEPOSIT",
+    "service_id": null,
+    "raw_category": "DEPOSIT_BASIC",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3455,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0204",
+    "bank_id": "SB-034",
+    "product_name": "CHECKING ACCOUNT - PERSONAL",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3456,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0205",
+    "bank_id": "SB-034",
+    "product_name": "CHECKING ACCOUNT - CORPORATE",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3457,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0206",
+    "bank_id": "SB-034",
+    "product_name": "REGULAR TIME DEPOSIT",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3458,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0207",
+    "bank_id": "SB-034",
+    "product_name": "5 YEAR TIME DEPOSIT",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3459,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0208",
+    "bank_id": "SB-034",
+    "product_name": "Special Savings Deposit (SSA)",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3460,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0209",
+    "bank_id": "SB-034",
+    "product_name": "Agricultural Loan",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3461,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0210",
+    "bank_id": "SB-034",
+    "product_name": "Agricultural Farm Machinery Loan",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3462,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0211",
+    "bank_id": "SB-034",
+    "product_name": "Teachers' Salary Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3463,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0212",
+    "bank_id": "SB-034",
+    "product_name": "Microfinance Loans",
+    "service_id": "SVC_MICROFINANCE",
+    "raw_category": "LOAN_MICROFINANCE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3464,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0213",
+    "bank_id": "SB-034",
+    "product_name": "Commercial Loans",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3465,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0232",
+    "bank_id": "SB-028",
+    "product_name": "Demand Deposit — Personal",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3466,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0233",
+    "bank_id": "SB-028",
+    "product_name": "Demand Deposit — Corporate",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3467,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0234",
+    "bank_id": "SB-028",
+    "product_name": "Demand Deposit with ATA — Personal",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3468,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0235",
+    "bank_id": "SB-028",
+    "product_name": "Demand Deposit with ATA — Corporate",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3469,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0236",
+    "bank_id": "SB-028",
+    "product_name": "Basic Deposit Account",
+    "service_id": null,
+    "raw_category": "DEPOSIT_BASIC",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3470,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0237",
+    "bank_id": "SB-028",
+    "product_name": "Regular Savings — Passbook",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3471,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0238",
+    "bank_id": "SB-028",
+    "product_name": "Regular Savings — ATM",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3472,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0239",
+    "bank_id": "SB-028",
+    "product_name": "Corporate",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3473,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0240",
+    "bank_id": "SB-028",
+    "product_name": "Tiered Savings Deposit",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3474,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0241",
+    "bank_id": "SB-028",
+    "product_name": "Premium Peso Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3475,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0242",
+    "bank_id": "SB-028",
+    "product_name": "51⁄2 Year Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3476,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0243",
+    "bank_id": "SB-028",
+    "product_name": "Special Time Deposit Account",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3477,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0244",
+    "bank_id": "SB-028",
+    "product_name": "FCDU Savings Deposit",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3478,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0245",
+    "bank_id": "SB-028",
+    "product_name": "FCDU Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3479,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0246",
+    "bank_id": "SB-028",
+    "product_name": "Agricultural Loan",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3480,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0247",
+    "bank_id": "SB-028",
+    "product_name": "Angat Negosyo Loan — Commercial & SME",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3481,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0248",
+    "bank_id": "SB-028",
+    "product_name": "Teacher’s Salary Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3482,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0249",
+    "bank_id": "SB-028",
+    "product_name": "Teacher’s Bonus Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3483,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0250",
+    "bank_id": "SB-028",
+    "product_name": "Auto Loan",
+    "service_id": "SVC_AUTO_LOAN",
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3484,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0251",
+    "bank_id": "SB-028",
+    "product_name": "Housing Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3485,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0252",
+    "bank_id": "SB-028",
+    "product_name": "LGU Salary Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3486,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0253",
+    "bank_id": "SB-028",
+    "product_name": "Cash Secured Loan",
+    "service_id": null,
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3487,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0255",
+    "bank_id": "SB-028",
+    "product_name": "PESONet",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3488,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0256",
+    "bank_id": "SB-028",
+    "product_name": "ECPay",
+    "service_id": null,
+    "raw_category": "SERVICE_PAYMENT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3489,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0257",
+    "bank_id": "SB-028",
+    "product_name": "Western Union",
+    "service_id": "SVC_REMITTANCE",
+    "raw_category": "SERVICE_REMITTANCE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3490,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0258",
+    "bank_id": "SB-028",
+    "product_name": "Payroll Services",
+    "service_id": null,
+    "raw_category": "SERVICE_PAYMENT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3491,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0266",
+    "bank_id": "SB-017",
+    "product_name": "Salary Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3492,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0267",
+    "bank_id": "SB-017",
+    "product_name": "Purchase of Receivables",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3493,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0268",
+    "bank_id": "SB-004",
+    "product_name": "Savings Account Plus",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3494,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0269",
+    "bank_id": "SB-004",
+    "product_name": "Savings Account with Passbook",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3495,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0270",
+    "bank_id": "SB-004",
+    "product_name": "SikapPinoy",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3496,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0271",
+    "bank_id": "SB-004",
+    "product_name": "Junior Smart Savers",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3497,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0272",
+    "bank_id": "SB-004",
+    "product_name": "US Dollar Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3498,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0273",
+    "bank_id": "SB-004",
+    "product_name": "Euro Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3499,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0274",
+    "bank_id": "SB-004",
+    "product_name": "Yuan Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3500,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0276",
+    "bank_id": "SB-004",
+    "product_name": "Auto Loan",
+    "service_id": "SVC_AUTO_LOAN",
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3501,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0277",
+    "bank_id": "SB-004",
+    "product_name": "Home Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3502,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0281",
+    "bank_id": "SB-004",
+    "product_name": "Cash Installment Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3503,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0282",
+    "bank_id": "SB-009",
+    "product_name": "#MySaveUp",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3504,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0283",
+    "bank_id": "SB-009",
+    "product_name": "Jumpstart",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3505,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0284",
+    "bank_id": "SB-009",
+    "product_name": "Jumpstart Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3506,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0285",
+    "bank_id": "SB-009",
+    "product_name": "Maxi-Saver",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3507,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0286",
+    "bank_id": "SB-009",
+    "product_name": "Maxi One",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3508,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0287",
+    "bank_id": "SB-009",
+    "product_name": "Regular Checking",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3509,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0288",
+    "bank_id": "SB-009",
+    "product_name": "Pamana Padala",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3510,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0289",
+    "bank_id": "SB-009",
+    "product_name": "Pamana Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3511,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0290",
+    "bank_id": "SB-009",
+    "product_name": "US Dollar Savings (USD)",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3512,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0291",
+    "bank_id": "SB-009",
+    "product_name": "Direct Deposit US Pension with Passbook",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3513,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0292",
+    "bank_id": "SB-009",
+    "product_name": "Regular Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3514,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0293",
+    "bank_id": "SB-009",
+    "product_name": "BPI Auto Loan",
+    "service_id": "SVC_AUTO_LOAN",
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3515,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0294",
+    "bank_id": "SB-009",
+    "product_name": "BPI Housing Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3516,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0295",
+    "bank_id": "SB-009",
+    "product_name": "BPI Signature Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3517,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0296",
+    "bank_id": "SB-009",
+    "product_name": "Robinsons Cashback Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3518,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0297",
+    "bank_id": "SB-009",
+    "product_name": "BPI Platinum Rewards Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3519,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0298",
+    "bank_id": "SB-009",
+    "product_name": "BPI Gold Rewards Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3520,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0299",
+    "bank_id": "SB-009",
+    "product_name": "BPI Amore Cashback Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3521,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0300",
+    "bank_id": "SB-009",
+    "product_name": "Petron BPI Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3522,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0301",
+    "bank_id": "SB-009",
+    "product_name": "BPI Edge Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3523,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0302",
+    "bank_id": "SB-009",
+    "product_name": "BPI Family Credit Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3524,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0303",
+    "bank_id": "SB-009",
+    "product_name": "BPI Corporate Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3525,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0304",
+    "bank_id": "SB-009",
+    "product_name": "BPI eCredit Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3526,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0305",
+    "bank_id": "SB-009",
+    "product_name": "BPI Omni Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3527,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0306",
+    "bank_id": "SB-009",
+    "product_name": "BPI Free+ Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3528,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0307",
+    "bank_id": "SB-009",
+    "product_name": "BPI Debit Mastercard",
+    "service_id": "SVC_DEBIT_CARD",
+    "raw_category": "CARD_DEBIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3529,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0308",
+    "bank_id": "SB-016",
+    "product_name": "Regular Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3530,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0309",
+    "bank_id": "SB-016",
+    "product_name": "Passbook Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3531,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0310",
+    "bank_id": "SB-016",
+    "product_name": "Passbook Savings with Debit Card",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3532,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0311",
+    "bank_id": "SB-016",
+    "product_name": "Kiddie Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3533,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0312",
+    "bank_id": "SB-016",
+    "product_name": "Regular Checking",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3534,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0313",
+    "bank_id": "SB-016",
+    "product_name": "Cheque Max",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3535,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0314",
+    "bank_id": "SB-016",
+    "product_name": "ChequeMax Rewards",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3536,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0315",
+    "bank_id": "SB-016",
+    "product_name": "Super Checking",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3537,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0316",
+    "bank_id": "SB-016",
+    "product_name": "Super Saver",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3538,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0317",
+    "bank_id": "SB-016",
+    "product_name": "US Dollar SuperSaver",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3539,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0318",
+    "bank_id": "SB-016",
+    "product_name": "US Dollar Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3540,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0319",
+    "bank_id": "SB-016",
+    "product_name": "Chinese Yuan Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3541,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0320",
+    "bank_id": "SB-016",
+    "product_name": "Euro Savings**",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3542,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0321",
+    "bank_id": "SB-016",
+    "product_name": "Japanese Yen Savings**",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3543,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0322",
+    "bank_id": "SB-016",
+    "product_name": "Singaporean Dollar Savings**",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3544,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0323",
+    "bank_id": "SB-016",
+    "product_name": "British Pound Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3545,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0324",
+    "bank_id": "SB-016",
+    "product_name": "Australian Dollar Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3546,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0325",
+    "bank_id": "SB-016",
+    "product_name": "Hongkong Dollar Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3547,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0326",
+    "bank_id": "SB-016",
+    "product_name": "New Zealand Dollar Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3548,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0327",
+    "bank_id": "SB-016",
+    "product_name": "Peso Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3549,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0328",
+    "bank_id": "SB-016",
+    "product_name": "Online Peso Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3550,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0329",
+    "bank_id": "SB-016",
+    "product_name": "Long Term PhP Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3551,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0330",
+    "bank_id": "SB-016",
+    "product_name": "USD Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3552,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0331",
+    "bank_id": "SB-016",
+    "product_name": "Personal Loan",
+    "service_id": "SVC_PERSONAL_LOAN",
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3553,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0332",
+    "bank_id": "SB-016",
+    "product_name": "Auto Loan",
+    "service_id": "SVC_AUTO_LOAN",
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3554,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0333",
+    "bank_id": "SB-016",
+    "product_name": "Home Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3555,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0334",
+    "bank_id": "SB-016",
+    "product_name": "Platinum Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3556,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0335",
+    "bank_id": "SB-016",
+    "product_name": "Priority Visa Infinite",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3557,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0336",
+    "bank_id": "SB-016",
+    "product_name": "foodpanda Visa",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3558,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0337",
+    "bank_id": "SB-016",
+    "product_name": "Visa Platinum",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3559,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0338",
+    "bank_id": "SB-016",
+    "product_name": "EveryDay Titanium Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3560,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0339",
+    "bank_id": "SB-016",
+    "product_name": "JCB Gold",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3561,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0340",
+    "bank_id": "SB-016",
+    "product_name": "Dolce Vita Titanium Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3562,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0341",
+    "bank_id": "SB-016",
+    "product_name": "EastWest Puregold Always Panalo Visa",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3563,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0342",
+    "bank_id": "SB-016",
+    "product_name": "Visa Debit Card",
+    "service_id": "SVC_DEBIT_CARD",
+    "raw_category": "CARD_DEBIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3564,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0343",
+    "bank_id": "SB-016",
+    "product_name": "Visa Infinite Debit Card",
+    "service_id": "SVC_DEBIT_CARD",
+    "raw_category": "CARD_DEBIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3565,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0344",
+    "bank_id": "SB-016",
+    "product_name": "Visa Platinum Debit Card",
+    "service_id": "SVC_DEBIT_CARD",
+    "raw_category": "CARD_DEBIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3566,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0345",
+    "bank_id": "SB-023",
+    "product_name": "eSavings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3567,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0346",
+    "bank_id": "SB-023",
+    "product_name": "Regular Savings Account with Passbook",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3568,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0347",
+    "bank_id": "SB-023",
+    "product_name": "Spark Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3569,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0348",
+    "bank_id": "SB-023",
+    "product_name": "Fun Savers Club",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3570,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0349",
+    "bank_id": "SB-023",
+    "product_name": "US Pensioner Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3571,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0350",
+    "bank_id": "SB-023",
+    "product_name": "SSS Pensioner Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3572,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0351",
+    "bank_id": "SB-023",
+    "product_name": "OFW Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3573,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0352",
+    "bank_id": "SB-023",
+    "product_name": "USD Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3574,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0353",
+    "bank_id": "SB-023",
+    "product_name": "Checking Account",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3575,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0354",
+    "bank_id": "SB-023",
+    "product_name": "Time Deposit Account",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3576,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0356",
+    "bank_id": "SB-023",
+    "product_name": "Home Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3577,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0357",
+    "bank_id": "SB-023",
+    "product_name": "Car Loan",
+    "service_id": "SVC_AUTO_LOAN",
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3578,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0358",
+    "bank_id": "SB-023",
+    "product_name": "Titanium Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3579,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0359",
+    "bank_id": "SB-023",
+    "product_name": "Rewards Plus Visa",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3580,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0360",
+    "bank_id": "SB-023",
+    "product_name": "Toyota Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3581,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0361",
+    "bank_id": "SB-023",
+    "product_name": "Toyota Platinum Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3582,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0362",
+    "bank_id": "SB-023",
+    "product_name": "Cashback Visa",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3583,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0363",
+    "bank_id": "SB-023",
+    "product_name": "Platinum Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3584,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0364",
+    "bank_id": "SB-023",
+    "product_name": "Travel Platinum Visa",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3585,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0365",
+    "bank_id": "SB-023",
+    "product_name": "Femme Signature Visa",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3586,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0366",
+    "bank_id": "SB-023",
+    "product_name": "World Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3587,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0367",
+    "bank_id": "SB-023",
+    "product_name": "PSBank Credit Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3588,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0369",
+    "bank_id": "SB-023",
+    "product_name": "Travel Signature Visa",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3589,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0370",
+    "bank_id": "SB-023",
+    "product_name": "Metrobank Dollar Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3590,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0372",
+    "bank_id": "SB-023",
+    "product_name": "Hype Mastercard and Hype Visa (formerly Vantage Mastercard and Vantage Visa)",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3591,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0373",
+    "bank_id": "SB-013",
+    "product_name": "Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3592,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0374",
+    "bank_id": "SB-013",
+    "product_name": "Checking Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3593,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0375",
+    "bank_id": "SB-013",
+    "product_name": "Fixed Rate Time Deposit Account",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3594,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0376",
+    "bank_id": "SB-013",
+    "product_name": "Floating Rate Time Deposit Account",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3595,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0377",
+    "bank_id": "SB-013",
+    "product_name": "Teachers' Salary Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3596,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0378",
+    "bank_id": "SB-013",
+    "product_name": "GSIS and SSS Pensionado Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3597,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0379",
+    "bank_id": "SB-013",
+    "product_name": "Motorcycle Loan",
+    "service_id": null,
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3598,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0380",
+    "bank_id": "SB-013",
+    "product_name": "CitySavings Mobile App",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3599,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0381",
+    "bank_id": "SB-014",
+    "product_name": "Peso Passbook Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3600,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0382",
+    "bank_id": "SB-014",
+    "product_name": "Peso ATM Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3601,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0383",
+    "bank_id": "SB-014",
+    "product_name": "Students Savers Beginners Club",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3602,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0384",
+    "bank_id": "SB-014",
+    "product_name": "Student Savers Teen Card",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3603,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0385",
+    "bank_id": "SB-014",
+    "product_name": "Dollar Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3604,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0386",
+    "bank_id": "SB-014",
+    "product_name": "Auto Loan",
+    "service_id": "SVC_AUTO_LOAN",
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3605,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0387",
+    "bank_id": "SB-014",
+    "product_name": "Truck/Heavy Equipment Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3606,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0388",
+    "bank_id": "SB-014",
+    "product_name": "Home Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3607,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0389",
+    "bank_id": "SB-014",
+    "product_name": "Commercial Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3608,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0390",
+    "bank_id": "SB-014",
+    "product_name": "Jewelry Loan",
+    "service_id": null,
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3609,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0391",
+    "bank_id": "SB-014",
+    "product_name": "Salary Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3610,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0392",
+    "bank_id": "SB-014",
+    "product_name": "Back-To-Back Loan",
+    "service_id": null,
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3611,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0394",
+    "bank_id": "SB-014",
+    "product_name": "BancNet Online",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3612,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0395",
+    "bank_id": "SB-021",
+    "product_name": "MSB Kabuhayan Saver Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3613,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0396",
+    "bank_id": "SB-021",
+    "product_name": "MSB Junior Saver Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3614,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0397",
+    "bank_id": "SB-021",
+    "product_name": "MSB Preferred Peso Checking Account",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3615,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0398",
+    "bank_id": "SB-021",
+    "product_name": "MSB Preferred Peso Saver Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3616,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0399",
+    "bank_id": "SB-021",
+    "product_name": "MSB US Dollar Saver Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3617,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0400",
+    "bank_id": "SB-021",
+    "product_name": "Flexi Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3618,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0401",
+    "bank_id": "SB-021",
+    "product_name": "High-Five Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3619,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0402",
+    "bank_id": "SB-021",
+    "product_name": "Advanced Saver",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3620,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0403",
+    "bank_id": "SB-021",
+    "product_name": "Maxi Saver",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3621,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0404",
+    "bank_id": "SB-021",
+    "product_name": "Dollar Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3622,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0405",
+    "bank_id": "SB-021",
+    "product_name": "Personal Loan",
+    "service_id": "SVC_PERSONAL_LOAN",
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3623,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0406",
+    "bank_id": "SB-021",
+    "product_name": "Motorcycle Loan",
+    "service_id": null,
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3624,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0407",
+    "bank_id": "SB-021",
+    "product_name": "Auto Loan",
+    "service_id": "SVC_AUTO_LOAN",
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3625,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0408",
+    "bank_id": "SB-021",
+    "product_name": "Jewelry Loan",
+    "service_id": null,
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3626,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0409",
+    "bank_id": "SB-021",
+    "product_name": "Housing Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3627,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0410",
+    "bank_id": "SB-021",
+    "product_name": "Business Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3628,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0411",
+    "bank_id": "SB-021",
+    "product_name": "Transport Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3629,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0412",
+    "bank_id": "SB-021",
+    "product_name": "Group Salary Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3630,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0414",
+    "bank_id": "SB-025",
+    "product_name": "Peso Fixed Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3631,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0415",
+    "bank_id": "SB-025",
+    "product_name": "FCDU Rates",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3632,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0417",
+    "bank_id": "SB-025",
+    "product_name": "PBB Internet Banking",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3633,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0418",
+    "bank_id": "SB-025",
+    "product_name": "Auto Loan",
+    "service_id": "SVC_AUTO_LOAN",
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3634,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0419",
+    "bank_id": "SB-025",
+    "product_name": "Salary Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3635,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0420",
+    "bank_id": "SB-025",
+    "product_name": "Housing Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3636,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0421",
+    "bank_id": "SB-025",
+    "product_name": "Makaguro Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3637,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0422",
+    "bank_id": "SB-025",
+    "product_name": "Bills Purchase Line",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3638,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0423",
+    "bank_id": "SB-025",
+    "product_name": "Discounting Line",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3639,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0424",
+    "bank_id": "SB-025",
+    "product_name": "Omnibus Line",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3640,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0425",
+    "bank_id": "SB-025",
+    "product_name": "Loan Line",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3641,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0426",
+    "bank_id": "SB-025",
+    "product_name": "Term Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3642,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0427",
+    "bank_id": "SB-025",
+    "product_name": "Agri Loan",
+    "service_id": null,
+    "raw_category": "LOAN_AGRICULTURAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3643,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0428",
+    "bank_id": "SB-025",
+    "product_name": "Franchise Financing",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3644,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0429",
+    "bank_id": "SB-025",
+    "product_name": "Project Financing",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3645,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0430",
+    "bank_id": "SB-025",
+    "product_name": "Real Estate Financing",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3646,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0446",
+    "bank_id": "SB-030",
+    "product_name": "CERTIFIED GOLD SAVINGS",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3647,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0447",
+    "bank_id": "SB-030",
+    "product_name": "CERTIFIED GOLD SAVINGS FLEXI",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3648,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0461",
+    "bank_id": "SB-030",
+    "product_name": "QUEENBANK MOBILE APP",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3649,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0462",
+    "bank_id": "SB-002",
+    "product_name": "AUB Easy MasterCard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3650,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0463",
+    "bank_id": "SB-002",
+    "product_name": "AUB Classic MasterCard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3651,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0464",
+    "bank_id": "SB-002",
+    "product_name": "AUB Gold MasterCard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3652,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0465",
+    "bank_id": "SB-002",
+    "product_name": "AUB Platinum MasterCard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3653,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0466",
+    "bank_id": "SB-002",
+    "product_name": "Preferred Peso Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3654,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0467",
+    "bank_id": "SB-002",
+    "product_name": "Preferred Peso Savings Plus",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3655,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0468",
+    "bank_id": "SB-002",
+    "product_name": "Starter Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3656,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0469",
+    "bank_id": "SB-002",
+    "product_name": "Preferred Peso Checking",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3657,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0470",
+    "bank_id": "SB-002",
+    "product_name": "AUB's Preferred Home Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3658,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0471",
+    "bank_id": "SB-006",
+    "product_name": "Regular Savings Passbook",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3659,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0472",
+    "bank_id": "SB-006",
+    "product_name": "Young PeraSavers",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3660,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0473",
+    "bank_id": "SB-006",
+    "product_name": "Optimum Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3661,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0474",
+    "bank_id": "SB-006",
+    "product_name": "Kabayan Peso Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3662,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0475",
+    "bank_id": "SB-006",
+    "product_name": "Pinoy Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3663,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0476",
+    "bank_id": "SB-006",
+    "product_name": "Primo Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3664,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0477",
+    "bank_id": "SB-006",
+    "product_name": "Payroll Zero",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3665,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0478",
+    "bank_id": "SB-006",
+    "product_name": "Regular Checking Account",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3666,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0479",
+    "bank_id": "SB-006",
+    "product_name": "Automatic Transfer Account",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3667,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0480",
+    "bank_id": "SB-006",
+    "product_name": "Regular Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3668,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0481",
+    "bank_id": "SB-006",
+    "product_name": "Salary Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3669,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0482",
+    "bank_id": "SB-006",
+    "product_name": "Negosyante Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3670,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0483",
+    "bank_id": "SB-006",
+    "product_name": "Kabayan Loan",
+    "service_id": null,
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3671,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0484",
+    "bank_id": "SB-006",
+    "product_name": "Pabahay Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3672,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0485",
+    "bank_id": "SB-006",
+    "product_name": "Personal Online Banking (POB)",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3673,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0486",
+    "bank_id": "SB-007",
+    "product_name": "ATM Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3674,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0487",
+    "bank_id": "SB-007",
+    "product_name": "BDO Personal Loan",
+    "service_id": "SVC_PERSONAL_LOAN",
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3675,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0488",
+    "bank_id": "SB-007",
+    "product_name": "BDO Home Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3676,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0489",
+    "bank_id": "SB-007",
+    "product_name": "BDO Auto Loan",
+    "service_id": "SVC_AUTO_LOAN",
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3677,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0490",
+    "bank_id": "SB-007",
+    "product_name": "Peso Checking Accounts",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3678,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0491",
+    "bank_id": "SB-007",
+    "product_name": "Smart Checking Accounts",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3679,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0492",
+    "bank_id": "SB-007",
+    "product_name": "BDO Online Mobile App",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3680,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0493",
+    "bank_id": "SB-007",
+    "product_name": "BDO Pay Mobile App",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3681,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0494",
+    "bank_id": "SB-007",
+    "product_name": "ShopMore Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3682,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0495",
+    "bank_id": "SB-007",
+    "product_name": "Bench Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3683,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0496",
+    "bank_id": "SB-007",
+    "product_name": "Diners Club International",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3684,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0497",
+    "bank_id": "SB-011",
+    "product_name": "Easi-Save Basic",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3685,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0498",
+    "bank_id": "SB-011",
+    "product_name": "Easi-Save ATM",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3686,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0499",
+    "bank_id": "SB-011",
+    "product_name": "CBS My First Million",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3687,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0500",
+    "bank_id": "SB-011",
+    "product_name": "Easi-Save for Kids",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3688,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0501",
+    "bank_id": "SB-011",
+    "product_name": "US Dollar Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3689,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0502",
+    "bank_id": "SB-011",
+    "product_name": "Basic Deposit",
+    "service_id": null,
+    "raw_category": "DEPOSIT_BASIC",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3690,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0503",
+    "bank_id": "SB-011",
+    "product_name": "APD Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3691,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0504",
+    "bank_id": "SB-011",
+    "product_name": "Easi-Checking Basic",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3692,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0505",
+    "bank_id": "SB-011",
+    "product_name": "Easi-Checking",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3693,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0506",
+    "bank_id": "SB-011",
+    "product_name": "CheckMate",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3694,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0507",
+    "bank_id": "SB-011",
+    "product_name": "US Dollar Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3695,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0508",
+    "bank_id": "SB-011",
+    "product_name": "Easi-Earn Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3696,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0509",
+    "bank_id": "SB-011",
+    "product_name": "Easi-Funds Personal Loan",
+    "service_id": "SVC_PERSONAL_LOAN",
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3697,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0510",
+    "bank_id": "SB-011",
+    "product_name": "Easi-Livin' Home Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3698,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0511",
+    "bank_id": "SB-011",
+    "product_name": "Easi-Drivin' Auto Loan",
+    "service_id": "SVC_AUTO_LOAN",
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3699,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0512",
+    "bank_id": "SB-011",
+    "product_name": "Easi-Funds Salary Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3700,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0513",
+    "bank_id": "SB-011",
+    "product_name": "Easi-APDS Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3701,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0514",
+    "bank_id": "SB-011",
+    "product_name": "Check Discounting Line",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3702,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0515",
+    "bank_id": "SB-011",
+    "product_name": "Invoice Financing",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3703,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0516",
+    "bank_id": "SB-011",
+    "product_name": "Domestic Standby Letter of Credit",
+    "service_id": null,
+    "raw_category": "SERVICE_TRADE_FINANCE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3704,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0517",
+    "bank_id": "SB-011",
+    "product_name": "Project Financing / Development Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3705,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0518",
+    "bank_id": "SB-011",
+    "product_name": "CTS Receivables Financing with Recourse",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3706,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0519",
+    "bank_id": "SB-012",
+    "product_name": "CBC Passbook Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3707,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0520",
+    "bank_id": "SB-012",
+    "product_name": "CBC Young Savers",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3708,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0521",
+    "bank_id": "SB-012",
+    "product_name": "CBC MoneyPlus Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3709,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0522",
+    "bank_id": "SB-012",
+    "product_name": "CBC Premium Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3710,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0523",
+    "bank_id": "SB-012",
+    "product_name": "CBC Check Plus",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3711,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0524",
+    "bank_id": "SB-012",
+    "product_name": "CBC Regular Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3712,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0525",
+    "bank_id": "SB-012",
+    "product_name": "CBC Diamond Savings",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3713,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0529",
+    "bank_id": "SB-012",
+    "product_name": "Chinabank World Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3714,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0530",
+    "bank_id": "SB-012",
+    "product_name": "Chinabank Cash Rewards Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3715,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0531",
+    "bank_id": "SB-012",
+    "product_name": "Chinabank Platinum Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3716,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0532",
+    "bank_id": "SB-012",
+    "product_name": "Chinabank Freedom Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3717,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0533",
+    "bank_id": "SB-012",
+    "product_name": "Chinabank Prime Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3718,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0534",
+    "bank_id": "SB-012",
+    "product_name": "My CBC App",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3719,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0535",
+    "bank_id": "SB-012",
+    "product_name": "My CBC Online",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3720,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0536",
+    "bank_id": "SB-020",
+    "product_name": "REGULAR CURRENT ACCOUNT",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3721,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0538",
+    "bank_id": "SB-020",
+    "product_name": "Peso E.A.S.Y Check",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3722,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0539",
+    "bank_id": "SB-020",
+    "product_name": "Peso E.A.S.Y Check with ATM Access",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3723,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0540",
+    "bank_id": "SB-020",
+    "product_name": "REGULAR PASSBOOK SAVINGS ACCOUNT",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3724,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0541",
+    "bank_id": "SB-020",
+    "product_name": "US DOLLAR SAVINGS ACCOUNT",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3725,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0542",
+    "bank_id": "SB-020",
+    "product_name": "EURO SAVINGS ACCOUNT",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3726,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0543",
+    "bank_id": "SB-020",
+    "product_name": "LANDBANK PISO ACCOUNT",
+    "service_id": null,
+    "raw_category": "DEPOSIT_BASIC",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3727,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0544",
+    "bank_id": "SB-020",
+    "product_name": "Peso Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3728,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0545",
+    "bank_id": "SB-020",
+    "product_name": "US Dollar Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3729,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0546",
+    "bank_id": "SB-020",
+    "product_name": "High-Yield US Dollar Time Deposit (HYUSDTD)",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3730,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0547",
+    "bank_id": "SB-020",
+    "product_name": "LANDBANK GreenGrowth Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3731,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0548",
+    "bank_id": "SB-020",
+    "product_name": "EASY Savings Plus (ESP)",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3732,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0549",
+    "bank_id": "SB-020",
+    "product_name": "LANDBANK OptiSaver",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3733,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0551",
+    "bank_id": "SB-020",
+    "product_name": "LANDBANK Personal Loan",
+    "service_id": "SVC_PERSONAL_LOAN",
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3734,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0552",
+    "bank_id": "SB-020",
+    "product_name": "Mobile Banking App (MBA)",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3735,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0553",
+    "bank_id": "SB-020",
+    "product_name": "Digital Onboarding System (DOBS)",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3736,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0554",
+    "bank_id": "SB-020",
+    "product_name": "Electronic Salary Loan (eSL)",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3737,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0555",
+    "bank_id": "SB-022",
+    "product_name": "MP1 Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3738,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0556",
+    "bank_id": "SB-022",
+    "product_name": "EzySave+",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3739,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0557",
+    "bank_id": "SB-022",
+    "product_name": "Classic Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3740,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0558",
+    "bank_id": "SB-022",
+    "product_name": "Save'n Protect Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3741,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0559",
+    "bank_id": "SB-022",
+    "product_name": "US Dollar Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3742,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0560",
+    "bank_id": "SB-022",
+    "product_name": "Yippie & ImTeen Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3743,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0561",
+    "bank_id": "SB-022",
+    "product_name": "Classic Checking Account",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3744,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0562",
+    "bank_id": "SB-022",
+    "product_name": "Business Checking Account",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3745,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0563",
+    "bank_id": "SB-022",
+    "product_name": "Classic Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3746,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0564",
+    "bank_id": "SB-022",
+    "product_name": "Special Savings Account",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3747,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0565",
+    "bank_id": "SB-022",
+    "product_name": "ADDvantage Flex",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3748,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0566",
+    "bank_id": "SB-022",
+    "product_name": "ADDvantage Fixed / Plus",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3749,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0567",
+    "bank_id": "SB-022",
+    "product_name": "Auto Loan",
+    "service_id": "SVC_AUTO_LOAN",
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3750,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0568",
+    "bank_id": "SB-022",
+    "product_name": "MaxiHome Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3751,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0569",
+    "bank_id": "SB-022",
+    "product_name": "Personal Loan",
+    "service_id": "SVC_PERSONAL_LOAN",
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3752,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0570",
+    "bank_id": "SB-022",
+    "product_name": "Classic",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3753,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0572",
+    "bank_id": "SB-022",
+    "product_name": "Platinum",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3754,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0573",
+    "bank_id": "SB-022",
+    "product_name": "Visa Infinite",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3755,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0576",
+    "bank_id": "SB-026",
+    "product_name": "PRIORITY CHECKING CORPORATE",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3756,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0577",
+    "bank_id": "SB-026",
+    "product_name": "PRIORITY CHECKING INDIVIDUAL",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3757,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0584",
+    "bank_id": "SB-026",
+    "product_name": "Visa Gold",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3758,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0585",
+    "bank_id": "SB-026",
+    "product_name": "Mabuhay Miles NOW Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3759,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0586",
+    "bank_id": "SB-026",
+    "product_name": "Essentials Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3760,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0587",
+    "bank_id": "SB-026",
+    "product_name": "Alturas Visa",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3761,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0588",
+    "bank_id": "SB-026",
+    "product_name": "Cashback Titanium Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3762,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0589",
+    "bank_id": "SB-026",
+    "product_name": "Platinum Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3763,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0590",
+    "bank_id": "SB-026",
+    "product_name": "Mabuhay Miles Platinum Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3764,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0591",
+    "bank_id": "SB-026",
+    "product_name": "Diamond UnionPay",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3765,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0592",
+    "bank_id": "SB-026",
+    "product_name": "LSGHAA Platinum Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3766,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0593",
+    "bank_id": "SB-026",
+    "product_name": "Mabuhay Miles World Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3767,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0594",
+    "bank_id": "SB-026",
+    "product_name": "World Elite Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3768,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0595",
+    "bank_id": "SB-026",
+    "product_name": "Ze-Lo Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3769,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0596",
+    "bank_id": "SB-026",
+    "product_name": "Cart Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3770,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0597",
+    "bank_id": "SB-027",
+    "product_name": "PESO CHECKING ACCOUNTS",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3771,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0598",
+    "bank_id": "SB-027",
+    "product_name": "PESO SAVINGS ACCOUNTS",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3772,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0599",
+    "bank_id": "SB-027",
+    "product_name": "PESO SAVINGS ATM ACCOUNTS",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3773,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0600",
+    "bank_id": "SB-027",
+    "product_name": "PESO TIME DEPOSIT",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3774,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0601",
+    "bank_id": "SB-027",
+    "product_name": "Business Loans",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3775,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0602",
+    "bank_id": "SB-027",
+    "product_name": "Philtrust Online",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3776,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0603",
+    "bank_id": "SB-029",
+    "product_name": "PSBank Flexi Personal Loan with Prime Rebate",
+    "service_id": "SVC_PERSONAL_LOAN",
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3777,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0604",
+    "bank_id": "SB-029",
+    "product_name": "PSBank Peso Time Deposit",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3778,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0605",
+    "bank_id": "SB-029",
+    "product_name": "PSBank Online",
+    "service_id": "SVC_DIGITAL_BANKING",
+    "raw_category": "SERVICE_DIGITAL",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3779,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0606",
+    "bank_id": "SB-029",
+    "product_name": "PSBank Kiddie and Teen Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3780,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0607",
+    "bank_id": "SB-029",
+    "product_name": "PSBank Peso Personal ATM Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3781,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0608",
+    "bank_id": "SB-029",
+    "product_name": "PSBank Peso Passbook Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3782,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0609",
+    "bank_id": "SB-029",
+    "product_name": "PSBank USD Passbook Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3783,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0610",
+    "bank_id": "SB-029",
+    "product_name": "PSBank Peso OFW ATM Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3784,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0611",
+    "bank_id": "SB-029",
+    "product_name": "PSBank Peso Regular Checking",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3785,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0612",
+    "bank_id": "SB-029",
+    "product_name": "PSBank Premium Peso Checking",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3786,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0613",
+    "bank_id": "SB-031",
+    "product_name": "Digital Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3787,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0614",
+    "bank_id": "SB-031",
+    "product_name": "eWoman",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3788,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0615",
+    "bank_id": "SB-031",
+    "product_name": "RCBC GoSavers",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3789,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0616",
+    "bank_id": "SB-031",
+    "product_name": "RCBC Remittance",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3790,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0617",
+    "bank_id": "SB-031",
+    "product_name": "Regular Savings",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3791,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0618",
+    "bank_id": "SB-031",
+    "product_name": "SSS Pensioner",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3792,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0619",
+    "bank_id": "SB-031",
+    "product_name": "RCBC OneAccount",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3793,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0621",
+    "bank_id": "SB-031",
+    "product_name": "Visa Infinite",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3794,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0622",
+    "bank_id": "SB-031",
+    "product_name": "World Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3795,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0623",
+    "bank_id": "SB-031",
+    "product_name": "Visa Infinite (Dollar)",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3796,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0624",
+    "bank_id": "SB-031",
+    "product_name": "Airmiles Visa Signature",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3797,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0625",
+    "bank_id": "SB-031",
+    "product_name": "Visa Platinum",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3798,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0626",
+    "bank_id": "SB-031",
+    "product_name": "Black Platinum Mastercard (Peso)",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3799,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0627",
+    "bank_id": "SB-031",
+    "product_name": "Black Platinum Mastercard (Dollar)",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3800,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0628",
+    "bank_id": "SB-031",
+    "product_name": "Diamond Platinum Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3801,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0629",
+    "bank_id": "SB-031",
+    "product_name": "JCB Platinum",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3802,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0630",
+    "bank_id": "SB-031",
+    "product_name": "Hexagon Club Priority",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3803,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0631",
+    "bank_id": "SB-031",
+    "product_name": "Hexagon Club Privilege",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3804,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0632",
+    "bank_id": "SB-031",
+    "product_name": "UnionPay Diamond",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3805,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0633",
+    "bank_id": "SB-031",
+    "product_name": "YGC Rewards Plus Black Platinum",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3806,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0634",
+    "bank_id": "SB-031",
+    "product_name": "YGC Rewards Plus Visa Gold",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3807,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0635",
+    "bank_id": "SB-031",
+    "product_name": "YGC Rewards Plus Visa Classic",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3808,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0636",
+    "bank_id": "SB-031",
+    "product_name": "Flex Visa Gold",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3809,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0637",
+    "bank_id": "SB-031",
+    "product_name": "Flex Visa",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3810,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0638",
+    "bank_id": "SB-031",
+    "product_name": "Gold JCB",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3811,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0639",
+    "bank_id": "SB-031",
+    "product_name": "Gold Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3812,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0640",
+    "bank_id": "SB-031",
+    "product_name": "Classic JCB",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3813,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0641",
+    "bank_id": "SB-031",
+    "product_name": "Classic Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3814,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0642",
+    "bank_id": "SB-031",
+    "product_name": "AirAsia Platinum",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3815,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0643",
+    "bank_id": "SB-031",
+    "product_name": "AirAsia Classic",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3816,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0644",
+    "bank_id": "SB-031",
+    "product_name": "ZALORA Credit Card",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3817,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0645",
+    "bank_id": "SB-031",
+    "product_name": "Landmark Anson's Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3818,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0646",
+    "bank_id": "SB-031",
+    "product_name": "MANGO Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3819,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0647",
+    "bank_id": "SB-031",
+    "product_name": "Corporate Card (Peso)",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3820,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0648",
+    "bank_id": "SB-031",
+    "product_name": "Corporate Card (Dollar)",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3821,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0649",
+    "bank_id": "SB-031",
+    "product_name": "Salary Loan",
+    "service_id": null,
+    "raw_category": "LOAN_PAYROLL_PENSION",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3822,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0650",
+    "bank_id": "SB-041",
+    "product_name": "All Access Account",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3823,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0651",
+    "bank_id": "SB-041",
+    "product_name": "GoalSetter",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3824,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0652",
+    "bank_id": "SB-041",
+    "product_name": "World Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3825,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0653",
+    "bank_id": "SB-041",
+    "product_name": "Platinum Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3826,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0654",
+    "bank_id": "SB-041",
+    "product_name": "Complete Cashback Platinum Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3827,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0655",
+    "bank_id": "SB-041",
+    "product_name": "Gold Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3828,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0656",
+    "bank_id": "SB-041",
+    "product_name": "Business Express Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3829,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0657",
+    "bank_id": "SB-041",
+    "product_name": "Auto Loan",
+    "service_id": "SVC_AUTO_LOAN",
+    "raw_category": "LOAN_VEHICLE",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3830,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0658",
+    "bank_id": "SB-041",
+    "product_name": "Home Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3831,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0659",
+    "bank_id": "SB-043",
+    "product_name": "Personal Savings Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3832,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0660",
+    "bank_id": "SB-043",
+    "product_name": "SSS QUICK CARD",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3833,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0661",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Personal Loan",
+    "service_id": "SVC_PERSONAL_LOAN",
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3834,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0662",
+    "bank_id": "SB-043",
+    "product_name": "Home Loan",
+    "service_id": "SVC_HOUSING_LOAN",
+    "raw_category": "LOAN_HOUSING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3835,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0663",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Rewards Visa Platinum",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3836,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0664",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Rewards Platinum Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3837,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0665",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Cash Back Visa Platinum",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3838,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0666",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Cash Back Titanium Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3839,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0667",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Miles+ Visa Signature",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3840,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0668",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Miles+ World Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3841,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0669",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Reserve Visa Infinite",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3842,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0670",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Reserve World Elite Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3843,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0671",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank S&R Visa Platinum",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3844,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0672",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Shell Power Visa Gold",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3845,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0673",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Shell Power Visa Platinum",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3846,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0674",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Mercury Drug Visa Gold",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3847,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0675",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank Grab Platinum Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3848,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0676",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank U Platinum Mastercard",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3849,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0677",
+    "bank_id": "SB-043",
+    "product_name": "UnionBank U Visa Platinum",
+    "service_id": "SVC_CREDIT_CARD",
+    "raw_category": "CARD_CREDIT",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3850,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0678",
+    "bank_id": "SB-009",
+    "product_name": "Auto Renew Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3851,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0679",
+    "bank_id": "SB-009",
+    "product_name": "Plan Ahead Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3852,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0680",
+    "bank_id": "SB-009",
+    "product_name": "BPI Foreign Currency Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3853,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0681",
+    "bank_id": "SB-009",
+    "product_name": "Ka-Negosyo Credit Line",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3854,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0682",
+    "bank_id": "SB-009",
+    "product_name": "Ka-Negosyo SME Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3855,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0683",
+    "bank_id": "SB-009",
+    "product_name": "Ka-Negosyo Ready Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3856,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0684",
+    "bank_id": "SB-009",
+    "product_name": "Ka-Negosyo SME Loan for Property Acquisition",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3857,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0685",
+    "bank_id": "SB-004",
+    "product_name": "One Passbook Investment Account (1PIA)",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3858,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0686",
+    "bank_id": "SB-004",
+    "product_name": "Future Secure Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3859,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0687",
+    "bank_id": "SB-004",
+    "product_name": "Regular Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3860,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0688",
+    "bank_id": "SB-004",
+    "product_name": "One-year Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3861,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0689",
+    "bank_id": "SB-004",
+    "product_name": "US Dollar Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3862,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0690",
+    "bank_id": "SB-004",
+    "product_name": "Euro Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3863,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0691",
+    "bank_id": "SB-044",
+    "product_name": "GoTyme Bank Deposit Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3864,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0692",
+    "bank_id": "SB-044",
+    "product_name": "GoalSave",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3865,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0693",
+    "bank_id": "SB-044",
+    "product_name": "Multi-Currency Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3866,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0694",
+    "bank_id": "SB-044",
+    "product_name": "MoreTyme",
+    "service_id": null,
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3867,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0695",
+    "bank_id": "SB-045",
+    "product_name": "Maya Business Deposit",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3868,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0696",
+    "bank_id": "SB-045",
+    "product_name": "Maya Easy Credit",
+    "service_id": null,
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3869,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0697",
+    "bank_id": "SB-045",
+    "product_name": "Maya Personal Loan",
+    "service_id": "SVC_PERSONAL_LOAN",
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3870,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0698",
+    "bank_id": "SB-045",
+    "product_name": "Maya Flexi Loan",
+    "service_id": "SVC_BUSINESS_LOAN",
+    "raw_category": "LOAN_BUSINESS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3871,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0701",
+    "bank_id": "SB-046",
+    "product_name": "OFBank Visa Debit Card",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3872,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0702",
+    "bank_id": "SB-046",
+    "product_name": "OFBank Regular Debit Card",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3873,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0703",
+    "bank_id": "SB-046",
+    "product_name": "OFBank YaniSaver",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3874,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0704",
+    "bank_id": "SB-047",
+    "product_name": "Tonik Account",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3875,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0705",
+    "bank_id": "SB-047",
+    "product_name": "Solo Stash",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3876,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0706",
+    "bank_id": "SB-047",
+    "product_name": "Group Stash",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3877,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0707",
+    "bank_id": "SB-048",
+    "product_name": "Savings Account (Corporate)",
+    "service_id": "SVC_SAVINGS",
+    "raw_category": "DEPOSIT_SAVINGS",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3878,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0708",
+    "bank_id": "SB-048",
+    "product_name": "Time Deposit (Corporate)",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3879,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0709",
+    "bank_id": "SB-048",
+    "product_name": "UD Cash Loans",
+    "service_id": null,
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3880,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0710",
+    "bank_id": "SB-048",
+    "product_name": "UD Loans",
+    "service_id": null,
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3881,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0711",
+    "bank_id": "SB-049",
+    "product_name": "#UNOnow",
+    "service_id": null,
+    "raw_category": "LOAN_OTHER",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3882,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0712",
+    "bank_id": "SB-041",
+    "product_name": "Peso Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3883,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0713",
+    "bank_id": "SB-041",
+    "product_name": "Secure Goals Plus",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3884,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0714",
+    "bank_id": "SB-031",
+    "product_name": "RCBC Regular Time Deposit",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3885,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0715",
+    "bank_id": "SB-031",
+    "product_name": "Dragon Checking Personal",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3886,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0716",
+    "bank_id": "SB-002",
+    "product_name": "Preferred Peso Time (Time Deposit)",
+    "service_id": "SVC_TIME_DEPOSIT",
+    "raw_category": "DEPOSIT_TIME",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3887,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0717",
+    "bank_id": "SB-023",
+    "product_name": "AccountOne Checking Account",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  },
+  {
+    "stage_id": 3888,
+    "entity_type": "PRODUCT",
+    "product_id": "PRD-0718",
+    "bank_id": "SB-023",
+    "product_name": "Regular Checking Account",
+    "service_id": "SVC_CHECKING",
+    "raw_category": "DEPOSIT_CHECKING",
+    "product_status_raw": "IDENTITY_SUPPORTED_DETAILS_PARTIAL"
+  }
+]

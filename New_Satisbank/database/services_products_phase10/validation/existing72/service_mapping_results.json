@@ -1,0 +1,3621 @@
+[
+  {
+    "Product_ID": "PRD-0004",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0005",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": "SVC_PERSONAL_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0006",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0007",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0008",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": "SVC_PERSONAL_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0009",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0012",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0013",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0017",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": "SVC_PERSONAL_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0019",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0021",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0022",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0025",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0026",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0032",
+    "Bank_ID": "SB-045",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0033",
+    "Bank_ID": "SB-045",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0034",
+    "Bank_ID": "SB-045",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0036",
+    "Bank_ID": "SB-047",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0037",
+    "Bank_ID": "SB-047",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0038",
+    "Bank_ID": "SB-047",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0039",
+    "Bank_ID": "SB-048",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0040",
+    "Bank_ID": "SB-048",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0042",
+    "Bank_ID": "SB-049",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0043",
+    "Bank_ID": "SB-049",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0044",
+    "Bank_ID": "SB-049",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0045",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0046",
+    "Bank_ID": "SB-013",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0047",
+    "Bank_ID": "SB-007",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0147",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "DEPOSIT_BASIC",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0148",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0149",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0150",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0151",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0152",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0153",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0154",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0155",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0156",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0157",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "LOAN_MICROFINANCE",
+    "Service_ID": "SVC_MICROFINANCE",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0158",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0159",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0160",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0161",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0162",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "LOAN_MICROFINANCE",
+    "Service_ID": "SVC_MICROFINANCE",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0163",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "LOAN_MICROFINANCE",
+    "Service_ID": "SVC_MICROFINANCE",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0164",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0165",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0166",
+    "Bank_ID": "SB-018",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0167",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0168",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0169",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "DEPOSIT_BASIC",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0170",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0171",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0172",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0173",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0174",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0175",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0176",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0177",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0178",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0179",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0181",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0182",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0183",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0184",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0185",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0186",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0187",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0188",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0189",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0190",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0191",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0192",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "SERVICE_PAYMENT",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0193",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "SERVICE_PAYMENT",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0194",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "SERVICE_PAYMENT",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0195",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "SERVICE_PAYMENT",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0196",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "SERVICE_PAYMENT",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0197",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "SERVICE_PAYMENT",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0198",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "SERVICE_REMITTANCE",
+    "Service_ID": "SVC_REMITTANCE",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0199",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "SERVICE_REMITTANCE",
+    "Service_ID": "SVC_REMITTANCE",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0200",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "SERVICE_REMITTANCE",
+    "Service_ID": "SVC_REMITTANCE",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0202",
+    "Bank_ID": "SB-034",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0203",
+    "Bank_ID": "SB-034",
+    "Raw_Category": "DEPOSIT_BASIC",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0204",
+    "Bank_ID": "SB-034",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0205",
+    "Bank_ID": "SB-034",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0206",
+    "Bank_ID": "SB-034",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0207",
+    "Bank_ID": "SB-034",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0208",
+    "Bank_ID": "SB-034",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0209",
+    "Bank_ID": "SB-034",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0210",
+    "Bank_ID": "SB-034",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0211",
+    "Bank_ID": "SB-034",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0212",
+    "Bank_ID": "SB-034",
+    "Raw_Category": "LOAN_MICROFINANCE",
+    "Service_ID": "SVC_MICROFINANCE",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0213",
+    "Bank_ID": "SB-034",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0232",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0233",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0234",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0235",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0236",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_BASIC",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0237",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0238",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0239",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0240",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0241",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0242",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0243",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0244",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0245",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0246",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0247",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0248",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0249",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0250",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": "SVC_AUTO_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0251",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0252",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0253",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0255",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0256",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "SERVICE_PAYMENT",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0257",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "SERVICE_REMITTANCE",
+    "Service_ID": "SVC_REMITTANCE",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0258",
+    "Bank_ID": "SB-028",
+    "Raw_Category": "SERVICE_PAYMENT",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0266",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0267",
+    "Bank_ID": "SB-017",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0268",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0269",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0270",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0271",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0272",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0273",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0274",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0276",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": "SVC_AUTO_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0277",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0281",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0282",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0283",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0284",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0285",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0286",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0287",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0288",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0289",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0290",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0291",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0292",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0293",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": "SVC_AUTO_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0294",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0295",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0296",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0297",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0298",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0299",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0300",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0301",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0302",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0303",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0304",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0305",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0306",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0307",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "CARD_DEBIT",
+    "Service_ID": "SVC_DEBIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0308",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0309",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0310",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0311",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0312",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0313",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0314",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0315",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0316",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0317",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0318",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0319",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0320",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0321",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0322",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0323",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0324",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0325",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0326",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0327",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0328",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0329",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0330",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0331",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": "SVC_PERSONAL_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0332",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": "SVC_AUTO_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0333",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0334",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0335",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0336",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0337",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0338",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0339",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0340",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0341",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0342",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "CARD_DEBIT",
+    "Service_ID": "SVC_DEBIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0343",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "CARD_DEBIT",
+    "Service_ID": "SVC_DEBIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0344",
+    "Bank_ID": "SB-016",
+    "Raw_Category": "CARD_DEBIT",
+    "Service_ID": "SVC_DEBIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0345",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0346",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0347",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0348",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0349",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0350",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0351",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0352",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0353",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0354",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0356",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0357",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": "SVC_AUTO_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0358",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0359",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0360",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0361",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0362",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0363",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0364",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0365",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0366",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0367",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0369",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0370",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0372",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0373",
+    "Bank_ID": "SB-013",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0374",
+    "Bank_ID": "SB-013",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0375",
+    "Bank_ID": "SB-013",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0376",
+    "Bank_ID": "SB-013",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0377",
+    "Bank_ID": "SB-013",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0378",
+    "Bank_ID": "SB-013",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0379",
+    "Bank_ID": "SB-013",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0380",
+    "Bank_ID": "SB-013",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0381",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0382",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0383",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0384",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0385",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0386",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": "SVC_AUTO_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0387",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0388",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0389",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0390",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0391",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0392",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0394",
+    "Bank_ID": "SB-014",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0395",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0396",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0397",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0398",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0399",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0400",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0401",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0402",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0403",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0404",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0405",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": "SVC_PERSONAL_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0406",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0407",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": "SVC_AUTO_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0408",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0409",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0410",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0411",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0412",
+    "Bank_ID": "SB-021",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0414",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0415",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0417",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0418",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": "SVC_AUTO_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0419",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0420",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0421",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0422",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0423",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0424",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0425",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0426",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0427",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_AGRICULTURAL",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0428",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0429",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0430",
+    "Bank_ID": "SB-025",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0446",
+    "Bank_ID": "SB-030",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0447",
+    "Bank_ID": "SB-030",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0461",
+    "Bank_ID": "SB-030",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0462",
+    "Bank_ID": "SB-002",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0463",
+    "Bank_ID": "SB-002",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0464",
+    "Bank_ID": "SB-002",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0465",
+    "Bank_ID": "SB-002",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0466",
+    "Bank_ID": "SB-002",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0467",
+    "Bank_ID": "SB-002",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0468",
+    "Bank_ID": "SB-002",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0469",
+    "Bank_ID": "SB-002",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0470",
+    "Bank_ID": "SB-002",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0471",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0472",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0473",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0474",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0475",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0476",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0477",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0478",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0479",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0480",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0481",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0482",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0483",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0484",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0485",
+    "Bank_ID": "SB-006",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0486",
+    "Bank_ID": "SB-007",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0487",
+    "Bank_ID": "SB-007",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": "SVC_PERSONAL_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0488",
+    "Bank_ID": "SB-007",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0489",
+    "Bank_ID": "SB-007",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": "SVC_AUTO_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0490",
+    "Bank_ID": "SB-007",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0491",
+    "Bank_ID": "SB-007",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0492",
+    "Bank_ID": "SB-007",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0493",
+    "Bank_ID": "SB-007",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0494",
+    "Bank_ID": "SB-007",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0495",
+    "Bank_ID": "SB-007",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0496",
+    "Bank_ID": "SB-007",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0497",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0498",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0499",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0500",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0501",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0502",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "DEPOSIT_BASIC",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0503",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0504",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0505",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0506",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0507",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0508",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0509",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": "SVC_PERSONAL_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0510",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0511",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": "SVC_AUTO_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0512",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0513",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0514",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0515",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0516",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "SERVICE_TRADE_FINANCE",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0517",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0518",
+    "Bank_ID": "SB-011",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0519",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0520",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0521",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0522",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0523",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0524",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0525",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0529",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0530",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0531",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0532",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0533",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0534",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0535",
+    "Bank_ID": "SB-012",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0536",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0538",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0539",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0540",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0541",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0542",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0543",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_BASIC",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0544",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0545",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0546",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0547",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0548",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0549",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0551",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": "SVC_PERSONAL_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0552",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0553",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0554",
+    "Bank_ID": "SB-020",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0555",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0556",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0557",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0558",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0559",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0560",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0561",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0562",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0563",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0564",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0565",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0566",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0567",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": "SVC_AUTO_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0568",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0569",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": "SVC_PERSONAL_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0570",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0572",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0573",
+    "Bank_ID": "SB-022",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0576",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0577",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0584",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0585",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0586",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0587",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0588",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0589",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0590",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0591",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0592",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0593",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0594",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0595",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0596",
+    "Bank_ID": "SB-026",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0597",
+    "Bank_ID": "SB-027",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0598",
+    "Bank_ID": "SB-027",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0599",
+    "Bank_ID": "SB-027",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0600",
+    "Bank_ID": "SB-027",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0601",
+    "Bank_ID": "SB-027",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0602",
+    "Bank_ID": "SB-027",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0603",
+    "Bank_ID": "SB-029",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": "SVC_PERSONAL_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0604",
+    "Bank_ID": "SB-029",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0605",
+    "Bank_ID": "SB-029",
+    "Raw_Category": "SERVICE_DIGITAL",
+    "Service_ID": "SVC_DIGITAL_BANKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0606",
+    "Bank_ID": "SB-029",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0607",
+    "Bank_ID": "SB-029",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0608",
+    "Bank_ID": "SB-029",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0609",
+    "Bank_ID": "SB-029",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0610",
+    "Bank_ID": "SB-029",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0611",
+    "Bank_ID": "SB-029",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0612",
+    "Bank_ID": "SB-029",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0613",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0614",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0615",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0616",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0617",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0618",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0619",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0621",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0622",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0623",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0624",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0625",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0626",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0627",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0628",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0629",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0630",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0631",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0632",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0633",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0634",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0635",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0636",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0637",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0638",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0639",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0640",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0641",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0642",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0643",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0644",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0645",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0646",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0647",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0648",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0649",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "LOAN_PAYROLL_PENSION",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0650",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0651",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0652",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0653",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0654",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0655",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0656",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0657",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "LOAN_VEHICLE",
+    "Service_ID": "SVC_AUTO_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0658",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0659",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0660",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0661",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": "SVC_PERSONAL_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0662",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "LOAN_HOUSING",
+    "Service_ID": "SVC_HOUSING_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0663",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0664",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0665",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0666",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0667",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0668",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0669",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0670",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0671",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0672",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0673",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0674",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0675",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0676",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0677",
+    "Bank_ID": "SB-043",
+    "Raw_Category": "CARD_CREDIT",
+    "Service_ID": "SVC_CREDIT_CARD",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0678",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0679",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0680",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0681",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0682",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0683",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0684",
+    "Bank_ID": "SB-009",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0685",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0686",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0687",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0688",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0689",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0690",
+    "Bank_ID": "SB-004",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0691",
+    "Bank_ID": "SB-044",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0692",
+    "Bank_ID": "SB-044",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0693",
+    "Bank_ID": "SB-044",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0694",
+    "Bank_ID": "SB-044",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0695",
+    "Bank_ID": "SB-045",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0696",
+    "Bank_ID": "SB-045",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0697",
+    "Bank_ID": "SB-045",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": "SVC_PERSONAL_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0698",
+    "Bank_ID": "SB-045",
+    "Raw_Category": "LOAN_BUSINESS",
+    "Service_ID": "SVC_BUSINESS_LOAN",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0701",
+    "Bank_ID": "SB-046",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0702",
+    "Bank_ID": "SB-046",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0703",
+    "Bank_ID": "SB-046",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0704",
+    "Bank_ID": "SB-047",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0705",
+    "Bank_ID": "SB-047",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0706",
+    "Bank_ID": "SB-047",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0707",
+    "Bank_ID": "SB-048",
+    "Raw_Category": "DEPOSIT_SAVINGS",
+    "Service_ID": "SVC_SAVINGS",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0708",
+    "Bank_ID": "SB-048",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0709",
+    "Bank_ID": "SB-048",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0710",
+    "Bank_ID": "SB-048",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0711",
+    "Bank_ID": "SB-049",
+    "Raw_Category": "LOAN_OTHER",
+    "Service_ID": null,
+    "Status": "UNRESOLVED_NO_FORCED_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0712",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0713",
+    "Bank_ID": "SB-041",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0714",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0715",
+    "Bank_ID": "SB-031",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0716",
+    "Bank_ID": "SB-002",
+    "Raw_Category": "DEPOSIT_TIME",
+    "Service_ID": "SVC_TIME_DEPOSIT",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0717",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  },
+  {
+    "Product_ID": "PRD-0718",
+    "Bank_ID": "SB-023",
+    "Raw_Category": "DEPOSIT_CHECKING",
+    "Service_ID": "SVC_CHECKING",
+    "Status": "MAPPED_SUBSET_TO_EXISTING_CATEGORY"
+  }
+]

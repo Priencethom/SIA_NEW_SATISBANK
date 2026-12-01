@@ -1,0 +1,779 @@
+[
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 4,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Asia United Bank Corporation\", null, \"FREE\", \"FREE\", \"₱8.00\", \"₱8.00\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 5,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Bank of Commerce\", null, \"FREE\", \"FREE\", \"₱25.00\", \"₱25.00\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 6,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Bank of the Philippine Islands\", null, \"FREE\", \"FREE\", \"FREE\", \"**\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 7,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"BDO Unibank, Inc.\", null, \"FREE\", \"FREE\", \"₱0.00 - 50.00\", \"₱25.00\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 8,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"China Banking Corporation\", null, \"FREE\", \"FREE\", \"₱50.00\", \"₱25.00\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 9,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"CTBC Bank (Philippines) Corporation\", null, \"FREE\", \"FREE\", \"FREE\", \"FREE\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 10,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"East West Banking Corporation\", null, \"FREE\", \"FREE\", \"FREE\", \"₱10.00\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 11,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Land Bank of the Philippines2\", null, \"FREE\", \"FREE\", \"₱10.00 - 150.00\", \"₱15.00\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 12,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Metropolitan Bank and Trust Company\", null, \"FREE\", \"FREE\", \"₱50.00\", \"**\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 13,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Philippine National Bank\", null, \"FREE\", \"FREE\", \"₱50.00\", \"₱15.00\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 14,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Philippine Trust Company\", null, \"FREE\", \"FREE\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 15,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Rizal Commercial Banking Corporation\", null, \"FREE\", \"FREE\", \"₱0.00 - 10.00\", \"₱0.00 - 10.00\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 16,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Security Bank Corporation3\", null, \"FREE\", \"FREE\", \"FREE\", \"FREE\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 17,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"The Hongkong & Shanghai Banking Corporation\", null, \"FREE\", \"FREE\", \"₱50.00\", \"₱25.00\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 18,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Union Bank of the Philippines4\", null, \"FREE\", \"FREE\", \"₱0.00 - 25.00\", \"₱0.00 - 25.00\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 19,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"CIMB Bank Philippines Inc.\", null, \"FREE\", \"₱0.00 - 10.00\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 20,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Development Bank of the Philippines\", null, \"₱10.00\", \"FREE\", \"₱10.00\", \"FREE\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 21,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Philippine Veterans Bank\", null, \"FREE\", \"₱10.00\", \"FREE\", \"₱10.00\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 22,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Maybank Philippines, Incorporated\", null, \"₱0.00 - 30.00\", \"FREE\", \"₱30.00\", \"FREE\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 23,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Philippine Bank of Communications5\", null, \"₱15.00 - 500.00\", \"FREE\", \"₱15.00 - 500.00\", \"**\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 25,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"AllBank (A Thrift Bank), Inc.\", null, \"FREE\", \"FREE\", \"₱25.00\", \"₱15.00\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 26,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"BDO Network Bank, Inc.\", null, \"**\", \"FREE\", \"**\", \"FREE\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 27,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"BPI Direct BanKO, Inc., A Savings Bank\", null, \"FREE\", \"FREE\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 28,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"China Bank Savings, Inc.\", null, \"FREE\", \"FREE\", \"FREE\", \"FREE\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 29,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"City Savings Bank, Inc.\", null, \"FREE\", \"FREE\", \"FREE\", \"FREE\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 30,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Equicom Savings Bank, Inc.\", null, \"FREE\", \"FREE\", \"**\", \"FREE\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 31,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Malayan Savings Bank, Inc.\", null, \"FREE\", \"FREE\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 32,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Philippine Savings Bank\", null, \"FREE\", \"FREE\", \"FREE\", \"**\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 33,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Queen City Development Bank, Inc. or Queenbank, A Thrift Bank\", null, \"**\", \"₱10.00\", \"**\", \"FREE\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 35,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Biñan Rural Bank, Inc.\", null, \"FREE\", \"**\", \"FREE\", \"**\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 36,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Laguna Prestige Banking Corporation (A Rural Bank)\", null, \"FREE\", \"**\", \"FREE\", \"**\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 37,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"North Star Bank (A Rural Bank) Inc.\", null, \"FREE\", \"**\", \"FREE\", \"**\", null]"
+  },
+  {
+    "Page": 1,
+    "Table": 2,
+    "Row": 38,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Rural Bank of Angeles, Inc.\", null, \"FREE\", \"**\", \"FREE\", \"**\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 3,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Rural Bank of Montalban, Inc.\", null, \"FREE\", \"**\", \"FREE\", \"**\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 4,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Rural Bank of Porac (Pampanga), Inc.\", null, \"FREE\", \"**\", \"FREE\", \"**\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 5,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"East West Rural Bank, Inc.\", null, \"FREE\", \"FREE\", \"FREE\", \"FREE\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 6,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Own Bank, The Rural Bank of Cavite City, Inc.\", null, \"FREE\", \"FREE\", \"FREE\", \"FREE\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 7,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Netbank (A Rural Bank), Inc.\", null, \"FREE\", \"₱5.00\", \"FREE\", \"₱5.00\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 9,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"MariBank Philippines Inc.6\", null, \"FREE\", \"FREE\", \"FREE\", \"**\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 10,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"UnionDigital Bank, Inc.\", null, \"FREE\", \"FREE\", \"FREE\", \"FREE\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 11,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"UNObank, Inc.\", null, \"FREE\", \"₱5.00\", \"FREE\", \"₱5.00\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 12,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"GoTyme Bank Corporation\", null, \"FREE\", \"₱0.00 - 9.00\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 13,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Maya Bank, Inc.7\", null, \"FREE\", \"₱10.00\", \"FREE\", \"₱0.00 - 10.00\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 14,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Overseas Filipino Bank, Inc.\", null, \"₱0.00 - 17.00\", \"FREE\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 16,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"CIS Bayad Center, Incorporated\", null, \"**\", \"FREE\", \"**\", \"FREE\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 17,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"ShopeePay Philippines, Incorporated\", null, \"**\", \"FREE\", \"**\", \"FREE\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 18,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"DCPAY Philippines, Incorporated\", null, \"FREE\", \"₱5.00\", \"FREE\", \"₱5.00\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 2,
+    "Row": 19,
+    "Section": "WAIVED_ZERO",
+    "Cells": "[\"Maya Philippines, Incorporated\", null, \"**\", \"₱10.00\", \"FREE\", \"₱10.00\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 3,
+    "Row": 4,
+    "Section": "CONDITIONAL_ZERO",
+    "Cells": "[\"Rizal Commercial Banking Corporation9\", null, \"FREE\", \"FREE\", \"₱0.00 - 10.00\", \"₱0.00 - 10.00\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 3,
+    "Row": 5,
+    "Section": "CONDITIONAL_ZERO",
+    "Cells": "[\"Union Bank of the Philippines10\", null, \"FREE\", \"FREE\", \"₱0.00 - 25.00\", \"₱0.00 - 25.00\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 3,
+    "Row": 6,
+    "Section": "CONDITIONAL_ZERO",
+    "Cells": "[\"CIMB Bank Philippines Inc.11\", null, \"FREE\", \"₱0.00 - 10.00\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 3,
+    "Row": 7,
+    "Section": "CONDITIONAL_ZERO",
+    "Cells": "[\"Maybank Philippines, Incorporated12\", null, \"₱0.00 - 30.00\", \"FREE\", \"₱30.00\", \"FREE\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 3,
+    "Row": 8,
+    "Section": "CONDITIONAL_ZERO",
+    "Cells": "[\"Citibank, N.A13\", null, \"**\", \"**\", \"₱0.00 - 100.00\", \"**\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 3,
+    "Row": 9,
+    "Section": "CONDITIONAL_ZERO",
+    "Cells": "[\"JP Morgan Chase Bank, N.A.14\", null, \"₱0.00 – 110..00\", \"**\", \"₱0.00 – 110.00\", \"**\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 3,
+    "Row": 10,
+    "Section": "CONDITIONAL_ZERO",
+    "Cells": "[\"Australia and New Zealand Banking Group Limited15\", null, \"₱0.00 - 400.00\", \"**\", \"₱0.00 - 400.00\", \"**\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 3,
+    "Row": 12,
+    "Section": "CONDITIONAL_ZERO",
+    "Cells": "[\"GoTyme Bank Corporation16\", null, \"FREE\", \"₱0.00 - 9.00\", \"FREE\", \"₱0.00 - 9.00\", null]"
+  },
+  {
+    "Page": 2,
+    "Table": 3,
+    "Row": 13,
+    "Section": "CONDITIONAL_ZERO",
+    "Cells": "[\"Overseas Filipino Bank, Inc.17\", null, \"₱0.00 - 17.00\", \"FREE\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 4,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Bank of China (Hongkong) Limited-Manila Branch\", null, \"₱30.00\", \"₱20.00\", \"₱30.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 5,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Standard Chartered Bank\", null, \"**\", \"**\", \"₱50.00\", \"₱25.00\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 6,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Mizuho Bank, Ltd. - Manila Branch\", null, \"₱50.00\", \"**\", \"₱50.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 7,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Deutsche Bank AG18\", null, \"**\", \"**\", \"₱10.00 - 100.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 8,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Al-Amanah Islamic Investment Bank of the Philippines19\", null, \"₱55.00 - 110.00\", \"**\", \"₱55.00 - 110.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 9,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Bank of America, N.A.20\", null, \"**\", \"**\", \"₱20.00 – 100.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 10,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Industrial and Commercial Bank of China Limited - Manila Branch\", null, \"**\", \"**\", \"₱100.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 11,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"United Overseas Bank Limited, Manila Branch\", null, \"**\", \"**\", \"₱150.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 12,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Industrial Bank of Korea Manila Branch\", null, \"₱200.00\", \"**\", \"₱200.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 13,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Cathay United Bank Co., LTD. - Manila Branch\", null, \"₱200.00\", \"**\", \"₱200.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 14,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"MUFG Bank, Ltd.\", null, \"**\", \"**\", \"₱250.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 15,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Sumitomo Mitsui Banking Corporation-Manila Branch\", null, \"**\", \"**\", \"₱250.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 16,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"KEB Hana Bank - Manila Branch\", null, \"$5.00\", \"**\", \"$5.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 17,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Mega International Commercial Bank Co., Ltd.\", null, \"$10.00\", \"**\", \"$10.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 19,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"CARD SME Bank, Inc. A Thrift Bank21\", null, \"**\", \"₱9.00\", \"**\", \"₱9.00\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 20,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Producers Savings Bank Corporation\", null, \"**\", \"₱10.00\", \"**\", \"₱10.00\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 21,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Sun Savings Bank, Inc.\", null, \"**\", \"₱10.00\", \"**\", \"₱10.00\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 22,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Wealth Development Bank Corporation22\", null, \"₱10.00\", \"₱10.00\", \"₱30.00 - 100.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 23,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"ISLA Bank (A Thrift Bank), Inc.23\", null, \"₱15.00\", \"₱10.00 - 25.00\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 24,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Sterling Bank of Asia, Inc. (A Savings Bank)\", null, \"₱15.00\", \"₱15.00\", \"₱15.00\", \"₱15.00\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 25,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"UCPB Savings Bank\", null, \"₱15.00\", \"**\", \"₱15.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 26,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Pacific Ace Savings Bank, Inc.\", null, \"**\", \"₱20.00\", \"**\", \"₱20.00\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 27,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Yuanta Savings Bank Philippines, Inc.\", null, \"₱100.00\", \"**\", \"₱100.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 28,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Bank of Makati (A Savings Bank), Inc.24\", null, \"₱50.00 - 300.00\", \"**\", \"₱50.00 - 300.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 30,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"CARD MRI Rizal Bank, Inc., A Microfinance-Oriented Rural Bank\", null, \"**\", \"₱9.00\", \"**\", \"₱9.00\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 31,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Dungganon Bank (A Rural Bank), Inc.\", null, \"₱10.00\", \"₱10.00\", \"₱10.00\", \"₱10.00\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 32,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Rural Bank of Guinobatan, Inc.\", null, \"₱10.00\", \"₱10.00\", \"₱10.00\", \"₱10.00\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 33,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"New Rural Bank of San Leonardo (Nueva Ecija), Inc.25\", null, \"₱30.00\", \"**\", \"₱30.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 34,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Rural Bank of Mangaldan, Inc. (Bangko Rural Ng Mangaldan, Ink.)26\", null, \"₱10.00 - 50.00\", \"**\", \"₱10.00 - 50.00\", \"**\", null]"
+  },
+  {
+    "Page": 3,
+    "Table": 2,
+    "Row": 35,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Cantilan Bank, Inc. (A Rural Bank)\", null, \"₱25.00\", \"₱25.00\", \"₱25.00\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 3,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Cebuana Lhuillier Rural Bank, Inc.\", null, \"₱50.00\", \"₱15.00\", \"₱50.00\", \"₱15.00\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 4,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Rang-Ay Bank, Inc. (A Rural Bank)27\", null, \"₱50.00 - 100.00\", \"₱15.00\", \"₱50.00 - 100.00\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 5,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"BOF, Inc. (A Rural Bank)\", null, \"₱50.00\", \"**\", \"₱50.00\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 6,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Malarayat Rural Bank, Inc.28\", null, \"₱50.00 - 100.00\", \"**\", \"₱50.00 - 100.00\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 7,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Innovative Bank Inc. (A Rural Bank)\", null, \"₱150.00\", \"**\", \"₱150.00\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 8,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Camalig Bank, Inc. (A Rural Bank)29\", null, \"₱20.00 - 500.00\", \"₱15.00\", \"₱20.00 - 500.00\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 10,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Tonik Digital Bank, Inc.\", null, \"₱8.00\", \"₱8.00\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 12,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"PPS-PEPP Financial Services Corporation (PalawanPay)\", null, \"**\", \"₱5.00\", \"**\", \"₱5.00\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 13,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"MarcoPay Incorporated30\", null, \"**\", \"₱5.00 - 10.00\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 14,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"TayoCash Incorporated\", null, \"₱5.00\", \"₱12.00\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 15,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Easypay Global EMI Corporation\", null, \"₱10.00\", \"₱10.00\", \"₱10.00\", \"₱10.00\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 16,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Gpay Network PH, Incorporated (Grabpay)\", null, \"**\", \"₱10.00\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 17,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"G-Xchange, Incorporated (GXI)\", null, \"**\", \"₱10.00\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 18,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Omni Pay Incorporated\", null, \"**\", \"₱10.00\", \"**\", \"₱10.00\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 19,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"I-Remit, Incorporated\", null, \"₱15.00\", \"₱5.00\", \"₱15.00\", \"₱5.00\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 20,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Lulu Financial Services (Phils.), Inc.\", null, \"₱10.00\", \"₱10.00\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 21,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"PayMongo Payments Inc\", null, \"₱10.00\", \"₱10.00\", \"₱10.00\", \"₱10.00\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 22,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Philippine Digital Asset Exchange (PDAX), Inc.\", null, \"₱10.00\", \"₱15.00\", \"₱10.00\", \"₱15.00\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 23,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"SpeedyPay, Incorporated31\", null, \"**\", \"₱15.00\", \"**\", \"₱10.00 - 25.00\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 24,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Starpay Corporation\", null, \"**\", \"**\", \"**\", \"₱15.00\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 25,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Infoserve, Incorporated\", null, \"**\", \"₱25.00\", \"**\", \"₱25.00\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 26,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"USSC Money Services Incorporated\", null, \"**\", \"₱25.00\", \"**\", \"**\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 27,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Traxion Pay Incorporated\", null, \"₱50.00\", \"₱15.00\", \"₱50.00\", \"₱15.00\", null]"
+  },
+  {
+    "Page": 4,
+    "Table": 2,
+    "Row": 28,
+    "Section": "OTHER_BSFIS",
+    "Cells": "[\"Wise Pilipinas Incorporated32\", null, \"₱35.00\", \"₱35.00\", \"₱35.00\", \"₱35.00\", null]"
+  }
+]

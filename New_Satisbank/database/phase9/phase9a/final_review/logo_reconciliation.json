@@ -1,0 +1,80 @@
+{
+  "historical_main_report_count": 3,
+  "historical_saved_variance_count": 7,
+  "historical_saved_names": [
+    "static/images/BankLogo/12_ChinaBankingCorp.jpg",
+    "static/images/BankLogo/1_ASENSO.png",
+    "static/images/BankLogo/2_AsiaUnitedBank.png",
+    "static/images/BankLogo/4_BankofCommerce.jpg",
+    "static/images/BankLogo/7_BDOUnibank.png",
+    "static/images/BankLogo/9_BPI.jpg",
+    "static/images/BankLogo/eastwest.jpg"
+  ],
+  "accepted_logo_count": 12,
+  "current_logos": [
+    {
+      "path": "static/images/BankLogo/12_ChinaBankingCorp.jpg",
+      "sha256": "39572d1fa75fccb27d084d09468c47cc9251ecc222425a329f27a7d573517cfc",
+      "current_sha256": "39572d1fa75fccb27d084d09468c47cc9251ecc222425a329f27a7d573517cfc"
+    },
+    {
+      "path": "static/images/BankLogo/16_EastWestBank.jpg",
+      "sha256": "59d8cdf100047b6e914c94ff38652e34cdbc7542f43d18e295a682bf80809ad4",
+      "current_sha256": "59d8cdf100047b6e914c94ff38652e34cdbc7542f43d18e295a682bf80809ad4"
+    },
+    {
+      "path": "static/images/BankLogo/1_ASENSO.png",
+      "sha256": "44c5df76ff0a26eb1b5116d8940141bd114dd44b8d5e2e99ae49feefd2136d45",
+      "current_sha256": "44c5df76ff0a26eb1b5116d8940141bd114dd44b8d5e2e99ae49feefd2136d45"
+    },
+    {
+      "path": "static/images/BankLogo/20_LandBank.jpg",
+      "sha256": "b11520b038b332e0914da2569ebb54ee53eaf5ebcc1d16339d8a1afc3e326e53",
+      "current_sha256": "b11520b038b332e0914da2569ebb54ee53eaf5ebcc1d16339d8a1afc3e326e53"
+    },
+    {
+      "path": "static/images/BankLogo/23_Metrobank.png",
+      "sha256": "dda4a16ec204647bf4a5c0e7d74a6117f1a39d20193322fddbea0a7cd5584bec",
+      "current_sha256": "dda4a16ec204647bf4a5c0e7d74a6117f1a39d20193322fddbea0a7cd5584bec"
+    },
+    {
+      "path": "static/images/BankLogo/26_PhilippineNationalBank.png",
+      "sha256": "7e62a49c187dd330bc700abde6ff59fdeebccacb7a84e3bae47fa8e5c8399a72",
+      "current_sha256": "7e62a49c187dd330bc700abde6ff59fdeebccacb7a84e3bae47fa8e5c8399a72"
+    },
+    {
+      "path": "static/images/BankLogo/2_AsiaUnitedBank.png",
+      "sha256": "d37beec23db1ebe828824e2129746f5c785dde229fd4e3c361b1dc49bdc13df0",
+      "current_sha256": "d37beec23db1ebe828824e2129746f5c785dde229fd4e3c361b1dc49bdc13df0"
+    },
+    {
+      "path": "static/images/BankLogo/31_RCBC.jpg",
+      "sha256": "cae9d4502d31b08b3c04cf39e63c045e3c972126251eda6c56a988aff0d1a949",
+      "current_sha256": "cae9d4502d31b08b3c04cf39e63c045e3c972126251eda6c56a988aff0d1a949"
+    },
+    {
+      "path": "static/images/BankLogo/41_SecurityBank.jpeg",
+      "sha256": "f4d2ad4c0dfd55f05972608780fa635d77b2baccb69de1821f423c26cda93761",
+      "current_sha256": "f4d2ad4c0dfd55f05972608780fa635d77b2baccb69de1821f423c26cda93761"
+    },
+    {
+      "path": "static/images/BankLogo/4_BankofCommerce.jpg",
+      "sha256": "d290964ba2e2d72da121c18ca39f131e209abcc311934c92913ae4babaf132ee",
+      "current_sha256": "d290964ba2e2d72da121c18ca39f131e209abcc311934c92913ae4babaf132ee"
+    },
+    {
+      "path": "static/images/BankLogo/7_BDOUnibank.png",
+      "sha256": "b6767c0ec69265789908781cfa18a696538547da998099e5876b0d35b1cccf30",
+      "current_sha256": "b6767c0ec69265789908781cfa18a696538547da998099e5876b0d35b1cccf30"
+    },
+    {
+      "path": "static/images/BankLogo/9_BPI.jpg",
+      "sha256": "d575e68e62b66aaac58155eda0a6c956ae13e4ba43f99e88bc1ad54c1e389d2b",
+      "current_sha256": "d575e68e62b66aaac58155eda0a6c956ae13e4ba43f99e88bc1ad54c1e389d2b"
+    }
+  ],
+  "historical_names_not_in_accepted_baseline": [
+    "static/images/BankLogo/eastwest.jpg"
+  ],
+  "historical_content_rename_not_asserted": true
+}

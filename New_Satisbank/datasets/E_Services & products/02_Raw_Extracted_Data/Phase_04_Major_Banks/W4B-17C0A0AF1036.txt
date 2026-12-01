@@ -1,0 +1,34 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_020_gap_sources.txt SHA256: dcc44222cb8031e8f103308f2e587b8bfddb76dc7e72eb05cb46168e3d62c5c1
+AUB • Deposit Products • Current Account (https://www.aub.com.ph/deposit/current)
+citeturn101search0 [wordlim: 200] Crawled: last month;   * An interest-earning checking account that maximizes the power of accountholder's funds by earning interest while checks are issued and comes with other banking convenience not offered by traditional checking accounts. ... Minimum Initial Deposit  | N.A. ... Fund Access  | Check Issuance, ATM, Internet* and Mobile Banking*
+
+## Current Account
+
+* * *
+
+Account Opening Requirements
+Terms And Conditions
+Fees and Charges
+Data Privacy Consent Form
+
+### Preferred Peso Checking
+
+#### Description:
+
+  * An interest-earning checking account that maximizes the power of accountholder's funds by earning interest while checks are issued and comes with other banking convenience not offered by traditional checking accounts.
+  * Transactions can be done via over the counter or through ATM
+  * Uses passbook to monitor transactions.
+  * Deposits are insured by PDIC up to P1,000,000 per depositor.
+Details  | Terms
+--- | ---
+Minimum Initial Deposit  | N.A.
+Minimum Maintaining Balance (ADB)  | Personal: Php 10,000 / Corporate: Php 15,000
+Interest Earning Balance (ADB)  | Php 500,000
+Interest Rate  | 0.100% p.a.
+Withholding Tax  | 20%
+Term/Repricing Cycle  | N.A.
+Interest Credited  | Quarterly
+Fund Access  | Check Issuance, ATM, Internet* and Mobile Banking*
+Transaction Record  | Passbook and e-Statement of Account
+Age Requirement  | At least 18 y/o
+Daily ATM Withdrawal Limit  | Php50,000 per day

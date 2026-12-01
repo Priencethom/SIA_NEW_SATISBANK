@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.eastwestbanker.com/help-and-support-center/deposit/interest-rates",
+  "Bank_IDs": [
+    "SB-016"
+  ],
+  "Source_Keys": [
+    "P4|S4-25DDEE637FDF"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "1d6366178c6502fb9f22af0d1faf0f4a82a6243eaf06a3cde150f5402d293399"
+  ],
+  "Evidence_ID": "HTTP10-25DDEE637FDFD036",
+  "Access_UTC": "2026-11-29T10:27:43.142211+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.eastwestbanker.com/help-and-support-center/deposit/interest-rates",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:12:43 GMT",
+  "HTTP_ETag": "\"1795947163\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-25DDEE637FDFD036.html",
+  "Archive_SHA256": "5ae14e3bca55cffffc115c271d64be29b7aab44a63521b57c8db123680204f6e",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-25DDEE637FDFD036.txt",
+  "Text_SHA256": "047d3bc661c2e8ab57d938e7e575da01c41c5b8c7e33869b3c081299c82f91d9",
+  "Bytes": 207494,
+  "Text_Characters": 17851,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

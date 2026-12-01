@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.metrobank.com.ph/personal/accounts/savings/us-pensioner-savings-account",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [
+    "P4|S4-7AD3E4F5FE8E"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "c34e0599fd22d1db023ed5b032087e6f4c6d7c20d22a411ec95bfe864c31e612"
+  ],
+  "Evidence_ID": "HTTP10-7AD3E4F5FE8E0931",
+  "Access_UTC": "2026-11-29T10:28:15.825028+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/personal/accounts/savings/us-pensioner-savings-account",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"10vux25gfuh2lod\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-7AD3E4F5FE8E0931.html",
+  "Archive_SHA256": "266f5c854d8420e02f9aed7c1ee3ff54c12bf5f89f8ce9338f75b80881233bda",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-7AD3E4F5FE8E0931.txt",
+  "Text_SHA256": "49ed84e24d7caa6786bbdb50c0bd24e535390e6da56ed6a198104a367cac0bf1",
+  "Bytes": 121410,
+  "Text_Characters": 43901,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

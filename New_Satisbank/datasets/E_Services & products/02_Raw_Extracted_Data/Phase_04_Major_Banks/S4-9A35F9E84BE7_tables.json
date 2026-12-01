@@ -1,0 +1,50 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Features",
+    "Rows": [
+      [
+        "Regular Bikes",
+        "Second - Hand Units",
+        "TODA",
+        "Non - Conventional",
+        "AYALA / GG Program"
+      ],
+      [
+        "Minimum downpayment of 5% on selected units",
+        "Minimum downpayment of 8% based on ROPA price",
+        "Minimum downpayment of 5%",
+        "Minimum downpayment of 10%",
+        "No minimum downpayment required"
+      ],
+      [
+        "Loan Amount up to PHP 400k",
+        "Loan Amount up to PHP 200K",
+        "Loan Amount up to PHP 200K",
+        "Loan Amount up to PHP 300K",
+        "Loan Amount up to PHP 400k"
+      ],
+      [
+        "Loan term of 12, 24 and 36 months",
+        "Loan term of 12, 24 and 36 months",
+        "Loan term of 12, 24 and 36 months",
+        "Loan term of 12, 24, 36 and 48 months",
+        "Loan term of 12, 24 and 36 months"
+      ],
+      [
+        "Units below 250cc",
+        "Units below 250cc",
+        "",
+        "",
+        "Units below 250cc"
+      ],
+      [
+        "",
+        "Bank REPO inventory only",
+        "",
+        "",
+        ""
+      ]
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "tests": 12,
+  "passed": 12,
+  "failed": 0,
+  "skipped": 0,
+  "cases": [
+    {
+      "case": "stabilization_tests.StabilizationTests.test_analytics_calculations",
+      "status": "passed",
+      "elapsed_ms": 405.66890011541545
+    },
+    {
+      "case": "stabilization_tests.StabilizationTests.test_demo_reset_disabled_for_ordinary_account",
+      "status": "passed",
+      "elapsed_ms": 254.0702000260353
+    },
+    {
+      "case": "stabilization_tests.StabilizationTests.test_existing_and_prospective_complete_workflow",
+      "status": "passed",
+      "elapsed_ms": 746.1827001534402
+    },
+    {
+      "case": "stabilization_tests.StabilizationTests.test_financial_fee_conditions_and_missing_values",
+      "status": "passed",
+      "elapsed_ms": 142.6323999185115
+    },
+    {
+      "case": "stabilization_tests.StabilizationTests.test_foreign_keys_and_primary_keys",
+      "status": "passed",
+      "elapsed_ms": 161.7036999668926
+    },
+    {
+      "case": "stabilization_tests.StabilizationTests.test_password_hash_and_invalid_registration",
+      "status": "passed",
+      "elapsed_ms": 259.32150008156896
+    },
+    {
+      "case": "stabilization_tests.StabilizationTests.test_preference_transaction_failure",
+      "status": "passed",
+      "elapsed_ms": 166.18789988569915
+    },
+    {
+      "case": "stabilization_tests.StabilizationTests.test_session_fixation_revocation_and_expiry",
+      "status": "passed",
+      "elapsed_ms": 331.5894000697881
+    },
+    {
+      "case": "stabilization_tests.StabilizationTests.test_sql_injection_xss_and_cache",
+      "status": "passed",
+      "elapsed_ms": 418.7628999352455
+    },
+    {
+      "case": "stabilization_tests.StabilizationTests.test_unicode_csrf_and_duplicate_rating",
+      "status": "passed",
+      "elapsed_ms": 154.86179990693927
+    },
+    {
+      "case": "test_auth.AuthIntegration.test_full_flow",
+      "status": "passed",
+      "elapsed_ms": 925.6266001611948
+    },
+    {
+      "case": "startup_tests.StartupTests.test_python_app_py_entrypoint",
+      "status": "passed",
+      "elapsed_ms": 1258.5670999251306
+    }
+  ]
+}

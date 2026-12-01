@@ -1,0 +1,7 @@
+Measure,Numerator,Denominator,Percentage,Phase10,Meaning
+Publication category links — live,456,517,0.8820116054158608,0.8820116054158608,Live unchanged; 61 publication categories remain NULL.
+Publication category links — proposal,496,517,0.9593810444874274,0.9593810444874274,"40 existing-category proposals pending; no invented increase. 32 High,8 Medium,21 unresolved."
+All live rate product links,120,455,0.26373626373626374,0.26373626373626374,No legacy mapping writes.
+All live fee product links,385,558,0.6899641577060932,0.6899641577060932,109 bank/rail/channel rows have no applicable product ID; applicable denominator449.
+Targeted product IDs with same-bank native identities,59,59,1,,"All59 are existing IDs, not invented products."
+Targeted rate product identity links,31,31,1.0,,Identity linkage does not verify terms/dates.

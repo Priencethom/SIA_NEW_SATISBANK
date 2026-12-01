@@ -1,0 +1,35 @@
+{
+  "URL": "https://pbb.com.ph/products-services/loans",
+  "Bank_IDs": [
+    "SB-025"
+  ],
+  "Source_Keys": [
+    "P4|S4-6FCE0301CA01"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "ead11767c0de0a3444fb87243c64478b0c16832adabb48685bb7fd339a75e4ae"
+  ],
+  "Evidence_ID": "HTTP10-6FCE0301CA01767B",
+  "Access_UTC": "2026-11-29T10:28:19.552878+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://pbb.com.ph/products-services/loans",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-6FCE0301CA01767B.html",
+  "Archive_SHA256": "353857712212efb18ed63e7b76a926bd2565e9ea51387ba96a8360131f4b3573",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-6FCE0301CA01767B.txt",
+  "Text_SHA256": "90b75c8253562b190327f62b62d9cf457c9845c9ac2e4152372ab05d2480bdbc",
+  "Bytes": 454654,
+  "Text_Characters": 168858,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

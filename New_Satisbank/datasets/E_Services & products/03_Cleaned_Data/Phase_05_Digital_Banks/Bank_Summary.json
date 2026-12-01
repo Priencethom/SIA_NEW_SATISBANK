@@ -1,0 +1,62 @@
+[
+  {
+    "Bank_ID": "SB-044",
+    "Bank_Name": "GoTyme Bank Corporation",
+    "Product_Count": 4,
+    "Rate_Count": 2,
+    "Fee_Count": 6,
+    "Requirement_Cells_Captured": 10,
+    "Requirement_Denominator": 15,
+    "Capture_Not_Completeness": "Includes historical, conditional and conflicted evidence; not a verification score"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Bank_Name": "Maya Bank, Inc.",
+    "Product_Count": 9,
+    "Rate_Count": 26,
+    "Fee_Count": 9,
+    "Requirement_Cells_Captured": 14,
+    "Requirement_Denominator": 15,
+    "Capture_Not_Completeness": "Includes historical, conditional and conflicted evidence; not a verification score"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Bank_Name": "Overseas Filipino Bank, Inc.",
+    "Product_Count": 3,
+    "Rate_Count": 10,
+    "Fee_Count": 11,
+    "Requirement_Cells_Captured": 9,
+    "Requirement_Denominator": 15,
+    "Capture_Not_Completeness": "Includes historical, conditional and conflicted evidence; not a verification score"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Bank_Name": "Tonik Digital Bank, Inc.",
+    "Product_Count": 6,
+    "Rate_Count": 18,
+    "Fee_Count": 11,
+    "Requirement_Cells_Captured": 15,
+    "Requirement_Denominator": 15,
+    "Capture_Not_Completeness": "Includes historical, conditional and conflicted evidence; not a verification score"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Bank_Name": "Union Digital Bank",
+    "Product_Count": 6,
+    "Rate_Count": 31,
+    "Fee_Count": 7,
+    "Requirement_Cells_Captured": 12,
+    "Requirement_Denominator": 15,
+    "Capture_Not_Completeness": "Includes historical, conditional and conflicted evidence; not a verification score"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Bank_Name": "UNObank, Inc.",
+    "Product_Count": 4,
+    "Rate_Count": 20,
+    "Fee_Count": 10,
+    "Requirement_Cells_Captured": 14,
+    "Requirement_Denominator": 15,
+    "Capture_Not_Completeness": "Includes historical, conditional and conflicted evidence; not a verification score"
+  }
+]

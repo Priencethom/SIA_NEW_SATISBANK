@@ -1,0 +1,680 @@
+{
+  "Counts": {
+    "sb_stage_products": 116,
+    "sb_stage_rates": 362,
+    "sb_stage_fees": 96,
+    "sb_operational_products": 0,
+    "sb_operational_rates": 0,
+    "sb_operational_fees": 0,
+    "sb_source_files": 58
+  },
+  "Taxonomy": [
+    {
+      "service_id": "SVC_AUTO_LOAN",
+      "service_code": "AUTO_LOAN",
+      "service_name": "Auto Loans"
+    },
+    {
+      "service_id": "SVC_BUSINESS_LOAN",
+      "service_code": "BUSINESS_LOAN",
+      "service_name": "Business Loans"
+    },
+    {
+      "service_id": "SVC_CHECKING",
+      "service_code": "CHECKING",
+      "service_name": "Checking Accounts"
+    },
+    {
+      "service_id": "SVC_CREDIT_CARD",
+      "service_code": "CREDIT_CARD",
+      "service_name": "Credit Cards"
+    },
+    {
+      "service_id": "SVC_DEBIT_CARD",
+      "service_code": "DEBIT_CARD",
+      "service_name": "Debit Cards"
+    },
+    {
+      "service_id": "SVC_DIGITAL_BANKING",
+      "service_code": "DIGITAL_BANKING",
+      "service_name": "Digital Banking"
+    },
+    {
+      "service_id": "SVC_HOUSING_LOAN",
+      "service_code": "HOUSING_LOAN",
+      "service_name": "Housing Loans"
+    },
+    {
+      "service_id": "SVC_INSURANCE",
+      "service_code": "INSURANCE",
+      "service_name": "Insurance"
+    },
+    {
+      "service_id": "SVC_INVESTMENT",
+      "service_code": "INVESTMENT",
+      "service_name": "Investments"
+    },
+    {
+      "service_id": "SVC_MICROFINANCE",
+      "service_code": "MICROFINANCE",
+      "service_name": "Microfinance"
+    },
+    {
+      "service_id": "SVC_MOBILE_BANKING",
+      "service_code": "MOBILE_BANKING",
+      "service_name": "Mobile Banking"
+    },
+    {
+      "service_id": "SVC_ONLINE_BANKING",
+      "service_code": "ONLINE_BANKING",
+      "service_name": "Online Banking"
+    },
+    {
+      "service_id": "SVC_OTHER",
+      "service_code": "OTHER",
+      "service_name": "Other Banking Services"
+    },
+    {
+      "service_id": "SVC_PERSONAL_LOAN",
+      "service_code": "PERSONAL_LOAN",
+      "service_name": "Personal Loans"
+    },
+    {
+      "service_id": "SVC_REMITTANCE",
+      "service_code": "REMITTANCE",
+      "service_name": "Remittance Services"
+    },
+    {
+      "service_id": "SVC_SAVINGS",
+      "service_code": "SAVINGS",
+      "service_name": "Savings Accounts"
+    },
+    {
+      "service_id": "SVC_TIME_DEPOSIT",
+      "service_code": "TIME_DEPOSIT",
+      "service_name": "Time Deposits"
+    }
+  ],
+  "Existing_Products": [
+    {
+      "product_id": null,
+      "bank_id": "SB-002",
+      "product_name": "Asia United Bank — Salary Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-002",
+      "product_name": "Asia United Bank — Auto Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-002",
+      "product_name": "Asia United Bank — Housing or Home Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-002",
+      "product_name": "Asia United Bank — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-002",
+      "product_name": "Asia United Bank — Trade Finance (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-004",
+      "product_name": "Bank of Commerce — Salary Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-004",
+      "product_name": "Bank of Commerce — Auto Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-004",
+      "product_name": "Bank of Commerce — Housing or Home Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-004",
+      "product_name": "Bank of Commerce — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-004",
+      "product_name": "Bank of Commerce — Credit Card Cash Installment (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-006",
+      "product_name": "BDO Network Bank — Personal Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-006",
+      "product_name": "BDO Network Bank — Auto Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-006",
+      "product_name": "BDO Network Bank — Housing or Home Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-006",
+      "product_name": "BDO Network Bank — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-006",
+      "product_name": "BDO Network Bank — OFW Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-007",
+      "product_name": "BDO Unibank — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-009",
+      "product_name": "BPI — Personal Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-009",
+      "product_name": "BPI — Housing or Home Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-009",
+      "product_name": "BPI — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-009",
+      "product_name": "BPI — Microfinance Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-009",
+      "product_name": "BPI — Credit Card Cash Installment (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-011",
+      "product_name": "China Bank Savings — Personal Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-011",
+      "product_name": "China Bank Savings — Salary Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-011",
+      "product_name": "China Bank Savings — Pension Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-011",
+      "product_name": "China Bank Savings — Teacher's Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-011",
+      "product_name": "China Bank Savings — Auto Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-011",
+      "product_name": "China Bank Savings — Housing or Home Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-011",
+      "product_name": "China Bank Savings — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-012",
+      "product_name": "China Banking Corp. — Auto Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-012",
+      "product_name": "China Banking Corp. — Housing or Home Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-012",
+      "product_name": "China Banking Corp. — Credit Card Cash Installment (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-013",
+      "product_name": "City Savings Bank — Salary Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-013",
+      "product_name": "City Savings Bank — Pension Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-013",
+      "product_name": "City Savings Bank — Teacher's Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-013",
+      "product_name": "City Savings Bank — Motorcycle Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-016",
+      "product_name": "EastWest Bank — Personal Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-016",
+      "product_name": "EastWest Bank — Auto Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-016",
+      "product_name": "EastWest Bank — Housing or Home Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-016",
+      "product_name": "EastWest Bank — Microfinance Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-017",
+      "product_name": "FICOBank — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-017",
+      "product_name": "FICOBank — Agricultural Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-017",
+      "product_name": "FICOBank — Microfinance Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-020",
+      "product_name": "Land Bank of the Philippines — Housing or Home Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-020",
+      "product_name": "Land Bank of the Philippines — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-020",
+      "product_name": "Land Bank of the Philippines — Agricultural Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-021",
+      "product_name": "Malayan Bank — Personal Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-021",
+      "product_name": "Malayan Bank — Secured Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-021",
+      "product_name": "Malayan Bank — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-022",
+      "product_name": "Maybank Philippines — Personal Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-022",
+      "product_name": "Maybank Philippines — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-023",
+      "product_name": "Metrobank — Personal Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-023",
+      "product_name": "Metrobank — Auto Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-023",
+      "product_name": "Metrobank — Housing or Home Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-026",
+      "product_name": "Philippine National Bank — Trade Finance (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-027",
+      "product_name": "Philtrust Bank — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-028",
+      "product_name": "Producers Bank — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-029",
+      "product_name": "PSBank — Auto Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-029",
+      "product_name": "PSBank — Housing or Home Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-029",
+      "product_name": "PSBank — Secured Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-029",
+      "product_name": "PSBank — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-030",
+      "product_name": "Queen City Development Bank — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-031",
+      "product_name": "RCBC — Personal Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-031",
+      "product_name": "RCBC — Auto Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-031",
+      "product_name": "RCBC — Microfinance Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-039",
+      "product_name": "Rural Bank of Mangaldan — Business Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-039",
+      "product_name": "Rural Bank of Mangaldan — Agricultural Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-039",
+      "product_name": "Rural Bank of Mangaldan — Microfinance Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-041",
+      "product_name": "Security Bank — Personal Loan (Category Disclosure)"
+    },
+    {
+      "product_id": null,
+      "bank_id": "SB-041",
+      "product_name": "Security Bank — Credit Card Cash Installment (Category Disclosure)"
+    },
+    {
+      "product_id": "PRD-0001",
+      "bank_id": "SB-007",
+      "product_name": "Peso Savings Accounts"
+    },
+    {
+      "product_id": "PRD-0002",
+      "bank_id": "SB-007",
+      "product_name": "Unnamed / Unspecified Product"
+    },
+    {
+      "product_id": "PRD-0003",
+      "bank_id": "SB-007",
+      "product_name": "Secured Credit Card"
+    },
+    {
+      "product_id": "PRD-0004",
+      "bank_id": "SB-023",
+      "product_name": "Regular Savings Account with Debit Card"
+    },
+    {
+      "product_id": "PRD-0005",
+      "bank_id": "SB-023",
+      "product_name": "Personal Loan"
+    },
+    {
+      "product_id": "PRD-0006",
+      "bank_id": "SB-023",
+      "product_name": "Metrobank M Free Card"
+    },
+    {
+      "product_id": "PRD-0007",
+      "bank_id": "SB-009",
+      "product_name": "BPI #SaveUp (Save-Up) Savings Account"
+    },
+    {
+      "product_id": "PRD-0008",
+      "bank_id": "SB-009",
+      "product_name": "BPI Personal Loan (Regular Loan)"
+    },
+    {
+      "product_id": "PRD-0009",
+      "bank_id": "SB-009",
+      "product_name": "BPI Rewards Card"
+    },
+    {
+      "product_id": "PRD-0010",
+      "bank_id": "SB-026",
+      "product_name": "Unnamed / Unspecified Product"
+    },
+    {
+      "product_id": "PRD-0011",
+      "bank_id": "SB-026",
+      "product_name": "Personal Loan"
+    },
+    {
+      "product_id": "PRD-0012",
+      "bank_id": "SB-026",
+      "product_name": "PNB Visa Classic"
+    },
+    {
+      "product_id": "PRD-0013",
+      "bank_id": "SB-020",
+      "product_name": "Savings Account with ATM Access"
+    },
+    {
+      "product_id": "PRD-0014",
+      "bank_id": "SB-020",
+      "product_name": "Unnamed / Unspecified Product"
+    },
+    {
+      "product_id": "PRD-0015",
+      "bank_id": "SB-020",
+      "product_name": "LANDBANK Classic Credit Card"
+    },
+    {
+      "product_id": "PRD-0016",
+      "bank_id": "SB-031",
+      "product_name": "RCBC Basic Savings"
+    },
+    {
+      "product_id": "PRD-0017",
+      "bank_id": "SB-031",
+      "product_name": "Personal Loan"
+    },
+    {
+      "product_id": "PRD-0018",
+      "bank_id": "SB-031",
+      "product_name": "Unnamed / Unspecified Product"
+    },
+    {
+      "product_id": "PRD-0019",
+      "bank_id": "SB-041",
+      "product_name": "Easy Savings Account"
+    },
+    {
+      "product_id": "PRD-0020",
+      "bank_id": "SB-041",
+      "product_name": "Personal Loan / Ready Cash"
+    },
+    {
+      "product_id": "PRD-0021",
+      "bank_id": "SB-041",
+      "product_name": "Security Bank Wave Mastercard"
+    },
+    {
+      "product_id": "PRD-0022",
+      "bank_id": "SB-012",
+      "product_name": "CBC ATM Savings"
+    },
+    {
+      "product_id": "PRD-0023",
+      "bank_id": "SB-012",
+      "product_name": "Unnamed / Unspecified Product"
+    },
+    {
+      "product_id": "PRD-0024",
+      "bank_id": "SB-012",
+      "product_name": "China Bank Credit Cards (Cash Installment terms)"
+    },
+    {
+      "product_id": "PRD-0025",
+      "bank_id": "SB-004",
+      "product_name": "Savings Account with ATM Debit Card"
+    },
+    {
+      "product_id": "PRD-0026",
+      "bank_id": "SB-004",
+      "product_name": "Salary Loan"
+    },
+    {
+      "product_id": "PRD-0027",
+      "bank_id": "SB-004",
+      "product_name": "BankCom Classic Mastercard"
+    },
+    {
+      "product_id": "PRD-0028",
+      "bank_id": "SB-027",
+      "product_name": "Unnamed / Unspecified Product"
+    },
+    {
+      "product_id": "PRD-0029",
+      "bank_id": "SB-027",
+      "product_name": "Personal Loans"
+    },
+    {
+      "product_id": "PRD-0030",
+      "bank_id": "SB-027",
+      "product_name": "Unnamed / Unspecified Product"
+    },
+    {
+      "product_id": "PRD-0031",
+      "bank_id": "SB-044",
+      "product_name": "Go Save"
+    },
+    {
+      "product_id": "PRD-0032",
+      "bank_id": "SB-045",
+      "product_name": "Maya Savings"
+    },
+    {
+      "product_id": "PRD-0033",
+      "bank_id": "SB-045",
+      "product_name": "Time Deposit Plus"
+    },
+    {
+      "product_id": "PRD-0034",
+      "bank_id": "SB-045",
+      "product_name": "Personal Goals"
+    },
+    {
+      "product_id": "PRD-0035",
+      "bank_id": "SB-047",
+      "product_name": "Tonik Account and Stashes (Solo / Group)"
+    },
+    {
+      "product_id": "PRD-0036",
+      "bank_id": "SB-047",
+      "product_name": "Tonik Time Deposit"
+    },
+    {
+      "product_id": "PRD-0037",
+      "bank_id": "SB-047",
+      "product_name": "Tonik Shop Installment Loan"
+    },
+    {
+      "product_id": "PRD-0038",
+      "bank_id": "SB-047",
+      "product_name": "Tonik Credit Builder Loan"
+    },
+    {
+      "product_id": "PRD-0039",
+      "bank_id": "SB-048",
+      "product_name": "UD Save"
+    },
+    {
+      "product_id": "PRD-0040",
+      "bank_id": "SB-048",
+      "product_name": "UD Time Deposit"
+    },
+    {
+      "product_id": "PRD-0041",
+      "bank_id": "SB-046",
+      "product_name": "OFBank Debit Card Savings (Regular / Visa Debit)"
+    },
+    {
+      "product_id": "PRD-0042",
+      "bank_id": "SB-049",
+      "product_name": "#UNOready"
+    },
+    {
+      "product_id": "PRD-0043",
+      "bank_id": "SB-049",
+      "product_name": "#UNOboost"
+    },
+    {
+      "product_id": "PRD-0044",
+      "bank_id": "SB-049",
+      "product_name": "#UNOearn"
+    },
+    {
+      "product_id": "PRD-0045",
+      "bank_id": "SB-006",
+      "product_name": "2-Year Time Deposit"
+    },
+    {
+      "product_id": "PRD-0046",
+      "bank_id": "SB-013",
+      "product_name": "Power Savings"
+    },
+    {
+      "product_id": "PRD-0047",
+      "bank_id": "SB-007",
+      "product_name": "Peso Time Deposit"
+    }
+  ]
+}

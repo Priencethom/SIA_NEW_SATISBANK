@@ -1,0 +1,8 @@
+{
+  "role": "post_deployment",
+  "baseline_file": "database/services_products_phase09/validation/pre_deployment_20261129T095650Z_16e01f87.json",
+  "baseline_sha256": "f4aa72a24b8d4ecc21d08033b1fa8cf6dcb61ef600d306c54dfca5af8896b97e",
+  "backup": ".local-backups/services_products_phase09/pre_deployment_20261129T095650Z_16e01f87.dpapi",
+  "backup_sha256": "df4a34be58f9a838ba2f19309f681ec88049f29daeb1189249169df8f2590f24",
+  "captured_utc": "2026-11-29T09:56:51.183365+00:00"
+}

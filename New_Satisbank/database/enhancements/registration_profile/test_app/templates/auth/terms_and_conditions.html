@@ -1,0 +1,72 @@
+{# Terms of use, grouped into readable document sections. #}
+{% extends 'auth/base_auth.html' %}
+{% block page_css %}
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/auth/legal.css') }}">
+{% endblock %}
+
+{% block heading %}
+    Terms and Conditions
+{% endblock %}
+
+{% block subtitle %}
+    SatisBank 2.0 ? Academic demonstration
+{% endblock %}
+
+{% block content %}
+    <article class="soft-card legal-document">
+        <section>
+            <h3>Introduction and purpose</h3>
+            <p>
+                SatisBank 2.0 is an academic banking comparison, customer satisfaction analytics, and recommendation project for local demonstration. By creating an account, you agree to use it responsibly.
+            </p>
+        </section>
+        <section>
+            <h3>Academic demonstration</h3>
+            <p>
+                SatisBank is not a banking institution, does not process financial transactions, and does not provide professional financial advice. Information and recommendations are provided for informational purposes only.
+            </p>
+        </section>
+        <section>
+            <h3>Eligibility and account responsibilities</h3>
+            <p>
+                Use demonstration data and provide accurate account information where appropriate. Keep your password private and sign out on shared devices. Do not use another person?s account or enter sensitive banking credentials.
+            </p>
+        </section>
+        <section>
+            <h3>Acceptable use</h3>
+            <p>
+                Do not attempt unauthorized access, interfere with the system, upload malicious content, or misuse information about others. Guest access is limited to public information features; personal features require an account.
+            </p>
+        </section>
+        <section>
+            <h3>Banking information and limitations</h3>
+            <p>
+                Bank information may be incomplete or outdated. Verified satisfaction results and confirmed branch locations are currently unavailable. Synthetic Analytics is explicitly labeled and separately activated. Recommendations do not guarantee suitability, bank performance, or safety. Verify details with the bank and seek qualified advice before making financial decisions.
+            </p>
+        </section>
+        <section>
+            <h3>Data usage</h3>
+            <p>
+                Account and preference information is used as described in the Privacy Policy. Onboarding answers represent personal preferences and are not customer satisfaction scores.
+            </p>
+        </section>
+        <section>
+            <h3>Intellectual property</h3>
+            <p>
+                Respect the rights associated with project content, bank names, logos, datasets, and third-party libraries. Bank identification does not imply endorsement.
+            </p>
+        </section>
+        <section>
+            <h3>Changes and contact</h3>
+            <p>
+                The project team may update these terms as the academic system changes. Review this page before continued use. Contact the project operator through your existing academic communication channel; no public support address has been configured.
+            </p>
+        </section>
+    </article>
+    <a class="button secondary" href="{{ url_for('register') }}">
+        Back to Registration
+    </a>
+    <a class="button secondary" href="{{ url_for('login') }}">
+        Back to Login
+    </a>
+{% endblock %}

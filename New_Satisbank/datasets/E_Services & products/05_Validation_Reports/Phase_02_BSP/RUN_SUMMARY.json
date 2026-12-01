@@ -1,0 +1,71 @@
+{
+  "bda_rows": 172,
+  "demand_rows": 159,
+  "transfer_rows": 111,
+  "transfer_cells": 444,
+  "card_rows": 26,
+  "card_cells": 468,
+  "unmatched_names": 375,
+  "staged_counts": {
+    "dated_BDA_list_evidence": 19,
+    "dated_demand_regulatory_evidence": 16,
+    "dated_nonconflicting_transfer_evidence": 130
+  },
+  "passes": 33,
+  "fails": 0,
+  "sheets": 21,
+  "metrics": [
+    {
+      "Dataset": "BDA products",
+      "Records": 172,
+      "Matched_Records": 20,
+      "Canonical_Banks": 20,
+      "Denominator": 49,
+      "Bank_Coverage": 0.40816326530612246,
+      "Dated_Nonconflicting_Matched": 19,
+      "Existing_Product_ID_Links": 0,
+      "Provenance_Coverage": 1,
+      "Current_Financial_Verification_Rate": null,
+      "Definition": "Bank evidence coverage, not completion of all Phase 1 fields; dated snapshots not current tariff guarantee"
+    },
+    {
+      "Dataset": "Demand regulatory listing",
+      "Records": 159,
+      "Matched_Records": 16,
+      "Canonical_Banks": 16,
+      "Denominator": 49,
+      "Bank_Coverage": 0.32653061224489793,
+      "Dated_Nonconflicting_Matched": 16,
+      "Existing_Product_ID_Links": 0,
+      "Provenance_Coverage": 1,
+      "Current_Financial_Verification_Rate": null,
+      "Definition": "Bank evidence coverage, not completion of all Phase 1 fields; dated snapshots not current tariff guarantee"
+    },
+    {
+      "Dataset": "Transfer fee cells",
+      "Records": 444,
+      "Matched_Records": 136,
+      "Canonical_Banks": 29,
+      "Denominator": 49,
+      "Bank_Coverage": 0.5918367346938775,
+      "Dated_Nonconflicting_Matched": 130,
+      "Existing_Product_ID_Links": 0,
+      "Provenance_Coverage": 1,
+      "Current_Financial_Verification_Rate": null,
+      "Definition": "Bank evidence coverage, not completion of all Phase 1 fields; dated snapshots not current tariff guarantee"
+    },
+    {
+      "Dataset": "Undated card cells",
+      "Records": 468,
+      "Matched_Records": 338,
+      "Canonical_Banks": 13,
+      "Denominator": 49,
+      "Bank_Coverage": 0.2653061224489796,
+      "Dated_Nonconflicting_Matched": 0,
+      "Existing_Product_ID_Links": 0,
+      "Provenance_Coverage": 1,
+      "Current_Financial_Verification_Rate": null,
+      "Definition": "Bank evidence coverage, not completion of all Phase 1 fields; dated snapshots not current tariff guarantee"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "URL": "https://www.bpi.com.ph/sme-banking/loans/property-acquisition-loan",
+  "Bank_IDs": [
+    "SB-009"
+  ],
+  "Source_Keys": [
+    "P4|S4-E6919CE70D4F"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "c94c5857015a2b305fe772d842577ec8a2be67c058135ccda99f9741e99cd312"
+  ],
+  "Evidence_ID": "A10-E6919CE70D4FAF60",
+  "Access_UTC": "2026-11-29T10:28:28.229051+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bpi.com.ph/sme-banking/loans/property-acquisition-loan",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:28:29 GMT",
+  "HTTP_ETag": "W/\"3c513-66167c11994f9\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-E6919CE70D4FAF60.html",
+  "Archive_SHA256": "c94c5857015a2b305fe772d842577ec8a2be67c058135ccda99f9741e99cd312",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-E6919CE70D4FAF60.txt",
+  "Text_SHA256": "5aeae04a4faed59a3c8a744dfa953c6b3873e0d0b0634603d38713d752e2ba55",
+  "Bytes": 247059,
+  "Text_Characters": 8007,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-E6919CE70D4FAF60",
+  "Original Phase10 URL": "https://www.bpi.com.ph/sme-banking/loans/property-acquisition-loan"
+}

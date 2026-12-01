@@ -1,0 +1,83 @@
+[
+  {
+    "Table": 1,
+    "Heading": "OFBank Visa Debit Card",
+    "Rows": [
+      [
+        "",
+        ""
+      ],
+      [
+        "Service Charge for falling below the minimum ADB",
+        "P0.00",
+        ""
+      ],
+      [
+        "Required Daily Balance to earn interest",
+        "P500.00",
+        ""
+      ],
+      [
+        "Interest rate (per annum)",
+        "0.05%",
+        ""
+      ],
+      [
+        "Maximum ATM Withdrawal",
+        "P50,000.00 \r\n(per day)",
+        ""
+      ],
+      [
+        "Interbank transfer fee via InstaPay",
+        "P15.00\r\n(per transaction)",
+        ""
+      ],
+      [
+        "Dormancy Fee",
+        "P0.00",
+        ""
+      ],
+      [
+        "PDIC Insurance",
+        "P1,000,000.00\r\n(maximum deposit insurance per depositor)",
+        ""
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Foreign Exchange Rates",
+    "Rows": [
+      [
+        "",
+        "Buying",
+        "Selling"
+      ],
+      [
+        "USD",
+        "63.45",
+        "63.95"
+      ],
+      [
+        "JPY",
+        "0.392748",
+        "0.407553"
+      ],
+      [
+        "EUR",
+        "68.620894",
+        "71.21197"
+      ],
+      [
+        "GBP",
+        "82.018569",
+        "85.115532"
+      ],
+      [
+        "HKD",
+        "8.065008",
+        "8.658127"
+      ]
+    ]
+  }
+]

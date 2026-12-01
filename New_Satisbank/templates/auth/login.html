@@ -1,0 +1,55 @@
+{# Sign-in form, account navigation, and guest access. #}
+{% extends 'auth/base_auth.html' %}
+{% from 'auth/base_auth.html' import field with context %}
+{% block page_css %}
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/auth/login.css') }}">
+{% endblock %}
+
+{% block heading %}
+    Welcome back
+{% endblock %}
+
+{% block subtitle %}
+    Sign in to your SatisBank 2.0 account.
+{% endblock %}
+
+{% block content %}
+    <form method="post" class="soft-card">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        {{ field('email','Email address','email','mail','username') }}
+        {{ field('password','Password','password','lock','current-password') }}
+
+        <!-- Optional persistent session and password recovery navigation. -->
+        <div class="login-options">
+            <label class="check">
+                <input type="checkbox" name="remember">
+                Remember me
+            </label>
+            <a href="{{ url_for('forgot_password') }}">
+                Forgot password?
+            </a>
+        </div>
+        <button class="button primary" type="submit">
+            Sign in
+            <i class="ri-arrow-right-line"></i>
+        </button>
+    </form>
+    <a class="button secondary" href="{{ url_for('register') }}">
+        <i class="ri-user-add-line"></i>
+        Create new account
+    </a>
+    <div class="divider">
+        OR
+    </div>
+    <form method="post" action="{{ url_for('guest') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="button secondary" type="submit">
+            <i class="ri-user-shared-line"></i>
+            Continue as Guest
+        </button>
+    </form>
+    <p class="helper centered">
+        Explore banking insights. Save your preferences with an account.
+    </p>
+    {% include 'components/_quick_tour.html' %}
+{% endblock %}

@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bsp.gov.ph/Regulations/Issuances/2022/CL-2022-077.pdf",
+  "Bank_IDs": [],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-8DEE6D40F9952946",
+  "Access_UTC": "2026-11-29T10:28:42.267845+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bsp.gov.ph/Regulations/Issuances/2022/CL-2022-077.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Wed, 16 Nov 2022 03:29:54 GMT",
+  "HTTP_ETag": "\"{C131598D-EEC8-4BF3-925F-ADBD58F2D6F4},1\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-8DEE6D40F9952946.pdf",
+  "Archive_SHA256": "d462daaf96818e0116fa45bde6b343ae639f8e142b6d39d112e5fa2130980007",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-8DEE6D40F9952946.txt",
+  "Text_SHA256": "57ae061f13197a8623bc96911d2611185ffaa3300238964e8c71ed8fe74a0e89",
+  "Bytes": 263069,
+  "Text_Characters": 1025,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

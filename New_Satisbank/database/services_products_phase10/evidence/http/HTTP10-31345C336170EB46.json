@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.producersbank.com.ph/deposit-2/",
+  "Bank_IDs": [
+    "SB-028"
+  ],
+  "Source_Keys": [
+    "P3|SRC-31345C336170",
+    "P4|SRC-31345C336170"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "663e6e6cd901fc9439909f6e2a5a7ab5fef8b719f41222b926f1279dc9a5160d"
+  ],
+  "Evidence_ID": "HTTP10-31345C336170EB46",
+  "Access_UTC": "2026-11-29T10:28:09.355810+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.producersbank.com.ph/deposit-2/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-31345C336170EB46.html",
+  "Archive_SHA256": "0eaab4dc089fcf935da74dbf75a8b7fe03706b85fd343a5112435fc69a0492de",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-31345C336170EB46.txt",
+  "Text_SHA256": "d689108281bbd8043e2a668b29a799f9305e7007f0e7d22b6181beed06d2cc45",
+  "Bytes": 86725,
+  "Text_Characters": 5660,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,20 @@
+{
+  "URL": "https://tonikbank.com/faq/accounts",
+  "Evidence_ID": "A10-DEB0F7219C969BB7",
+  "Access_UTC": "2026-11-29T11:49:50.490059+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://tonikbank.com/faq/accounts",
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 09:10:48 GMT",
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-DEB0F7219C969BB7.html",
+  "Archive_SHA256": "33503342fb9825dc3453dd97b69325cae0b22c20717fd7547202da32cb74e1c1",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-DEB0F7219C969BB7.txt",
+  "Text_SHA256": "46975c7c28ffd4ab39973e66c13e420ce83a1ac13cbb3e12e654efdf18e7aeea",
+  "Bytes": 231031,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 0
+}

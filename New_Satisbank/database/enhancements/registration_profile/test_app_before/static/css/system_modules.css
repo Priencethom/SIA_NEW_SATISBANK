@@ -1,0 +1,44 @@
+﻿/* Shared module cards retain the existing Inter typography and blue palette. */
+.module-content { padding: 24px; display: grid; gap: 20px; max-width: 1600px; margin: auto; }
+.module-card { min-width: 0; background: #fff; border: 1px solid #dde5ef; border-radius: 16px; padding: 24px; box-shadow: 0 4px 18px #12356708; }
+.module-card h2 { font-size: 20px; margin-bottom: 14px; color: #102954; }
+.module-card h3 { font-size: 16px; margin: 18px 0 10px; }
+.module-card p { line-height: 1.7; margin: 10px 0; overflow-wrap: anywhere; }
+.module-card a { color: #0647c8; text-decoration: underline; }
+.module-card label { display: block; line-height: 1.5; margin: 10px 0; }
+.module-card input, .module-card select { border: 1px solid #b8c7db; border-radius: 8px; padding: 10px; max-width: 100%; background: #fff; }
+.module-card select { width: 100%; }
+.module-card input[type=checkbox] { accent-color: #0647c8; }
+.module-card fieldset { border: 0; margin: 16px 0; min-width: 0; }
+.module-button, .module-card a.module-button { display: inline-block; background: #0647c8; color: #fff; padding: 11px 16px; border-radius: 8px; text-decoration: none; margin: 8px 8px 8px 0; }
+.module-button.secondary { background: #e9effa; color: #102954; }
+.module-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.bank-picker { max-height: 240px; overflow-y: auto; border: 1px solid #e4eaf3; border-radius: 8px; padding: 10px; }
+.comparison-grid { display: grid; grid-template-columns: repeat(var(--columns),minmax(0,1fr)); gap: 18px; }
+.filter-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit,minmax(170px,1fr)); align-items: end; }
+.preference-summary { display: grid; grid-template-columns: minmax(130px,1fr) minmax(0,3fr); gap: 12px; line-height: 1.7; }
+.preference-summary dt { font-weight: 600; }
+.preference-summary dd { overflow-wrap: anywhere; }
+.empty-state { color: #53647c; background: #f5f7fb; padding: 16px; border-radius: 10px; }
+.fact { border-top: 1px solid #dfe6ef; padding: 12px 0; overflow-wrap: anywhere; }
+.service-link { display: inline-block; margin: 5px; padding: 10px; background: #edf3ff; border-radius: 8px; }
+meter { display: block; width: 100%; max-width: 540px; height: 22px; accent-color: #0647c8; }
+.demo { border: 2px solid #a16a00; }
+.branch-map svg { width: 100%; height: 280px; background: #edf3ff; }
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible { outline: 3px solid #cf9208; outline-offset: 3px; }
+[hidden] { display: none !important; }
+@media(max-width:800px) {
+    body { flex-direction: column; }
+    .sidebar { width: 100%; height: auto; flex-basis: auto; padding: 10px; }
+    .logo-image { max-width: 150px; }
+    .nav-menu { display: flex; flex-direction: row; flex-wrap: wrap; gap: 4px; }
+    .help-section { display: none; }
+    .main-content { width: 100%; }
+    .module-content { padding: 12px; }
+    .module-card { padding: 16px; }
+    .comparison-grid { grid-template-columns: 1fr; }
+    .preference-summary { grid-template-columns: 1fr; gap: 5px; }
+    .preference-summary dd { margin-bottom: 12px; }
+    .header { flex-wrap: wrap; }
+}
+

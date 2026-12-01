@@ -1,0 +1,6 @@
+Measure,Numerator,Denominator,Meaning,Source Verification Rate
+Existing evidence rows,1956,1956,Registry population only,
+Operational VERIFIED evidence,0,1956,No reviewer/validity metadata invented,0
+Archive-source file hashes valid,1943,1956,A valid file hash does not independently verify a financial claim,
+Current official URL captures parseable,266,314,"Reachability/extraction, not offer/effective-date certification",
+Current regulator identity matches,49,49,"Identity/classification list, not current-operation release authority",

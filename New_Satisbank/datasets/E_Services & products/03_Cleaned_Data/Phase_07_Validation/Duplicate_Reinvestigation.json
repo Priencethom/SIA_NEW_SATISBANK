@@ -1,0 +1,10 @@
+[
+  {
+    "Review_Group": "PD6-CA80BEC70960C152",
+    "Result": "DISTINCT_PUBLISHED_SECTIONS_RETAINED",
+    "Names": "Jumpstart; Jumpstart Savings",
+    "Source_Key": "P4|S4-181390D26788",
+    "Evidence_File": "datasets/02_Raw_Extracted_Data/Phase_07_Validation/JUMPSTART_DISTINCT_SECTIONS.json",
+    "Decision": "Separate labelled instruments/balances; no product-ID merge or universal balance inferred"
+  }
+]

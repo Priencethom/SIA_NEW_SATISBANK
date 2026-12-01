@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.psbank.com.ph/rates",
+  "Evidence_ID": "A10-97CFF2B3DCF4ED48",
+  "Access_UTC": "2026-11-29T11:49:52.570874+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.psbank.com.ph/rates",
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-97CFF2B3DCF4ED48.html",
+  "Archive_SHA256": "a64c025cdea4e44c6a289ca8f2c52b27e2b25a612744cae6fd595c9be6df5255",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-97CFF2B3DCF4ED48.txt",
+  "Text_SHA256": "4bd0e9307c328ab64a125f912a19af14cb12fcfe05b29c64aff04d61cdd8a359",
+  "Bytes": 249529,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 0
+}

@@ -1,0 +1,10 @@
+id,severity,status,finding,evidence
+SEC01,High,resolved,Default debugger exposure,D006; explicit debug opt-in
+SEC02,Medium,resolved,Unicode CSRF error handling,D005; HTTP 400 regression
+SEC03,Medium,resolved,Authenticated response caching,D011; no-store assertions
+SEC04,Low,resolved,Connector detail logging and fixed configuration,D007; generic warning and environment overrides
+SEC05,High,production requirement,Configured local database account has global administrative privileges,Aggregate SHOW GRANTS review; credentials and grants preserved
+SEC06,Medium,production requirement,Authentication endpoints lack request throttling,Route review; no brute-force load performed
+SEC07,Medium,production requirement,Local HTTP mode needs HTTPS and Secure cookies before public hosting,SATISBANK_HTTPS configuration; local interface only
+SEC08,Informational,documented,Demo recovery verifies allowlist/flag rather than ownership,Default disabled; ordinary-account and designated-demo regressions
+SEC09,Informational,documented,Backup decryption and stable sessions require retained Windows keys/signing secret,DPAPI restore verification and startup guide

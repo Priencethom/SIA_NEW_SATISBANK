@@ -1,0 +1,16 @@
+{
+  "browsers": {
+    "Microsoft Edge": "tested",
+    "Google Chrome": "tested",
+    "Firefox": "unavailable"
+  },
+  "viewports": [
+    "1920x1080",
+    "1366x768",
+    "768x1024",
+    "390x844",
+    "360x800"
+  ],
+  "source": "responsive_results.json",
+  "manual_assistive_technology": "Not performed"
+}

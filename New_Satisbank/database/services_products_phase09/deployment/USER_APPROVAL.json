@@ -1,0 +1,21 @@
+{
+  "decision": "APPROVED_BY_USER",
+  "database": "satisbank_new",
+  "package_sha256": "b0ee5339af242755db9e8221a147b04b638f206499a3b92d271f2e8d4c3f430d",
+  "migration_sha256": "1ad55d3880e35e4134aa827baff36f4a681a9ce694000b2ad0b4b4cb688f2136",
+  "importer_sha256": "e7815a745b3f447cdcb21b769901bed9f9ebb06c37949245698660ed8dadc17f",
+  "helper_sha256": "4d0f10d88b0389831b7e34cfe00063d5ab3f7057a1113e4784081c3d9666e040",
+  "baseline_file": "database/services_products_phase09/validation/pre_deployment_20261129T095523Z_f198177a.json",
+  "baseline_sha256": "9ce277f2b8b90d7e597bcf96b44cf26b6e033b4b1f278b55a1f84f31831fe30e",
+  "backup_sha256": "9894b4eb754528e9cfd2bcef1f1b41e6ebb50343cf63ad246aa8c3afa71d4f44",
+  "user_approval_reference": "User message on 2026-11-29 conditionally approving the three named Phase 9 tables and 1,943-record staging deployment after all specified pre-deployment checks pass",
+  "scope": "Create three new import-audit/product-version tables and import only corroborated staging records. No operational promotion, canonical replacement or application deployment.",
+  "conditions_status": "PREDEPLOYMENT_CHECKS_PASSED",
+  "deployment_scripts": {
+    "run_controlled_deployment.py": "5fe8b4f56169e71d2bf9e897f2ddc28a51e1957d03fd2e51e383e6ac92b246db",
+    "deployment_support.py": "213f64fb1a61ea21f7bee4eb0030a237143f96f4006b05f8902bca4d3e6f0303",
+    "test_integration.py": "d05cfe6b57d290e87289048d0574ce584de4f08d842148909c6a34033cefe6f4"
+  },
+  "expected_complete_schema_sha256": "ea494b791a2e379eda2fa23a57547b21080ac0385094b0cba312b72b934ee3f3",
+  "prepared_utc": "2026-11-29T09:55:58.285119+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.bsp.gov.ph/PaymentAndSettlement/PESONet%20Participants.pdf",
+  "Evidence_ID": "A10-D37E799B098E69F2",
+  "Access_UTC": "2026-11-29T11:49:51.572193+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bsp.gov.ph/PaymentAndSettlement/PESONet%20Participants.pdf",
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Tue, 24 Nov 2026 20:34:57 GMT",
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-D37E799B098E69F2.pdf",
+  "Archive_SHA256": "b83240e5cf4d5028c7db4f64082422a6ce4605bfce497eff4d3f71c6c66c486d",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-D37E799B098E69F2.txt",
+  "Text_SHA256": "389cdff54e509f91b26b5799b060e807cea1bc7f52275e47ff471ba5fe1dc7b1",
+  "Bytes": 200599,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 2
+}

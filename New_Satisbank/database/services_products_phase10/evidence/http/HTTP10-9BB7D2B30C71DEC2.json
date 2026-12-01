@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bpi.com.ph/personal/bank/time-deposit-accounts",
+  "Bank_IDs": [
+    "SB-009"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-9BB7D2B30C71DEC2",
+  "Access_UTC": "2026-11-29T10:27:42.657830+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bpi.com.ph/personal/bank/time-deposit-accounts",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sat, 28 Nov 2026 17:29:54 GMT",
+  "HTTP_ETag": "\"45cbc-66159865d5344\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-9BB7D2B30C71DEC2.html",
+  "Archive_SHA256": "a811be43045f1d9add753c676c0962e6ef0bd72dc9690c368b57edfd9a7f6b1e",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-9BB7D2B30C71DEC2.txt",
+  "Text_SHA256": "43629d7623c92a93da21081889b75c006c8d05e2ce273db9039994f8ae0628f9",
+  "Bytes": 285884,
+  "Text_Characters": 7252,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

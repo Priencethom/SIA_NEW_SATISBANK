@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "../../../../3_Data Analytics 2_Elect4/ACTIVITY/FINAL/ACTIVITY"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../../3_Data Analytics 2_Elect4/A_PROJECT/ITO NA YUN/elec3-main"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"*.css": "tailwindcss"
+		}
+	}
+}

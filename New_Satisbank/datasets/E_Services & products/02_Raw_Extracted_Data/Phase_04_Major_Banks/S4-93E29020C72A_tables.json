@@ -1,0 +1,33 @@
+[
+  {
+    "Table": 1,
+    "Heading": "CHECKING ACCOUNT",
+    "Rows": [
+      [
+        "",
+        "Personal",
+        "Corporate"
+      ],
+      [
+        "Opening Balance",
+        "5,000.00 pesos",
+        "10,000.00 pesos"
+      ],
+      [
+        "Maintaining Balance",
+        "5,000.00 pesos",
+        "10,000.00 pesos"
+      ],
+      [
+        "Balance to Earn Interest",
+        "N.A.",
+        "N.A."
+      ],
+      [
+        "Interest Rate (per annum)",
+        "N.A.",
+        "N.A."
+      ]
+    ]
+  }
+]

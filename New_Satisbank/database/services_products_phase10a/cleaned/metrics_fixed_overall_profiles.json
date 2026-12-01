@@ -1,0 +1,58 @@
+[
+  {
+    "Requirement": "D012",
+    "Fixed Cells": 735,
+    "Populated Cells": 385,
+    "Phase10 Field Completeness": 0.5238095238095238,
+    "Phase10A Field Completeness": 0.5238095238095238,
+    "Meaning": "Frozen original overall field profile unchanged; targeted research never overwrites Phase8 workbook/live data."
+  },
+  {
+    "Requirement": "D013",
+    "Fixed Cells": 3905,
+    "Populated Cells": 892,
+    "Phase10 Field Completeness": 0.22842509603072983,
+    "Phase10A Field Completeness": 0.22842509603072983,
+    "Meaning": "Frozen original overall field profile unchanged; targeted research never overwrites Phase8 workbook/live data."
+  },
+  {
+    "Requirement": "D014",
+    "Fixed Cells": 9810,
+    "Populated Cells": 3513,
+    "Phase10 Field Completeness": 0.3581039755351682,
+    "Phase10A Field Completeness": 0.3581039755351682,
+    "Meaning": "Frozen original overall field profile unchanged; targeted research never overwrites Phase8 workbook/live data."
+  },
+  {
+    "Requirement": "D015",
+    "Fixed Cells": 5592,
+    "Populated Cells": 4625,
+    "Phase10 Field Completeness": 0.827074391988555,
+    "Phase10A Field Completeness": 0.827074391988555,
+    "Meaning": "Frozen original overall field profile unchanged; targeted research never overwrites Phase8 workbook/live data."
+  },
+  {
+    "Requirement": "D016",
+    "Fixed Cells": 7826,
+    "Populated Cells": 4716,
+    "Phase10 Field Completeness": 0.6026066956299514,
+    "Phase10A Field Completeness": 0.6026066956299514,
+    "Meaning": "Frozen original overall field profile unchanged; targeted research never overwrites Phase8 workbook/live data."
+  },
+  {
+    "Requirement": "D017",
+    "Fixed Cells": 24921,
+    "Populated Cells": 20436,
+    "Phase10 Field Completeness": 0.8200312989045383,
+    "Phase10A Field Completeness": 0.8200312989045383,
+    "Meaning": "Frozen original overall field profile unchanged; targeted research never overwrites Phase8 workbook/live data."
+  },
+  {
+    "Requirement": "D018",
+    "Fixed Cells": 1958,
+    "Populated Cells": 1659,
+    "Phase10 Field Completeness": 0.8472931562819204,
+    "Phase10A Field Completeness": 0.8472931562819204,
+    "Meaning": "Frozen original overall field profile unchanged; targeted research never overwrites Phase8 workbook/live data."
+  }
+]

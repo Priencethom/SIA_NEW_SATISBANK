@@ -1,0 +1,11 @@
+{
+  "temporary_tool_directory": "C:\\Users\\PRIENC~1\\AppData\\Local\\Temp\\satisbank_bsp_pdf_tools_c6e53a30e026",
+  "application_dependencies_changed": false,
+  "pdfplumber": "0.11.8",
+  "pdfminer_six": "20251107",
+  "pypdfium2": "5.15.2",
+  "isolated_target_only": true,
+  "global_Pillow": "12.2.0",
+  "tool_Pillow": "13.0.0",
+  "notes": "PDF parsing/rendering tools installed only into the named temporary target; global application packages and requirements not changed."
+}

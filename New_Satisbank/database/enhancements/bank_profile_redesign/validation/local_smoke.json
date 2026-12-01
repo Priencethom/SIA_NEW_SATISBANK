@@ -1,0 +1,19 @@
+{
+  "passed": 5,
+  "failed": 0,
+  "results": {
+    "/bank-profile": {
+      "status": 200,
+      "directory_count": 43,
+      "selected": false,
+      "ratings": 0
+    },
+    "/bank-profile?bank=SB-007": {
+      "status": 200,
+      "directory_count": 43,
+      "selected": true,
+      "ratings": 5
+    }
+  },
+  "policy": "Guest HTTP only; no live account, preference, saved-bank or operational data mutation."
+}

@@ -1,0 +1,243 @@
+C1: Loan Rates | Maybank Philippines
+C2: Loan Rates
+C3: Auto Loan
+C4: As of March 2025
+C5: Brand New
+C6: Term
+C7: Regular
+C8: 12 months
+C9: 5.43%
+C10: 18 months
+C11: 7.73%
+C12: 24 months
+C13: 10.19%
+C14: 36 months
+C15: 15.21%
+C16: 48 months
+C17: 20.66%
+C18: 60 months
+C19: 27.30%
+C20: Visit your nearest branch for special deals and promos.
+C21: Housing Loan
+C22: Loan Type
+C23: 1yr Rate Fixing
+C24: 3yrs Rate Fixing
+C25: 5yrs Rate Fixing
+C26: Loan Refinancing
+C27: 7.00%
+C28: 7.50%
+C29: 8.00%
+C30: Home Equity
+C31: 8.00%
+C32: 8.50%
+C33: 9.00%
+C34: Home Construction
+C35: 7.00%
+C36: 7.50%
+C37: 8.00%
+C38: Home Acquisition
+C39: 7.00%
+C40: 7.50%
+C41: 8.00%
+C42: Note: Maximum loan term is 20 years except for Home Equity loans.
+C43: Personal Loan
+C44: Loan Type
+C45: Add-on rate per month
+C46: Employed
+C47: 1.3%
+C48: Self-employed
+C49: 1.3%
+C50: Note: Rates are subject to change without prior notice
+C51: Deposit Rate sheet
+C52: As of February 2025
+C53: Savings Account
+C54: Product
+C55: Interest Rates
+C56: Classic Savings Account
+C57: 0.125%
+C58: Save'n Protect Savings Account
+C59: 0.125%
+C60: US Dollar Savings Account
+C61: 0.125%
+C62: Yippie & ImTeen Savings Account
+C63: ADB
+C64: Interest Rate
+C65: 5,000 - 199,999.99
+C66: 0.125%
+C67: 200,000 & above
+C68: 0.125%
+C69: Maybank Premier 1 (MP1) for Individual
+C70: Daily Ending Balance
+C71: 2 or more withdrawals
+C72: 1 withdrawal
+C73: No withdrawal
+C74: 20,000 - 99,999.99
+C75: 0.00%
+C76: 0.00%
+C77: 0.00%
+C78: 100,000 - 499,999.99
+C79: 0.25%
+C80: 0.30%
+C81: 0.40%
+C82: 500,000 - 999,999.99
+C83: 0.30%
+C84: 0.35%
+C85: 0.45%
+C86: 1,000,000 - 4,999,999.99
+C87: 0.30%
+C88: 0.35%
+C89: 0.45%
+C90: 5,000,000 - 9,999,999.99
+C91: 0.35%
+C92: 0.40%
+C93: 0.50%
+C94: 10,000,000 & Above
+C95: 0.35%
+C96: 0.40%
+C97: 0.50%
+C98: Maybank Premier 1 (MP1) for Non-Individual
+C99: Daily Ending Balance
+C100: 2 or more withdrawals
+C101: 1 withdrawal
+C102: No withdrawal
+C103: 20,000 - 99,999.99
+C104: 0.00%
+C105: 0.00%
+C106: 0.00%
+C107: 100,000 - 499,999.99
+C108: 0.25%
+C109: 0.30%
+C110: 0.40%
+C111: 500,000 - 999,999.99
+C112: 0.30%
+C113: 0.35%
+C114: 0.45%
+C115: 1,000,000 - 4,999,999.99
+C116: 0.30%
+C117: 0.35%
+C118: 0.45%
+C119: 5,000,000 - 9,999,999.99
+C120: 0.35%
+C121: 0.40%
+C122: 0.50%
+C123: 10,000,000 & Above
+C124: 0.35%
+C125: 0.40%
+C126: 0.50%
+C127: Checking Account
+C128: Product
+C129: Interest Rates
+C130: Classic Checking Account
+C131: 0.00%
+C132: Business Checking Account
+C133: 0.125%
+C134: Time Deposit (Peso)
+C135: Classic Time Deposit
+C136: 31 days
+C137: 60-90 days
+C138: 91-359 days
+C139: 25,000 - 49,999
+C140: 1.500%
+C141: 1.625%
+C142: 1.750%
+C143: 50,000 - 299,999
+C144: 1.500%
+C145: 1.625%
+C146: 1.750%
+C147: 300,000 - 499,999
+C148: 1.500%
+C149: 1.625%
+C150: 1.750%
+C151: 500,000 - 999,999
+C152: 1.500%
+C153: 1.625%
+C154: 1.750%
+C155: 1,000,000 - 4,999,999
+C156: 1.500%
+C157: 1.625%
+C158: 1.750%
+C159: 5,000,000 & Above
+C160: 1.500%
+C161: 1.625%
+C162: 1.750%
+C163: Special Savings Account
+C164: 31 days
+C165: 60-90 days
+C166: 91-359 days
+C167: 25,000 - 49,999
+C168: 1.500%
+C169: 1.625%
+C170: 1.750%
+C171: 50,000 - 299,999
+C172: 1.500%
+C173: 1.625%
+C174: 1.750%
+C175: 300,000 - 499,999
+C176: 1.500%
+C177: 1.625%
+C178: 1.750%
+C179: 500,000 - 999,999
+C180: 1.500%
+C181: 1.625%
+C182: 1.750%
+C183: 1,000,000 - 4,999,999
+C184: 1.500%
+C185: 1.625%
+C186: 1.750%
+C187: 5,000,000 & Above
+C188: 1.500%
+C189: 1.625%
+C190: 1.750%
+C191: ADDvantage Flex
+C192: 1 year
+C193: 2 year
+C194: 50,000 & Above
+C195: 2.000%
+C196: 2.500%
+C197: ADDvantage Fixed / Plus
+C198: 5 year
+C199: 50,000 & Above
+C200: 3.000%
+C201: Time Deposit (Dollar)
+C202: Amount of Placement
+C203: 31-60 days
+C204: 61-90 days
+C205: 91-180 days
+C206: 181-360 days
+C207: 1,000 - 9,999.99
+C208: 0.050%
+C209: 0.050%
+C210: 0.050%
+C211: 0.050%
+C212: 10,000 - 49,999.99
+C213: 0.050%
+C214: 0.050%
+C215: 0.050%
+C216: 0.050%
+C217: 50,000 & Above
+C218: 0.050%
+C219: 0.050%
+C220: 0.050%
+C221: 0.050%
+C222: Note: Rates are subject to change without prior notice
+C223: Next steps
+C224: I'd Like To Know More
+C225: Email us at
+C226: mpi.customerservice@maybank.com and we’ll get in touch with you as soon as possible.
+C227: Is There Someone I Can Speak to?
+C228: Contact us at (02)8588-3888
+C229: How Do I Find You?
+C230: Locate us at any of our branches nationwide
+C231: You might also be interested
+C232: Save n’ Protect Savings Account
+C233: Take peace of mind to a higher level. Get more from your savings. Enjoy free life insurance coverage* when you open a Save n’ Protect Savings Account.
+C234: Premier 1 Checking Account
+C235: All you need in a checking account.
+C236: Back
+C237: Close
+C238: Note
+C239: You are about to be redirected away from this site.
+C240: Proceed
+C241: Cancel
+C242: Previous Page
+C243: Next Page

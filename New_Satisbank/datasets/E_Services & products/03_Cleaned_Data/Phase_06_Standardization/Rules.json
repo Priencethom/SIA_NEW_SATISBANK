@@ -1,0 +1,34 @@
+[
+  {
+    "Rule_ID": "CANONICAL_BANK",
+    "Policy": "Use existing BankID; names/legal names and classifications from immutable49-bank master. No master/schema changes."
+  },
+  {
+    "Rule_ID": "PRODUCT_ID_PRESERVED",
+    "Policy": "Retain all existing product IDs/reservations. Evidence-supported additions use copied Phase5registry above its maximum. No ID renumbering."
+  },
+  {
+    "Rule_ID": "NO_FUZZY_ASSIGNMENT",
+    "Policy": "Exact identity/explicit documented alias only. Family scopes labelled; ambiguous variants/bundles remain unmapped."
+  },
+  {
+    "Rule_ID": "NULL_VS_ZERO",
+    "Policy": "N/A is not zero. Not disclosed and unverified are distinct. Zero only explicit numeric/no-fee/no-minimum wording in the correct field."
+  },
+  {
+    "Rule_ID": "NO_PERIOD_CONVERSION",
+    "Policy": "Never multiply monthly rates by12 or compare loanAPR/EIR to depositp.a. Conditional totals/increments remain separate."
+  },
+  {
+    "Rule_ID": "DATE_PRECISION",
+    "Policy": "Normalize only explicit unambiguous dates; never invent an effective date from access, upload, cover or publication metadata."
+  },
+  {
+    "Rule_ID": "DUPLICATE_DISPOSITION",
+    "Policy": "Exclude only exact semantic+evidence duplicates from analytical views; retain all original records and lineage."
+  },
+  {
+    "Rule_ID": "CONFLICT_DISPOSITION",
+    "Policy": "Prefer authoritative dated evidence where applicability matches. Otherwise quarantine and retain competing originals; collection recency alone is insufficient."
+  }
+]

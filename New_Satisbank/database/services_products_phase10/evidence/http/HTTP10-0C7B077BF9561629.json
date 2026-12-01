@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.cbs.com.ph/business/sme_biz_loan/Domestic_Standby_LoC.aspx",
+  "Bank_IDs": [
+    "SB-011"
+  ],
+  "Source_Keys": [
+    "P4|S4-0C7B077BF956"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "7a9efa7c3fad3ca2ffae85dfded777d256a6fa1763cdbe3cc100d6a0774172b9"
+  ],
+  "Evidence_ID": "HTTP10-0C7B077BF9561629",
+  "Access_UTC": "2026-11-29T10:28:21.810349+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.cbs.com.ph/business/sme_biz_loan/Domestic_Standby_LoC.aspx",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-0C7B077BF9561629.html",
+  "Archive_SHA256": "7a9efa7c3fad3ca2ffae85dfded777d256a6fa1763cdbe3cc100d6a0774172b9",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-0C7B077BF9561629.txt",
+  "Text_SHA256": "2e85bd46e3be3bf699729a50279b54c265101e151ea4719567a1997bd31b7f75",
+  "Bytes": 29493,
+  "Text_Characters": 2864,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EzySave+ Overview</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: #fff;
+        color: #000;
+        margin: 0;
+        padding: 0;
+      }
+      .banner img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .intro-section {
+        max-width: 1200px;
+        margin: 10px auto;
+        padding: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        align-items: center;
+      }
+      .intro-text {
+        flex: 1;
+        min-width: 300px;
+      }
+      .intro-image {
+        flex: 1;
+        min-width: 300px;
+      }
+      .intro-image img {
+        width: 100%;
+        border-radius: 8px;
+      }
+      h2 {
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+      p,
+      li {
+        font-size: 18px;
+        line-height: 1.6;
+      }
+      .container {
+        max-width: 80%;
+        margin: auto;
+        padding: 10px;
+      }
+      .tabs {
+        display: flex;
+        flex-wrap: wrap;
+        border-bottom: 2px solid #ffd700;
+        margin-top: 40px;
+      }
+      .tab-button {
+        padding: 12px 20px;
+        cursor: pointer;
+        font-weight: 600;
+        border: 2px solid #ffd700;
+        background-color: #fff;
+        color: #000;
+        margin-right: 10px;
+        border-radius: 5px 5px 0 0;
+        transition:
+          background-color 0.3s,
+          color 0.3s;
+      }
+      .tab-button.active {
+        background-color: #ffd700;
+        color: #000;
+        border-bottom: none;
+      }
+      .tab-content {
+        display: none;
+        padding: 20px 0;
+      }
+      .tab-content.active {
+        display: block;
+      }
+      ul {
+        list-style: none;
+        padding-left: 0;
+      }
+      ul li::before {
+        content: "✔️ ";
+        margin-right: 8px;
+        color: #ffd700;
+      }
+      .divider {
+        height: 2px;
+        background-color: #ffd700;
+        margin: 40px 0;
+      }
+      @media (max-width: 768px) {
+        .intro-section {
+          flex-direction: column;
+        }
+        .tab-button {
+          margin-bottom: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="intro-section">
+      <div class="intro-image">
+        <img src="img/ezysave_2.jpg" alt="EzySave+ Product Image" />
+      </div>
+      <div class="intro-text">
+        <h2>What is EzySave+?</h2>
+        <p>
+          EzySave+ is a digital savings account powered by
+          <strong>Maybank</strong> and <strong>GCash</strong>. You can
+          conveniently open your account through the GCash App, transfer funds
+          from your wallet for free, and start earning interest on your savings.
+          Plus, enjoy free Save n' Protect life insurance coverage of up to
+          <strong>₱1,000,000</strong> when you maintain a qualifying balance.
+        </p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="tabs">
+        <button class="tab-button active" onclick="showTab(0)">
+          Features & Benefits
+        </button>
+        <button class="tab-button" onclick="showTab(1)">
+          Customer Eligibility
+        </button>
+        <button class="tab-button" onclick="showTab(2)">
+          Funding Your Account
+        </button>
+        <button class="tab-button" onclick="showTab(3)">
+          Free Life Insurance
+        </button>
+        <button class="tab-button" onclick="showTab(4)">Visa Debit Card</button>
+        <button class="tab-button" onclick="showTab(5)">Verify Now</button>
+      </div>
+
+      <div class="tab-content active">
+        <h2>Features and Benefits</h2>
+        <ul>
+          <li>No initial deposit required</li>
+          <li>No maintaining balance & annual fee</li>
+          <li>Earn 0.1875% p.a. with a minimum balance of ₱0.01</li>
+          <li>Free ATM withdrawals from any Bancnet ATM in the Philippines</li>
+          <li>Withdraw from any ATM worldwide with the Visa logo</li>
+          <li>Pay for goods and services using your Maybank Visa Debit Card</li>
+          <li>
+            Free life insurance coverage up to ₱1,000,000 (subject to
+            qualification)
+          </li>
+        </ul>
+      </div>
+
+      <div class="tab-content">
+        <h2>Customer Eligibility</h2>
+        <ul>
+          <li>18 to 80 years old</li>
+          <li>Filipino citizen</li>
+          <li>
+            Valid government ID (e.g., UMID, Driver's License, Passport, etc.)
+          </li>
+          <li>No existing EzySave+ account</li>
+          <li>Fully verified GCash user</li>
+        </ul>
+      </div>
+
+      <div class="tab-content">
+        <h2>Funding Your EzySave+ Account</h2>
+        <p>
+          Deposit funds anytime from your GCash wallet to your EzySave+ account
+          for free.
+        </p>
+        <p>
+          Initial deposit limit: <strong>₱100,000</strong>. To lift this limit,
+          call <strong>(02) 8588-3888</strong> or visit your branch.
+        </p>
+        <a href="ezysave_faqs.pdf" style="font-size: 18px"
+          >Can't deposit via GCash? View our FAQs for options.</a
+        >
+      </div>
+
+      <div class="tab-content">
+        <h2>Availing Your Free Life Insurance</h2>
+        <p>
+          Maintain an Average Daily Balance (ADB) of <strong>₱50,000</strong> to
+          qualify.
+        </p>
+        <p>
+          Coverage is <strong>2x your previous month's ADB</strong>, up to
+          <strong>₱1,000,000</strong>.
+        </p>
+        <p>To claim, visit your branch of account.</p>
+      </div>
+
+      <div class="tab-content">
+        <h2>Requesting Your Visa Debit Card</h2>
+        <p>
+          Call <strong><a href="tel:+63285883888">(02) 8588-3888</a></strong> or
+          visit a Maybank branch to request your card.
+        </p>
+        <p>
+          Minimum deposit of <strong>₱10,000</strong> required at time of
+          request.
+        </p>
+        <p>
+          Choose delivery to your home or pickup at your branch within 25
+          business days. Activate via hotline or in-branch.
+        </p>
+      </div>
+
+      <div class="tab-content">
+        <h2>What is Verify Now?</h2>
+        <p>
+          Verify Now makes account verification faster and easier through the
+          <strong>Maybank2u PH App.</strong> You can complete the process in
+          just a few taps using facial recognition and ID upload—no branch visit
+          required*. It’s a quick, secure, and convenient way to unlock the full
+          features of your account.
+        </p>
+        <i
+          >*provided all digital submissions have passed the technical
+          requirements </i
+        ><br />
+        <a href="FAQs_Verify-Now.pdf" style="font-size: 18px"
+          >Want to know more? Check out of our FAQs</a
+        >
+      </div>
+
+      <div class="divider"></div>
+      <p align="center" style="font-size: 15px">
+        For more details, view the
+        <a href="ezysave_tc.pdf" align="center"
+          >EzySave+ Terms and Conditions</a
+        >
+      </p>
+    </div>
+    <footer
+      style="
+        padding: 20px 15px;
+        font-size: 11px !important;
+        color: #333;
+        line-height: 1.7;
+      "
+    >
+      <div style="margin-bottom: 12px; text-decoration: none">
+        <a
+          href="$PAGE_LINK[ph/en/personal/maybank2u/terms-conditions]"
+          style="text-decoration: none; color: black"
+          >Internet Banking Terms &amp; Conditions | </a
+        ><a
+          href="$PAGE_LINK[ph/en/personal/Security/privacy-policy]"
+          style="text-decoration: none; color: black"
+          >Security, Privacy &amp; Client Charter | </a
+        ><a
+          href="https://www.maybank.com.ph/en/about-us/index.page"
+          style="text-decoration: none; color: black"
+        >
+          About Us |&nbsp;</a
+        ><a
+          href="https://www.maybank.com.ph/en/personal/careers/opportunities.page "
+          style="text-decoration: none; color: black"
+          >Careers
+        </a>
+      </div>
+
+      <span style="margin: 0 0 12px">
+        For inquiries or complaints, you may contact Maybank Customer Service
+        hotline at (02) 8588 3888 or our toll-free number 1800 10 588 3888.
+        Alternatively, you may also send an email to
+        <a href="mailto:mpi.customerservice@maybank.com" style="color: #005eb8">
+          mpi.customerservice@maybank.com </a
+        >.
+      </span>
+
+      <br />
+      <br />
+      <span style="margin: 0 0 12px">© 2026 Maybank Philippines, Inc.</span>
+      <br />
+      <br />
+      <span style="margin: 0 0 15px">
+        Maybank Philippines, Inc. is regulated by the Bangko Sentral ng
+        Pilipinas
+        <a
+          href="https://www.bsp.gov.ph"
+          target="_blank"
+          rel="noopener noreferrer"
+          style="color: #005eb8"
+        >
+          https://www.bsp.gov.ph/
+        </a>
+      </span>
+      <br />
+      <br />
+      <div
+        style="
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 10px;
+          margin-bottom: 15px;
+        "
+      >
+        Member:
+        <img
+          style="display: inline"
+          src="https://www.maybank.com.ph/iwov-resources/maybank-ph/img/ph/en/s/Annex B_PDIC Decal.png"
+          alt="PDIC"
+          width="45"
+          height="45"
+          border="0"
+        />.
+        <span>
+          Deposits are insured by PDIC up to P1 Million per depositor.
+        </span>
+      </div>
+
+      <div
+        style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"
+      >
+        <span> Maybank Philippines, Inc. is a proud member of </span>
+
+        <img
+          style="display: inline"
+          src="https://www.maybank.com.ph/iwov-resources/maybank-ph/img/ph/en/s/BancNet.png"
+          alt="BancNet"
+          border="0"
+        />
+      </div>
+    </footer>
+
+    <script>
+      function showTab(index) {
+        const tabs = document.querySelectorAll(".tab-button");
+        const contents = document.querySelectorAll(".tab-content");
+        tabs.forEach((tab, i) => {
+          tab.classList.toggle("active", i === index);
+          contents[i].classList.toggle("active", i === index);
+        });
+      }
+    </script>
+  </body>
+</html>

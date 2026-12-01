@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.eastwestbanker.com/creditcards/everyday-titanium-mastercard",
+  "Bank_IDs": [
+    "SB-016"
+  ],
+  "Source_Keys": [
+    "P4|S4-96064CB2653F"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "4bba40a9bf9f8f846871e5f0d964ab85cf4d11b524e4db38dc5199f7ba95a1d0"
+  ],
+  "Evidence_ID": "HTTP10-96064CB2653FE61C",
+  "Access_UTC": "2026-11-29T10:28:13.707487+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.eastwestbanker.com/creditcards/everyday-titanium-mastercard",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:14:01 GMT",
+  "HTTP_ETag": "\"1795947241\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-96064CB2653FE61C.html",
+  "Archive_SHA256": "fc96a8800364211f5cc520c41b017460d02efa30a8ad454d5504c682b67e2a61",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-96064CB2653FE61C.txt",
+  "Text_SHA256": "6d5961304b6ae9fd556f094457d61262f6c568c2fb4ca7c206291352cece2c84",
+  "Bytes": 278950,
+  "Text_Characters": 33220,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,287 @@
+{
+  "captured_utc": "2026-11-29T14:23:28.817444+00:00",
+  "database": "satisbank_new",
+  "objects": {
+    "sb_bank_aliases": {
+      "kind": "BASE TABLE",
+      "records": 44,
+      "schema_sha256": "aa3d2636ba80f3210dddbae83d0e129086c148cb8d82dff30270ff8ad6aed5b9",
+      "records_sha256": "f49d4a881cfbd63901e5089c45b7301b97d622e8e3494c79a5d0106f19a06261"
+    },
+    "sb_bank_identities": {
+      "kind": "BASE TABLE",
+      "records": 49,
+      "schema_sha256": "5eaf80d7b7c2b82024cc48a5554b74bb0e11caa660153a1a2202778314179ceb",
+      "records_sha256": "1ee0aacc6b3d8b0428e9ad33ecc0564e22be3c5618c9934c4252d44ab5a1fdca"
+    },
+    "sb_confirmed_map_locations": {
+      "kind": "VIEW",
+      "records": 0,
+      "schema_sha256": "6346557cf5043347dea30a7b7ef517da11ee84ff9cfdb7383d5e4a0d35cd5e5c",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_dataset_registry": {
+      "kind": "BASE TABLE",
+      "records": 58,
+      "schema_sha256": "0794c48e618c443b2214bb7aaed95cb93f3dae8806f1c4108ce1b73d50fcc56f",
+      "records_sha256": "f117b45c94c76c54010c9e122ea223b899726a84eedac40b6c3666d9ea22787b"
+    },
+    "sb_demo_metrics": {
+      "kind": "BASE TABLE",
+      "records": 150,
+      "schema_sha256": "afc1670d7c96bb06457557ed30f7c8435c403d5fadcb16a2fd1b1cffcb5b0d10",
+      "records_sha256": "9a9fe1319e35f0b4cad876434c3ce642cc8f3fd3c4b1caa888a85edd4b14bf27"
+    },
+    "sb_demo_responses": {
+      "kind": "BASE TABLE",
+      "records": 150,
+      "schema_sha256": "3bc6e9b0aa5c4da046dab9c6c155638a61ae5bed5be566abf94d89361037ba97",
+      "records_sha256": "f8a7f0eae41004641ebcd6de8ba0d9e665d3b77bffd37edc75573d14a9e6389d"
+    },
+    "sb_demo_reviews": {
+      "kind": "BASE TABLE",
+      "records": 130,
+      "schema_sha256": "4211a93ad8aa746ad6069e57a3074541265341a7a93008ab4127c5b7137f58cc",
+      "records_sha256": "891b99eed9515c023519ae9bb19acf936d3a492c4214b5fd7b86e8c8583ec7b6"
+    },
+    "sb_import_batches": {
+      "kind": "BASE TABLE",
+      "records": 23,
+      "schema_sha256": "444e4d488896745e94e6b4a40dd1b21e193e82341be77b093755c698bdb68628",
+      "records_sha256": "0542381b6c86190973ab629c14ad5bccf59abef4c2fcd1a245ef8583965b7e86"
+    },
+    "sb_import_errors": {
+      "kind": "BASE TABLE",
+      "records": 0,
+      "schema_sha256": "cafedb282cd016f1e64d20149194ba552e63c2b9bc8c5b56df5f50724e09a810",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_legacy_bank_crosswalk": {
+      "kind": "BASE TABLE",
+      "records": 44,
+      "schema_sha256": "15d46551cdfb7d9c025081e0a045fe6b4e0c80ba758a798e2ade7613da7d7865",
+      "records_sha256": "f49d4a881cfbd63901e5089c45b7301b97d622e8e3494c79a5d0106f19a06261"
+    },
+    "sb_localities": {
+      "kind": "BASE TABLE",
+      "records": 48,
+      "schema_sha256": "f72aef1e4ab15016e9abdcf547657f2c174a7492f74ffac4986ad87f29e4e690",
+      "records_sha256": "273375a4cb3a791732d34f39f2ee8959b74d8497d6b709d38d68608af0ac8997"
+    },
+    "sb_onboarding_option_mappings": {
+      "kind": "BASE TABLE",
+      "records": 127,
+      "schema_sha256": "1cd4841d37ab4e85b439c7815e18e6de85f1ff0097e232c5f56a344a5fc2a3f0",
+      "records_sha256": "686ca5f11f6821c7967202403f0caefc621b80552fb9ac2b8e2fe5a32f316b15"
+    },
+    "sb_operational_banks": {
+      "kind": "BASE TABLE",
+      "records": 0,
+      "schema_sha256": "ee2209104fb293a8513b6431e10d928c628a17648af5e90f4c6d2423f0c3a519",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_operational_branches": {
+      "kind": "BASE TABLE",
+      "records": 0,
+      "schema_sha256": "519de10be097080ceed3dc0880fb8c863dc41836ea7c9fe1de288c9118714f68",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_operational_fees": {
+      "kind": "BASE TABLE",
+      "records": 0,
+      "schema_sha256": "99720bb3d454b488cfbb7d18292fdab794028f97c81c36c1dc2ad2568db7407f",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_operational_products": {
+      "kind": "BASE TABLE",
+      "records": 0,
+      "schema_sha256": "acd98e6e7266896374627c0c6b694decd5a34e373319700b4d288f5563e4cf6d",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_operational_profiles": {
+      "kind": "BASE TABLE",
+      "records": 0,
+      "schema_sha256": "2e038d589febcac5c36e0ae90c287698c22205ca6aa674f790df73c52d3665e9",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_operational_rates": {
+      "kind": "BASE TABLE",
+      "records": 0,
+      "schema_sha256": "4fd00812c114d5569a49ecb3d0375b38fdf1d3fa05a1b7254e4a2fac204fb532",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_operational_services": {
+      "kind": "BASE TABLE",
+      "records": 0,
+      "schema_sha256": "9ac258b1682ad3de0f9161206b9352efea5b9f51be3c99313d902dff5f324ab5",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_product_mapping_decisions": {
+      "kind": "BASE TABLE",
+      "records": 505,
+      "schema_sha256": "66573dac0035d3b22a8b103e077e8fa40d67a794b9331f35d755c11aeac7a1a5",
+      "records_sha256": "3004470f353869be973e0cbc6e105157271a25c60a51518f4c71d5505f3c9ede"
+    },
+    "sb_public_banks": {
+      "kind": "VIEW",
+      "records": 0,
+      "schema_sha256": "c6f088b7c3df12a0e76ad20ac6aadbc5baacdf5278e152b51b2ffb48741e7243",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_public_fees": {
+      "kind": "VIEW",
+      "records": 0,
+      "schema_sha256": "a197e0bfc0434c53381eff72037e3a7a81e3b28aac47aa99563d012091de6e1d",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_public_products": {
+      "kind": "VIEW",
+      "records": 0,
+      "schema_sha256": "f2c578ca734c6cadc3004f58c51c0dae00bfede6a869e44ec3a0a5b169302d60",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_public_rates": {
+      "kind": "VIEW",
+      "records": 0,
+      "schema_sha256": "2b8a87f670ef4864cf1db014eb9deb5f71e7b518583e2cd9640d55faef941793",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_public_services": {
+      "kind": "VIEW",
+      "records": 0,
+      "schema_sha256": "7c71c1ef7b6aa14a6b7068eba3c42fa8a27bb74630bd70a8913ae743a4344eb1",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_saved_banks": {
+      "kind": "BASE TABLE",
+      "records": 2,
+      "schema_sha256": "e4f121187c1e32ba172d629a705f2f8bf1f6c3adb4897a78c1411e442209215f",
+      "records_sha256": "55f6d9b8dd36a51276c211ef849990bac20b6972bb45e8d497a5a8bedbb4dac6"
+    },
+    "sb_saved_comparisons": {
+      "kind": "BASE TABLE",
+      "records": 1,
+      "schema_sha256": "7ea6aa0276da5e1d361d5aae6f0db61739314e1208c5c7aa2b7b1a486d606fb3",
+      "records_sha256": "c3dcccccdddf6b705659864443d0de82eb0eb0ee7ce661cb51b3b1a563c73d9e"
+    },
+    "sb_schema_migrations": {
+      "kind": "BASE TABLE",
+      "records": 1,
+      "schema_sha256": "321f3c32e941daa5bf344a8193443f7e3414cd140f15df03974dd7edfceea120",
+      "records_sha256": "2b320cd4d9bb1cb06a5d21cb71ff7f5d7b820674f58e48d110902dbd6146252f"
+    },
+    "sb_secondary_indicators": {
+      "kind": "BASE TABLE",
+      "records": 0,
+      "schema_sha256": "bf7dde469e6429648cbec51bfb11c6cc11cbee250758d6a59b30a5198cafedf9",
+      "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sb_service_aliases": {
+      "kind": "BASE TABLE",
+      "records": 42,
+      "schema_sha256": "391cd485c4d0dfa3ad584f558d9434b9f70f01d05573c250365540a221cd92d1",
+      "records_sha256": "9c354c37ef364d0528346e87cc6ffecc7f8c2c9990b8625aacda63188a4e7ea3"
+    },
+    "sb_service_categories": {
+      "kind": "BASE TABLE",
+      "records": 17,
+      "schema_sha256": "01cb276975989db253bbe94f13a0f0ff31b99a73e46fcdf758313b87a7a9515f",
+      "records_sha256": "1d7dcffbdd829462a8245ffa068e957124203bfce2955120fced93afe07de562"
+    },
+    "sb_source_evidence": {
+      "kind": "BASE TABLE",
+      "records": 1956,
+      "schema_sha256": "1adf9cd0ff072a439411d539c8bd884a707ec373d605e7502a06243837cdfd16",
+      "records_sha256": "571d32b477153a88eae6616d57edc9807fd0dde0732869f0f57d8c4631493140"
+    },
+    "sb_source_files": {
+      "kind": "BASE TABLE",
+      "records": 280,
+      "schema_sha256": "86c393e99048a5356a8753209bb069b8c6d788e77fd616f84b8f634a76160e12",
+      "records_sha256": "d9b6e693bf5b1290332848e64f17c6bdaf2e38b56a9c4e0bf32dc95bb5747fa4"
+    },
+    "sb_sp_import_objects": {
+      "kind": "BASE TABLE",
+      "records": 5914,
+      "schema_sha256": "2104fd8107e139b7094438c6c2f748c566875ff726bc291f6652b6a8c1559a47",
+      "records_sha256": "8fe2c3bc89fe711190224f738e06516cb45463f1bab76920c6c22ca7ccb9b67c"
+    },
+    "sb_sp_import_runs": {
+      "kind": "BASE TABLE",
+      "records": 1,
+      "schema_sha256": "0cef9d3834cac18c22d0d5a07645a0fc083a05e09e9d5397f7eda83a40dccd5a",
+      "records_sha256": "b2187920caf645b7b8c08ad4900a78694e6d870a64953186e39681aca8fa89a2"
+    },
+    "sb_sp_product_versions": {
+      "kind": "BASE TABLE",
+      "records": 517,
+      "schema_sha256": "ee2ed216e2247a5ec36922ff6d62784efd77a3a8263060461e72039959ebdd88",
+      "records_sha256": "857d9bb0ad429f6773f82d148ee8f623d69c2dc6c64d9e37f56fdbe362666629"
+    },
+    "sb_stage_bank_evidence": {
+      "kind": "BASE TABLE",
+      "records": 251,
+      "schema_sha256": "1e8e0ddc9ff46b35b618ac3e8df3af307e120771ed738245734308984af669fc",
+      "records_sha256": "38eae352a465ffbb7a06064a13fb32ecf00c286394e89d61960ced5312cf5c59"
+    },
+    "sb_stage_branch_candidates": {
+      "kind": "BASE TABLE",
+      "records": 207,
+      "schema_sha256": "86a7f109eae877fa22da9354faaa16faaf9716f92608621e389a8a6c72a06bc4",
+      "records_sha256": "362ef0fdf6ed86dc652596efb5afe26059c7314634e5c289e1fbf8ef38554109"
+    },
+    "sb_stage_fees": {
+      "kind": "BASE TABLE",
+      "records": 558,
+      "schema_sha256": "3fab9cdac1037a6db3fa53b4031ed013a23de970c722cfd46f1334b8b8068de7",
+      "records_sha256": "8b2a56f2d92b5d49e9ee7e94ac5c5c2cffd82735b85fd600a4fd5d1d5d39ad22"
+    },
+    "sb_stage_presence": {
+      "kind": "BASE TABLE",
+      "records": 232,
+      "schema_sha256": "227e0cd249aff4eb3a5e7dfe127f4eba2bdc4931bc044f3f729361a1b84e8bb7",
+      "records_sha256": "4f254dfcbfe62d67ac49a4931f2b20495d39d10327a78f849cccfab2fbf0f4dc"
+    },
+    "sb_stage_products": {
+      "kind": "BASE TABLE",
+      "records": 605,
+      "schema_sha256": "499aa138f606e60fc27f8f8801ff6bfcd6a91cd8ab3e8d22f55628ac5dc1fee3",
+      "records_sha256": "23f9e56e4cf77ceddceb0555bfca3a68d99bfda36af71d37b8c89a039860ff3c"
+    },
+    "sb_stage_rates": {
+      "kind": "BASE TABLE",
+      "records": 455,
+      "schema_sha256": "41bfaab19c5f1497bdeda6bdaf2906d4e21e43f43dd1f8cb259fe5c82990c8fd",
+      "records_sha256": "e189528a87e626be6c6f8a094abe863b57986e65300532814ef66b0be4ce5e78"
+    },
+    "sb_stage_records": {
+      "kind": "BASE TABLE",
+      "records": 5265,
+      "schema_sha256": "d97b20d98c89e8075672047e9331391d048ca06c93a78f9a3260d7c16385a809",
+      "records_sha256": "a565797b55f182327c08157dd7574f9b34afdf580677250177d72e73c842830c"
+    },
+    "sb_stage_service_evidence": {
+      "kind": "BASE TABLE",
+      "records": 1615,
+      "schema_sha256": "776e207ee837728b582a8d033dc65270147eb794e2888c59fedd702338d92c6b",
+      "records_sha256": "c589a619e1632d54cf0cfa67210a8ce9459697fb1463741ace8bb467a10a0de9"
+    },
+    "user_preferences": {
+      "kind": "BASE TABLE",
+      "records": 2,
+      "schema_sha256": "1a3c3fabd8292c8a82c41e552d248e238219d9f0a65850e4d800b1a3979fc7cb",
+      "records_sha256": "7e6626ab3ea78afb257cb42a430d4d70dc94b41907a76d19fb5dbe612023e7a9"
+    },
+    "users": {
+      "kind": "BASE TABLE",
+      "records": 8,
+      "schema_sha256": "f880dfecee478eaef21e69bb08078c54589cc87180128b53d8774e578439acee",
+      "records_sha256": "b7f47761e73a2ae7e95b8496cd75d1ad396ada849a9450eada47936f7ed30c5a"
+    }
+  },
+  "checkpoint": {
+    "protected_path": ".local-backups/stage1_controlled_release/final_review_checkpoint_57306376fc5c4b8ebbf365c490429379.dpapi",
+    "sha256": "9598fae3450f3bc498284e73c146159c9d85dfd910ae026a55e6f0d34884c405"
+  },
+  "live_writes": false
+}

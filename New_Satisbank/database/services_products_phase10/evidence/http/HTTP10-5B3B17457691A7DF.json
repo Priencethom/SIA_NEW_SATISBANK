@@ -1,0 +1,34 @@
+{
+  "URL": "https://tonikbank.com/deposit-interest-rates/",
+  "Bank_IDs": [
+    "SB-047"
+  ],
+  "Source_Keys": [
+    "P5|S5-5B3B17457691"
+  ],
+  "Purposes": [
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "760c6e754db807d0f260b76a53cc379081b5c2773763894d548cf75de821c248"
+  ],
+  "Evidence_ID": "HTTP10-5B3B17457691A7DF",
+  "Access_UTC": "2026-11-29T10:28:33.200872+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://tonikbank.com/deposit-interest-rates",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 09:30:31 GMT",
+  "HTTP_ETag": "\"1795944631\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-5B3B17457691A7DF.html",
+  "Archive_SHA256": "760c6e754db807d0f260b76a53cc379081b5c2773763894d548cf75de821c248",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-5B3B17457691A7DF.txt",
+  "Text_SHA256": "57e85f193d509cdca5f64a8721b1b256901be15d50953a2a37e5b55cc5c3d306",
+  "Bytes": 49203,
+  "Text_Characters": 3761,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

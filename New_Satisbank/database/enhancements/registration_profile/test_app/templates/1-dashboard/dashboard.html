@@ -1,0 +1,21 @@
+{% extends 'module_base.html' %}{% from 'module_parts.html' import preference_summary,comparison_form,research_empty %}
+{% block content %}<div class="module-content">
+<section class="module-card"><h2>Welcome, {{ username }}</h2><p>SatisBank helps you explore banking identities, compare eligible information and keep your banking priorities in view.</p>
+{% if preferences and preferences.answers.client_type=='prospective' %}<p>Explore banking services and access channels as you prepare to choose your first bank.</p>{% endif %}
+{{ preference_summary(preferences) }}
+{% if session.get('user_id') %}<a class="module-button" href="{{ url_for('survey') }}">Update banking preferences</a>{% endif %}
+</section>
+{% if preferences %}<section class="module-card"><h2>Your personal importance ratings</h2>
+{% for key,value in preferences.importance_weights.items() %}<label>{{ key|replace('_',' ')|title }} â€” {{ value }} / 5<meter min="1" max="5" value="{{ value }}">{{ value }}</meter></label>{% else %}<p>Complete the survey to set your priorities.</p>{% endfor %}
+</section>{% endif %}
+<section class="module-card"><h2>Bank satisfaction overview</h2>{{ research_empty() }}</section>
+<section class="module-card"><h2>Quick bank comparison</h2>{{ comparison_form(banks) }}</section>
+<section class="module-card"><h2>Explore services</h2>
+{% for category in categories %}{% if not preferences or category.service_id in preferences.answers.services %}
+<a class="service-link" href="{{ url_for('comparison',service=category.service_id) }}">{{ category.service_name }}</a>
+{% endif %}{% endfor %}<p>Bank-specific availability requires eligible evidence.</p></section>
+{% from 'recommendation_parts.html' import availability,result_cards %}
+<section class="module-card"><h2>Your bank matches</h2>{{ availability(recommendations) }}<a href="{{ url_for('recommendations') }}">View all recommendations</a></section>
+{{ result_cards(recommendations,true) }}
+</div>{% endblock %}
+

@@ -1,0 +1,9 @@
+Metric,Numerator,Denominator,Percent,Definition
+Canonical bank investigation coverage,23,23,100.0,At least one researched catalog/evidence record; not all products or fields complete
+Product bank-ID mapping,467,467,100.0,Every catalog record uses an existing canonical bank ID
+Field disclosure capture,852,2156,39.52,Applicable collected product fields with substantive published source support; excludes indexed-only and unresolved quotation/checklist references
+Claim evidence-file linkage,1828,1828,100.0,"Source file/hash attached, including limited/datetime-qualified evidence; not independent truth/currentness verification"
+Claim substantive source evidence,1696,1828,92.78,"Excludes indexed-only excerpts, reference-only checklists and bank-quote placeholders; dated facts remain dated"
+Explicit product effective-date disclosure,42,467,8.99,"A captured effective date; absence remains unknown, never replaced by access date"
+Current complete product-universe coverage,,,,"Not calculable: no authoritative complete present product denominator, and some bank sites are inaccessible"
+Independent present-day tariff verification,,,,Not asserted; public evidence is not a live personalized quotation or bank confirmation

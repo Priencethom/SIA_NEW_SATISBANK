@@ -1,0 +1,35 @@
+{
+  "URL": "https://uniondigitalbank.io/en/products-savings",
+  "Bank_IDs": [
+    "SB-048"
+  ],
+  "Source_Keys": [
+    "P5|S5-38B4F5C4CC73"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "ff3e87787fd2819ea60cb5b26255e7270ef1b5a82d3f0cf80204bb98c3454441"
+  ],
+  "Evidence_ID": "HTTP10-38B4F5C4CC7318E7",
+  "Access_UTC": "2026-11-29T10:27:50.486550+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://uniondigitalbank.io/en/products-savings",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Fri, 27 Nov 2026 03:53:05 GMT",
+  "HTTP_ETag": "\"823e99fd880b73cb89b79761ffc2aa4b\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-38B4F5C4CC7318E7.html",
+  "Archive_SHA256": "ff3e87787fd2819ea60cb5b26255e7270ef1b5a82d3f0cf80204bb98c3454441",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-38B4F5C4CC7318E7.txt",
+  "Text_SHA256": "ae546544596278ff188592e3da90284686404a6a3a9c9658d7ccb1a1cd54b6f2",
+  "Bytes": 46070,
+  "Text_Characters": 19478,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-27",
+  "timezone": "Asia/Taipei",
+  "table_approval": "Approve the tested table proposal",
+  "flag_approval": "Approve the proposed 75% / 60% flag policy",
+  "scope": "One new sb_saved_comparisons table after validation and fresh protected backup; Comparison presentation thresholds only; no Phase 7 scoring changes"
+}

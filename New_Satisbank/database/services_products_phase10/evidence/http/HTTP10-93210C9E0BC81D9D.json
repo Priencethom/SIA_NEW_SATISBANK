@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.cbs.com.ph/business/sme_biz_loan/Check_Discounting_Line.aspx",
+  "Bank_IDs": [
+    "SB-011"
+  ],
+  "Source_Keys": [
+    "P4|S4-93210C9E0BC8"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "196e9553ad30511d80f49f139f212003d7c738b68e1f5880e83eb8afb4a626fd"
+  ],
+  "Evidence_ID": "HTTP10-93210C9E0BC81D9D",
+  "Access_UTC": "2026-11-29T10:28:21.800489+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.cbs.com.ph/business/sme_biz_loan/Check_Discounting_Line.aspx",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-93210C9E0BC81D9D.html",
+  "Archive_SHA256": "196e9553ad30511d80f49f139f212003d7c738b68e1f5880e83eb8afb4a626fd",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-93210C9E0BC81D9D.txt",
+  "Text_SHA256": "2fd6b9f83af8d458f0e261ef2c6beadde2df58192e9db43ff59b5ab3ab5f8588",
+  "Bytes": 29437,
+  "Text_Characters": 2804,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

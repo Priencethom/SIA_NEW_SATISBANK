@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.gmbank.com.ph/advisories-news/",
+  "Evidence_ID": "A10-A34B43A08795DAC8",
+  "Access_UTC": "2026-11-29T11:49:51.600894+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.gmbank.com.ph/advisories-news/",
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-A34B43A08795DAC8.html",
+  "Archive_SHA256": "17773a8bb4138535d8d7ec637985c6401641155b71564cec8faffedabd1f054f",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-A34B43A08795DAC8.txt",
+  "Text_SHA256": "a1383c295c9cd33a7d933ca1e19895043e3be4cbdfd5ac8877e0a1efb93b9801",
+  "Bytes": 89265,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 0
+}

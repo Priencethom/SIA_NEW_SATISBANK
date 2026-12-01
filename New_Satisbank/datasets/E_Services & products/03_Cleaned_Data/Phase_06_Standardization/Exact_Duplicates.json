@@ -1,0 +1,212 @@
+[
+  {
+    "Duplicate_ID": "REC6-8A9CAC3E5CC66A3F",
+    "Canonical_Record_ID": "REC6-1F3DC9C7F2914750",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "BASE|Fees and Balances|75"
+  },
+  {
+    "Duplicate_ID": "REC6-D3FAA4CD1A45F1C1",
+    "Canonical_Record_ID": "REC6-1A1C8C23AD93B6EF",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "BASE|Fees and Balances|75"
+  },
+  {
+    "Duplicate_ID": "REC6-77E867A259CA5C78",
+    "Canonical_Record_ID": "REC6-E6752A021D5F877B",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "BASE|Fees and Balances|75"
+  },
+  {
+    "Duplicate_ID": "REC6-3815636F3C2441BE",
+    "Canonical_Record_ID": "REC6-49DDC61550AC8E89",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|150"
+  },
+  {
+    "Duplicate_ID": "REC6-24F7AA5F7EA4A303",
+    "Canonical_Record_ID": "REC6-AB1A8A93240C9B29",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|464"
+  },
+  {
+    "Duplicate_ID": "REC6-8ECE9FD0512C0DA9",
+    "Canonical_Record_ID": "REC6-7076938A7D7E0854",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|728"
+  },
+  {
+    "Duplicate_ID": "REC6-947E470E96A5C75B",
+    "Canonical_Record_ID": "REC6-1B8A5AD9FAF203ED",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|763"
+  },
+  {
+    "Duplicate_ID": "REC6-5AB30345A8F05519",
+    "Canonical_Record_ID": "REC6-B9AB2009519C64DB",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|764"
+  },
+  {
+    "Duplicate_ID": "REC6-AD4834385FDF3216",
+    "Canonical_Record_ID": "REC6-D9F75A66A8F14E8A",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|765"
+  },
+  {
+    "Duplicate_ID": "REC6-CE7CE218481786B3",
+    "Canonical_Record_ID": "REC6-2EF6D7D3ACE492B0",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|766"
+  },
+  {
+    "Duplicate_ID": "REC6-832B8F7FCCADC576",
+    "Canonical_Record_ID": "REC6-1082FD2DE50C0DC2",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|768"
+  },
+  {
+    "Duplicate_ID": "REC6-1D48384D5CAF5E62",
+    "Canonical_Record_ID": "REC6-559D5882C37B064B",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|769"
+  },
+  {
+    "Duplicate_ID": "REC6-82B49A94A642B575",
+    "Canonical_Record_ID": "REC6-0863703B030E18B8",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|770"
+  },
+  {
+    "Duplicate_ID": "REC6-D1E299CDA4EEF094",
+    "Canonical_Record_ID": "REC6-BCE38F8BE1885DE7",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|772"
+  },
+  {
+    "Duplicate_ID": "REC6-0D2297DF53E6DA37",
+    "Canonical_Record_ID": "REC6-D764BE6E69C73FCC",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|870"
+  },
+  {
+    "Duplicate_ID": "REC6-0ACE376327A0E571",
+    "Canonical_Record_ID": "REC6-28D68AF939331D41",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|896"
+  },
+  {
+    "Duplicate_ID": "REC6-BF7817FFE6D831E0",
+    "Canonical_Record_ID": "REC6-6E53F63819BD14BE",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|897"
+  },
+  {
+    "Duplicate_ID": "REC6-986D2A32183AD1AF",
+    "Canonical_Record_ID": "REC6-8E0F76860BA98624",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|906"
+  },
+  {
+    "Duplicate_ID": "REC6-B135EB3F6202B070",
+    "Canonical_Record_ID": "REC6-B2DAE34AF074F36B",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|907"
+  },
+  {
+    "Duplicate_ID": "REC6-45E0E5AA347C5E0A",
+    "Canonical_Record_ID": "REC6-FE814815B8A0C548",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|908"
+  },
+  {
+    "Duplicate_ID": "REC6-A3D71EB761910F4E",
+    "Canonical_Record_ID": "REC6-10B854ACA220E2FE",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|909"
+  },
+  {
+    "Duplicate_ID": "REC6-0932FAB123A52685",
+    "Canonical_Record_ID": "REC6-B1CDF7A28D0552F5",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|1147"
+  },
+  {
+    "Duplicate_ID": "REC6-D2589C20CD7434D9",
+    "Canonical_Record_ID": "REC6-D439DFD18B2A230A",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|1148"
+  },
+  {
+    "Duplicate_ID": "REC6-A7F4B6E54CF78B64",
+    "Canonical_Record_ID": "REC6-E705EFB37C316614",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|1149"
+  },
+  {
+    "Duplicate_ID": "REC6-9C01747F5335632C",
+    "Canonical_Record_ID": "REC6-B52A43D85225186C",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|1150"
+  },
+  {
+    "Duplicate_ID": "REC6-1F2849734572219C",
+    "Canonical_Record_ID": "REC6-8E78575EA75CDD10",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|1151"
+  },
+  {
+    "Duplicate_ID": "REC6-E29A2AAA4AC3D686",
+    "Canonical_Record_ID": "REC6-3EBD09D7E2150011",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|1152"
+  },
+  {
+    "Duplicate_ID": "REC6-BDF500D3DAAE1C40",
+    "Canonical_Record_ID": "REC6-8F4F423F70171CA6",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P3|claim_evidence|1153"
+  },
+  {
+    "Duplicate_ID": "REC6-B1A52223CB6397D0",
+    "Canonical_Record_ID": "REC6-96BFC107C334AF14",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P2|credit_card_undated_reference|453"
+  },
+  {
+    "Duplicate_ID": "REC6-96254273D711E286",
+    "Canonical_Record_ID": "REC6-6A6691E490E18231",
+    "Kind": "EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE",
+    "Action": "Retained in all-records and raw audit; excluded from analytical views",
+    "Raw_Ref": "P2|credit_card_undated_reference|455"
+  }
+]

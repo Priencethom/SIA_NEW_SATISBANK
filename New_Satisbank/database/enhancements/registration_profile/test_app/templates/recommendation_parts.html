@@ -1,0 +1,42 @@
+{% macro availability(result) %}
+<div data-readiness="{{ result.state }}">
+{% if result.state=='available' %}<p>Eligible preference matches are available.</p>
+{% elif result.state=='guest' %}<p>Sign in to view recommendations based on your private banking preferences.</p><a href="{{ url_for('login') }}">Sign in</a>
+{% elif result.state=='incomplete_onboarding' %}<p>Complete your onboarding answers and importance ratings to evaluate bank matches.</p>
+{% elif result.state=='missing_preferences' %}<p>No saved banking preferences are available. Complete the questionnaire to get started.</p>
+{% elif result.state=='unsupported_preferences' %}<p>Your saved choices currently have no assessable preference criteria.</p>
+{% elif result.state=='no_matching_candidates' %}<p>No candidates match your preferences with sufficient supporting evidence.</p>
+{% elif result.state=='database_unavailable' %}<p>Recommendations are temporarily unavailable. Please retry.</p>
+{% else %}<p>Your banking preferences are saved. Personalized bank matches will become available when sufficient verified banking information is available.</p>{% endif %}
+{% if session.get('user_id') %}<a class="module-button" href="{{ url_for('survey') }}">Update preferences</a>{% endif %}
+<a href="{{ url_for('comparison') }}">Explore banking services</a>
+</div>
+{% endmacro %}
+
+{% macro result_cards(result,preview=false) %}
+{% for item in (result.results[:3] if preview else result.results) %}
+<article class="module-card recommendation-card">
+<h3>{{ item.name }}</h3>
+<p>{{ 'Current bank' if item.current_bank else 'Alternative bank' }}{% if item.tied %} · Tied at rank {{ item.rank }}{% endif %}</p>
+<p>Preference match — {{ '%.2f'|format(item.score) }}%</p>
+<p>Evidence coverage — {{ '%.2f'|format(item.coverage) }}% · {{ item.supported_count }} assessable criteria</p>
+<ul>{% for c in item.criteria if c.state in ['matched','partially_matched'] %}<li>{{ c.label }} — {{ c.reason }}</li>{% endfor %}</ul>
+{% if not preview %}
+<h4>Relative financial comparisons</h4><ul>{% for c in item.criteria if c.state=='relative_low' %}<li>{{ c.label }} ? {{ c.reason }}</li>{% else %}<li>No criterion is at the lower relative end of its comparison group.</li>{% endfor %}</ul>
+<h4>Confirmed non-matches</h4><ul>{% for c in item.criteria if c.state=='confirmed_not_matched' %}<li>{{ c.label }} — {{ c.reason }}</li>{% else %}<li>None confirmed.</li>{% endfor %}</ul>
+<h4>Missing information and unsupported preferences</h4><ul>{% for c in item.criteria if c.state in ['unknown','unsupported'] %}<li>{{ c.label }} — {{ c.reason }}</li>{% else %}<li>None for the evaluated criteria.</li>{% endfor %}</ul>
+<details><summary>Evidence and criterion weights</summary>
+<p>Scoring configuration {{ item.configuration }}</p>
+{% if item.operation_evidence.source_url|safe_http %}<a href="{{ item.operation_evidence.source_url|safe_http }}">Current operation evidence</a>{% endif %}
+{% for c in item.criteria %}<p>{{ c.label }} · Weight {{ c.weight }} · {{ c.state|replace('_',' ') }}</p>
+{% for evidence in c.evidence %}{% if evidence.source_url|safe_http %}<a href="{{ evidence.source_url|safe_http }}">Source {{ evidence.evidence_id }}</a> · Reviewed {{ evidence.verified_on }} · Valid through {{ evidence.valid_until }}{% endif %}{% endfor %}{% endfor %}
+</details>{% endif %}
+<div class="module-actions">
+<a class="module-button" href="{{ url_for('bankProfile',bank=item.bank_id) }}">View bank profile</a>
+{% if not preview %}<a href="{{ url_for('comparison',candidate=item.bank_id) }}" data-add-comparison="{{ item.bank_id }}">Add to Comparison</a>
+<form action="{{ url_for('saveBanks') }}" method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="bank" value="{{ item.bank_id }}"><input type="hidden" name="action" value="save"><button class="module-button secondary">Save bank</button></form>{% endif %}
+</div>
+</article>
+{% endfor %}
+{% endmacro %}
+

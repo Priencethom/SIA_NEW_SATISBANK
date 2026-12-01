@@ -1,0 +1,487 @@
+[
+  {
+    "Relative_Path": "datasets/01_Official_Sources/Phase_06_Standardization/S6-22F5C3C2DB93.html",
+    "Bytes": 890,
+    "SHA256": "b8e8a0978e9c5b4eec0e79e0633f0ba194f9e2e469def0bdc4d043fb3caa9d6f"
+  },
+  {
+    "Relative_Path": "datasets/01_Official_Sources/Phase_06_Standardization/S6-8297892AA85B.html",
+    "Bytes": 5771,
+    "SHA256": "2c52dc98968636fdd08b5984f60ff3ff8e88f0b2a641028ecea1e89a2f9f45b6"
+  },
+  {
+    "Relative_Path": "datasets/01_Official_Sources/Phase_06_Standardization/S6-A14032D08395.html",
+    "Bytes": 525086,
+    "SHA256": "b4623d0ab4b799b9773514bdfc9f6bf2dad0bafa123a07b8419d6a82295f9471"
+  },
+  {
+    "Relative_Path": "datasets/01_Official_Sources/Phase_06_Standardization/S6-DA709E68F4D1.html",
+    "Bytes": 5693,
+    "SHA256": "4b60f9d8fa2940766d230614f8726453cc14d2fd10e03652d58ce0256d90386e"
+  },
+  {
+    "Relative_Path": "datasets/01_Official_Sources/Phase_06_Standardization/S6-E44804E33A6E.html",
+    "Bytes": 368578,
+    "SHA256": "6609e00e71249c77366be8b862eda8002f897699d2571727437b4d6470c6fcc7"
+  },
+  {
+    "Relative_Path": "datasets/01_Official_Sources/Phase_06_Standardization/SOURCE_MANIFEST.json",
+    "Bytes": 23454,
+    "SHA256": "5ceec7fc1188c9ae04d073a9e3fab080d70ffabf16b154bf3e860384892fad7e"
+  },
+  {
+    "Relative_Path": "datasets/02_Raw_Extracted_Data/Phase_06_Standardization/S6-E44804E33A6E_content.txt",
+    "Bytes": 17747,
+    "SHA256": "47f030813eaac765ca1f0265779b7259b1eeb14a9a39e0848a9b7398f40b1fde"
+  },
+  {
+    "Relative_Path": "datasets/02_Raw_Extracted_Data/Phase_06_Standardization/S6-E44804E33A6E_full.txt",
+    "Bytes": 22328,
+    "SHA256": "2678e17a5d1baf4f5eec0498449023313814f6437ae789716486bb029204b397"
+  },
+  {
+    "Relative_Path": "datasets/02_Raw_Extracted_Data/Phase_06_Standardization/S6-E44804E33A6E_tables.json",
+    "Bytes": 14836,
+    "SHA256": "71c352b2e102f3d3533b89b414f9a8059d0de5574bd475ccb936af9baecb04db"
+  },
+  {
+    "Relative_Path": "datasets/02_Raw_Extracted_Data/Phase_06_Standardization/WEB_001_mapping_verification.txt",
+    "Bytes": 23553,
+    "SHA256": "8e50044b76123ad3014c69ff9113f3530045297afb864219ff0b1022fd78326f"
+  },
+  {
+    "Relative_Path": "datasets/02_Raw_Extracted_Data/Phase_06_Standardization/WEB_002_mapping_evidence.txt",
+    "Bytes": 31835,
+    "SHA256": "5694bb8fea84ff0d376befe1a5d3b27a43c85863542ba5f3ff879636796c3af8"
+  },
+  {
+    "Relative_Path": "datasets/02_Raw_Extracted_Data/Phase_06_Standardization/WEB_003_security_bank_official.txt",
+    "Bytes": 22580,
+    "SHA256": "1b273f1c366dd75cebdf5bc41ae52b75c808ed2580095d8884e8ef6ea436f560"
+  },
+  {
+    "Relative_Path": "datasets/02_Raw_Extracted_Data/Phase_06_Standardization/WEB_004_security_rate_tables.txt",
+    "Bytes": 22410,
+    "SHA256": "6e1bb76c8abd0a41d2b1b8f197b327939f1b4dcb52b45666756356f96b4a33fd"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Balances.csv",
+    "Bytes": 543798,
+    "SHA256": "e95a7012b0c7e882e31edb1dfd666aafda9931acaceb9881b9398cace2741c02"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Balances.json",
+    "Bytes": 1590695,
+    "SHA256": "78fa2574ee041eaf4e067306717fe3dc6d243b46e8ffd35c5340f4c4bd006701"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Bank_Master.csv",
+    "Bytes": 7825,
+    "SHA256": "5e508d7f0d7a840cee639f5aa694fb8c12139301f1ed3eff1aae57937c10af27"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Bank_Master.json",
+    "Bytes": 15608,
+    "SHA256": "76c17df6af00adb6e39bcb7fad82c29145b5f66326c1697ba188f58a01122b21"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Bank_Name_Aliases.csv",
+    "Bytes": 9825,
+    "SHA256": "5a4fa9a2814cf6b9f70bc2f5b6968934cca652464864d789264d3a8d3fb4aa38"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Bank_Name_Aliases.json",
+    "Bytes": 23783,
+    "SHA256": "559039cfb90f00e43743983faf6050a79642bf1cd1cd075128c0f2409ca61a1c"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Claims_All.csv",
+    "Bytes": 3721426,
+    "SHA256": "5cf595bcd69d7ded2fa3a47692d43f1525d7ae864ea1bd3126911c25b16e05fe"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Claims_All.json",
+    "Bytes": 9799024,
+    "SHA256": "b8ba1dc1feeac32616893180046479fe8870b73a6453cf426d38dc66c5c1e238"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Conflict_Register.csv",
+    "Bytes": 6262,
+    "SHA256": "fd5ced57cc05a659609e1bc6c22f9f2d6b7fd2d324a552b6f4cd2933ec6d00ec"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Conflict_Register.json",
+    "Bytes": 8294,
+    "SHA256": "cb6c061c47222e808b5190592ce7624faf5bdce3194c2ec02e41543762d2887a"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Conflicting.csv",
+    "Bytes": 100785,
+    "SHA256": "53873948a3e39e8c46468f5fece9efb6b9fb9912e2f461eb675b6530b1822840"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Conflicting.json",
+    "Bytes": 259734,
+    "SHA256": "5c7b73ab596bc1b58e4ad2ac37949f3bec4ad7447d2f8a9d3cab265aef09b392"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Data_Dictionary.csv",
+    "Bytes": 2051,
+    "SHA256": "75d3cc360af307670edbc0f82c25b2a91d37a8db20ee40d1640f390bd153f15c"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Data_Dictionary.json",
+    "Bytes": 2615,
+    "SHA256": "e241d16da806e8a4e9513e1ce7a96a8230d2768decaa8482b391d518fbcc5ba1"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Exact_Duplicates.csv",
+    "Bytes": 5322,
+    "SHA256": "2d07e40d7b82ae44c9db5b92fd93e94516f5591eaa635741d1b6836a248b089d"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Exact_Duplicates.json",
+    "Bytes": 8812,
+    "SHA256": "cf87696419d12c6ae17c3d011f7f2ffa7c9b9d971234ce10701409c3bf797e31"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Fees.csv",
+    "Bytes": 774204,
+    "SHA256": "37dd395a5b14cc1dcbc20ce24a392d396fdaa4bb637929ae979e1cbfc37ffba2"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Fees.json",
+    "Bytes": 2107380,
+    "SHA256": "0cfa5f6c7278e32d1ea22b7066b678467110cb3576670255d07a0944d9792646"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Historical.csv",
+    "Bytes": 16802,
+    "SHA256": "5fa38cacf54a3f98bbb290695b50540a47ad8f7743b76ececa918943bd534944"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Historical.json",
+    "Bytes": 45413,
+    "SHA256": "46440b7248790212dc278425d3f4c58eea74d9f9dc0246b7819978c97584f73b"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Loan_Details.csv",
+    "Bytes": 1211694,
+    "SHA256": "3dca9058528a65718cdf882020f5e5c5e41dc49b23f7e2b2c6a3dacfd6e2d9ff"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Loan_Details.json",
+    "Bytes": 3065279,
+    "SHA256": "eee2b7d4d38dd0f7685619a067e02572ffa137a2bfa24df8c6ea1652d1b59227"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Long_Text.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Mapping_Summary.csv",
+    "Bytes": 660,
+    "SHA256": "fdd18af599e3f029c008899275e1bcb00c7fe1440bfbbfd4f72234119e373ec0"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Mapping_Summary.json",
+    "Bytes": 1571,
+    "SHA256": "bbd74db9dec1035180bcd6534e5109b68d82e16bd9e08c75f25f6357c72db3b1"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Not_Applicable.csv",
+    "Bytes": 64340,
+    "SHA256": "6219e3222a1269b55611e88516891b125221c5dd5ec772ab22cbcb7a4c91dbc7"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Not_Applicable.json",
+    "Bytes": 191497,
+    "SHA256": "f8279dd3cf48c4b9e3bf59d5307678f5747f4782dc72cd6cbecbd0163575c5db"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Not_Disclosed.csv",
+    "Bytes": 607134,
+    "SHA256": "f3e2277d109c3740f675d117476f98acc624c9af699126dc9af3ab9151b362dc"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Not_Disclosed.json",
+    "Bytes": 1841074,
+    "SHA256": "a1bd28557f894ae6f7a84d6acf6ef19e8c835f722c01fde0b171925facdfcb55"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Outside_Master_Records.csv",
+    "Bytes": 114288,
+    "SHA256": "82a0403b0f7f2e184a7fb3c092b4755afb90f06ae90fd9729bde994ab978ea0d"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Outside_Master_Records.json",
+    "Bytes": 223463,
+    "SHA256": "7deb859b3f640f25d536dad7f60709611da747d74e12c4409d40ba9a3461f824"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Prior_And_Scope_Issues.csv",
+    "Bytes": 60410,
+    "SHA256": "0cd442991f0be2c919fe2d0e0e44cd329a9174e2de1aac911345c7aa15cf9957"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Prior_And_Scope_Issues.json",
+    "Bytes": 107042,
+    "SHA256": "234e53efc7a33ed3946b86fc9c99e287014c37ec08d5bdc4fc1057b5353e6b3f"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Product_Duplicate_Review.csv",
+    "Bytes": 174,
+    "SHA256": "edabb7f5b313be0c11005cbae118d3ea2356cc9a0057bee71754bf39b9267892"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Product_Duplicate_Review.json",
+    "Bytes": 242,
+    "SHA256": "72ce1b2338b6231f19a33315eda33f37a2ae0359eec1848a113ee9fdd46dc797"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/PRODUCT_ID_REGISTRY.json",
+    "Bytes": 31689,
+    "SHA256": "58e058ef0db2b2b3a993cb9526127bee5a8a4239051c18464e010d7effd82699"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Product_Mappings.csv",
+    "Bytes": 111803,
+    "SHA256": "e78a11e5b68bf2a19b4136c9321764bbb4c8b2a585b843b9bf7c642921760b86"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Product_Mappings.json",
+    "Bytes": 325701,
+    "SHA256": "1cfeb2e7010c8c51a3e3f81c5db520e0c3d5fcc2406ab4fdbd7436e45d516a4c"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Product_Variants.csv",
+    "Bytes": 161638,
+    "SHA256": "898ab368083d9b33a47c1c5a2fdb58d514f28d4da75e1f5ca910aa5ca542e9e0"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Product_Variants.json",
+    "Bytes": 302595,
+    "SHA256": "8f1d213712ecf5553018dc5e95ef5620136034aa74801f877d75dc6d062ed4ca"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Products.csv",
+    "Bytes": 285903,
+    "SHA256": "e3b5ce46b1b7585a5ad1bce3c95056e193cedabf191164d78d0dc0ebe40632f0"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Products.json",
+    "Bytes": 651604,
+    "SHA256": "e28e16a2eac6ddd3faacf41c17b801f1dd7125e89a74a86aac6a6b115e79fd0c"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Rates.csv",
+    "Bytes": 666283,
+    "SHA256": "3dca8dd4db74c7c8eb51e6e54650f2cfad67b2f86915725a7af11007c77972af"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Rates.json",
+    "Bytes": 1870882,
+    "SHA256": "4f7b82a30b0ea5c7fb5bedc14674176f3d8cc04df583025a899d8601e35d87d0"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Raw_Records.csv",
+    "Bytes": 13686672,
+    "SHA256": "b7bfdec276ae506c9b32b10f69efb0528200f28a4165c6fde08b56a7961daec5"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Raw_Records.json",
+    "Bytes": 15197880,
+    "SHA256": "dae4609ac8d654fca99772e4ba3ad59c65cc92e092a261c72710cca60fba4864"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Read_Me.csv",
+    "Bytes": 1215,
+    "SHA256": "dc19036d97c374bf8454097a852ea370815e2959c08a7390f8ab485a010626f8"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Read_Me.json",
+    "Bytes": 1559,
+    "SHA256": "a57f1230cd9625b575b027008d5f3b6436837e4ade6dc688b1c39af87e43df16"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Record_Lineage.csv",
+    "Bytes": 845463,
+    "SHA256": "b8e19ccbc85a7fb71c09c96f9e263157886cea8336ee84699811e42d3e6ec4a4"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Record_Lineage.json",
+    "Bytes": 1934419,
+    "SHA256": "eca39c8d74b56c27572d948944fbcc53ed7847261bd3e1ce644720643cd555d5"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Resolution_Audit.csv",
+    "Bytes": 12058,
+    "SHA256": "73ed8eeb017b0bedf03eaca43c67913110b2dcb19f7c563d746c64d25cb1362b"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Resolution_Audit.json",
+    "Bytes": 24063,
+    "SHA256": "0d0b1a4b1f88e9aa9487cd6965c395c3c203b90c3241d5fac58e552b8de9c3c6"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Rules.csv",
+    "Bytes": 1186,
+    "SHA256": "0c78a734164f9668e2f1a9f11249e0920df1d5d878e51da592b57a22bd7924d3"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Rules.json",
+    "Bytes": 1548,
+    "SHA256": "9f2b739dafef80d656bed38b714459ab647178438e24c15961cad4c604b4b838"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Service_Availability.csv",
+    "Bytes": 876317,
+    "SHA256": "ee33e3f862a018f006dcd52913e42b37a41d70ecda91a70e5c75df2542714aa0"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Service_Availability.json",
+    "Bytes": 1755717,
+    "SHA256": "67be2d67ba1b363ccbd418a4bb64c86727abd9caacbfa78ce73fa37f60ca1ed8"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Source_Verified.csv",
+    "Bytes": 2271244,
+    "SHA256": "53bfffd87efeeeeca4fd60c6fbd458f760142db52fec7b54c531e58aac35e20d"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Source_Verified.json",
+    "Bytes": 5696358,
+    "SHA256": "187e8f673a5eaf21dd8ada5cfab12922cc39050112235260a41d42a8192796c3"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Sources.csv",
+    "Bytes": 242230,
+    "SHA256": "128327fb5e3a7e6bd5584c6f89ba0c0d9668de449b8790efe71ca3f9ca89925b"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Sources.json",
+    "Bytes": 650307,
+    "SHA256": "d763b965c53981724b2691e65e01bf0fb12055122c87a8f82d05c9526c310465"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Transformation_Audit.csv",
+    "Bytes": 27585940,
+    "SHA256": "13eeda47985a4f93be7f6816d57d6d75c676fa7d229a1393c37df98d5015f15f"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Transformation_Audit.json",
+    "Bytes": 30640265,
+    "SHA256": "6064ac651092251a4e1adbe53515b85f6c61e4fb7300ea007fb065602e0e9358"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Unmapped_Product_Records.csv",
+    "Bytes": 29822,
+    "SHA256": "869196622f6a2a5ee2c2fffa2f26f28e80d5b2ac32330b556db56f2db517d7fc"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Unmapped_Product_Records.json",
+    "Bytes": 92780,
+    "SHA256": "fc022d5fef524bd6c6205b05aabce7bcacc094c919a8087cf35c8035bf50d1f7"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Unverified.csv",
+    "Bytes": 604498,
+    "SHA256": "62a8a8e06b00f952fa7bd982bd15102a9266f1dc9bb19c3bde8780082df5ba66"
+  },
+  {
+    "Relative_Path": "datasets/03_Cleaned_Data/Phase_06_Standardization/Unverified.json",
+    "Bytes": 1710793,
+    "SHA256": "fd7e66a0584f25841cc0bdb7b2df7f4ab2afe12af37fae6016520077d1d837f7"
+  },
+  {
+    "Relative_Path": "datasets/04_Verified_Data/Phase_06_Standardization/RESOLUTIONS.json",
+    "Bytes": 24063,
+    "SHA256": "0d0b1a4b1f88e9aa9487cd6965c395c3c203b90c3241d5fac58e552b8de9c3c6"
+  },
+  {
+    "Relative_Path": "datasets/04_Verified_Data/Phase_06_Standardization/SOURCE_VERIFIED_RECORDS.json",
+    "Bytes": 5696358,
+    "SHA256": "187e8f673a5eaf21dd8ada5cfab12922cc39050112235260a41d42a8192796c3"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/archive_phase06.py",
+    "Bytes": 3987,
+    "SHA256": "dec3b2f8964fdaabe53101bac5dece34a7defde7f784d32e641658c59911003b"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/build_phase06.py",
+    "Bytes": 66314,
+    "SHA256": "3778cdbf8f553b297731fe2b68186b319fefc4582b594f94b0394d33ecb8efec"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/CATALOG_FINALIZATION_AUDIT.csv",
+    "Bytes": 2799739,
+    "SHA256": "d900e0f77ed04685287ac6d6d6caca03d19ad042ed6cf3c529da706fb2a93198"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/CATALOG_FINALIZATION_AUDIT.json",
+    "Bytes": 2889547,
+    "SHA256": "eb41caf8a6ecb1e404aeed5e2de67146ca117e6b17ffa7b2a47edc095fa54220"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/finalize_phase06.py",
+    "Bytes": 18023,
+    "SHA256": "ac994182e0090c631358812d34d6f536962efe408b395ca490de0f82406cafc1"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/INPUT_BASELINE.json",
+    "Bytes": 401976,
+    "SHA256": "016ebe5d242575609426d5f1071fd42c97fee727e4c4df532d2b87aa3821f9a9"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/INPUT_INTEGRITY_RESULTS.csv",
+    "Bytes": 472559,
+    "SHA256": "a04422e7f103229c05f9c3ac146234115148957cf6d8c65ad6e56d881695fadf"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/INPUT_INTEGRITY_RESULTS.json",
+    "Bytes": 754018,
+    "SHA256": "3f06e36ccd2f6ba9561c3b9f969c49e84c46168b9d736e6424a4b0219afa7e1b"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/NORMALIZATION_METRICS.json",
+    "Bytes": 1991,
+    "SHA256": "58618f5ee63ee6e909411df524c9915b2ba33f6e9a537e12622fbe32f2fc6e4b"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/PHASE_06_CLEANED_DATA.xlsx",
+    "Bytes": 7088567,
+    "SHA256": "2dd3ae3d4d9bd2ba1edda7c632004d8d5fbeba3b524336ac847bf577da32933e"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/PHASE_06_REPORT.md",
+    "Bytes": 13769,
+    "SHA256": "a26e73f64607a2267e2cad1b6dcc09c0c1dbfa624375eba59f3322cc49d20255"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/RECORD_COUNTS.json",
+    "Bytes": 820,
+    "SHA256": "9c53a0cb6a47fc2879aed046fb4db36d7dba70838b636afd3a7bf2a584cd6491"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/validate_phase06.py",
+    "Bytes": 15288,
+    "SHA256": "f84d31ce77f8739a55f00a77bcccbfb959d17b55aded6cfb75529cd26cc515bc"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/VALIDATION_RESULTS.csv",
+    "Bytes": 4350,
+    "SHA256": "d14433a18ea1c7aa5c95a15a4294c8588ed2f5cb0d6d83b91bce7180763f6a38"
+  },
+  {
+    "Relative_Path": "datasets/05_Validation_Reports/Phase_06_Standardization/VALIDATION_RESULTS.json",
+    "Bytes": 7360,
+    "SHA256": "d7e0aed2e7ae0c6e41f71c15965a6f450fd79a3e589fe21df32d32df936eb624"
+  },
+  {
+    "Relative_Path": "datasets/06_Backup/Phase_06_Standardization/E_Services & products_ORIGINAL.xlsx",
+    "Bytes": 289681,
+    "SHA256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347"
+  }
+]

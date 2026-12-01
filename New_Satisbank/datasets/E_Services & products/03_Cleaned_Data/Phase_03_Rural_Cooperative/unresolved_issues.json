@@ -1,0 +1,177 @@
+[
+  {
+    "Issue ID": "P3-BDA-MANGALDAN",
+    "Bank ID": "SB-039",
+    "Issue": "Bank page lists PHP100 maintaining balance for Basic Deposit Account; BSP BDA category definition says no maintaining balance.",
+    "Disposition": "Retain source wording; Requires Direct Bank Inquiry; no resolved tariff.",
+    "Source ID": "SRC-0853D628E862"
+  },
+  {
+    "Issue ID": "P3-GM-HOUSING",
+    "Bank ID": "SB-018",
+    "Issue": "Housing page includes a copied motor-vehicle introductory paragraph and Business Loan tab labels.",
+    "Disposition": "Keep housing-specific purpose/documents only; current product details require direct confirmation.",
+    "Source ID": "SRC-BD65A66AB08D"
+  },
+  {
+    "Issue ID": "P3-FICO-METADATA",
+    "Bank ID": "SB-017",
+    "Issue": "tnl.htm metadata title disagrees with Todo Negosyo product body.",
+    "Disposition": "Use explicit product body name; preserve metadata conflict.",
+    "Source ID": "SRC-FF6C9B66E265"
+  },
+  {
+    "Issue ID": "P3-FICONNECT-NOT-BANKING",
+    "Bank ID": "SB-017",
+    "Issue": "FICOnnect is a newsletter issue archive, not a digital banking application.",
+    "Disposition": "Excluded from product catalog. Any previously reserved PRD ID remains reserved, never reused.",
+    "Source ID": "SRC-8C983F7C6B7A"
+  },
+  {
+    "Issue ID": "P3-RBA-MICROFINANCE",
+    "Bank ID": "SB-034",
+    "Issue": "Distinct responsive microfinance tables display differing nominal rate/service-charge details and EIR.",
+    "Disposition": "Preserve all distinct tables and rate basis; no single current rate chosen.",
+    "Source ID": "SRC-D41CE6A6AFFC"
+  },
+  {
+    "Issue ID": "P3-RBA-SAVINGS-TENOR",
+    "Bank ID": "SB-034",
+    "Issue": "SSA table repeats 181-360 with different rates; transposed version says over360 for final band.",
+    "Disposition": "Rate matrix held for direct bank inquiry; no silent tenor correction.",
+    "Source ID": "SRC-878077BBFCE4"
+  },
+  {
+    "Issue ID": "P3-ICCB-DOCS",
+    "Bank ID": "SB-019",
+    "Issue": "Account-opening page requires two 1x1 photos and address proof; FAQ lists three 2x2 photos and one ID.",
+    "Disposition": "Preserve both lists; requires direct bank inquiry. No merged invented checklist.",
+    "Source ID": "SRC-99C17A7870FC"
+  },
+  {
+    "Issue ID": "P3-ICCB-TEMPLATES",
+    "Bank ID": "SB-019",
+    "Issue": "Site links contain YOUR_FORM_URL_HERE.pdf (404) alongside detailed undated loan pages.",
+    "Disposition": "Retain officially published names/wording, flag template quality and current terms for bank inquiry. Never treat unlabeled crop 0% graphics as zero-interest loans.",
+    "Source ID": "SRC-F6A9B9AA3376"
+  },
+  {
+    "Issue ID": "P3-PRODUCERS-INSTAPAY",
+    "Bank ID": "SB-028",
+    "Issue": "Official bank service page PHP25 differs from Phase 2 BSP PHP10 InstaPay cells.",
+    "Disposition": "Keep both dated/source scopes; no automatic replacement; requires direct bank inquiry.",
+    "Source ID": "SRC-5794FF258FF8"
+  },
+  {
+    "Issue ID": "P3-PRODUCERS-BDA",
+    "Bank ID": "SB-028",
+    "Issue": "Bank deposit table PHP100 maintaining balance for BDA differs from BSP category no-maintaining definition.",
+    "Disposition": "Preserve bank-specific disclosure and regulatory definition, hold reconciliation.",
+    "Source ID": "SRC-31345C336170"
+  },
+  {
+    "Issue ID": "P3-PRODUCERS-SITE-QUALITY",
+    "Bank ID": "SB-028",
+    "Issue": "Homepage includes test property and zero animated financial counters.",
+    "Disposition": "Do not collect placeholder/test values; retain dated product tables separately and require bank confirmation for exceptions.",
+    "Source ID": "SRC-F579DAE88D81"
+  },
+  {
+    "Issue ID": "P3-FICO-BROKEN-PRODUCTS",
+    "Bank ID": "SB-017",
+    "Issue": "Salary Loan and Purchase of Receivables are named in official navigation but their detail links return 404.",
+    "Disposition": "Name-only candidates, not confirmed current offerings; no terms inferred.",
+    "Source ID": "SRC-2D3B852805D4"
+  },
+  {
+    "Issue ID": "P3-ROSARIO-ID-GUIDANCE",
+    "Bank ID": "SB-040",
+    "Issue": "Deposit services link identification guidance citing Circular 706 (2011).",
+    "Disposition": "Keep bank-wide ID document list with its legacy scope; not a current regulatory compliance guarantee or exhaustive product-specific checklist.",
+    "Source ID": "SRC-7672B2366E52"
+  },
+  {
+    "Issue ID": "ACCESS-SRC-00A7362D8BF7",
+    "Bank ID": "SB-018",
+    "Issue": "HTTP 500 at https://www.gmbank.com.ph/deposit/",
+    "Disposition": "Error body archived separately; no product facts extracted from error responses; some failures are irrelevant malformed navigation links"
+  },
+  {
+    "Issue ID": "ACCESS-SRC-0FA8659A0F72",
+    "Bank ID": "SB-017",
+    "Issue": "HTTP 404 at https://www.ficobank.com/LoanProducts/salary.htm",
+    "Disposition": "Error body archived separately; no product facts extracted from error responses; some failures are irrelevant malformed navigation links"
+  },
+  {
+    "Issue ID": "ACCESS-SRC-1D7774D66C8E",
+    "Bank ID": "SB-017",
+    "Issue": "HTTP 404 at https://www.ficobank.com/LoanProducts/Purchase.htm",
+    "Disposition": "Error body archived separately; no product facts extracted from error responses; some failures are irrelevant malformed navigation links"
+  },
+  {
+    "Issue ID": "ACCESS-SRC-939D9CFE8533",
+    "Bank ID": "SB-017",
+    "Issue": "HTTP 404 at https://www.ficobank.com/LoanProducts/Leadership/bod.html",
+    "Disposition": "Error body archived separately; no product facts extracted from error responses; some failures are irrelevant malformed navigation links"
+  },
+  {
+    "Issue ID": "ACCESS-SRC-E3F67AB1A238",
+    "Bank ID": "SB-017",
+    "Issue": "HTTP 404 at https://www.ficobank.com/LoanProducts/Leadership/mancom.htm",
+    "Disposition": "Error body archived separately; no product facts extracted from error responses; some failures are irrelevant malformed navigation links"
+  },
+  {
+    "Issue ID": "ACCESS-SRC-3A666899C1F0",
+    "Bank ID": "SB-017",
+    "Issue": "HTTP 404 at https://www.ficobank.com/LoanProducts/Leadership/Trecscom.htm",
+    "Disposition": "Error body archived separately; no product facts extracted from error responses; some failures are irrelevant malformed navigation links"
+  },
+  {
+    "Issue ID": "ACCESS-SRC-28C9BB2ED9BA",
+    "Bank ID": "SB-017",
+    "Issue": "HTTP 404 at https://www.ficobank.com/LoanProducts/Leadership/opcom.htm",
+    "Disposition": "Error body archived separately; no product facts extracted from error responses; some failures are irrelevant malformed navigation links"
+  },
+  {
+    "Issue ID": "ACCESS-SRC-68364D14C221",
+    "Bank ID": "SB-017",
+    "Issue": "HTTP 404 at https://www.ficobank.com/LoanProducts/Leadership/opcomR2.htm",
+    "Disposition": "Error body archived separately; no product facts extracted from error responses; some failures are irrelevant malformed navigation links"
+  },
+  {
+    "Issue ID": "ACCESS-SRC-BD491A77A862",
+    "Bank ID": "SB-017",
+    "Issue": "HTTP 404 at https://www.ficobank.com/LoanProducts/Leadership/opcomCentral.htm",
+    "Disposition": "Error body archived separately; no product facts extracted from error responses; some failures are irrelevant malformed navigation links"
+  },
+  {
+    "Issue ID": "ACCESS-SRC-138409ACC8FE",
+    "Bank ID": "SB-019",
+    "Issue": "HTTP 404 at https://ichooseiccb.com/loans/YOUR_FORM_URL_HERE.pdf",
+    "Disposition": "Error body archived separately; no product facts extracted from error responses; some failures are irrelevant malformed navigation links"
+  },
+  {
+    "Issue ID": "ACCESS-SRC-B62A9F7473CF",
+    "Bank ID": "SB-019",
+    "Issue": "HTTP 404 at https://ichooseiccb.com/pension-loan-page/",
+    "Disposition": "Error body archived separately; no product facts extracted from error responses; some failures are irrelevant malformed navigation links"
+  },
+  {
+    "Issue ID": "UNVERIFIED-WIX",
+    "Bank ID": "SB-035",
+    "Issue": "A Wix page attributed to Rural Bank of Balungao was found without qualifying official ownership corroboration.",
+    "Disposition": "Excluded its rates/product terms; retain BSP listed BDA only; direct bank inquiry"
+  },
+  {
+    "Issue ID": "WRONG-SUMMIT-URL",
+    "Bank ID": "SB-042",
+    "Issue": "Third-party remittance listing points to JG Summit group website.",
+    "Disposition": "Rejected identity association; Summit (Tublay) is not automatically linked to the conglomerate"
+  },
+  {
+    "Issue ID": "UNDATED-SOURCES",
+    "Bank ID": "ALL",
+    "Issue": "Most bank product pages lack an effective date and may contain qualitative or outdated disclosures.",
+    "Disposition": "Source observation is not a present-day fee guarantee. No numeric rate invented from competitive/higher wording."
+  }
+]

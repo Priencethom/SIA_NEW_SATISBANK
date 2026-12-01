@@ -1,0 +1,1821 @@
+{
+  "props": {
+    "pageProps": {
+      "pageData": {
+        "name": "Savings Account Terms and Conditions",
+        "slug": "deposit-terms-and-conditions",
+        "seoPageTitle": "Savings Account Terms and Conditions | UnionDigital Bank",
+        "seoDescription": "Read more on the general terms and conditions and other policies in using UnionDigital Bank's deposit product.",
+        "isFooterVisible": true,
+        "isHeaderVisible": true,
+        "pageContents": [
+          {
+            "__typename": "ComponentPageComponentsTabsSection",
+            "visibility": true,
+            "useImageBackground": false,
+            "tabsFontColor": null,
+            "tabsSectionBgColor": "White",
+            "imageBackground": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "anchorID": null,
+            "title": "<p>Savings Account Terms and Conditions</p>",
+            "title_taglish": "",
+            "description": "",
+            "description_taglish": "",
+            "tabs": [
+              {
+                "url": "website-terms-and-conditions",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "Website",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "app-terms-and-conditions",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "Mobile App",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "deposit-terms-and-conditions",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "Savings Account",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "time-deposit-terms-and-conditions",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "Time Deposit",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "virtual-card-terms-and-conditions",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "Virtual Debit Card",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "ud-cash-loans-terms-and-conditions",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "UD Cash Loans",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "ud-cs-loans-terms-and-conditions",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "UD Loans",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "ud-online-terms-and-conditions",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "UD Online",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              }
+            ]
+          },
+          {
+            "anchorID": null,
+            "docTitle": null,
+            "title_taglish": null,
+            "sectionContent": "<p>These UnionDigital Bank Inc. (“UnionDigital”, “We”, “Us” or the “Bank”) Savings Account Terms and Conditions (Savings Account T&amp;Cs) govern the opening and maintenance of all UnionDigital Savings Accounts (the “Savings Account” or “Account”) and related services of UnionDigital.&nbsp; These T&amp;Cs and the use of the Savings Account are subject to the applicable rules and regulations of the Bangko Sentral ng Pilipinas (BSP), Philippine Clearing House Corporation (PCHC), Bureau of Internal Revenue (BIR), Philippine Deposit Insurance Corporation (PDIC), as well as the provisions of the Anti-Money Laundering Act (AMLA), Data Privacy Act (DPA), Foreign Account Tax Compliance Act (FATCA), and other existing and future applicable laws and regulations of the Philippines.</p><p>&nbsp;</p><p>These Terms and Conditions shall also be referred to as the “Agreement” or the “Savings Account T&amp;Cs” and shall include all forms as may be applicable and relevant to the products and services availed of by You as Depositor (who shall refer to every person, natural or juridical, who opens an account with the Bank, either singly or jointly, in addition to any authorized signatory added at a later time) which are deemed parts of these T&amp;Cs. It is Your responsibility to stay informed about any updates or changes made to these T&amp;Cs.</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": null,
+            "withPaddingBottom": null,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": null,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "1.  ACCOUNT OPENING",
+            "title_taglish": null,
+            "sectionContent": "<p>1.1 ELIGIBILITY FOR A SAVINGS ACCOUNT</p><p>&nbsp;</p><p>You may open a Savings Account with the Bank by downloading the UnionDigital Mobile App (UD Mobile App).&nbsp; Please follow the instructions indicated on how to open an Account.&nbsp;</p><p>&nbsp;</p><p>Any person, who is of legal age and not otherwise prohibited by applicable laws, rules, and regulations, may open a Savings Account with the Bank, subject to Our documentary and other requirements.&nbsp; The approval for the opening of Your Savings Account, however, is subject to Our sole discretion based on applicable laws, Our policies, and risk management.&nbsp;</p><p>&nbsp;</p><p>For our mutual protection, all applicants for an Account shall undergo customer due diligence in compliance with applicable laws, regulations, and Our policies.&nbsp;We have the right to refuse the opening of an account or to close one already opened at Our sole discretion.&nbsp;</p><p>&nbsp;</p><p>You accept and agree that the Bank has the right, at its sole discretion, and without prior notice, to automatically close Your Account and temporarily restrict or freeze Your Account and/or any of its debit and/or credit transactions if We have reasonable grounds to believe that Your Account is being used for fraudulent activities, is being mishandled, or the individual or entity operating the account or any party to the transaction or the transaction itself is known subsequently to pose undue risks to the Bank.&nbsp;</p><p>&nbsp;</p><p>All accounts are required to be opened and maintained only in the customer’s true and full name.&nbsp; You warrant and confirm that your details, including your full name, are true and complete.</p><p>&nbsp;</p><p>1.2 ACCOUNT HOLDER INFORMATION</p><p>&nbsp;</p><p>In opening an Account, the Bank will ask for your name, address, date of birth, and other information that will allow the Bank to identify You as Depositor. The Bank may ask for the submission of government-issued IDs or other identifying documents.</p><p>&nbsp;</p><p>You must notify the Bank immediately of any change or update to Your information, including Your mailing address (residence and/or office), electronic mail address, phone numbers (landline and/or mobile and/or other contact numbers associated with call and messaging applications), and other relevant information which are critical to enable the Bank to timely send You with correspondences regarding Your Account.&nbsp;</p><p>&nbsp;</p><p>UnionDigital shall not be responsible for any consequences that may arise due to Your inability to receive any notice, announcement, or statement of account as a result of Your failure to notify the Bank in a timely manner of any change in your mailing address, contact information, or other required information. Your provision of incomplete, erroneous, or inaccurate information to the Bank and/or Your failure to provide timely updates to Your information may give rise to UnionDigital’s right to refuse to open You an Account or to close an Account already opened.&nbsp;</p><p>&nbsp;</p><p>You likewise release and hold the Bank, its stockholders, directors, officers, employees, agents, and representatives free and harmless from any liabilities, suits, actions, losses, and damages arising from the Bank's reliance on such information, except to the extent arising solely and directly from the Bank's willful misconduct or gross negligence. Moreover, You shall indemnify the Bank for any damage or loss that it may suffer due to Your provision of inaccurate or incomplete information, or Your failure to provide timely updates to Your account information. You understand and agree that the Bank may exercise other available legal remedies under these terms and conditions and under applicable law.</p><p>&nbsp;</p><p>You shall also provide the Bank with information as it may require from time to time to enable the Bank or any of its affiliates to comply with any government or regulatory requirement or as part of the Bank’s policies.&nbsp; Rest assured that said requests shall be for our mutual security and protection.&nbsp;</p><p>&nbsp;</p><p>You must submit any changes or updates to Your account information through the UnionDigital Mobile App. You can either send an email to help@uniondigitalbank.io to request to update Your information or You can update selected information, such as password and mobile number, through the UD Mobile App.</p><p>&nbsp;</p><p>For Your protection, You understand and agree that the Bank may refuse to process any transaction where You fail to pass the authentication procedures of the Bank or if the information You provided which is necessary to process a transaction is lacking or inaccurate.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": null,
+            "withPaddingBottom": null,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": null,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "2. TRANSACTION HISTORY AND STATEMENT OF ACCOUNT",
+            "title_taglish": null,
+            "sectionContent": "<p>2.1 The history of Your transactions is viewable in the UD Mobile App.&nbsp;</p><p>&nbsp;</p><p>2.2 You may also request for a copy of Your Bank Statement of Account (SOA) by submitting a ticket in the UD Mobile App with no charge. You have twenty (20) calendar days to question any transaction indicated in the generated SOA.&nbsp;Otherwise, You are considered to have reaffirmed the accuracy of Your Account records with the Bank.&nbsp; You also agree that in cases of conflict between Your records and those of the Bank regarding reconciliation of deposit balances, the Bank’s records shall at all times prevail absent any conclusive proof that negates Our records.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": null,
+            "withPaddingBottom": null,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": null,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "3.  DEPOSIT ACCEPTANCE ",
+            "title_taglish": null,
+            "sectionContent": "<p>3.1 Deposits made in the form of cash in or inward fund transfers will be reflected and made available in Your Account only after the completion of the necessary verification processes, settlement and clearing periods under existing BSP/clearing house rules, and after the funds and any applicable payments arising from said transfer have been received by the Bank or collected from correspondent banks.&nbsp;</p><p>&nbsp;</p><p>3.2 In receiving all items for deposit, the Bank assumes no responsibility beyond care in selecting correspondents. You assume full responsibility for the correctness, authenticity, and validity of all endorsements appearing on the items for deposit to Your Account in the Bank.</p><p>&nbsp;</p><p>3.3 The Bank records shall be conclusive on the amount of the deposit for credit to Your Deposit Account(s) despite discrepancies.</p><p>&nbsp;</p><p>3.4 UnionDigital reserves the right to refuse to accept certain funds for deposit or return all or part of a deposit at its sole discretion. The Bank reserves the right to cancel, refuse, or not to perform or execute any fund transfer transaction without prior notice if it has sufficient grounds to believe that proceeding with the transfer will place the Bank at risk of violating anti-money laundering laws and regulations, or other applicable laws and government regulations.</p><p>&nbsp;</p><p>3.5 The Bank shall not be responsible for resulting entries based on erroneous account numbers entered in a fund transfer instruction. If the Bank reasonably refuses to accept funds for deposit or accepts them conditionally, the Bank is not responsible for any consequences that You may suffer as a result of said prudent action on the part of the Bank. The Bank is not liable, and in addition, You shall indemnify the Bank for any liability, risk, loss or damage, and suit of whatever nature for any transfers or attempts to transfer made in violation of any law, rule, or regulation.&nbsp; &nbsp; &nbsp;</p><p>3.6 You expressly waive the provisions of Article 1250 of the New Civil Code in case extraordinary inflation or deflation of the currency in which the deposit is denominated should supervene and hereby agrees that Article 1250 shall not apply.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "4.  WITHDRAWALS",
+            "title_taglish": null,
+            "sectionContent": "<p>4.1 Withdrawals, encashments, payments, cash out, and outward fund transfers of any type from Your Accounts (collectively “Withdrawals”) will only be allowed against cleared funds.&nbsp;</p><p>&nbsp;</p><p>4.2 Withdrawals may also be subject to fees and charges, at the Bank’s discretion. Said fees and charges are found at https://uniondigitalbank.io/en/product-rates-fees . The Bank is not responsible for any consequences that You may suffer from any unprocessed withdrawal request due to your non-compliance with the Bank’s policies and applicable banking regulations.</p><p>&nbsp;</p><p>4.3 UnionDigital&nbsp; will not be responsible for any claim, liability, risk, or damage caused to any party by Our refusal or failure to process a withdrawal request because of insufficiency of funds, if We deem said withdrawal to be in violation or a circumvention of law or regulation, or for any other ground not attributable to the Bank.&nbsp;UnionDigital has the right to refuse to process any withdrawals due to insufficiency of funds.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "5.  FUND TRANSFERS",
+            "title_taglish": null,
+            "sectionContent": "<p>5.1 Fund transfers are done by moving funds between UnionDigital accounts or from a UnionDigital account to another bank’s account or e-wallet. Fund transfer may be effected immediately or scheduled in advance, subject to cut-off times and processing schedules.</p><p>&nbsp;</p><p>5.2 In sending fund transfers from Your Account, You are responsible for ensuring that correct instructions including but not limited to transfer amount and transferee details are true, complete, valid, and correct. You warrant the validity and legality of the underlying transactions and payments, and render the Bank, its stockholders, directors, officers, employees, agents, and representatives free and harmless, as well as indemnify UnionDigital from any and all liability, claim, expense, loss, damage, costs, and suits of whatever nature related to or arising from the Bank’s implementation of Your fund transfer instructions, except to the extent arising solely and directly from the Bank's willful misconduct or gross negligence. You agree that the Bank is not responsible for verifying any information contained in the fund transfer instructions.&nbsp;</p><p>&nbsp;</p><p>5.3 In accepting fund transfer instructions, the Bank acts merely as a conduit between You and the transferee. The Bank does not assume any liability or responsibility to the transferee for any discrepancies in the payment caused by Your error or delay.</p><p>&nbsp;</p><p>5.4 Drawings from Your Account may not be made against deposits until actual payment has been received by the Bank, or full proceeds have been collected from correspondent banks, in accordance with: (a) existing BSP/ PCHC rules and regulations; and (b) any applicable clearing or collection arrangements made with correspondent banks.</p><p>&nbsp;</p><p>If (a) final payment is not received on any funds deposited to Your Account; or (b) any direct deposit, automated clearinghouse deposit or electronic fund transfer to Your Account is charged back to the Bank for any reason; or (c) the Bank has erroneously credited any amount to the Account for any reason; or (d) the Bank subsequently receives notice and proof that the amount or item credited is invalid due to fraud or forgery; or (e) for any other reason that makes You not entitled to the amount or item credited to Your Account, You agree to pay the Bank the amount of the chargeback and return the funds erroneously credited to Your Account, regardless of the time that has elapsed. In such case, the Bank is authorized to debit from Your Account the amount of the erroneously credited funds and chargeback including the amount of the returned funds, any interest paid on the deposit, and any other fee paid or loss incurred, without prior notice and at any time. The Bank, at its option, may also resort to any other legal remedies to recover the amount paid by the Bank and any losses and damages incurred thereto.</p><p>&nbsp;</p><p>5.5 The Bank shall neither be responsible nor liable for unsuccessful transfers due to the inactive status of your Account and insufficiency of funds. Fees and charges that you incur as a result of the Bank’s inability to complete a transfer for the aforementioned reasons shall be for your Account.</p><p>&nbsp;</p><p>5.6 In cases where multiple fund transfer instructions are given and the account balance is insufficient to process all transfers successfully, the Bank reserves the right, at its sole discretion, to determine which fund transfer requests will be processed.</p><p>&nbsp;</p><p>5.7 The Bank reserves the right to cancel, refuse, or not to perform or execute any fund transfer transaction without prior notice if it has sufficient grounds to believe that executing such transfer shall place the Bank at risk of violating anti-money laundering laws and regulations, BSP regulations, and other applicable laws and government regulations.</p><p>&nbsp;</p><p>5.8 You agree and consent to the Bank’s disclosure or sharing of any information provided to the Bank to third parties to enable the Bank to comply with its obligations under local and international anti-money laundering, terrorist financing and proliferation financing laws, rules and regulations, guidelines as well as requirements of local and international authorities, regulatory bodies, and local, correspondent banks, and/or other financial institutions to implement any fund transfer instruction. You agree that the Bank may request for further information and disclose such information to such authorities, regulatory bodies, correspondent banks, and other financial institutions, as may be required in order to implement any fund transfer instruction.&nbsp;</p><p>&nbsp;</p><p>For this purpose, You warrant that all information to be provided in relation to any fund transfer instruction are true and accurate, and by agreeing to these Terms and Conditions, knowingly and voluntarily waive your rights to the secrecy of bank deposits and confidentiality of account information under Republic Act No. 1405 (RA 1405), Republic Act No. 8791 (RA 8791), and other pertinent laws prohibiting disclosure of information concerning your transactions or deposits as well as any applicable confidentiality provisions in any and all of its existing agreements with the Bank. You hereby agree to indemnify and hold the Bank free and harmless from and against all claims, suits, actions, or proceedings which may arise as a result of such authorized disclosure or sharing of information or as a result of any error, inaccuracy, or misrepresentation in the information provided for such fund transfer instruction.</p><p>&nbsp;</p><p>5.9 The Bank has the right to increase or decrease the default transaction limits on its deposit products. Types of products and their corresponding applied transaction limits may be seen on the Bank’s website https://uniondigitalbank.io.&nbsp;</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "6.  INTEREST, FEES, TAXES, CHARGES",
+            "title_taglish": null,
+            "sectionContent": "<p>6.1 UnionDigital has the right to impose interest, fees, and other charges on any or all of Your Savings Account subject to legal and regulatory limits. The Bank is authorized to debit all applicable taxes, interest, fees, and charges from Your Account, regardless of status, without need for prior notice, including any applicable taxes, interest, fees, and charges in connection with your Virtual Debit Card with the Bank, in case you avail of any. If Your Account has insufficient funds to cover such&nbsp; interest, fees, taxes, and charges, the Bank may deny the use of such products, services, facilities, and channels without any liability or hold all credits to Your Account until the amounts owed to the Bank are satisfied, without any liability on the part of the Bank. It is Your responsibility to regularly visit the Bank’s website at <a href=\"/product-rates-fees\" target=\"_blank\" rel=\"noopener noreferrer\">https://uniondigitalbank.io/en/product-rates-fees</a> and any future channel as may be identified by the Bank for any updates or changes in interest rates, fees, and other&nbsp;charges, including changes to these Terms and Conditions.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "7.  INTEREST COMPUTATION",
+            "title_taglish": null,
+            "sectionContent": "<p>7.1 Interest rates are decided by the Bank’s formula and interest rate payouts may vary depending on the approved interest rates schedule or type of Savings Account. You agree that the rate of interest shall be variable based on the Bank’s formula which will be calculated based on the account’s daily cleared balance, provided that said balance does not fall below the required balance set by the Bank for the account to earn interest.&nbsp;</p><p>&nbsp;</p><p>7.2 Gross interest computation shall be the product of the principal amount, the interest rate of the product, and the number of days accrued divided by the applicable day count convention. Net interest computation shall be the gross interest deducted by the withholding tax. The tax on interest earned is governed by the rates prescribed by law.</p><p>&nbsp;</p><p>7.3 If the account is closed before interest posting, the interest accrued is forfeited in favor of the Bank. However, interest earned as of closing date may be given upon Your request.</p><p>&nbsp;</p><p>7.4 You should access&nbsp;<a href=\"/product-rates-fees\" target=\"_blank\" rel=\"noopener noreferrer\">https://uniondigitalbank.io/en/product-rates-fees</a> to obtain the latest information on interest rates applicable to Your Account.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "8.  ACCOUNT RESTRICTIONS",
+            "title_taglish": null,
+            "sectionContent": "<p>8.1 The Bank, may, at its option and sole determination, put Your Account on “restricted” status, or suspend transactions without incurring any liability for any of the following instances:&nbsp;</p><p>&nbsp;</p><ol style=\"list-style-type:lower-latin;\"><li>If the account is subject of a pending investigation for suspicious transactions until required supporting documents have been submitted to the satisfaction of the Bank;</li><li>If the account is subject of a pending investigation for cybercrime, identity theft, Estafa, fraud, and financial crimes such as but not limited to money laundering, terrorism financing, and tax fraud;</li><li>If You fail to update Your personal information for mandatory know-your-customer (KYC) requirements until required supporting documents have been submitted to the satisfaction of the Bank and in accordance with BSP rules and regulations;</li><li>the Bank acquires knowledge of Your death until claimants have complied with the Bank’s policy on deceased depositors and other legal requirements;</li><li>Upon receipt by the Bank of a court order instructing the Bank to freeze Your Account; or</li><li>Upon receipt by the Bank of written instruction from the Anti Money Laundering Council (AMLC) or other government or regulatory body.&nbsp;</li></ol><p>&nbsp;</p><p>8.2 If your Account is suspended or placed on “restricted” status, You will still have access to view your Account details but will not be able to make transfers or withdrawals from such Account.&nbsp;</p><p>&nbsp;</p><p>8.3 Subject to the Bank’s sole reasonable determination, suspended accounts may be reactivated upon compliance with the Bank’s requirements for your valid IDs and submission of such other documents as required by the Bank. You can send the required documents to <a href=\"mailto: help@uniondigitalbank.io\" target=\"_blank\" rel=\"noopener noreferrer\">help@uniondigitalbank.io</a>.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "9.  ACCOUNT CLOSURE",
+            "title_taglish": null,
+            "sectionContent": "<p>9.1 An Account may be closed by either:&nbsp;</p><ol style=\"list-style-type:lower-latin;\"><li>By You, voluntarily, coursed through the Help Center of the UnionDigital Mobile App</li><li>Upon Your death, upon receipt by the Bank of notice of Your death; or</li><li>When the Account becomes dormant as defined under Sec. 11</li></ol><p>&nbsp;</p><p>9.2 The Bank is authorized to close Your Account immediately, at its sole discretion, and without need of prior notice, in the following instances:</p><ol style=\"list-style-type:lower-latin;\"><li>In case your Account has zero (0) balance and zero (0) transactions for three (3) consecutive months, provided that the transactions for the purposes of this clause excludes crediting of interest, debiting of taxes, fees, and charges, and viewing of account details under the UD Mobile App, and provided that said Account is not a settlement account for your Time Deposit Account.</li><li>If You mishandle any of Your Accounts in any way, such as but not limited to perpetuation of fraud, commission of illegal or unauthorized activities such as any purpose outside the purposes declared with opening an Account;</li><li>the Savings Account is involved in or used or suspected to be used for any fraudulent, criminal or unlawful activities or transactions;</li><li>if there are document deficiencies, misrepresentation, or submission of false or inaccurate information in the opening and maintenance of your Accounts;8.10 if, in the reasonable determination of the&nbsp; Bank, the maintenance of the Account exposes the Bank to any kind of risk such as but not limited to financial, operational, legal, reputational, regulatory or other risks; and</li><li>if in the Bank’s sole determination, there exists circumstances that warrant termination or closure of your Accounts, such as but not limited to Your failure to comply with or abide by UD Mobile App T&amp;Cs, these Account T&amp;Cs, other applicable terms and conditions for products availed of from the Bank, or with applicable laws, rules, and regulations.</li></ol><p>&nbsp;</p><p>9.3 You will receive notification of the account closure once your Account has been closed.</p><p>&nbsp;</p><p>9.4 You agree to hold the Bank, its stockholders, directors, officers, employees, and representatives free and harmless from any and all liabilities, claims and demands of whatever kind or nature related to or arising from:&nbsp;</p><p>a. Account suspension, total freeze, and/or closure for whatever reason whether closure was done by You or by the Bank; and</p><p>b. The Bank reporting the Account closure and the reason(s) thereof to the Bangko Sentral ng Pilipinas (BSP), Bankers Association of the Philippines (BAP), Digital Banking Association of the Philippines (DBAP) or any other central monitoring entity or bureau established by the BAP, DBAP, or BSP to keep record of and monitor mishandled accounts.&nbsp;</p><p>&nbsp;</p><p>9.5 UnionDigital is fully authorized to withhold Your unpaid obligations to the Bank in Your account balance, properties, or securities in the possession or custody of the Bank as may be necessary, to pay existing obligations.&nbsp;</p><p>&nbsp;</p><p>9.6 In all instances of account closure, the Bank shall return the deposit, if any, net of charges, applicable fees, taxes and/or contingent or past due liabilities with the Bank, including your outstanding loan obligations with the Bank. In case of Joint Depositors, the Joint Depositors shall be jointly and severally liable to the Bank for the payment of any obligation of any of the Joint Depositors in a joint account. You will be notified through any of the Bank’s nominated channels, including through the UnionDigital Mobile App, for communication of the Bank’s intention to close or of the closure of your account, in cases as provided under these T&amp;Cs. Interest shall cease from the date of such notification, and such notification shall be deemed received five (5) days after the date of posting. In all cases, the release of the funds of closed accounts shall be subject to the Bank’s verification of the Bank’s required documentation by You, Your heirs, or Your beneficiaries, subject to the Bank’s policies and other applicable laws and regulation.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "10.  DECEASED DEPOSITOR",
+            "title_taglish": null,
+            "sectionContent": "<p>In case of account closure due to the death of an accountholder, the release of the proceeds of Your Savings Account to Your legal heirs, or to any named beneficiary shall be subject to the Bank’s Policy on Deceased Depositor and applicable laws, rules, and regulation.</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "11.  DORMANT ACCOUNTS",
+            "title_taglish": null,
+            "sectionContent": "<p>11.1 Accounts, with the exclusion of time deposits, shall be considered dormant if there has been no activity (meaning deposit or withdrawal excluding earned interest, withholding tax imposed thereon, and viewing of account in the UnionDigital Mobile App) for a period of two (2) years.&nbsp;</p><p>&nbsp;</p><p>11.2 The Bank will impose a dormancy fee on the dormant account five (5) years after the last activity, provided that:&nbsp;</p><p>&nbsp;</p><p>The balance falls below the minimum monthly average daily balance, if any has been imposed. A dormancy fee will be imposed on the dormant account in an amount prescribed under and in accordance with pertinent BSP regulations. The required two (2) notice requirement has been sent by the Bank prior to charging dormancy fee.&nbsp;</p><p>Aside from the dormancy fee, a monthly service charge will be automatically deducted from the dormant accounts every end of the month if the account’s remaining balance is below the required minimum monthly average daily balance for at least two (2) consecutive months, or as may be required by existing BSP regulations.</p><p>&nbsp;</p><p>11.3 Notice of Dormancy shall be sent to your registered email address at least sixty (60) calendar days before Your Savings Account becomes dormant.</p><p>&nbsp;</p><p>11.4 You can reactivate Your dormant account by reaching out to UnionDigital Bank through its Customer Service Channels, found in Section 24.1, upon compliance with the Bank’s process for account reactivation.</p><p>&nbsp;</p><p>11.5 It is Your duty to update yourself on any amendment, modification, or update in dormancy fees by regularly visiting the Bank’s website at <a href=\"https://www.uniondigitalbank.io\">https://www.uniondigitalbank.io</a></p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "12.  UNCLAIMED BALANCES",
+            "title_taglish": null,
+            "sectionContent": "<p>After ten (10) years of continuous inactivity and upon notice to You Your dormant Savings Account/s, the dormant Account/s shall be reported by the Bank to the Bureau of Treasury for escheat in favor of the Philippine Government in accordance with Act No. 3936, as amended by Presidential Decree No. 679.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "13.  ACCOUNT SECURITY",
+            "title_taglish": null,
+            "sectionContent": "<p>13.1 You understand that your Savings Account may be compromised through phishing, vishing, smishing or other social engineering tactics that will enable unauthorized persons to withdraw money from your Account using your account information, such as but not limited to, account numbers, personal information, passwords, and access credentials to Bank facilities and platforms subscribed to through any of the following means: (1) response to an email request for account information via a fraudulent or fake UnionDigital website; (2) use of any electronic, online or internet facility or connectivity in accessing or using your email, contact information, or the UnionDigital website and/or providing sensitive information, or performing any transaction or other similar activities; (3) providing personal information and/or account information other than through the UnionDigital Mobile App and other channels authorized by the Bank; and (4) response to fraudulent phone calls or SMS purporting to be from UnionDigital; (5) any other similar or analogous means.</p><p>&nbsp;</p><p>13.2 You acknowledge to have been informed through the UD Mobile App, email, SMS, website and other notifications on Our other channels on cybersecurity awareness, including phishing, vishing, smishing, and other fraudulent practices that may facilitate the commission of financial cybercrimes and agree to be solely liable for any and all future withdrawals and purchases made on Your accounts resulting from the aforementioned fraudulent practices if You fail to timely notify Us .&nbsp;</p><p>&nbsp;</p><p>13.3 You agree to indemnify and hold the Bank, its officers, directors, employees, agents, and representatives free and harmless against any and all losses, damages, penalties, liabilities and costs of any kind sustained from phishing, vishing, smishing and other social engineering tactics, except to the extent such loss, damages, penalties, liabilities, and costs arose directly and solely from the Bank’s willful misconduct or gross negligence. You acknowledge your responsibility and accept liability for any such acts resulting from their own fault or negligence.</p><p>&nbsp;</p><p>13.4 You agree to immediately report any unauthorized and erroneous transactions on your Account, concerns, complaints, errors or requests, or other type of contingencies regarding the Account by contacting our customer service at help@uniondigitalbank.io.</p><p>&nbsp;</p><p>13.5 Upon receipt of disputes or alleged unauthorized transactions, the Bank shall provide relevant details on the transactions upon investigation and, where applicable, coordination with third parties concerned. Pending the outcome of the investigation of the disputed or alleged unauthorized transaction, the Bank may temporarily suspend the imposition of interest, fees, or charges, if applicable, preserve the disputed funds, if they are still intact, and take any necessary steps to safeguard your rights and assets and the Bank, including but not limited to, temporarily suspending account access or freezing of funds, if necessary, in accordance with the relevant policies, rules, and regulations of the Bank.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "14.  ELECTRONIC SIGNATURES AND ELECTRONIC DOCUMENTS",
+            "title_taglish": null,
+            "sectionContent": "<p>14.1 You agree that this Agreement and any other documentation to be delivered in connection with your Account and other Bank products and services that You avail of may be considered electronically signed by your opting-in.&nbsp;</p><p>&nbsp;</p><p>Any electronic signatures appearing on these Savings T&amp;Cs or such other documentation shall be treated in all respects as having the same force and effect as handwritten signatures for the purposes of validity, enforceability, and admissibility. I agree that the use of electronic forms and the electronic signature appearing on such electronic forms and their recording and storing are binding and enforceable as manually executed signatures or use of paper-based record-keeping system to the fullest extent as permitted by law. For clarity, an electronically signed copy of all documents transmitted by electronic transmission shall be deemed to have the same legal effect as delivery of an original executed copy for all purposes.</p><p>&nbsp;</p><p>14.2 You agree that the terms “I Accept,” “I Consent,” “I Agree,” execution,” “execute,” “signed,” “signature,” “I Understand”, or any other words with similar import in these Terms and Conditions or any related documents to be signed in connection with the Bank’s products and services shall also constitute Your electronic signature on the same.</p><p>&nbsp;</p><p>14.3 You agree that (1) the Bank has the right to rely on said electronic documents and electronic signatures; (2) to treat any such electronic documents, signatures, communications, and/or instructions as fully authorized by and binding upon You; (3) and to consider You fully bound thereby as if said electronic signatures were handwritten signatures and said electronic documents were physical and paper documents, and that You shall neither contest nor question the validity or correctness of said agreements, documents or instructions on the ground of the use of electronic documents and electronic signatures.</p><p>&nbsp;</p><p>14.4 With the sufficiency of the use of electronic signature and/or opting in, You hereby acknowledge, covenant, and agree to indemnify and hold harmless UnionDigital, its affiliates, officers, directors, trustees, agents, and employees, in whatever capacity they may act, from and against any and all claims, losses, liabilities, damages, and expenses, including, but not limited to, costs, disbursements, and reasonable counsel fees arising out of the use of electronic signatures and/or opting-in. You represent that the Bank may act in accordance with the instructions authorized and evidenced by Your electronic signature and/or by Your opting-in.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "15.  MISCELLANEOUS",
+            "title_taglish": null,
+            "sectionContent": "<p>The Bank reserves the right to change or modify at any time the minimum account balance, interest rate, service charges, fees, penalties, other amounts, and terms pertaining to the accounts and/or services described in these Savings Account T&amp;Cs. You agree to be responsible to check announcements from time to time Bank’s website at www.uniondigitalbank.io&nbsp; for any changes or modifications.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "16.  DEPOSIT INSURANCE",
+            "title_taglish": null,
+            "sectionContent": "<p>16.1 Deposits are insured by PDIC up to P1 Million per depositor.</p><p>&nbsp;</p><p>16.2 PDIC shall presume that the name(s) appearing on the deposit instrument is/are the actual/ beneficial owner(s) of the deposit except as provided herein.</p><p>&nbsp;</p><p>16.3 In case of transfers or break-up of deposits, PDIC shall recognize actual or beneficial ownership of transferees who are qualified relatives of the transferor. Qualified relatives are transferees within the third degree of consanguinity or affinity of the transferor.&nbsp;</p><p>&nbsp;</p><p>16.4 PDIC may require additional documents from You to ascertain the details of the deposit transfer or the right and capacity of the transferee or his relationship to the transferor.&nbsp;</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "17.  COMPLIANCE WITH AMLA",
+            "title_taglish": null,
+            "sectionContent": "<p>17.1 You shall not use any of UnionDigital’s facilities for illegal purposes or for any form of money laundering.&nbsp;</p><p>&nbsp;</p><p>17.2 You hereby authorize the Bank to make the necessary verifications, records, reports, submittals, and other processes, as well as perform such acts for the purpose of complying with the AMLA, its implementing rules and regulations, and other laws or rules regulating the accounts. For this purpose, You hereby waive Your rights under Republic Act. No. 1405, as amended, Republic Act No. 6426 as amended, Section 55.1 of Republic Act No. 8791 and other applicable laws or regulations for this purpose.&nbsp;</p><p>&nbsp;</p><p>17.3 The Bank shall not be liable for any direct or indirect loss that You or any third party incur arising from the Bank’s compliance with the immediately preceding paragraph and the requirements of the AMLA and its implementing rules and regulations.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "18.  DATA PRIVACY",
+            "title_taglish": null,
+            "sectionContent": "<p>18.1 You affirm and acknowledge that with respect to all Your Personal Data provided to the Bank, including those provided in the personal information sheet or any other Bank form, that You read, understood and fully agree with UnionDigital’s Privacy Notice.&nbsp;</p><p>&nbsp;</p><p>18.2 You herein agree that You authorize the Bank to collect, use, and share Your Personal Data (as defined under the Data Privacy Law of 2012 and its implementing rules and regulations), customer data, and account or transaction information or records (collectively, the “Information”) provided, and where permitted by law, to share them with: (i) Aboitiz and Company, Inc.; and (ii) Aboitiz Equity Ventures, including their and UnionDigital’s parent bank, and Our and the respective subsidiaries and affiliates of (i) and (ii) (collectively, the “Aboitiz Group”) for cross-selling and for the following purposes: (a) purposes as set out in the Bank’s Privacy Notice; (b) to identify and inform You of products and services provided by the Aboitiz Group that may be of interest to You; (c) to implement a leads generation, automatic debit, collection or other arrangement between UnionDigital and any entity within the Aboitiz Group if such arrangement is a requirement of the Product you are availing of in UnionDigital as set out in the relevant terms and conditions of said Product, (c) for compliance with any law, regulations, government requirement, treaty, agreement, policy or as required by or for the purpose of any court legal process, examination, inquiry, audit, or investigation of any authority. This applies notwithstanding any non-disclosure agreement.</p><p>&nbsp;</p><p>For the purposes set out above, You expressly waive Your rights to the confidentiality of Your deposits and investments, and of the Information, under Republic Act No. 1405 (Law on Secrecy of Bank Deposits), as amended, Republic Act No. 6426 (Foreign Currency Deposit Act of the Philippines), as amended, Section 55 of Republic Act No. 8791 (The General Banking Law of 2000), and any other applicable law or regulation on the secrecy or confidentiality of bank deposits and client information, and You authorize the Bank to disclose the Information to the persons referred to above.</p><p>&nbsp;</p><p>18.3 You agree that by clicking&nbsp; the “Accept” for these Savings Account T&amp;Cs, Your submitting Your application and Your maintenance or continued use of Your Account or any of Our products and services shall be equal to Your acceptance and agreement to be bound by the provisions of the Bank’s Privacy Notice found at <a href=\"https://uniondigitalbank.io/en/privacy-notice-deposits\" target=\"_blank\" rel=\"noopener noreferrer\">https://uniondigitalbank.io/en/privacy-notice-deposits</a>. In granting the aforementioned authorities and agreeing to these Terms and Conditions, You acknowledge and confirm that You knowingly, voluntarily, and expressly waive Your rights to the secrecy of bank deposits and confidentiality of account information under relevant bank secrecy laws such as but not limited to RA 1405, as amended, RA 6426, as amended, RA 8791, and any and all other pertinent laws prohibiting disclosure of information concerning Your deposit transactions or deposits as well as any applicable confidentiality provisions in any and all of Your existing agreements with the Bank. The authorization You have granted here to disclose personal and Account information in accordance with these Terms and Conditions shall be the written consent or permission for disclosure as required under the provisions of RA 1405, RA 6426, RA 8791, and any other law relating to the secrecy of bank deposits.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "19.  FOREIGN ACCOUNT TAX COMPLIANCE ACT",
+            "title_taglish": null,
+            "sectionContent": "<p>19.1 The Bank reserves the right to block any payment or transaction on the account that will result in the Bank, any of its affiliates or its third-party service provider(s), or any Payment Infrastructure Provider being in breach of any requirement under FATCA, similar domestic or foreign legal requirement or agreement. For the purpose of these Savings Account T&amp;Cs:&nbsp;</p><p>&nbsp;</p><p>\"Payment Infrastructure Providers\" refers to any third party that forms part of the global payment systems.&nbsp;</p><p>&nbsp;</p><p>\"FATCA\" refers to Section 1471 to 1474 of the United States Internal Revenue Code or any associated regulations or official guidance.&nbsp;</p><p>&nbsp;</p><p>\"IGA\" means any intergovernmental agreement between the US and any other jurisdiction, or any treaty, law, regulation or official guidance relating to an IGA, that facilitates the implementation of FATCA.&nbsp;</p><p>&nbsp;</p><p>\"FFI Agreement\" means any agreement pursuant to the implementation of FATCA or an IGA with the US Internal Revenue Service, the US Government or any other Authority.&nbsp; &nbsp;</p><p>&nbsp;</p><p>19.2 UnionDigital, any of UnionDigital’s affiliate, or UnionDigital’s third-party service provider reserve the right to withhold or deduct an amount for any applicable tax, duties, or other lawfully collected amounts (\"Collected Amounts\") which are required to be withheld or deducted to comply with any law or regulation of any domestic or foreign jurisdiction, or any agreement entered into with or between any authority, as required. Any Collected Amount will be timely paid to the relevant authority as required. The Bank will notify You of any Collected Amount as soon as reasonably possible. You acknowledge that the Bank will not be required to reimburse any amount withheld or deducted by a Payment Infrastructure Provider.&nbsp; &nbsp; &nbsp;</p><p>&nbsp;</p><p>19.3 Further, if UnionDigital, any of UnionDigital’s affiliate, or UnionDigital’s third-party service provider pays or are required to pay an authority from their own funds to settle an amount that should have been, but was not a Collected Amount, You shall pay the amount, plus any applicable interest and penalties. You understand that the Bank is not required to contest any demand made by an Authority for such payment.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "20.  RIGHT TO SET-OFF AND AUTHORITY TO DEBIT",
+            "title_taglish": null,
+            "sectionContent": "<p>20.1 You hereby authorize the Bank to offset, apply, or withhold as security all your monies, and liquidated properties&nbsp; which may have been deposited with the Bank or are now or may hereafter come into the possession or under the control of the Bank for any reason (collectively, the “Funds”) and/or debit Your Account/s, without need of notice or further act or deed, for any and all demandable obligations incurred or in the future You may incur in favor of the Bank, without need for notice, or as may be required by law or legal processes, such as but not be limited to, garnishment, fraud, error or mistake in amount credited to the Account, failure to debit any amount from Your Account/s for any reason, loan payments, unpaid debit or credit facility or product transactions, interest, penalties, charges and all Your other receivables payable to the Bank,&nbsp; for so much thereof as will be sufficient to paysaid obligations to the extent of the amounts due, with full power of substitution/delegation to convert the amounts into Philippine Peso if denominated in foreign currency at the prevailing exchange rate at the time of offsetting.&nbsp;</p><p>&nbsp;</p><p>20.2 This authority extends to all transactions whether covered by loans, promissory notes or other credit agreements between You and the Bank whether currently in effect or hereafter contracted, that creates a creditor-debtor relationship between You and the Bank. For joint Deposit Accounts, each of the joint Depositors hereby provides the aforementioned authority.</p><p>&nbsp;</p><p>20.3 You hereby authorize the Bank to debit said amount plus interest and charges, if any, from the time the amount becomes due to the Bank, from any Account in Your name, whether singly or jointly with others, without prejudice to the Bank’s exercise of its rights and remedies under the law for the recovery of the amounts due in the event that such right to debit cannot be enforced against your Account/s or other accounts for any reason.&nbsp;</p><p>&nbsp;</p><p>20.4 You further authorize the Bank to sell in any public or private sale any of such properties and to apply the proceeds of the sale to the payment of any of your obligations to the Bank. You shall hold the Bank free and harmless from any and all claims, liability, loss, damages, fees, and charges, resulting from such erroneous or over crediting and/or the consequent debiting of Your Account or offsetting of Your Account under the grounds listed above.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "21.  LIMITATION OF LIABILITY AND INDEMNIFICATION",
+            "title_taglish": null,
+            "sectionContent": "<p>21. 1 You understand and agree that UnionDigital, including its stockholders, directors, officers, employees, agents, and representatives, shall not be liable for any loss, damage, injury, or claim arising from events beyond its reasonable control, including but not limited to natural calamities &nbsp;&nbsp;(e.g., typhoons, floods, earthquakes), pandemics, &nbsp;public disturbances, &nbsp;prolonged power outages, breakdown or disruption of telecommunication and internet services, or other similar events. You further hold them free and harmless from any claim, loss, or damage arising from:&nbsp;</p><ol style=\"list-style-type:lower-latin;\"><li>Inaccurate, incomplete, or &nbsp;incorrect information You provided to UnionDigital;&nbsp;</li><li>Any fraud, bad faith, or misrepresentation on your part or caused by You;</li><li>Unauthorized disclosure in violation of Republic Act No. 1405, General Banking Law, and other relevant laws and regulations as amended that is attributable directly and indirectly to You, particularly on the unauthorized disclosure of Your Account information;&nbsp;</li><li>Errors, breakdowns, or failures in the systems of UnionDigital &nbsp;or third-party providers &nbsp;connected to or used by UnionDigital, or in the devices, software, or internet services I use to access these systems, to the extent such errors, breakdowns, or failures are directly and indirectly attributable to Your actions, omissions, or failure to comply with Your responsibilities under these Terms;&nbsp;</li><li>Your failure to implement appropriate security measures to protect against identity theft, &nbsp;fraud, fortuitous events, force majeure, &nbsp;or unauthorized access where such circumstances are not attributable to UnionDigital; f. Any dispute between You and any merchant, seller, corporation, or any other person. Your liability to the Bank shall not be adversely affected by any such dispute or by any counterclaim or right of set-off which You may have against such merchant or other person;&nbsp;</li><li>Exercise of the Bank’s right to suspend, freeze, or to close an Account; and&nbsp;</li><li>UnionDigital’s exercise of its rights under these Terms or your failure to comply with these Terms.&nbsp;</li></ol><p>&nbsp;</p><p>21.3 , You &nbsp;acknowledge that UnionDigital shall be liable only for actual losses or damages &nbsp;conclusively proven to result solely and directly from its own &nbsp;gross negligence, fraud, or willful misconduct, or that of its Service Providers, only to the extent that no contributory negligence, bad faith, or fault is attributable to You or any &nbsp;third party beyond &nbsp;UnionDigital’s reasonable control. This includes losses or damages:</p><ol style=\"list-style-type:lower-latin;\"><li>Resulting from erroneous transaction or inaccurate entries &nbsp;conclusively proven &nbsp;to be directly and solely attributable to errors in UnionDigital’s systems;&nbsp;</li><li>Incurred due to delays in transaction processing &nbsp;caused solely by UnionDigital;</li><li>Resulting from unauthorized &nbsp;access to or transfers from Your account, conclusively proven to be solely attributable to UnionDigital and not caused by my negligence or failure to safeguard my credentials or report suspicious activity.&nbsp;</li></ol><p>In no event shall UnionDigital or any of its officers, employees, agents, or representatives be liable for &nbsp;indirect, consequential, special, &nbsp;exemplary, or punitive damages, including &nbsp;lost profits, business interruption, or loss of data arising out of the use of the banking services, even if UnionDigital has been previously advised of the possibility of such damages.&nbsp;</p><p>&nbsp;</p><p>21.4 For the avoidance of doubt, the Bank shall be solidarily liable with its authorized service and system providers to You for the proper performance of services related to the product. The Bank shall also be solidarily liable with such providers for any loss or damage directly arising from their acts, omissions, or system issues in connection with the delivery of the product or service, without prejudice to the Bank’s right to recover from them. This means that any such loss or damage will be addressed by the Bank directly, and You are not required to pursue claims against third-party providers. The Bank shall not, however, be liable for any loss or damage resulting from Your own fault, negligence, fraud, or willful misconduct, or from circumstances beyond the Bank’s reasonable control.</p><p>&nbsp;</p><p>21.5 Except as provided for in Section 21.3, the limitation on the Bank’s liability and/or indemnity obligations under these Terms shall not apply to the extent that any &nbsp;losses, costs, damages, liabilities, and claims &nbsp;are proven to have been directly and solely caused by the Bank’s willful misconduct or gross negligence.</p><p>&nbsp;</p><p>21.7 You hereby hold UnionDigital, its stockholders, directors, officers, employees, and representatives free and harmless, as well as indemnify UnionDigital from any and all liability, claim, expense, loss, damage, costs, and suits of whatever nature, relating to or arising from any and all limitations or restrictions imposed on the operation and maintenance of Your Account, whether specifically identified or covered by a scope defined by, by the BSP, the National Privacy Commission, or any other department, agency, or instrumentality of the Government, which UnionDigital is bound to comply with or strictly implement.</p><p>&nbsp;</p><p>21.8 If the Bank is constrained to obtain the services of counsel or third parties to enforce any of its rights and remedies in and to this Agreement, the Bank shall be entitled to recover from You as and for Attorney's fees, a sum equal to twenty percent (20%) of the sum sought to be recovered, which, in no case, shall be less than TEN THOUSAND PESOS (Php10,000.00), in addition to costs of suit and all other fees and expenses incurred by and reimbursable by You to the Bank.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": " 22. AMENDMENTS",
+            "title_taglish": null,
+            "sectionContent": "<p>22.1 These Terms and Conditions shall be applicable to UnionDigital Savings Accounts. These are supplementary to specific terms and conditions of other UnionDigital Bank products and services that You avail of.</p><p>&nbsp;</p><p>22.2&nbsp;UnionDigital may amend or change provisions in these Terms at any time, and UnionDigital will publish said change at <a href=\"/faqs\" target=\"_blank\" rel=\"noopener noreferrer\">https://uniondigitalbank.io/en/faqs</a> sixty (60) days prior to the effective date. For any change that will result to additional fees to be paid or charged on Your account, You will be sent an individual notice within said period prior to the effectivity of said change through electronic mail, text messages, or other modes of digital communication. You agree to frequently check <a href=\"/faqs\" target=\"_blank\" rel=\"noopener noreferrer\">https://uniondigitalbank.io/en/faqs</a> for any updates on Deposit where the public is notified at least sixty (60) days prior to the implementation of any amendments to the Terms. If the change is made for security purposes and to prevent further losses, UnionDigital can implement such change without prior individual notification.</p><p>&nbsp;</p><p>22.3 Venue of any action arising from or related to these Terms and Conditions shall be brought only in the proper courts of Pasig City, Philippines, to the exclusion of any other venues.</p><p>&nbsp;</p><p>22.4 In case any provision or portion of these Savings Account T&amp;Cs is declared invalid or unenforceable for any reason or should the Bank decide to terminate or cancel any of the products or facilities or services which it provides, it shall not affect the other provisions of these Terms and Conditions which shall remain valid and binding.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "23.  RIGHT TO ASSIGN",
+            "title_taglish": null,
+            "sectionContent": "<p>UnionDigital may assign any or all of its rights and obligations under this Agreement or Terms and Conditions to a third party by giving at least thirty (30) days written notice to You prior to the effectivity of such assignment. Any assignment made by the Bank shall not affect in whatever form any of Your accrued rights and obligations under this Agreement and its Terms. In connection with any such assignment, You authorize the Bank to disclose and transfer the Information to the assignee, and the assignee to collect, use, and process the Information, in accordance with Section 18.2.</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": "24.  CUSTOMER SERVICE",
+            "title_taglish": null,
+            "sectionContent": "<p>i. Your needs and feedback are important to Us. If you have any questions, concerns, or if you identify any unauthorized debit transactions, errors, or other contingencies, you must promptly report them through any of Our available channels listed below.</p><p>&nbsp;</p><p style=\"margin-left:40px;\">a. For any questions, requests, issues or complaints about your loan, you may reach out to the following official channels for UnionDigital Customer Support:&nbsp;</p><ul><li>E-mail: help@uniondigitalbank.io</li><li>Phone: +63 2 8555-5207 for lost or stolen phones or suspected fraudulent transactions.</li><li>Download the UD Mobile Banking Application to access the in-app helpdesk.</li></ul><p>&nbsp;</p><p style=\"margin-left:40px;\">To better assist You, You agree to provide the following and all other necessary details via email, including the following:&nbsp;</p><ul><li>Concern (subject of email);</li><li>Full Name;</li><li>Primary Account and/or Other Account Number;</li><li>Mobile Number; and</li><li>Customer Concern or Nature of Request.</li></ul><p>&nbsp;</p><p style=\"margin-left:40px;\">b. For any feedback about our products and services, You may also reach out via UnionDigital’s Social Media or through the bank’s Facebook Messenger at m.me/UnionDigitalph</p><p>&nbsp;</p><p style=\"margin-left:40px;\">c. For privacy-related concerns, You may send an email to&nbsp;<a href=\"mailto:dpo@uniondigitalbank.io\">dpo@uniondigitalbank.io</a></p><p>&nbsp;</p><p>ii. UnionDigital aims to resolve customer concerns in an efficient and timely&nbsp;&nbsp; manner. For escalated concerns, please be guided by the turnaround time set by&nbsp; UnionDigital’s Consumer Assistance Mechanism:</p><p style=\"margin-left:40px;\">a. First Response: Customers receive an instant system-generated acknowledgment upon its receipt and initial human-generated response within two (2) calendar days for concerns or complaints or feedback, and two (2) banking days for privacy-related concerns;</p><p style=\"margin-left:40px;\">b. Full Resolution: Resolution may take up to seven (7) calendar days for simple complaints and up to forty-five (45) calendar days for complex complaints or cases which require third-party intervention to resolve, from receipt of the customer concern via the official UnionDigital customer support service channels listed above. UnionDigital will get in touch if the resolution will not be provided within 7 or 45 calendar days, respectively.</p><p style=\"margin-left:40px;\">c. UnionDigital may request from the customer additional information or documents to aid in the investigation process which will be carried out fairly to avoid conflict of interest.</p><p style=\"margin-left:40px;\">d. UnionDigital relies on the customer to cooperate and provide all necessary information to fully investigate and resolve issues.</p><p>&nbsp;</p><p>24.2 In the event that your concern requires an investigation, you agree to provide Us with all necessary information and consent to the use and processing of such information to enable Us to expediently address your query. You also allow the Bank to disclose any information you provide to third parties if necessary to address your concern.</p><p>&nbsp;</p><p>You shall be informed about possible investigation charges should your claim/complaint be proven malicious or untrue, and the charge shall be automatically deducted from your Account. By agreeing to these Savings Account T&amp;Cs, you hereby consent to such a deduction if warranted. For the avoidance of doubt, the imposition of the investigation charge shall not limit the Bank’s right to pursue other appropriate legal remedies to protect its interests.</p><p>&nbsp;</p><p>24.3 For complaints on transactions as well as the transaction details, You have twenty (20) calendar days from statement date to raise any issues thereon otherwise the transactions shall be considered correct and accurate and any claim against the Bank shall be deemed waived.</p><p>&nbsp;</p><p>UnionDigital Bank Inc. is an entity regulated by the Bangko Sentral ng Pilipinas. You may access BSP’s website at&nbsp;<a href=\"https://www.bsp.gov.ph\">https://www.bsp.gov.ph</a>.</p><p>&nbsp;</p><p>By clicking “I Accept”, You acknowledge that You have read, understood, and fully agree with the UnionDigital Savings Account T&amp;Cs and Your agreement shall have the same legal validity and enforceability as a manually executed signature or use of a paper-based record-keeping system to the fullest extent permitted by applicable law, rules, and regulations.</p><p>&nbsp;</p><p>© UnionDigital Bank, Inc.</p><p>&nbsp;</p><p>Date of Publication: November 27, 2026</p><p>Date of Effectivity: January 26, 2027</p><p>&nbsp;</p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": false,
+            "backgroundImage": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          },
+          {
+            "anchorID": null,
+            "docTitle": null,
+            "title_taglish": null,
+            "sectionContent": "<p>&nbsp;</p><p><span style=\"color:hsl(0,0%,100%);\">Deposits are insured by PDIC up to P1 Million per depositor.</span></p>",
+            "sectionContent_taglish": "",
+            "isVisible": true,
+            "withPaddingTop": false,
+            "withPaddingBottom": false,
+            "textSectionBgColor": null,
+            "textSectionUseBgImg": true,
+            "backgroundImage": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/bg_footer_4c1f93325e.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentLegalComponentsLegalDocumentSection"
+          }
+        ],
+        "__typename": "Page"
+      },
+      "learnAllArticlesData": [
+        {
+          "attributes": {
+            "title": "Mag-Transact Nang Safe: Mga Tips Para Protektado ang Pera Mo This 2025 sa Digital Banks",
+            "title_taglish": null,
+            "date": "2025-07-14T16:00:00.000Z",
+            "url": "transact-safe-protektado-ang-pera-digital-banks",
+            "seoTitle": "Mag-Transact Nang Safe: Mga Tips Para Protektado ang Pera Mo This 2025 sa Digital Banks",
+            "shortDescription": "Madiskarte ka kung siguradong safe ang online bank account mo! Ganyan sa UnionDigital Bank (UD) app! ",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_6_d4b7bd434a.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "LearnArticle"
+          },
+          "__typename": "LearnArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "Pera Mo, Power Mo: Why Go Digital With UD",
+            "title_taglish": null,
+            "date": "2025-05-01T16:00:00.000Z",
+            "url": "pera-power-why-go-digital-with-ud",
+            "seoTitle": "Pera Mo, Power Mo: Why Go Digital With UD",
+            "shortDescription": "Kaya mo nang gawin ang lahat ng banking transactions anytime, anywhere sa UD (UnionDigital Bank) app!",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_2_9e71aa6f36.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "LearnArticle"
+          },
+          "__typename": "LearnArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "I-Avoid ang mga Scam: Banking Security Tips With UD",
+            "title_taglish": null,
+            "date": "2025-05-01T16:00:00.000Z",
+            "url": "avoid-scam-banking-security-tips-ud",
+            "seoTitle": "I-Avoid ang mga Scam: Banking Security Tips With UD",
+            "shortDescription": "Bantay-sarado ang pera mo, basta may UD (UnionDigital Bank) app!",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_4_61ae85cfef.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "LearnArticle"
+          },
+          "__typename": "LearnArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "Mag-Send ng Pera for FREE: Best Fund Transfer Tips in 2025",
+            "title_taglish": null,
+            "date": "2025-05-01T16:00:00.000Z",
+            "url": "send-money-for-free-fund-transfer-tips-2025",
+            "seoTitle": "Mag-Send ng Pera for FREE: Best Fund Transfer Tips in 2025",
+            "shortDescription": "Libre ang InstaPay transfers sa UD (UnionDigital Bank) app! ",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_3_ece0143e39.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "LearnArticle"
+          },
+          "__typename": "LearnArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "Easier Credit Access? Mag-Digital Bank Ka Na!",
+            "title_taglish": null,
+            "date": "2025-05-01T16:00:00.000Z",
+            "url": "easy-credit-access-digital-bank",
+            "seoTitle": "Easier Credit Access? Mag-Digital Bank Ka Na!",
+            "shortDescription": "Mas madaling makakuha ng loan, basta may UD (UnionDigital Bank) app!",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_1_9bbf5efc6b.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "LearnArticle"
+          },
+          "__typename": "LearnArticleEntity"
+        }
+      ],
+      "learnCategoriesData": [
+        {
+          "attributes": {
+            "title": "Financial Wellness Center",
+            "title_taglish": null,
+            "url": "mwell",
+            "seoTitle": "Financial Wellness Center | UnionDigital Bank",
+            "seoDescription": "Learn how managing your finances can lead to a healthier you!",
+            "isVisible": true,
+            "orderNumber": 1,
+            "htmlScript": null,
+            "backgroundImage": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/m_Well_Page_6790a91efa.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "articles": {
+              "data": [],
+              "__typename": "LearnArticleRelationResponseCollection"
+            },
+            "__typename": "LearnCategory"
+          },
+          "__typename": "LearnCategoryEntity"
+        }
+      ],
+      "learnTagsData": [
+        {
+          "attributes": {
+            "cms_internal_id": "learn-usapang-diskarte",
+            "title": "Usapang Diskarte",
+            "title_taglish": null,
+            "learn_articles": {
+              "data": [
+                {
+                  "attributes": {
+                    "title": "Mag-Transact Nang Safe: Mga Tips Para Protektado ang Pera Mo This 2025 sa Digital Banks",
+                    "title_taglish": null,
+                    "url": "transact-safe-protektado-ang-pera-digital-banks",
+                    "shortDescription": "Madiskarte ka kung siguradong safe ang online bank account mo! Ganyan sa UnionDigital Bank (UD) app! ",
+                    "shortDescription_taglish": null,
+                    "isVisible": true,
+                    "date": "2025-07-14T16:00:00.000Z",
+                    "image": {
+                      "data": {
+                        "attributes": {
+                          "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_6_d4b7bd434a.png",
+                          "__typename": "UploadFile"
+                        },
+                        "__typename": "UploadFileEntity"
+                      },
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "__typename": "LearnArticle"
+                  },
+                  "__typename": "LearnArticleEntity"
+                },
+                {
+                  "attributes": {
+                    "title": "Mag-Send ng Pera for FREE: Best Fund Transfer Tips in 2025",
+                    "title_taglish": null,
+                    "url": "send-money-for-free-fund-transfer-tips-2025",
+                    "shortDescription": "Libre ang InstaPay transfers sa UD (UnionDigital Bank) app! ",
+                    "shortDescription_taglish": null,
+                    "isVisible": true,
+                    "date": "2025-05-01T16:00:00.000Z",
+                    "image": {
+                      "data": {
+                        "attributes": {
+                          "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_3_ece0143e39.png",
+                          "__typename": "UploadFile"
+                        },
+                        "__typename": "UploadFileEntity"
+                      },
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "__typename": "LearnArticle"
+                  },
+                  "__typename": "LearnArticleEntity"
+                },
+                {
+                  "attributes": {
+                    "title": "Pera Mo, Power Mo: Why Go Digital With UD",
+                    "title_taglish": null,
+                    "url": "pera-power-why-go-digital-with-ud",
+                    "shortDescription": "Kaya mo nang gawin ang lahat ng banking transactions anytime, anywhere sa UD (UnionDigital Bank) app!",
+                    "shortDescription_taglish": null,
+                    "isVisible": true,
+                    "date": "2025-05-01T16:00:00.000Z",
+                    "image": {
+                      "data": {
+                        "attributes": {
+                          "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_2_9e71aa6f36.png",
+                          "__typename": "UploadFile"
+                        },
+                        "__typename": "UploadFileEntity"
+                      },
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "__typename": "LearnArticle"
+                  },
+                  "__typename": "LearnArticleEntity"
+                },
+                {
+                  "attributes": {
+                    "title": "I-Avoid ang mga Scam: Banking Security Tips With UD",
+                    "title_taglish": null,
+                    "url": "avoid-scam-banking-security-tips-ud",
+                    "shortDescription": "Bantay-sarado ang pera mo, basta may UD (UnionDigital Bank) app!",
+                    "shortDescription_taglish": null,
+                    "isVisible": true,
+                    "date": "2025-05-01T16:00:00.000Z",
+                    "image": {
+                      "data": {
+                        "attributes": {
+                          "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_4_61ae85cfef.png",
+                          "__typename": "UploadFile"
+                        },
+                        "__typename": "UploadFileEntity"
+                      },
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "__typename": "LearnArticle"
+                  },
+                  "__typename": "LearnArticleEntity"
+                },
+                {
+                  "attributes": {
+                    "title": "Easier Credit Access? Mag-Digital Bank Ka Na!",
+                    "title_taglish": null,
+                    "url": "easy-credit-access-digital-bank",
+                    "shortDescription": "Mas madaling makakuha ng loan, basta may UD (UnionDigital Bank) app!",
+                    "shortDescription_taglish": null,
+                    "isVisible": true,
+                    "date": "2025-05-01T16:00:00.000Z",
+                    "image": {
+                      "data": {
+                        "attributes": {
+                          "url": "https://d15gk6c8m27j2.cloudfront.net/Article_banner_1_9bbf5efc6b.png",
+                          "__typename": "UploadFile"
+                        },
+                        "__typename": "UploadFileEntity"
+                      },
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "__typename": "LearnArticle"
+                  },
+                  "__typename": "LearnArticleEntity"
+                }
+              ],
+              "__typename": "LearnArticleRelationResponseCollection"
+            },
+            "__typename": "LearnTag"
+          },
+          "__typename": "LearnTagEntity"
+        }
+      ],
+      "newsAllArticlesData": [
+        {
+          "attributes": {
+            "title": "UnionDigital Wins PH Digital Banking Profitability Race",
+            "title_taglish": null,
+            "date": "2023-08-16T03:50:00.000Z",
+            "url": "uniondigital-bank-profitability",
+            "seoTitle": "UnionDigital Wins Profitability Race | UnionDigital Bank",
+            "shortDescription": "UnionDigital Bank is one of the fastest digital banks in the world to achieve profitability.",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/UD_Profitability_1_8813163c46.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "NewsArticle"
+          },
+          "__typename": "NewsArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "UnionDigital Bank Poised to Accelerate Growth in Digital Loans with P 900-M Capital Approval from UnionBank",
+            "title_taglish": null,
+            "date": "2023-07-04T21:05:00.000Z",
+            "url": "uniondigitalbank-900m-capital-loans-growth",
+            "seoTitle": "UnionDigital Bank Secures P900-M Capital Approval",
+            "shortDescription": "UnionDigital Bank secured P900-M capital approval from Union Bank to expand its digital banking services, including upcoming digital loans in the UD app.",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/ERB_x_HRA_a2a562628d.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "NewsArticle"
+          },
+          "__typename": "NewsArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "UnionDigital Bank and mWell Join Forces to Drive Health and Financial Wellness",
+            "title_taglish": null,
+            "date": "2023-03-14T21:05:00.000Z",
+            "url": "uniondigitalbank-mwell-partnership-health-financial-wellness",
+            "seoTitle": "UnionDigital Bank and mWell Join Forces for Health and Financial Wellness",
+            "shortDescription": "The partnership comes as part of UD's efforts to make financial services more accessible to Filipinos.",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/m_Well517x291_3ed65b3e22.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "NewsArticle"
+          },
+          "__typename": "NewsArticleEntity"
+        },
+        {
+          "attributes": {
+            "title": "UnionDigital Bank Forges A Strategic Partnership with the Aboitiz Group to Further Drive Financial Inclusion",
+            "title_taglish": null,
+            "date": "2023-02-27T03:50:00.000Z",
+            "url": "uniondigitalbank-aboitiz-financial-inclusion",
+            "seoTitle": "UnionDigital Bank and Abotiz Group Partner for Financial Inclusion | UnionDigital Bank",
+            "shortDescription": "UnionDigital Bank signs a strategic partnership resolution with the Aboitiz Group for financial inclusion",
+            "shortDescription_taglish": null,
+            "isVisible": true,
+            "image": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/Union_Digital_Bank_Aboitiz_Group_ce7543877c.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "NewsArticle"
+          },
+          "__typename": "NewsArticleEntity"
+        }
+      ],
+      "newsCategoriesData": [],
+      "newsTagsData": [],
+      "promosAllArticlesData": [],
+      "securityAllArticlesData": [],
+      "privacyNoticeData": {
+        "name": "Privacy Notices",
+        "slug": "privacy-policy",
+        "seoPageTitle": "Privacy Notices | UnionDigital Bank",
+        "seoDescription": null,
+        "isFooterVisible": true,
+        "isHeaderVisible": true,
+        "pageContents": [
+          {
+            "__typename": "ComponentPageComponentsTabsSection",
+            "visibility": true,
+            "useImageBackground": false,
+            "tabsFontColor": null,
+            "tabsSectionBgColor": null,
+            "imageBackground": {
+              "data": null,
+              "__typename": "UploadFileEntityResponse"
+            },
+            "anchorID": null,
+            "title": "<p>Privacy Notices</p>",
+            "title_taglish": "",
+            "description": "",
+            "description_taglish": "",
+            "tabs": [
+              {
+                "url": "privacy-notice-deposits",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "Deposits",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "privacy-notice-virtual-card",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "Virtual Debit Card",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "privacy-notice-ud-loans",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "UD Loans",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              },
+              {
+                "url": "udcs-loans-privacy-policy",
+                "isNewTab": false,
+                "text_taglish": null,
+                "text": "UD Cash Loans",
+                "__typename": "ComponentPageComponentsTabsSectionDetails"
+              }
+            ]
+          }
+        ],
+        "__typename": "Page"
+      },
+      "downloadAppData": {
+        "title": "<p>Kaya Mo mag-digital banking!&nbsp;</p><p>Download the UD App today</p>",
+        "title_taglish": "<p>Kaya Mo mag-digital banking!&nbsp;</p><p>Download the UD App today</p>",
+        "image": {
+          "data": {
+            "attributes": {
+              "url": "https://d15gk6c8m27j2.cloudfront.net/UD_Website_Download_1_00b42ff79c.png",
+              "width": 627,
+              "height": 839,
+              "__typename": "UploadFile"
+            },
+            "__typename": "UploadFileEntity"
+          },
+          "__typename": "UploadFileEntityResponse"
+        },
+        "imagePosition": "Left",
+        "googlePlayUrl": "https://udbank.onelink.me/eyDu/webc",
+        "googlePlayIcon": {
+          "data": {
+            "attributes": {
+              "url": "https://d15gk6c8m27j2.cloudfront.net/google_App_ad585354c1.png",
+              "__typename": "UploadFile"
+            },
+            "__typename": "UploadFileEntity"
+          },
+          "__typename": "UploadFileEntityResponse"
+        },
+        "isGooglePlayVisible": true,
+        "appStoreUrl": "https://udbank.onelink.me/eyDu/webc",
+        "appStoreIcon": {
+          "data": {
+            "attributes": {
+              "url": "https://d15gk6c8m27j2.cloudfront.net/appstore_7fea075e6b.png",
+              "__typename": "UploadFile"
+            },
+            "__typename": "UploadFileEntity"
+          },
+          "__typename": "UploadFileEntityResponse"
+        },
+        "isAppStoreVisible": true,
+        "huaweiAppUrl": "https://udbank.onelink.me/eyDu/webc",
+        "huaweiAppIcon": {
+          "data": {
+            "attributes": {
+              "url": "https://d15gk6c8m27j2.cloudfront.net/huawei_1fe3493860.png",
+              "__typename": "UploadFile"
+            },
+            "__typename": "UploadFileEntity"
+          },
+          "__typename": "UploadFileEntityResponse"
+        },
+        "isHuaweiAppVisible": true,
+        "imageAltText": "IMGALT",
+        "googlePlayIconAltText": "GPALT",
+        "appStoreIconAltText": "ASALT",
+        "huaweiAppIconAltText": "HWALT",
+        "__typename": "DownloadTheApp"
+      },
+      "privacyNoticeVersion": "1.2.0",
+      "cookieNoticeData": {
+        "page": {
+          "data": null,
+          "__typename": "PageEntityResponse"
+        },
+        "cookieNotice": {
+          "data": {
+            "attributes": {
+              "title": "We value your privacy",
+              "title_taglish": null,
+              "buttonContent": "I understand",
+              "buttonContent_taglish": null,
+              "noticeContent": "<p>We use cookies to ensure that you get the best experience on our website. Learn more about our privacy and cookie notice.</p>",
+              "noticeContent_taglish": "",
+              "__typename": "CookieNotice"
+            },
+            "__typename": "CookieNoticeEntity"
+          },
+          "__typename": "CookieNoticeEntityResponse"
+        }
+      },
+      "siteMessagesData": [
+        {
+          "id": "33",
+          "attributes": {
+            "messageType": "Information",
+            "text": "<p><strong>Important Update About Your UnionDigital Account:</strong>&nbsp;The Boards of UnionDigital Bank and Union Bank of the Philippines have approved a plan to integrate UnionDigital's business and operations into UnionBank, subject to the required approvals from the Bangko Sentral ng Pilipinas and other regulatory authorities. There will be no immediate impact on your accounts, deposits, loans, products, or services, and all UnionDigital channels will continue to operate as usual.&nbsp;<a href=\"/integration\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>Read the full advisory &gt;</strong></a></p>",
+            "text_taglish": "",
+            "isCloseable": false,
+            "inSubPages": true,
+            "updatedAt": "2026-10-23T07:56:30.443Z",
+            "url": "/",
+            "__typename": "SiteMessage"
+          },
+          "__typename": "SiteMessageEntity"
+        }
+      ],
+      "headerData": {
+        "navigationLinks": {
+          "data": [
+            {
+              "id": "39",
+              "attributes": {
+                "name": "News",
+                "url": "/news",
+                "isVisible": true,
+                "isPortrait": false,
+                "isNewTab": false,
+                "title": "News",
+                "title_taglish": null,
+                "orderNumber": 6,
+                "navigationLinksLevel2": [],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            },
+            {
+              "id": "40",
+              "attributes": {
+                "name": "Products",
+                "url": null,
+                "isVisible": true,
+                "isPortrait": true,
+                "isNewTab": false,
+                "title": "Products",
+                "title_taglish": null,
+                "orderNumber": 1,
+                "navigationLinksLevel2": [
+                  {
+                    "name": "Savings",
+                    "url": "/products-savings",
+                    "isNewTab": true,
+                    "title": "UD Main Bank Account",
+                    "title_taglish": null,
+                    "isVisible": true,
+                    "icon": {
+                      "data": null,
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "NavigationLinksLevel3": [],
+                    "__typename": "ComponentNavComponentsNavigationLinksLevel2"
+                  },
+                  {
+                    "name": "Time Deposits",
+                    "url": "/products-time-deposit",
+                    "isNewTab": true,
+                    "title": "UD Time Deposit",
+                    "title_taglish": null,
+                    "isVisible": true,
+                    "icon": {
+                      "data": null,
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "NavigationLinksLevel3": [],
+                    "__typename": "ComponentNavComponentsNavigationLinksLevel2"
+                  },
+                  {
+                    "name": "Rates & Fees",
+                    "url": "/product-rates-fees",
+                    "isNewTab": true,
+                    "title": "UnionDigital Bank Rates & Fees",
+                    "title_taglish": null,
+                    "isVisible": true,
+                    "icon": {
+                      "data": null,
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "NavigationLinksLevel3": [],
+                    "__typename": "ComponentNavComponentsNavigationLinksLevel2"
+                  }
+                ],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            },
+            {
+              "id": "41",
+              "attributes": {
+                "name": "Promos",
+                "url": null,
+                "isVisible": true,
+                "isPortrait": true,
+                "isNewTab": true,
+                "title": "Promos",
+                "title_taglish": null,
+                "orderNumber": 2,
+                "navigationLinksLevel2": [
+                  {
+                    "name": "Account Opening & Deposits",
+                    "url": null,
+                    "isNewTab": true,
+                    "title": "Account Opening & Deposits",
+                    "title_taglish": null,
+                    "isVisible": true,
+                    "icon": {
+                      "data": null,
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "NavigationLinksLevel3": [
+                      {
+                        "name": "UD Account Opening",
+                        "url": "/account-opening-promo",
+                        "isNewTab": true,
+                        "title": "UD Account Opening",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      },
+                      {
+                        "name": "mWell Promo",
+                        "url": "/uniondigital-mwell-raffle-promo",
+                        "isNewTab": true,
+                        "title": "mWell Promo",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      },
+                      {
+                        "name": "Hamilton Raffle Promo",
+                        "url": "/uniondigital-hamilton-raffle-promo",
+                        "isNewTab": true,
+                        "title": "Hamilton Raffle Promo",
+                        "title_taglish": null,
+                        "isVisible": false,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      },
+                      {
+                        "name": "Piso Panalo Promo",
+                        "url": "/uniondigital-piso-panalo-promo",
+                        "isNewTab": true,
+                        "title": "Piso Panalo Promo",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      },
+                      {
+                        "name": "UBEHVersary Grand Promo",
+                        "url": "/uniondigital-ubehversary-grand-promo",
+                        "isNewTab": false,
+                        "title": "UBEHVersary Grand Promo",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      },
+                      {
+                        "name": "UBEH iPhone 14",
+                        "url": "/uniondigital-promo-ubeh-iphone",
+                        "isNewTab": false,
+                        "title": "UBEH iPhone 14 Raffle",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      },
+                      {
+                        "name": "Bruno Mars",
+                        "url": "/uniondigital-promo-bruno-mars-raffle",
+                        "isNewTab": true,
+                        "title": "Bruno Mars Raffle",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      }
+                    ],
+                    "__typename": "ComponentNavComponentsNavigationLinksLevel2"
+                  },
+                  {
+                    "name": "Payments & Transfers",
+                    "url": null,
+                    "isNewTab": false,
+                    "title": "Payments & Transfers",
+                    "title_taglish": null,
+                    "isVisible": true,
+                    "icon": {
+                      "data": null,
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "NavigationLinksLevel3": [
+                      {
+                        "name": "Free InstaPay Transfers",
+                        "url": "/uniondigital-free-instapay-promo",
+                        "isNewTab": true,
+                        "title": "Free InstaPay Transfers",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      }
+                    ],
+                    "__typename": "ComponentNavComponentsNavigationLinksLevel2"
+                  },
+                  {
+                    "name": "Loans",
+                    "url": null,
+                    "isNewTab": false,
+                    "title": "Loans",
+                    "title_taglish": null,
+                    "isVisible": true,
+                    "icon": {
+                      "data": null,
+                      "__typename": "UploadFileEntityResponse"
+                    },
+                    "NavigationLinksLevel3": [
+                      {
+                        "name": "UD Loans Gadget Galore Giveaway",
+                        "url": "/uniondigital-loans-gadget-galore-giveaway",
+                        "isNewTab": true,
+                        "title": "UD Loans Gadget Galore Giveaway",
+                        "title_taglish": null,
+                        "isVisible": true,
+                        "__typename": "ComponentNavComponentsNavigationLinksLevel3"
+                      }
+                    ],
+                    "__typename": "ComponentNavComponentsNavigationLinksLevel2"
+                  }
+                ],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            },
+            {
+              "id": "4",
+              "attributes": {
+                "name": "Help Center",
+                "url": "/faqs",
+                "isVisible": true,
+                "isPortrait": false,
+                "isNewTab": false,
+                "title": "Help Center",
+                "title_taglish": null,
+                "orderNumber": 7,
+                "navigationLinksLevel2": [],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            },
+            {
+              "id": "1",
+              "attributes": {
+                "name": "About Us",
+                "url": "/about-us",
+                "isVisible": true,
+                "isPortrait": false,
+                "isNewTab": false,
+                "title": "About Us",
+                "title_taglish": null,
+                "orderNumber": 4,
+                "navigationLinksLevel2": [],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            },
+            {
+              "id": "2",
+              "attributes": {
+                "name": "Careers",
+                "url": "/careers",
+                "isVisible": true,
+                "isPortrait": false,
+                "isNewTab": false,
+                "title": "Careers",
+                "title_taglish": null,
+                "orderNumber": 5,
+                "navigationLinksLevel2": [],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            },
+            {
+              "id": "3",
+              "attributes": {
+                "name": "Learn",
+                "url": "/learn",
+                "isVisible": true,
+                "isPortrait": false,
+                "isNewTab": false,
+                "title": "Learn",
+                "title_taglish": null,
+                "orderNumber": 3,
+                "navigationLinksLevel2": [],
+                "__typename": "NavigationLink"
+              },
+              "__typename": "NavigationLinkEntity"
+            }
+          ],
+          "__typename": "NavigationLinkEntityResponseCollection"
+        }
+      },
+      "footerData": {
+        "footerTitle": {
+          "title": "Connect with Us",
+          "title_taglish": null,
+          "isVisible": true,
+          "__typename": "ComponentFooterFooterTitle"
+        },
+        "socialMediaLinks": [
+          {
+            "url": "https://web.facebook.com/UnionDigitalBank",
+            "isVisible": true,
+            "name": "facebook-social-icon",
+            "icon": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/facebook_34e7f9ee4f.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentFooterSocialMediaLinks"
+          },
+          {
+            "url": "https://www.linkedin.com/company/uniondigitalph",
+            "isVisible": true,
+            "name": "linkedin-social-icon",
+            "icon": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/linkedin_599909d503.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentFooterSocialMediaLinks"
+          },
+          {
+            "url": "https://www.youtube.com/channel/UCZWdYnqjFp2-TuoD816VrMg",
+            "isVisible": true,
+            "name": "youtube-social-icon",
+            "icon": {
+              "data": {
+                "attributes": {
+                  "url": "https://d15gk6c8m27j2.cloudfront.net/youtube_9fc6d3057d.png",
+                  "__typename": "UploadFile"
+                },
+                "__typename": "UploadFileEntity"
+              },
+              "__typename": "UploadFileEntityResponse"
+            },
+            "__typename": "ComponentFooterSocialMediaLinks"
+          }
+        ],
+        "footerSections": {
+          "firstBlockText": "<p>For concerns, you may email us at <a href=\"mailto:help@uniondigitalbank.io\" target=\"_blank\" rel=\"noopener noreferrer\">help@uniondigitalbank.io</a></p><p>&nbsp;</p><p>For lost mobile phones or to report fraudulent / unauthorized transactions, call us on our emergency hotline (+632)8555-5207.</p><p>&nbsp;</p><p>For more details about UnionDigital Bank's customer feedback procedures, please read our&nbsp;<a href=\"/customer-feedback-mechanism\">Customer Feedback Mechanism</a></p><p>&nbsp;</p><p>UnionBank Plaza Bldg., Meralco Ave. corner Onyx St., Ortigas Center, Pasig City, Philippines</p><p>&nbsp;</p><p><a href=\"/about-us\">About Us</a> | <a href=\"/faqs\">Help Center</a> | <a href=\"/terms-and-conditions\">Terms &amp; Conditions</a> | <a href=\"/privacy-statement\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Statement</a> | <a href=\"/privacy-policy\">Privacy Notice</a> | <a href=\"/disclosures\" target=\"_blank\" rel=\"noopener noreferrer\">Disclosures</a></p>",
+          "firstBlockText_taglish": "",
+          "secondBlockText": "<p>UnionDigital Bank Inc. is regulated by the Bangko Sentral ng Pilipinas.</p><p><a href=\"https://www.bsp.gov.ph\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.bsp.gov.ph</a>&nbsp;</p><p>&nbsp;</p><p>Copyright © 2025 UnionDigital Bank Inc.</p>",
+          "secondBlockText_taglish": "",
+          "isFirstBlockVisible": true,
+          "isSecondBlockVisible": true,
+          "__typename": "ComponentFooterFooterSection"
+        },
+        "appDownloadLinks": {
+          "headerText": "Download our App",
+          "headerText_taglish": null,
+          "isAppDownloadLinksSectionVisible": true,
+          "isHuaweiAppVisible": true,
+          "isGooglePlayVisible": true,
+          "isAppStoreVisible": true,
+          "huaweiAppIcon": {
+            "data": {
+              "attributes": {
+                "url": "https://d15gk6c8m27j2.cloudfront.net/huawei_1fe3493860.png",
+                "__typename": "UploadFile"
+              },
+              "__typename": "UploadFileEntity"
+            },
+            "__typename": "UploadFileEntityResponse"
+          },
+          "googlePlayIcon": {
+            "data": {
+              "attributes": {
+                "url": "https://d15gk6c8m27j2.cloudfront.net/google_App_ad585354c1.png",
+                "__typename": "UploadFile"
+              },
+              "__typename": "UploadFileEntity"
+            },
+            "__typename": "UploadFileEntityResponse"
+          },
+          "appStoreIcon": {
+            "data": {
+              "attributes": {
+                "url": "https://d15gk6c8m27j2.cloudfront.net/appstore_7fea075e6b.png",
+                "__typename": "UploadFile"
+              },
+              "__typename": "UploadFileEntity"
+            },
+            "__typename": "UploadFileEntityResponse"
+          },
+          "huaweiAppUrl": "https://udbank.onelink.me/eyDu/webf",
+          "googlePlayUrl": "https://udbank.onelink.me/eyDu/webf",
+          "appStoreUrl": "https://udbank.onelink.me/eyDu/webf",
+          "isHuaweiAppQRVisible": false,
+          "isGooglePlayAppStoreQRVisible": true,
+          "huaweiAppQR": {
+            "data": {
+              "attributes": {
+                "url": "https://d15gk6c8m27j2.cloudfront.net/UD_Website_HUA_6e809a68ff.png",
+                "__typename": "UploadFile"
+              },
+              "__typename": "UploadFileEntity"
+            },
+            "__typename": "UploadFileEntityResponse"
+          },
+          "googlePlayAppStoreQR": {
+            "data": {
+              "attributes": {
+                "url": "https://d15gk6c8m27j2.cloudfront.net/Apps_Flyer_QR_cf60b7e245.png",
+                "__typename": "UploadFile"
+              },
+              "__typename": "UploadFileEntity"
+            },
+            "__typename": "UploadFileEntityResponse"
+          },
+          "huaweiAppQRAltText": null,
+          "googlePlayAppStoreQRAltText": null,
+          "googlePlayIconAltText": null,
+          "appStoreIconAltText": null,
+          "huaweiAppIconAltText": null,
+          "__typename": "ComponentFooterAppDownloadLinks"
+        },
+        "__typename": "Footer"
+      },
+      "generalValuesData": {
+        "showMoreButtonText": "Show more",
+        "showMoreButtonText_taglish": null,
+        "noResultText": "No results found",
+        "noResultText_taglish": null,
+        "isLanguageTransitionEnabled": true,
+        "submitATicket": {
+          "name": "SubmitTicket",
+          "text": "<p>Have more questions? Please reach out to us at <a href=\"mailto:help@uniondigitalbank.io\" target=\"_blank\" rel=\"noopener noreferrer\">help@uniondigitalbank.io</a> and we’ll be glad to assist you right away.</p>",
+          "text_taglish": "",
+          "__typename": "ComponentFaqComponentsSubmitATicket"
+        },
+        "navigationLinkButton": null,
+        "loadingIcon": {
+          "data": {
+            "attributes": {
+              "url": "https://d15gk6c8m27j2.cloudfront.net/UD_Logo_d1d7c74fc8.json",
+              "__typename": "UploadFile"
+            },
+            "__typename": "UploadFileEntity"
+          },
+          "__typename": "UploadFileEntityResponse"
+        },
+        "__typename": "General"
+      },
+      "cardsLayoutData": null,
+      "popupNoticeData": null,
+      "navigationItems": {
+        "navigationLinks": [
+          {
+            "name": "Products",
+            "name_taglish": null,
+            "url": null,
+            "isVisible": true,
+            "isNewTab": false,
+            "subNavigationLinks": [
+              {
+                "name": "UD Save",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/products-savings",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/Group_2315dceb5a.png",
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "UD Time Deposit",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/products-time-deposit",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/Group_1582_d0415a63ad_94f82ae810.png",
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "In App Helpdesk",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/products-inapp-ticket",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/Group_1582_d0415a63ad_94f82ae810.png",
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "Rates & Fees",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/product-rates-fees",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": {
+                    "attributes": {
+                      "url": "https://d15gk6c8m27j2.cloudfront.net/Group_1582_2_9072c0dac9_5e5be68321.png",
+                      "__typename": "UploadFile"
+                    },
+                    "__typename": "UploadFileEntity"
+                  },
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              }
+            ],
+            "__typename": "ComponentPageComponentsNavigationLinks"
+          },
+          {
+            "name": "Loan Payment Guides",
+            "name_taglish": null,
+            "url": null,
+            "isVisible": true,
+            "isNewTab": true,
+            "subNavigationLinks": [
+              {
+                "name": "UD Cash Loans",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/guides-ud-cash-loans",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "UD Loans",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/guides-ud-loans",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              }
+            ],
+            "__typename": "ComponentPageComponentsNavigationLinks"
+          },
+          {
+            "name": "Promos",
+            "name_taglish": null,
+            "url": null,
+            "isVisible": true,
+            "isNewTab": false,
+            "subNavigationLinks": [
+              {
+                "name": "Hakot Papremyo with UD",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/promo-ud-hakot-papremyo-4",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "UD Loans Cashback Promo",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/promo-ud-loans-cashback-jun2026",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "QRPH Cashback",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/promo-qrph-cashback-2",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "Ipon Mode Challenge",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/promo-ipon-mode-challenge",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "InstaPay iPhone Promo",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/promo-instapay-iphone17",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "Goals Mo Kaya Mo",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/promo-goals-mo-kaya-mo",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              },
+              {
+                "name": "Free InstaPay Transfers",
+                "name_taglish": null,
+                "isVisible": true,
+                "url": "/uniondigital-free-instapay-promo",
+                "isNewTab": false,
+                "altText": null,
+                "description": null,
+                "description_taglish": null,
+                "icon": {
+                  "data": null,
+                  "__typename": "UploadFileEntityResponse"
+                },
+                "__typename": "ComponentPageComponentsSubNavigationLinks"
+              }
+            ],
+            "__typename": "ComponentPageComponentsNavigationLinks"
+          },
+          {
+            "name": "About Us",
+            "name_taglish": null,
+            "url": "/about-us",
+            "isVisible": true,
+            "isNewTab": false,
+            "subNavigationLinks": [],
+            "__typename": "ComponentPageComponentsNavigationLinks"
+          },
+          {
+            "name": "Usapang Diskarte",
+            "name_taglish": null,
+            "url": "/learn",
+            "isVisible": true,
+            "isNewTab": false,
+            "subNavigationLinks": [],
+            "__typename": "ComponentPageComponentsNavigationLinks"
+          },
+          {
+            "name": "Help Center",
+            "name_taglish": null,
+            "url": "/faqs",
+            "isVisible": true,
+            "isNewTab": false,
+            "subNavigationLinks": [],
+            "__typename": "ComponentPageComponentsNavigationLinks"
+          }
+        ],
+        "__typename": "NavigationBar"
+      }
+    },
+    "__N_SSG": true
+  },
+  "page": "/[lang]/[slug]",
+  "query": {
+    "lang": "en",
+    "slug": "deposit-terms-and-conditions"
+  },
+  "buildId": "qo_YLJ4v85GgPdTbfJljs",
+  "isFallback": false,
+  "gsp": true,
+  "scriptLoader": []
+}

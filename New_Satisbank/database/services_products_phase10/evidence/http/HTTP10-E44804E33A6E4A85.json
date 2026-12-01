@@ -1,0 +1,27 @@
+{
+  "URL": "https://www.rcbc.com/rcbc-time-deposit",
+  "Bank_IDs": [
+    "SB-031"
+  ],
+  "Source_Keys": [
+    "P6|S6-E44804E33A6E"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "6609e00e71249c77366be8b862eda8002f897699d2571727437b4d6470c6fcc7"
+  ],
+  "Evidence_ID": "HTTP10-E44804E33A6E4A85",
+  "Access_UTC": "2026-11-29T10:27:45.783587+00:00",
+  "Completed": true,
+  "HTTP_Status": null,
+  "Final_URL": null,
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Fetch_Result": "NETWORK_OR_PARSE_FAILURE",
+  "Error_Type": "URLError"
+}

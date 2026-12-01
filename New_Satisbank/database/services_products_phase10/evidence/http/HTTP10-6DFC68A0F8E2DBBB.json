@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.maybank.com.ph/en/personal/loans/maxihome-loan.page",
+  "Bank_IDs": [
+    "SB-022"
+  ],
+  "Source_Keys": [
+    "P4|S4-6DFC68A0F8E2"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "c6ddab79a60aa092f20cd226df7547ff60855d80888d677b7e0e0f96a0d63618"
+  ],
+  "Evidence_ID": "HTTP10-6DFC68A0F8E2DBBB",
+  "Access_UTC": "2026-11-29T10:28:23.442932+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.maybank.com.ph/en/personal/loans/maxihome-loan.page",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-6DFC68A0F8E2DBBB.html",
+  "Archive_SHA256": "f526a79028013998da1eb8e39cf8f7a78dc9c76e47da63667ed1ca4cc35374ef",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-6DFC68A0F8E2DBBB.txt",
+  "Text_SHA256": "1d7016b43bd5e1536509da3f0dc489a0e4bc6d00fd5730a3ff0d5c08e06bc050",
+  "Bytes": 37048,
+  "Text_Characters": 2209,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

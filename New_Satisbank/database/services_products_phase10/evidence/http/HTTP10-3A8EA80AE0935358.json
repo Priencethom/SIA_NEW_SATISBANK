@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bpi.com.ph/",
+  "Bank_IDs": [
+    "SB-009"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-3A8EA80AE0935358",
+  "Access_UTC": "2026-11-29T10:28:33.883051+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bpi.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:25:28 GMT",
+  "HTTP_ETag": "\"31796-66167b655a2ac\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-3A8EA80AE0935358.html",
+  "Archive_SHA256": "63ded4be19709a8d4f4cb19ee5709f883891bc6f5ec3ede4ef9421c1331bdbe1",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-3A8EA80AE0935358.txt",
+  "Text_SHA256": "5b3ad47d2684681488f6a20093ee529ef6ac5e8fa914e398e64b099d252875a1",
+  "Bytes": 202646,
+  "Text_Characters": 5513,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

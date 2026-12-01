@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.landbank.com/advisory/landbank-branch-schedule-24-october-2024",
+  "Bank_IDs": [
+    "SB-020"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-BD35D7A677F2D3AC",
+  "Access_UTC": "2026-11-29T10:27:36.718974+00:00",
+  "Completed": true,
+  "HTTP_Status": 404,
+  "Final_URL": "https://www.landbank.com/advisory/landbank-branch-schedule-24-october-2024",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Fetch_Result": "HTTP_404_UNAVAILABLE"
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "File": "PHASE_10_FINAL_DATASET_AUDIT.md",
+    "Exists": true,
+    "Bytes": 14536
+  },
+  {
+    "File": "OPERATIONAL_VERIFICATION_REPORT.md",
+    "Exists": true,
+    "Bytes": 6365
+  },
+  {
+    "File": "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx",
+    "Exists": true,
+    "Bytes": 103235
+  },
+  {
+    "File": "BANK_CLASSIFICATION_CONFLICT_REVIEW.xlsx",
+    "Exists": true,
+    "Bytes": 65567
+  },
+  {
+    "File": "OPERATIONAL_RELEASE_CANDIDATES.xlsx",
+    "Exists": true,
+    "Bytes": 1488329
+  },
+  {
+    "File": "OPERATIONAL_RELEASE_CANDIDATES.csv",
+    "Exists": true,
+    "Bytes": 2879203
+  },
+  {
+    "File": "INTEREST_RATE_VERIFICATION_REPORT.xlsx",
+    "Exists": true,
+    "Bytes": 206472
+  },
+  {
+    "File": "FEE_AND_BALANCE_VERIFICATION_REPORT.xlsx",
+    "Exists": true,
+    "Bytes": 215729
+  },
+  {
+    "File": "UPDATED_COMPLETENESS_REPORT.xlsx",
+    "Exists": true,
+    "Bytes": 21552
+  },
+  {
+    "File": "PHASE_10_VALIDATION_REPORT.md",
+    "Exists": true,
+    "Bytes": 7913
+  },
+  {
+    "File": "PHASE_11_PROPOSED_RELEASE_PLAN.md",
+    "Exists": true,
+    "Bytes": 6188
+  }
+]

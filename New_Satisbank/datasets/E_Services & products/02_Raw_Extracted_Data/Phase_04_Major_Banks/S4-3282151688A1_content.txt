@@ -1,0 +1,451 @@
+C1: Accounts & Banking FAQs | Maybank Philippines
+C2: Select a subject
+C3: FAQs
+C4: Online banking
+C5: Mobile Banking
+C6: Loans
+C7: Credit Cards
+C8: Foreign Exchange (FX)
+C9: Online banking
+C10: Transaction Authorization Codes (TAC)
+C11: Why do I need a TAC?
+C12: TAC is compulsory for specific transactions because it provides an additional layer of security to protect you against unauthorised access to your account.
+C13: Is TAC the same as the Internet Banking PIN
+C14: No, it is not. Your FTAC, which is sent to your registered mobile number upon enrolment to M2U. TAC is not used for login but for specific transactions and types of activities. TAC will expire after 15 minutes if you do not use it, upon request. Once it is activated, you may still use it for another 15 minutes. You may perform several transactions with the same TAC.
+C15: How much time do I have before my TAC expires?
+C16: For your online banking safety, your TAC can now only be used for two hours or while you are still logged on, whichever is earlier.
+C17: Can I request for TAC 24 hours a day, 7 days a week?
+C18: You can request for TAC online via M2U, anytime - 24 hours a day and 7 days a week.
+C19: Can I request for a TAC at the bank branch or via email to Maybank2u.com or by calling the Call Centre?
+C20: No, you can only request for a TAC via M2U.
+C21: Will I need a TAC each time I login to Maybank2u.com?
+C22: TAC is only required for specific transactions. One TAC can be used to register multiple 3rd party accounts and bills. Subsequently, you will not require a TAC for these pre-registered transactions.
+C23: Do I need a new TAC for every transaction?
+C24: You can use the same TAC for one or more transactions that require TAC within one login session.
+C25: Can I request for two or more TACs and use them?
+C26: You may, but the latest TAC will immediately override the earlier one for security, therefore only one TAC will be valid at any time.
+C27: Can I cancel or deactivate my TAC?
+C28: No, you cannot. If you do not wish to use your TAC, just delete the SMS sent to your mobile number.
+C29: I lost my TAC / I forgot the TAC / My TAC has expired!
+C30: Make a request for a new TAC via M2U.
+C31: How many mobile phone numbers can I register for TAC?
+C32: You may only register one number.
+C33: Can I register my mobile number for TAC via Maybank2u.com?
+C34: No, you cannot. Your mobile number registration for TAC can only be done at the Branch for security purposes.
+C35: How do I change my mobile number for TAC?
+C36: You can change your TAC registered mobile number to branch where you initially enrolled your number.
+C37: Can I request for TAC using my mobile phone (SMS)?
+C38: No. Your TAC request must be done via M2U. You can only receive TAC via SMS, sent to the mobile phone number you registered.
+C39: Is there a charge for TAC via mobile phone (SMS)?
+C40: It is available free of charge for a limited period.
+C41: How long does it take to receive TAC via mobile phone (SMS)?
+C42: The delivery time depends on the traffic volume of your mobile service provider.
+C43: There was a service interruption/time-out during the transaction. Is my TAC still valid or do I need a new one?
+C44: You will only require a new TAC, if you have to login into M2U.
+C45: What happens if I enter a wrong TAC?
+C46: If you enter an invalid TAC 3 times, you will be forced to "Logout" upon your fourth attempt. As a security precaution, your TAC will be deactivated immediately and you will not be allowed to log in to Maybank2u.com on your next "Login". Call our Call Center hotline at 8588-3888.
+C47: What happens if I suspect illegal or fraudulent transactions from my account?
+C48: Please contact our Call Center hotline at 8588-3888 immediately.
+C49: How will I know that the TAC number I’ve received on my mobile is from Maybank2u.com?
+C50: TAC numbers will be sent via Sun Cellular MAYBANK.
+C51: I entered my TAC as requested but got an error message.
+C52: You may receive an "error" message for the following reasons:
+C53: Your TAC is incorrect or has expired
+C54: You have exceeded the maximum number of tries
+C55: You need to request for a new TAC because your login access was previously denied
+C56: How many times can I use the same TAC?
+C57: You can use the same TAC for the duration of each logon to Maybank2u.com. Your TAC will expire immediately each time you logout of Maybank2u.com.
+C58: M2U Enhanced Security
+C59: What is M2U enhanced security?
+C60: M2U enhanced security is an additional security feature.  It safeguards customers as they carry out transactions through various additional steps of verification that reinforces the fact you are at M2U's valid website.
+C61: What does this enhanced security consist of?
+C62: It consists of the following: an image, a phrase and three challenge questions.  This information is known to you only when logging in to your account whether from your own computer or somewhere else.
+C63: Why do I have to use this new security feature?
+C64: It is an additional security solution that will help protect you against identity and account information theft.
+C65: Who will be able to use this new security feature?
+C66: It is currently open to all M2U users.
+C67: How to enroll to this enhanced security?
+C68: Existing M2U Users:
+C69: Type in manually our URL address www.maybank2u.com.ph at a fresh tab in your web browser and you will see M2U main page.
+C70: Click on the "Login" button located at the upper right portion of M2U Main page and you will be redirected to M2U login page.
+C71: Enter your existing Username and click "Next".
+C72: Enter your existing Password and click "Login".
+C73: Click "Register" to proceed to enrolment for enhanced online security.
+C74: Choose an image and key in a phrase for your image. DO NOT enter your password; please choose a phrase you can remember.  Then click "Submit".
+C75: Select your challenge questions and key in your answers.
+C76: Please ensure your image, caption, challenge questions and answers are all correct.  Then click "Submit" to confirm.
+C77: Upon successful enrolment, you will be directed to the homepage of M2U secured site.  You can perform your online banking as usual.
+C78: Will I need to change my password?
+C79: No.  Your password remains the same as this is just an additional security feature.
+C80: How do I login to M2U subsequently?
+C81: At our M2U login page, enter your Username and click "Next".
+C82: Your selected image and phrase will appear.  Ensure the image and phrase displayed is what you have chosen during security enrolment.  Otherwise, DO NOT proceed and kindly contact our Call Center at (+632) 85883888 or 1-800-10-5883888 for assistance.  If confirmed, enter your existing Password and click "Login".
+C83: You are now logged in to M2U secured site.
+C84: How is this enhanced security more secure?
+C85: It has additional features for verification that you are at the actual M2U website before you enter your password.  Further verification is carried out by the system asking you a challenge question during transaction if the situation warrants.
+C86: Why do I need to setup the challenge questions?
+C87: Challenge questions are for further verification during transaction if the situation warrants.  In the case that someone else has access to your Username and Password, they will not know the answers to the challenge questions as the answers provided are only known to you.
+C88: Is my image secure?
+C89: Image that is presented to you during your registration process comes from a large selection of images, but randomly selected and shown for your selection.  Therefore, it will be difficult for an unauthorized party to display your selected image for your verification.
+C90: Can I upload my own image?
+C91: For security reasons, we are unable to allow uploading of your own images.  However, we do provide a large selection of images for you to choose from.
+C92: What is a Challenge Question?
+C93: It is a security feature which adds protection for M2U users. This is set up, along with the picture security, during M2U enrollment.
+C94: Why do I need to know the answers from my Challenge Questions?
+C95: These answers help the bank further verify your identification. The questions will just be asked when the system thinks that financial transaction is suspicious. It provides another layer of online authentication aside from Transaction Authorization Code (TAC).
+C96: How do I change my Challenge Question?
+C97: You can change your challenge question anytime. Below are the steps to update your challenge questions:
+C98: Click Account Maintenance box
+C99: Choose Update Challenge Questions tab
+C100: Identify three (3) Challenge Questions and answers
+C101: Click Next
+C102: Request for TAC
+C103: Key in the TAC in the field provided
+C104: Click Confirm
+C105: Will I expect challenge question every time I do transactions?
+C106: No. Challenge questions will only be asked for transactions that are suspicious.
+C107: What is the difference between TAC and Challenge Questions?
+C108: TAC is mandatory for all non-favorite transaction. This is the first layer of M2U to ensure the authenticity of the transaction. While challenge question is system generated and only asked once the online transaction is deemed suspicious.
+C109: Can I turn off the challenge question?
+C110: As an additional security feature, M2U users cannot turn off the challenge question notification.
+C111: What happens if I enter wrong answers?
+C112: Your session will automatically be logged out on your 4th attempt. As a security precaution, your account will be deactivated. To reactivate access, M2U users are advised to contact Maybank Call Center at +632 8588-3888 or 1800 10 5883888 for PLDT Toll Free.
+C113: The screen shows error when I tried to enter the answer for my challenge question, what should I do?
+C114: An error page may happen because of any of the following reasons:
+C115: Your answer is incorrect. Answer to challenge questions are case sensitive.
+C116: You have exceeded the maximum number of tries.
+C117: There was a communication timeout / internet disconnection.
+C118: If error persists, you are advised to contact Maybank Call Center at +632 8588-3888 or 1800 10 5883888 for PLDT Toll Free.
+C119: M2U PIN and Password
+C120: What should I do if I forgot my M2U password?
+C121: If you've forgotten your M2U password, here is what you need to do:
+C122: Click on the "Forgot Password" in M2U home page
+C123: Key in the required fields:
+C124: Username
+C125: Date of Birth
+C126: Linked Account Number/Credit Card Number
+C127: Click “CONTINUE”
+C128: You will receive a Reset Password Code (RPC) on your registered mobile number.
+C129: Key in your new password and confirm your new password. Then, key in the RPC code you received on your registered mobile number and click “CONTINUE”.
+C130: Click “PROCEED TO INTERNET BANKING”, then Log in using your “USERNAME” and “NEW PASSWORD”
+C131: Notes:
+C132: Your mobile phone must be registered to receive RPC in order to perform “FORGOT PASSWORD”.
+C133: Reset Password Code (RPC) is a 6-digit number sent to your registered mobile number.
+C134: Passwords must consist of 8 to 12 alphanumeric characters with a combination of upper and lowercase and a special character.
+C135: What precautions can I take to protect my password?
+C136: It is recommended that you do the following:
+C137: Memorise your password. For security reasons, do not write them down.
+C138: Do not tell anyone of your password.
+C139: Make sure that no one is looking when you are keying in your password.
+C140: Ensure that your computer system is secured.
+C141: Always log out when you finish your online financial transactions.
+C142: Avoid accessing maybank2u.com.ph Online Banking from a public terminal e.g. a cyber cafe. However, if you must, please remember to clear your cache after each session.
+C143: Avoid storing your password when using Internet browsers. The "AutoComplete" function in Microsoft Internet Explorer 5 stores and lists possible matches from entries you entered previously. You can prevent passwords from being stored in Internet Explorer 5 by deactivating the "AutoComplete" function.
+C144: "Your username and password cannot be the same." Why was this message displayed when I tried to login?
+C145: The message will be displayed if your username and password are the same. For security reasons, your username and password should be different. You are advised to change your password to enable login.
+C146: How can I prevent my password from being automatically displayed after keying in the USER ID when using Internet Explorer 5?
+C147: Internet Explorer browsers have a feature that allows you to capture and store your user ID and password. This allows anyone with access to your computer to log into Maybank2u.com without even knowing your user ID and password.
+C148: The "AutoComplete" function in Internet Explorer stores and displays matches for what you are typing. To prevent your password from being automatically displayed after keying in your user ID, please disable the "AutoComplete" function as follows:
+C149: Launch Internet Explorer.
+C150: Click on Tools and then Internet Options.
+C151: Select the Content tab.
+C152: Under AutoComplete, click the settings button.
+C153: Uncheck User names and passwords and click the Delete AutoComplete history button.
+C154: Click OK to save the changes.
+C155: If I have problem logging in, what should I do?
+C156: Please contact our Customer Care hotline at 8588-3888 or 1800-10-5883888 (PLDT Domestic Toll Free) for assistance.
+C157: Is there an expiry to my M2U account?
+C158: There is no expiry to your M2U account.  However, your account will be automatically
+C159: deactivated if you do not login to M2U for 3 months and it will be cancelled after 6 months.
+C160: Mobile Banking
+C161: Loans
+C162: Auto Finance
+C163: How do I apply for a Maybank Auto Loan?
+C164: 1. Canvass for the type of vehicle you want to purchase from your trusted automotive dealers.
+C165: 2. Fill-out the Maybank Auto Loan application form from:
+C166: a. Your trusted automotive dealer
+C167: b. Maybank Branches (Branch)
+C168: c. Maybank Lending Centers (Center)
+C169: 3. Submit the filled-out form, together with the required documents to any Branch or Lending Center near you or send it via e-mail at mpi.customerservice@maybank.com.
+C170: 4. Expect a call from a Maybank Auto Loan Officer or Loan Assistant to confirm your application.
+C171: How long will it take for you to process my application?
+C172: From the time complete requirements have been submitted:
+C173: Brand New Car – as fast as one (1) Banking Day
+C174: Used Car – as fast as three (3) Banking Days
+C175: What are your current Auto Loan Interest Rates?
+C176: Term
+C177: Regular Add-on Rate
+C178: 12 months
+C179: 5.43%
+C180: 18 months
+C181: 7.73%
+C182: 24 months
+C183: 10.19%
+C184: 36 months
+C185: 15.21%
+C186: 48 months
+C187: 20.66%
+C188: 60 months
+C189: 27.30%
+C190: Are the rates negotiable?
+C191: Requests for special rates are subject to review and approval. Our Loan Officer will assist you with your request and advise you if your request has been approved
+C192: What vehicle year models do you finance?
+C193: From current year, we finance vehicles up to maximum age of 10 years upon loan maturity, subject to allowable loan term depending on year model.
+C194: How much down payment do I have to give for the loan?
+C195: Brand New Car – 20% of Selling Price
+C196: Used Car – 20% of Appraised Value
+C197: Where can I read the Terms and Conditions of your Auto Loan?
+C198: https://www.maybank.com.ph/en/personal/loans/auto.page?
+C199: Personal Loan
+C200: 1. Can I preterminate my personal loan anytime?
+C201: Yes, you can preterminate your personal loan anytime
+C202: 2. Are there pretermination fees/ charges?
+C203: No
+C204: 3. When can I re-avail of a personal loan?
+C205: You may re-avail/re-apply for a personal loan when you have paid 65% of your loan term.
+C206: To illustrate:
+C207: Term
+C208: When can I Re-avail/ Re-apply
+C209: 36
+C210: Upon payment of 24th amortization
+C211: 24
+C212: Upon payment of 16th amortization
+C213: 18
+C214: Upon payment of 12th amortization
+C215: 12
+C216: Upon payment of 8th amortization
+C217: 4. What is the minimum/ maximum amount that I can borrow for a personal loan?
+C218: The minimum loan amount is P50,000 while the maximum loan amount is P1,000,000
+C219: 5. What are the available payment terms?
+C220: You may choose from 12, 18, 24, or 36 months.
+C221: 6. How much is my monthly installment?
+C222: You may use our personal loan calculator here to help you compute for your monthly installment.
+C223: Click Here
+C224: 7. What is the mode of payment?
+C225: Payment via Automatic Debit Arrangement (ADA) or Postdated checks shall be issued for the full term of the loan.
+C226: 8. How much is the processing fee? Do you have other fees?
+C227: Processing Fees:
+C228: Area
+C229: Processing Fee
+C230: LUZON:
+C231: Metro Manila
+C232: Php2,000
+C233: Other Areas
+C234: Php3,000
+C235: VISAYAS:
+C236: Metro Cebu
+C237: Php2,000
+C238: Minglanilla to Compostela
+C239: Php2,000
+C240: Other Areas
+C241: Php3,000
+C242: Iloilo City
+C243: Php2,000
+C244: Bacolod City
+C245: Php2,000
+C246: Roxas City
+C247: Php2,000
+C248: Bago City
+C249: Php2,000
+C250: Other Areas
+C251: Php3,000
+C252: MINDANAO:
+C253: Cagayan De Oro City
+C254: Php2,000
+C255: Other Areas
+C256: Php3,000
+C257: Davao City
+C258: Php2,000
+C259: Other Areas
+C260: Php3,000
+C261: Documentary Stamp Tax: Php1.50 for every Php200, applicable for loan amounts Php250,000 and above
+C262: To illustrate:
+C263: Principal Loan Amount: P250,000
+C264: Documentary Stamp Tax: PP1,875
+C265: Credit Life Insurance (if applicable): Premium varies upon calculation of applicant’s age and loan maturity
+C266: 9. How long does it take for the personal loan to be processed?
+C267: Processing time is up to 7 banking days from submission of complete documents.
+C268: 10. How do I receive my personal loan proceeds?
+C269: You may receive your personal loan proceeds via credit to your Maybank account.
+C270: 11. How can I apply for a Personal Loan?
+C271: Click here to apply online
+C272: https://www.maybank.com.ph/iwov-resources/maybank-ph/html/onetouch-personal-loan/1.html
+C273: , visit any Maybank branch or call Maybank Customer Care at (02) 8588 3888.
+C274: Credit Cards
+C275: Credit Cards
+C276: Maybank Credit Cards
+C277: How do I apply for a Maybank Credit Card?
+C278: Visit any Maybank branch and submit a completely filled-out Maybank Credit Card application form.
+C279: Call Maybank Customer Care at (02) 8588-3888, PLDT Domestic toll free at 1-800-10-588-3888 or e-mail
+C280: mpi.customerservice@maybank.com
+C281: and our authorized representatives will get in touch with you to get your details.
+C282: Fill-out your Maybank Credit Card application
+C283: here
+C284: .
+C285: What are the qualifications and requirements when I apply for a Maybank Credit Card?
+C286: Qualifications
+C287: You must be a resident of the Republic of the Philippines
+C288: Between 21 to 65 years of age
+C289: You must have other local-issued credit card with Php 30,000 credit limit and issued more than 10 months
+C290: You must have a Gross Annual Income of Php 195,000 for Classic/Standard; Php 420,000 for Gold; Php 650,000 for Platinum
+C291: Requirements:
+C292: Photocopy of any of the following IDs:
+C293: Philsys ID
+C294: Passport
+C295: Driver's License
+C296: PRC ID Card
+C297: Company ID
+C298: TIN ID Card
+C299: SSS ID
+C300: Postal ID
+C301: Voter’s ID Card
+C302: GSIS eCard
+C303: Senior Citizen Card
+C304: Other Government Issued IDs
+C305: Proof of Income
+C306: Employed
+C307: Latest Income Tax Return (ITR) with Bank/ BIR Stamp/ or BIR Form 2316
+C308: Payslips received within the past month
+C309: Original Certificate of Employment
+C310: Active credit card number to be declared in the application form
+C311: Self-Employed
+C312: Latest Audited Financial Statements (AFS) with Bank/ BIR Stamp
+C313: Latest Income Tax Return (ITR) with Bank/ BIR Stamp
+C314: Active credit card number to be declared in the application form
+C315: 3. How many supplementary cards can I apply for?
+C316: You can have up to four (4) supplementary cards.
+C317: 4. How many days will it take to process my Maybank Credit Card application?
+C318: Your credit card application will be processed within 10-15 banking days upon submission of complete documentary requirements.
+C319: 5. If my application is approved, how many days will it take before I receive my Maybank Credit Card?
+C320: Your card will be delivered within 10 calendar days (for Metro Manila) and within 15 calendar days (for Provincial areas) from card approval date.
+C321: Please leave an authorization letter along with a photocopy of your ID if you are not available to receive the card personally.
+C322: How will I know my statement date and payment due date?
+C323: Your statement date will be indicated in the welcome pack once you receive your Maybank Credit Card. Your Due Date will be 22 calendar days after your statement date.
+C324: Example:
+C325: If you make a purchase on May 16 and your statement date is every 26th of the month, you have to pay for your balance on or before June 17
+C326: In case the payment due date falls on a weekend or a holiday, one (1) banking day will be added on the due date.
+C327: When will I get my statement of account?
+C328: Your statement of account will be delivered to you within three (3) banking days after your statement date thru your registered e-mail address.
+C329: How much is my minimum payment due?
+C330: Minimum payment due is 5% of the total amount due or Php 500 whichever is higher.
+C331: How do I pay for my Maybank Credit Card bill?
+C332: For your convenience, you may pay through the following digital payment acceptance channels:
+C333: M2UPH mobile app
+C334: Maybank2U (Maybank Online Banking via https://www.maybank.com.ph
+C335: BancNet ATMs
+C336: BancNet Online
+C337: BPI Online
+C338: BDO Online
+C339: GCash
+C340: Maya
+C341: Alternatively, you may pay Over-The-Counter (OTC) in any of our Maybank branches, BDO and RCBC branches and SM Payment Centers. You may also enroll your Maybank deposit account to our Auto Debit Facility at any Maybank branch.
+C342: How do I use the cash advance facility?
+C343: You may visit any Maybank branch for Over-The-Counter (OTC) cash advance transactions. Please bring your Maybank Credit Card, a valid ID for verification and fill out the Cash Advance application form. You will receive your cash advance once transaction is successful.
+C344: How do I report any error or clarifications about my statement of account?
+C345: Inquiries, errors or disputed transactions in the statement of account must be reported
+C346: within 30 days from Statement Date
+C347: by calling Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888.
+C348: How do I report a lost card and request for its replacement?
+C349: Report lost or stolen credit card immediately by calling Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888.
+C350: If you want to request for a card replacement, kindly call Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888.
+C351: A card replacement fee may apply, please refer to our Credit card fees and charges
+C352: https://www.maybank.com.ph/en/personal/cards/credit-cards/fees-charges.html
+C353: Why is my Maybank Credit Card being declined?
+C354: Kindly see below for possible reasons:
+C355: Your Maybank Credit Card is inactive. You may activate your card via SMS following these instructions:
+C356: Create a new message and send requested details in the format below to
+C357: 22565500:
+C358: ACTIVATE(space)CC(space)last 4 digits of Credit Card(space)Birthdate in DDMMYYYY format(space)Last Name on Credit Card
+C359: Sample:
+C360: ACTIVATE CC 1234 27121988 MARIANO
+C361: Or alternatively, you may call Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888 and request to activate your Maybank Credit Card.
+C362: Your Maybank Credit Card is temporarily suspended if there is no payment received on the due date of your    latest statement of account
+C363: Amount being charged is over your available credit limit
+C364: Transaction is unusual and needs to be further validated
+C365: You may call Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888 for further clarification.
+C366: What is the difference between a Mastercard and Visa?
+C367: Both are accepted worldwide, the difference between the two are the programs and promos that you can enjoy when you use your card.
+C368: A person claiming to be a Maybank employee called and requested me to surrender my Maybank Credit Card or divulge my credit card number, will I continue engaging with this person?
+C369: Maybank representatives do not call cardholders to surrender their cards or ask for the credit card number. Kindly report this incident to Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888.
+C370: How can I increase/decrease my credit limit?
+C371: If you want to increase/decrease your credit limit, kindly call Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888. Request will be subject for evaluation.
+C372: How can I upgrade/downgrade my card type?
+C373: If you want to move to a higher or lower card type, kindly call Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888. Request will be subject to evaluation.
+C374: How do I apply for EzyPlans (EzyCash, EzyTransfer, EzyConvert)?
+C375: You may call Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888 to know if you are qualified for EzyPlans.
+C376: How do I request for a change in mailing address/contact details?
+C377: If you want to update your mailing address or contact details, kindly call Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888.
+C378: Is there a requirement to get my Annual Fee waived? How do I request for the annual fee waiver?
+C379: Auto Waiver of Annual Fee is available to active and current Maybank Credit Cardholders limited to the following variants: Classic, Gold, Maybank Manchester United and Platinum*.
+C380: The Annual Fees are automatically-waived on your card anniversary date subject to the following conditions:
+C381: 24X use (online, dip or tap) or
+C382: single or accumulated annual spend of
+C383: Php 24,000 for Classic, Gold and
+C384: Maybank Manchester United
+C385: 12X use (online, dip or tap) or
+C386: single or accumulated annual spend of
+C387: Php 60,000 for Platinum
+C388: Principal and Supplementary transactions are qualified.
+C389: Qualified retail transactions are straight purchases via
+C390: Point-of-Sale (POS)/ E-commerce/ Online)
+C391: and r
+C392: etail installment via EzyPay/ EzyPayPlus/ Merchant Installment Payment Facility.
+C393: The following transactions are NOT qualified: Cash advance, Casino/ Gambling transactions, EzyTransfer, EzyConvert, and EzyCash.
+C394: *Not available to Premier Wealth clients
+C395: How can I request to cancel my credit card?
+C396: If you want to cancel your Maybank Credit Card, kindly call Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888.
+C397: I have not received my Maybank Credit Card and it’s already beyond the expected turn-around time, is it possible to pick up the card at the Branch?
+C398: If you want to pick-up your Maybank Credit Card at a Maybank branch, kindly call Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888.
+C399: I have an unauthorized transaction, how do I submit my dispute?
+C400: Kindly call Maybank Customer Care at (02)8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888.
+C401: I need to replace my Maybank Credit Card because it’s damaged, is there a fee? How do I request for the replacement?
+C402: If you want to request for a card replacement, kindly call Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888.
+C403: A card replacement fee may apply, please refer to our Credit card fees and charges
+C404: https://www.maybank.com.ph/en/personal/cards/credit-cards/fees-charges.html
+C405: When should I receive my renewal card?
+C406: You should receive your renewal card two (2) months before your current card’s expiration date
+C407: Do you allow temporary increase in credit limit?
+C408: Yes, if you want a temporary increase in your credit limit, kindly call Maybank Customer Care at (02) 8588-3888 or PLDT Domestic toll free at 1-800-10-588-3888. Request will be subject for evaluation.
+C409: Where can I see my rewards points and how can I redeem my rewards points?
+C410: Kindly refer to “YOUR TREATSPOINTS” summary in your latest Statement of Account. To redeem, kindly visit https://www.maybank.com.ph/en/personal/cards/promotions/rewards.html
+C411: What will happen to my reward points if I close my account?
+C412: All TreatsPoints will be forfeited if your account is suspended and/or terminated or cancelled/closed, whether voluntarily or involuntarily, thereby forfeiting your right to redeem the rewards.
+C413: Is there any expiration period on the reward points?
+C414: No
+C415: How do I make sure that payment is received by my due date?
+C416: P
+C417: ayment should be made on or before your Payment Due Date to avoid late payment fee and retail interest. If your Payment Due Date falls on a weekend or a regular national holiday, the Due Date will be automatically moved to the next banking day. You may also check your M2U mobile app to see if your payment has been posted.
+C418: How long does it take for my payment to post?
+C419: Your payment will be posted within three (3) banking days
+C420: Foreign Exchange (FX)
+C421: Foreign Exchange (FX)
+C422: What FX products does Maybank Philippines Incorporated (MPI) offer?
+C423: Aside from the regular over-the-counter exchange of bank notes and coins, MPI purchases and sells US Dollar demand drafts and wire transfers of widely traded currencies.
+C424: MPI also offer hedging solutions through FX Forwards, Swaps nad Options to help clients manage foreign exchange risk, subject to approved Treasury Foreign Exchange Contract (FEC) or Derivatives (DV) limits.
+C425: Does MPI only deal in US Dollars?
+C426: MPI can also transact in other major currencies such as the Australian Dollar, Euro, British Pound, Japanese Yen, Singapore Dollar, Hong Kong Dollar, Malaysian Ringgit and Chinese Yuan.
+C427: For our indicative Forex Rates please click on this
+C428: link
+C429: How do I avail of the FX services of MPI?
+C430: You may call or visit our main office or any of our 60 branches strategically located in the major commercial centers and financial districts in the Philippines. Please click on this
+C431: link
+C432: for the list of branches near you.
+C433: Are there any restrictions as to the FX amount I can deal with MPI?
+C434: *Client SELLING :
+C435: There are no limits to the amount the Bank can buy dollars or convert into pesos.
+C436: *Client BUYING :
+C437: Yes. BSP mandates submission of documentary requirements depending on the declared purpose and amout of FX sold, whether this may be dollars or third currency, as long as payment is made in Pesos.
+C438: *Please call your branch of account or any branch nearest you for the list of requirements.
+C439: Are there any documents required before transacting?
+C440: *Client SELLING: The bank requires an Application for Foreign Notes form.
+C441: *Client BUYING: The bank requires submission of documents as prescribed by the BSP's Manual of Regulations on Foreign Exchange Transactions, and any other supporting documents to support the nature of the purchase.
+C442: Please call your branch of account or any branch nearest you for the list of requirements.
+C443: For inquiries/concern, please call our Customer Care at (02) 8588 3888, PLDT Domestic Toll Fee number 1-800-10 588 3888 or email at mpi.customerservice@maybank.com
+C444: Back
+C445: Close
+C446: Note
+C447: You are about to be redirected away from this site.
+C448: Proceed
+C449: Cancel
+C450: Previous Page
+C451: Next Page

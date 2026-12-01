@@ -1,0 +1,1885 @@
+{
+  "Root Cause": "Windows write_text translated every LF to CRLF after the pre-write UTF8 text hash was calculated. Derived text restored to declared original UTF8 text bytes; all raw HTTP archives remain unchanged.",
+  "Files": [
+    {
+      "Evidence ID": "HTTP10-080644A42BFE4834",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "9f7b29ab548317d6afe74735719a05ea7a40c499288b88e90c4e1090fcd034a7"
+    },
+    {
+      "Evidence ID": "HTTP10-3BF6EBDB82AACF80",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "9ff93702751323c316182693bfe7b80f2623fd89d41e276c7c25109dcb082227"
+    },
+    {
+      "Evidence ID": "HTTP10-002756F58807D607",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "a089598ab6de1eb95a1dcbeb1a11579c3706ab975f2fb6220f11bf0a3981c5ea"
+    },
+    {
+      "Evidence ID": "HTTP10-A88DFA51FE2D8CFC",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "a8eed2bde0724adb2f6ccb09c763b31c27c640c7d083860c46bb5177b1fc6609"
+    },
+    {
+      "Evidence ID": "HTTP10-36D7E0065AAF2526",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "be9629c47be99e29482babea684dea661834424f563515b66b4b9f444eb6bc51"
+    },
+    {
+      "Evidence ID": "HTTP10-B83B6517FE6E7356",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "441ae3b38ac81bf7e46bbaa450d2907975942ec24168c225b4651b56acfba3cd"
+    },
+    {
+      "Evidence ID": "HTTP10-DABC9774AFBB0E91",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "a79814446e7a1e47097ddd54ae054acfca9063cca3ebf1022397b5076c56cd02"
+    },
+    {
+      "Evidence ID": "HTTP10-B47D809233268EEE",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "8774e8517118cd4d576cf75c71744bff7d0aae6b3cef4ebba11d0cf3e074799a"
+    },
+    {
+      "Evidence ID": "HTTP10-F8F6B2B3CFBB550E",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "7fef9068d703cc879b49ce4331824ae239644f048c7b084cde353ed5fb0ab455"
+    },
+    {
+      "Evidence ID": "HTTP10-595D9275F67541E8",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "c9d67c476424d950df326c998f26839dc59a8c85550e2d243348f44408c00ced"
+    },
+    {
+      "Evidence ID": "HTTP10-2D561062BE953FA0",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "2f1a814072eef27127543f13514bb39808623f624dfd068c1a8c14db6938017a"
+    },
+    {
+      "Evidence ID": "HTTP10-B289032B8F858C9D",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "Evidence ID": "HTTP10-045DDB31CFA02438",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "Evidence ID": "HTTP10-FD6AFAB1234D563E",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "bb7e80bfea880547bdb89c9fde18f6190dc07800fe382b84ef62826433dea349"
+    },
+    {
+      "Evidence ID": "HTTP10-A701F4289F17D891",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "5e5b73b5483e4fa8ec363b27dee6bcfb57fd381bd8ab28f999635f7b270062a7"
+    },
+    {
+      "Evidence ID": "HTTP10-CCF20416AED9E780",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "f6ac0ff9a05338b86c3696274e3d4fa8f1f11a6613fbfcb49e64f22d5e8f4836"
+    },
+    {
+      "Evidence ID": "HTTP10-B074BA4A64C46A86",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "c4d88051c7a7910f2e101bf18d24febea900e8fd570b066e53b5bbb8967aa42e"
+    },
+    {
+      "Evidence ID": "HTTP10-B382336DFD3861EE",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "79ab7ebc25e4898a8219bb9ed312f4ba368e5b7291a44d50a9a7c6ea6572e574"
+    },
+    {
+      "Evidence ID": "HTTP10-F563EDADC7827F2A",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "4f50adaa2cb3941ff69892e0dccb678c415e040a54d5b54c3f3f9e42f7974a65"
+    },
+    {
+      "Evidence ID": "HTTP10-BA2795FAAD55BE11",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "877c58156b91d8947447a63f5e2999cb62690cdece3536f8c68d631ea3f729c1"
+    },
+    {
+      "Evidence ID": "HTTP10-F290E33CB2E5B5CF",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "08f0282396f8630a68d57077be9df983421e93f4b4dbb94894068635260bae81"
+    },
+    {
+      "Evidence ID": "HTTP10-D62B77BB4EF4909C",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "3bc1841ae64ad8739fc272fe4ccc0f80ab826c6d6433c2fb7b6554159150de3e"
+    },
+    {
+      "Evidence ID": "HTTP10-99078C0CE08E6071",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "bdf242acc5feb861e2e3633d0a4c8a3a95feca9b824b59de7ed02dd9471722c9"
+    },
+    {
+      "Evidence ID": "HTTP10-1733E7DE28826E72",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "529451bd9cc08317ad4943d805044aa632844c59d8240cb6d4d268d4bff36b77"
+    },
+    {
+      "Evidence ID": "HTTP10-517CD309B445B689",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "c6776d280581a5102517047c4f227748309fb49920c4f5e173d225c19fe36e6f"
+    },
+    {
+      "Evidence ID": "HTTP10-DC48C55CFE49FBF3",
+      "Action": "Already matches declared UTF8 text content hash",
+      "Canonical UTF8 SHA256": "0408b0a1780a63ace0aedef154f7bbdb8bc4afdbbcca9f7f46aac60105459be5"
+    },
+    {
+      "Evidence ID": "HTTP10-D7C686C367F88505",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "cbdd48b7eabc29b9e3d6e18c7b1ad6b77c57e20046cf9ead2a24e5d1cc882b4f",
+      "Canonical UTF8 SHA256": "ef93dc18f1e7757db07be9c1009717b4d76354e45537af9f12b705040010b7b3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-DD319810F8AAAE91",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "45993dc084377b4a463a739de3c927f7b4c7866b4986f1b1e0f611e0ab1e51e6",
+      "Canonical UTF8 SHA256": "0fbf47748cb546c04666b5f12b75e1f25a192aa4383b541f15a917387e0a0b77",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-22F5C3C2DB939D85",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "17d15ce3d7dc11a18613de020a0a60c989a2186e8ffed6d07c774e8dccab00ab",
+      "Canonical UTF8 SHA256": "64fc7b2029d0032c64d4de91b7df7e3d3ab21f10d7d88a70c00da448a45e0730",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-207A79E9D83905B6",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "91eba1523ab650b5f76ca0f1da3038437ec4611b34301c3c80c2a7794e840948",
+      "Canonical UTF8 SHA256": "c6776d280581a5102517047c4f227748309fb49920c4f5e173d225c19fe36e6f",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-181390D26788EFE2",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "fa9ebd39821e290eda5d7f564536dbd2e7f77780d0ac1abf2242aafd24d18871",
+      "Canonical UTF8 SHA256": "a2230adbc48c72ab7e2b3d1d6a1a5031028cdbb94ddd404a6966a6995efc7777",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-9BB7D2B30C71DEC2",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "5469224c2aa6a1439098fd913acbc0fa1a86042f1022e5c0e9b573b24fab425d",
+      "Canonical UTF8 SHA256": "43629d7623c92a93da21081889b75c006c8d05e2ce273db9039994f8ae0628f9",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F9494A06B2759213",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "95495b3535b49adc73cd168636ce721e2b013a73c99cd571e63037e2dee6b79f",
+      "Canonical UTF8 SHA256": "8e376f443ee1368abe042275f0106875a5f9bbc617603d0804ca2f9c56b45e81",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-C79672308AA9E27C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "64b549cd4b973e97d9f53ce222093e7ddf59a175599ecef81e9069e82190bad5",
+      "Canonical UTF8 SHA256": "564d56d46079fb1a1b3321ab89e10cf8383449d65a8f000e339a0b46e0de4d50",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-25DDEE637FDFD036",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "3e67d59f878de18ae8d6588d871b1aa24a598f6d3e17e663f8e25adeb989a857",
+      "Canonical UTF8 SHA256": "047d3bc661c2e8ab57d938e7e575da01c41c5b8c7e33869b3c081299c82f91d9",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-3A66874A4868A4EE",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "0458b57963a624400c51f31cd634a4fe7d567411226df6ea727733d2f9c96b05",
+      "Canonical UTF8 SHA256": "830af3c7a912a6718891d5337332b4f5ea37751d28611dd2add6d40608d4c143",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-8BE88D591A28B5E4",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "c97c7ff4c93b99cc4844a319c1e4edad5a8ebaed4368163b6db3cbc23dad4fdb",
+      "Canonical UTF8 SHA256": "f09cb36a506702b495c4104cedd4c7fe43d58da596062724d1e2f571c3266455",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-625A4C5C7D0451F0",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "923b2868e00112e328d2ff7ef4b3d3caa740d51cb38ec830253952c8b4baadb3",
+      "Canonical UTF8 SHA256": "1e122857cb6636be966783491e7b15f7c3530b7b663bb35b81c40fb4cf9d2ead",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F0858AE01F86BD35",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "fb29c17f8ad9e1f48ff7dd6efd3f3c5ac9153d912f67594053d6d5ac2706dc6d",
+      "Canonical UTF8 SHA256": "d9a82ff819202520c9b3af269ed83b7c0d2e72a39246952bc76ac232fa316207",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-290EE78DE79AA079",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "2891de28abfa4c3b29bcdda4f4be9702ed635a9a816718c0f65e3019406d3b12",
+      "Canonical UTF8 SHA256": "5efd77c3d429c008bc3e2ccfb9b2fc33bee1aa66801a1658ca80fa3088cad942",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-50B46C5F8995A382",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "3e77a872477d82e424e94a08d18a5e7a15c053157cbd6e8c2bee450f6c7022f8",
+      "Canonical UTF8 SHA256": "5edb11045432aa17d21b8e8945efe3e9fa0238effe5d2f1f02bb4b6f5b8144df",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-A5977D764193A4AB",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "48313cae9f7de5674061bfd43ca65b02a02bad9ece59e14292f8a367d748906c",
+      "Canonical UTF8 SHA256": "0f0b803ef3c7c76164228c2a64891bd6971ad59c85d0010e2c2522db2617a2ab",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-FC29881412FA8F78",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "12455ff33b1c1f61864cff032adb0510ba94286b4bb66d2e12b816d5f60fbc84",
+      "Canonical UTF8 SHA256": "aa6aa65ed23d01cc832ea31f28127beda4b92a689656d5feb253dc60311eaaee",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F37FB8938A381D0B",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "19ee9e9c52e1ff1084e067fff2bead103f29c9b08d10c225f7f11e8680e65d0f",
+      "Canonical UTF8 SHA256": "9cd755149a87ff9b540685ea56d8017df32af1a93328b0550eaad9f55c676d30",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-D60B9A05696696BE",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b6fcdf02ccf032927ae02e81255a6fb4a3dc2728929cb51e00ec3590e1c16add",
+      "Canonical UTF8 SHA256": "be3e05c742e6eefbd7e021fb3f63a33383e39bc7ab6cabd15c3969bc52054fa5",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-7DDA7EA71805CDF0",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "61c1565b52fddb6eed0b14530e6b466a5755034dbba867805e4611e69dd53ff8",
+      "Canonical UTF8 SHA256": "2b762756498ea2a66c4317de2b36467057b8d6d41124dc7e4f957d31397dd151",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-56EFF6F53616DA11",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "8415ca2c786d89cd51b72ac56ac004ffa3be3e5013f6af0b79ecc634372f9920",
+      "Canonical UTF8 SHA256": "fb2e10f0e60b6cccb464ff3498b668a8ccc2b32343973697d001ae4d37394b6d",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-64B2BC752B4A12BE",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d22247866723dad66105acd3daaa29af12c637b1103e052ff2a78ba398f57ca6",
+      "Canonical UTF8 SHA256": "3fd6d5f89a449e0e90431236ec94c06e06c9a94faf3333f7aace2f7ae8bc0c92",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-BAC6D489E0A9623F",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "fa821f38ae338006a201717518eb90f53f6758b7aaece9401a1a13bf16134f23",
+      "Canonical UTF8 SHA256": "e598d832d1b269f4afd047e3082a262e5033b76e76436f5d5054cdcac87c410e",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-A01E4CB86CBF06F8",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "e310ad14426d9ac78335565be3383bb8c5f8385cd0affc1a0c1b2e67723ec52a",
+      "Canonical UTF8 SHA256": "a7d43999857cb2396473c26cb12b6343a95b1a978ca050cd13315e89eb01cda0",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-6FB55E81A794CD09",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "21d9bbe84ade5a3f19e2aec1c18428b5ea62eb4e239601dd6c5c4cb865f50497",
+      "Canonical UTF8 SHA256": "18bb0227d2933cd05fcceb658685c98f17a6faaa289f6caff1a0f7a4fa1aab10",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-906015F94F58CB82",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d5e142251a102b06caa86ea86f79964472539a8778cf0ebac75cb4be4d1b734f",
+      "Canonical UTF8 SHA256": "9ecf6a51b86b7e5244b3b4ea074fc192e561b0dfabc370db23af5a7dee2817ac",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F5A7B73443F26F26",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "03b5f0609e56d5d06dc4dbb1b29b1132e3bc1afd9ad9dd4276e4f56e4aa0e5a3",
+      "Canonical UTF8 SHA256": "5a31e5483eb956e414214e6e33e0b3c9b680bdc5252ebe7da9c17621eafd9ec4",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-0CE7C94ED0C8794F",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "bed74eb4ff6c4d46319dcc4cc4c01a9fdb710422e4b28a49c1899a598c9fccc6",
+      "Canonical UTF8 SHA256": "35db1c541841911af6b2f68fcc74410ddf52356ab797d199bae9e9204278e6f5",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-45FF198AF1E5C87A",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "c7016786d6d9fb73000dc266c33c0aa3454e6d4755f326376bc39ceea94c8c91",
+      "Canonical UTF8 SHA256": "8ce34cb813dc929a342055bc2225aa75a034c29c35e6b7da55557bc1c688a6ba",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-1AADDAF59192E91A",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "383f0ebbb4cc10546a1b46afea5a9ae980b353b3878064815173370da3f858b5",
+      "Canonical UTF8 SHA256": "bdf242acc5feb861e2e3633d0a4c8a3a95feca9b824b59de7ed02dd9471722c9",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-371199A5958BA5FA",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "6bbbaecdb4921e2dee9037b63fa9ed645ef8bf7ae783263e450885568f21dc17",
+      "Canonical UTF8 SHA256": "8def50f4b43a7ba6865caeb0c8233534d9299bd087287c0b93ce66e0fc2586fa",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-2966EF25AA53569A",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "fc23d7a34f8499185706c52df000bac17fdca1d04d30ff98cc3afc5bbbe26d85",
+      "Canonical UTF8 SHA256": "eb01fa2e3113bc48691c483ae9698de605ddf9c5f90ed2f5fb3685574566fad3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-66A4FAAE6589F37F",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "14c4abaee90de2fcc7240d2ba7cbe08ade534ae22f70d520a436bcca194acd35",
+      "Canonical UTF8 SHA256": "31d9abcd1bd494b004c0ab617e45f03f90aa8f54723775c4cb111c7b95675db6",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-A2FC6C33AEDC771C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "df6957dc68fab006b282963f906b625b96779511683d162f5b2424c9da983c52",
+      "Canonical UTF8 SHA256": "026dcd965f1eeefd01653cbd2917b800bdc1e170b2d4bc8ed51b811cf3279387",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-38B4F5C4CC7318E7",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b1bbfe4adc8531ad63fdd83f5dcb47d5dd5ffa5c55e733d2efd6e719417784f3",
+      "Canonical UTF8 SHA256": "ae546544596278ff188592e3da90284686404a6a3a9c9658d7ccb1a1cd54b6f2",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-8647CBB9D1B2A7BB",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "84e9b3fb3e09fe67e78e13a22c9b1d64cf352ec8743aae05c183dd163f719e00",
+      "Canonical UTF8 SHA256": "7ce562bd77b132062db0920ba139a14e30e66f1f6218ddab892580f77b6e88c0",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F5CF8D046F2D6905",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "e06ffa89e1134991ea39247cc2811292458a8f332dd1788f1fc94381590561f5",
+      "Canonical UTF8 SHA256": "c9c78e74ecd16061b34a214b57a5836de9717ba34511449673a85eef2a5cd192",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-EEBF45CA892CD85F",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "bc9e2675d43d3626a2991f07cf20093f8f3047554ef2ed71a2decb864166341d",
+      "Canonical UTF8 SHA256": "a9bc5f6faca12cadc146ecb407b0ae1e823670c500424bc530ba9b30aad310a1",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-2F33C53BDFE937F6",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "e12a9e6f66720a33f3ea4db9b5d2e5c6061139e1293a20316d19825fd7d2784e",
+      "Canonical UTF8 SHA256": "ca774c7fb0b01bf7720bc9b589fe7edf72771ec11dbd2635c90ca680eb1373b3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-A99B1A196B875CF3",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "01ed795c577b0f3c8a19402a7ec180da696a9e3c0ad7503efdf2854bd604d94d",
+      "Canonical UTF8 SHA256": "fce8e70bf62cb7711b12861b8bc5ed5af3cca2750f4c98f6aa46a1bb97ff6e6a",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F7105E9A2C2E167B",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "f35a165a87a443e3c7d5c965f47e71b1dd1fff6c379e75c3ad88861a1cb4d8e3",
+      "Canonical UTF8 SHA256": "0402035b51040dec8dfce4e944e4867da11d3de9217fd12c460e503e164e75dd",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-666A00C80FCD8483",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "fa6a86a019c91610e420ebe829adb0504608fab88004831b27de0170220ccf2b",
+      "Canonical UTF8 SHA256": "5af8d465c979f3ae557ca2fda7f38c02c8bf9f5100c4ea87be6cb6202eb07884",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-CDB4150D1A64B479",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "6825e38eeea3ac2a8c9bd1f09e47caed1ad2aea934eb46b67d225c1a1bddf881",
+      "Canonical UTF8 SHA256": "9f407a6290c96a08dde4ef04953e26656e978a7c6c77d8510104638fba4a2306",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-1D0A60F0FCDBB55F",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "eda9c0d81b948d82ceb90e43f01245057916f0e9b4294d76bf731370afc92414",
+      "Canonical UTF8 SHA256": "4edbe82883bd4fd5ff371911f07e5d400558b5acd6d9d2ca3a2a1d275e23853f",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-0C04ECA4ED3C3247",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "8032510dd534611d6d22dd5ae29b014a4188896c2bb27b089a854b7b8a8bd031",
+      "Canonical UTF8 SHA256": "010fe27667f593bc838dce430f92490cc98dc837ec3e1ff0424fcd477e99c1b7",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-E6AFF9C2EFC18F91",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "80356b73316c0ffb07d6344e2a9e6b04e81b4a15098126a67ecce0d652e9cda6",
+      "Canonical UTF8 SHA256": "2fccb18ddf74bc6e8a0a96b1d6b813b21c5a05b15fd2e483e0e9b995a9b5613f",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-BE49984F155EB021",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "5870679a02a703189d668ce9050b400196a1c83ed70a223a158591ebdeb23ab8",
+      "Canonical UTF8 SHA256": "6a181ee7a3f42c7bf055f2633a2c3af9b06e992b04a627c800556e87d1af70da",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-D02433D6158D4070",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "3a27f6329fcf575b1085d87a4a174954f20c6b94cdd4c570ade34aee27eff4e6",
+      "Canonical UTF8 SHA256": "402d9a6f3f0e5dad085da12cb2cc3b1e77dfc6b66bc7f4d8200a2e80acf0a584",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-BD9AB0E2772EE84C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "5948ac6e842af23a54612307f8b7a5ebbaa94ef5eef256ef0cd140616bf9eece",
+      "Canonical UTF8 SHA256": "00aa7ffad66c973a8924f18958132edaa475071131c550806cea0708bb104684",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-931ABC1DA1B89636",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "8db170fcfafa07847ccf8fb6f4568cea52357d1222fc9af264728fb523c78546",
+      "Canonical UTF8 SHA256": "b192884a01dcfac41d207d7b3326b69ddc939ad6ce328e02e98a1983b55f5669",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-7DA16990B17E1F34",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "67ffd9eeb133da7e7029b2ebfca2f7a0980df3d2233dbed64ee72dc741ade31c",
+      "Canonical UTF8 SHA256": "76e2183b383e7283d6916459a24162d8724c52adc90e7982f03f7c890bb4d201",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-88E05EF5CB50A6D9",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "3a9c2da2e356114c461817f6c36d090031c94ed77031ce1e4ee52cc346660738",
+      "Canonical UTF8 SHA256": "4543aa3a5097b5ce4b37ab62c81af99de9f37ac06e436a6b418dfca5d84ef850",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-DB11FADC570D604D",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "fc11ad75cdbc153501cf46a218f0c90b82613e6203475c051c6be80afbe848a8",
+      "Canonical UTF8 SHA256": "a93b8f2e6cad52d58b01a34572a305e45451828dbb4351d1aad4e8275272f843",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-4F6FF8B7BF18A146",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "29052da675449007ff56884dc5477089fbfefb68751f757fc07586029bf3dcd1",
+      "Canonical UTF8 SHA256": "d2598f9d2aff78c5fb9d8e5854ee7b4af4063dda7ecaed550b9becd11ba12cf4",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F340ECD0AA841478",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "f6cf9bd781f9adcdb2ed65857a2a72a0d48409b62b08507d8d1302551cae709c",
+      "Canonical UTF8 SHA256": "ffd72829be0615df4fd27399d458dd2c25c0caf4a77468509bfca563e20e9ebd",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-BD65A66AB08DCD28",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "3d399ace7b55b7f56611d2d66140066322d37b0b55204e81af2cd67da66701d7",
+      "Canonical UTF8 SHA256": "6a93889181ca68e32e2eaab88952fb7f7bdcbc61f85e96b2c199975c65e10707",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-0E0AB1669AD42528",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "9fb014e4094490cec623b2ca215438f51115d8e4d8312398dd43c4163fd91f36",
+      "Canonical UTF8 SHA256": "d768e0d74a37301b9a97eafb0f640a2d86e207306fe33fc52f67c8b07fecd804",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-EB5EEE6444DB5125",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "4c8d32f3271bb538389614eda85cfd674574dbe584bb66cc841b76ddfda4d6af",
+      "Canonical UTF8 SHA256": "209700bdb50ecba4a5f11d65cbb94204263007931f7db94ce3188ba4982669f4",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-8503B04E0B1B7E00",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "f9cae6394d23c1676ea69a39619a41057aaa18064c8880b1d0431ffb6299bb9e",
+      "Canonical UTF8 SHA256": "049742c81b45c392572bf88c57af73d01d9f182e679337cefd641e2a1e64e7ec",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-CD7C31C376793FF6",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "1532b03c4539e3e327dc38e0da1cc010df9eb980fc73aa510f2100e768a6aa59",
+      "Canonical UTF8 SHA256": "43fa66a7e9adac3ba36d4ee6471cf5b6253f076459331b453e598d4f605a0124",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-A451736A140F98E3",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "c84eb115f21a034f53d03167cac4e9da7ce0d16cb493c86a4a59874673c1a878",
+      "Canonical UTF8 SHA256": "fb89073e0ade46b0bf82e7ec8216766f9441b8071194d67f74eb41afdb647236",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F1391B8A7C0BE046",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d018ea9a79da4c1b6224bec642a8fa269fded994216573979bf3a2e6886ed82d",
+      "Canonical UTF8 SHA256": "bbf6ce13935604d7efa2f002835022149f5229ba354550df7bb53f2cd1f62095",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-9DFD7B9D0EF1962F",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "0d80f3a458be32905332ebfbc74831388bbefed6175ed541df0d22ee6bdb5ff1",
+      "Canonical UTF8 SHA256": "d2541881c7102dd6225da8417816e8dce13f106fd3231da2449bb5e2407b1406",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-AD4C94F46BBE754D",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "eaf5e12330ac26d3bfdb1679eafe434fa60c31a3304a5fed443bc2c86b3ff851",
+      "Canonical UTF8 SHA256": "f1907910e2561fe9adfc1347be2cfae8bc263b51da80814e90919ba80abf7b6e",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-4DAC6815FA1B49F2",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d3a258357b1ff2b7180856d8f15fd5ee64df9a39603831034e953f2cfca02a15",
+      "Canonical UTF8 SHA256": "1305ee987fc78ad5d076054b6d1da4a87bd4ddd39c20c1242cb3ca07307fcd11",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-FA8856A0A4BA98FE",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "982743fa94ce48c5066540d6f6326ee51c8bd1d27cc53da3e57932fe425ba345",
+      "Canonical UTF8 SHA256": "56ff42775607315e3c504ed63163b763e101f45ad6be87f6a41ed5259216a3f6",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-A41B31B3D08E2535",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "1c3eb71841bf901064fac377aaf603c378ed2f641ec3a51e7e76e71124fbba02",
+      "Canonical UTF8 SHA256": "5c994df24f790ebd3737fd6566c2b04f062380952e206565225ea1b1b70599d7",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-41E2F150F9457E63",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d42b467eef65f45855fc3a012e78aced05bb752f0209b955ef776107fce7b8e3",
+      "Canonical UTF8 SHA256": "e213ef1bcb4d92ccff199004db374039277916b0cb7440836546d61e17e0c19b",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-6241ADA57D8D03D0",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "5a4654b54676defe7bda8e5b4cf263a927ce4349f46bc6249d4f82460ada972d",
+      "Canonical UTF8 SHA256": "97986b13bfc84050e623030c394eeb6dafb11d33fcd48b03e5448576ef3eef7c",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F4A569A6853AFECC",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "8499f463564bca650db0e9918cb28a4f385d59d9394106355f44c2da6636e939",
+      "Canonical UTF8 SHA256": "d332b79755143d93d5751ae7dc9c83632e9c9c5ecec9737bed860596ac64664a",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-2F69AC3936917D3C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "95ae294faf3e653899af58a0326a3ea513f46192c62d2d0a8376f52f2827bfa6",
+      "Canonical UTF8 SHA256": "771d490752630dddd1bc32b7c10b86a263086914f52ffb5ff898b8820ef50969",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-180D46C014317D25",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "1063a65a342ae1eeed6ae50cac0940779b7f08ec3bd75d04f7b9bfd45bc5a6b3",
+      "Canonical UTF8 SHA256": "a366dc948795ed0bb46c7b70afdbb5ce687f492383a7739a830f9e24ece8f4bc",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-5A527561D1FC9F6C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "8666dd96cb98bec76604b5fda9c38ceae1fc91f029567afdf167d7092fa73a15",
+      "Canonical UTF8 SHA256": "8f3c487bde110682c80afbbcad4edd66a36c67aa51fc30eb56f199a1d2357b31",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-FF6C9B66E265CF37",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "448a101ce0ffe5deab89a8af4eed7979e08f13f0abc5ca87045d413f657b7b80",
+      "Canonical UTF8 SHA256": "5d7642f43ffd84f60bd8793c1d8db3d98afed1976c1f54448999bb55f77e1e54",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-3F20525234FFD1F4",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "bf9aac618c2bc8296cf88405bff23aacf51b89274430cdf5b333f214dfcb4192",
+      "Canonical UTF8 SHA256": "b1865bfe059b32299df3b3bbfba8d426a44bf95d9d811f7ecde4d3500d528ee3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-DEBFB8672545C666",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "5d56bb34827c17d9b00bdd63b978e1b816cd2a4265155f4bc4266b69352a9129",
+      "Canonical UTF8 SHA256": "403f104caeb5aa5582eb414494475f63dca57a05dedcb596c35388511f203333",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-47266FBEA0D1B5AE",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "a7315ccae7e50ee4ba35c7243dba1f728920f51fef67aacc7d1ecf327b3b9e34",
+      "Canonical UTF8 SHA256": "59b3703b4c2bfe554ff79afb8376ddce672291562fd12c0b618e793d55a1de6b",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-DD75E58F776CAD0A",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b8ba1018bed966c4be3002af99e3cadc0865a4a62f96bda3bdb2ef33115447a5",
+      "Canonical UTF8 SHA256": "1f774e7d3974e8141ecfed583305d19d98f3dffa66a7ba52ca9ed41855cd7cb0",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-BC791DAA0C8256F9",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d14d80bee8f7ef7036925c9e9865f5f3600b8c5ec9603fd5b51b4db41af66c66",
+      "Canonical UTF8 SHA256": "4f7a9c1a15e262c2fdf3e8fc27ed315de3836fd308be4509a3e5cc4c30b45c9a",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-07A799DC159AA45C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "1bf1a4b26ce356c9ad12a307885bd55bd6b4a8f0b6f9f8cae10d646ebd3a1349",
+      "Canonical UTF8 SHA256": "84a07fa0b1680e259411dd64bec1cb2b3a35ee86b554e18009aa66adcede724f",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-D9D4CED903858F71",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d2537d9d4c61327836f7a6a27f53a024d07822537512594468cb3a8e76ac0082",
+      "Canonical UTF8 SHA256": "af160c5f7a510e9f11722048a46bab3a248a63f00954560effb75e70f67a096c",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-E1C88F8C9AB60969",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "158fbe5ed98c63f3c254c259106c7f52c32a04b08e36b06eb51320f8fa40bee6",
+      "Canonical UTF8 SHA256": "5eaf6be9f3a2b6fdc001efc9c5bea410648c300c1f958b4afb0c66176b2c2e4a",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F42BA28F471EA8CF",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "87ea0fd2149e6281eec819807989104762d3a3437ceaeb43190eed42018a27b7",
+      "Canonical UTF8 SHA256": "26b0f4c04307200c881665ce0cc07934a4a69cf12352f8648afee6bf09400bca",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-4D7E4890C3619EE1",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ca3d684df0d1ed6e1413d36f01cdafd3e19a55ac9daae8587536e2d6fb1051b2",
+      "Canonical UTF8 SHA256": "e16c65e88a32205496b7135fa867498367b97e6613e072bb89bd859b1b5299e3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F82FB3C309D42412",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "c1db64d3e00ba2547eea94b2c4e5b33ac0664218d0672f9138771030dcfc49de",
+      "Canonical UTF8 SHA256": "d8198484c5f931657d55a28c94ca69c2538625fcf4324aba300d3474e105bbb9",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-9A74FCAEFC2A8242",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "eea9765b31d4c3f532614cad4c045aa940c1582fe5d1460006a941973813c1f4",
+      "Canonical UTF8 SHA256": "708deb1b806c1e0f5a12290f6ea8ccab5944b523999dd1dd7b93bb6b7af46a43",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-DEAAC7AB87DD55CF",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "689147ae4a19bcb1bf861385aabb72366a6c19080b0a6617eb70cbca33a41dbb",
+      "Canonical UTF8 SHA256": "067b21a9a2a4d78878a5a3d2559d6a9ded3e324b9ab73c7357ea2520ad9645f2",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-3F3A7C2EF1527966",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "f9a00d049e637555ba1437b582adf97edcbaa65d60bb2e5785dd6e66d99b0ecb",
+      "Canonical UTF8 SHA256": "d3dc5c29b63dcec84e6f1943d458cf0c566a03751c60926029dc843d7c364fe1",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-14853575BAF3356E",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "1a3d44499656245080868d52f355f8eb70f146d82c1b93ce74277144b86e7c2c",
+      "Canonical UTF8 SHA256": "bcadca9944a0766d70e8f5e9858212d7ca76fb0ad74309695edae311f4d9e43c",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-878077BBFCE43DC8",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ef3ef3ca14a967a75cda6e28117c0a351ef9e7e08f3c47812e979979a80a4f5a",
+      "Canonical UTF8 SHA256": "10e55b60623077436641021f403490bf646367cb12af9c8c54d75d6163777a83",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-D41CE6A6AFFC2E36",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "9c5d92cee52f7ce1d49546590f61355ebeae0b3cb5caba697b79f8c1f394397b",
+      "Canonical UTF8 SHA256": "fc41b35887f4af7944f174c29730e7b5636531ab8706621b473c471f844628a0",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-31345C336170EB46",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "bdd7f1b76ef66e6f8b84817b03ac60d167aff2ae3c6d6289292bffa9b95971c3",
+      "Canonical UTF8 SHA256": "d689108281bbd8043e2a668b29a799f9305e7007f0e7d22b6181beed06d2cc45",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-B5132636B7B53519",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "989101c45bfc346ea3a70c83dd79f7600870a621072697f169de83300dcf4424",
+      "Canonical UTF8 SHA256": "7fe1d630d3c5ca3dc47d86363d5057102a26e2dfd9177791f608ace9e165b8ed",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-5794FF258FF856C7",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ef5a82febfb61c4ea9cf087a7d3df5d2f4045a39ced0a53003d26e1e7a36dc32",
+      "Canonical UTF8 SHA256": "09d9f367a7bc0c7717bd24e3cbe18fd16819eca348be1f58a15fe3d9e1949f9b",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-2D3B852805D4F2BD",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ea0924b9988e856552cde391aec8de14ff1321c567c8ffef348d4cfa815a809a",
+      "Canonical UTF8 SHA256": "3cf1b557f8b3342d5bc4359ba1f93a0558146102eb2d8cad305bcdc48a24c83f",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-82AD3F1E5225B9CE",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ad181063fbb862c4fe1379bc1bf20858c5cd1a7c71efc78c2eb837627030b2dc",
+      "Canonical UTF8 SHA256": "6f5d234e8fba76523969c1a62747d804142ff22af80f2a97a3c07cd5cf6518a2",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-FF4B8AE7FE224EE3",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b70b678e037aafeb2cacc928d90829b0e05f58b5ca2d3fcbd7d5101fe04a3e93",
+      "Canonical UTF8 SHA256": "fc8b86bf3816bfd1e424aa46dfe6da647d22682a92098edac2f195e157d070a8",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-97F258284CB8A435",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "9c2b9e622a16e74740f88ef149731ff6e8389c094ffe8a150b68a12f5de539d6",
+      "Canonical UTF8 SHA256": "f4c3c08af0255898b101ed8052dabd36be690405857065856168b9725b1d58ea",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-00A93D29016CABB7",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b6249b44104d1fba6f86f07f35009442ce6192dadbb95a1f8299f2984bf9fa5f",
+      "Canonical UTF8 SHA256": "1f3a30fd3e8194236d2120ddbc84d2de5d800c3b78a3f66d469ce56691d09979",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-42C1E9CA796AD18F",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "c2daeb6f78875b86f0480744e69f6676224109f4f8c409c2c3e0c6047963e690",
+      "Canonical UTF8 SHA256": "44b5441d47ee63e86a32de0cea5db54aebf3c4e8412c9907aeb63421dac18db3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-6B92330CF2171C8B",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "2c8696062618ae82e8f4ff917894c49dacdcd2de0977c79e4cb8c39e89103463",
+      "Canonical UTF8 SHA256": "1d91039e8f104ca1bfe2e634ee73f1740b2ccdece9299f527eaae9506b3a7368",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-BC926CC3B19EDF67",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "51cca66fe4b70aa2d0927b0c73048e731d8b4df4606c80444e0d855ba645e8d1",
+      "Canonical UTF8 SHA256": "bda968164f08e2bd9b8f421e4b41cd21db51032c7df2401981123d9fae636b5d",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-3CC614FEF5EF0EAB",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ced1343ae03a5725f53b61c956d13cc6f98d32131b9702e04932ce63480aabad",
+      "Canonical UTF8 SHA256": "1b80dd6b8d566a1a7030fa838661c7155aaf0fda9ff8df601e344af7028490c7",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-E631968598109E53",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "18560f944a360064be7cf68249032befa6647e059fc141daeb1ef868703d6d8a",
+      "Canonical UTF8 SHA256": "a198165a8fa3d2ae3d7df0c3131ce8baff7b5a84e954c44761c44acca41511f9",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-1B4E8577DFD8CF3C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "16ed82cbc622783c238a2419b6a0a6d1f6b0815066cad2b2080aad34156bfe9c",
+      "Canonical UTF8 SHA256": "0a0aaa942380b67e3d071a8e9e2d8d83c14d0d87ed3f1f4c7d87a7bcfc6de3c6",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-B8EF4BDFE431D63A",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d66db2c1a7b7b1d1b500cc6cdbe9b44e5b5814c00308abb34f470fe209f54057",
+      "Canonical UTF8 SHA256": "4bbc90eb0de88a989e1cca6059929aaf5f7b8ef1d8a3107d207f5e9c4839b6aa",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-96064CB2653FE61C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "e2b9fe08f2eb8d0f813f709c9d683deb7724c575feb4064ad00340216b7e0ae6",
+      "Canonical UTF8 SHA256": "6d5961304b6ae9fd556f094457d61262f6c568c2fb4ca7c206291352cece2c84",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-DF9FD44E0562B641",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "e0ee0111a0a18b6a2174b3317d146794eb74b15dffdc2d41caa0f346418a4d6b",
+      "Canonical UTF8 SHA256": "cae2414dfc60f90a5bf31ae5c47ff381f516ecbfc3ab092c6974369e537dd2bb",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-1C092DA1FFF111EB",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "5c023a44c0f9c33f5ddcba8b278fde5a57b99ae8182363d03c07e364d16210c7",
+      "Canonical UTF8 SHA256": "98d6982b2893080cdc85316d3ec273cf9fd7112565808f3c61378746f8154dbf",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-13D5FDE9B559A455",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "67c468287ba0c65b6b128c952ea1703118ad0373039c65f3451b4c11c64d232a",
+      "Canonical UTF8 SHA256": "3ca14fd33d91f3731c4ab2d807bab5674cc050ebdb326c51def8a302ede15a79",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-FA01632F3EC8F527",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "f039867adcf3871a3a5eb54db771c5397d35d8c43de1c29402144200ecc2dd7a",
+      "Canonical UTF8 SHA256": "089d8179926546fb8fddd5e75fc81b43b3193302b5ef79c75b2db2c2c87e2917",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F5A0BA68646ABE64",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "8e1ff501d86d76a9cc619b30343a95b5c04024f894e228f082ec902671ebd916",
+      "Canonical UTF8 SHA256": "3cf1a3112d7a20302177f92821353cef26e1cdd2f41169480950d757af2b0798",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-235E18C125F7F6B6",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "a11d296fb7aef0e6a6220557318684a273b5c8ba2473ec4adeec38866a2c8a5a",
+      "Canonical UTF8 SHA256": "ef589e6103752abd14a9aa8a1fe2ade5aaacfc593055ad103e9e5eaf31ec5188",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-E9104A5FDC0C54EF",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "c835e6628a1c0f2af38f45c982f60847e330062230cc42695b463d16a7c1f1bc",
+      "Canonical UTF8 SHA256": "d8d4a66385a7a190d788e448b7c364aff95056c2dbb4ae2f47abbab799449241",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-B695AB238AE505C8",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "c5a9dfd18ce912b4782b6b953331979a6be8ecc13baf45a1b0660da52a6a11da",
+      "Canonical UTF8 SHA256": "1e9c7636f46c2f63ec917a3356cf2ad1c5012602babfca1b856ead2d6f8bfec6",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-5A66C51FBE11444F",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "6fcb80d0ff709142d1a6d64d7c7c55eef9c7251b3de97e25612768db5c682420",
+      "Canonical UTF8 SHA256": "963cb2e146b9976d46ae7fe90dc383face1adf47004621a32aecbf019d6cd905",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-7AD3E4F5FE8E0931",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "384e115fd6300b768d0364fcf054112843613d973086692aafc8998e623215a6",
+      "Canonical UTF8 SHA256": "49ed84e24d7caa6786bbdb50c0bd24e535390e6da56ed6a198104a367cac0bf1",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-50688628E7A49069",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d4abdd1a8d91eee3ca64e3ba9da0467df99445ca752482a942fe0ffdf96b22f5",
+      "Canonical UTF8 SHA256": "bd979025e5d6a7dcbe8359c0b7f4b356ef45d35b692006e1725095b6185d1ec1",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-037B27234CBC7F04",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "9021f92d939d4162771ef9c056acd15b2485f456504dac9272b126e14e2f209c",
+      "Canonical UTF8 SHA256": "b425920b836034199feb913bdeae20bf45d345c31234bce94b90c8092628340d",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-CCDEF6CCE63BD962",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b2dff68df8c5d0d9cf23e45bd3af5377493f7b0fd925fd94641f4c379f0098cc",
+      "Canonical UTF8 SHA256": "b7ee7385f0fe3132a350e473d23ee8d74b30644a10acb702c49bd2612356cece",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-31C60C8AE093CC94",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "10a5aeaaf569c12d9f29d8909206496b71d24e1612c14abfedad880e11d7e84f",
+      "Canonical UTF8 SHA256": "d6f9b4e7aae059449b1d7753d4673a62535a89fc246d67adaecc9f67cd5d03a3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-90BD1E48C898A7D6",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b962c64b5f7818c9cc1784ee7195270971f499bd47015cbb08b6200fb3591a39",
+      "Canonical UTF8 SHA256": "53d276ed7d28dab0f3e93f8ec90438be5e9aacd2e0ad9712d4c4b721897f3b19",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-AC01A87D3F2A00D8",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "da0910f1735d9953130a1261e0c177370119ec6e9f18a02c47847441dc9f7ada",
+      "Canonical UTF8 SHA256": "62f9c38f628da8c70359e6e8c56a4cbee88418b3f844c4ca57ffd010019b10e1",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-1552355F729FA040",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "dcdd017babfeaabbf92ebfedf0e6f08c67e7b6b50c5ab6bc5611f2ca4998b58d",
+      "Canonical UTF8 SHA256": "6f04574df41a5bc5f902a35d904b9f6780a9a2e9ea0cc12cfa714ea3517fac9a",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-93E29020C72A988E",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "9304fae8ab6c4b807bc9b1c2fee8b2479ac130fb0152a1e74cd975b1b174c52a",
+      "Canonical UTF8 SHA256": "c5e54440537ddec43ce814ca29c9338ec34802d22adcded7e940d2346ea98fae",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-2E2BFD3072B69FBC",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "7f691c4a3ddef83d4c2923ade35fd874e4051c9c787a3aa788e97bea173df58b",
+      "Canonical UTF8 SHA256": "2162d2282a7aca5aa0ca4971010b072571176b9fdde6723f59af9a315502f74e",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-DBC78D997525F167",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "8b978d23d11accc9d2016db23404c3e7ebce3c6496593e95a5e8ccaee96f8019",
+      "Canonical UTF8 SHA256": "304301c001360fed2a9ab194ae6baa8a0838cf278506bfc9284ac328b143ed8e",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-BAC8BB8217B95EB3",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "c4b1fc220293a5abee6b1560c50a3348895d85b081867e467c499d2d8c2b365e",
+      "Canonical UTF8 SHA256": "91a6da085f75f569df35767d5633df0b0deb6b83c2fa1c6a8df4a7baa66f2027",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-11470AB77B3E352E",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d6e260a9aff7fed6a1edd3025155ef1a8584234a52e2755a0a472511a72cc476",
+      "Canonical UTF8 SHA256": "3ad7b9f008f827ec553949f14d2ce2f9180cf0ec763a63b2ff5c02ca6e74dff1",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-C66C9B9B753ABF77",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "2f8e9e83616f6887d101f1a813285b206490624db44ac52d2b6b578cec42cc98",
+      "Canonical UTF8 SHA256": "ca96d6c965e8a68721d9d920b66cd0aeaf3866aa0185144e9788062336cda382",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-110764C44E488AA5",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "5fa0c3e829a58511907d253fa436edb0b5360ce9d7f808190644013a735d971a",
+      "Canonical UTF8 SHA256": "b812c4f185b7eaadf0feb5e0033e196a6cdb5046670d43b9019f6953f629d048",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-30A7D32364BFCA0D",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ce4286b0fc876d6da54847aaa108c61c06f8d3ffef3af123e9bb11fb8df05e2e",
+      "Canonical UTF8 SHA256": "4322c34f65b964eac54dbc80356c38a10edc996dea4496530033703296081010",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F39B6DA6F15722AB",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "a0de36566abbd7a576d70ab97a4285406e39fee88fee41ce9e2f04299a1d1b02",
+      "Canonical UTF8 SHA256": "861029faeb150b7972811342252a82d1bcb19009b0131d5ec30082f1a30548c0",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-B4FBC51BC4952931",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "f0d687c279d7995522c55b20ed4e69bbe499a2ca9499d8527cea1eafc8acf4c1",
+      "Canonical UTF8 SHA256": "d2d189cb97d9436b08b51bf6b9b271573b8ca4d1e6a945dee7d7b6ceb103ee6a",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-8E7EBDD5B7CFD500",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "8474e7f303cffc8d0bf52d80d249b993b3f4df5d9f48259449002d82b321b05b",
+      "Canonical UTF8 SHA256": "a71d5a0a1a185370a571362d9e59b53414a3ecd735e48506d5c64d5acea43433",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F3E83B33EF9CFC5C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "44ddc58ba3e3290f2693442846d625e6b5c73ffe98d5ba54119403f4c472fd3a",
+      "Canonical UTF8 SHA256": "ec316a0275924503cd19fc4fb2953950ff16a371524af6ed152e4f8a4d683bcd",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-1AA1B87502A13E8C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "00a3f68a89ea1d868dd73c989efb4c9ecdb2bb4895476b12c9f334ac845b36f4",
+      "Canonical UTF8 SHA256": "1f24d14e36791af2693a873ca86c45e97c58688bd7832ee2eb3b305ce794e778",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-9A3D7436D3995631",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "214e19bdb88849de903cb089bb35862e73c22b81164e9da06a9a6b427d740abd",
+      "Canonical UTF8 SHA256": "bb433ca3165a103200759803650988ab156d3a4b5fe5cbab541a129f05f807a5",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-01D341B18E925385",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "cf96212357793189bef0b290aeaadfb9b0721ec0360ae114033cb0328fa1d9ba",
+      "Canonical UTF8 SHA256": "1f5817bbecb6d7576dee926d03007aa7937cccc8dc4d13ebc63eebfecab66dc8",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-C1C3924060A93872",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "c5e8c633442cf8008d1bde255cefb4a81066a3134406c5fb839ba72a821c461a",
+      "Canonical UTF8 SHA256": "62a5bd1ad0ca1fae4a17551508f8315a2a09ca983b4a2eb29b91587bc43cfae8",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-00E52DAC6BE402C9",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "948652d3d2805e69e2f1cb61c57a6b37cc1531b162b45204405f6875b92ae387",
+      "Canonical UTF8 SHA256": "240eafc2d3c3e58d01ff5c04168cd955485d124e470f2ad57e11b5793d8a432a",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F7C687D75BE78B40",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "7d1403d46f1a94eb239fd1865ad8cbd159bc9b8599ced1ddde547ceb4de4b841",
+      "Canonical UTF8 SHA256": "dfe33f96d604df6cfe183bcc89d7a4cb53834d7d210a1a01415db80343cac3b0",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F661AF3C95E498F8",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "a2c570a5c652fcdaf76dbe053482f0adef80327a31886222071e41181688f05c",
+      "Canonical UTF8 SHA256": "b20399df08ec090cb1a42ba5f712ca6ce121eacdd7fb0fe1e0dc3826aa81ce67",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-7B604ACFD02444C9",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "3e77a872477d82e424e94a08d18a5e7a15c053157cbd6e8c2bee450f6c7022f8",
+      "Canonical UTF8 SHA256": "5edb11045432aa17d21b8e8945efe3e9fa0238effe5d2f1f02bb4b6f5b8144df",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-6FCE0301CA01767B",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b740cf14d71b388296ea9164dd16834ba7c52e7d7bbe85ed3277b8a47e6f14c9",
+      "Canonical UTF8 SHA256": "90b75c8253562b190327f62b62d9cf457c9845c9ac2e4152372ab05d2480bdbc",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-84B7E65C1F1296CF",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "21d43bdbfb60fb8745bae5cb583e47ff020e722d2068eb5739e3a47347b4ae86",
+      "Canonical UTF8 SHA256": "f727ea899e34d6c67fca149fd3394e92034617094ae9c4788a5ae4f3f9f4dc78",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-3998FEBA636348F8",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "32e58f1a4f955dbbc6c0d510ac5e8c8a904d6e3ef5b396481afa22e1f5291e5d",
+      "Canonical UTF8 SHA256": "05f94abaeef5edf7af18445f624c713055d94a6683ee38614f05bf3bff5cef2d",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-900E7EEBA4E856A4",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d05a29928056db6ad4d834c905086b60a8cbff3806a1018dfb0570574e2f555e",
+      "Canonical UTF8 SHA256": "b5911838e509d9a669044b701a5becbbfdb4d980a450509564c08a292354ede0",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-731BDCF353174CBF",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b078d0345edd1c7463d7b679ef62072921ec8b8fa6364952959b5d127a92e2cf",
+      "Canonical UTF8 SHA256": "36ffbc293b950df915fe02a2070b5008bdb3d06d79d7f144bcc00f135d0a1238",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-B35D755D34F434C8",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "cbdd48b7eabc29b9e3d6e18c7b1ad6b77c57e20046cf9ead2a24e5d1cc882b4f",
+      "Canonical UTF8 SHA256": "ef93dc18f1e7757db07be9c1009717b4d76354e45537af9f12b705040010b7b3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-EF67BC42CD004342",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "0a013b65ab58d52fd26ddaa9c8f5254c091d520d147d020867463850662a3af8",
+      "Canonical UTF8 SHA256": "4de6ae0807e6ea015d40dafa8d0833cc75decef61488921484007bbb1e047cd9",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-DD4596FB16B6FDBA",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "15d266c8701e0efe265091443b114e08d92bfcca62c180a0321ca1032836bdb8",
+      "Canonical UTF8 SHA256": "a0bbd0e4e596b36ac07b206043e7a1071ddeb7b4097e9bbf0a7dd2aead265dd6",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-EF17DB52632C362D",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "4383acc6ed2aa14891e0a7848d650c72c10ede6d0675c9787af9deaa51b1940c",
+      "Canonical UTF8 SHA256": "e69f4bd8969f85d39ebbf6659a30adc4e029d484b11f68bca98c7cd756182632",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-07A6659D7AC34FA0",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "46ddfa530f9075450f74f9aed90e37679cbb8636dcde4524d7ab0b1f31f1ee36",
+      "Canonical UTF8 SHA256": "35df00c64345e29a43bca501635079191f2b2b14b6487a36a286fe44f5621d44",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-2910108EC6C9AAC2",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "8cecd4e3417b73ede5d6535c354a28fb66f2bd5a9e025f105632c18c7e05b782",
+      "Canonical UTF8 SHA256": "b20f188ceca157d5d8746ab74510a85025430d92cb58f21d801a92aed42d97b3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-00F58F64FC202A37",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "a7e9b3b83379df1a45b29ce7945ef21adf529fa24887e30bcedab74440619653",
+      "Canonical UTF8 SHA256": "3d3b27946e7638c58fb56d6b38d63201addcfeb7a5099d5972b52f49e8104c07",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-62F84A1EFA47208D",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "1ce13a3e8163fc6361d2d71c8da1e02938bf8fac50df10472c6a51f1f37ed056",
+      "Canonical UTF8 SHA256": "44c9415559c1df194b19e7d5de5b7c2322023f1ebc6b3b30ef4e08908a362df2",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-2F564E0AB447E00C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "1df584c3e13dc4ec572002077c62502b17c5c9a0bb93fb028338a1afb1983904",
+      "Canonical UTF8 SHA256": "0b65397cebf78fc8d138212a7c3c0da8ab10c787b87fbb2f655e51131a7ae4a3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-93210C9E0BC81D9D",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "12e8a470d43920d5f0c97b79c3ea1b6fb2a44d6956f2de578a72f31a99f5eb97",
+      "Canonical UTF8 SHA256": "2fd6b9f83af8d458f0e261ef2c6beadde2df58192e9db43ff59b5ab3ab5f8588",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-0C7B077BF9561629",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "5b53ffdc492179d8d81924389750cbaadc47d4069ded9014e1aab52e6c07c8ee",
+      "Canonical UTF8 SHA256": "2e85bd46e3be3bf699729a50279b54c265101e151ea4719567a1997bd31b7f75",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-9DFA8FF3BC9C61FE",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b327907e5f3f355bc47a952bdb0bd5ca2deb168b1cf3c28d8db7514d6dfcdc98",
+      "Canonical UTF8 SHA256": "c668ad83a084ed93167a96fe51cca6fdfcf9fc3d5b7c6b2566c4db4ad28e0f38",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-6228FB00702B9465",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "a86f97ef4cb2afd748219ada03d0adbc7234a15c2d094ebaedec65079f13cf89",
+      "Canonical UTF8 SHA256": "ee2d2edc86e5b8b9b2969eb662c524ca1f92039790360a17c19f03347d8b45d3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-CF8F633886F8DB5E",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "0b158a7e50ccc3292ee713a4ac3161bf567c6fc02b2e01bc9d8a0896b0c42ac4",
+      "Canonical UTF8 SHA256": "7de86bbaf2f9999fd4335280844ac0472297c593f7f8effe48e4ad566d775596",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-CB1646652BD46ED6",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "0b158a7e50ccc3292ee713a4ac3161bf567c6fc02b2e01bc9d8a0896b0c42ac4",
+      "Canonical UTF8 SHA256": "7de86bbaf2f9999fd4335280844ac0472297c593f7f8effe48e4ad566d775596",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-16A839CC3ECD7618",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "0fbb9343e69d4c774c26bebe8eeae8f5a0b8032b286c8511115c3b5b227d5e38",
+      "Canonical UTF8 SHA256": "c1eed352b921f20a165bcab6362f8509e9ae45787b0466d603f75b7343735f8a",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-CAE9243ED8EA0288",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "6e8c31de36c360719104a80d5787cc96e60e3bcf7be4b71533acce0091392330",
+      "Canonical UTF8 SHA256": "97ff3f856028e7e9306dc3141afca39cfe7e4e2ab37878d121e449ff436bcd2c",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-D10DD2AA699F8BB2",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ffa30be573479bfbda69072a4fedbbddbc606b23ace8ed801e8d0c28a461275c",
+      "Canonical UTF8 SHA256": "47a7e812e1f7ffb60f5e35a4f4267b064875f97544f9f1d273520ba6d6e07b54",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-6DFC68A0F8E2DBBB",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "041acee3ca15e12ffd60a4dc44e8e5cbdeb60fcc01e64c47503b18ffd4d153c8",
+      "Canonical UTF8 SHA256": "1d7016b43bd5e1536509da3f0dc489a0e4bc6d00fd5730a3ff0d5c08e06bc050",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-3AAD4AFEC5F28F76",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "85a96b3155079b34be4b817ff969bb26fba6941477a58fcf8c252cbae26e900c",
+      "Canonical UTF8 SHA256": "3c5f3caf5a51760e10c77f3cb57a89f6b2681be84675440deba12e94c4bd9515",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-C63B27A9F085D649",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "1075cdd30f80d87c244e48c8ad4c8b47576fd023a4028f4c6b37c092b1ea751b",
+      "Canonical UTF8 SHA256": "771ff9af9ee18cc3e3f4673d90fb230968728cfcc46a1908296e2594c9de7bb2",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-517F71FB09165380",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "c4c48d80836aa8e9a9976e0e5a743008aea9dcd1e8b7de703dc723d0346cc378",
+      "Canonical UTF8 SHA256": "92012b652029916c5b6fe2fa36db34ff69cedfb23a7c779d7e1ccb9302a6cf1e",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-6CC1B45C63DA6ED6",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "706b193e71474e9261b5c06f785dffb6482dac276c0de4dc3751ce1de5130a2b",
+      "Canonical UTF8 SHA256": "3afc482f31016c9d6f19fb7f1c51bc8764681da094ed8427d0b91a80e55976ca",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-5ADA1987520118A5",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "1086b42afd1fb0a6e5dff11a551ff4f1b2657df89281ede6c935263f7788be0f",
+      "Canonical UTF8 SHA256": "e722ca2fc29db46c0bf07bff37822aa2a468b7b4981f7674b9b4d02c14d8cc7f",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-3A5830025DCEC0FA",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "a70bb93861fbd073fd3d7502795907f67f2783ca4eb0531887368fbc50911cc2",
+      "Canonical UTF8 SHA256": "d18c28f831f66cfbf0eef5d1e3fcc10a702903d9f6a9f58a99bee701a40f6bb7",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-EF8FFA752E6C35D7",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "349829f36dcaed7cae06d875bda15ecdb2ef1a2c2148c8ee6e4257d36cde0b58",
+      "Canonical UTF8 SHA256": "86309c85fc46d3b1a04f64adf7465e9f6ae2a811ed3fcd09df001b054484ca07",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-78E09DAC401A7F95",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "c9ebfcf2356a56e0a9c1c2d44b4a5ebfdd99d9bcec1a40d037954ace95adc73c",
+      "Canonical UTF8 SHA256": "94e94b3aba0bd75c5e9fc5c5bd32a11e0ff3d113fae44734b5c0bead63c67adb",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-15F84933F8874A7C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "fae10dcb169d68ec872ad0faba841bf19fc3ee9ab530abbeb0fc0eed29270a84",
+      "Canonical UTF8 SHA256": "34f95e21fd20399dab40cf9247fa1583a67fa05c0507e725ce7669fa3309854f",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-E27CE28A80C155F7",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "7fb71bb4d03a17df47053c74e0c4620b028d3e78cdf7c9e1dd7eb7ec363f2c63",
+      "Canonical UTF8 SHA256": "7999fd4908925022083ed43c63a862c2602602e24f847f8ebbe162f663e8236b",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-88C258D6EC3767E5",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "77ca96c36a42cf8c1116384fa2b0ee2881bf6e8e5fadceb5b92ba7b72d59273f",
+      "Canonical UTF8 SHA256": "14a5e03a0b2b3ab15c00d7b9655afd73fb63cae579edda2e03b08af10984b268",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-E41EABD6650AB832",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "f9a6a10ab7b4f2e2860ad7cb2599f7f8574a88cf5ca650f05b892be5f5b6a537",
+      "Canonical UTF8 SHA256": "6cd13a1a0f3dde1bd5246f6100f894b84b7d3b876444d5f1be5ff026cd752d8a",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-BA8F024B23415A04",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "30c3d33cada31649192366dd4f60cb0c06895c4c41d24e8f8434b1caf8f9ceee",
+      "Canonical UTF8 SHA256": "92b6264a83f19e394aadba3ad17d2805b2f5d3449f65e9641bf75fbd7d561cde",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-A2BCC0D9EAB7889F",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "a114da4e7af1ab026fc646092ddfdd9dc57af74a32b90a147d00c0d6d4320fd4",
+      "Canonical UTF8 SHA256": "45414f5fd12c510e289dfac4316108e25b9fe882124c2e6bd74458c1227a7ad5",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F3FD462D15B3F026",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "27295ba0881f1eebc77e660ce9e3d8be78a5b096d684e4f08edc7103a15e3da0",
+      "Canonical UTF8 SHA256": "9e4b3b014e22e2c63af7bc7e6c6ac30657fa82ee47b5c7afe9fc3a8b3f0375ca",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-AEB12C220067082E",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b4b037a5c6d1fff35abcfa49550bfcf48f2b6965cc6c9fb5302b0cde7eb24bbf",
+      "Canonical UTF8 SHA256": "930d64326833801bdf19addcf800ee67efd3dbe7296c7d6186a81363f9489606",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-E4D826FF9948F2E3",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "4d4309ce0c894e0b9972ed17bb4489dec39c9630a7d12884caa4057ad9c0161d",
+      "Canonical UTF8 SHA256": "21301badcb2ae42fb0d71cf21c0556d11424e4e327567186a96e63af565f3fb1",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-4C477D5E5C45902F",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "6a669e1e11d9beb08341876b003bbfb749c65ea52ef77f66ce6736f8178facff",
+      "Canonical UTF8 SHA256": "3cfcc5dea95bbdd45aac1a0c1f0ed33662d19ad9b85e4efb1d7880f23b3b64e3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-0FFF2D9B47EC76CC",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "bd8a702b244396c2740f9f7b14d7e78ad45dcaab5362eb45f3ff14398fb0e83f",
+      "Canonical UTF8 SHA256": "b21c3ef20c87245fd27570d7a6ef0fb65f72d273ad32489daffa01f655538d28",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-E6919CE70D4FAF60",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "bdb2269d527f16caa3f9f7f92d237975e1a395ad52f9cf854da50eaa3014e4c6",
+      "Canonical UTF8 SHA256": "5aeae04a4faed59a3c8a744dfa953c6b3873e0d0b0634603d38713d752e2ba55",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-9FF886CDAE40E071",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ef249a52aab3f73ea7feeef7244339aeefc8610aac8910a29ed9ed415a961ce4",
+      "Canonical UTF8 SHA256": "c33b67289d97b69af4683e9ed611958386ae56141651c59bfddf725cca0cf803",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-9E17BF140332FEA7",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "0b6ab3cb25229d8a4c21f640a6b998b8ac9368b8a96e6685e27f5e9e4a80ec37",
+      "Canonical UTF8 SHA256": "834cab1606d0b79a855e80f4afa9db2a0421a188df54dc4b1ce6897863699a1c",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-2C93422158DFCC54",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "e0fe552f56c0e626b8993e8338c0f8a37405fc70882014eb707a23c12a927b47",
+      "Canonical UTF8 SHA256": "ca887a73d3785f48b2b42bbc88bf23b1e99cf505cee39d509fee79589958b954",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-95CD1B75B4244374",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "f1423552fea52e4452fa9bfb36191ebe55a3500c5d33899d15b34760fe719f97",
+      "Canonical UTF8 SHA256": "b634fbb362fc64df02a6aba5850af5cf089860c9b19c32573fe896570ccb87cc",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-7A2AC46DB0870F7B",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "38a1af7932635c4a5c6df6ed4aacb23670ae0c4c4c02d0fa3dcedef9d3815ebc",
+      "Canonical UTF8 SHA256": "a17d0aa7ced7146c81ef99ec9879ddcc58a234d80f23512ea0ca3e69a901b4d2",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-AEA437C8466BB478",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "2343bfabdc3f0d8c4edef3167400aeab10babc9bddb4d4e70cd899a970fa15c6",
+      "Canonical UTF8 SHA256": "5f6e1da631cb42a19d063e4a5e36939b58ad2766f437ddc61a3e7f17b02b9323",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-67BCFF4610C348BE",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ced0c611ea407e8c2855fd77d65d2112af4d8c33bdfd1c77bbda35f5faceaab9",
+      "Canonical UTF8 SHA256": "945059124894512ddfd55667712cd8aec7caba8aa68b17b8bf7afb99280233b7",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-0DEB0F8B2F578758",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "1a1e4c14fa31ebf07e2364b61d4b4895383bc7638b32985d93ace7a6d92ddff8",
+      "Canonical UTF8 SHA256": "6924ec4a0bd4e3d8b09e8787090639f9fb721427fe00980742b3ffcb12df7319",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-ABC4326E8386D571",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "2155bbfb2abf3984a1608c9ac29ea9438f5e0df78cc887419fe32c92b4c052f3",
+      "Canonical UTF8 SHA256": "8efab81c34600925f5da5a742691dd8dd9d84a1ae08f6758968f466a04ea0eea",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-260253888C0A6DFF",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "8e1d47685e1d528edf7d511d51ee24eced26c85631c9083a48dc52e0f1aca41e",
+      "Canonical UTF8 SHA256": "7b7c4fca725ee8fe4cbf0cd1a3a0f2796564c72bbcead62a8e6b6ccc1d33cf46",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-CDDBC16357FD0330",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d982fd5b598af5f68576cff33b6af1f5127325758a6dde99831b44c91db17df3",
+      "Canonical UTF8 SHA256": "33bfdf01f7e7e9fd1553f16f0746fe311ef6ca0b31e1bb4375fdc5063955de1e",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-95DDDF5FEA47B51C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ae25246c9a174955a424932946832918b18d66bb91b0231b7daa00fa55738c86",
+      "Canonical UTF8 SHA256": "58def34329abb8ba673aef3049fb5a2fc110a838bb5f204c1d512231e85557e8",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-9F01A0ED69CF8872",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "2c315fd3ffaaca7b329b35d19c4ec426ebc51eef88777b92f76292deea474052",
+      "Canonical UTF8 SHA256": "cf80cb3f66cf7032e1c166404ac5bb2ae3ea6f41975e35b8d7633f80da3004dc",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-5DA9584D936B20C5",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "45eb595f1150e4b6b0dba6aa4a0045ff03facd2c30294bddaee488f157c10d96",
+      "Canonical UTF8 SHA256": "7bedd2f6d6eb891b67e354ace12112887f84532a4a73ed6d4a26d1ef8d3be0dc",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-D7A96F60D40C715C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "a56b9c577bd7d07b0fc102ac918662eb0bb7d1bc1ff11cf2cba9a448fcb76949",
+      "Canonical UTF8 SHA256": "738d73a635aed4514c26dfeb0d5235deafaf7ff53676095bd9a4cef258ddbdef",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-67CD59A6401A13F6",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "883adbbe79b1bad2d7265be3775fac2e13870babd76d295edd51d867a096863e",
+      "Canonical UTF8 SHA256": "96f4b163aba058545281b6b2025b3d98d105e73483ec02cc0f8863af18d7b828",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-2ED3B4D4EC7F5CFD",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "25900119592237b01a92c0df90dd79a285a096982b56b822898031eb1d3bdc8a",
+      "Canonical UTF8 SHA256": "abfed761cc55133570a377656f2c636235ab3153fc68a09fcb1d6d036ef644bc",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-17C5655AF1FB16D3",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "52341eec1e9f314895cde629f624fda7efc40c55a7415d93f7950dcb54369204",
+      "Canonical UTF8 SHA256": "38141bafabd45b7b64476227dd13fc5d57d7fa6905e883d52801a1181e5811e7",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-324BE2516455EFA7",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "e3e09742c357567715a7751b32db18d338488546acd8e6277b1a956b6f8f3515",
+      "Canonical UTF8 SHA256": "ddb6e2a649fd73f2b775e49ac12bbc9c0b2ff40259cd5fa2cefe4f01f9b32bfd",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-5B3B17457691A7DF",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "39f6b74fe2c2702a886615241e8d22e3b04451c6f645089443f7b1362e8e55e3",
+      "Canonical UTF8 SHA256": "57e85f193d509cdca5f64a8721b1b256901be15d50953a2a37e5b55cc5c3d306",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-D2A944A24C5F57AB",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "e0fe552f56c0e626b8993e8338c0f8a37405fc70882014eb707a23c12a927b47",
+      "Canonical UTF8 SHA256": "ca887a73d3785f48b2b42bbc88bf23b1e99cf505cee39d509fee79589958b954",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-DA16D3863EA91225",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d920e2755f1c567d655cb1a7daefde2a499eb73ad8f75bd27e6fe2515fcaed6a",
+      "Canonical UTF8 SHA256": "79d957c02180eaa73838709bb60b21cb1eeb669262f7cd70f781b6a8c615130c",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-4A58F72E1E5971FD",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "40a7286d71c4dcad92be4137b3b421007485f00168010292f5e67bb3e987e448",
+      "Canonical UTF8 SHA256": "8e7362b2ad0940cf9d36fbf02baaa23f7e4b41b473bbf28d03dd86173530d8af",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-3BDAD5D755A823C2",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "d00b0b6c8e30159f32c629f484600937313b915e055d1b7a7dc14c63940ed74d",
+      "Canonical UTF8 SHA256": "24845c65640e3ecfcfa7dbbea7befd37da7c11f72e523501dbf5f3c8aad72613",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-C5EC1E567CC383D4",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "08646b511add6e6c79c3757972a02eae75ae9cad6068d265aa92f05ca83920e3",
+      "Canonical UTF8 SHA256": "52875091eb751dc0854333533c754971f50c8edbe3845ed2a4891f1eee46abe2",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-B9E5AC4D0ADDC495",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ee5f17f04e43bf85881000bf4a65567dd3cffe0c315c2f69ca0cdae39f0ca7b4",
+      "Canonical UTF8 SHA256": "f0b07e49822473da012062243421af2dda3b306f00f9161fd1c18d728132807a",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-3A8EA80AE0935358",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "84fe698152c41893b0f62857ef203b40d4e67f5af20f68856fc519bbc2f0b6a7",
+      "Canonical UTF8 SHA256": "5b3ad47d2684681488f6a20093ee529ef6ac5e8fa914e398e64b099d252875a1",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-EDDB38EA92A067EA",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "2913a69a92e2a5dbfba2b69601bb1f219715e10c53009bfa1fb253d9dd76f017",
+      "Canonical UTF8 SHA256": "c093d07e5d5987aee516107439041171abed6725dfa2630ddcd38ded2242dcca",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-E6836BF584422509",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "6ccb644dd479c0a9520ab33bf3aab2eba042bd437cd6f298acf80b2fa807e8d4",
+      "Canonical UTF8 SHA256": "06a0f71d1548c087db9314d2ea3ddcba946a864d03a40a2a4963989c2d3baf70",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-B94C6A3EE180FB12",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "eb321f106235a17930e9e45a18df11c734bb2f01ab0046ef4979c85c46c67fd7",
+      "Canonical UTF8 SHA256": "cf6b3ae9c0c7b9d9d06505cf1339f3ae9ac1fc591f6ed18162859b8af7d1e2d3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-1144639E2DB24735",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "6eb5c07b910cc4830e1b36bed8b673f7d1092745a368859c5fa51d1623b557d3",
+      "Canonical UTF8 SHA256": "2c9a64cf8571fbf6b82eefcc04308b4eab941f165c36fc9d63e63d3ad01b7eef",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-4620817ADA0FDC20",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "0b158a7e50ccc3292ee713a4ac3161bf567c6fc02b2e01bc9d8a0896b0c42ac4",
+      "Canonical UTF8 SHA256": "7de86bbaf2f9999fd4335280844ac0472297c593f7f8effe48e4ad566d775596",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-7F142437F2A514A1",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "51702a8fc0e58d095ba9ed38fb947e7905f70ed22763cd20af4f9d05373c4735",
+      "Canonical UTF8 SHA256": "8b6280cc8704fe6b0a082e97de949a591be2cd4410f3afb15b452fa85a4aac79",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-11FA2251AFB2F36C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ac3c6fbf604fbff46aba319cfaf67d036a1f00adfcabca2da1f5e1b45e998f1a",
+      "Canonical UTF8 SHA256": "80cd16b34dab20fe19bf3b900a37615d851456d54f47d2e431b970b7c58e0c97",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-CBDB1EEFCFACEAB4",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "bf14460b4d23e28bf678ac1be668ad60e677d79db20f7b85463cd5ba1fcd2626",
+      "Canonical UTF8 SHA256": "fb332b1405715bc3ce79f6dfdee35c471a74882fd2c1e5f32705a3df0c8672d1",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-199E019DB200D7A0",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "e0550f83f4bea3780b5426e8b66c69df837d94c64295c922244b79d1f205c987",
+      "Canonical UTF8 SHA256": "8b1f26bf452e0757c4f7250b50b43af1c450911023809da4b20faaa095beca50",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-F579DAE88D81A898",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "bc16aefe8f00b024c8dc8570c130470c7c3647dd1a06846237c378bc2f60ab3c",
+      "Canonical UTF8 SHA256": "ffbcd71d40debb9cbfbc7aabc8158d0584899b6f81b22fe5783d00c08f81403c",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-A477BBA33B807237",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "60255253b8aa41e23edb9ec665b08e3793303cb68a253f70a935caec3351636f",
+      "Canonical UTF8 SHA256": "674f79ce554847c91adb6ac19bab95a0e8f6f822a8f2adbd04f8709e5b70c744",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-20738D9D02D0A032",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "219b597f7f6c4d8fb9c76dbe87806d5f828b01f45a64954da8d890e8acad69ea",
+      "Canonical UTF8 SHA256": "618c4613c3eeca5916bb87ab58aa23b37432f1bb79e49ac5139e10200bbd3e01",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-843F44F3185EBCA2",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "440c1d24b3e5b26965eee5406b5bde33726cd4df27607651f62859a1d27c8172",
+      "Canonical UTF8 SHA256": "4af4303043bf6315476fc398365c94f80534567dd6fccf5df978a66e20196621",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-CE63DC5859D3C052",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b596a6071e598bd9f653b7f0cbae0f18babbcdbf3108157899c39c9fbebdead4",
+      "Canonical UTF8 SHA256": "b7e0636e3c89711a4caa6a6b3f6a45b50fe1cb71ee307281e2a764e215dc5414",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-9DF0DB533E6EC580",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "f296f0af9a3613bdefacc7d168bd1dcca5fae61638d71a995366da1b0aaffbdd",
+      "Canonical UTF8 SHA256": "39b05177049953d65a4bf7f36eb1208648a3de76ee4e5f8a550c8956bde4b8b0",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-516DD5BEBEB560E7",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "dbee1744b51e9b9de802d118c00f78c49b233ff1a608c6664d126a96a4684362",
+      "Canonical UTF8 SHA256": "ec3b378ac99074409a6019bb67af5d7b364d755c676413e3acfceb90d806ea24",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-51A5AAC1012FC3FD",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "81374c9d5b3672103dc56a790dad7976328ed0bc57c12e95e085e08d5ee8f919",
+      "Canonical UTF8 SHA256": "e93412929ab08f45ab7c6c44df4f5d6a938337815ef920f9570aa1ff009e378f",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-98A96096FA9ED05D",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "857fefff57d111ec9c0a1e260166759b9f57d6c1b3159824d68b8f49991d817f",
+      "Canonical UTF8 SHA256": "13ae33d091a9bbbd2cbe94ab6a3e8cc5233b9ada2a0487a1e45e8d90a0e486d6",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-EEA5FDC390A086F9",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "2b763f74254116434a00a6d3f3c1d5e6c1279a179478889b35f2d0787c0aafb3",
+      "Canonical UTF8 SHA256": "df13b089571758c31eccfed6877284586f2b97c7a706357e5d2e66fdc1320ab3",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-6320162F9782E267",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "f7cde385c94cc055cc7d6c7c7167793f8a95a74f885ba799c2fed4430cb6e6d0",
+      "Canonical UTF8 SHA256": "835f4cc49beee2ba487dbdc07d6baaaee98ae22c46fb2c250c7b29c811b294c8",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-4C42F7A1CB8A80F1",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "b8edd958faba30d5ab25ae12f38ca67330015a19deac20b656e8bd01a0c931b2",
+      "Canonical UTF8 SHA256": "cc35f822ce7527c9ff7622159e0e0393b7f2be54ce342d4596f08e0021eb6a77",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-4BF9D43CC94D0258",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "ef532ee3892ebb73c356b2d306dfd2412967906377dabc51017d4e082144bbd5",
+      "Canonical UTF8 SHA256": "a7dd75333ff8e2d9bcbb6c43186c0a5a69911bbe3b18549d8dd7ab40fd012792",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-BEEDFA2EA2BC5230",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "e8eb575e5ecd5249f844e9867be1bbf5a77f0e65429f879669360dd48c030f3e",
+      "Canonical UTF8 SHA256": "55000974b13f124d937fbcf430ca126139a2cb725dd5fb7e06568b6f474d970c",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-8DEE6D40F9952946",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "5821b0c672f2b88ad37ff40596acefba19fd008542d0821827b1a4702dc1f6a5",
+      "Canonical UTF8 SHA256": "57ae061f13197a8623bc96911d2611185ffaa3300238964e8c71ed8fe74a0e89",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-69AE3EDD0735DCCA",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "9e5bcb0d3ef00a1892a5dda0a95391f8935aa95cdb333bf54e9ff86d7a2be3a0",
+      "Canonical UTF8 SHA256": "ad3708d5a9abe531bba720ce4c75de6cf73d36650a179934ae87eaa74ecc6057",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-DDD261C1B373BF9F",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "303fd562fa3564dce52e6ed285c0a62cb1f3a477266dba98629a4ce872427e0f",
+      "Canonical UTF8 SHA256": "ef1092169c912447ae0d86850a8a30c502071522b3354dd209f9755734e09d9d",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-993D666AB9E49D51",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "8329be33b7676ca9fed172ac0816c37d4a981be07097b3381adadbc1ac27543c",
+      "Canonical UTF8 SHA256": "e291a1d17a7a0864d8f38186c1597b0410447fa16c51e541740a3a268f2896bf",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-70FF80512541777F",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "51999eea4efefd21ee007643416f398c0e3d144e98d31a04bb4d9965989a5175",
+      "Canonical UTF8 SHA256": "3c169fb427ba51d80aafa36ce986d52a225541b9f89d710c0064b89b685becda",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-ED395300FCB07C25",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "1494a95c3a247abe000649e1d90276c6db2149e8112fedbafd2793d98497316a",
+      "Canonical UTF8 SHA256": "afb0e374c3c16865681a4b4b23dda98c329510e37c6037059f68adafea50496e",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-A470285180266A04",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "16e13c5710c8528312096b6f3cb6af36c5f79501a75a97865528795b1089367b",
+      "Canonical UTF8 SHA256": "1f3dff177647a4d7a938ecd040955f68b58d0d4036bcf8e392c179e4f0cf6643",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-144455A88717B630",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "12caa285c956490f035a0f1a23d34f570edc224ac530324a8a1bf66808006dc0",
+      "Canonical UTF8 SHA256": "1784e8703b07cc2004c722f6f5dca88b64a24fe790584d916e78a723643a9394",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-7C33381862B486F6",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "602f627dbf333febf3a068a7127e306c572890803a187758d72a12d6a7351bd8",
+      "Canonical UTF8 SHA256": "9eafe9e11bae029d980ef04a0405207c443c8e8bcfb278d81b1cee498ef70b47",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-12E5854903CE4F4C",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "de73ac11cac34f85f8e69e1c95a5e1d5dc0d0c9659aa9093aca1060e94d7a3da",
+      "Canonical UTF8 SHA256": "488e90b428c7058704cf61ccae2e0110a48934ed96218defe0bbec469db85476",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-2AAA006A613BB208",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "1fdc421a1184ff08cfee8eaf055bacccb533349229694d94cdc153578f5c0a40",
+      "Canonical UTF8 SHA256": "088aefd931c66f55d8c26d0a1dacf1a3a9226860f02d4a3f713a80d9bbaa6578",
+      "Raw Archive Modified": false
+    },
+    {
+      "Evidence ID": "HTTP10-D8B8A3C586926592",
+      "Action": "Inverse Windows LF-to-CRLF translation on derived text only",
+      "Original On-Disk SHA256": "fcb518b4878f95bcce642f76246441d5ef0daeec9e4327ac5928c732a70e1dbd",
+      "Canonical UTF8 SHA256": "f114bcf00fbbda46cc16a33ce5dccbb028a9d0f77374e35556f22a19c079a167",
+      "Raw Archive Modified": false
+    }
+  ]
+}

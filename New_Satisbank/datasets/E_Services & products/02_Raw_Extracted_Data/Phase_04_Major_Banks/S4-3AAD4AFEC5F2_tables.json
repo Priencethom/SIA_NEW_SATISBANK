@@ -1,0 +1,87 @@
+[
+  {
+    "Table": 1,
+    "Heading": null,
+    "Rows": [
+      [
+        "PROCESSING FEES"
+      ],
+      [
+        "LUZON:",
+        "Amount (Php)"
+      ],
+      [
+        "Metro Manila",
+        "2,000"
+      ],
+      [
+        "Other Areas",
+        "3,000"
+      ],
+      [
+        "VISAYAS:",
+        ""
+      ],
+      [
+        "Metro Cebu",
+        "2,000"
+      ],
+      [
+        "Minglanilla to Compostela",
+        "2,000"
+      ],
+      [
+        "Other Areas",
+        "3,000"
+      ],
+      [
+        "",
+        ""
+      ],
+      [
+        "Iloilo City",
+        "2,000"
+      ],
+      [
+        "Bacolod City",
+        "2,000"
+      ],
+      [
+        "Roxas City",
+        "2,000"
+      ],
+      [
+        "Bago City",
+        "2,000"
+      ],
+      [
+        "Other Areas",
+        "3,000"
+      ],
+      [
+        "MINDANAO:",
+        ""
+      ],
+      [
+        "Cagayan De Oro City",
+        "2,000"
+      ],
+      [
+        "Other Area",
+        "3,000"
+      ],
+      [
+        "",
+        ""
+      ],
+      [
+        "Davao City",
+        "2,000"
+      ],
+      [
+        "Other Areas",
+        "3,000"
+      ]
+    ]
+  }
+]

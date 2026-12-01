@@ -1,0 +1,33 @@
+[
+  {
+    "Measure": "Existing evidence rows",
+    "Numerator": 1956,
+    "Denominator": 1956,
+    "Meaning": "Registry population only"
+  },
+  {
+    "Measure": "Operational VERIFIED evidence",
+    "Numerator": 0,
+    "Denominator": 1956,
+    "Source Verification Rate": 0,
+    "Meaning": "No reviewer/validity metadata invented"
+  },
+  {
+    "Measure": "Archive-source file hashes valid",
+    "Numerator": 1943,
+    "Denominator": 1956,
+    "Meaning": "A valid file hash does not independently verify a financial claim"
+  },
+  {
+    "Measure": "Current official URL captures parseable",
+    "Numerator": 266,
+    "Denominator": 314,
+    "Meaning": "Reachability/extraction, not offer/effective-date certification"
+  },
+  {
+    "Measure": "Current regulator identity matches",
+    "Numerator": 49,
+    "Denominator": 49,
+    "Meaning": "Identity/classification list, not current-operation release authority"
+  }
+]

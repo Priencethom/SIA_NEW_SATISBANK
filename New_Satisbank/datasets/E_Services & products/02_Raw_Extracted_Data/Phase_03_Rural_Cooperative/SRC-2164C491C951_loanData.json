@@ -1,0 +1,375 @@
+{
+  "balikatan": {
+    "title": "Balikatan Loan",
+    "icon": "assets/images/loans/viber_image_2026-07-29_12-00-01-884_1785299222_ca23dd.png",
+    "image": "assets/images/loans/viber_image_2026-07-29_12-00-01-884_1785299222_ca23dd.png",
+    "application_form": "assets/application_forms/balikatan_loan_application_form_1784852321.pdf",
+    "desc": "Our most impactful and life-changing \nfinancial service to Filipinos.",
+    "requirements": [
+      {
+        "heading": "Group of at least five (5) borrowers",
+        "items": []
+      },
+      {
+        "heading": "Each borrower must provide:",
+        "items": [
+          "Barangay clearance",
+          "Valid ID, birth certificate or marriage certificate of the co-Insured"
+        ]
+      }
+    ]
+  },
+  "agricultural": {
+    "title": "Agricultural Loan",
+    "icon": "assets/images/loans/viber_image_2026-07-28_15-55-25-526_1785226170_a1665a.png",
+    "image": "assets/images/loans/viber_image_2026-07-28_15-55-25-526_1785226170_a1665a.png",
+    "application_form": "assets/application_forms/agricultural_loan_application_form_1784852321.pdf",
+    "desc": "We provide financial assistance to farmers, livestock raisers, and fishermen to help support farming operations, purchase of agricultural supplies and equipment, livestock production, fishing needs, and other livelihood-related expenses to improve productivity and income.",
+    "requirements": [
+      {
+        "heading": "Proof of Identity",
+        "items": [
+          "Two (2) 2x2 ID pictures",
+          "Two (2 )valid government-issued IDs",
+          "Community Tax Certificate (Cedula)"
+        ]
+      },
+      {
+        "heading": "Proof of Capacity",
+        "items": [
+          "Income Tax Return",
+          "Audited or External Financial Statement",
+          "Certificate of Compensation or Employment",
+          "Payslip",
+          "Copy of the business permit or Mayor's permit",
+          "Bank statement",
+          "Other proof of income"
+        ]
+      },
+      {
+        "heading": "Proof of Residency",
+        "items": [
+          "Community Tax Certificate (Cedula)",
+          "Barangay clearance",
+          "Utility bills (electric, water, telephone, or credit card)"
+        ]
+      },
+      {
+        "heading": "Additional Requirements ",
+        "items": [
+          "Certification of Registration in the Registry System for Basic Sectors in Agriculture (RSBSA)",
+          "Farm plan and budget"
+        ]
+      }
+    ]
+  },
+  "palengke": {
+    "title": "Palengke Loan",
+    "icon": "assets/images/loans/palengke.png",
+    "image": "assets/images/loans/palengke.png",
+    "application_form": "assets/application_forms/palengke_loan_application_form_1784852436.pdf",
+    "desc": "We provide financial access to vegetable and fruit vendors, meat and fish vendors, sari-sari store operators, and other small business owners in public markets to help expand their business capital and improve their livelihood.",
+    "requirements": [
+      {
+        "heading": "Proof of Identity",
+        "items": [
+          "2x2 ID picture",
+          "(Two) 2 valid government-issued IDs"
+        ]
+      },
+      {
+        "heading": "Proof of Capacity",
+        "items": [
+          "Copy of the business permit or Mayor's permit",
+          "Copy of the Income Tax Return  (if available)",
+          "Delivery receipt or sales invoice"
+        ]
+      },
+      {
+        "heading": "Proof of Residency",
+        "items": [
+          "Community Tax Certificate (Cedula)",
+          "Barangay clearance",
+          "Billing Statement (electricity, water, telephone, or credit card bill)"
+        ]
+      }
+    ]
+  },
+  "barangay": {
+    "title": "Barangay Loan",
+    "icon": "assets/images/loans/barangay.png",
+    "image": "assets/images/loans/barangay.png",
+    "application_form": "assets/application_forms/barangay_loan_application_form_1785109535.pdf",
+    "desc": "We provide financial assistance to barangay officials and employees for personal needs such as emergency expenses, household needs, education, medical expenses, and other important financial obligations through affordable and flexible payment terms.",
+    "requirements": [
+      {
+        "heading": "From the Barangay Official (Client)",
+        "items": [
+          "Two (2) valid government-issued IDs",
+          "2x2 ID picture",
+          "Oath of office",
+          "One (1) valid government-issued ID of the co-maker"
+        ]
+      },
+      {
+        "heading": "From the Barangay Office:",
+        "items": [
+          "Barangay payroll sheet",
+          "Barangay resolution authorizing the loan",
+          "Memorandum of Agreement"
+        ]
+      }
+    ]
+  },
+  "pension": {
+    "title": "Pension Loan",
+    "icon": "assets/images/loans/pension.png",
+    "image": "assets/images/loans/pension.png",
+    "application_form": "assets/application_forms/pension_loan_application_form_1784852436.pdf",
+    "desc": "We offer this loan to qualified pensioners of SSS, GSIS and PVAO who are currently receiving monthly pensions and have no existing loan of the same type from other lending institutions. The loan is intended for consumer needs such as medication and other personal purposes. It is secured through the ATM account where the pension is credited monthly.",
+    "requirements": [
+      {
+        "heading": "Pension Related Documents",
+        "items": [
+          "Pensioner UMID Card or any valid government-issued ID",
+          "Pensioner certification",
+          "Bank statement (last 3 months)",
+          "ATM card",
+          "One (1)  co-maker with proof of income and valid goverment-issued ID",
+          "Statement of Account  (for buyout)"
+        ]
+      }
+    ]
+  },
+  "teachers": {
+    "title": "Teachers Loan",
+    "icon": "assets/images/loans/viber_image_2026-07-28_15-55-20-486_1785226170_01c1dd.png",
+    "image": "assets/images/loans/viber_image_2026-07-28_15-55-20-486_1785226170_01c1dd.png",
+    "application_form": "assets/application_forms/teacher_s_loan_application_form_1784852436.pdf",
+    "desc": "We provide financial assistance to permanent employees of the Department of Education (DepEd), supporting their personal and professional needs such as education, healthcare, travel, home improvement, and other essential expenses. The loan is secured through salary crediting via ATM payroll arrangement.",
+    "requirements": [
+      {
+        "heading": "Proof of Identity",
+        "items": [
+          "PRC ID or any valid government-issued ID valid"
+        ]
+      },
+      {
+        "heading": "Proof of Capacity",
+        "items": [
+          "Updated payslip",
+          "Bank statement",
+          "Letter of Appointment"
+        ]
+      },
+      {
+        "heading": "Other Requirements",
+        "items": [
+          "Picture of ATM card",
+          "Two (2) co-makers with proof of income and two (2) valid government-issued IDs.",
+          "Statement of Account (for buyout)"
+        ]
+      }
+    ]
+  },
+  "sme": {
+    "title": "SME Business Loan",
+    "icon": "assets/images/loans/sme.png",
+    "image": "assets/images/loans/sme.png",
+    "application_form": "assets/application_forms/sme_business_loan_application_form_1784852436.pdf",
+    "desc": "We support small and medium enterprises such as cafés and restaurants, clothing lines, bake shops, grocery stores, and many others by providing financial assistance that helps them grow, expand operations, and strengthen working capital.",
+    "requirements": [
+      {
+        "heading": "Proof of Identity ",
+        "items": [
+          "Two 2x2 ID pictures",
+          "2 valid government-issued IDs",
+          "TIN (Tax Identification Number)"
+        ]
+      },
+      {
+        "heading": "Proof of Capacity",
+        "items": [
+          "Income Tax Return",
+          "Audited or External Financial Statement",
+          "Certificate of Compensation or Employment",
+          "Payslip",
+          "Copy of the business permit or Mayor's permit",
+          "Bank statement",
+          "Other proof of income"
+        ]
+      },
+      {
+        "heading": "Proof of Residency",
+        "items": [
+          "Community Tax Certificate (Cedula)",
+          "Barangay clearance",
+          "Utility bills (electric, water, telephone, or credit card)"
+        ]
+      },
+      {
+        "heading": "Collateral Documents",
+        "items": [
+          "Title (original & CTC)",
+          "Tax declaration (certified true copy)",
+          "Tax clearance (current year)",
+          "Sketch plan / vicinity map / lot plan",
+          "OR/CR (Official Receipt and Certificate of Registration)"
+        ]
+      }
+    ]
+  },
+  "motorcycle": {
+    "title": "Motorcycle Loan",
+    "icon": "assets/images/loans/motorcycle.png",
+    "image": "assets/images/loans/motorcycle.png",
+    "application_form": "assets/application_forms/motorcycle_loan_application_form_1784852436.pdf",
+    "desc": "We provide affordable and flexible financing assistance to individuals who wish to acquire a brand-new motorcycle for personal use, daily transportation, or livelihood purposes such as delivery services and other income-generating activities.",
+    "requirements": [
+      {
+        "heading": "Proof of Identity ",
+        "items": [
+          "Two 2x2 ID pictures",
+          "Two (2) valid government-issued IDs"
+        ]
+      },
+      {
+        "heading": "Proof of Capacity",
+        "items": [
+          "Payslip, barangay certificate, business permit, etc."
+        ]
+      },
+      {
+        "heading": "Proof of Residency",
+        "items": [
+          "Community Tax Certificate (Cedula)",
+          "Barangay clearance",
+          "Proof of billing (electric, water, telephone, or credit card)"
+        ]
+      },
+      {
+        "heading": "Other Requirements",
+        "items": [
+          "LTO client ID or LTMS portal account",
+          "Two (2) co-makers with proof of income and valid government-issued IDs"
+        ]
+      }
+    ]
+  },
+  "home": {
+    "title": "Home Loan",
+    "icon": "assets/images/loans/home.png",
+    "image": "assets/images/loans/home.png",
+    "application_form": "assets/application_forms/home_loan_application_form_1784852436.pdf",
+    "desc": "We provide financial assistance to professionals, salaried employees (public and private), Overseas Filipino Workers (OFWs), and business owners to support their housing needs. This includes purchase of residential property, construction, home improvement, refinancing, and reimbursement of housing expenses.",
+    "requirements": [
+      {
+        "heading": "Additional Requirements:",
+        "items": [
+          "Two 2x2 ID pictures",
+          "2 valid government-issued IDs",
+          "TIN (Tax Identification Number)"
+        ]
+      },
+      {
+        "heading": "Proof of Capacity",
+        "items": [
+          "Income Tax Return",
+          "Audited or External Financial Statement",
+          "Certificate of Compensation or Employment",
+          "Payslip",
+          "Copy of the business permit or Mayor's permit",
+          "Bank statement",
+          "Other proof of income"
+        ]
+      },
+      {
+        "heading": "Proof of Residency",
+        "items": [
+          "Community Tax Certificate (Cedula)",
+          "Barangay clearance",
+          "Utility bills (electric, water, telephone, or credit card)"
+        ]
+      },
+      {
+        "heading": "Collateral Documents",
+        "items": [
+          "Title (original & CTC)",
+          "Tax declaration (certified true copy)",
+          "Tax Clearance (current year)",
+          "Sketch plan / vicinity map / lot plan"
+        ]
+      }
+    ]
+  },
+  "transportation": {
+    "title": "Transportation Loan",
+    "icon": "assets/images/loans/transportation.png",
+    "image": "assets/images/loans/transportation.png",
+    "application_form": "assets/application_forms/transportation_loan_application_form_1784852436.pdf",
+    "desc": "Our financial services also extend to transport groups through loan assistance for the purchase of vans and public utility vehicles. We likewise support businesses in acquiring jeeps and trucks for goods transport, as well as individuals needing assistance in purchasing personal vehicles, helping drive mobility, connectivity, and economic progress across communities.",
+    "requirements": [
+      {
+        "heading": "Proof of Identity",
+        "items": [
+          "2x2 ID pictures",
+          "2 valid government-issued IDs",
+          "TIN (Tax Identification Number)"
+        ]
+      },
+      {
+        "heading": "Proof of Capacity",
+        "items": [
+          "Income Tax Return",
+          "Audited or External Financial Statement",
+          "Certificate of Compensation or Employment",
+          "Payslip",
+          "Copy of the business permit or Mayor's permit",
+          "Bank statement",
+          "Other proof of income"
+        ]
+      },
+      {
+        "heading": " Proof of Residency",
+        "items": [
+          "Community Tax Certificate (Cedula)",
+          "Barangay clearance",
+          "Utility bills (electric, water, telephone, or credit card)"
+        ]
+      },
+      {
+        "heading": "Collateral Documents",
+        "items": [
+          "OR/CR (Official Receipt and Certificate of Registration)"
+        ]
+      }
+    ]
+  },
+  "jewelry": {
+    "title": "Jewelry Loan",
+    "icon": "assets/images/loans/jewelry.png",
+    "image": "assets/images/loans/jewelry.png",
+    "application_form": "assets/application_forms/jewelry_loan_application_form_1784852436.pdf",
+    "desc": "Compared to pawnshops that charge high interest rates, Bayanihan Bank offers Jewelry Loans with lower interest rates. Gold jewelry serves as collateral for the loan, subject to the bank's terms and conditions.",
+    "requirements": [
+      {
+        "heading": "Proof of Identity",
+        "items": [
+          "2 valid government-issued IDs"
+        ]
+      },
+      {
+        "heading": "Proof of Capacity",
+        "items": [
+          "Payslip, business permit, or remittances"
+        ]
+      },
+      {
+        "heading": "Other Documents",
+        "items": [
+          "Pawn ticket (for buyout)"
+        ]
+      }
+    ]
+  }
+}

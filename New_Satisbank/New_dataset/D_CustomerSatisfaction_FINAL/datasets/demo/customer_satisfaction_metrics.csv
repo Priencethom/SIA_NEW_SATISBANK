@@ -1,0 +1,501 @@
+respondent_id,data_origin,client_status,bank_id,bank_classification,city_municipality,age_group,digital_banking_user,urbanicity_tier_simulation_assumption,service_quality_score,trust_and_security_score,digital_banking_score,customer_loyalty_score,overall_satisfaction_score,eligible_satisfaction_response
+SYN-0001,SYNTHETIC_DEMO,Existing,SB-015,Rural Bank,Infanta,25–34,No,Rural,3.5,3.33333333333333,,3.5,3,1
+SYN-0002,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Alcala,18–24,Yes,Rural,3,3.33333333333333,3,3.5,3,1
+SYN-0003,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,Sual,25–34,Yes,Semi-urban,2.75,3,3,4,4,1
+SYN-0004,SYNTHETIC_DEMO,Existing,SB-008,Rural Bank,San Fabian,55+,No,Semi-urban,3.75,3.33333333333333,,4,3,1
+SYN-0005,SYNTHETIC_DEMO,Prospective,SB-011,Thrift Bank,Calasiao,35–44,Yes,Urban,,,,,,0
+SYN-0006,SYNTHETIC_DEMO,Existing,SB-037,Rural Bank,Labrador,25–34,Yes,Rural,2.5,3.66666666666667,3.33333333333333,3.5,4,1
+SYN-0007,SYNTHETIC_DEMO,Existing,SB-022,Commercial Bank,San Carlos City,35–44,Yes,Urban,3.25,3.66666666666667,4,4.5,4,1
+SYN-0008,SYNTHETIC_DEMO,Existing,SB-033,Rural Bank,Malasiqui,45–54,Yes,Semi-urban,3,2.5,3,4,3,1
+SYN-0009,SYNTHETIC_DEMO,Existing,SB-012,Universal Bank,Manaoag,45–54,Yes,Semi-urban,3.25,4,3,3,3,1
+SYN-0010,SYNTHETIC_DEMO,Existing,SB-021,Thrift Bank,Dagupan City,18–24,Yes,Urban,2.75,3,2.66666666666667,3.5,3,1
+SYN-0011,SYNTHETIC_DEMO,Existing,SB-046,Digital Bank,Bautista,25–34,Yes,Rural,3.5,4.33333333333333,4.66666666666667,4.5,5,1
+SYN-0012,SYNTHETIC_DEMO,Existing,SB-027,Commercial Bank,Rosales,35–44,Yes,Urban,3.25,2.66666666666667,3,2.5,3,1
+SYN-0013,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,San Carlos City,18–24,Yes,Urban,2.25,2.33333333333333,2.66666666666667,3,3,1
+SYN-0014,SYNTHETIC_DEMO,Existing,SB-005,Rural Bank,Binmaley,45–54,No,Urban,2.5,3,,3,3,1
+SYN-0015,SYNTHETIC_DEMO,Existing,SB-005,Rural Bank,Dagupan City,35–44,No,Urban,4.5,4.66666666666667,,5,5,1
+SYN-0016,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Rosales,18–24,Yes,Urban,4.25,4.33333333333333,3.66666666666667,3.5,4,1
+SYN-0017,SYNTHETIC_DEMO,Prospective,SB-008,Rural Bank,San Fabian,18–24,Yes,Semi-urban,,,,,,0
+SYN-0018,SYNTHETIC_DEMO,Existing,SB-013,Thrift Bank,Santa Barbara,35–44,Yes,Semi-urban,3.25,3.66666666666667,3.33333333333333,3,3,1
+SYN-0019,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,Labrador,35–44,Yes,Rural,3.75,2.66666666666667,3.66666666666667,3.5,3,1
+SYN-0020,SYNTHETIC_DEMO,Existing,SB-015,Rural Bank,Binalonan,45–54,No,Semi-urban,3.75,3.66666666666667,,4,4,1
+SYN-0021,SYNTHETIC_DEMO,Existing,SB-036,Rural Bank,Sual,35–44,No,Semi-urban,3.25,4,,3.5,4,1
+SYN-0022,SYNTHETIC_DEMO,Prospective,SB-007,Universal Bank,Balungao,55+,No,Rural,,,,,,0
+SYN-0023,SYNTHETIC_DEMO,Prospective,SB-020,Universal Bank,San Manuel,25–34,Yes,Rural,,,,,,0
+SYN-0024,SYNTHETIC_DEMO,Prospective,SB-020,Universal Bank,San Quintin,25–34,Yes,Rural,,,,,,0
+SYN-0025,SYNTHETIC_DEMO,Existing,SB-010,Rural Bank,Urdaneta City,25–34,Yes,Urban,4.25,3.33333333333333,3.33333333333333,2.5,3,1
+SYN-0026,SYNTHETIC_DEMO,Existing,SB-010,Rural Bank,Dasol,45–54,Yes,Rural,4.5,4,4,4,4,1
+SYN-0027,SYNTHETIC_DEMO,Prospective,SB-046,Digital Bank,Mapandan,45–54,Yes,Semi-urban,,,,,,0
+SYN-0028,SYNTHETIC_DEMO,Existing,SB-002,Commercial Bank,Pozorrubio,25–34,No,Semi-urban,4,4,,4.5,4,1
+SYN-0029,SYNTHETIC_DEMO,Prospective,SB-010,Rural Bank,Dagupan City,18–24,Yes,Urban,,,,,,0
+SYN-0030,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Malasiqui,25–34,Yes,Semi-urban,3.75,4,3.66666666666667,3,4,1
+SYN-0031,SYNTHETIC_DEMO,Existing,SB-048,Digital Bank,Calasiao,25–34,Yes,Urban,2,3.33333333333333,2.66666666666667,3,3,1
+SYN-0032,SYNTHETIC_DEMO,Existing,SB-002,Commercial Bank,Rosales,25–34,Yes,Urban,3,3.33333333333333,3,4,3,1
+SYN-0033,SYNTHETIC_DEMO,Prospective,SB-039,Rural Bank,Santa Barbara,45–54,Yes,Semi-urban,,,,,,0
+SYN-0034,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Mangatarem,25–34,Yes,Semi-urban,2.25,3.33333333333333,3.33333333333333,3,4,1
+SYN-0035,SYNTHETIC_DEMO,Prospective,SB-048,Digital Bank,San Carlos City,18–24,Yes,Urban,,,,,,0
+SYN-0036,SYNTHETIC_DEMO,Existing,SB-015,Rural Bank,Agno,25–34,No,Rural,4,3.66666666666667,,4.5,5,1
+SYN-0037,SYNTHETIC_DEMO,Prospective,SB-048,Digital Bank,Binmaley,45–54,Yes,Urban,,,,,,0
+SYN-0038,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,San Carlos City,25–34,Yes,Urban,4.75,4,4,4,4,1
+SYN-0039,SYNTHETIC_DEMO,Existing,SB-008,Rural Bank,Pozorrubio,45–54,No,Semi-urban,2.25,2.66666666666667,,2.5,1,1
+SYN-0040,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Manaoag,18–24,Yes,Semi-urban,3.75,3.33333333333333,3.66666666666667,3,3,1
+SYN-0041,SYNTHETIC_DEMO,Existing,SB-041,Universal Bank,Umingan,45–54,Yes,Semi-urban,3.75,3.66666666666667,5,4.5,4,1
+SYN-0042,SYNTHETIC_DEMO,Existing,SB-030,Thrift Bank,Binalonan,45–54,No,Semi-urban,3.75,4,,3.5,3,1
+SYN-0043,SYNTHETIC_DEMO,Existing,SB-004,Commercial Bank,Urdaneta City,25–34,Yes,Urban,5,5,5,5,5,1
+SYN-0044,SYNTHETIC_DEMO,Existing,SB-016,Commercial Bank,Dagupan City,35–44,Yes,Urban,3.75,3.66666666666667,4,3.5,3,1
+SYN-0045,SYNTHETIC_DEMO,Prospective,SB-003,Rural Bank,Labrador,45–54,No,Rural,,,,,,0
+SYN-0046,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Mapandan,25–34,Yes,Semi-urban,3,3,3,3,3,1
+SYN-0047,SYNTHETIC_DEMO,Prospective,SB-015,Rural Bank,San Manuel,18–24,Yes,Rural,,,,,,0
+SYN-0048,SYNTHETIC_DEMO,Prospective,SB-047,Digital Bank,Tayug,45–54,No,Semi-urban,,,,,,0
+SYN-0049,SYNTHETIC_DEMO,Existing,SB-008,Rural Bank,Dasol,45–54,No,Rural,4.25,5,,4.5,4,1
+SYN-0050,SYNTHETIC_DEMO,Prospective,SB-026,Universal Bank,San Fabian,25–34,Yes,Semi-urban,,,,,,0
+SYN-0051,SYNTHETIC_DEMO,Existing,SB-046,Digital Bank,Calasiao,35–44,Yes,Urban,3.5,3.66666666666667,3.66666666666667,4,4,1
+SYN-0052,SYNTHETIC_DEMO,Prospective,SB-002,Commercial Bank,Tayug,55+,No,Semi-urban,,,,,,0
+SYN-0053,SYNTHETIC_DEMO,Existing,SB-026,Universal Bank,Rosales,25–34,Yes,Urban,3.25,3.33333333333333,3,3,3,1
+SYN-0054,SYNTHETIC_DEMO,Existing,SB-014,Thrift Bank,Lingayen,45–54,Yes,Urban,4.75,3.66666666666667,4.66666666666667,4,5,1
+SYN-0055,SYNTHETIC_DEMO,Existing,SB-015,Rural Bank,Santo Tomas,55+,No,Rural,3.5,3.33333333333333,,4.5,4,1
+SYN-0056,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,Anda,35–44,Yes,Rural,2.75,2.33333333333333,3.33333333333333,2.5,2,1
+SYN-0057,SYNTHETIC_DEMO,Existing,SB-010,Rural Bank,Natividad,55+,No,Rural,4,2.66666666666667,,4,4,1
+SYN-0058,SYNTHETIC_DEMO,Existing,SB-032,Rural Bank,Alcala,35–44,No,Rural,2,3,,2,2,1
+SYN-0059,SYNTHETIC_DEMO,Prospective,SB-044,Digital Bank,Lingayen,25–34,Yes,Urban,,,,,,0
+SYN-0060,SYNTHETIC_DEMO,Existing,SB-009,Universal Bank,Urdaneta City,25–34,Yes,Urban,3.25,3,2.66666666666667,3.5,3,1
+SYN-0061,SYNTHETIC_DEMO,Existing,SB-027,Commercial Bank,Alaminos City,18–24,Yes,Urban,4,3.66666666666667,3,3.5,4,1
+SYN-0062,SYNTHETIC_DEMO,Existing,SB-027,Commercial Bank,Tayug,45–54,Yes,Semi-urban,3,2.66666666666667,2.66666666666667,2.5,2,1
+SYN-0063,SYNTHETIC_DEMO,Prospective,SB-005,Rural Bank,Anda,55+,No,Rural,,,,,,0
+SYN-0064,SYNTHETIC_DEMO,Existing,SB-016,Commercial Bank,Rosales,18–24,Yes,Urban,2.5,3,4.33333333333333,2.5,3,1
+SYN-0065,SYNTHETIC_DEMO,Existing,SB-048,Digital Bank,San Carlos City,25–34,Yes,Urban,3,3,3.33333333333333,3.5,4,1
+SYN-0066,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Dagupan City,25–34,Yes,Urban,2.75,1,2,1.5,1,1
+SYN-0067,SYNTHETIC_DEMO,Existing,SB-013,Thrift Bank,San Carlos City,55+,Yes,Urban,4.25,3.66666666666667,4.66666666666667,4.5,4,1
+SYN-0068,SYNTHETIC_DEMO,Existing,SB-039,Rural Bank,San Fabian,25–34,Yes,Semi-urban,3.75,3,4.33333333333333,4,4,1
+SYN-0069,SYNTHETIC_DEMO,Existing,SB-034,Rural Bank,Malasiqui,55+,No,Semi-urban,5,5,,5,5,1
+SYN-0070,SYNTHETIC_DEMO,Existing,SB-005,Rural Bank,Santa Maria,18–24,Yes,Rural,3,3,3,3,3,1
+SYN-0071,SYNTHETIC_DEMO,Existing,SB-017,Cooperative Bank,Sual,55+,No,Semi-urban,2.75,2.66666666666667,,3.5,3,1
+SYN-0072,SYNTHETIC_DEMO,Existing,SB-005,Rural Bank,Pozorrubio,45–54,Yes,Semi-urban,4.25,4,4.33333333333333,3.5,3,1
+SYN-0073,SYNTHETIC_DEMO,Prospective,SB-024,Rural Bank,Natividad,55+,Yes,Rural,,,,,,0
+SYN-0074,SYNTHETIC_DEMO,Existing,SB-024,Rural Bank,Bugallon,55+,No,Semi-urban,2.75,3,,3.5,3,1
+SYN-0075,SYNTHETIC_DEMO,Prospective,SB-031,Universal Bank,Alaminos City,25–34,Yes,Urban,,,,,,0
+SYN-0076,SYNTHETIC_DEMO,Existing,SB-022,Commercial Bank,Dagupan City,45–54,No,Urban,4,3.33333333333333,,4,3,1
+SYN-0077,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,San Carlos City,18–24,Yes,Urban,3.75,3,4,3.5,4,1
+SYN-0078,SYNTHETIC_DEMO,Prospective,SB-030,Thrift Bank,Balungao,18–24,Yes,Rural,,,,,,0
+SYN-0079,SYNTHETIC_DEMO,Existing,SB-048,Digital Bank,Bayambang,55+,Yes,Semi-urban,4,4,3.33333333333333,4,4,1
+SYN-0080,SYNTHETIC_DEMO,Prospective,SB-009,Universal Bank,San Fabian,25–34,No,Semi-urban,,,,,,0
+SYN-0081,SYNTHETIC_DEMO,Existing,SB-009,Universal Bank,Mangaldan,55+,No,Urban,5,4.66666666666667,,4,4,1
+SYN-0082,SYNTHETIC_DEMO,Existing,SB-030,Thrift Bank,Tayug,25–34,Yes,Semi-urban,4.75,3.33333333333333,4.33333333333333,4.5,5,1
+SYN-0083,SYNTHETIC_DEMO,Existing,SB-043,Universal Bank,Mapandan,35–44,Yes,Semi-urban,3.5,3.33333333333333,3.66666666666667,3.5,,0
+SYN-0084,SYNTHETIC_DEMO,Existing,SB-011,Thrift Bank,Bolinao,18–24,Yes,Semi-urban,2.75,2.66666666666667,2.66666666666667,3,3,1
+SYN-0085,SYNTHETIC_DEMO,Existing,SB-018,Rural Bank,Alaminos City,18–24,Yes,Urban,3.5,4,4.33333333333333,3,3,1
+SYN-0086,SYNTHETIC_DEMO,Prospective,SB-010,Rural Bank,Bayambang,55+,No,Semi-urban,,,,,,0
+SYN-0087,SYNTHETIC_DEMO,Existing,SB-020,Universal Bank,Binmaley,18–24,Yes,Urban,3.25,3,3,3.5,3,1
+SYN-0088,SYNTHETIC_DEMO,Prospective,SB-013,Thrift Bank,Tayug,25–34,Yes,Semi-urban,,,,,,0
+SYN-0089,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,San Carlos City,18–24,Yes,Urban,4,5,4,3.5,4,1
+SYN-0090,SYNTHETIC_DEMO,Existing,SB-027,Commercial Bank,Santa Maria,55+,No,Rural,5,4.66666666666667,,5,5,1
+SYN-0091,SYNTHETIC_DEMO,Prospective,SB-045,Digital Bank,Bugallon,18–24,No,Semi-urban,,,,,,0
+SYN-0092,SYNTHETIC_DEMO,Existing,SB-016,Commercial Bank,Basista,35–44,Yes,Rural,4,3.66666666666667,4.66666666666667,4,4,1
+SYN-0093,SYNTHETIC_DEMO,Prospective,SB-044,Digital Bank,San Fabian,25–34,No,Semi-urban,,,,,,0
+SYN-0094,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Tayug,18–24,Yes,Semi-urban,4.5,4,3.66666666666667,4,5,1
+SYN-0095,SYNTHETIC_DEMO,Prospective,SB-032,Rural Bank,Binmaley,45–54,Yes,Urban,,,,,,0
+SYN-0096,SYNTHETIC_DEMO,Existing,SB-025,Thrift Bank,Binmaley,45–54,Yes,Urban,5,4.66666666666667,4.33333333333333,5,5,1
+SYN-0097,SYNTHETIC_DEMO,Prospective,SB-045,Digital Bank,Binmaley,35–44,Yes,Urban,,,,,,0
+SYN-0098,SYNTHETIC_DEMO,Prospective,SB-007,Universal Bank,Bugallon,45–54,Yes,Semi-urban,,,,,,0
+SYN-0099,SYNTHETIC_DEMO,Existing,SB-043,Universal Bank,Urdaneta City,55+,No,Urban,3.5,3,,3,3,1
+SYN-0100,SYNTHETIC_DEMO,Prospective,SB-017,Cooperative Bank,Bautista,55+,No,Rural,,,,,,0
+SYN-0101,SYNTHETIC_DEMO,Existing,SB-005,Rural Bank,Binmaley,45–54,No,Urban,4.75,5,,5,5,1
+SYN-0102,SYNTHETIC_DEMO,Prospective,SB-024,Rural Bank,Laoac,35–44,Yes,Rural,,,,,,0
+SYN-0103,SYNTHETIC_DEMO,Existing,SB-032,Rural Bank,Binalonan,45–54,No,Semi-urban,1.5,1.66666666666667,,2.5,1,1
+SYN-0104,SYNTHETIC_DEMO,Existing,SB-009,Universal Bank,Dagupan City,18–24,Yes,Urban,2.25,3,3,1.5,2,1
+SYN-0105,SYNTHETIC_DEMO,Existing,SB-020,Universal Bank,Bayambang,18–24,Yes,Semi-urban,4.25,3.66666666666667,4,4,4,1
+SYN-0106,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,Dagupan City,45–54,Yes,Urban,4,3.33333333333333,3.33333333333333,4,4,1
+SYN-0107,SYNTHETIC_DEMO,Existing,SB-028,Thrift Bank,Laoac,35–44,Yes,Rural,4.5,4.66666666666667,4.33333333333333,4.5,5,1
+SYN-0108,SYNTHETIC_DEMO,Existing,SB-049,Digital Bank,Tayug,35–44,Yes,Semi-urban,3.75,3.66666666666667,4,2.5,2,1
+SYN-0109,SYNTHETIC_DEMO,Prospective,SB-035,Rural Bank,Anda,35–44,Yes,Rural,,,,,,0
+SYN-0110,SYNTHETIC_DEMO,Existing,SB-042,Rural Bank,Malasiqui,55+,No,Semi-urban,4.5,3,,4,4,1
+SYN-0111,SYNTHETIC_DEMO,Existing,SB-033,Rural Bank,Anda,25–34,Yes,Rural,3.5,4.66666666666667,2.66666666666667,3.5,4,1
+SYN-0112,SYNTHETIC_DEMO,Prospective,SB-006,Thrift Bank,Bolinao,35–44,No,Semi-urban,,,,,,0
+SYN-0113,SYNTHETIC_DEMO,Prospective,SB-011,Thrift Bank,Mangaldan,45–54,No,Urban,,,,,,0
+SYN-0114,SYNTHETIC_DEMO,Existing,SB-007,Universal Bank,Alaminos City,55+,No,Urban,3.25,3.66666666666667,,3,2,1
+SYN-0115,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,Urdaneta City,45–54,Yes,Urban,3.5,3.5,4,3,3,1
+SYN-0116,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,San Quintin,25–34,Yes,Rural,2.25,2,2.66666666666667,2.5,3,1
+SYN-0117,SYNTHETIC_DEMO,Prospective,SB-004,Commercial Bank,Asingan,18–24,Yes,Rural,,,,,,0
+SYN-0118,SYNTHETIC_DEMO,Existing,SB-006,Thrift Bank,Lingayen,35–44,Yes,Urban,4.25,3.33333333333333,3.33333333333333,4,4,1
+SYN-0119,SYNTHETIC_DEMO,Existing,SB-023,Universal Bank,Asingan,45–54,Yes,Rural,4.25,4.66666666666667,4.66666666666667,5,5,1
+SYN-0120,SYNTHETIC_DEMO,Existing,SB-040,Rural Bank,Bugallon,18–24,Yes,Semi-urban,2.75,2.66666666666667,3.66666666666667,3,3,1
+SYN-0121,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Dagupan City,18–24,Yes,Urban,2.75,3.33333333333333,3.33333333333333,3,3,1
+SYN-0122,SYNTHETIC_DEMO,Prospective,SB-027,Commercial Bank,Tayug,25–34,Yes,Semi-urban,,,,,,0
+SYN-0123,SYNTHETIC_DEMO,Existing,SB-012,Universal Bank,Manaoag,55+,No,Semi-urban,2.75,3.33333333333333,,3.5,3,1
+SYN-0124,SYNTHETIC_DEMO,Prospective,SB-015,Rural Bank,Mabini,55+,No,Rural,,,,,,0
+SYN-0125,SYNTHETIC_DEMO,Existing,SB-026,Universal Bank,Villasis,25–34,Yes,Semi-urban,2.5,3,2.66666666666667,3.5,3,1
+SYN-0126,SYNTHETIC_DEMO,Existing,SB-019,Cooperative Bank,San Carlos City,45–54,No,Urban,3.75,4.33333333333333,,4,3,1
+SYN-0127,SYNTHETIC_DEMO,Prospective,SB-019,Cooperative Bank,Infanta,45–54,Yes,Rural,,,,,,0
+SYN-0128,SYNTHETIC_DEMO,Prospective,SB-031,Universal Bank,Bautista,45–54,No,Rural,,,,,,0
+SYN-0129,SYNTHETIC_DEMO,Existing,SB-007,Universal Bank,Basista,45–54,No,Rural,4.25,4.33333333333333,,4,4,1
+SYN-0130,SYNTHETIC_DEMO,Prospective,SB-043,Universal Bank,San Carlos City,25–34,Yes,Urban,,,,,,0
+SYN-0131,SYNTHETIC_DEMO,Prospective,SB-030,Thrift Bank,Dagupan City,25–34,Yes,Urban,,,,,,0
+SYN-0132,SYNTHETIC_DEMO,Existing,SB-006,Thrift Bank,Binalonan,18–24,Yes,Semi-urban,2.75,2.66666666666667,2.33333333333333,2.5,2,1
+SYN-0133,SYNTHETIC_DEMO,Existing,SB-027,Commercial Bank,Mangaldan,25–34,Yes,Urban,2.75,1.33333333333333,3.33333333333333,3,3,1
+SYN-0134,SYNTHETIC_DEMO,Prospective,SB-012,Universal Bank,Mangaldan,25–34,Yes,Urban,,,,,,0
+SYN-0135,SYNTHETIC_DEMO,Existing,SB-023,Universal Bank,Binmaley,25–34,Yes,Urban,4.5,4.33333333333333,5,5,4,1
+SYN-0136,SYNTHETIC_DEMO,Existing,SB-025,Thrift Bank,Mapandan,55+,No,Semi-urban,4,4,,4,4,1
+SYN-0137,SYNTHETIC_DEMO,Existing,SB-002,Commercial Bank,Basista,35–44,Yes,Rural,4.25,4,3.66666666666667,4,4,1
+SYN-0138,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Lingayen,35–44,Yes,Urban,3.75,3.66666666666667,4,4,4,1
+SYN-0139,SYNTHETIC_DEMO,Prospective,SB-010,Rural Bank,Santa Barbara,25–34,Yes,Semi-urban,,,,,,0
+SYN-0140,SYNTHETIC_DEMO,Existing,SB-010,Rural Bank,Dasol,35–44,Yes,Rural,3,2.33333333333333,3,3,2,1
+SYN-0141,SYNTHETIC_DEMO,Existing,SB-012,Universal Bank,Binalonan,25–34,Yes,Semi-urban,4.5,4.66666666666667,3.66666666666667,4,4,1
+SYN-0142,SYNTHETIC_DEMO,Existing,SB-003,Rural Bank,Bugallon,45–54,No,Semi-urban,3.25,3.66666666666667,,3.5,3,1
+SYN-0143,SYNTHETIC_DEMO,Prospective,SB-049,Digital Bank,San Nicolas,35–44,Yes,Rural,,,,,,0
+SYN-0144,SYNTHETIC_DEMO,Existing,SB-009,Universal Bank,San Carlos City,45–54,No,Urban,3.25,3.33333333333333,,3.5,3,1
+SYN-0145,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,Lingayen,45–54,Yes,Urban,3.5,4.66666666666667,5,4.5,4,1
+SYN-0146,SYNTHETIC_DEMO,Existing,SB-030,Thrift Bank,Urdaneta City,55+,No,Urban,3.5,2.66666666666667,,2.5,2,1
+SYN-0147,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Mangaldan,18–24,Yes,Urban,1.75,2,2,2,2,1
+SYN-0148,SYNTHETIC_DEMO,Existing,SB-041,Universal Bank,Mapandan,25–34,Yes,Semi-urban,4.5,4,4.33333333333333,4,4,1
+SYN-0149,SYNTHETIC_DEMO,Existing,SB-038,Rural Bank,San Jacinto,25–34,No,Rural,3,2.66666666666667,,3,2,1
+SYN-0150,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Bautista,35–44,Yes,Rural,4.75,4,4.66666666666667,4.5,5,1
+SYN-0151,SYNTHETIC_DEMO,Existing,SB-049,Digital Bank,Bugallon,18–24,Yes,Semi-urban,3.25,3,3.66666666666667,3,3,1
+SYN-0152,SYNTHETIC_DEMO,Existing,SB-004,Commercial Bank,Dagupan City,55+,No,Urban,3.5,3.33333333333333,,4,3,1
+SYN-0153,SYNTHETIC_DEMO,Existing,SB-008,Rural Bank,Balungao,55+,No,Rural,4.25,4.66666666666667,,4.5,4,1
+SYN-0154,SYNTHETIC_DEMO,Existing,SB-049,Digital Bank,Mangatarem,25–34,Yes,Semi-urban,3.75,3.66666666666667,3.33333333333333,3.5,3,1
+SYN-0155,SYNTHETIC_DEMO,Existing,SB-024,Rural Bank,Binalonan,25–34,Yes,Semi-urban,3.75,4.66666666666667,3.66666666666667,5,5,1
+SYN-0156,SYNTHETIC_DEMO,Prospective,SB-005,Rural Bank,San Nicolas,45–54,No,Rural,,,,,,0
+SYN-0157,SYNTHETIC_DEMO,Existing,SB-024,Rural Bank,Dagupan City,35–44,Yes,Urban,3.75,2.66666666666667,3.33333333333333,,3,0
+SYN-0158,SYNTHETIC_DEMO,Prospective,SB-002,Commercial Bank,Pozorrubio,35–44,Yes,Semi-urban,,,,,,0
+SYN-0159,SYNTHETIC_DEMO,Existing,SB-019,Cooperative Bank,Rosales,25–34,Yes,Urban,4.5,5,3.66666666666667,4,4,1
+SYN-0160,SYNTHETIC_DEMO,Prospective,SB-030,Thrift Bank,Manaoag,25–34,Yes,Semi-urban,,,,,,0
+SYN-0161,SYNTHETIC_DEMO,Prospective,SB-040,Rural Bank,Umingan,18–24,Yes,Semi-urban,,,,,,0
+SYN-0162,SYNTHETIC_DEMO,Existing,SB-048,Digital Bank,Lingayen,35–44,Yes,Urban,3,3.66666666666667,3.33333333333333,3.5,4,1
+SYN-0163,SYNTHETIC_DEMO,Existing,SB-036,Rural Bank,Agno,45–54,Yes,Rural,3.75,4.33333333333333,2.66666666666667,4.5,4,1
+SYN-0164,SYNTHETIC_DEMO,Existing,SB-008,Rural Bank,San Quintin,35–44,Yes,Rural,3.25,3.33333333333333,2.33333333333333,3.5,3,1
+SYN-0165,SYNTHETIC_DEMO,Existing,SB-020,Universal Bank,Agno,18–24,Yes,Rural,3.75,3.33333333333333,4,3.5,3,1
+SYN-0166,SYNTHETIC_DEMO,Existing,SB-034,Rural Bank,San Nicolas,55+,No,Rural,3.75,4.66666666666667,,5,5,1
+SYN-0167,SYNTHETIC_DEMO,Existing,SB-013,Thrift Bank,Mangaldan,45–54,No,Urban,4,3.66666666666667,,3,3,1
+SYN-0168,SYNTHETIC_DEMO,Prospective,SB-026,Universal Bank,Rosales,45–54,Yes,Urban,,,,,,0
+SYN-0169,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Manaoag,18–24,Yes,Semi-urban,3,3,3,4.5,4,1
+SYN-0170,SYNTHETIC_DEMO,Prospective,SB-047,Digital Bank,Santa Barbara,25–34,Yes,Semi-urban,,,,,,0
+SYN-0171,SYNTHETIC_DEMO,Existing,SB-039,Rural Bank,Anda,45–54,Yes,Rural,3.5,3.33333333333333,3,3,3,1
+SYN-0172,SYNTHETIC_DEMO,Existing,SB-012,Universal Bank,Umingan,18–24,Yes,Semi-urban,2.75,4,2.66666666666667,4,3,1
+SYN-0173,SYNTHETIC_DEMO,Existing,SB-030,Thrift Bank,Urdaneta City,35–44,Yes,Urban,2.75,2.33333333333333,1.66666666666667,3,3,1
+SYN-0174,SYNTHETIC_DEMO,Prospective,SB-046,Digital Bank,San Carlos City,18–24,No,Urban,,,,,,0
+SYN-0175,SYNTHETIC_DEMO,Prospective,SB-031,Universal Bank,Santa Barbara,35–44,Yes,Semi-urban,,,,,,0
+SYN-0176,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Villasis,25–34,Yes,Semi-urban,3,3,3.66666666666667,3,2,1
+SYN-0177,SYNTHETIC_DEMO,Prospective,SB-045,Digital Bank,Alaminos City,18–24,No,Urban,,,,,,0
+SYN-0178,SYNTHETIC_DEMO,Existing,SB-007,Universal Bank,Dagupan City,55+,Yes,Urban,3.75,3,2.33333333333333,3,3,1
+SYN-0179,SYNTHETIC_DEMO,Existing,SB-048,Digital Bank,Calasiao,25–34,Yes,Urban,2.5,3.66666666666667,4,4,4,1
+SYN-0180,SYNTHETIC_DEMO,Prospective,SB-048,Digital Bank,Laoac,55+,No,Rural,,,,,,0
+SYN-0181,SYNTHETIC_DEMO,Existing,SB-016,Commercial Bank,San Fabian,25–34,Yes,Semi-urban,3.5,3,4,3,3,1
+SYN-0182,SYNTHETIC_DEMO,Prospective,SB-001,Rural Bank,Villasis,55+,No,Semi-urban,,,,,,0
+SYN-0183,SYNTHETIC_DEMO,Existing,SB-049,Digital Bank,Bani,35–44,Yes,Rural,3.25,3.66666666666667,3,4,4,1
+SYN-0184,SYNTHETIC_DEMO,Existing,SB-019,Cooperative Bank,Bayambang,55+,No,Semi-urban,3.5,3.33333333333333,,3.5,3,1
+SYN-0185,SYNTHETIC_DEMO,Existing,SB-049,Digital Bank,Alaminos City,25–34,Yes,Urban,2.75,3,3.33333333333333,2.5,3,1
+SYN-0186,SYNTHETIC_DEMO,Prospective,SB-003,Rural Bank,Sual,35–44,No,Semi-urban,,,,,,0
+SYN-0187,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Infanta,18–24,Yes,Rural,3,3.33333333333333,3,3.5,3,1
+SYN-0188,SYNTHETIC_DEMO,Prospective,SB-019,Cooperative Bank,Infanta,25–34,Yes,Rural,,,,,,0
+SYN-0189,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Lingayen,18–24,Yes,Urban,4.75,4,5,4.5,5,1
+SYN-0190,SYNTHETIC_DEMO,Existing,SB-020,Universal Bank,San Fabian,35–44,Yes,Semi-urban,4.66666666666667,3.66666666666667,2.66666666666667,3,3,1
+SYN-0191,SYNTHETIC_DEMO,Existing,SB-007,Universal Bank,Labrador,25–34,Yes,Rural,4.25,4.33333333333333,4,5,5,1
+SYN-0192,SYNTHETIC_DEMO,Existing,SB-026,Universal Bank,Urdaneta City,35–44,Yes,Urban,3.75,4,4,4,4,1
+SYN-0193,SYNTHETIC_DEMO,Existing,SB-017,Cooperative Bank,Mangaldan,45–54,No,Urban,5,5,,4.5,5,1
+SYN-0194,SYNTHETIC_DEMO,Existing,SB-029,Thrift Bank,Urbiztondo,35–44,Yes,Rural,4.5,4.66666666666667,5,4.5,5,1
+SYN-0195,SYNTHETIC_DEMO,Existing,SB-042,Rural Bank,Manaoag,18–24,No,Semi-urban,3.25,3.33333333333333,,3.5,3,1
+SYN-0196,SYNTHETIC_DEMO,Prospective,SB-034,Rural Bank,Bani,25–34,Yes,Rural,,,,,,0
+SYN-0197,SYNTHETIC_DEMO,Existing,SB-039,Rural Bank,Mangaldan,25–34,Yes,Urban,3.75,4,4,3.5,3,1
+SYN-0198,SYNTHETIC_DEMO,Existing,SB-026,Universal Bank,Labrador,35–44,Yes,Rural,3,3.66666666666667,3.33333333333333,3.5,4,1
+SYN-0199,SYNTHETIC_DEMO,Prospective,SB-044,Digital Bank,Alaminos City,18–24,Yes,Urban,,,,,,0
+SYN-0200,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,Alaminos City,18–24,Yes,Urban,3.5,4.33333333333333,3.66666666666667,4,4,1
+SYN-0201,SYNTHETIC_DEMO,Existing,SB-027,Commercial Bank,Dagupan City,45–54,No,Urban,4.75,4.66666666666667,,5,5,1
+SYN-0202,SYNTHETIC_DEMO,Existing,SB-015,Rural Bank,Sison,45–54,Yes,Semi-urban,2,2,2.5,3.5,3,1
+SYN-0203,SYNTHETIC_DEMO,Existing,SB-013,Thrift Bank,Malasiqui,35–44,Yes,Semi-urban,3.75,3.33333333333333,3.66666666666667,4,4,1
+SYN-0204,SYNTHETIC_DEMO,Prospective,SB-013,Thrift Bank,Alaminos City,18–24,No,Urban,,,,,,0
+SYN-0205,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,Sual,35–44,Yes,Semi-urban,3.5,3,4.33333333333333,3.5,4,1
+SYN-0206,SYNTHETIC_DEMO,Existing,SB-048,Digital Bank,Bayambang,25–34,Yes,Semi-urban,5,4.66666666666667,5,5,5,1
+SYN-0207,SYNTHETIC_DEMO,Existing,SB-032,Rural Bank,Manaoag,45–54,Yes,Semi-urban,4,4.33333333333333,4.66666666666667,5,5,1
+SYN-0208,SYNTHETIC_DEMO,Existing,SB-021,Thrift Bank,Santo Tomas,18–24,No,Rural,3.5,3.33333333333333,,3.5,4,1
+SYN-0209,SYNTHETIC_DEMO,Prospective,SB-031,Universal Bank,Aguilar,18–24,Yes,Rural,,,,,,0
+SYN-0210,SYNTHETIC_DEMO,Prospective,SB-026,Universal Bank,Sison,45–54,No,Semi-urban,,,,,,0
+SYN-0211,SYNTHETIC_DEMO,Existing,SB-002,Commercial Bank,Pozorrubio,25–34,Yes,Semi-urban,2.5,3.33333333333333,3.33333333333333,2,2,1
+SYN-0212,SYNTHETIC_DEMO,Existing,SB-032,Rural Bank,Santa Maria,55+,No,Rural,1,1.33333333333333,,1.5,1,1
+SYN-0213,SYNTHETIC_DEMO,Prospective,SB-018,Rural Bank,San Jacinto,35–44,Yes,Rural,,,,,,0
+SYN-0214,SYNTHETIC_DEMO,Prospective,SB-045,Digital Bank,San Fabian,55+,No,Semi-urban,,,,,,0
+SYN-0215,SYNTHETIC_DEMO,Existing,SB-012,Universal Bank,Mangaldan,25–34,Yes,Urban,4.5,5,4,4.5,5,1
+SYN-0216,SYNTHETIC_DEMO,Existing,SB-029,Thrift Bank,Urdaneta City,35–44,Yes,Urban,3.75,2.33333333333333,2.66666666666667,3,3,1
+SYN-0217,SYNTHETIC_DEMO,Prospective,SB-036,Rural Bank,Manaoag,55+,No,Semi-urban,,,,,,0
+SYN-0218,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,Rosales,35–44,Yes,Urban,4,4.66666666666667,4,5,4,1
+SYN-0219,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,Balungao,55+,No,Rural,2.75,2.66666666666667,,2.5,2,1
+SYN-0220,SYNTHETIC_DEMO,Existing,SB-016,Commercial Bank,Asingan,45–54,No,Rural,3.25,3.33333333333333,,3.5,3,1
+SYN-0221,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Mapandan,25–34,Yes,Semi-urban,2.5,2.33333333333333,2.33333333333333,3,3,1
+SYN-0222,SYNTHETIC_DEMO,Existing,SB-022,Commercial Bank,San Carlos City,25–34,Yes,Urban,2.25,2.66666666666667,3.66666666666667,3.5,3,1
+SYN-0223,SYNTHETIC_DEMO,Existing,SB-032,Rural Bank,Asingan,45–54,No,Rural,3.75,4,,3.5,3,1
+SYN-0224,SYNTHETIC_DEMO,Existing,SB-010,Rural Bank,Tayug,18–24,Yes,Semi-urban,4.25,4,5,4,4,1
+SYN-0225,SYNTHETIC_DEMO,Existing,SB-021,Thrift Bank,Alaminos City,45–54,Yes,Urban,2.5,1.66666666666667,2.33333333333333,2.5,2,1
+SYN-0226,SYNTHETIC_DEMO,Prospective,SB-047,Digital Bank,Santo Tomas,25–34,Yes,Rural,,,,,,0
+SYN-0227,SYNTHETIC_DEMO,Existing,SB-016,Commercial Bank,Alaminos City,35–44,Yes,Urban,3.5,3.66666666666667,4.5,3,3,1
+SYN-0228,SYNTHETIC_DEMO,Prospective,SB-028,Thrift Bank,Dagupan City,35–44,No,Urban,,,,,,0
+SYN-0229,SYNTHETIC_DEMO,Existing,SB-013,Thrift Bank,San Jacinto,25–34,No,Rural,4,3.66666666666667,,3.5,4,1
+SYN-0230,SYNTHETIC_DEMO,Existing,SB-017,Cooperative Bank,Burgos,45–54,No,Rural,2.5,3.66666666666667,,2.5,2,1
+SYN-0231,SYNTHETIC_DEMO,Existing,SB-002,Commercial Bank,Lingayen,25–34,Yes,Urban,1.5,2.33333333333333,3.33333333333333,2.5,2,1
+SYN-0232,SYNTHETIC_DEMO,Prospective,SB-013,Thrift Bank,Urdaneta City,18–24,Yes,Urban,,,,,,0
+SYN-0233,SYNTHETIC_DEMO,Prospective,SB-039,Rural Bank,Santa Barbara,25–34,Yes,Semi-urban,,,,,,0
+SYN-0234,SYNTHETIC_DEMO,Prospective,SB-045,Digital Bank,San Fabian,25–34,Yes,Semi-urban,,,,,,0
+SYN-0235,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Bayambang,18–24,Yes,Semi-urban,3.5,3.66666666666667,4.33333333333333,3.5,4,1
+SYN-0236,SYNTHETIC_DEMO,Prospective,SB-009,Universal Bank,San Nicolas,35–44,No,Rural,,,,,,0
+SYN-0237,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Binmaley,25–34,Yes,Urban,5,4.66666666666667,4.66666666666667,5,5,1
+SYN-0238,SYNTHETIC_DEMO,Existing,SB-021,Thrift Bank,Tayug,18–24,Yes,Semi-urban,5,5,4.66666666666667,5,5,1
+SYN-0239,SYNTHETIC_DEMO,Existing,SB-046,Digital Bank,Alcala,35–44,Yes,Rural,2.75,2.66666666666667,3.66666666666667,4,4,1
+SYN-0240,SYNTHETIC_DEMO,Existing,SB-013,Thrift Bank,Bolinao,35–44,Yes,Semi-urban,3.5,3.66666666666667,3,4,3,1
+SYN-0241,SYNTHETIC_DEMO,Prospective,SB-048,Digital Bank,Urdaneta City,45–54,No,Urban,,,,,,0
+SYN-0242,SYNTHETIC_DEMO,Existing,SB-049,Digital Bank,Burgos,25–34,Yes,Rural,4,5,4.33333333333333,5,5,1
+SYN-0243,SYNTHETIC_DEMO,Existing,SB-043,Universal Bank,Alaminos City,45–54,Yes,Urban,3,2.66666666666667,2.66666666666667,3,3,1
+SYN-0244,SYNTHETIC_DEMO,Existing,SB-010,Rural Bank,Pozorrubio,55+,No,Semi-urban,3,2.33333333333333,,2.5,2,1
+SYN-0245,SYNTHETIC_DEMO,Existing,SB-013,Thrift Bank,San Manuel,45–54,Yes,Rural,2.75,3,3.33333333333333,3,3,1
+SYN-0246,SYNTHETIC_DEMO,Existing,SB-016,Commercial Bank,Dagupan City,35–44,Yes,Urban,4.25,4.66666666666667,4.33333333333333,4,4,1
+SYN-0247,SYNTHETIC_DEMO,Existing,SB-002,Commercial Bank,Calasiao,35–44,Yes,Urban,4,4.33333333333333,4.33333333333333,4,5,1
+SYN-0248,SYNTHETIC_DEMO,Prospective,SB-029,Thrift Bank,Malasiqui,55+,No,Semi-urban,,,,,,0
+SYN-0249,SYNTHETIC_DEMO,Existing,SB-026,Universal Bank,Bani,25–34,Yes,Rural,2.75,2,3,2.5,2,1
+SYN-0250,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Tayug,35–44,Yes,Semi-urban,4.25,4.66666666666667,4.33333333333333,3.5,4,1
+SYN-0251,SYNTHETIC_DEMO,Prospective,SB-046,Digital Bank,Lingayen,18–24,Yes,Urban,,,,,,0
+SYN-0252,SYNTHETIC_DEMO,Prospective,SB-041,Universal Bank,Mangatarem,25–34,No,Semi-urban,,,,,,0
+SYN-0253,SYNTHETIC_DEMO,Existing,SB-014,Thrift Bank,Santa Maria,25–34,Yes,Rural,3,2.33333333333333,2.66666666666667,2.5,3,1
+SYN-0254,SYNTHETIC_DEMO,Prospective,SB-008,Rural Bank,Santa Barbara,35–44,Yes,Semi-urban,,,,,,0
+SYN-0255,SYNTHETIC_DEMO,Existing,SB-023,Universal Bank,Sual,45–54,Yes,Semi-urban,4.5,3.66666666666667,5,3.5,3,1
+SYN-0256,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Umingan,25–34,Yes,Semi-urban,4.5,4.66666666666667,4,4.5,5,1
+SYN-0257,SYNTHETIC_DEMO,Existing,SB-004,Commercial Bank,Malasiqui,18–24,Yes,Semi-urban,4.25,4.33333333333333,4.66666666666667,3.5,4,1
+SYN-0258,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Mangaldan,18–24,Yes,Urban,3.25,3.66666666666667,3.33333333333333,3.5,3,1
+SYN-0259,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,San Carlos City,18–24,Yes,Urban,3.25,3.33333333333333,3.33333333333333,3.5,4,1
+SYN-0260,SYNTHETIC_DEMO,Existing,SB-035,Rural Bank,San Manuel,25–34,Yes,Rural,3,3.33333333333333,3.33333333333333,3,3,1
+SYN-0261,SYNTHETIC_DEMO,Existing,SB-030,Thrift Bank,Labrador,25–34,Yes,Rural,3.5,3.33333333333333,4,3,4,1
+SYN-0262,SYNTHETIC_DEMO,Existing,SB-013,Thrift Bank,Aguilar,18–24,Yes,Rural,3.75,3.66666666666667,4.33333333333333,4,4,1
+SYN-0263,SYNTHETIC_DEMO,Prospective,SB-001,Rural Bank,Labrador,55+,No,Rural,,,,,,0
+SYN-0264,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Malasiqui,45–54,Yes,Semi-urban,4,4,3.66666666666667,4.5,4,1
+SYN-0265,SYNTHETIC_DEMO,Existing,SB-023,Universal Bank,Burgos,25–34,Yes,Rural,5,5,5,5,5,1
+SYN-0266,SYNTHETIC_DEMO,Existing,SB-019,Cooperative Bank,San Manuel,45–54,Yes,Rural,2.75,3,2.66666666666667,3,2,1
+SYN-0267,SYNTHETIC_DEMO,Existing,SB-004,Commercial Bank,Alaminos City,35–44,Yes,Urban,3,3,3,3.5,3,1
+SYN-0268,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Umingan,25–34,Yes,Semi-urban,2.75,3.33333333333333,3.66666666666667,3.5,3,1
+SYN-0269,SYNTHETIC_DEMO,Prospective,SB-043,Universal Bank,Sual,55+,No,Semi-urban,,,,,,0
+SYN-0270,SYNTHETIC_DEMO,Existing,SB-029,Thrift Bank,Rosales,45–54,Yes,Urban,4,4.33333333333333,4.33333333333333,4.5,5,1
+SYN-0271,SYNTHETIC_DEMO,Existing,SB-049,Digital Bank,Manaoag,25–34,Yes,Semi-urban,2.5,1.66666666666667,2.33333333333333,2.5,2,1
+SYN-0272,SYNTHETIC_DEMO,Prospective,SB-028,Thrift Bank,Alaminos City,25–34,Yes,Urban,,,,,,0
+SYN-0273,SYNTHETIC_DEMO,Existing,SB-030,Thrift Bank,San Nicolas,45–54,Yes,Rural,4.5,3.66666666666667,4.33333333333333,5,5,1
+SYN-0274,SYNTHETIC_DEMO,Existing,SB-007,Universal Bank,Urdaneta City,18–24,Yes,Urban,4,4.33333333333333,3.66666666666667,4,4,1
+SYN-0275,SYNTHETIC_DEMO,Prospective,SB-015,Rural Bank,San Quintin,25–34,No,Rural,,,,,,0
+SYN-0276,SYNTHETIC_DEMO,Existing,SB-041,Universal Bank,Calasiao,25–34,Yes,Urban,5,4.66666666666667,5,4.5,5,1
+SYN-0277,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Rosales,18–24,Yes,Urban,2.25,2,2.33333333333333,3,,0
+SYN-0278,SYNTHETIC_DEMO,Existing,SB-003,Rural Bank,Calasiao,55+,No,Urban,4.5,4.66666666666667,,4.5,4,1
+SYN-0279,SYNTHETIC_DEMO,Existing,SB-015,Rural Bank,Manaoag,45–54,No,Semi-urban,4,3.66666666666667,,4,4,1
+SYN-0280,SYNTHETIC_DEMO,Existing,SB-019,Cooperative Bank,Umingan,45–54,No,Semi-urban,3.5,3.33333333333333,,3.5,4,1
+SYN-0281,SYNTHETIC_DEMO,Existing,SB-007,Universal Bank,Villasis,25–34,Yes,Semi-urban,2,3,2,2.5,2,1
+SYN-0282,SYNTHETIC_DEMO,Prospective,SB-025,Thrift Bank,Mangatarem,45–54,Yes,Semi-urban,,,,,,0
+SYN-0283,SYNTHETIC_DEMO,Existing,SB-041,Universal Bank,Umingan,25–34,Yes,Semi-urban,4,3.33333333333333,3.66666666666667,4,3,1
+SYN-0284,SYNTHETIC_DEMO,Prospective,SB-045,Digital Bank,Asingan,18–24,Yes,Rural,,,,,,0
+SYN-0285,SYNTHETIC_DEMO,Prospective,SB-023,Universal Bank,San Carlos City,25–34,Yes,Urban,,,,,,0
+SYN-0286,SYNTHETIC_DEMO,Existing,SB-002,Commercial Bank,Lingayen,55+,No,Urban,4,3.33333333333333,,4,4,1
+SYN-0287,SYNTHETIC_DEMO,Prospective,SB-046,Digital Bank,Burgos,25–34,Yes,Rural,,,,,,0
+SYN-0288,SYNTHETIC_DEMO,Existing,SB-029,Thrift Bank,Mapandan,55+,No,Semi-urban,2.75,3.66666666666667,,2.5,4,1
+SYN-0289,SYNTHETIC_DEMO,Prospective,SB-047,Digital Bank,Urdaneta City,25–34,Yes,Urban,,,,,,0
+SYN-0290,SYNTHETIC_DEMO,Existing,SB-018,Rural Bank,Mangatarem,18–24,Yes,Semi-urban,4.75,5,4.33333333333333,5,5,1
+SYN-0291,SYNTHETIC_DEMO,Prospective,SB-027,Commercial Bank,Binmaley,25–34,Yes,Urban,,,,,,0
+SYN-0292,SYNTHETIC_DEMO,Existing,SB-020,Universal Bank,Bayambang,55+,Yes,Semi-urban,3.5,3,1.33333333333333,4,4,1
+SYN-0293,SYNTHETIC_DEMO,Existing,SB-046,Digital Bank,Umingan,25–34,Yes,Semi-urban,3.5,2.66666666666667,2.33333333333333,3.5,3,1
+SYN-0294,SYNTHETIC_DEMO,Prospective,SB-008,Rural Bank,Santa Barbara,35–44,No,Semi-urban,,,,,,0
+SYN-0295,SYNTHETIC_DEMO,Existing,SB-009,Universal Bank,Mangatarem,45–54,Yes,Semi-urban,4.75,4.33333333333333,4.66666666666667,3.5,4,1
+SYN-0296,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,Dagupan City,45–54,No,Urban,3.25,3.66666666666667,,4,3,1
+SYN-0297,SYNTHETIC_DEMO,Existing,SB-046,Digital Bank,Lingayen,25–34,Yes,Urban,3.5,3.66666666666667,3.33333333333333,3,3,1
+SYN-0298,SYNTHETIC_DEMO,Existing,SB-001,Rural Bank,Binalonan,35–44,No,Semi-urban,2.75,3.33333333333333,,3.5,3,1
+SYN-0299,SYNTHETIC_DEMO,Existing,SB-002,Commercial Bank,Mangaldan,55+,No,Urban,4.5,5,,5,5,1
+SYN-0300,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Calasiao,25–34,Yes,Urban,4.25,2.33333333333333,3.66666666666667,3.5,3,1
+SYN-0301,SYNTHETIC_DEMO,Existing,SB-043,Universal Bank,Asingan,35–44,Yes,Rural,4,4.33333333333333,4.33333333333333,4,4,1
+SYN-0302,SYNTHETIC_DEMO,Existing,SB-048,Digital Bank,Anda,35–44,Yes,Rural,2.5,3,2.66666666666667,3,3,1
+SYN-0303,SYNTHETIC_DEMO,Prospective,SB-026,Universal Bank,San Carlos City,55+,No,Urban,,,,,,0
+SYN-0304,SYNTHETIC_DEMO,Existing,SB-004,Commercial Bank,Mangaldan,45–54,Yes,Urban,3.25,3,2.66666666666667,2.5,3,1
+SYN-0305,SYNTHETIC_DEMO,Existing,SB-043,Universal Bank,Mangaldan,25–34,Yes,Urban,3.75,3.33333333333333,3.66666666666667,3.5,3,1
+SYN-0306,SYNTHETIC_DEMO,Existing,SB-027,Commercial Bank,Binmaley,45–54,No,Urban,4.25,4,,4.5,5,1
+SYN-0307,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Natividad,25–34,Yes,Rural,3,2.66666666666667,3.33333333333333,3,3,1
+SYN-0308,SYNTHETIC_DEMO,Existing,SB-020,Universal Bank,Urbiztondo,35–44,Yes,Rural,3.75,4.33333333333333,3.66666666666667,4,4,1
+SYN-0309,SYNTHETIC_DEMO,Existing,SB-002,Commercial Bank,Bayambang,45–54,No,Semi-urban,4.5,5,,5,5,1
+SYN-0310,SYNTHETIC_DEMO,Existing,SB-003,Rural Bank,San Carlos City,25–34,Yes,Urban,3.5,3.66666666666667,3.66666666666667,4,4,1
+SYN-0311,SYNTHETIC_DEMO,Existing,SB-007,Universal Bank,Burgos,35–44,Yes,Rural,5,5,4,4.5,5,1
+SYN-0312,SYNTHETIC_DEMO,Existing,SB-004,Commercial Bank,San Nicolas,35–44,Yes,Rural,4.5,4,4,4,5,1
+SYN-0313,SYNTHETIC_DEMO,Prospective,SB-045,Digital Bank,Bayambang,25–34,Yes,Semi-urban,,,,,,0
+SYN-0314,SYNTHETIC_DEMO,Existing,SB-039,Rural Bank,Dagupan City,35–44,No,Urban,4.5,4.66666666666667,,4.5,5,1
+SYN-0315,SYNTHETIC_DEMO,Existing,SB-046,Digital Bank,Urdaneta City,25–34,Yes,Urban,3,2.66666666666667,3.33333333333333,3,3,1
+SYN-0316,SYNTHETIC_DEMO,Prospective,SB-044,Digital Bank,Labrador,45–54,No,Rural,,,,,,0
+SYN-0317,SYNTHETIC_DEMO,Prospective,SB-020,Universal Bank,Binmaley,25–34,Yes,Urban,,,,,,0
+SYN-0318,SYNTHETIC_DEMO,Existing,SB-010,Rural Bank,Umingan,35–44,No,Semi-urban,4,3.66666666666667,,4,3,1
+SYN-0319,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,Lingayen,25–34,Yes,Urban,2.75,3.33333333333333,3.66666666666667,3,3,1
+SYN-0320,SYNTHETIC_DEMO,Prospective,SB-016,Commercial Bank,Manaoag,35–44,Yes,Semi-urban,,,,,,0
+SYN-0321,SYNTHETIC_DEMO,Prospective,SB-012,Universal Bank,Sual,35–44,No,Semi-urban,,,,,,0
+SYN-0322,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,Mangatarem,18–24,Yes,Semi-urban,4.25,4.33333333333333,4.33333333333333,4,4,1
+SYN-0323,SYNTHETIC_DEMO,Existing,SB-024,Rural Bank,Bani,55+,No,Rural,4.5,4.33333333333333,,4.5,5,1
+SYN-0324,SYNTHETIC_DEMO,Existing,SB-026,Universal Bank,San Carlos City,25–34,Yes,Urban,2.25,3.66666666666667,3,3,3,1
+SYN-0325,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,San Jacinto,45–54,Yes,Rural,3.75,3,4,4,3,1
+SYN-0326,SYNTHETIC_DEMO,Prospective,SB-027,Commercial Bank,Bautista,35–44,Yes,Rural,,,,,,0
+SYN-0327,SYNTHETIC_DEMO,Existing,SB-041,Universal Bank,Bayambang,35–44,Yes,Semi-urban,3.75,4.33333333333333,4.33333333333333,4.5,5,1
+SYN-0328,SYNTHETIC_DEMO,Existing,SB-033,Rural Bank,Mangatarem,45–54,Yes,Semi-urban,3.25,3.66666666666667,3,3.5,3,1
+SYN-0329,SYNTHETIC_DEMO,Existing,SB-020,Universal Bank,Bayambang,35–44,Yes,Semi-urban,3.5,2.66666666666667,3.66666666666667,3,3,1
+SYN-0330,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,Urdaneta City,25–34,Yes,Urban,2.75,2.33333333333333,3.33333333333333,3,,0
+SYN-0331,SYNTHETIC_DEMO,Existing,SB-041,Universal Bank,Burgos,55+,No,Rural,2.75,2.66666666666667,,3.5,3,1
+SYN-0332,SYNTHETIC_DEMO,Prospective,SB-044,Digital Bank,Tayug,18–24,No,Semi-urban,,,,,,0
+SYN-0333,SYNTHETIC_DEMO,Existing,SB-020,Universal Bank,San Carlos City,35–44,Yes,Urban,2.5,2,2.33333333333333,2,2,1
+SYN-0334,SYNTHETIC_DEMO,Existing,SB-012,Universal Bank,Rosales,55+,No,Urban,4.25,3.66666666666667,,3.5,4,1
+SYN-0335,SYNTHETIC_DEMO,Existing,SB-023,Universal Bank,Basista,45–54,Yes,Rural,3,3.66666666666667,3,4,4,1
+SYN-0336,SYNTHETIC_DEMO,Existing,SB-040,Rural Bank,Natividad,45–54,No,Rural,3.5,5,,4,4,1
+SYN-0337,SYNTHETIC_DEMO,Existing,SB-011,Thrift Bank,Malasiqui,25–34,Yes,Semi-urban,4.25,4.66666666666667,3,3.5,4,1
+SYN-0338,SYNTHETIC_DEMO,Existing,SB-011,Thrift Bank,Mangatarem,25–34,Yes,Semi-urban,4.25,3.66666666666667,4,3.5,4,1
+SYN-0339,SYNTHETIC_DEMO,Existing,SB-009,Universal Bank,Calasiao,18–24,Yes,Urban,4.25,4.33333333333333,4.33333333333333,3,3,1
+SYN-0340,SYNTHETIC_DEMO,Existing,SB-020,Universal Bank,Lingayen,25–34,Yes,Urban,4.25,3.33333333333333,3.33333333333333,3.5,4,1
+SYN-0341,SYNTHETIC_DEMO,Existing,SB-043,Universal Bank,Dasol,55+,No,Rural,3,3.33333333333333,,3,3,1
+SYN-0342,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,San Carlos City,25–34,Yes,Urban,2.5,2.66666666666667,2,3.5,3,1
+SYN-0343,SYNTHETIC_DEMO,Prospective,SB-030,Thrift Bank,Dagupan City,35–44,Yes,Urban,,,,,,0
+SYN-0344,SYNTHETIC_DEMO,Existing,SB-016,Commercial Bank,San Jacinto,45–54,Yes,Rural,2.75,4,3.66666666666667,3.5,4,1
+SYN-0345,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Agno,25–34,Yes,Rural,3.75,3.33333333333333,3.66666666666667,3,4,1
+SYN-0346,SYNTHETIC_DEMO,Existing,SB-017,Cooperative Bank,Burgos,35–44,No,Rural,2.5,3,,3,3,1
+SYN-0347,SYNTHETIC_DEMO,Prospective,SB-022,Commercial Bank,Sison,35–44,No,Semi-urban,,,,,,0
+SYN-0348,SYNTHETIC_DEMO,Existing,SB-036,Rural Bank,Rosales,25–34,Yes,Urban,4.5,4.66666666666667,4.33333333333333,5,5,1
+SYN-0349,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,Mangatarem,45–54,No,Semi-urban,4.5,4.33333333333333,,4,4,1
+SYN-0350,SYNTHETIC_DEMO,Existing,SB-026,Universal Bank,Bani,35–44,Yes,Rural,3.75,4,3.66666666666667,2.5,3,1
+SYN-0351,SYNTHETIC_DEMO,Existing,SB-039,Rural Bank,Santa Maria,45–54,No,Rural,3.5,4.33333333333333,,3.5,3,1
+SYN-0352,SYNTHETIC_DEMO,Existing,SB-046,Digital Bank,San Fabian,18–24,Yes,Semi-urban,3,3,3.66666666666667,3.5,3,1
+SYN-0353,SYNTHETIC_DEMO,Prospective,SB-047,Digital Bank,Manaoag,18–24,No,Semi-urban,,,,,,0
+SYN-0354,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Dagupan City,18–24,Yes,Urban,3.5,3.33333333333333,4.66666666666667,3.5,3,1
+SYN-0355,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,Urbiztondo,25–34,Yes,Rural,2.5,3,2.66666666666667,3.5,3,1
+SYN-0356,SYNTHETIC_DEMO,Existing,SB-023,Universal Bank,Santa Maria,25–34,Yes,Rural,5,4.66666666666667,4.66666666666667,4.5,5,1
+SYN-0357,SYNTHETIC_DEMO,Prospective,SB-031,Universal Bank,Bolinao,25–34,Yes,Semi-urban,,,,,,0
+SYN-0358,SYNTHETIC_DEMO,Prospective,SB-016,Commercial Bank,San Carlos City,25–34,Yes,Urban,,,,,,0
+SYN-0359,SYNTHETIC_DEMO,Prospective,SB-007,Universal Bank,Bugallon,25–34,Yes,Semi-urban,,,,,,0
+SYN-0360,SYNTHETIC_DEMO,Prospective,SB-005,Rural Bank,Bolinao,35–44,Yes,Semi-urban,,,,,,0
+SYN-0361,SYNTHETIC_DEMO,Existing,SB-018,Rural Bank,San Nicolas,35–44,No,Rural,4,4,,4,3,1
+SYN-0362,SYNTHETIC_DEMO,Existing,SB-044,Digital Bank,Rosales,25–34,Yes,Urban,3.25,3.66666666666667,3.33333333333333,3.5,4,1
+SYN-0363,SYNTHETIC_DEMO,Prospective,SB-002,Commercial Bank,Manaoag,35–44,No,Semi-urban,,,,,,0
+SYN-0364,SYNTHETIC_DEMO,Existing,SB-024,Rural Bank,San Fabian,25–34,No,Semi-urban,2,2.66666666666667,,3,3,1
+SYN-0365,SYNTHETIC_DEMO,Prospective,SB-041,Universal Bank,Malasiqui,18–24,No,Semi-urban,,,,,,0
+SYN-0366,SYNTHETIC_DEMO,Prospective,SB-039,Rural Bank,Santo Tomas,45–54,No,Rural,,,,,,0
+SYN-0367,SYNTHETIC_DEMO,Prospective,SB-004,Commercial Bank,Sual,25–34,No,Semi-urban,,,,,,0
+SYN-0368,SYNTHETIC_DEMO,Existing,SB-011,Thrift Bank,Urdaneta City,25–34,No,Urban,4.5,3.33333333333333,,4.5,4,1
+SYN-0369,SYNTHETIC_DEMO,Prospective,SB-045,Digital Bank,Santo Tomas,25–34,No,Rural,,,,,,0
+SYN-0370,SYNTHETIC_DEMO,Prospective,SB-023,Universal Bank,Sison,45–54,Yes,Semi-urban,,,,,,0
+SYN-0371,SYNTHETIC_DEMO,Existing,SB-039,Rural Bank,Urdaneta City,55+,No,Urban,2.75,2.66666666666667,,2.5,2,1
+SYN-0372,SYNTHETIC_DEMO,Existing,SB-030,Thrift Bank,Dagupan City,45–54,Yes,Urban,2.75,1.66666666666667,2.33333333333333,2.5,2,1
+SYN-0373,SYNTHETIC_DEMO,Existing,SB-030,Thrift Bank,Alaminos City,25–34,Yes,Urban,3,4,3.66666666666667,3.5,4,1
+SYN-0374,SYNTHETIC_DEMO,Existing,SB-048,Digital Bank,Santa Barbara,25–34,Yes,Semi-urban,1.5,1.66666666666667,2.33333333333333,2,1,1
+SYN-0375,SYNTHETIC_DEMO,Existing,SB-037,Rural Bank,Dagupan City,55+,No,Urban,2.5,3.33333333333333,,3,2,1
+SYN-0376,SYNTHETIC_DEMO,Existing,SB-001,Rural Bank,Bayambang,25–34,Yes,Semi-urban,4.5,4,4.33333333333333,4.5,4,1
+SYN-0377,SYNTHETIC_DEMO,Prospective,SB-045,Digital Bank,Urdaneta City,35–44,Yes,Urban,,,,,,0
+SYN-0378,SYNTHETIC_DEMO,Existing,SB-011,Thrift Bank,Lingayen,55+,No,Urban,5,4.66666666666667,,4.5,5,1
+SYN-0379,SYNTHETIC_DEMO,Existing,SB-017,Cooperative Bank,Bani,25–34,No,Rural,2,2,,2,1,1
+SYN-0380,SYNTHETIC_DEMO,Prospective,SB-016,Commercial Bank,Urdaneta City,35–44,No,Urban,,,,,,0
+SYN-0381,SYNTHETIC_DEMO,Existing,SB-002,Commercial Bank,Binmaley,55+,No,Urban,2.75,3.33333333333333,,3.5,2,1
+SYN-0382,SYNTHETIC_DEMO,Existing,SB-043,Universal Bank,Sual,45–54,No,Semi-urban,4.75,4.66666666666667,,4,4,1
+SYN-0383,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,San Fabian,35–44,Yes,Semi-urban,4.75,4.66666666666667,4.33333333333333,3.5,4,1
+SYN-0384,SYNTHETIC_DEMO,Prospective,SB-045,Digital Bank,Rosales,55+,No,Urban,,,,,,0
+SYN-0385,SYNTHETIC_DEMO,Existing,SB-019,Cooperative Bank,Bautista,45–54,No,Rural,3.75,4,,4,4,1
+SYN-0386,SYNTHETIC_DEMO,Existing,SB-038,Rural Bank,Bayambang,35–44,Yes,Semi-urban,2.5,2.66666666666667,3.33333333333333,2.5,2,1
+SYN-0387,SYNTHETIC_DEMO,Prospective,SB-026,Universal Bank,Labrador,35–44,Yes,Rural,,,,,,0
+SYN-0388,SYNTHETIC_DEMO,Prospective,SB-027,Commercial Bank,Villasis,18–24,Yes,Semi-urban,,,,,,0
+SYN-0389,SYNTHETIC_DEMO,Existing,SB-046,Digital Bank,Villasis,18–24,Yes,Semi-urban,4.5,3.66666666666667,2.66666666666667,3.5,4,1
+SYN-0390,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Agno,25–34,Yes,Rural,2.75,2.66666666666667,1.66666666666667,2.5,2,1
+SYN-0391,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,Bautista,25–34,Yes,Rural,4.5,4.66666666666667,4.66666666666667,5,5,1
+SYN-0392,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Sison,45–54,Yes,Semi-urban,2.75,4,3.33333333333333,3,2,1
+SYN-0393,SYNTHETIC_DEMO,Existing,SB-043,Universal Bank,Dagupan City,55+,Yes,Urban,4.75,4.33333333333333,4.33333333333333,4.5,4,1
+SYN-0394,SYNTHETIC_DEMO,Existing,SB-007,Universal Bank,San Fabian,55+,No,Semi-urban,4,3.66666666666667,,4.5,4,1
+SYN-0395,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,Rosales,18–24,Yes,Urban,4.75,4,3.66666666666667,4.5,4,1
+SYN-0396,SYNTHETIC_DEMO,Existing,SB-026,Universal Bank,Binmaley,45–54,Yes,Urban,3.5,3,2.66666666666667,3.5,4,1
+SYN-0397,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Lingayen,25–34,Yes,Urban,2.5,3.33333333333333,3.33333333333333,3,2,1
+SYN-0398,SYNTHETIC_DEMO,Prospective,SB-021,Thrift Bank,Calasiao,55+,No,Urban,,,,,,0
+SYN-0399,SYNTHETIC_DEMO,Prospective,SB-037,Rural Bank,Bolinao,35–44,No,Semi-urban,,,,,,0
+SYN-0400,SYNTHETIC_DEMO,Existing,SB-030,Thrift Bank,Urdaneta City,35–44,Yes,Urban,2.5,2.33333333333333,2.66666666666667,2,2,1
+SYN-0401,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Bugallon,18–24,Yes,Semi-urban,3.75,3,3.33333333333333,4,4,1
+SYN-0402,SYNTHETIC_DEMO,Existing,SB-028,Thrift Bank,Santa Barbara,18–24,No,Semi-urban,3.75,2.66666666666667,,4.5,4,1
+SYN-0403,SYNTHETIC_DEMO,Prospective,SB-002,Commercial Bank,Bayambang,18–24,Yes,Semi-urban,,,,,,0
+SYN-0404,SYNTHETIC_DEMO,Existing,SB-035,Rural Bank,Bolinao,25–34,Yes,Semi-urban,5,5,4,5,5,1
+SYN-0405,SYNTHETIC_DEMO,Existing,SB-001,Rural Bank,Alcala,35–44,No,Rural,4.25,5,,4.5,5,1
+SYN-0406,SYNTHETIC_DEMO,Existing,SB-041,Universal Bank,Pozorrubio,45–54,Yes,Semi-urban,4,4,4.66666666666667,4.5,5,1
+SYN-0407,SYNTHETIC_DEMO,Existing,SB-003,Rural Bank,Dasol,35–44,Yes,Rural,3.25,4,3.33333333333333,3,2,1
+SYN-0408,SYNTHETIC_DEMO,Existing,SB-003,Rural Bank,San Fabian,18–24,Yes,Semi-urban,4.25,4.66666666666667,3,4,4,1
+SYN-0409,SYNTHETIC_DEMO,Existing,SB-035,Rural Bank,San Quintin,18–24,Yes,Rural,2.25,2.33333333333333,1.66666666666667,2,3,1
+SYN-0410,SYNTHETIC_DEMO,Prospective,SB-041,Universal Bank,Mapandan,45–54,No,Semi-urban,,,,,,0
+SYN-0411,SYNTHETIC_DEMO,Existing,SB-015,Rural Bank,Infanta,35–44,Yes,Rural,3,4.33333333333333,2,4,3,1
+SYN-0412,SYNTHETIC_DEMO,Prospective,SB-033,Rural Bank,Binalonan,55+,No,Semi-urban,,,,,,0
+SYN-0413,SYNTHETIC_DEMO,Prospective,SB-020,Universal Bank,Burgos,55+,Yes,Rural,,,,,,0
+SYN-0414,SYNTHETIC_DEMO,Prospective,SB-049,Digital Bank,Dagupan City,18–24,No,Urban,,,,,,0
+SYN-0415,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,Santa Barbara,55+,Yes,Semi-urban,4.75,4.66666666666667,4.66666666666667,5,5,1
+SYN-0416,SYNTHETIC_DEMO,Existing,SB-039,Rural Bank,Tayug,35–44,Yes,Semi-urban,3.25,2.33333333333333,2.66666666666667,2.5,3,1
+SYN-0417,SYNTHETIC_DEMO,Existing,SB-007,Universal Bank,Bolinao,25–34,Yes,Semi-urban,4.25,3,3,4,4,1
+SYN-0418,SYNTHETIC_DEMO,Existing,SB-012,Universal Bank,Dasol,25–34,No,Rural,2.5,2.33333333333333,,2,1,1
+SYN-0419,SYNTHETIC_DEMO,Existing,SB-006,Thrift Bank,Tayug,55+,No,Semi-urban,3.75,4,,3.5,4,1
+SYN-0420,SYNTHETIC_DEMO,Existing,SB-041,Universal Bank,Urbiztondo,35–44,Yes,Rural,3.25,3.33333333333333,2.66666666666667,3,3,1
+SYN-0421,SYNTHETIC_DEMO,Prospective,SB-009,Universal Bank,Mapandan,55+,No,Semi-urban,,,,,,0
+SYN-0422,SYNTHETIC_DEMO,Prospective,SB-049,Digital Bank,Mangatarem,35–44,Yes,Semi-urban,,,,,,0
+SYN-0423,SYNTHETIC_DEMO,Prospective,SB-041,Universal Bank,Sual,45–54,No,Semi-urban,,,,,,0
+SYN-0424,SYNTHETIC_DEMO,Prospective,SB-014,Thrift Bank,San Jacinto,55+,No,Rural,,,,,,0
+SYN-0425,SYNTHETIC_DEMO,Prospective,SB-012,Universal Bank,Binmaley,18–24,No,Urban,,,,,,0
+SYN-0426,SYNTHETIC_DEMO,Prospective,SB-011,Thrift Bank,Sison,55+,Yes,Semi-urban,,,,,,0
+SYN-0427,SYNTHETIC_DEMO,Existing,SB-026,Universal Bank,Bayambang,35–44,Yes,Semi-urban,4.75,5,4.66666666666667,5,5,1
+SYN-0428,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Bugallon,25–34,Yes,Semi-urban,2.25,2,2.66666666666667,3,3,1
+SYN-0429,SYNTHETIC_DEMO,Prospective,SB-045,Digital Bank,Bolinao,25–34,Yes,Semi-urban,,,,,,0
+SYN-0430,SYNTHETIC_DEMO,Existing,SB-029,Thrift Bank,San Carlos City,35–44,Yes,Urban,4.75,4,4,4,5,1
+SYN-0431,SYNTHETIC_DEMO,Existing,SB-027,Commercial Bank,Tayug,18–24,Yes,Semi-urban,4.25,3.33333333333333,3.66666666666667,4.5,4,1
+SYN-0432,SYNTHETIC_DEMO,Existing,SB-016,Commercial Bank,Pozorrubio,45–54,Yes,Semi-urban,4.5,3.66666666666667,4,4,5,1
+SYN-0433,SYNTHETIC_DEMO,Existing,SB-027,Commercial Bank,Lingayen,25–34,Yes,Urban,3,2.33333333333333,3,1.5,2,1
+SYN-0434,SYNTHETIC_DEMO,Existing,SB-005,Rural Bank,Bayambang,45–54,Yes,Semi-urban,2.5,3.66666666666667,2,4,3,1
+SYN-0435,SYNTHETIC_DEMO,Existing,SB-016,Commercial Bank,Balungao,25–34,No,Rural,4.25,5,,4.5,5,1
+SYN-0436,SYNTHETIC_DEMO,Existing,SB-048,Digital Bank,Santo Tomas,18–24,Yes,Rural,5,5,4.66666666666667,4.5,5,1
+SYN-0437,SYNTHETIC_DEMO,Existing,SB-038,Rural Bank,Umingan,25–34,No,Semi-urban,4.75,4,,5,5,1
+SYN-0438,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,Dagupan City,25–34,Yes,Urban,2.75,2.66666666666667,1.66666666666667,2,3,1
+SYN-0439,SYNTHETIC_DEMO,Prospective,SB-018,Rural Bank,Mabini,55+,No,Rural,,,,,,0
+SYN-0440,SYNTHETIC_DEMO,Existing,SB-035,Rural Bank,Pozorrubio,45–54,Yes,Semi-urban,4.5,4.66666666666667,4,4.5,4,1
+SYN-0441,SYNTHETIC_DEMO,Existing,SB-028,Thrift Bank,Rosales,35–44,Yes,Urban,2.5,4,4,3,2,1
+SYN-0442,SYNTHETIC_DEMO,Existing,SB-026,Universal Bank,Tayug,25–34,No,Semi-urban,4,4.66666666666667,,4,4,1
+SYN-0443,SYNTHETIC_DEMO,Existing,SB-036,Rural Bank,Mapandan,25–34,No,Semi-urban,4.5,5,,5,4,1
+SYN-0444,SYNTHETIC_DEMO,Existing,SB-031,Universal Bank,Binalonan,25–34,Yes,Semi-urban,3.25,3,3,3.5,4,1
+SYN-0445,SYNTHETIC_DEMO,Existing,SB-046,Digital Bank,Natividad,18–24,Yes,Rural,4.25,5,4.66666666666667,4.5,5,1
+SYN-0446,SYNTHETIC_DEMO,Existing,SB-049,Digital Bank,Urdaneta City,18–24,Yes,Urban,3,2.66666666666667,2.33333333333333,2.5,4,1
+SYN-0447,SYNTHETIC_DEMO,Prospective,SB-047,Digital Bank,Lingayen,25–34,No,Urban,,,,,,0
+SYN-0448,SYNTHETIC_DEMO,Prospective,SB-003,Rural Bank,Mabini,55+,No,Rural,,,,,,0
+SYN-0449,SYNTHETIC_DEMO,Existing,SB-009,Universal Bank,Bayambang,55+,Yes,Semi-urban,4.25,4.33333333333333,3.66666666666667,4,4,1
+SYN-0450,SYNTHETIC_DEMO,Existing,SB-034,Rural Bank,San Carlos City,45–54,Yes,Urban,3.5,4,3.33333333333333,5,4,1
+SYN-0451,SYNTHETIC_DEMO,Existing,SB-025,Thrift Bank,Calasiao,45–54,Yes,Urban,3.5,3.33333333333333,4,4,4,1
+SYN-0452,SYNTHETIC_DEMO,Prospective,SB-042,Rural Bank,San Nicolas,18–24,No,Rural,,,,,,0
+SYN-0453,SYNTHETIC_DEMO,Existing,SB-013,Thrift Bank,San Jacinto,25–34,Yes,Rural,4.25,4.33333333333333,4.66666666666667,5,5,1
+SYN-0454,SYNTHETIC_DEMO,Existing,SB-039,Rural Bank,Mapandan,55+,No,Semi-urban,5,4.66666666666667,,4.5,5,1
+SYN-0455,SYNTHETIC_DEMO,Existing,SB-024,Rural Bank,Mabini,45–54,No,Rural,4.25,4,,4,4,1
+SYN-0456,SYNTHETIC_DEMO,Prospective,SB-049,Digital Bank,Sison,25–34,Yes,Semi-urban,,,,,,0
+SYN-0457,SYNTHETIC_DEMO,Prospective,SB-032,Rural Bank,Aguilar,35–44,No,Rural,,,,,,0
+SYN-0458,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Urbiztondo,18–24,Yes,Rural,4,3.66666666666667,3,3.5,4,1
+SYN-0459,SYNTHETIC_DEMO,Existing,SB-014,Thrift Bank,Binmaley,35–44,Yes,Urban,3.25,2.66666666666667,3,3,3,1
+SYN-0460,SYNTHETIC_DEMO,Existing,SB-042,Rural Bank,Tayug,55+,No,Semi-urban,3.25,3.33333333333333,,3,3,1
+SYN-0461,SYNTHETIC_DEMO,Existing,SB-046,Digital Bank,San Manuel,25–34,Yes,Rural,4.25,5,4.66666666666667,4.5,5,1
+SYN-0462,SYNTHETIC_DEMO,Existing,SB-028,Thrift Bank,Urdaneta City,45–54,Yes,Urban,3.25,2.66666666666667,2.66666666666667,3,3,1
+SYN-0463,SYNTHETIC_DEMO,Prospective,SB-023,Universal Bank,Anda,25–34,Yes,Rural,,,,,,0
+SYN-0464,SYNTHETIC_DEMO,Prospective,SB-031,Universal Bank,Natividad,18–24,Yes,Rural,,,,,,0
+SYN-0465,SYNTHETIC_DEMO,Existing,SB-010,Rural Bank,San Manuel,35–44,Yes,Rural,2,1.66666666666667,1.66666666666667,2,2,1
+SYN-0466,SYNTHETIC_DEMO,Prospective,SB-021,Thrift Bank,Mangatarem,45–54,Yes,Semi-urban,,,,,,0
+SYN-0467,SYNTHETIC_DEMO,Existing,SB-008,Rural Bank,Mangaldan,18–24,No,Urban,3.75,4,,3.5,4,1
+SYN-0468,SYNTHETIC_DEMO,Existing,SB-013,Thrift Bank,Santa Barbara,55+,No,Semi-urban,2.25,3.66666666666667,,3.5,4,1
+SYN-0469,SYNTHETIC_DEMO,Existing,SB-017,Cooperative Bank,Bayambang,25–34,Yes,Semi-urban,3,3.66666666666667,3,3,3,1
+SYN-0470,SYNTHETIC_DEMO,Prospective,SB-025,Thrift Bank,Mapandan,25–34,Yes,Semi-urban,,,,,,0
+SYN-0471,SYNTHETIC_DEMO,Prospective,SB-027,Commercial Bank,San Carlos City,35–44,Yes,Urban,,,,,,0
+SYN-0472,SYNTHETIC_DEMO,Prospective,SB-044,Digital Bank,Villasis,55+,No,Semi-urban,,,,,,0
+SYN-0473,SYNTHETIC_DEMO,Existing,SB-016,Commercial Bank,Alaminos City,25–34,Yes,Urban,5,4.5,4.66666666666667,5,5,1
+SYN-0474,SYNTHETIC_DEMO,Prospective,SB-007,Universal Bank,Laoac,45–54,No,Rural,,,,,,0
+SYN-0475,SYNTHETIC_DEMO,Existing,SB-032,Rural Bank,Dagupan City,55+,No,Urban,2.75,3,,3.5,3,1
+SYN-0476,SYNTHETIC_DEMO,Prospective,SB-038,Rural Bank,Bugallon,18–24,Yes,Semi-urban,,,,,,0
+SYN-0477,SYNTHETIC_DEMO,Prospective,SB-019,Cooperative Bank,Urbiztondo,55+,No,Rural,,,,,,0
+SYN-0478,SYNTHETIC_DEMO,Existing,SB-040,Rural Bank,Manaoag,45–54,Yes,Semi-urban,4.5,4.66666666666667,4,4,4,1
+SYN-0479,SYNTHETIC_DEMO,Prospective,SB-029,Thrift Bank,Mabini,35–44,Yes,Rural,,,,,,0
+SYN-0480,SYNTHETIC_DEMO,Existing,SB-003,Rural Bank,Binalonan,55+,No,Semi-urban,2.75,4,,4,4,1
+SYN-0481,SYNTHETIC_DEMO,Prospective,SB-032,Rural Bank,Bani,25–34,Yes,Rural,,,,,,0
+SYN-0482,SYNTHETIC_DEMO,Prospective,SB-013,Thrift Bank,Lingayen,45–54,Yes,Urban,,,,,,0
+SYN-0483,SYNTHETIC_DEMO,Existing,SB-049,Digital Bank,Santa Barbara,35–44,Yes,Semi-urban,3,1.66666666666667,3.66666666666667,4,3,1
+SYN-0484,SYNTHETIC_DEMO,Prospective,SB-022,Commercial Bank,Rosales,25–34,Yes,Urban,,,,,,0
+SYN-0485,SYNTHETIC_DEMO,Prospective,SB-017,Cooperative Bank,Burgos,35–44,No,Rural,,,,,,0
+SYN-0486,SYNTHETIC_DEMO,Existing,SB-028,Thrift Bank,Labrador,35–44,No,Rural,3.25,4.33333333333333,,4,4,1
+SYN-0487,SYNTHETIC_DEMO,Existing,SB-011,Thrift Bank,Basista,35–44,Yes,Rural,3,3.33333333333333,2.66666666666667,3,3,1
+SYN-0488,SYNTHETIC_DEMO,Prospective,SB-016,Commercial Bank,Binmaley,35–44,No,Urban,,,,,,0
+SYN-0489,SYNTHETIC_DEMO,Existing,SB-007,Universal Bank,Bolinao,18–24,Yes,Semi-urban,4.75,4.33333333333333,4.66666666666667,,4,0
+SYN-0490,SYNTHETIC_DEMO,Existing,SB-046,Digital Bank,Binalonan,25–34,Yes,Semi-urban,4,4,3.33333333333333,4,4,1
+SYN-0491,SYNTHETIC_DEMO,Existing,SB-019,Cooperative Bank,Asingan,35–44,No,Rural,3.25,2.66666666666667,,2.5,3,1
+SYN-0492,SYNTHETIC_DEMO,Prospective,SB-043,Universal Bank,Santa Barbara,25–34,Yes,Semi-urban,,,,,,0
+SYN-0493,SYNTHETIC_DEMO,Existing,SB-027,Commercial Bank,Labrador,45–54,Yes,Rural,3.75,3.33333333333333,3.66666666666667,4,3,1
+SYN-0494,SYNTHETIC_DEMO,Existing,SB-037,Rural Bank,Aguilar,55+,No,Rural,4.75,4.33333333333333,,5,5,1
+SYN-0495,SYNTHETIC_DEMO,Prospective,SB-016,Commercial Bank,Bolinao,18–24,No,Semi-urban,,,,,,0
+SYN-0496,SYNTHETIC_DEMO,Existing,SB-032,Rural Bank,Sison,25–34,Yes,Semi-urban,4.5,4.66666666666667,4.33333333333333,4.5,5,1
+SYN-0497,SYNTHETIC_DEMO,Existing,SB-045,Digital Bank,Bayambang,35–44,Yes,Semi-urban,4.25,4,4,3,4,1
+SYN-0498,SYNTHETIC_DEMO,Existing,SB-047,Digital Bank,Bugallon,45–54,Yes,Semi-urban,4,3.66666666666667,4.33333333333333,3.5,4,1
+SYN-0499,SYNTHETIC_DEMO,Prospective,SB-046,Digital Bank,Sual,25–34,Yes,Semi-urban,,,,,,0
+SYN-0500,SYNTHETIC_DEMO,Existing,SB-029,Thrift Bank,Lingayen,35–44,Yes,Urban,4.25,4,4.33333333333333,4,4,1

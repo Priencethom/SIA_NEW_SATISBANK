@@ -1,0 +1,27 @@
+{
+  "URL": "https://www.cbs.com.ph/Deposit_Products.aspx",
+  "Bank_IDs": [
+    "SB-011"
+  ],
+  "Source_Keys": [
+    "P4|W4B-D20DCB563EB5"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "7f676f712e44ce28c615522e6490f9cb0e595a9eb9d0ebc44bc1e4c016dd8b90"
+  ],
+  "Evidence_ID": "HTTP10-F7DA5E10A60EFEBC",
+  "Access_UTC": "2026-11-29T10:27:42.870391+00:00",
+  "Completed": true,
+  "HTTP_Status": null,
+  "Final_URL": null,
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Fetch_Result": "NETWORK_OR_PARSE_FAILURE",
+  "Error_Type": "URLError"
+}

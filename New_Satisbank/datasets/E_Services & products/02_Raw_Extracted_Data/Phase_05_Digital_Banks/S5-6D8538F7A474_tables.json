@@ -1,0 +1,92 @@
+[
+  {
+    "Table": 1,
+    "Heading": "FAQs",
+    "Rows": [
+      [
+        "Transaction/Services",
+        "OFBank Visa Debit Card",
+        "Proprietary"
+      ],
+      [
+        "OFBank Card Transactions via ATM"
+      ],
+      [
+        "Interbank Withdrawal",
+        "Subject to fees set by other banks"
+      ],
+      [
+        "Interbank Balance Inquiry"
+      ],
+      [
+        "Fund Transfer via LANDBANK ATM OFBank to OFBank/LANDBANK",
+        "PHP10.00",
+        "PHP10.00"
+      ],
+      [
+        "OFBank to Other Banks",
+        "PHP25.00",
+        "PHP25.00"
+      ],
+      [
+        "Fund Transfer via Other Banks’ ATMs OFBank to OFBank/LANDBANK",
+        "PHP25.00",
+        "PHP25.00"
+      ],
+      [
+        "OFBank to Other Bank",
+        "PHP25.00",
+        "PHP25.00"
+      ],
+      [
+        "Bills Payment",
+        "Free",
+        "Free"
+      ],
+      [
+        "International Cash Withdrawal",
+        "PHP150.00",
+        "N/A"
+      ],
+      [
+        "International Balance Inquiry",
+        "PHP50.00",
+        "N/A"
+      ],
+      [
+        "Other Fees"
+      ],
+      [
+        "Inactivity Fee",
+        "N/A",
+        "N/A"
+      ],
+      [
+        "Card Replacement Fee",
+        "PHP150.00",
+        "PHP110.00"
+      ],
+      [
+        "Request for PIN Resetting",
+        "Free",
+        "Free"
+      ],
+      [
+        "ONLINE BANKING (FUND TRANSFER)"
+      ],
+      [
+        "InstaPay",
+        "PHP25.00",
+        "PHP25.00"
+      ],
+      [
+        "Transactions via LANDBANK ATM"
+      ],
+      [
+        "ATM Withdrawal",
+        "Free",
+        "Free"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bsp.gov.ph/Lists/Report%20on%20the%20Philippine%20Financial%20System/Attachments/8/StatRep_2Sem2012.pdf",
+  "Bank_IDs": [],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-DDD261C1B373BF9F",
+  "Access_UTC": "2026-11-29T10:28:42.476363+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bsp.gov.ph/Lists/Report%20on%20the%20Philippine%20Financial%20System/Attachments/8/StatRep_2Sem2012.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Thu, 13 Jul 2023 09:18:25 GMT",
+  "HTTP_ETag": "\"{9F0D4AE0-A691-4BE8-9EB6-A51B721E121C},1\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-DDD261C1B373BF9F.pdf",
+  "Archive_SHA256": "f1521857b4a3d253be3093f150c33030a3d4d8983541664eb40d6926b246d939",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-DDD261C1B373BF9F.txt",
+  "Text_SHA256": "ef1092169c912447ae0d86850a8a30c502071522b3354dd209f9755734e09d9d",
+  "Bytes": 9449138,
+  "Text_Characters": 2772378,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

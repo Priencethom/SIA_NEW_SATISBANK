@@ -1,0 +1,69 @@
+{% extends 'module_base.html' %}
+{% block page_css %}{{ super() }}<link rel="stylesheet" href="{{ url_for('static',filename='css/support/help_center.css') }}"><script defer src="{{ url_for('static',filename='js/help_center.js') }}"></script>{% endblock %}
+{% macro heading(id,icon,title,description='') %}<div class="hc-heading"><span class="hc-icon"><i class="{{ icon }}" aria-hidden="true"></i></span><div><h2 id="{{ id }}">{{ title }}</h2>{% if description %}<p class="hc-muted">{{ description }}</p>{% endif %}</div></div>{% endmacro %}
+{% block content %}
+<div class="help-center-content" data-help-root data-help-requirement="1">
+    <section class="hc-card" data-help-card data-help-section="introduction" data-help-requirement="2" aria-labelledby="hc-intro-title">
+        {{ heading('hc-intro-title','ri-customer-service-2-line','How can we help you?','Search for answers to your questions about SatisBank.') }}
+        <label class="hc-label" for="hc-search">Search help topics</label>
+        <div class="hc-search"><i class="ri-search-line" aria-hidden="true"></i><input type="search" id="hc-search" placeholder="Search help topics..." autocomplete="off" maxlength="300" aria-controls="hc-faq-list" data-help-search><button type="button" class="hc-clear" data-help-clear-search aria-label="Clear search" hidden><i class="ri-close-line" aria-hidden="true"></i></button></div>
+        <p class="hc-muted hc-search-tip">Try “password”, “Match Score” or “location”. Search questions, answers and topics.</p>
+        <noscript><p>Enable JavaScript to use FAQ search, filters and expandable answers. The guides, troubleshooting and navigation links remain available.</p></noscript>
+    </section>
+
+    <section class="hc-card" data-help-card data-help-section="categories" data-help-requirement="3" aria-labelledby="hc-topics-title">
+        {{ heading('hc-topics-title','ri-book-open-line','Browse Help Topics','Choose a topic to find answers and helpful information.') }}
+        <div class="hc-category-grid">{% for category in help_categories %}
+            <button type="button" class="hc-category" data-help-card data-help-category="{{ category.id }}" data-help-category-name="{{ category.name }}" aria-pressed="false" aria-controls="hc-faq-list"><span class="hc-icon"><i class="{{ category.icon }}" aria-hidden="true"></i></span><span class="hc-category-copy"><strong>{{ category.name }}</strong><span class="hc-muted">{{ category.description }}</span></span><i class="ri-arrow-right-line" aria-hidden="true"></i></button>
+        {% endfor %}</div>
+    </section>
+
+    <section class="hc-card" data-help-card data-help-section="faqs" data-help-requirement="4 5 6 7 8 9 10 11 12 13 14" aria-labelledby="hc-faq-title">
+        {{ heading('hc-faq-title','ri-question-line','Frequently Asked Questions','Find answers to common questions about using SatisBank.') }}
+        <div class="hc-filters" role="group" aria-label="Filter frequently asked questions">
+            <button type="button" class="hc-filter" data-help-filter="all" aria-pressed="true" aria-controls="hc-faq-list">All Topics</button>{% for category in help_categories %}<button type="button" class="hc-filter" data-help-filter="{{ category.id }}" aria-pressed="false" aria-controls="hc-faq-list">{{ category.name }}</button>{% endfor %}
+        </div>
+        <div class="hc-results"><p data-help-count role="status" aria-live="polite" aria-atomic="true">Showing {{ help_faqs|length }} help topics</p><button type="button" class="hc-text-button" data-help-clear-filters hidden>Clear Filters</button></div>
+        <div id="hc-faq-list">{% for faq in help_faqs %}
+            <article class="hc-faq" data-help-faq data-help-id="{{ faq.id }}" data-help-faq-category="{{ faq.category }}" data-help-keywords="{{ faq.keywords }}">
+                <h3><button type="button" class="hc-question" id="hc-question-{{ faq.id }}" aria-expanded="false" aria-controls="hc-answer-{{ faq.id }}" data-help-toggle><span>{{ faq.question }}</span><i class="ri-arrow-down-s-line" data-help-chevron aria-hidden="true"></i></button></h3>
+                <div class="hc-answer" id="hc-answer-{{ faq.id }}" aria-labelledby="hc-question-{{ faq.id }}" hidden><p>{{ faq.answer }}</p>{% if faq.endpoint %}<a href="{{ url_for(faq.endpoint) }}">Open related page <i class="ri-arrow-right-line" aria-hidden="true"></i></a>{% endif %}</div>
+            </article>
+        {% endfor %}</div>
+        <div class="hc-empty" data-help-empty hidden><span class="hc-icon"><i class="ri-search-line" aria-hidden="true"></i></span><h3>No Help Topics Found</h3><p class="hc-muted">Try another keyword or select a different category.</p><button type="button" class="hc-button" data-help-clear-filters>Clear Filters</button></div>
+    </section>
+
+    <section class="hc-card" data-help-card data-help-section="guides" aria-labelledby="hc-guides-title">
+        {{ heading('hc-guides-title','ri-route-line','Helpful Guides',"Follow these simple guides to use SatisBank's main features.") }}
+        <div class="hc-guide-grid">{% for guide in help_guides %}
+            <details class="hc-guide" data-help-card data-help-guide="{{ guide.id }}"><summary><span class="hc-icon"><i class="{{ guide.icon }}" aria-hidden="true"></i></span><span><strong>{{ guide.title }}</strong><span class="hc-muted">{{ guide.description }}</span></span><i class="ri-arrow-down-s-line hc-guide-chevron" aria-hidden="true"></i></summary><div class="hc-guide-body"><ol {% if guide.id=='matches' %}class="hc-process"{% endif %}>{% for step in guide.steps %}<li>{{ step }}</li>{% endfor %}</ol>
+                {% if guide.id=='matches' %}<p class="hc-muted">Match Score describes how well assessed information matches your preferences. Evidence Coverage describes how much of your weighted preferences could be assessed.</p><p class="hc-muted">Current minimum coverage: <strong data-help-coverage>{{ '%g'|format(recommendation_settings.minimum_coverage) }}%</strong>, plus all other eligibility rules, including at least {{ recommendation_settings.minimum_assessable_criteria }} assessable criteria, positive relevant support, a positive Match Score and eligible operation evidence.</p><p class="hc-muted">The six groups organize applicable criteria, rather than six equally weighted scores. Saved 1–5 importance weights apply to quality, trust/security and digital research; other applicable needs use existing default weights. Branch presence can be assessed, but proximity, ATM/mobile/web access, processing speed and opening hours currently remain unassessed.</p>{% endif %}
+                <a class="hc-guide-action" href="{{ url_for(guide.endpoint) }}">{{ guide.action }} <i class="ri-arrow-right-line" aria-hidden="true"></i></a>
+                {% if guide.id=='matches' %}<a href="{{ url_for('howItWorks') }}">Learn More About Recommendations</a>{% elif guide.id=='save' %}<a href="{{ url_for('saveBanks',tab='comparisons') }}">View Saved Comparisons</a>{% endif %}
+            </div></details>
+        {% endfor %}</div>
+    </section>
+
+    <section class="hc-card" data-help-card data-help-section="troubleshooting" data-help-requirement="15" aria-labelledby="hc-issues-title">
+        {{ heading('hc-issues-title','ri-tools-line','Troubleshooting and Common Issues','Find possible solutions to common problems while using SatisBank.') }}
+        <div class="hc-issues">{% for issue in help_issues %}<details class="hc-issue"><summary>{{ issue.title }}<i class="ri-arrow-down-s-line hc-guide-chevron" aria-hidden="true"></i></summary><div><p class="hc-muted">{{ issue.answer }}</p><a href="{{ url_for(issue.endpoint) }}">Open related page <i class="ri-arrow-right-line" aria-hidden="true"></i></a></div></details>{% endfor %}</div>
+    </section>
+
+    <section class="hc-card" data-help-card data-help-section="support" data-help-requirement="16" aria-labelledby="hc-support-title">
+        {{ heading('hc-support-title','ri-customer-service-2-line','Still Need Help?',"Can't find the answer you're looking for? Contact the SatisBank project team for system-related assistance.") }}
+        <div class="hc-support"><div><h3>Email Support</h3>{% if help_support.email %}<p data-help-support-email>{{ help_support.email }}</p>{% else %}<p class="hc-muted" data-help-support-missing>Support contact information is not available yet.</p>{% endif %}<p class="hc-muted">This is project-related assistance, not official bank customer support. Never send passwords, PINs, one-time passwords, bank account numbers or private financial details.</p></div>{% if help_support.url %}<a class="hc-button" data-help-contact href="{{ help_support.url }}"><i class="ri-mail-line" aria-hidden="true"></i>Contact Support</a>{% endif %}</div>
+    </section>
+
+    <section class="hc-card" data-help-card data-help-section="about" data-help-requirement="17" aria-labelledby="hc-about-title">
+        {{ heading('hc-about-title','ri-information-line','About SatisBank') }}
+        <p>SatisBank 2.0 is an academic banking information and decision-support system developed for a System Integration and Architecture course project. It helps users explore banking information, compare available services and discover preference-based banking options.</p>
+        <dl class="hc-about"><div><dt>System Name</dt><dd>SatisBank 2.0</dd></div><div><dt>System Type</dt><dd>Banking Information and Decision-Support System</dd></div><div><dt>Project Category</dt><dd>Academic course project</dd></div><div><dt>Course</dt><dd>System Integration and Architecture</dd></div><div><dt>Institution</dt><dd>Pangasinan State University – Urdaneta City Campus</dd></div><div><dt>Geographic Focus</dt><dd>Pangasinan</dd></div><div><dt>System Purpose</dt><dd>Help users explore, compare and discover banking options supported by their preferences and eligible evidence.</dd></div></dl>
+        <p class="hc-disclaimer">SatisBank is not an official banking institution or a professional financial adviser. Users should confirm current banking terms directly with the relevant bank. It is not a production banking system.</p>
+    </section>
+
+    <section class="hc-card" data-help-card data-help-section="legal" data-help-requirement="18 19" aria-labelledby="hc-legal-title">
+        {{ heading('hc-legal-title','ri-shield-check-line','Privacy and Legal Information') }}
+        <div class="hc-legal-grid">{% for endpoint,icon,title,text in [('privacy_policy','ri-shield-check-line','Privacy Policy','Learn how your personal information and banking preferences are handled.'),('terms_and_conditions','ri-file-text-line','Terms and Conditions','Review the terms and conditions for using SatisBank.'),('howItWorks','ri-question-line','How It Works',"Learn more about SatisBank's purpose, data sources and recommendation methodology.")] %}<a class="hc-legal-link" href="{{ url_for(endpoint) }}"><i class="{{ icon }}" aria-hidden="true"></i><span><strong>{{ title }}</strong><span class="hc-muted">{{ text }}</span></span><i class="ri-arrow-right-line" aria-hidden="true"></i></a>{% endfor %}</div>
+    </section>
+</div>
+{% endblock %}

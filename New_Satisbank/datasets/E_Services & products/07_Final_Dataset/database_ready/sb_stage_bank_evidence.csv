@@ -1,0 +1,50 @@
+stage_id,entity_type,bank_id,proposed_bank_id,source_operating_status,source_classification,raw_official_name
+1,BANK,SB-001,SB-001,Unknown; no operation change proposed,Rural Bank,ASENSO Rural Bank of Bautista
+2,BANK,SB-002,SB-002,Unknown; no operation change proposed,Commercial Bank,Asia United Bank
+3,BANK,SB-003,SB-003,Unknown; no operation change proposed,Rural Bank,Banco Sual
+4,BANK,SB-004,SB-004,Unknown; no operation change proposed,Commercial Bank,Bank of Commerce
+5,BANK,SB-005,SB-005,Unknown; no operation change proposed,Rural Bank,Bayanihan Bank
+6,BANK,SB-006,SB-006,Unknown; no operation change proposed,Thrift Bank,BDO Network Bank
+7,BANK,SB-007,SB-007,Unknown; no operation change proposed,Universal Bank,BDO Unibank
+8,BANK,SB-008,SB-008,Unknown; no operation change proposed,Rural Bank,BHF Rural Bank
+9,BANK,SB-009,SB-009,Unknown; no operation change proposed,Universal Bank,BPI
+10,BANK,SB-010,SB-010,Unknown; no operation change proposed,Rural Bank,Camiling Rural Bank
+11,BANK,SB-011,SB-011,Unknown; no operation change proposed,Thrift Bank,China Bank Savings
+12,BANK,SB-012,SB-012,Unknown; no operation change proposed,Universal Bank,China Banking Corp.
+13,BANK,SB-013,SB-013,Unknown; no operation change proposed,Thrift Bank,City Savings Bank
+14,BANK,SB-014,SB-014,Unknown; no operation change proposed,Thrift Bank,Citystate Savings Bank
+15,BANK,SB-015,SB-015,Unknown; no operation change proposed,Rural Bank,CSFirst Bank
+16,BANK,SB-016,SB-016,Unknown; no operation change proposed,Commercial Bank,EastWest Bank
+17,BANK,SB-017,SB-017,Unknown; no operation change proposed,Cooperative Bank,FICOBank
+18,BANK,SB-018,SB-018,Unknown; no operation change proposed,Rural Bank,GM Bank
+19,BANK,SB-019,SB-019,Unknown; no operation change proposed,Cooperative Bank,Ilocos Consolidated Cooperative Bank
+20,BANK,SB-020,SB-020,Unknown; no operation change proposed,Universal Bank,Land Bank of the Philippines
+21,BANK,SB-021,SB-021,Unknown; no operation change proposed,Thrift Bank,Malayan Bank
+22,BANK,SB-022,SB-022,Unknown; no operation change proposed,Commercial Bank,Maybank Philippines
+23,BANK,SB-023,SB-023,Unknown; no operation change proposed,Universal Bank,Metrobank
+24,BANK,SB-024,SB-024,Unknown; no operation change proposed,Rural Bank,Pangasinan Bank
+25,BANK,SB-025,SB-025,Unknown; no operation change proposed,Thrift Bank,Philippine Business Bank
+26,BANK,SB-026,SB-026,Unknown; no operation change proposed,Universal Bank,Philippine National Bank
+27,BANK,SB-027,SB-027,Unknown; no operation change proposed,Commercial Bank,Philtrust Bank
+28,BANK,SB-028,SB-028,Unknown; no operation change proposed,Thrift Bank,Producers Bank
+29,BANK,SB-029,SB-029,Unknown; no operation change proposed,Thrift Bank,PSBank
+30,BANK,SB-030,SB-030,Unknown; no operation change proposed,Thrift Bank,Queen City Development Bank
+31,BANK,SB-031,SB-031,Unknown; no operation change proposed,Universal Bank,RCBC
+32,BANK,SB-032,SB-032,Unknown; no operation change proposed,Rural Bank,Rural Bank of Alaminos
+33,BANK,SB-033,SB-033,Unknown; no operation change proposed,Rural Bank,Rural Bank of Anda
+34,BANK,SB-034,SB-034,Unknown; no operation change proposed,Rural Bank,Rural Bank of Angeles
+35,BANK,SB-035,SB-035,Unknown; no operation change proposed,Rural Bank,Rural Bank of Balungao
+36,BANK,SB-036,SB-036,Unknown; no operation change proposed,Rural Bank,Rural Bank of Bayambang
+37,BANK,SB-037,SB-037,Unknown; no operation change proposed,Rural Bank,Rural Bank of Bolinao
+38,BANK,SB-038,SB-038,Unknown; no operation change proposed,Rural Bank,Rural Bank of Central Pangasinan
+39,BANK,SB-039,SB-039,Unknown; no operation change proposed,Rural Bank,Rural Bank of Mangaldan
+40,BANK,SB-040,SB-040,Unknown; no operation change proposed,Rural Bank,Rural Bank of Rosario
+41,BANK,SB-041,SB-041,Unknown; no operation change proposed,Universal Bank,Security Bank
+42,BANK,SB-042,SB-042,Unknown; no operation change proposed,Rural Bank,Summit Bank
+43,BANK,SB-043,SB-043,Unknown; no operation change proposed,Universal Bank,UnionBank
+44,BANK,SB-044,SB-044,Unknown; no operation change proposed,Digital Bank,GoTyme Bank Corporation
+45,BANK,SB-045,SB-045,Unknown; no operation change proposed,Digital Bank,"Maya Bank, Inc."
+46,BANK,SB-046,SB-046,Unknown; no operation change proposed,Digital Bank,"Overseas Filipino Bank, Inc."
+47,BANK,SB-047,SB-047,Unknown; no operation change proposed,Digital Bank,"Tonik Digital Bank, Inc."
+48,BANK,SB-048,SB-048,Unknown; no operation change proposed,Digital Bank,Union Digital Bank
+49,BANK,SB-049,SB-049,Unknown; no operation change proposed,Digital Bank,"UNObank, Inc."

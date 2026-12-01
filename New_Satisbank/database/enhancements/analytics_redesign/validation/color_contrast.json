@@ -1,0 +1,42 @@
+[
+  {
+    "pair": "primary button",
+    "foreground": "#ffffff",
+    "background": "#0052cc",
+    "ratio": 6.821,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "heading",
+    "foreground": "#0052cc",
+    "background": "#ffffff",
+    "ratio": 6.821,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "body",
+    "foreground": "#102442",
+    "background": "#ffffff",
+    "ratio": 15.52,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "muted text",
+    "foreground": "#556984",
+    "background": "#f4f6fa",
+    "ratio": 5.19,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "supporting blue",
+    "foreground": "#073283",
+    "background": "#ffffff",
+    "ratio": 11.712,
+    "minimum": 4.5,
+    "passed": true
+  }
+]

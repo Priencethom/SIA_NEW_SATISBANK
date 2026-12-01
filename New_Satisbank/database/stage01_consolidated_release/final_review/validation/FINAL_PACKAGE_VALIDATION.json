@@ -1,0 +1,13 @@
+{
+  "manifest_sha256": "7f17a9b8d0018b473e1aac1f59343019a0fbe708df2539a1738501c509df4381",
+  "deployment_packet_file_sha256": "13c10961502fb080df16cfebeab56016078b9f982371a84e33e0b51356236ca0",
+  "all_pinned_deployment_files_match": 134,
+  "all_review_inventory_files_match": 47,
+  "protected_checkpoint_roundtrip": true,
+  "live_46_object_baseline_unchanged": true,
+  "false_approval_template_refused": true,
+  "tests_passed": 53,
+  "tests_failed": 0,
+  "deployment_executed": false,
+  "checked_utc": "2026-11-29T14:37:24.555254+00:00"
+}

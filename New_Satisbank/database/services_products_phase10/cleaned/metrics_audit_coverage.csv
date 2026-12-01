@@ -1,0 +1,8 @@
+Table,Expected,Audited,Audit Coverage,Operational Release Is Not Inferred
+sb_stage_products,605,605,1.0,True
+sb_sp_product_versions,517,517,1.0,True
+sb_stage_rates,455,455,1.0,True
+sb_stage_fees,558,558,1.0,True
+sb_stage_service_evidence,1615,1615,1.0,True
+sb_stage_bank_evidence,251,251,1.0,True
+sb_source_evidence,1956,1956,1.0,True

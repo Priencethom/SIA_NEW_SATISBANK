@@ -1,0 +1,24 @@
+{
+  "decision": "CONDITIONALLY_APPROVED_BY_USER",
+  "user_approval_reference": "User message on 2026-11-29 conditionally approving the three named Phase 9 tables and 1,943-record staging deployment after all specified pre-deployment checks pass",
+  "approved_tables": [
+    "sb_sp_import_runs",
+    "sb_sp_import_objects",
+    "sb_sp_product_versions"
+  ],
+  "approved_stage_records": 1943,
+  "approved_new_products": 489,
+  "approved_publication_versions": 517,
+  "reused_product_identities": 28,
+  "conditions": [
+    "Verify reviewed checksums and database baseline",
+    "Verify selected protected checkpoint restore in isolation",
+    "Hold import lock before final live baseline verification",
+    "Prevent concurrent application writes",
+    "Validate complete schemas, checks, indexes and foreign keys",
+    "Rerun isolated tests after script changes",
+    "Stop on validation failure or material differences"
+  ],
+  "operational_promotion_authorized": false,
+  "phase10_authorized": false
+}

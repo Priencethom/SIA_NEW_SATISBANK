@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.unionbankph.com/homeloan",
+  "Bank_IDs": [
+    "SB-043"
+  ],
+  "Source_Keys": [
+    "P4|W4B-3E01B7DD265A"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "9e8a2e181f4bcc6aa1ccafc28572a099f737ab713121b50d5e51fe736f59ef67"
+  ],
+  "Evidence_ID": "HTTP10-E41EABD6650AB832",
+  "Access_UTC": "2026-11-29T10:28:26.226512+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.unionbankph.com/homeloan",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-E41EABD6650AB832.html",
+  "Archive_SHA256": "ce6e382e7927a1a18dd251f0fa2436aebdae78ed5cf1d99aad5d6f35f2e10f66",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-E41EABD6650AB832.txt",
+  "Text_SHA256": "6cd13a1a0f3dde1bd5246f6100f894b84b7d3b876444d5f1be5ff026cd752d8a",
+  "Bytes": 11226,
+  "Text_Characters": 43,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT"
+}

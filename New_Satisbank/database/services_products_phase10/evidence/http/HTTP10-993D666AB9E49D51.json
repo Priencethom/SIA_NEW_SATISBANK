@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bsp.gov.ph/Lists/Factbook%20The%20Philippine%20Banking%20System/Attachments/21/FACTBOOK_2021V1.pdf",
+  "Bank_IDs": [],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-993D666AB9E49D51",
+  "Access_UTC": "2026-11-29T10:28:42.516533+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bsp.gov.ph/Lists/Factbook%20The%20Philippine%20Banking%20System/Attachments/21/FACTBOOK_2021V1.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Thu, 19 Jan 2023 06:24:55 GMT",
+  "HTTP_ETag": "\"{12B784B8-DA01-4C21-82F1-32356AC11A17},1\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-993D666AB9E49D51.pdf",
+  "Archive_SHA256": "21d39cc043e64ed6980666ed6c7f1ef70d923144b02deb6c361282c60e96026b",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-993D666AB9E49D51.txt",
+  "Text_SHA256": "e291a1d17a7a0864d8f38186c1597b0410447fa16c51e541740a3a268f2896bf",
+  "Bytes": 6536950,
+  "Text_Characters": 374599,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

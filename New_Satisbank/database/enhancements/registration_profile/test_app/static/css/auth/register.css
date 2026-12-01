@@ -1,0 +1,12 @@
+/* Registration-only layout: agreement text and legal links. */
+
+.agreement {
+    margin: 4px 0 25px;
+}
+
+.agreement a {
+    text-decoration: underline;
+}
+
+.field-hint { display:block; color:var(--muted); font-size:12px; margin:-10px 0 16px; }
+.soft-card .alert ul { padding-left:20px; line-height:1.6; }

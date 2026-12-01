@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.chinabank.ph/accounts-faqs-interest-rates",
+  "Bank_IDs": [
+    "SB-012"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-F9494A06B2759213",
+  "Access_UTC": "2026-11-29T10:27:43.015686+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.chinabank.ph/accounts-faqs-interest-rates",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-F9494A06B2759213.html",
+  "Archive_SHA256": "a8d7fc53fe2ee67c3846062bcb3a655247552c878e3e86ab6703a3e607fd70ab",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-F9494A06B2759213.txt",
+  "Text_SHA256": "8e376f443ee1368abe042275f0106875a5f9bbc617603d0804ca2f9c56b45e81",
+  "Bytes": 43279,
+  "Text_Characters": 3305,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,9 @@
+{
+  "checkpoint_file": "database/stage01_consolidated_release/final_review/validation/CHECKPOINT_20261129T142328Z_e26aa947.json",
+  "checkpoint_sha256": "9c0c1c09a1a5647843d22a6356e9d59fb0335656653d16fe4ddba1a432780baf",
+  "restored_all_objects": true,
+  "object_count": 46,
+  "restored_utc": "2026-11-29T14:36:26.266113+00:00",
+  "database_scope": "ISOLATED_ONLY",
+  "dropped_after_tests": true
+}

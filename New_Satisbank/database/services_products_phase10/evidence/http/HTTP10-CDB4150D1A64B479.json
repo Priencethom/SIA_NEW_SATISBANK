@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.gmbank.com.ph/deps-details-agri-production-loan/",
+  "Bank_IDs": [
+    "SB-018"
+  ],
+  "Source_Keys": [
+    "P3|SRC-CDB4150D1A64"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "262f3f015f194b1e48c8c3359fe0532ab2dfae03ed0deb3e3670c41a30cf0d64"
+  ],
+  "Evidence_ID": "HTTP10-CDB4150D1A64B479",
+  "Access_UTC": "2026-11-29T10:27:52.644481+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.gmbank.com.ph/deps-details-agri-production-loan/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-CDB4150D1A64B479.html",
+  "Archive_SHA256": "76051485356a12e401f4b1e5beab66b3d07a240dfcc4b8ba6c93454ae1430ee7",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-CDB4150D1A64B479.txt",
+  "Text_SHA256": "9f407a6290c96a08dde4ef04953e26656e978a7c6c77d8510104638fba4a2306",
+  "Bytes": 88922,
+  "Text_Characters": 4511,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

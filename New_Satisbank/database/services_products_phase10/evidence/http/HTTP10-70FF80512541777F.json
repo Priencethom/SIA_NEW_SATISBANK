@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bsp.gov.ph/Lists/Directories/Attachments/5/fcdu.pdf",
+  "Bank_IDs": [],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-70FF80512541777F",
+  "Access_UTC": "2026-11-29T10:28:43.758273+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bsp.gov.ph/Lists/Directories/Attachments/5/fcdu.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Thu, 09 Jul 2026 08:00:53 GMT",
+  "HTTP_ETag": "\"{DFF0C07B-1DDB-42E4-BA59-379E1E7F42F5},1\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-70FF80512541777F.pdf",
+  "Archive_SHA256": "103d7586ad406f4e142e517a2c9914033e51dc80fe701bca75512f0b77868f2e",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-70FF80512541777F.txt",
+  "Text_SHA256": "3c169fb427ba51d80aafa36ce986d52a225541b9f89d710c0064b89b685becda",
+  "Bytes": 286020,
+  "Text_Characters": 3348,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

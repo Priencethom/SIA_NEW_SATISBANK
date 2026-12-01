@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.maybank.com.ph/iwov-resources/maybank-ph/html/ezysave/ezysaveplus.html",
+  "Bank_IDs": [
+    "SB-022"
+  ],
+  "Source_Keys": [
+    "P4|S4-16A839CC3ECD"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "9932b71ebb9781e543fb99cbc8bf39fbd8f3703ef08a0d57f8d0ad560bc97473"
+  ],
+  "Evidence_ID": "HTTP10-16A839CC3ECD7618",
+  "Access_UTC": "2026-11-29T10:28:22.842860+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.maybank.com.ph/iwov-resources/maybank-ph/html/ezysave/ezysaveplus.html",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Wed, 07 Oct 2026 06:10:52 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-16A839CC3ECD7618.html",
+  "Archive_SHA256": "2d7541dc4e74db298143bbd16936232975774d5d3336fd3764b8e3ca4d1cb1f4",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-16A839CC3ECD7618.txt",
+  "Text_SHA256": "c1eed352b921f20a165bcab6362f8509e9ae45787b0466d603f75b7343735f8a",
+  "Bytes": 10979,
+  "Text_Characters": 2971,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

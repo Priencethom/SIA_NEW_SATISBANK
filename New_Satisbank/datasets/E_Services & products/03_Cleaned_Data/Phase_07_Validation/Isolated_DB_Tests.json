@@ -1,0 +1,22 @@
+[
+  {
+    "Test": "All canonical banks/products/claims satisfy isolated PK/FKs",
+    "Result": "PASS",
+    "Meaning": "Logical schema relationships, not liveMySQL engine/DDL equivalence"
+  },
+  {
+    "Test": "Duplicate fact PK rejected",
+    "Result": "PASS",
+    "Meaning": "Negative integrity test"
+  },
+  {
+    "Test": "Cross-bank product FK rejected",
+    "Result": "PASS",
+    "Meaning": "Negative ownership test"
+  },
+  {
+    "Test": "Unknown product FK rejected",
+    "Result": "PASS",
+    "Meaning": "Negative foreign-key test"
+  }
+]

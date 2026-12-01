@@ -1,0 +1,833 @@
+{
+  "passed": 166,
+  "failed": 48,
+  "checks": {
+    "1366 /dashboard standards": false,
+    "1366 /dashboard doctype": false,
+    "1366 /dashboard structure": true,
+    "1366 /dashboard noMarker": false,
+    "1366 /dashboard noStrayBodyText": false,
+    "1366 /dashboard header": true,
+    "1366 /dashboard sidebar": true,
+    "1366 /comparison standards": true,
+    "1366 /comparison doctype": true,
+    "1366 /comparison structure": true,
+    "1366 /comparison noMarker": true,
+    "1366 /comparison noStrayBodyText": true,
+    "1366 /comparison header": true,
+    "1366 /comparison sidebar": true,
+    "1366 /analytics standards": true,
+    "1366 /analytics doctype": true,
+    "1366 /analytics structure": true,
+    "1366 /analytics noMarker": true,
+    "1366 /analytics noStrayBodyText": true,
+    "1366 /analytics header": true,
+    "1366 /analytics sidebar": true,
+    "1366 /recommendations standards": false,
+    "1366 /recommendations doctype": false,
+    "1366 /recommendations structure": true,
+    "1366 /recommendations noMarker": false,
+    "1366 /recommendations noStrayBodyText": true,
+    "1366 /recommendations header": true,
+    "1366 /recommendations sidebar": true,
+    "1366 /bank-profile standards": true,
+    "1366 /bank-profile doctype": true,
+    "1366 /bank-profile structure": true,
+    "1366 /bank-profile noMarker": true,
+    "1366 /bank-profile noStrayBodyText": true,
+    "1366 /bank-profile header": true,
+    "1366 /bank-profile sidebar": true,
+    "1366 /nearby-banks standards": false,
+    "1366 /nearby-banks doctype": false,
+    "1366 /nearby-banks structure": true,
+    "1366 /nearby-banks noMarker": false,
+    "1366 /nearby-banks noStrayBodyText": true,
+    "1366 /nearby-banks header": true,
+    "1366 /nearby-banks sidebar": true,
+    "1366 /how-it-works standards": true,
+    "1366 /how-it-works doctype": true,
+    "1366 /how-it-works structure": true,
+    "1366 /how-it-works noMarker": true,
+    "1366 /how-it-works noStrayBodyText": true,
+    "1366 /how-it-works header": true,
+    "1366 /how-it-works sidebar": true,
+    "1366 /help-support standards": false,
+    "1366 /help-support doctype": false,
+    "1366 /help-support structure": true,
+    "1366 /help-support noMarker": false,
+    "1366 /help-support noStrayBodyText": true,
+    "1366 /help-support header": true,
+    "1366 /help-support sidebar": true,
+    "390 /dashboard standards": false,
+    "390 /dashboard doctype": false,
+    "390 /dashboard structure": true,
+    "390 /dashboard noMarker": false,
+    "390 /dashboard noStrayBodyText": false,
+    "390 /dashboard header": true,
+    "390 /dashboard sidebar": true,
+    "390 /comparison standards": true,
+    "390 /comparison doctype": true,
+    "390 /comparison structure": true,
+    "390 /comparison noMarker": true,
+    "390 /comparison noStrayBodyText": true,
+    "390 /comparison header": true,
+    "390 /comparison sidebar": true,
+    "390 /analytics standards": true,
+    "390 /analytics doctype": true,
+    "390 /analytics structure": true,
+    "390 /analytics noMarker": true,
+    "390 /analytics noStrayBodyText": true,
+    "390 /analytics header": true,
+    "390 /analytics sidebar": true,
+    "390 /recommendations standards": false,
+    "390 /recommendations doctype": false,
+    "390 /recommendations structure": true,
+    "390 /recommendations noMarker": false,
+    "390 /recommendations noStrayBodyText": true,
+    "390 /recommendations header": true,
+    "390 /recommendations sidebar": true,
+    "390 /bank-profile standards": true,
+    "390 /bank-profile doctype": true,
+    "390 /bank-profile structure": true,
+    "390 /bank-profile noMarker": true,
+    "390 /bank-profile noStrayBodyText": true,
+    "390 /bank-profile header": true,
+    "390 /bank-profile sidebar": true,
+    "390 /nearby-banks standards": false,
+    "390 /nearby-banks doctype": false,
+    "390 /nearby-banks structure": true,
+    "390 /nearby-banks noMarker": false,
+    "390 /nearby-banks noStrayBodyText": true,
+    "390 /nearby-banks header": true,
+    "390 /nearby-banks sidebar": true,
+    "390 /how-it-works standards": true,
+    "390 /how-it-works doctype": true,
+    "390 /how-it-works structure": true,
+    "390 /how-it-works noMarker": true,
+    "390 /how-it-works noStrayBodyText": true,
+    "390 /how-it-works header": true,
+    "390 /how-it-works sidebar": true,
+    "390 /help-support standards": false,
+    "390 /help-support doctype": false,
+    "390 /help-support structure": true,
+    "390 /help-support noMarker": false,
+    "390 /help-support noStrayBodyText": true,
+    "390 /help-support header": true,
+    "390 /help-support sidebar": true,
+    "/dashboard no_bom_or_mojibake": false,
+    "/dashboard doctype_first": false,
+    "/dashboard single_structure": true,
+    "/dashboard head_before_body": true,
+    "/dashboard metadata_title_styles_in_head": true,
+    "/dashboard utf8_metadata": true,
+    "/comparison no_bom_or_mojibake": false,
+    "/comparison doctype_first": false,
+    "/comparison single_structure": true,
+    "/comparison head_before_body": true,
+    "/comparison metadata_title_styles_in_head": true,
+    "/comparison utf8_metadata": true,
+    "/analytics no_bom_or_mojibake": false,
+    "/analytics doctype_first": false,
+    "/analytics single_structure": true,
+    "/analytics head_before_body": true,
+    "/analytics metadata_title_styles_in_head": true,
+    "/analytics utf8_metadata": true,
+    "/recommendations no_bom_or_mojibake": false,
+    "/recommendations doctype_first": false,
+    "/recommendations single_structure": true,
+    "/recommendations head_before_body": true,
+    "/recommendations metadata_title_styles_in_head": true,
+    "/recommendations utf8_metadata": true,
+    "/bank-profile no_bom_or_mojibake": false,
+    "/bank-profile doctype_first": false,
+    "/bank-profile single_structure": true,
+    "/bank-profile head_before_body": true,
+    "/bank-profile metadata_title_styles_in_head": true,
+    "/bank-profile utf8_metadata": true,
+    "/nearby-banks no_bom_or_mojibake": false,
+    "/nearby-banks doctype_first": false,
+    "/nearby-banks single_structure": true,
+    "/nearby-banks head_before_body": true,
+    "/nearby-banks metadata_title_styles_in_head": true,
+    "/nearby-banks utf8_metadata": true,
+    "/how-it-works no_bom_or_mojibake": false,
+    "/how-it-works doctype_first": false,
+    "/how-it-works single_structure": true,
+    "/how-it-works head_before_body": true,
+    "/how-it-works metadata_title_styles_in_head": true,
+    "/how-it-works utf8_metadata": true,
+    "/help-support no_bom_or_mojibake": false,
+    "/help-support doctype_first": false,
+    "/help-support single_structure": true,
+    "/help-support head_before_body": true,
+    "/help-support metadata_title_styles_in_head": true,
+    "/help-support utf8_metadata": true,
+    "/login no_bom_or_mojibake": true,
+    "/login doctype_first": true,
+    "/login single_structure": true,
+    "/login head_before_body": true,
+    "/login metadata_title_styles_in_head": true,
+    "/login utf8_metadata": true,
+    "/register no_bom_or_mojibake": true,
+    "/register doctype_first": true,
+    "/register single_structure": true,
+    "/register head_before_body": true,
+    "/register metadata_title_styles_in_head": true,
+    "/register utf8_metadata": true,
+    "/forgot-password no_bom_or_mojibake": true,
+    "/forgot-password doctype_first": true,
+    "/forgot-password single_structure": true,
+    "/forgot-password head_before_body": true,
+    "/forgot-password metadata_title_styles_in_head": true,
+    "/forgot-password utf8_metadata": true,
+    "/privacy-policy no_bom_or_mojibake": true,
+    "/privacy-policy doctype_first": true,
+    "/privacy-policy single_structure": true,
+    "/privacy-policy head_before_body": true,
+    "/privacy-policy metadata_title_styles_in_head": true,
+    "/privacy-policy utf8_metadata": true,
+    "/terms-and-conditions no_bom_or_mojibake": true,
+    "/terms-and-conditions doctype_first": true,
+    "/terms-and-conditions single_structure": true,
+    "/terms-and-conditions head_before_body": true,
+    "/terms-and-conditions metadata_title_styles_in_head": true,
+    "/terms-and-conditions utf8_metadata": true,
+    "render:saved-banks no_bom_or_mojibake": false,
+    "render:saved-banks doctype_first": false,
+    "render:saved-banks single_structure": true,
+    "render:saved-banks head_before_body": true,
+    "render:saved-banks metadata_title_styles_in_head": true,
+    "render:saved-banks utf8_metadata": true,
+    "render:profile no_bom_or_mojibake": false,
+    "render:profile doctype_first": false,
+    "render:profile single_structure": true,
+    "render:profile head_before_body": true,
+    "render:profile metadata_title_styles_in_head": true,
+    "render:profile utf8_metadata": true,
+    "render:survey no_bom_or_mojibake": true,
+    "render:survey doctype_first": true,
+    "render:survey single_structure": true,
+    "render:survey head_before_body": true,
+    "render:survey metadata_title_styles_in_head": true,
+    "render:survey utf8_metadata": true,
+    "render:system-error no_bom_or_mojibake": false,
+    "render:system-error doctype_first": false,
+    "render:system-error single_structure": true,
+    "render:system-error head_before_body": true,
+    "render:system-error metadata_title_styles_in_head": true,
+    "render:system-error utf8_metadata": true
+  },
+  "documents": {
+    "/dashboard": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": false,
+        "doctype_first": false,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "c3 af c2 bb c2 bf ef bb bf 3c 21 44 4f 43 54 59 50 45 20 68 74 6d 6c 3e"
+    },
+    "/comparison": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": false,
+        "doctype_first": false,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "ef bb bf 3c 21 44 4f 43 54 59 50 45 20 68 74 6d 6c 3e 0a 3c 68 74 6d 6c"
+    },
+    "/analytics": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": false,
+        "doctype_first": false,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "ef bb bf 3c 21 44 4f 43 54 59 50 45 20 68 74 6d 6c 3e 0a 3c 68 74 6d 6c"
+    },
+    "/recommendations": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": false,
+        "doctype_first": false,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "ef bb bf ef bb bf 3c 21 44 4f 43 54 59 50 45 20 68 74 6d 6c 3e 0a 3c 68"
+    },
+    "/bank-profile": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": false,
+        "doctype_first": false,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "ef bb bf 3c 21 44 4f 43 54 59 50 45 20 68 74 6d 6c 3e 0a 3c 68 74 6d 6c"
+    },
+    "/nearby-banks": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": false,
+        "doctype_first": false,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "ef bb bf ef bb bf 3c 21 44 4f 43 54 59 50 45 20 68 74 6d 6c 3e 0a 3c 68"
+    },
+    "/how-it-works": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": false,
+        "doctype_first": false,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "ef bb bf 3c 21 44 4f 43 54 59 50 45 20 68 74 6d 6c 3e 0a 3c 68 74 6d 6c"
+    },
+    "/help-support": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": false,
+        "doctype_first": false,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "ef bb bf ef bb bf 3c 21 44 4f 43 54 59 50 45 20 68 74 6d 6c 3e 0a 3c 68"
+    },
+    "/login": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": true,
+        "doctype_first": true,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "0a 0a 0a 0a 3c 21 64 6f 63 74 79 70 65 20 68 74 6d 6c 3e 0a 3c 68 74 6d"
+    },
+    "/register": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": true,
+        "doctype_first": true,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "0a 0a 0a 3c 21 64 6f 63 74 79 70 65 20 68 74 6d 6c 3e 0a 3c 68 74 6d 6c"
+    },
+    "/forgot-password": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": true,
+        "doctype_first": true,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "0a 0a 0a 0a 3c 21 64 6f 63 74 79 70 65 20 68 74 6d 6c 3e 0a 3c 68 74 6d"
+    },
+    "/privacy-policy": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": true,
+        "doctype_first": true,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "0a 0a 0a 0a 3c 21 64 6f 63 74 79 70 65 20 68 74 6d 6c 3e 0a 3c 68 74 6d"
+    },
+    "/terms-and-conditions": {
+      "status": 200,
+      "checks": {
+        "no_bom_or_mojibake": true,
+        "doctype_first": true,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "0a 0a 0a 0a 3c 21 64 6f 63 74 79 70 65 20 68 74 6d 6c 3e 0a 3c 68 74 6d"
+    },
+    "render:saved-banks": {
+      "template": "6-general/saveBanks.html",
+      "checks": {
+        "no_bom_or_mojibake": false,
+        "doctype_first": false,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "ef bb bf ef bb bf 3c 21 44 4f 43 54 59 50 45 20 68 74 6d 6c 3e 0a 3c 68",
+      "policy": "Fictional context in memory only; no live account, preference or bookmark write."
+    },
+    "render:profile": {
+      "template": "6-general/profile.html",
+      "checks": {
+        "no_bom_or_mojibake": false,
+        "doctype_first": false,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "ef bb bf 3c 21 44 4f 43 54 59 50 45 20 68 74 6d 6c 3e 0a 3c 68 74 6d 6c",
+      "policy": "Fictional context in memory only; no live account, preference or bookmark write."
+    },
+    "render:survey": {
+      "template": "auth/survey.html",
+      "checks": {
+        "no_bom_or_mojibake": true,
+        "doctype_first": true,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "0a 0a 0a 3c 21 64 6f 63 74 79 70 65 20 68 74 6d 6c 3e 0a 3c 68 74 6d 6c",
+      "policy": "Fictional context in memory only; no live account, preference or bookmark write."
+    },
+    "render:system-error": {
+      "template": "system_error.html",
+      "checks": {
+        "no_bom_or_mojibake": false,
+        "doctype_first": false,
+        "single_structure": true,
+        "head_before_body": true,
+        "metadata_title_styles_in_head": true,
+        "utf8_metadata": true
+      },
+      "prefix_hex": "ef bb bf ef bb bf 3c 21 44 4f 43 54 59 50 45 20 68 74 6d 6c 3e 0a 3c 68",
+      "policy": "Fictional context in memory only; no live account, preference or bookmark write."
+    }
+  },
+  "browser": {
+    "1366 /dashboard": {
+      "standards": false,
+      "doctype": false,
+      "structure": true,
+      "noMarker": false,
+      "noStrayBodyText": false,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <p class=\"dash-eyebrow\">Welcome to SatisBank</p>\n        \n        <p>Find the Right Bank for Your Needs</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item active\">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"bank-info-submenu\" aria-expanded=\"false\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu collapsed\">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "1366 /comparison": {
+      "standards": true,
+      "doctype": true,
+      "structure": true,
+      "noMarker": true,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1>Comparison</h1>\n        \n        <p>Find the Right Bank for Your Needs</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item active\">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"bank-info-submenu\" aria-expanded=\"false\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu collapsed\">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "1366 /analytics": {
+      "standards": true,
+      "doctype": true,
+      "structure": true,
+      "noMarker": true,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1>Analytics</h1>\n        \n        <p>Explore customer satisfaction, banking performance and research insights.</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item active\">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"bank-info-submenu\" aria-expanded=\"false\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu collapsed\">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "1366 /recommendations": {
+      "standards": false,
+      "doctype": false,
+      "structure": true,
+      "noMarker": false,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1>Recommendations</h1>\n        \n        <p>Find the Right Bank for Your Needs</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item active\">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"bank-info-submenu\" aria-expanded=\"false\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu collapsed\">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "1366 /bank-profile": {
+      "standards": true,
+      "doctype": true,
+      "structure": true,
+      "noMarker": true,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1>Bank Profile</h1>\n        \n        <p>Find the Right Bank for Your Needs</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row active-parent\">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button open\" data-target=\"bank-info-submenu\" aria-expanded=\"true\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu \">\n            <a href=\"/bank-profile\" class=\"sub-item active-submenu\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "1366 /nearby-banks": {
+      "standards": false,
+      "doctype": false,
+      "structure": true,
+      "noMarker": false,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1>Nearby Banks</h1>\n        \n        <p>Find the Right Bank for Your Needs</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row active-parent\">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button open\" data-target=\"bank-info-submenu\" aria-expanded=\"true\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu \">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item active-submenu\">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "1366 /how-it-works": {
+      "standards": true,
+      "doctype": true,
+      "structure": true,
+      "noMarker": true,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1>How It Works</h1>\n        \n        <p>Find the Right Bank for Your Needs</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"bank-info-submenu\" aria-expanded=\"false\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu collapsed\">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row active-parent\">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button open\" data-target=\"general-submenu\" aria-expanded=\"true\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu \">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item active-submenu\">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "1366 /help-support": {
+      "standards": false,
+      "doctype": false,
+      "structure": true,
+      "noMarker": false,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1></h1>\n        \n        <p></p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"bank-info-submenu\" aria-expanded=\"false\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu collapsed\">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "390 /dashboard": {
+      "standards": false,
+      "doctype": false,
+      "structure": true,
+      "noMarker": false,
+      "noStrayBodyText": false,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <p class=\"dash-eyebrow\">Welcome to SatisBank</p>\n        \n        <p>Find the Right Bank for Your Needs</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item active\">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"bank-info-submenu\" aria-expanded=\"false\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu collapsed\">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "390 /comparison": {
+      "standards": true,
+      "doctype": true,
+      "structure": true,
+      "noMarker": true,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1>Comparison</h1>\n        \n        <p>Find the Right Bank for Your Needs</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item active\">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"bank-info-submenu\" aria-expanded=\"false\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu collapsed\">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "390 /analytics": {
+      "standards": true,
+      "doctype": true,
+      "structure": true,
+      "noMarker": true,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1>Analytics</h1>\n        \n        <p>Explore customer satisfaction, banking performance and research insights.</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item active\">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"bank-info-submenu\" aria-expanded=\"false\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu collapsed\">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "390 /recommendations": {
+      "standards": false,
+      "doctype": false,
+      "structure": true,
+      "noMarker": false,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1>Recommendations</h1>\n        \n        <p>Find the Right Bank for Your Needs</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item active\">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"bank-info-submenu\" aria-expanded=\"false\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu collapsed\">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "390 /bank-profile": {
+      "standards": true,
+      "doctype": true,
+      "structure": true,
+      "noMarker": true,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1>Bank Profile</h1>\n        \n        <p>Find the Right Bank for Your Needs</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row active-parent\">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button open\" data-target=\"bank-info-submenu\" aria-expanded=\"true\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu \">\n            <a href=\"/bank-profile\" class=\"sub-item active-submenu\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "390 /nearby-banks": {
+      "standards": false,
+      "doctype": false,
+      "structure": true,
+      "noMarker": false,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1>Nearby Banks</h1>\n        \n        <p>Find the Right Bank for Your Needs</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row active-parent\">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button open\" data-target=\"bank-info-submenu\" aria-expanded=\"true\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu \">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item active-submenu\">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "390 /how-it-works": {
+      "standards": true,
+      "doctype": true,
+      "structure": true,
+      "noMarker": true,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1>How It Works</h1>\n        \n        <p>Find the Right Bank for Your Needs</p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"bank-info-submenu\" aria-expanded=\"false\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu collapsed\">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row active-parent\">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button open\" data-target=\"general-submenu\" aria-expanded=\"true\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu \">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item active-submenu\">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "390 /help-support": {
+      "standards": false,
+      "doctype": false,
+      "structure": true,
+      "noMarker": false,
+      "noStrayBodyText": true,
+      "header": true,
+      "sidebar": true,
+      "shell": [
+        {
+          "selector": ".top-header",
+          "html": "<header class=\"top-header\">\n    <div class=\"header-page-info\">\n        \n        <h1></h1>\n        \n        <p></p>\n    </div>\n\n    <div class=\"header-actions\">\n\n        <!-- Notifications -->\n        <div class=\"notification-wrapper\" id=\"notificationWrapper\">\n            <button type=\"button\" class=\"notification-btn\" id=\"notificationButton\" aria-label=\"Open notifications\" aria-expanded=\"false\" aria-controls=\"notificationMenu\">\n                <i class=\"ri-notification-3-line\" aria-hidden=\"true\"></i>\n\n            </button>\n\n            <section class=\"notification-menu\" id=\"notificationMenu\" aria-label=\"Notifications\">\n                <div class=\"notification-menu-header\">\n                    <h2>Notifications</h2>\n                </div>\n\n                <p class=\"notification-description\">No notifications are available.</p>\n\n\n            </section>\n        </div>\n\n        <!-- Profile shortcut -->\n        <a href=\"/profile\" class=\"profile-chip\" aria-label=\"Open profile\">\n            <img src=\"/static/images/profile1.png\" alt=\"Profile photo\" class=\"profile-avatar\">\n            <span>Guest</span>\n        </a>\n    </div>\n</header>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(17, 24, 39)"
+        },
+        {
+          "selector": ".sidebar",
+          "html": "<div class=\"sidebar\">\n\n    <!-- Logo -->\n    <div class=\"logo-container\">\n        <img src=\"/static/images/logo2.png\" alt=\"DeFaketive logo\" class=\"logo-image\">\n    </div>\n\n    <nav class=\"nav-menu\">\n\n        <!-- Dashboard -->\n        <a href=\"/dashboard\" class=\"nav-item \">\n            <i class=\"ri-home-5-line\"></i>\n            <span>Dashboard</span>\n        </a>\n\n\n        <!-- Comparison -->\n        <a href=\"/comparison\" class=\"nav-item \">\n            <i class=\"ri-scales-3-line\"></i>\n            <span>Comparison</span>\n        </a>\n\n        \n        <!-- Analytics -->\n        <a href=\"/analytics\" class=\"nav-item \">\n            <i class=\"ri-bar-chart-line\"></i>\n            <span>Analytics</span>\n        </a>\n\n\n        <!-- Recommendations -->\n        <a href=\"/recommendations\" class=\"nav-item \">\n            <i class=\"ri-lightbulb-line\"></i>\n            <span>Recommendations</span>\n        </a>\n\n\n        <!-- Bank Information -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/bank-profile\" class=\"menu-link\">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Information</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"bank-info-submenu\" aria-expanded=\"false\" aria-label=\"Toggle Bank Information submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"bank-info-submenu\" class=\"submenu collapsed\">\n            <a href=\"/bank-profile\" class=\"sub-item \">\n                <i class=\"ri-bank-line\"></i>\n                <span>Bank Profile</span>\n            </a>\n\n            <a href=\"/nearby-banks\" class=\"sub-item \">\n                <i class=\"ri-map-pin-line\"></i>\n                <span>Nearby Banks</span>\n            </a>\n        </div>\n\n\n        <!-- General -->\n        <div class=\"nav-item menu-title dropdown-row \">\n            <a href=\"/save-banks\" class=\"menu-link\">\n                <i class=\"ri-file-text-line\"></i>\n                <span>General</span>\n            </a>\n\n            <button type=\"button\" class=\"dropdown-toggle arrow-button \" data-target=\"general-submenu\" aria-expanded=\"false\" aria-label=\"Toggle General submenu\">\n                <i class=\"ri-arrow-drop-down-line arrow\"></i>\n            </button>\n        </div>\n\n        <div id=\"general-submenu\" class=\"submenu collapsed\">\n            <a href=\"/save-banks\" class=\"sub-item \">\n                <i class=\"ri-bookmark-fill\"></i>\n                <span>Save Banks</span>\n            </a>\n\n            <a href=\"/profile\" class=\"sub-item \">\n                <i class=\"ri-user-line\"></i>\n                <span>Profile</span>\n            </a>\n\n            <a href=\"/how-it-works\" class=\"sub-item \">\n                <i class=\"ri-question-line\"></i>\n                <span>How It Works</span>\n            </a>\n        </div>\n\n\n\n    </nav>\n\n\n    <!-- Help Center -->\n    <div class=\"help-card\">\n        <div class=\"help-top\">\n            <div class=\"help-icon\">\n                <i class=\"ri-customer-service-line\"></i>\n            </div>\n\n            <div class=\"help-content\">\n                <h3>Need Help?</h3>\n                <p>Visit our Help Center or contact support.</p>\n            </div>\n        </div>\n\n        <a href=\"/help-support\" class=\"help-btn\">\n            <span>Go to Help Center</span>\n        \n        </a>\n    </div>\n\n\n    <!-- Logout -->\n    <div class=\"logout-container\">\n        <a href=\"/logout\" class=\"logout-btn\">\n            <i class=\"ri-logout-circle-r-line\"></i>\n            <span>Logout</span>\n        </a>\n    </div>\n\n</div>",
+          "font": "Inter, Arial, Helvetica, sans-serif",
+          "background": "rgb(247, 249, 252)",
+          "color": "rgb(255, 255, 255)"
+        }
+      ]
+    }
+  },
+  "policy": "GET-only requests and in-memory fictional template contexts. No database or dataset writes."
+}

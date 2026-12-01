@@ -1,0 +1,449 @@
+{
+  "demo_labels": {
+    "sb_demo_responses": [
+      [
+        "DEMO ONLY",
+        "SYNTHETIC",
+        150
+      ]
+    ],
+    "sb_demo_metrics": [
+      [
+        "DEMO ONLY",
+        "SYNTHETIC",
+        150
+      ]
+    ],
+    "sb_demo_reviews": [
+      [
+        "DEMO ONLY",
+        "SYNTHETIC",
+        130
+      ]
+    ]
+  },
+  "demo_bank_coverage": {
+    "sb_demo_responses": [
+      49,
+      "0"
+    ],
+    "sb_demo_reviews": [
+      49,
+      "0"
+    ]
+  },
+  "branches": {
+    "Staged": 207,
+    "WithCoordinates": "0",
+    "CoordinateRangeValid": null,
+    "BankIdentities": 43
+  },
+  "source_registry": [
+    {
+      "dataset_id": "SERVICES_PRODUCTS_PHASE08",
+      "source_path": "datasets/07_Final_Dataset/database_ready/stage_payload.csv",
+      "readiness_status": "STAGING ONLY",
+      "data_class": "BANKING",
+      "expected_rows": 1943
+    },
+    {
+      "dataset_id": "cleaned/bank_master_and_scope/bank_classification.csv",
+      "source_path": "cleaned/bank_master_and_scope/bank_classification.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 49
+    },
+    {
+      "dataset_id": "cleaned/bank_master_and_scope/bank_master.csv",
+      "source_path": "cleaned/bank_master_and_scope/bank_master.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 49
+    },
+    {
+      "dataset_id": "cleaned/bank_master_and_scope/bank_official_profiles.csv",
+      "source_path": "cleaned/bank_master_and_scope/bank_official_profiles.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 49
+    },
+    {
+      "dataset_id": "cleaned/bank_master_and_scope/branch_presence_matrix.csv",
+      "source_path": "cleaned/bank_master_and_scope/branch_presence_matrix.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 184
+    },
+    {
+      "dataset_id": "cleaned/bank_master_and_scope/digital_bank_coverage.csv",
+      "source_path": "cleaned/bank_master_and_scope/digital_bank_coverage.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 6
+    },
+    {
+      "dataset_id": "cleaned/bank_master_and_scope/operating_license_verification.csv",
+      "source_path": "cleaned/bank_master_and_scope/operating_license_verification.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 49
+    },
+    {
+      "dataset_id": "cleaned/bank_master_and_scope/pangasinan_geographic_coverage.csv",
+      "source_path": "cleaned/bank_master_and_scope/pangasinan_geographic_coverage.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 48
+    },
+    {
+      "dataset_id": "cleaned/bank_master_and_scope/reference/d001_d006_completion.csv",
+      "source_path": "cleaned/bank_master_and_scope/reference/d001_d006_completion.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 22
+    },
+    {
+      "dataset_id": "cleaned/bank_master_and_scope/reference/data_quality_report.csv",
+      "source_path": "cleaned/bank_master_and_scope/reference/data_quality_report.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 12
+    },
+    {
+      "dataset_id": "cleaned/bank_master_and_scope/reference/sources_references.csv",
+      "source_path": "cleaned/bank_master_and_scope/reference/sources_references.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 15
+    },
+    {
+      "dataset_id": "cleaned/branches_and_locations/branch_candidates.csv",
+      "source_path": "cleaned/branches_and_locations/branch_candidates.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 207
+    },
+    {
+      "dataset_id": "cleaned/branches_and_locations/locality_evidence.csv",
+      "source_path": "cleaned/branches_and_locations/locality_evidence.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 184
+    },
+    {
+      "dataset_id": "cleaned/branches_and_locations/reference/completion.csv",
+      "source_path": "cleaned/branches_and_locations/reference/completion.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 5
+    },
+    {
+      "dataset_id": "cleaned/branches_and_locations/reference/map_requirements.csv",
+      "source_path": "cleaned/branches_and_locations/reference/map_requirements.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 6
+    },
+    {
+      "dataset_id": "cleaned/branches_and_locations/reference/sources_and_qa.csv",
+      "source_path": "cleaned/branches_and_locations/reference/sources_and_qa.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 11
+    },
+    {
+      "dataset_id": "cleaned/customer_satisfaction/quarantined/Unverified_Metrics.csv",
+      "source_path": "cleaned/customer_satisfaction/quarantined/Unverified_Metrics.csv",
+      "readiness_status": "QUARANTINED",
+      "data_class": "QUARANTINED",
+      "expected_rows": 150
+    },
+    {
+      "dataset_id": "cleaned/customer_satisfaction/quarantined/Unverified_Responses.csv",
+      "source_path": "cleaned/customer_satisfaction/quarantined/Unverified_Responses.csv",
+      "readiness_status": "QUARANTINED",
+      "data_class": "QUARANTINED",
+      "expected_rows": 150
+    },
+    {
+      "dataset_id": "cleaned/customer_satisfaction/quarantined/Unverified_Reviews.csv",
+      "source_path": "cleaned/customer_satisfaction/quarantined/Unverified_Reviews.csv",
+      "readiness_status": "QUARANTINED",
+      "data_class": "QUARANTINED",
+      "expected_rows": 130
+    },
+    {
+      "dataset_id": "cleaned/customer_satisfaction/reference/Ethics_and_Privacy.csv",
+      "source_path": "cleaned/customer_satisfaction/reference/Ethics_and_Privacy.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 7
+    },
+    {
+      "dataset_id": "cleaned/customer_satisfaction/reference/Provenance_Checks.csv",
+      "source_path": "cleaned/customer_satisfaction/reference/Provenance_Checks.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 19
+    },
+    {
+      "dataset_id": "cleaned/customer_satisfaction/reference/Questionnaire.csv",
+      "source_path": "cleaned/customer_satisfaction/reference/Questionnaire.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 20
+    },
+    {
+      "dataset_id": "cleaned/customer_satisfaction/reference/README.csv",
+      "source_path": "cleaned/customer_satisfaction/reference/README.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 16
+    },
+    {
+      "dataset_id": "cleaned/customer_satisfaction/synthetic_demo/Synthetic_Metrics.csv",
+      "source_path": "cleaned/customer_satisfaction/synthetic_demo/Synthetic_Metrics.csv",
+      "readiness_status": "DEMO ONLY",
+      "data_class": "SYNTHETIC",
+      "expected_rows": 150
+    },
+    {
+      "dataset_id": "cleaned/customer_satisfaction/synthetic_demo/Synthetic_Responses.csv",
+      "source_path": "cleaned/customer_satisfaction/synthetic_demo/Synthetic_Responses.csv",
+      "readiness_status": "DEMO ONLY",
+      "data_class": "SYNTHETIC",
+      "expected_rows": 150
+    },
+    {
+      "dataset_id": "cleaned/customer_satisfaction/synthetic_demo/Synthetic_Reviews.csv",
+      "source_path": "cleaned/customer_satisfaction/synthetic_demo/Synthetic_Reviews.csv",
+      "readiness_status": "DEMO ONLY",
+      "data_class": "SYNTHETIC",
+      "expected_rows": 130
+    },
+    {
+      "dataset_id": "cleaned/interest_rates_and_fees/fees_and_balances.csv",
+      "source_path": "cleaned/interest_rates_and_fees/fees_and_balances.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 96
+    },
+    {
+      "dataset_id": "cleaned/interest_rates_and_fees/interest_rates.csv",
+      "source_path": "cleaned/interest_rates_and_fees/interest_rates.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 362
+    },
+    {
+      "dataset_id": "cleaned/onboarding_mappings/bank_id_crosswalk.csv",
+      "source_path": "cleaned/onboarding_mappings/bank_id_crosswalk.csv",
+      "readiness_status": "STAGING ONLY",
+      "data_class": "BANKING",
+      "expected_rows": 44
+    },
+    {
+      "dataset_id": "cleaned/onboarding_mappings/onboarding_option_mappings.csv",
+      "source_path": "cleaned/onboarding_mappings/onboarding_option_mappings.csv",
+      "readiness_status": "STAGING ONLY",
+      "data_class": "BANKING",
+      "expected_rows": 127
+    },
+    {
+      "dataset_id": "cleaned/secondary_data/BSP_Secondary_Data.csv",
+      "source_path": "cleaned/secondary_data/BSP_Secondary_Data.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "SECONDARY",
+      "expected_rows": 10
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/bank_coverage.csv",
+      "source_path": "cleaned/services_and_products/bank_coverage.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 49
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/bank_service_evidence.csv",
+      "source_path": "cleaned/services_and_products/bank_service_evidence.csv",
+      "readiness_status": "STAGING ONLY",
+      "data_class": "BANKING",
+      "expected_rows": 1421
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/loan_product_details.csv",
+      "source_path": "cleaned/services_and_products/loan_product_details.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 69
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/loan_types.csv",
+      "source_path": "cleaned/services_and_products/loan_types.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 49
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/pangasinan_lgu_matrix.csv",
+      "source_path": "cleaned/services_and_products/pangasinan_lgu_matrix.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 184
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/pangasinan_lgu_summary.csv",
+      "source_path": "cleaned/services_and_products/pangasinan_lgu_summary.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 48
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/product_catalog.csv",
+      "source_path": "cleaned/services_and_products/product_catalog.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 47
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/product_mapping_crosswalk.csv",
+      "source_path": "cleaned/services_and_products/product_mapping_crosswalk.csv",
+      "readiness_status": "STAGING ONLY",
+      "data_class": "BANKING",
+      "expected_rows": 505
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/reference/change_log.csv",
+      "source_path": "cleaned/services_and_products/reference/change_log.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 23
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/reference/completion.csv",
+      "source_path": "cleaned/services_and_products/reference/completion.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 7
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/reference/data_dictionary.csv",
+      "source_path": "cleaned/services_and_products/reference/data_dictionary.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 9
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/reference/data_quality_summary.csv",
+      "source_path": "cleaned/services_and_products/reference/data_quality_summary.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 16
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/reference/historical_offers.csv",
+      "source_path": "cleaned/services_and_products/reference/historical_offers.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 5
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/reference/newly_collected_raw_data.csv",
+      "source_path": "cleaned/services_and_products/reference/newly_collected_raw_data.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 16
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/reference/raw_earlier_rates.csv",
+      "source_path": "cleaned/services_and_products/reference/raw_earlier_rates.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 337
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/reference/raw_earlier_services.csv",
+      "source_path": "cleaned/services_and_products/reference/raw_earlier_services.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 44
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/reference/raw_updated_rates.csv",
+      "source_path": "cleaned/services_and_products/reference/raw_updated_rates.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 336
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/reference/raw_updated_services.csv",
+      "source_path": "cleaned/services_and_products/reference/raw_updated_services.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 43
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/reference/source_provenance.csv",
+      "source_path": "cleaned/services_and_products/reference/source_provenance.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 205
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/reference/validation.csv",
+      "source_path": "cleaned/services_and_products/reference/validation.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 166
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/service_aliases.csv",
+      "source_path": "cleaned/services_and_products/service_aliases.csv",
+      "readiness_status": "READY FOR IMPORT",
+      "data_class": "CONTROLLED",
+      "expected_rows": 42
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/service_availability.csv",
+      "source_path": "cleaned/services_and_products/service_availability.csv",
+      "readiness_status": "NEEDS VERIFICATION",
+      "data_class": "BANKING",
+      "expected_rows": 49
+    },
+    {
+      "dataset_id": "cleaned/services_and_products/service_taxonomy.csv",
+      "source_path": "cleaned/services_and_products/service_taxonomy.csv",
+      "readiness_status": "READY FOR IMPORT",
+      "data_class": "CONTROLLED",
+      "expected_rows": 17
+    },
+    {
+      "dataset_id": "metadata/data_dictionary.csv",
+      "source_path": "metadata/data_dictionary.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 612
+    },
+    {
+      "dataset_id": "metadata/data_quality_report.csv",
+      "source_path": "metadata/data_quality_report.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 47
+    },
+    {
+      "dataset_id": "metadata/dataset_manifest.csv",
+      "source_path": "metadata/dataset_manifest.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 47
+    },
+    {
+      "dataset_id": "metadata/sources_and_references.csv",
+      "source_path": "metadata/sources_and_references.csv",
+      "readiness_status": "REFERENCE ONLY",
+      "data_class": "REFERENCE",
+      "expected_rows": 3423
+    }
+  ]
+}

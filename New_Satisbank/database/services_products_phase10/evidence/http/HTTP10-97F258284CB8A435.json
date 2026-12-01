@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.bpi.com.ph/personal/loans/housing-loan",
+  "Bank_IDs": [
+    "SB-009"
+  ],
+  "Source_Keys": [
+    "P4|S4-97F258284CB8"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "e04f84aae8a6865326e90252ef918ad8ab41e504f8e73ae031091388647f6eac"
+  ],
+  "Evidence_ID": "HTTP10-97F258284CB8A435",
+  "Access_UTC": "2026-11-29T10:28:11.429150+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bpi.com.ph/personal/loans/housing-loan",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sat, 28 Nov 2026 17:35:34 GMT",
+  "HTTP_ETag": "\"4ebc5-661599aa5220b\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-97F258284CB8A435.html",
+  "Archive_SHA256": "e04f84aae8a6865326e90252ef918ad8ab41e504f8e73ae031091388647f6eac",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-97F258284CB8A435.txt",
+  "Text_SHA256": "f4c3c08af0255898b101ed8052dabd36be690405857065856168b9725b1d58ea",
+  "Bytes": 322501,
+  "Text_Characters": 8364,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

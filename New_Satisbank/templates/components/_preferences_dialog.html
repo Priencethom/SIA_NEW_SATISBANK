@@ -1,0 +1,9 @@
+{# Questionnaire markup is fetched from the existing survey route, never duplicated. #}
+{% if session.get('user_id') %}
+<dialog class="ui-dialog ui-preferences-dialog" data-preferences-dialog aria-labelledby="preferences-dialog-title" aria-describedby="preferences-dialog-description">
+<div class="ui-dialog-heading"><div><h2 id="preferences-dialog-title">Update Banking Preferences</h2><p id="preferences-dialog-description">Review your saved answers. Changes apply to your personalized recommendations.</p></div><button type="button" class="ui-icon-button" data-preferences-close aria-label="Close banking preferences">&times;</button></div>
+<div class="ui-questionnaire survey-content" data-preferences-content></div>
+<p class="ui-dialog-status" data-preferences-status role="status" aria-live="polite"></p>
+<div class="ui-dialog-footer"><button type="button" class="ui-button ui-secondary" data-preferences-close>Cancel</button></div>
+</dialog>
+{% endif %}

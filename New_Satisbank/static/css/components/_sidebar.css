@@ -1,0 +1,383 @@
+/* Sidebar palette and container. Keep the existing desktop width and flex layout. */
+.sidebar {
+    --sidebar-blue: #0052CC;
+    --sidebar-canvas: #F4F6FA;
+    --sidebar-white: #FFFFFF;
+    --sidebar-text: #1E293B;
+    --sidebar-muted: #64748B;
+    --sidebar-soft-blue: #E8F0FF;
+    --sidebar-border: #E2E8F0;
+    --sidebar-raised: 4px 4px 10px rgba(148, 163, 184, 0.16),
+        -3px -3px 8px rgba(255, 255, 255, 0.85);
+    --sidebar-inset: inset 2px 2px 5px rgba(148, 163, 184, 0.12),
+        inset -2px -2px 5px rgba(255, 255, 255, 0.85);
+
+    width: 240px;
+    height: 100vh;
+    flex: 0 0 240px;
+    min-height: 0;
+    padding: 20px 14px;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    overflow-y: auto;
+    color: var(--sidebar-text);
+    background: var(--sidebar-canvas);
+    border-right: 1px solid var(--sidebar-border);
+    box-shadow: 4px 0 14px rgba(148, 163, 184, 0.10);
+    scrollbar-width: thin;
+    scrollbar-color: #CBD5E1 var(--sidebar-canvas);
+}
+
+.sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    border-radius: 6px;
+    background: #CBD5E1;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: var(--sidebar-canvas);
+}
+
+/* Original branding: unfiltered image, natural aspect ratio, no decorative surface. */
+.sidebar .logo-container {
+    width: 100%;
+    flex-shrink: 0;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.sidebar .logo-image {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Navigation grows without squeezing the bottom section over expanded menus. */
+.sidebar .nav-menu {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar .nav-item,
+.sidebar .sub-item,
+.sidebar .logout-btn {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 12px;
+    color: var(--sidebar-text);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    text-decoration: none;
+    transition: background-color 180ms ease, color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+.sidebar .nav-item {
+    flex-shrink: 0;
+    padding: 10px 12px;
+    background: transparent;
+}
+
+.sidebar .nav-item > i:first-child,
+.sidebar .menu-link > i,
+.sidebar .sub-item > i,
+.sidebar .logout-btn > i {
+    flex: 0 0 20px;
+    width: 20px;
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: currentColor;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.sidebar .nav-item > span,
+.sidebar .menu-link > span,
+.sidebar .sub-item > span,
+.sidebar .logout-btn > span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Neutral items gain a white raised surface without moving or resizing. */
+.sidebar a.nav-item:not(.active):is(:hover, :focus-visible),
+.sidebar .sub-item:not(.active-submenu):is(:hover, :focus-visible) {
+    color: var(--sidebar-blue);
+    background: var(--sidebar-white);
+    box-shadow: var(--sidebar-raised);
+}
+
+.sidebar .nav-item.active,
+.sidebar .sub-item.active-submenu {
+    color: var(--sidebar-white);
+    background: var(--sidebar-blue);
+    box-shadow: 3px 3px 8px rgba(0, 82, 204, 0.22),
+        -2px -2px 6px rgba(255, 255, 255, 0.70);
+}
+
+.sidebar .nav-item.active:is(:hover, :focus-visible),
+.sidebar .sub-item.active-submenu:is(:hover, :focus-visible) {
+    color: var(--sidebar-white);
+    background: var(--sidebar-blue);
+    box-shadow: var(--sidebar-inset);
+}
+
+/* Existing split parent link / disclosure button and existing open/collapsed classes. */
+.sidebar .menu-title {
+    width: 100%;
+    border: 0;
+    text-align: left;
+    font-family: inherit;
+}
+
+.sidebar .dropdown-row {
+    padding: 0;
+    gap: 0;
+    align-items: stretch;
+}
+
+.sidebar .menu-link {
+    flex: 1;
+    min-width: 0;
+    min-height: 44px;
+    padding: 10px 0 10px 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: 12px 0 0 12px;
+    color: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    transition: background-color 180ms ease, color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+.sidebar .dropdown-row.active-parent,
+.sidebar .dropdown-row:has(.dropdown-toggle.open) {
+    color: var(--sidebar-blue);
+    background: var(--sidebar-soft-blue);
+}
+
+.sidebar .menu-link:is(:hover, :focus-visible),
+.sidebar .arrow-button:is(:hover, :focus-visible) {
+    color: var(--sidebar-blue);
+    background: var(--sidebar-white);
+    box-shadow: var(--sidebar-raised);
+}
+
+.sidebar .arrow-button {
+    flex: 0 0 40px;
+    width: 40px;
+    min-height: 44px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0 12px 12px 0;
+    background: transparent;
+    color: var(--sidebar-muted);
+    transition: background-color 180ms ease, color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+.sidebar .arrow-button > .ri-arrow-drop-down-line.arrow {
+    width: 24px;
+    height: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: currentColor;
+    font-size: 26px;
+    line-height: 1;
+    transform: rotate(0deg);
+    transform-origin: center;
+    transition: transform 180ms ease;
+}
+
+.sidebar .dropdown-toggle.open > .ri-arrow-drop-down-line.arrow {
+    transform: rotate(180deg);
+}
+
+.sidebar .submenu {
+    margin: 0 0 4px 12px;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    border-radius: 12px;
+    background: var(--sidebar-canvas);
+    box-shadow: var(--sidebar-inset);
+}
+
+.sidebar .submenu.collapsed {
+    display: none;
+}
+
+.sidebar .sub-item {
+    flex-shrink: 0;
+    min-height: 40px;
+    padding: 9px 10px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.sidebar .sub-item > i {
+    font-size: 18px;
+}
+
+/* White Help card; keep the existing raised headset placement and actual link. */
+.sidebar .help-card {
+    position: relative;
+    flex-shrink: 0;
+    margin: 36px 2px 14px;
+    padding: 30px 12px 14px;
+    border: 1px solid var(--sidebar-border);
+    border-radius: 16px;
+    background: var(--sidebar-white);
+    box-shadow: var(--sidebar-raised);
+    text-align: center;
+}
+
+.sidebar .help-top {
+    display: block;
+}
+
+.sidebar .help-icon {
+    position: absolute;
+    top: -22px;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--sidebar-white);
+    border-radius: 50%;
+    background: var(--sidebar-soft-blue);
+    color: var(--sidebar-blue);
+    box-shadow: var(--sidebar-raised);
+    transform: translateX(-50%);
+}
+
+.sidebar .help-icon i {
+    color: currentColor;
+    font-size: 28px;
+    line-height: 1;
+}
+
+.sidebar .help-content h3 {
+    margin: 0 0 6px;
+    color: var(--sidebar-text);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+.sidebar .help-content p {
+    max-width: 165px;
+    margin: 0 auto 12px;
+    color: var(--sidebar-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.sidebar .help-btn {
+    width: 100%;
+    min-height: 38px;
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 10px;
+    background: var(--sidebar-blue);
+    color: var(--sidebar-white);
+    box-shadow: 3px 3px 8px rgba(0, 82, 204, 0.18);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 20px;
+    transition: box-shadow 180ms ease;
+}
+
+.sidebar .help-btn:is(:hover, :focus-visible) {
+    box-shadow: 4px 4px 10px rgba(0, 82, 204, 0.24),
+        -2px -2px 6px rgba(255, 255, 255, 0.85);
+}
+
+.sidebar .help-btn:active {
+    box-shadow: var(--sidebar-inset);
+}
+
+/* Existing bottom Logout action stays visibly distinct, with no solid red surface. */
+.sidebar .logout-container {
+    flex-shrink: 0;
+    margin-top: 0;
+    padding-top: 12px;
+    border-top: 1px solid var(--sidebar-border);
+}
+
+.sidebar .logout-btn {
+    padding: 10px 12px;
+    color: #DC2626;
+    background: transparent;
+}
+
+.sidebar .logout-btn:is(:hover, :focus-visible) {
+    color: #DC2626;
+    background: #FEF2F2;
+}
+
+/* Keep focus rings inside the scrollable sidebar so overflow cannot clip them. */
+.sidebar :is(a, button):focus-visible {
+    outline: 2px solid var(--sidebar-blue);
+    outline-offset: -2px;
+}
+
+.sidebar :is(.nav-item.active, .active-submenu, .help-btn):focus-visible {
+    outline-color: var(--sidebar-white);
+    outline-offset: -4px;
+}
+
+/* Match the existing <=800px wrapped navigation; no new drawer or toggle. */
+@media (max-width: 800px) {
+    .sidebar .logo-image {
+        max-width: 150px;
+    }
+
+    .sidebar .nav-menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+
+    .sidebar .submenu {
+        flex-basis: 100%;
+        margin-left: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sidebar .nav-item,
+    .sidebar .sub-item,
+    .sidebar .logout-btn,
+    .sidebar .menu-link,
+    .sidebar .arrow-button,
+    .sidebar .arrow-button > .ri-arrow-drop-down-line.arrow,
+    .sidebar .help-btn {
+        transition: none;
+    }
+}

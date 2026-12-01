@@ -1,0 +1,295 @@
+C1: BPI Foreign Currency Time Deposit
+C2: Grow your foreign currency and safekeep your funds with a passbook or enjoy higher returns with time deposit.
+C3: Australian dollar
+C4: British pound
+C5: Canadian dollar
+C6: Chinese yuan
+C7: Hong Kong dollar
+C8: US dollar
+C9: Australian dollar
+C10: Required minimum term
+C11: 35
+C12: days
+C13: Required initial deposit
+C14: AUD
+C15: 1,000
+C16: Required balance to earn interest
+C17: AUD
+C18: 1,000
+C19: Interest rate
+C20: Varies*
+C21: p.a.
+C22: Interest rates
+C23: Amount (Australian Dollar)
+C24: 35 days
+C25: 63 days
+C26: 91 days
+C27: 182 days
+C28: 365 days
+C29: 2 years
+C30: $ 1,000 - $ 9,999
+C31: 0.000%
+C32: 0.000%
+C33: 0.000%
+C34: 0.000%
+C35: 0.000%
+C36: 0.000%
+C37: $ 10,000 - $ 49,999
+C38: 0.000%
+C39: 0.000%
+C40: 0.000%
+C41: 0.000%
+C42: 0.000%
+C43: 0.000%
+C44: $ 50,000 - $ 99,999
+C45: 0.000%
+C46: 0.000%
+C47: 0.000%
+C48: 0.000%
+C49: 0.000%
+C50: 0.000%
+C51: $ 100,000 and above
+C52: 0.125%
+C53: 0.125%
+C54: 0.125%
+C55: 0.125%
+C56: 0.125%
+C57: Interest earnings will be subject to the applicable final withholding tax rate as prescribed by law.
+C58: British pound
+C59: Required minimum term
+C60: 35
+C61: days
+C62: Required initial deposit
+C63: GBP
+C64: 50,000
+C65: Required balance to earn interest
+C66: GBP
+C67: 50,000
+C68: Interest rate
+C69: Varies*
+C70: p.a.
+C71: Interest rates
+C72: Amount (British Pound)
+C73: 35 days
+C74: 63 days
+C75: 91 days
+C76: 182 days
+C77: 365 days
+C78: 2 years
+C79: £ 1,000 -  £ 9,999
+C80: 0.000%
+C81: 0.000%
+C82: 0.000%
+C83: 0.000%
+C84: 0.000%
+C85: 0.000%
+C86: £ 10,000 - £ 49,999
+C87: 0.000%
+C88: 0.000%
+C89: 0.000%
+C90: 0.000%
+C91: 0.000%
+C92: 0.000%
+C93: £ 50,000 - £ 99,999
+C94: 0.000%
+C95: 0.000%
+C96: 0.000%
+C97: 0.000%
+C98: 0.000%
+C99: 0.000%
+C100: £ 100,000 and above
+C101: 0.125%
+C102: 0.125%
+C103: 0.125%
+C104: 0.125%
+C105: 0.125%
+C106: 0.125%
+C107: Interest earnings will be subject to the applicable final withholding tax rate as prescribed by law.
+C108: Canadian dollar
+C109: Required minimum term
+C110: 35
+C111: days
+C112: Required initial deposit
+C113: CAD
+C114: 1,000
+C115: Required balance to earn interest
+C116: CAD
+C117: 1,000
+C118: Interest rate
+C119: Varies*
+C120: p.a.
+C121: Interest rates
+C122: Amount (Canadian Dollar)
+C123: 35 days
+C124: 63 days
+C125: 91 days
+C126: 182 days
+C127: 365 days
+C128: 2 years
+C129: $ 1,000 - $ 9,999
+C130: 0.000%
+C131: 0.000%
+C132: 0.000%
+C133: 0.000%
+C134: 0.000%
+C135: 0.000%
+C136: $ 10,000 - $ 49,999
+C137: 0.000%
+C138: 0.000%
+C139: 0.000%
+C140: 0.000%
+C141: 0.000%
+C142: 0.000%
+C143: $ 50,000 - $ 99,999
+C144: 0.000%
+C145: 0.000%
+C146: 0.000%
+C147: 0.000%
+C148: 0.000%
+C149: 0.000%
+C150: $ 100,000 and above
+C151: 0.050%
+C152: 0.050%
+C153: 0.050%
+C154: 0.050%
+C155: 0.050%
+C156: 0.050%
+C157: Interest earnings will be subject to the applicable final withholding tax rate as prescribed by law.
+C158: Chinese yuan
+C159: Required minimum term
+C160: 35
+C161: days
+C162: Required initial deposit
+C163: CNY
+C164: 1,000
+C165: Required balance to earn interest
+C166: CNY
+C167: 1,000
+C168: Interest rate
+C169: Varies*
+C170: p.a.
+C171: Interest rates
+C172: Amount (Chinese Yuan)
+C173: 35 days
+C174: 63 days
+C175: 91 days
+C176: 182 days
+C177: 365 days
+C178: 2 years
+C179: ¥ 1,000 - ¥ 9,999
+C180: 0.000%
+C181: 0.000%
+C182: 0.000%
+C183: 0.000%
+C184: 0.000%
+C185: 0.000%
+C186: ¥ 10,000 - ¥ 49,999
+C187: 0.000%
+C188: 0.000%
+C189: 0.000%
+C190: 0.000%
+C191: 0.000%
+C192: 0.000%
+C193: ¥ 50,000 - ¥ 99,999
+C194: 0.000%
+C195: 0.000%
+C196: 0.000%
+C197: 0.000%
+C198: 0.000%
+C199: 0.000%
+C200: ¥ 100,000 and above
+C201: 0.050%
+C202: 0.050%
+C203: 0.050%
+C204: 0.050%
+C205: 0.050%
+C206: 0.050%
+C207: Interest earnings will be subject to the applicable final withholding tax rate as prescribed by law.
+C208: Hong Kong dollar
+C209: Required minimum term
+C210: 35
+C211: days
+C212: Required initial deposit
+C213: HKD
+C214: 1,000
+C215: Required balance to earn interest
+C216: HKD
+C217: 1,000
+C218: Interest rate
+C219: Varies*
+C220: p.a.
+C221: Interest rates
+C222: Amount (Hong Kong Dollar)
+C223: 35 days
+C224: 63 days
+C225: 91 days
+C226: 182 days
+C227: 365 days
+C228: 2 years
+C229: $ 1,000 - $ 9,999
+C230: 0.000%
+C231: 0.000%
+C232: 0.000%
+C233: 0.000%
+C234: 0.000%
+C235: 0.000%
+C236: $ 10,000 - $ 49,999
+C237: 0.000%
+C238: 0.000%
+C239: 0.000%
+C240: 0.000%
+C241: 0.000%
+C242: 0.000%
+C243: $ 50,000 - $ 99,999
+C244: 0.000%
+C245: 0.000%
+C246: 0.000%
+C247: 0.000%
+C248: 0.000%
+C249: 0.000%
+C250: $ 100,000 and above
+C251: 0.050%
+C252: 0.050%
+C253: 0.050%
+C254: 0.050%
+C255: 0.050%
+C256: 0.050%
+C257: Interest earnings will be subject to the applicable final withholding tax rate as prescribed by law.
+C258: US dollar
+C259: Required minimum term
+C260: 35
+C261: days
+C262: Required initial deposit
+C263: USD
+C264: 1,000
+C265: Required balance to earn interest
+C266: USD
+C267: 1,000
+C268: Interest rate
+C269: Varies*
+C270: p.a.
+C271: Interest earnings will be subject to the applicable final withholding tax rate as prescribed by law.
+C272: Related Information
+C273: BPI Omnibus Terms and Conditions
+C274: Open a Foreign Currency Time deposit account
+C275: I don't have a BPI account
+C276: Check the requirements you need before you visit your nearest BPI branch.
+C277: LEARN MORE
+C278: I already have an existing BPI account
+C279: Visit a BPI branch near you.
+C280: Similar accounts you might be interested in
+C281: Plan Ahead Time Deposit
+C282: A five-year Peso time deposit with a fixed interest rate for the entire term, protecting you f
+C283: View details
+C284: Auto Renew Time Deposit
+C285: Earn more than a regular savings account with a time deposit that automatically renews your...
+C286: View details
+C287: Retail Treasury Bonds
+C288: Invest your money for 5 years in bonds and earn 4.875%* interest per year
+C289: View details
+C290: Customer Support
+C291: BPI
+C292: For inquiries and comments, please
+C293: send us a message
+C294: or call our 24-hour BPI Contact Center at (+632) 889-10000.
+C295: Back to top

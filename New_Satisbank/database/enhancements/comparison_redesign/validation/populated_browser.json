@@ -1,0 +1,25 @@
+{
+  "passed": 18,
+  "failed": 0,
+  "checks": {
+    "1920 no overflow": true,
+    "1920 grouped chart": true,
+    "1920 white surfaces": true,
+    "engine-supported best flag": true,
+    "engine-supported alternative flag": true,
+    "engine-supported less flag": true,
+    "1366 no overflow": true,
+    "1366 grouped chart": true,
+    "1366 white surfaces": true,
+    "768 no overflow": true,
+    "768 grouped chart": true,
+    "768 white surfaces": true,
+    "390 no overflow": true,
+    "390 grouped chart": true,
+    "390 white surfaces": true,
+    "360 no overflow": true,
+    "360 grouped chart": true,
+    "360 white surfaces": true
+  },
+  "notice": "Clearly labelled in-memory fictional fixtures; no live operational data."
+}

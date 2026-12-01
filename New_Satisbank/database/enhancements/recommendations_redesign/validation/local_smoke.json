@@ -1,0 +1,137 @@
+{
+  "passed": 78,
+  "failed": 0,
+  "checks": {
+    "5000 default HTTP 200": true,
+    "5000 default original 43 bank and 17 service choices": true,
+    "5000 default guest has no private preference summary": true,
+    "5000 default all thirteen requirements": true,
+    "5000 default no synthetic or invented recommended banks": true,
+    "5000 default no BOM or literal marker": true,
+    "5000 search HTTP 200": true,
+    "5000 search original 43 bank and 17 service choices": true,
+    "5000 search guest has no private preference summary": true,
+    "5000 search all thirteen requirements": true,
+    "5000 search no synthetic or invented recommended banks": true,
+    "5000 search no BOM or literal marker": true,
+    "5000 service HTTP 200": true,
+    "5000 service original 43 bank and 17 service choices": true,
+    "5000 service guest has no private preference summary": true,
+    "5000 service all thirteen requirements": true,
+    "5000 service no synthetic or invented recommended banks": true,
+    "5000 service no BOM or literal marker": true,
+    "5000 sort HTTP 200": true,
+    "5000 sort original 43 bank and 17 service choices": true,
+    "5000 sort guest has no private preference summary": true,
+    "5000 sort all thirteen requirements": true,
+    "5000 sort no synthetic or invented recommended banks": true,
+    "5000 sort no BOM or literal marker": true,
+    "5000 rating HTTP 200": true,
+    "5000 rating original 43 bank and 17 service choices": true,
+    "5000 rating guest has no private preference summary": true,
+    "5000 rating all thirteen requirements": true,
+    "5000 rating no synthetic or invented recommended banks": true,
+    "5000 rating no BOM or literal marker": true,
+    "5000 asset /static/js/recommendations.js": true,
+    "5000 asset /static/css/4-recommendations/recommendations.css": true,
+    "5000 asset /static/css/4-recommendations/bootstrap-grid.scoped.css": true,
+    "5000 preserved module /dashboard": true,
+    "5000 preserved module /comparison": true,
+    "5000 preserved module /analytics": true,
+    "5000 preserved module /bank-profile": true,
+    "5000 preserved module /nearby-banks": true,
+    "5000 preserved module /how-it-works": true,
+    "5001 default HTTP 200": true,
+    "5001 default original 43 bank and 17 service choices": true,
+    "5001 default guest has no private preference summary": true,
+    "5001 default all thirteen requirements": true,
+    "5001 default no synthetic or invented recommended banks": true,
+    "5001 default no BOM or literal marker": true,
+    "5001 search HTTP 200": true,
+    "5001 search original 43 bank and 17 service choices": true,
+    "5001 search guest has no private preference summary": true,
+    "5001 search all thirteen requirements": true,
+    "5001 search no synthetic or invented recommended banks": true,
+    "5001 search no BOM or literal marker": true,
+    "5001 service HTTP 200": true,
+    "5001 service original 43 bank and 17 service choices": true,
+    "5001 service guest has no private preference summary": true,
+    "5001 service all thirteen requirements": true,
+    "5001 service no synthetic or invented recommended banks": true,
+    "5001 service no BOM or literal marker": true,
+    "5001 sort HTTP 200": true,
+    "5001 sort original 43 bank and 17 service choices": true,
+    "5001 sort guest has no private preference summary": true,
+    "5001 sort all thirteen requirements": true,
+    "5001 sort no synthetic or invented recommended banks": true,
+    "5001 sort no BOM or literal marker": true,
+    "5001 rating HTTP 200": true,
+    "5001 rating original 43 bank and 17 service choices": true,
+    "5001 rating guest has no private preference summary": true,
+    "5001 rating all thirteen requirements": true,
+    "5001 rating no synthetic or invented recommended banks": true,
+    "5001 rating no BOM or literal marker": true,
+    "5001 asset /static/js/recommendations.js": true,
+    "5001 asset /static/css/4-recommendations/recommendations.css": true,
+    "5001 asset /static/css/4-recommendations/bootstrap-grid.scoped.css": true,
+    "5001 preserved module /dashboard": true,
+    "5001 preserved module /comparison": true,
+    "5001 preserved module /analytics": true,
+    "5001 preserved module /bank-profile": true,
+    "5001 preserved module /nearby-banks": true,
+    "5001 preserved module /how-it-works": true
+  },
+  "timings": [
+    {
+      "port": 5000,
+      "state": "default",
+      "elapsed_ms": 96.25
+    },
+    {
+      "port": 5000,
+      "state": "search",
+      "elapsed_ms": 54.16
+    },
+    {
+      "port": 5000,
+      "state": "service",
+      "elapsed_ms": 68.84
+    },
+    {
+      "port": 5000,
+      "state": "sort",
+      "elapsed_ms": 40.65
+    },
+    {
+      "port": 5000,
+      "state": "rating",
+      "elapsed_ms": 25.02
+    },
+    {
+      "port": 5001,
+      "state": "default",
+      "elapsed_ms": 96.02
+    },
+    {
+      "port": 5001,
+      "state": "search",
+      "elapsed_ms": 77.49
+    },
+    {
+      "port": 5001,
+      "state": "service",
+      "elapsed_ms": 39.78
+    },
+    {
+      "port": 5001,
+      "state": "sort",
+      "elapsed_ms": 31.08
+    },
+    {
+      "port": 5001,
+      "state": "rating",
+      "elapsed_ms": 44.83
+    }
+  ],
+  "policy": "Guest activation sets only a client-side signed cookie; remaining checks are GET. No live account, preference, bookmark or schema changes."
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "Topic": "Scope",
+    "Detail": "Phase6 combines existing workbook and Phase2–5 research into separate outputs. Original inputs and live database unchanged."
+  },
+  {
+    "Topic": "Verification",
+    "Detail": "Source-verified content is distinguished from verified current offers. Read conditions, scope, period, dates and unresolved conflicts before any import."
+  },
+  {
+    "Topic": "Product mapping",
+    "Detail": "See Mapping_Summary and Product_Mappings for exact335rate/64fee cohort reconciliation, plus withdrawn ambiguous aggregate links."
+  },
+  {
+    "Topic": "Views",
+    "Detail": "Claims_All retains every record. Status-specific views exclude exact duplicates. Rates/Fees/Balances/Loan_Details retain all statuses for filtering."
+  },
+  {
+    "Topic": "Raw input",
+    "Detail": "All original worksheets retained as raw JSON rows. Earlier/updated raw snapshots are not double-imported as new cleaned financial facts."
+  },
+  {
+    "Topic": "Workbook long text",
+    "Detail": "Values exceeding Excel cell limits are referenced as LONGTEXT IDs; complete chunks are in Long_Text. CSV/JSON retain complete strings."
+  },
+  {
+    "Topic": "CSV",
+    "Detail": "Standard UTF-8 without BOM, comma delimiter and quoted multiline strings. Blank numeric values are unknown, not zero; use Value_State. Import raw text columns as text."
+  },
+  {
+    "Topic": "Backup",
+    "Detail": "datasets/06_Backup/Phase_06_Standardization/E_Services & products_ORIGINAL.xlsx is byte-identical to source workbook."
+  }
+]

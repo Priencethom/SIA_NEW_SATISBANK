@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.pangasinanbank.com/1997-2/",
+  "Evidence_ID": "A10-760A22830B6A29DF",
+  "Access_UTC": "2026-11-29T11:56:04.263952+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.pangasinanbank.com/1997-2/",
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-760A22830B6A29DF.html",
+  "Archive_SHA256": "670eb4ce5ea7a603cd965bd4aab7a8f36ce46b1333db3546fc7f628af648c940",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-760A22830B6A29DF.txt",
+  "Text_SHA256": "cdbd04419f4064dbc90ffaeaaaceaef8b0ef91d3d6b14ef67a574c11fe54e0e0",
+  "Bytes": 24133,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 0
+}

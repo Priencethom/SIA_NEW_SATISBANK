@@ -1,0 +1,282 @@
+[
+  {
+    "Original_Product_ID": "PRD-0031",
+    "Bank_ID": "SB-044",
+    "Original_Name": "Go Save",
+    "Phase5_Product_ID": null,
+    "Decision": "RETAIN_ORIGINAL_REFERENCE_ONLY_DO_NOT_OVERWRITE",
+    "Notes": "Aggregate original record split into distinct current products or rename not proved"
+  },
+  {
+    "Original_Product_ID": "PRD-0032",
+    "Bank_ID": "SB-045",
+    "Original_Name": "Maya Savings",
+    "Phase5_Product_ID": "PRD-0032",
+    "Decision": "REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS",
+    "Notes": "Original row preserved; Phase5 evidence is a separate revision candidate"
+  },
+  {
+    "Original_Product_ID": "PRD-0033",
+    "Bank_ID": "SB-045",
+    "Original_Name": "Time Deposit Plus",
+    "Phase5_Product_ID": "PRD-0033",
+    "Decision": "REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS",
+    "Notes": "Original row preserved; Phase5 evidence is a separate revision candidate"
+  },
+  {
+    "Original_Product_ID": "PRD-0034",
+    "Bank_ID": "SB-045",
+    "Original_Name": "Personal Goals",
+    "Phase5_Product_ID": "PRD-0034",
+    "Decision": "REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS",
+    "Notes": "Original row preserved; Phase5 evidence is a separate revision candidate"
+  },
+  {
+    "Original_Product_ID": "PRD-0035",
+    "Bank_ID": "SB-047",
+    "Original_Name": "Tonik Account and Stashes (Solo / Group)",
+    "Phase5_Product_ID": null,
+    "Decision": "RETAIN_ORIGINAL_REFERENCE_ONLY_DO_NOT_OVERWRITE",
+    "Notes": "Aggregate original record split into distinct current products or rename not proved"
+  },
+  {
+    "Original_Product_ID": "PRD-0036",
+    "Bank_ID": "SB-047",
+    "Original_Name": "Tonik Time Deposit",
+    "Phase5_Product_ID": "PRD-0036",
+    "Decision": "REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS",
+    "Notes": "Original row preserved; Phase5 evidence is a separate revision candidate"
+  },
+  {
+    "Original_Product_ID": "PRD-0037",
+    "Bank_ID": "SB-047",
+    "Original_Name": "Tonik Shop Installment Loan",
+    "Phase5_Product_ID": "PRD-0037",
+    "Decision": "REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS",
+    "Notes": "Original row preserved; Phase5 evidence is a separate revision candidate"
+  },
+  {
+    "Original_Product_ID": "PRD-0038",
+    "Bank_ID": "SB-047",
+    "Original_Name": "Tonik Credit Builder Loan",
+    "Phase5_Product_ID": "PRD-0038",
+    "Decision": "REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS",
+    "Notes": "Original row preserved; Phase5 evidence is a separate revision candidate"
+  },
+  {
+    "Original_Product_ID": "PRD-0039",
+    "Bank_ID": "SB-048",
+    "Original_Name": "UD Save",
+    "Phase5_Product_ID": "PRD-0039",
+    "Decision": "REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS",
+    "Notes": "Original row preserved; Phase5 evidence is a separate revision candidate"
+  },
+  {
+    "Original_Product_ID": "PRD-0040",
+    "Bank_ID": "SB-048",
+    "Original_Name": "UD Time Deposit",
+    "Phase5_Product_ID": "PRD-0040",
+    "Decision": "REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS",
+    "Notes": "Original row preserved; Phase5 evidence is a separate revision candidate"
+  },
+  {
+    "Original_Product_ID": "PRD-0041",
+    "Bank_ID": "SB-046",
+    "Original_Name": "OFBank Debit Card Savings (Regular / Visa Debit)",
+    "Phase5_Product_ID": null,
+    "Decision": "RETAIN_ORIGINAL_REFERENCE_ONLY_DO_NOT_OVERWRITE",
+    "Notes": "Aggregate original record split into distinct current products or rename not proved"
+  },
+  {
+    "Original_Product_ID": "PRD-0042",
+    "Bank_ID": "SB-049",
+    "Original_Name": "#UNOready",
+    "Phase5_Product_ID": "PRD-0042",
+    "Decision": "REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS",
+    "Notes": "Original row preserved; Phase5 evidence is a separate revision candidate"
+  },
+  {
+    "Original_Product_ID": "PRD-0043",
+    "Bank_ID": "SB-049",
+    "Original_Name": "#UNOboost",
+    "Phase5_Product_ID": "PRD-0043",
+    "Decision": "REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS",
+    "Notes": "Original row preserved; Phase5 evidence is a separate revision candidate"
+  },
+  {
+    "Original_Product_ID": "PRD-0044",
+    "Bank_ID": "SB-049",
+    "Original_Name": "#UNOearn",
+    "Phase5_Product_ID": "PRD-0044",
+    "Decision": "REUSE_SAME_PRODUCT_ID_OFFICIAL_ALIAS",
+    "Notes": "Original row preserved; Phase5 evidence is a separate revision candidate"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-044",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0691",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "GoTyme Bank Deposit Account"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-044",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0692",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "GoalSave"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-044",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0693",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "Multi-Currency Time Deposit"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-044",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0694",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "MoreTyme"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-045",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0695",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "Maya Business Deposit"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-045",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0696",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "Maya Easy Credit"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-045",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0697",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "Maya Personal Loan"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-045",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0698",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "Maya Flexi Loan"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-045",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0699",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "Maya Suki Credit — Samsung Galaxy A Series loan"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-045",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0700",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "Maya Suki Credit — Landers Product Loan"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-046",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0701",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "OFBank Visa Debit Card"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-046",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0702",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "OFBank Regular Debit Card"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-046",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0703",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "OFBank YaniSaver"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-047",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0704",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "Tonik Account"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-047",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0705",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "Solo Stash"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-047",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0706",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "Group Stash"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-048",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0707",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "Savings Account (Corporate)"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-048",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0708",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "Time Deposit (Corporate)"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-048",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0709",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "UD Cash Loans"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-048",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0710",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "UD Loans"
+  },
+  {
+    "Original_Product_ID": null,
+    "Bank_ID": "SB-049",
+    "Original_Name": null,
+    "Phase5_Product_ID": "PRD-0711",
+    "Decision": "NEW_RESERVED_PRODUCT_ID",
+    "Notes": "#UNOnow"
+  }
+]

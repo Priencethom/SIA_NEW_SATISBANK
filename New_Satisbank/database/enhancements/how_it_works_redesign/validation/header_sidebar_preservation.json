@@ -1,0 +1,82 @@
+{
+  "edge-1920 .top-header": {
+    "preserved": true,
+    "height_before": 88,
+    "height_after": 88,
+    "width_before": 1665,
+    "width_after": 1665,
+    "scope": "Only requested page description normalized. Natural text wrapping and 15px scrollbar adaptation allowed. Shared source, styles, logo, nav and all other DOM preserved."
+  },
+  "edge-1920 .sidebar": {
+    "preserved": true,
+    "height_before": 1080,
+    "height_after": 1080,
+    "width_before": 240,
+    "width_after": 240,
+    "scope": "Only requested page description normalized. Natural text wrapping and 15px scrollbar adaptation allowed. Shared source, styles, logo, nav and all other DOM preserved."
+  },
+  "edge-1366 .top-header": {
+    "preserved": true,
+    "height_before": 88,
+    "height_after": 88,
+    "width_before": 1111,
+    "width_after": 1111,
+    "scope": "Only requested page description normalized. Natural text wrapping and 15px scrollbar adaptation allowed. Shared source, styles, logo, nav and all other DOM preserved."
+  },
+  "edge-1366 .sidebar": {
+    "preserved": true,
+    "height_before": 768,
+    "height_after": 768,
+    "width_before": 240,
+    "width_after": 240,
+    "scope": "Only requested page description normalized. Natural text wrapping and 15px scrollbar adaptation allowed. Shared source, styles, logo, nav and all other DOM preserved."
+  },
+  "edge-768 .top-header": {
+    "preserved": true,
+    "height_before": 88,
+    "height_after": 88,
+    "width_before": 753,
+    "width_after": 753,
+    "scope": "Only requested page description normalized. Natural text wrapping and 15px scrollbar adaptation allowed. Shared source, styles, logo, nav and all other DOM preserved."
+  },
+  "edge-768 .sidebar": {
+    "preserved": true,
+    "height_before": 619.3125,
+    "height_after": 619.3125,
+    "width_before": 753,
+    "width_after": 753,
+    "scope": "Only requested page description normalized. Natural text wrapping and 15px scrollbar adaptation allowed. Shared source, styles, logo, nav and all other DOM preserved."
+  },
+  "edge-390 .top-header": {
+    "preserved": true,
+    "height_before": 88,
+    "height_after": 88,
+    "width_before": 390,
+    "width_after": 390,
+    "scope": "Only requested page description normalized. Natural text wrapping and 15px scrollbar adaptation allowed. Shared source, styles, logo, nav and all other DOM preserved."
+  },
+  "edge-390 .sidebar": {
+    "preserved": true,
+    "height_before": 668.3125,
+    "height_after": 668.3125,
+    "width_before": 390,
+    "width_after": 390,
+    "scope": "Only requested page description normalized. Natural text wrapping and 15px scrollbar adaptation allowed. Shared source, styles, logo, nav and all other DOM preserved."
+  },
+  "edge-360 .top-header": {
+    "preserved": true,
+    "height_before": 88,
+    "height_after": 88,
+    "width_before": 360,
+    "width_after": 360,
+    "scope": "Only requested page description normalized. Natural text wrapping and 15px scrollbar adaptation allowed. Shared source, styles, logo, nav and all other DOM preserved."
+  },
+  "edge-360 .sidebar": {
+    "preserved": true,
+    "height_before": 668.3125,
+    "height_after": 668.3125,
+    "width_before": 360,
+    "width_after": 360,
+    "scope": "Only requested page description normalized. Natural text wrapping and 15px scrollbar adaptation allowed. Shared source, styles, logo, nav and all other DOM preserved."
+  }
+}

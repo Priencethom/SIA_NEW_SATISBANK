@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.rba.com.ph/",
+  "Bank_IDs": [
+    "SB-034"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-20738D9D02D0A032",
+  "Access_UTC": "2026-11-29T10:28:38.174402+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://rba.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-20738D9D02D0A032.html",
+  "Archive_SHA256": "09c1e65f7ba889e13602cb42d1e5fa1ac56eb81797cfa76b58841bfb52d76654",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-20738D9D02D0A032.txt",
+  "Text_SHA256": "618c4613c3eeca5916bb87ab58aa23b37432f1bb79e49ac5139e10200bbd3e01",
+  "Bytes": 380575,
+  "Text_Characters": 5636,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

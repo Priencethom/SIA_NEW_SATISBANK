@@ -1,0 +1,13 @@
+﻿ID,Severity,Source,Issue,Disposition
+BSP01,HIGH,CARD,Direct HTTP 403,"Public web tool text fallback preserved, not original HTML. Denied body archived. No access-control bypass."
+BSP02,HIGH,CARD,"Undated legacy fees, old issuers and 2021 effective dates",All card cells held as undated reference; no current certification or inferred publication date.
+BSP03,HIGH,TRANSFER GoTyme corporate,Waived ** conflicts with conditional FREE / PHP0-9,Four corporate cells held; retain both sections/footnotes.
+BSP04,HIGH,TRANSFER Maya corporate,Footnote 7 waived until further notice vs table range,Both corporate cells held; no single current tariff.
+BSP05,MEDIUM,TRANSFER JP Morgan,110..00 malformed source numeric,"Raw retained, numeric bounds null; not silently corrected."
+BSP06,MEDIUM,BDA entry 82,Bank/product column overflow,Original cells retained; unmatched and held for visual reconciliation.
+BSP07,HIGH,All,Absence not proof of non-offer; snapshots predate access,Unknown not No; dates and source scope explicit.
+BSP08,MEDIUM,BDA BPI,Explicit BPI row with old Robinsons contact/product URL,"Map printed BPI institution, hold current product confirmation. No fee inheritance."
+BSP09,MEDIUM,CARD,"Image content, currencies, formulas and periodicities",Image placeholders flagged; no forced numeric/annualized interpretation.
+BSP10,MEDIUM,DEMAND,Source only thrift/rural/cooperative and no named retail product,Outside-scope absence not negative authorization; list is regulatory evidence only.
+BSP11,MEDIUM,SB-021,Canonical legal name differs from BSP Malayan Savings name,Official website association documented; preserve master legal name unchanged.
+BSP12,HIGH,D013-D016,"Loans, interest, product mapping and minimum balances incomplete",Carry all Phase 1 gaps forward; this collection does not close them.

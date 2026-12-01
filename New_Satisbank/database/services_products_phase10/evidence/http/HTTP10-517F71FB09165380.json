@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.psbank.com.ph/loans/personal/flexi-loan/psbank-flexi-personal-loan-with-prime-rebate",
+  "Bank_IDs": [
+    "SB-029"
+  ],
+  "Source_Keys": [
+    "P4|S4-517F71FB0916"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "198eca4b30c2703d7439cf848e776ab458f07cd9352f4d8a940474b8ee411fdd"
+  ],
+  "Evidence_ID": "HTTP10-517F71FB09165380",
+  "Access_UTC": "2026-11-29T10:28:24.151100+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.psbank.com.ph/loans/personal/flexi-loan/psbank-flexi-personal-loan-with-prime-rebate",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-517F71FB09165380.html",
+  "Archive_SHA256": "a1deb081a48033484b32cc0569191cac98565f5c56f56931bf6642feb20bbcad",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-517F71FB09165380.txt",
+  "Text_SHA256": "92012b652029916c5b6fe2fa36db34ff69cedfb23a7c779d7e1ccb9302a6cf1e",
+  "Bytes": 276879,
+  "Text_Characters": 18911,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

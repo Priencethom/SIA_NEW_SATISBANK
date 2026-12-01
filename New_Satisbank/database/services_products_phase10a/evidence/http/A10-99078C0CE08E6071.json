@@ -1,0 +1,33 @@
+{
+  "URL": "https://www.mayabank.ph/?p=3217",
+  "Bank_IDs": [
+    "SB-045"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "A10-99078C0CE08E6071",
+  "Access_UTC": "2026-11-29T10:27:41.004517+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.mayabank.ph/time-deposit-plus/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:27:41 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-99078C0CE08E6071.html",
+  "Archive_SHA256": "d683b605a4625074bf25c682217f4b7fea8de8b79eec2a82fd7ff2b28effa9aa",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-99078C0CE08E6071.txt",
+  "Text_SHA256": "bdf242acc5feb861e2e3633d0a4c8a3a95feca9b824b59de7ed02dd9471722c9",
+  "Bytes": 240852,
+  "Text_Characters": 14749,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-99078C0CE08E6071",
+  "Original Phase10 URL": "https://www.mayabank.ph/?p=3217"
+}

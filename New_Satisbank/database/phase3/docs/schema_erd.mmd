@@ -1,0 +1,530 @@
+erDiagram
+    users {
+        int id PK
+        varchar username
+        varchar password
+        enum role
+        timestamp created_at
+        varchar profile_photo
+        varchar email
+        varchar full_name
+        datetime terms_accepted_at
+        tinyint onboarding_completed
+        int session_version
+        tinyint is_demo
+        timestamp updated_at
+    }
+    user_preferences {
+        int user_id PK,FK
+        longtext responses
+        timestamp updated_at
+    }
+    sb_schema_migrations {
+        varchar version PK
+        char schema_sha256
+        timestamp applied_at
+    }
+    sb_dataset_registry {
+        varchar dataset_id PK
+        varchar source_path
+        char source_sha256
+        enum readiness_status
+        enum data_class
+        int expected_rows
+        char manifest_sha256
+    }
+    sb_source_files {
+        bigint source_file_id PK
+        varchar source_file
+        char source_sha256
+        enum source_kind
+        datetime observed_at
+    }
+    sb_import_batches {
+        bigint batch_id PK
+        varchar dataset_id FK
+        enum readiness_status FK
+        enum data_class FK
+        enum target_layer
+        enum batch_status
+        varchar idempotency_key
+        int records_accepted
+        int records_rejected
+        datetime started_at
+        datetime finished_at
+    }
+    sb_import_errors {
+        bigint error_id PK
+        bigint batch_id FK
+        int source_row
+        varchar error_code
+        enum severity
+        text message
+        longtext raw_payload
+    }
+    sb_source_evidence {
+        bigint evidence_id PK
+        bigint source_file_id FK
+        int source_row
+        text source_url
+        varchar subject_bank_id
+        enum evidence_scope
+        enum verification_status
+        text evidence_summary
+        varchar reviewed_by
+        date verified_on
+        date valid_until
+    }
+    sb_stage_records {
+        bigint stage_id PK
+        bigint batch_id FK
+        varchar dataset_id FK
+        enum target_layer FK
+        enum data_class FK
+        enum entity_type
+        bigint source_file_id FK
+        varchar source_file FK
+        int source_row
+        char source_sha256 FK
+        varchar record_key
+        longtext raw_payload
+        enum verification_status
+        enum mapping_status
+        bigint source_evidence_id FK
+    }
+    sb_bank_identities {
+        varchar bank_id PK
+        varchar official_name
+        varchar legal_name
+        varchar bank_classification
+        enum institution_presence
+        enum current_operating_status
+        bigint stage_id FK
+    }
+    sb_bank_aliases {
+        varchar normalized_alias PK
+        varchar alias_value
+        varchar bank_id FK
+        enum mapping_status
+        text mapping_basis
+        bigint stage_id FK
+    }
+    sb_legacy_bank_crosswalk {
+        varchar legacy_bank_id PK
+        varchar legacy_bank_name
+        varchar bank_id FK
+        enum mapping_status
+        text mapping_basis
+        bigint stage_id FK
+    }
+    sb_service_categories {
+        varchar service_id PK
+        varchar service_code
+        varchar service_name
+        varchar taxonomy_version
+    }
+    sb_service_aliases {
+        varchar alias_normalized PK
+        varchar service_id FK
+        text mapping_basis
+    }
+    sb_onboarding_option_mappings {
+        bigint option_mapping_id PK
+        enum question_code
+        varchar original_value
+        enum mapping_status
+        enum target_kind
+        varchar bank_id FK
+        varchar service_id FK
+        varchar canonical_value
+        tinyint importance_weight
+        text support_notes
+        bigint stage_id FK
+    }
+    sb_localities {
+        varchar lgu_id PK
+        varchar locality_name
+        enum locality_type
+        varchar province
+    }
+    sb_stage_bank_evidence {
+        bigint stage_id PK,FK
+        enum entity_type FK
+        varchar bank_id FK
+        varchar proposed_bank_id
+        varchar source_operating_status
+        varchar source_classification
+        varchar raw_official_name
+    }
+    sb_stage_branch_candidates {
+        bigint stage_id PK,FK
+        enum entity_type FK
+        varchar candidate_id
+        varchar bank_id FK
+        varchar lgu_id FK
+        varchar branch_name
+        text street_address
+        decimal latitude
+        decimal longitude
+        enum facility_type
+        enum locator_status
+        date historical_closure_date
+        enum current_operating_status
+        enum coordinate_status
+        text opening_hours_raw
+        bigint locator_evidence_id FK
+        bigint closure_evidence_id FK
+        bigint current_operation_evidence_id FK
+        bigint coordinate_evidence_id FK
+    }
+    sb_stage_service_evidence {
+        bigint stage_id PK,FK
+        enum entity_type FK
+        varchar bank_id FK
+        varchar service_id FK
+        varchar raw_service_category
+        enum availability
+        varchar availability_basis
+        text raw_availability
+    }
+    sb_stage_products {
+        bigint stage_id PK,FK
+        enum entity_type FK
+        varchar product_id
+        varchar bank_id FK
+        varchar product_name
+        varchar service_id FK
+        varchar raw_category
+        varchar product_status_raw
+    }
+    sb_stage_rates {
+        bigint stage_id PK,FK
+        enum entity_type FK
+        varchar rate_id
+        varchar bank_id FK
+        varchar product_id FK
+        varchar service_id FK
+        enum scope_type
+        enum product_mapping_status
+        varchar currency
+        date effective_date
+        date expiration_date
+        enum disclosure_status
+        text conditions_raw
+        text published_rate_raw
+        enum rate_period
+        enum rate_unit
+        decimal annual_rate
+        decimal monthly_rate
+        decimal minimum_rate
+        decimal maximum_rate
+        varchar rate_type_raw
+        text tier_raw
+        decimal minimum_deposit
+    }
+    sb_stage_fees {
+        bigint stage_id PK,FK
+        enum entity_type FK
+        varchar fee_id
+        varchar bank_id FK
+        varchar product_id FK
+        varchar service_id FK
+        enum scope_type
+        enum product_mapping_status
+        varchar currency
+        date effective_date
+        date expiration_date
+        enum disclosure_status
+        text conditions_raw
+        text fee_schedule_raw
+        varchar fee_category_raw
+        decimal fee_amount
+        decimal maintaining_balance
+        decimal initial_deposit
+        decimal balance_to_earn_interest
+        varchar frequency_raw
+    }
+    sb_stage_presence {
+        bigint stage_id PK,FK
+        enum entity_type FK
+        varchar bank_id FK
+        varchar lgu_id FK
+        int reported_count
+        int verified_count
+        varchar raw_locality
+        text presence_status_raw
+    }
+    sb_product_mapping_decisions {
+        bigint mapping_id PK
+        bigint stage_id FK
+        enum source_record_kind
+        varchar source_record_id
+        varchar original_product_id_raw
+        varchar bank_id FK
+        varchar product_id FK
+        enum scope_type
+        enum mapping_status
+        text decision_basis
+    }
+    sb_operational_banks {
+        varchar bank_id PK,FK
+        enum current_operating_status FK
+        date verified_on
+        date valid_until
+        bigint evidence_id FK
+        enum evidence_scope FK
+        enum evidence_status FK
+    }
+    sb_operational_profiles {
+        varchar bank_id PK,FK
+        bigint stage_id FK
+        longtext profile_json
+        bigint evidence_id FK
+        enum evidence_scope FK
+        enum evidence_status FK
+    }
+    sb_operational_services {
+        varchar bank_id PK,FK
+        varchar service_id PK,FK
+        bigint stage_id FK
+        enum availability
+        date verified_on
+        date valid_until
+        bigint evidence_id FK
+        enum evidence_scope FK
+        enum evidence_status FK
+    }
+    sb_operational_products {
+        varchar product_id PK,FK
+        varchar bank_id FK
+        bigint stage_id FK
+        varchar product_name
+        varchar service_id FK
+        date verified_on
+        date valid_until
+        bigint evidence_id FK
+        enum evidence_scope FK
+        enum evidence_status FK
+    }
+    sb_operational_rates {
+        varchar rate_id PK
+        varchar bank_id FK
+        varchar product_id FK
+        varchar service_id FK
+        bigint stage_id FK
+        enum scope_type
+        varchar currency
+        enum disclosure_status
+        text conditions_raw
+        date effective_date
+        date expiration_date
+        date verified_on
+        date valid_until
+        bigint evidence_id FK
+        enum evidence_scope FK
+        enum evidence_status FK
+        text published_rate_raw
+        enum rate_period
+        enum rate_unit
+        decimal annual_rate
+        decimal monthly_rate
+        decimal minimum_rate
+        decimal maximum_rate
+        text tier_raw
+    }
+    sb_operational_fees {
+        varchar fee_id PK
+        varchar bank_id FK
+        varchar product_id FK
+        varchar service_id FK
+        bigint stage_id FK
+        enum scope_type
+        varchar currency
+        enum disclosure_status
+        text conditions_raw
+        date effective_date
+        date expiration_date
+        date verified_on
+        date valid_until
+        bigint evidence_id FK
+        enum evidence_scope FK
+        enum evidence_status FK
+        text fee_schedule_raw
+        decimal fee_amount
+        decimal maintaining_balance
+        decimal initial_deposit
+        decimal balance_to_earn_interest
+        varchar frequency_raw
+    }
+    sb_operational_branches {
+        bigint branch_id PK
+        bigint candidate_stage_id FK
+        varchar bank_id FK
+        varchar lgu_id FK
+        varchar branch_name
+        text street_address
+        enum facility_type
+        enum current_operating_status
+        decimal latitude
+        decimal longitude
+        enum coordinate_status
+        enum map_release
+        date verified_on
+        date valid_until
+        bigint coordinate_evidence_id FK
+        enum coordinate_evidence_scope FK
+        enum coordinate_evidence_status FK
+        bigint evidence_id FK
+        enum evidence_scope FK
+        enum evidence_status FK
+    }
+    sb_saved_banks {
+        int user_id PK,FK
+        varchar bank_id PK,FK
+        timestamp created_at
+    }
+    sb_demo_responses {
+        varchar respondent_id PK
+        bigint batch_id FK
+        enum target_layer FK
+        enum data_class FK
+        varchar data_label
+        longtext raw_payload
+        bigint source_file_id FK
+        varchar source_file FK
+        int source_row
+        char source_sha256 FK
+        varchar bank_id FK
+    }
+    sb_demo_metrics {
+        varchar respondent_id PK,FK
+        bigint batch_id FK
+        enum target_layer FK
+        enum data_class FK
+        varchar data_label
+        longtext raw_payload
+        bigint source_file_id FK
+        varchar source_file FK
+        int source_row
+        char source_sha256 FK
+        decimal service_quality
+        decimal trust_security
+        decimal digital_banking
+        decimal loyalty
+    }
+    sb_demo_reviews {
+        varchar review_id PK
+        bigint batch_id FK
+        enum target_layer FK
+        enum data_class FK
+        varchar data_label
+        longtext raw_payload
+        bigint source_file_id FK
+        varchar source_file FK
+        int source_row
+        char source_sha256 FK
+        varchar bank_id FK
+        tinyint rating
+        text review_text
+    }
+    sb_secondary_indicators {
+        bigint indicator_id PK
+        bigint stage_id FK
+        varchar publication
+        varchar indicator
+        smallint observation_year
+        decimal value_numeric
+        text value_raw
+        varchar unit
+        varchar geography
+        bigint evidence_id FK
+        enum evidence_scope FK
+        enum evidence_status FK
+    }
+    sb_bank_identities o|--o{ sb_bank_aliases : "bank_id"
+    sb_stage_records o|--o{ sb_bank_aliases : "stage_id"
+    sb_stage_records o|--o{ sb_bank_identities : "stage_id"
+    sb_import_batches ||--o{ sb_demo_metrics : "batch_id,target_layer,data_class"
+    sb_source_files ||--o{ sb_demo_metrics : "source_file_id,source_file,source_sha256"
+    sb_demo_responses ||--o| sb_demo_metrics : "respondent_id"
+    sb_import_batches ||--o{ sb_demo_responses : "batch_id,target_layer,data_class"
+    sb_source_files ||--o{ sb_demo_responses : "source_file_id,source_file,source_sha256"
+    sb_bank_identities ||--o{ sb_demo_responses : "bank_id"
+    sb_import_batches ||--o{ sb_demo_reviews : "batch_id,target_layer,data_class"
+    sb_source_files ||--o{ sb_demo_reviews : "source_file_id,source_file,source_sha256"
+    sb_bank_identities ||--o{ sb_demo_reviews : "bank_id"
+    sb_dataset_registry ||--o{ sb_import_batches : "dataset_id,readiness_status,data_class"
+    sb_import_batches ||--o{ sb_import_errors : "batch_id"
+    sb_bank_identities o|--o{ sb_legacy_bank_crosswalk : "bank_id"
+    sb_stage_records o|--o{ sb_legacy_bank_crosswalk : "stage_id"
+    sb_bank_identities o|--o{ sb_onboarding_option_mappings : "bank_id"
+    sb_service_categories o|--o{ sb_onboarding_option_mappings : "service_id"
+    sb_stage_records o|--o{ sb_onboarding_option_mappings : "stage_id"
+    sb_bank_identities ||--o{ sb_operational_banks : "bank_id,current_operating_status"
+    sb_source_evidence ||--o{ sb_operational_banks : "evidence_id,evidence_scope,evidence_status,bank_id"
+    sb_operational_banks ||--o{ sb_operational_branches : "bank_id"
+    sb_stage_branch_candidates ||--o{ sb_operational_branches : "candidate_stage_id,bank_id"
+    sb_localities ||--o{ sb_operational_branches : "lgu_id"
+    sb_source_evidence o|--o{ sb_operational_branches : "coordinate_evidence_id,coordinate_evidence_scope,coordinate_evidence_status,bank_id"
+    sb_source_evidence ||--o{ sb_operational_branches : "evidence_id,evidence_scope,evidence_status,bank_id"
+    sb_operational_banks ||--o{ sb_operational_fees : "bank_id"
+    sb_operational_products o|--o{ sb_operational_fees : "product_id,bank_id"
+    sb_service_categories o|--o{ sb_operational_fees : "service_id"
+    sb_stage_fees ||--o{ sb_operational_fees : "stage_id,bank_id"
+    sb_source_evidence ||--o{ sb_operational_fees : "evidence_id,evidence_scope,evidence_status,bank_id"
+    sb_operational_banks ||--o{ sb_operational_products : "bank_id"
+    sb_stage_products ||--o| sb_operational_products : "product_id,bank_id"
+    sb_stage_products ||--o{ sb_operational_products : "stage_id,product_id,bank_id"
+    sb_service_categories o|--o{ sb_operational_products : "service_id"
+    sb_source_evidence ||--o{ sb_operational_products : "evidence_id,evidence_scope,evidence_status,bank_id"
+    sb_operational_banks ||--o| sb_operational_profiles : "bank_id"
+    sb_stage_records ||--o{ sb_operational_profiles : "stage_id"
+    sb_source_evidence ||--o{ sb_operational_profiles : "evidence_id,evidence_scope,evidence_status,bank_id"
+    sb_operational_banks ||--o{ sb_operational_rates : "bank_id"
+    sb_operational_products o|--o{ sb_operational_rates : "product_id,bank_id"
+    sb_service_categories o|--o{ sb_operational_rates : "service_id"
+    sb_stage_rates ||--o{ sb_operational_rates : "stage_id,bank_id"
+    sb_source_evidence ||--o{ sb_operational_rates : "evidence_id,evidence_scope,evidence_status,bank_id"
+    sb_operational_banks ||--o{ sb_operational_services : "bank_id"
+    sb_service_categories ||--o{ sb_operational_services : "service_id"
+    sb_stage_service_evidence ||--o{ sb_operational_services : "stage_id,bank_id"
+    sb_source_evidence ||--o{ sb_operational_services : "evidence_id,evidence_scope,evidence_status,bank_id"
+    sb_stage_records ||--o{ sb_product_mapping_decisions : "stage_id"
+    sb_bank_identities o|--o{ sb_product_mapping_decisions : "bank_id"
+    sb_stage_products o|--o{ sb_product_mapping_decisions : "product_id,bank_id"
+    users ||--o{ sb_saved_banks : "user_id"
+    sb_bank_identities ||--o{ sb_saved_banks : "bank_id"
+    sb_stage_records ||--o{ sb_secondary_indicators : "stage_id"
+    sb_source_evidence ||--o{ sb_secondary_indicators : "evidence_id,evidence_scope,evidence_status"
+    sb_service_categories ||--o{ sb_service_aliases : "service_id"
+    sb_source_files o|--o{ sb_source_evidence : "source_file_id"
+    sb_stage_records ||--o{ sb_stage_bank_evidence : "stage_id,entity_type"
+    sb_bank_identities o|--o{ sb_stage_bank_evidence : "bank_id"
+    sb_stage_records ||--o{ sb_stage_branch_candidates : "stage_id,entity_type"
+    sb_bank_identities o|--o{ sb_stage_branch_candidates : "bank_id"
+    sb_localities o|--o{ sb_stage_branch_candidates : "lgu_id"
+    sb_source_evidence o|--o{ sb_stage_branch_candidates : "locator_evidence_id"
+    sb_source_evidence o|--o{ sb_stage_branch_candidates : "closure_evidence_id"
+    sb_source_evidence o|--o{ sb_stage_branch_candidates : "current_operation_evidence_id"
+    sb_source_evidence o|--o{ sb_stage_branch_candidates : "coordinate_evidence_id"
+    sb_stage_records ||--o{ sb_stage_fees : "stage_id,entity_type"
+    sb_bank_identities ||--o{ sb_stage_fees : "bank_id"
+    sb_service_categories o|--o{ sb_stage_fees : "service_id"
+    sb_stage_products o|--o{ sb_stage_fees : "product_id,bank_id"
+    sb_stage_records ||--o{ sb_stage_presence : "stage_id,entity_type"
+    sb_bank_identities o|--o{ sb_stage_presence : "bank_id"
+    sb_localities o|--o{ sb_stage_presence : "lgu_id"
+    sb_stage_records ||--o{ sb_stage_products : "stage_id,entity_type"
+    sb_bank_identities ||--o{ sb_stage_products : "bank_id"
+    sb_service_categories o|--o{ sb_stage_products : "service_id"
+    sb_stage_records ||--o{ sb_stage_rates : "stage_id,entity_type"
+    sb_bank_identities ||--o{ sb_stage_rates : "bank_id"
+    sb_service_categories o|--o{ sb_stage_rates : "service_id"
+    sb_stage_products o|--o{ sb_stage_rates : "product_id,bank_id"
+    sb_import_batches ||--o{ sb_stage_records : "batch_id,dataset_id,target_layer,data_class"
+    sb_source_files ||--o{ sb_stage_records : "source_file_id,source_file,source_sha256"
+    sb_source_evidence o|--o{ sb_stage_records : "source_evidence_id"
+    sb_stage_records ||--o{ sb_stage_service_evidence : "stage_id,entity_type"
+    sb_bank_identities o|--o{ sb_stage_service_evidence : "bank_id"
+    sb_service_categories o|--o{ sb_stage_service_evidence : "service_id"
+    users ||--o| user_preferences : "user_id"

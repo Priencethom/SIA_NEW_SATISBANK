@@ -1,0 +1,56 @@
+{
+  "release": "BM-05",
+  "purpose": "local academic demonstration",
+  "integration_performed": false,
+  "import_file": "nearby_banks.csv",
+  "encoding": "UTF-8-SIG",
+  "row_count": 109,
+  "primary_key": "branch_id",
+  "foreign_key": "bank_id",
+  "coordinate_reference_system": "WGS84",
+  "field_types": {
+    "branch_id": "string",
+    "bank_id": "string",
+    "bank_name": "string",
+    "branch_name": "string",
+    "municipality": "string",
+    "address": "string",
+    "latitude": "nullable decimal",
+    "longitude": "nullable decimal",
+    "phone": "string",
+    "operating_hours": "string",
+    "record_status": "string",
+    "coordinate_status": "string",
+    "demo_pin": "boolean 0/1",
+    "directions_url": "string",
+    "branch_source_url": "string",
+    "coordinate_source_url": "string"
+  },
+  "blank_to_null": [
+    "latitude",
+    "longitude",
+    "phone",
+    "operating_hours",
+    "coordinate_source_url"
+  ],
+  "map_rule": "demo_pin == 1 AND latitude IS NOT NULL AND longitude IS NOT NULL",
+  "map_rows": 50,
+  "address_only_rows": 59,
+  "distance_method": "Haversine (approximate straight-line km)",
+  "merge_rule": "upsert by branch_id after mapping bank_id; do not alter unrelated tables",
+  "subset_files_not_for_import": [
+    "map_ready_only.csv",
+    "pending_coordinates.csv",
+    "map_ready.geojson",
+    "branch_audit.csv"
+  ],
+  "required_pre_integration_checks": [
+    "Back up local database",
+    "Confirm bank IDs against live master",
+    "Use transaction; rollback if mismatch",
+    "Verify imported count and uniqueness",
+    "Test map markers, search, filter, location denial, distance and branch links",
+    "Preserve existing users/preferences/saved banks"
+  ],
+  "user_facing_location_label": "Approximate location \u2014 academic demonstration"
+}

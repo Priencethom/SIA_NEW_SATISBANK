@@ -1,0 +1,223 @@
+﻿canonical_bank_id,field,reason,required_follow_up,status
+SB-001,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-001,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-001,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-001,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-001,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-001,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-001,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-002,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-002,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-002,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-002,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-003,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-003,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-003,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-003,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-003,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-003,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-003,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-004,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-004,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-004,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-004,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-005,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-005,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-005,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-005,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-005,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-006,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-006,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-006,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-006,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-007,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-007,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-008,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-008,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-009,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-009,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-010,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-010,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-010,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-010,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-010,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-010,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-010,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-011,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-011,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-011,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-011,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-012,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-012,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-012,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-012,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-013,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-013,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-013,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-013,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-013,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-013,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-014,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-014,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-014,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-014,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-014,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-014,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-015,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-015,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-015,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-015,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-015,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-015,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-015,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-016,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-016,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-017,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-017,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-017,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-017,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-018,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-018,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-018,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-018,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-018,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-018,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-019,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-019,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-019,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-019,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-019,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-019,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-019,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-020,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-020,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-020,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-020,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-021,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-021,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-021,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-021,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-022,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-022,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-023,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-023,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-023,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-024,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-024,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-025,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-025,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-025,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-025,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-025,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-026,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-026,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-027,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-027,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-027,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-028,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-028,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-029,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-029,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-029,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-029,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-030,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-030,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-030,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-030,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-031,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-031,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-032,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-032,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-032,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-032,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-032,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-032,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-032,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-033,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-033,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-033,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-033,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-033,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-033,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-033,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-034,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-034,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-034,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-034,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-034,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-035,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-035,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-035,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-035,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-035,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-035,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-035,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-036,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-036,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-036,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-036,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-036,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-036,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-036,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-037,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-037,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-037,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-037,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-037,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-037,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-037,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-038,current_operating_status,"Current regulatory identity found, but no separately reviewed explicit banking-activity evidence within 90 days. Directory, locator and undated site alone do not prove current operation.",Obtain a recent bank-owned advisory or authoritative explicit operating-status statement.,OPEN
+SB-038,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-038,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-038,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-038,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-038,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-038,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-039,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-039,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-039,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-039,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-039,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-039,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-040,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-040,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-040,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-040,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-040,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-040,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-041,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-041,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-041,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-041,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-042,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-042,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-042,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-042,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-042,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-042,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-043,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-043,digital_only_status,Bank class alone does not establish the channel operating model.,Obtain an explicit bank-owned channel/branch model statement.,OPEN
+SB-043,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-043,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-044,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-044,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-045,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-045,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-046,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-046,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-046,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-046,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-047,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-047,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-048,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-048,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-048,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-048,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-048,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-049,official_website,No sufficiently attributable official website reviewed; blank does not mean none exists.,Confirm domain with regulator/bank-signed publication and inspect reachable content.,OPEN
+SB-049,official_description,No substantive attributable profile reviewed.,Obtain official profile; do not generate description from bank class.,OPEN
+SB-049,pangasinan_branch_operation,No detailed bank-owned local locator reviewed for this bank.,"Phase 9C: confirm facility, real address, active operation and independently checked coordinates.",DEFERRED_PHASE9C
+SB-049,head_office_role,Regulator business address preserved; independent head-office designation not reviewed.,Check institution-signed head-office disclosure.,OPEN
+SB-049,digital_banking_availability,No scoped attributable digital-channel statement reviewed.,Verify channel and resident eligibility separately; do not infer from national registration.,OPEN
+SB-021,legal_name_change_effective_date,Official sources use older and newer legal titles without reviewed change instrument.,Obtain SEC/BSP formal name-change notice.,OPEN
+SB-019,website_ownership,Self-published site matches name/address but has a placeholder contact value.,Confirm domain independently; exclude from verified website count.,OPEN

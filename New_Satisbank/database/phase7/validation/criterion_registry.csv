@@ -1,0 +1,31 @@
+key,label,weight,support
+service:SVC_AUTO_LOAN,Auto Loans,1,Existing release structures
+service:SVC_BUSINESS_LOAN,Business Loans,1,Existing release structures
+service:SVC_CHECKING,Checking Accounts,1,Existing release structures
+service:SVC_CREDIT_CARD,Credit Cards,1,Existing release structures
+service:SVC_DEBIT_CARD,Debit Cards,1,Existing release structures
+service:SVC_DIGITAL_BANKING,Digital Banking,1,Existing release structures
+service:SVC_HOUSING_LOAN,Housing Loans,1,Existing release structures
+service:SVC_INSURANCE,Insurance,1,Existing release structures
+service:SVC_INVESTMENT,Investments,1,Existing release structures
+service:SVC_MICROFINANCE,Microfinance,1,Existing release structures
+service:SVC_MOBILE_BANKING,Mobile Banking,1,Existing release structures
+service:SVC_ONLINE_BANKING,Online Banking,1,Existing release structures
+service:SVC_OTHER,Other Banking Services,1,Existing release structures
+service:SVC_PERSONAL_LOAN,Personal Loans,1,Existing release structures
+service:SVC_REMITTANCE,Remittance Services,1,Existing release structures
+service:SVC_SAVINGS,Savings Accounts,1,Existing release structures
+service:SVC_TIME_DEPOSIT,Time Deposits,1,Existing release structures
+service_quality,Service quality,service_quality saved importance,Verified measurement adapter; no current database source
+trust_security,Trust and security,trust_security saved importance,Verified measurement adapter; no current database source
+digital_banking,Digital banking quality,digital_banking saved importance,Verified measurement adapter; no current database source
+access:branches,Physical bank branches,1,Existing confirmed branch view
+access:atms,Nearby ATMs,1,Unavailable channel/proximity evidence
+access:mobile,Mobile banking applications,1,Unavailable channel/proximity evidence
+access:web,Online banking websites,1,Unavailable channel/proximity evidence
+fees,Low service fees,1,Existing released financial structures
+loan_rate,Low loan interest rates,1,Existing released financial structures
+savings_rate,High savings interest rates,1,Existing released financial structures
+balance,Low maintaining balance,1,Existing released financial structures
+processing,Fast transaction processing,1,Unavailable processing/hour evidence
+hours,Convenient banking hours,1,Unavailable processing/hour evidence

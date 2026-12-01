@@ -1,0 +1,157 @@
+{
+  "environment": "Headless Google Chrome; disposable database; temporary browser profile",
+  "checks": [
+    {
+      "test": "390 three selected cards render",
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "test": "390 selected combobox labels preserved",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 long bank names and badges do not overlap",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 result page no horizontal overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 modal opens in Chrome",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 modal stays inside viewport",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 saved answers prepopulated",
+      "expected": "4",
+      "actual": "4",
+      "passed": true
+    },
+    {
+      "test": "390 Escape closes preference dialog",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 Chrome no JavaScript errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "768 three selected cards render",
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "test": "768 selected combobox labels preserved",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 long bank names and badges do not overlap",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 result page no horizontal overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 modal opens in Chrome",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 modal stays inside viewport",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 saved answers prepopulated",
+      "expected": "4",
+      "actual": "4",
+      "passed": true
+    },
+    {
+      "test": "768 Escape closes preference dialog",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 Chrome no JavaScript errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "test": "Short viewport modal scrolls internally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Arrow Up navigates back to default option",
+      "expected": "",
+      "actual": "",
+      "passed": true
+    },
+    {
+      "test": "Enter closes keyboard list",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Login failure becomes upper-right toast",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Login toast is outside form and auth card",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Public Quick Tour works in Chrome",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Chrome final no JavaScript errors",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    }
+  ],
+  "passed": 25,
+  "failed": 0
+}

@@ -1,0 +1,19 @@
+{
+  "Phase": 8,
+  "Status": "COMPLETE_FOR_REVIEW",
+  "Workbook": "datasets/07_Final_Dataset/E_Services & products.xlsx",
+  "Workbook_SHA256": "886c869f0afa5a31115280b4386f323714c37164e48ce9bca476fc87a5b24243",
+  "Tests_Passed": 128,
+  "Tests_Failed": 0,
+  "Native_Excel": "PASS_READ_ONLY",
+  "Approved_Claims": 1183,
+  "Phase7_Verified_Claims": 1190,
+  "Semantic_Holds": 7,
+  "Supported_Identities": 517,
+  "Supported_Historical_Claims": 12,
+  "Input_Files_Unchanged": 2401,
+  "Output_Files": 58,
+  "Phase9_Started": false,
+  "Live_Database_Accessed": false,
+  "Native_MySQL_Executed": false
+}

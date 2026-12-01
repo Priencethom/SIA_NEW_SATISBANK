@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.metrobank.com.ph/personal/loans/home-loan",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [
+    "P4|S4-90BD1E48C898"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "0fbc4e7717752832ccdba97530bd533049536e0a10cb6c7ba471e559977320b7"
+  ],
+  "Evidence_ID": "HTTP10-90BD1E48C898A7D6",
+  "Access_UTC": "2026-11-29T10:28:17.305507+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/personal/loans/home-loan",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"d7i68n8jmb3e0k\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-90BD1E48C898A7D6.html",
+  "Archive_SHA256": "42b54800dc4a582afee164b7963c994dab8ed482fd72edf623d8d6ef04d8ab31",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-90BD1E48C898A7D6.txt",
+  "Text_SHA256": "53d276ed7d28dab0f3e93f8ec90438be5e9aacd2e0ad9712d4c4b721897f3b19",
+  "Bytes": 158161,
+  "Text_Characters": 54457,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

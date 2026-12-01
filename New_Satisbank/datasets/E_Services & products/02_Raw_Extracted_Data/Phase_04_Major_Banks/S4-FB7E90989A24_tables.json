@@ -1,0 +1,20 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Interest rates",
+    "Rows": [
+      [
+        "Required daily balance to earn interest",
+        "Interest rates (per annum)"
+      ],
+      [
+        "Php 25,000 to Php 999,999",
+        "0.0625%"
+      ],
+      [
+        "Php 1,000,000 and above",
+        "0.0925%"
+      ]
+    ]
+  }
+]

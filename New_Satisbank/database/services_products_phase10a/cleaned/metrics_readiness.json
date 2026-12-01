@@ -1,0 +1,68 @@
+[
+  {
+    "Entity Type": "BANK",
+    "Phase10 Human Review Ready": 0,
+    "Phase10 Conditional Complete Graph": 0,
+    "Phase10A Targeted Candidate Rows": 49,
+    "Phase10A Human Review Ready": 34,
+    "Phase10A Conditional Dependency Ready": 34,
+    "Phase10A Actual Operational Eligible": 0,
+    "Actual Operational Eligibility Percentage": 0,
+    "Meaning": "Conditional on every missing genuine source/reviewer/date/category/canonical-status approval; no synthetic VERIFIED promotion or live writer."
+  },
+  {
+    "Entity Type": "PROFILE",
+    "Phase10 Human Review Ready": 0,
+    "Phase10 Conditional Complete Graph": 0,
+    "Phase10A Targeted Candidate Rows": 49,
+    "Phase10A Human Review Ready": 49,
+    "Phase10A Conditional Dependency Ready": 34,
+    "Phase10A Actual Operational Eligible": 0,
+    "Actual Operational Eligibility Percentage": 0,
+    "Meaning": "Conditional on every missing genuine source/reviewer/date/category/canonical-status approval; no synthetic VERIFIED promotion or live writer."
+  },
+  {
+    "Entity Type": "PRODUCT",
+    "Phase10 Human Review Ready": 54,
+    "Phase10 Conditional Complete Graph": 0,
+    "Phase10A Targeted Candidate Rows": 59,
+    "Phase10A Human Review Ready": 56,
+    "Phase10A Conditional Dependency Ready": 54,
+    "Phase10A Actual Operational Eligible": 0,
+    "Actual Operational Eligibility Percentage": 0,
+    "Meaning": "Conditional on every missing genuine source/reviewer/date/category/canonical-status approval; no synthetic VERIFIED promotion or live writer."
+  },
+  {
+    "Entity Type": "SERVICE",
+    "Phase10 Human Review Ready": 0,
+    "Phase10 Conditional Complete Graph": 0,
+    "Phase10A Targeted Candidate Rows": 35,
+    "Phase10A Human Review Ready": 35,
+    "Phase10A Conditional Dependency Ready": 33,
+    "Phase10A Actual Operational Eligible": 0,
+    "Actual Operational Eligibility Percentage": 0,
+    "Meaning": "Conditional on every missing genuine source/reviewer/date/category/canonical-status approval; no synthetic VERIFIED promotion or live writer."
+  },
+  {
+    "Entity Type": "RATE",
+    "Phase10 Human Review Ready": 5,
+    "Phase10 Conditional Complete Graph": 0,
+    "Phase10A Targeted Candidate Rows": 31,
+    "Phase10A Human Review Ready": 6,
+    "Phase10A Conditional Dependency Ready": 6,
+    "Phase10A Actual Operational Eligible": 0,
+    "Actual Operational Eligibility Percentage": 0,
+    "Meaning": "Conditional on every missing genuine source/reviewer/date/category/canonical-status approval; no synthetic VERIFIED promotion or live writer."
+  },
+  {
+    "Entity Type": "FEE",
+    "Phase10 Human Review Ready": 0,
+    "Phase10 Conditional Complete Graph": 0,
+    "Phase10A Targeted Candidate Rows": 75,
+    "Phase10A Human Review Ready": 0,
+    "Phase10A Conditional Dependency Ready": 0,
+    "Phase10A Actual Operational Eligible": 0,
+    "Actual Operational Eligibility Percentage": 0,
+    "Meaning": "Conditional on every missing genuine source/reviewer/date/category/canonical-status approval; no synthetic VERIFIED promotion or live writer."
+  }
+]

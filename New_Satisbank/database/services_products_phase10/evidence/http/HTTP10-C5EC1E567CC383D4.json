@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bdonetworkbank.com.ph/",
+  "Bank_IDs": [
+    "SB-006"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-C5EC1E567CC383D4",
+  "Access_UTC": "2026-11-29T10:28:33.584006+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bdo.com.ph/bdonetworkbank",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sat, 28 Nov 2026 00:59:02 GMT",
+  "HTTP_ETag": "\"8108b-6614baec20479-gzip\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-C5EC1E567CC383D4.html",
+  "Archive_SHA256": "9a6fd6462b265f6d98447426ddb2cf76d7e5551b4a2c56c80185460833b4f608",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-C5EC1E567CC383D4.txt",
+  "Text_SHA256": "52875091eb751dc0854333533c754971f50c8edbe3845ed2a4891f1eee46abe2",
+  "Bytes": 529488,
+  "Text_Characters": 18971,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

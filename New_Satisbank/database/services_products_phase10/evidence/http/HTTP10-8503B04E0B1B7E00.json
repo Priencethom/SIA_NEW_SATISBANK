@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.ficobank.com/DepositProducts/bda.htm",
+  "Bank_IDs": [
+    "SB-017"
+  ],
+  "Source_Keys": [
+    "P3|SRC-8503B04E0B1B"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "6600a8c3560eb96341fea5ae8b886f2ebd1d29add74fc796a731351b74632e52"
+  ],
+  "Evidence_ID": "HTTP10-8503B04E0B1B7E00",
+  "Access_UTC": "2026-11-29T10:28:04.499279+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ficobank.com/DepositProducts/bda.htm",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Tue, 13 Aug 2024 03:53:48 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-8503B04E0B1B7E00.html",
+  "Archive_SHA256": "6600a8c3560eb96341fea5ae8b886f2ebd1d29add74fc796a731351b74632e52",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-8503B04E0B1B7E00.txt",
+  "Text_SHA256": "049742c81b45c392572bf88c57af73d01d9f182e679337cefd641e2a1e64e7ec",
+  "Bytes": 14213,
+  "Text_Characters": 1930,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

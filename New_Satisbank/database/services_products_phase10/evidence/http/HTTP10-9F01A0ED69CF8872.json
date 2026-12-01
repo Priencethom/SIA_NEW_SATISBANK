@@ -1,0 +1,35 @@
+{
+  "URL": "https://tonikbank.com/savings-cards/tonik-account",
+  "Bank_IDs": [
+    "SB-047"
+  ],
+  "Source_Keys": [
+    "P5|S5-9F01A0ED69CF"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "3d0f56ec0898c01f9714c885ab2970da254dc2d7b49b088c70ff2f2f568b9feb"
+  ],
+  "Evidence_ID": "HTTP10-9F01A0ED69CF8872",
+  "Access_UTC": "2026-11-29T10:28:31.599608+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://tonikbank.com/savings-cards/tonik-account",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 07:31:36 GMT",
+  "HTTP_ETag": "\"1795937496\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-9F01A0ED69CF8872.html",
+  "Archive_SHA256": "3d0f56ec0898c01f9714c885ab2970da254dc2d7b49b088c70ff2f2f568b9feb",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-9F01A0ED69CF8872.txt",
+  "Text_SHA256": "cf80cb3f66cf7032e1c166404ac5bb2ae3ea6f41975e35b8d7633f80da3004dc",
+  "Bytes": 72286,
+  "Text_Characters": 5210,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

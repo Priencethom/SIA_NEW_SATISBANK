@@ -1,0 +1,101 @@
+[
+  {
+    "Table": 1,
+    "Heading": null,
+    "Rows": [
+      [
+        "Annual Fee",
+        "Classic",
+        "Gold",
+        "Platinum",
+        "Visa Infinite"
+      ],
+      [
+        "Principal",
+        "PHP 2,000",
+        "PHP 2,500",
+        "PHP 3,500",
+        "Perpetually waived*"
+      ],
+      [
+        "Supplementary",
+        "PHP 1,000",
+        "PHP 1,500",
+        "PHP 1,750",
+        "Perpetually waived*"
+      ],
+      [
+        "Retail/Cash Interest",
+        "3%",
+        "3%",
+        "3%",
+        "3%"
+      ],
+      [
+        "Issuer Service Fee (ISF) on Foreign\n                                      Currency Transaction",
+        "2% of the converted amount using the foreign\n                                    exchange rate of Visa/Mastercard plus 1%\n                                    assessment fee of Visa/Mastercard",
+        "1.50% of the converted amount using the\n                                    foreign exchange rate of Visa/Mastercard\n                                    plus 1% assessment fee of Visa/Mastercard",
+        "0.80% of the converted amount using the\n                                    foreign exchange rate of Visa/Mastercard\n                                    plus 1% assessment fee of Visa/Mastercard",
+        "0.75% of the converted amount using the\n                                    foreign exchange rate of Visa plus 1%\n                                    assessment fee of Visa"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": null,
+    "Rows": [
+      [
+        "Fees and Charges",
+        "Description"
+      ],
+      [
+        "Cash Advance Fixed Fee",
+        "Php200 per transaction"
+      ],
+      [
+        "Late Payment Fee",
+        "Php850 or unpaid minimum amount due,\n                                    whichever is lower"
+      ],
+      [
+        "Overlimit Fee",
+        "Php750 if total outstanding balance exceeds\n                                    approved credit limit on statement date"
+      ],
+      [
+        "Cancellation Processing Fee",
+        "5% of the remaining principal balance or\n                                    Php500 whichever is higher. Applicable to\n                                    EzyPay, EzyCash, EzyTransfer and other\n                                    EzyPlan transactions."
+      ],
+      [
+        "Card Replacement Fee",
+        "Php400 for each card"
+      ],
+      [
+        "Overpayment Refund Fee",
+        "Php200 for each refund request"
+      ],
+      [
+        "Returned Check Fee",
+        "Php1,250 for each returned check plus the\n                                    standard bank charges on returned checks"
+      ],
+      [
+        "EzyCash Processing Fee",
+        "Php100 plus actual bank charges for deposit\n                                    of EzyCash manager’s check to\n                                    cardholder’s depository bank, if any"
+      ],
+      [
+        "Certification Fee",
+        "Php300 per request of certification of full\n                                    payment or good credit standing"
+      ],
+      [
+        "SOA Print Fee",
+        "Php300 per request"
+      ],
+      [
+        "Sales Slip Retrieval Fee",
+        "Php300 per sales slip retrieved for local\n                                    transactions and Php500 per sales slip for\n                                    international transactions upon request of\n                                    the cardholder"
+      ],
+      [
+        "Account Maintenance Fee",
+        "In case of cancellation of account and an\n                                    overpayment is unclaimed for more than one\n                                    (1) month from the date of cancellation, a\n                                    monthly fee of Php200 will be charged on the\n                                    account until balance is zeroed out"
+      ]
+    ]
+  }
+]

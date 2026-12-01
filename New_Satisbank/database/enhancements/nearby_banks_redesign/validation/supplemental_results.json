@@ -1,0 +1,30 @@
+{
+  "passed": 23,
+  "failed": 0,
+  "checks": {
+    "mobile map allows page scrolling": true,
+    "mobile explicit dragging enabled": true,
+    "mobile dragging restored to page scrolling": true,
+    "mobile expanded map fits viewport": true,
+    "expanded map forward focus trap": true,
+    "no coordinate storage": true,
+    "no precise GPS in application URL": true,
+    "straight line disclosure": true,
+    "unavailable ratings N A": true,
+    "alphabetical both directions": true,
+    "manual locality partial search": true,
+    "manual choices synchronized": true,
+    "manual filter selection synchronized": true,
+    "reload clears GPS not auto requested": true,
+    "existing four encoding tests": true,
+    "live GET localhost:5000/nearby-banks": true,
+    "live GET localhost:5000/nearby-banks?mode=manual&locality=LGU-02": true,
+    "live GET 127.0.0.1:5000/nearby-banks": true,
+    "live GET 127.0.0.1:5000/nearby-banks?mode=manual&locality=LGU-02": true,
+    "live GET localhost:5001/nearby-banks": true,
+    "live GET localhost:5001/nearby-banks?mode=manual&locality=LGU-02": true,
+    "live GET 127.0.0.1:5001/nearby-banks": true,
+    "live GET 127.0.0.1:5001/nearby-banks?mode=manual&locality=LGU-02": true
+  },
+  "scope": "Fictional browser fixtures; live guest-session setup (session cookie only), then read-only GETs; existing four encoding tests."
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Updates to your Credit Card Fees",
+    "Rows": [
+      [
+        "Transaction Amount",
+        "Processing Fee",
+        "Status"
+      ],
+      [
+        "Below ₱10,000",
+        "₱100",
+        "Unchanged"
+      ],
+      [
+        "₱10,000 to below ₱20,000",
+        "₱200",
+        "Unchanged"
+      ],
+      [
+        "₱20,000 and up",
+        "1% of transaction amount",
+        "NEW"
+      ]
+    ]
+  }
+]

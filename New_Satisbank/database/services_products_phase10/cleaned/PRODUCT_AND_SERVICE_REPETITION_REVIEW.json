@@ -1,0 +1,850 @@
+[
+  {
+    "Issue Type": "Same-bank normalized placeholder product-name repetition",
+    "Bank ID": "SB-027",
+    "Product IDs": "PRD-0028 | PRD-0030",
+    "Name": "Unnamed / Unspecified Product",
+    "Rows": 2,
+    "Action": "Preserve distinct IDs. Placeholder name does not establish one contract; no automatic merge/release."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-001",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "696 | 1235",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-002",
+    "Service ID": "SVC_CREDIT_CARD",
+    "Stage IDs": "699 | 5072",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-002",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "707 | 1253",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-003",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "718 | 1271",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-004",
+    "Service ID": "SVC_CREDIT_CARD",
+    "Stage IDs": "721 | 5077",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-004",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "729 | 1289",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-005",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "740 | 1307",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-006",
+    "Service ID": "SVC_DIGITAL_BANKING",
+    "Stage IDs": "746 | 5090",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-006",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "751 | 1325",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-007",
+    "Service ID": "SVC_CREDIT_CARD",
+    "Stage IDs": "754 | 5091",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-007",
+    "Service ID": "SVC_DIGITAL_BANKING",
+    "Stage IDs": "757 | 5098",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-007",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "762 | 1343",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-008",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "773 | 1361",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-009",
+    "Service ID": "SVC_CREDIT_CARD",
+    "Stage IDs": "776 | 5099",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-009",
+    "Service ID": "SVC_DEBIT_CARD",
+    "Stage IDs": "777 | 5100",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-009",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "784 | 1379",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-010",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "795 | 1397",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-011",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "806 | 1415",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-012",
+    "Service ID": "SVC_CREDIT_CARD",
+    "Stage IDs": "809 | 5118",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-012",
+    "Service ID": "SVC_DIGITAL_BANKING",
+    "Stage IDs": "812 | 5122",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-012",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "817 | 1433",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-013",
+    "Service ID": "SVC_DIGITAL_BANKING",
+    "Stage IDs": "823 | 5127",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-013",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "828 | 1451",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-014",
+    "Service ID": "SVC_DIGITAL_BANKING",
+    "Stage IDs": "834 | 5134",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-014",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "839 | 1469",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-015",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "850 | 1487",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-016",
+    "Service ID": "SVC_CREDIT_CARD",
+    "Stage IDs": "853 | 5135",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-016",
+    "Service ID": "SVC_DEBIT_CARD",
+    "Stage IDs": "854 | 5136",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-016",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "861 | 1505",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-017",
+    "Service ID": "SVC_REMITTANCE",
+    "Stage IDs": "866 | 5153",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-017",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "872 | 1523",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-018",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "883 | 1541 | 5161",
+    "Rows": 3,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-019",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "894 | 1559",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-020",
+    "Service ID": "SVC_DIGITAL_BANKING",
+    "Stage IDs": "900 | 5168",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-020",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "905 | 1577",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-021",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "916 | 1595",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-022",
+    "Service ID": "SVC_CREDIT_CARD",
+    "Stage IDs": "919 | 5177",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-022",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "927 | 1613",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-023",
+    "Service ID": "SVC_CREDIT_CARD",
+    "Stage IDs": "930 | 5184",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-023",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "938 | 1631",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-024",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "949 | 1649",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-025",
+    "Service ID": "SVC_DIGITAL_BANKING",
+    "Stage IDs": "955 | 5197",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-025",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "960 | 1667",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-026",
+    "Service ID": "SVC_CREDIT_CARD",
+    "Stage IDs": "963 | 5198",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-026",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "971 | 1685",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-027",
+    "Service ID": "SVC_DIGITAL_BANKING",
+    "Stage IDs": "977 | 5204",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-027",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "982 | 1703",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-028",
+    "Service ID": "SVC_REMITTANCE",
+    "Stage IDs": "987 | 5217",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-028",
+    "Service ID": "SVC_DIGITAL_BANKING",
+    "Stage IDs": "988 | 5215",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-028",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "993 | 1721",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-029",
+    "Service ID": "SVC_DIGITAL_BANKING",
+    "Stage IDs": "999 | 5221",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-029",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1004 | 1739",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-030",
+    "Service ID": "SVC_DIGITAL_BANKING",
+    "Stage IDs": "1010 | 5223",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-030",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1015 | 1757",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-031",
+    "Service ID": "SVC_CREDIT_CARD",
+    "Stage IDs": "1018 | 5224",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-031",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1026 | 1775",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-032",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1037 | 1793",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-033",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1048 | 1811",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-034",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1059 | 1829 | 5236",
+    "Rows": 3,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-035",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1070 | 1847",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-036",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1081 | 1865",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-037",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1092 | 1883",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-038",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1103 | 1901",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-039",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1114 | 1919",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-040",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1125 | 1937",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-041",
+    "Service ID": "SVC_CREDIT_CARD",
+    "Stage IDs": "1128 | 5238",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-041",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1136 | 1955",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-042",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1147 | 1973",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-043",
+    "Service ID": "SVC_CREDIT_CARD",
+    "Stage IDs": "1150 | 5245",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-043",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1158 | 1991",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-044",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1169 | 2009",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-045",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1180 | 2027",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-046",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1191 | 2045",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-047",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1202 | 2063",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-048",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1213 | 2081",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-049",
+    "Service ID": "SVC_MICROFINANCE",
+    "Stage IDs": "1224 | 2099",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-002",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1249 | 5076",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-004",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1285 | 5080",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-006",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1321 | 5087",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-006",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "1323 | 5086",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-007",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1339 | 5095",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-009",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1375 | 5105",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-009",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "1377 | 5104",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-011",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1411 | 5113",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-011",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "1413 | 5112",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-014",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1465 | 5130",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-014",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "1467 | 5129",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-016",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1501 | 5140",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-017",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "1521 | 5148",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-018",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1537 | 5160",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-018",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "1539 | 5159",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-021",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1591 | 5173",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-021",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "1593 | 5172",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-022",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1609 | 5181",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-023",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1627 | 5188",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-025",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1663 | 5194",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-025",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "1665 | 5193",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-027",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "1701 | 5203",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-028",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1717 | 5211",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-028",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "1719 | 5210",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-034",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "1827 | 5235",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-041",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1951 | 5243",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-041",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "1953 | 5242",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-043",
+    "Service ID": "SVC_HOUSING_LOAN",
+    "Stage IDs": "1987 | 5247",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  },
+  {
+    "Issue Type": "Repeated bank/service source-evidence key",
+    "Bank ID": "SB-045",
+    "Service ID": "SVC_BUSINESS_LOAN",
+    "Stage IDs": "2025 | 5254",
+    "Rows": 2,
+    "Action": "Adjudicate differing source/time/scope before consolidating an operational claim; never delete raw evidence automatically."
+  }
+]

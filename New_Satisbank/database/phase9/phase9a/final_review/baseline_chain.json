@@ -1,0 +1,46 @@
+{
+  "frames": [
+    {
+      "name": "Original Phase 9A",
+      "path": "database/phase9/phase9a/integrity_baseline.json",
+      "sha256": "0648ca4d51ccdbb9ca391eb22fe0fa970dc08b4d18c38a4c49c5c6c8ae441f01",
+      "users": 5,
+      "preferences": 1,
+      "saved_banks": 0
+    },
+    {
+      "name": "Historical Phase 9A final",
+      "path": "database/phase9/phase9a/evidence/integrity_after.json",
+      "sha256": "0b8b314ea57fa6e024aa5d0ec3227c80959ce32fceb1326ba167fe32157a9078",
+      "users": 6,
+      "preferences": 2,
+      "saved_banks": 1
+    },
+    {
+      "name": "Enhancement initial",
+      "path": "database/enhancements/registration_profile/integrity_baseline.json",
+      "sha256": "806e984423bf8850378b8d4c7e48c7e2e914be6c82d07ab478f557a0172b33dc",
+      "users": 7,
+      "preferences": 2,
+      "saved_banks": 1
+    },
+    {
+      "name": "Accepted pre-deployment",
+      "path": "database/enhancements/registration_profile/pre_deployment_integrity_baseline.json",
+      "sha256": "d587dc817349518d4b2de5cbf08fadb41695cb33c7f2b42906de157bcba23fe0",
+      "users": 7,
+      "preferences": 2,
+      "saved_banks": 1
+    },
+    {
+      "name": "Approved post-deployment",
+      "path": "database/enhancements/registration_profile/validation/post_deployment_integrity.json",
+      "sha256": "5c72f0a8dabf385300f8fb3ae663b3cc61b8e42f5d4657155be2d4e2bc29d963",
+      "users": 7,
+      "preferences": 2,
+      "saved_banks": 1
+    }
+  ],
+  "snapshots_unchanged": true,
+  "authorization_basis": "User explicitly authorized preservation of all seven existing accounts, two preferences and one saved bank and the one-column/eleven-file enhancement deployment."
+}

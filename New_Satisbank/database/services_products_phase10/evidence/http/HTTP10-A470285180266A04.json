@@ -1,0 +1,32 @@
+{
+  "URL": "https://www.philtrustbank.com/sites/default/files/company-disclosure/2026_Definitive__Information_Statement.pdf",
+  "Bank_IDs": [
+    "SB-027"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-A470285180266A04",
+  "Access_UTC": "2026-11-29T10:28:43.843794+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.philtrustbank.com/sites/default/files/company-disclosure/2026_Definitive__Information_Statement.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:28:44 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-A470285180266A04.pdf",
+  "Archive_SHA256": "d0b503bbaa49fe762ad8950ab6eba94071cce3d6af74617e3cf004fd16afaa28",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-A470285180266A04.txt",
+  "Text_SHA256": "1f3dff177647a4d7a938ecd040955f68b58d0d4036bcf8e392c179e4f0cf6643",
+  "Bytes": 19156000,
+  "Text_Characters": 371874,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

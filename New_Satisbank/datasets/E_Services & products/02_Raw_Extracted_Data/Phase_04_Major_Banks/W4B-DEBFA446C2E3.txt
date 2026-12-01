@@ -1,0 +1,176 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_023_final_details.txt SHA256: be3be1067788f78452cfaba9b6e6a7b5d82f3f7526d7a3779658dede1b93818d
+
+Easi-Funds Personal Loan - China Bank Savings (https://www.cbs.com.ph/personal/loan_products/consumer_loans/Easi_Funds_Personal_Loan.aspx)
+citeturn104view1 [wordlim: 200] Crawled: 2 days ago; Content type: text/html; Source: open({"ref_id":"https://www.cbs.com.ph/personal/loan_products/consumer_loans/Easi_Funds_Personal_Loan.aspx","lineno":null}); Total lines: 291
+L0:   * 【0†PERSONAL】
+L1:     * 【1†Deposit Products】
+L2:       * 【2†Savings Accounts】
+L3:         * 【3†Easi-Save Basic】
+L4:         * 【4†Easi-Save ATM】
+L5:         * 【5†CBS My First Million】
+L6:         * 【6†Easi-Save for Kids】
+L7:         * 【7†US Dollar Savings】
+L8:         * 【8†Basic Deposit】
+L9:         * 【9†APD Savings】
+L10:       * 【10†Checking Accounts】
+L11:         * 【11†Easi-Checking Basic】
+L12:         * 【12†Easi-Checking】
+L13:         * 【13†CheckMate】
+L14:     * 【14†Loan Products】
+L15:       * 【15†Consumer Loans】
+L16:         * 【16†Easi-Funds Personal Loan】
+L17:         * 【17†Easi-Livin' Home Loan】
+L18:         * 【18†Easi-Drivin' Auto Loan】
+L19:         * 【19†Easi-Funds Salary Loan】
+L20:       * 【20†Easi-APDS Loan】
+L21:   * 【0†BUSINESS】
+L22:     * 【21†SME Biz Loan】
+L23:       * 【22†Term Loan】
+L24:       * 【23†Revolving Promissory Note Line】
+L25:       * 【24†Check Discounting Line】
+L26:       * 【25†Invoice Financing】
+L27:       * 【26†Floor Stock Financing】
+L28:       * 【27†Domestic Standby Letter of Credit】
+L29:       * 【28†Project Financing / Development Loan】
+L30:       * 【29†CTS Receivables Financing with Recourse】
+L31:     * 【30†SmallBiz Loan】
+L32:       * 【31†SmallBiz Term Loan】
+L33:       * 【32†SmallBiz Revolving Promissory Note Line】
+L34:       * 【33†SmallBiz Revolving Credit Line (Check Driven)】
+L35:     * 【34†Cash Management Services】
+L36:       * 【35†Bills Payment System】
+L37:       * 【36†Deposit Pick-Up Arrangement】
+L38:       * 【37†Online Payroll Upload】
+L39:       * 【38†Check Write Software】
+L40:       * 【39†End to End Payroll Software】
+L41:       * 【40†Direct Buyers Checking Account】
+L42:       * 【41†Post Dated Check Warehousing】
+L43:       * 【42†Easi-Padala】
+L44:   * 【43†MONEY MADE EASY】
+L45:   *     * [Input]
+L46: # Easi-Funds
+L47: Personal Loan
+L48: 
+L49: ###### Easi-Funds Personal Loan is a cash loan with no collateral.
+L50: It gives you access to cash quickly.
+L51: 
+L52: ###### Loan Amount:
+L53: 
+L54: ##### Php 1 Million maximum loanable amount
+L55: ##### Qualifications
+L56: 
+L57:   * Filipino citizen
+L58:   * Permanent and Locally employed (not applicable to Seaman / OFW's)
+L59:   * Between 21 to 60 years old at the time of application
+L60:   * Pincipal credit card holder
+L61:   * Earning at least Php 30,000 per month (Basic and fixed monthly allowance)
+L62:   * With Checking Account from any Bank (Mode of Payment via Post Dated Cheque)
+L63: ##### Requirements
+L64:   * For Employed
+L65:   * Duly filled up application form
+L66:   * IDs (Company ID and any 1 Government issued ID: Philippine Passport, Drivers License, UMID, SSS ID, PRC ID, Voter's ID, Philsys ID, Postal ID with date of birth and signature)
+L67:   * Latest Certificate of Employment
+L68:   * Latest 3 months pay slip
+L69:   * Latest Credit Card Statement of Account showing billing address and with transactions
+L70:   * Letter of Authority for field residence & employment verification (Form-provided by CBS)
+L71:   * For Self-Employed
+L72:   * Duly filled up application form
+L73:   * IDs (2 Valid IDs with date of birth and signature)
+L74:   * Latest DTI Certificate
+L75:   * Latest 6 months bank statement (Under business name)
+L76:   * Latest Credit Card Statement of Account showing billing address and with transactions
+L77:   * Letter of Authority for field residence & employment verification (Form-provided by CBS)
+L78:   * Trade checking form and bank checking form (Form-provided by CBS)
+L79: #### Loan Calculator
+L80: 
+L81: I want to borrow [Input: 30,000 - 1,000,000] Please enter a value between 30,000 and 1,000,000.
+L82: 
+L83: Payment Terms
+L84: [Select]
+L85: 
+L86: My Monthly Gross Income [Input: 12,000 - 10,000,000] Please enter a value between 12,000 and 10,000,000.
+L87: 
+L88: [Button: Calculate]
+L89: *Computation results are only based on indicative rates and for estimation purposes only. Final loan amount, monthly amortization fees and applied rate shall be confirmed in your loan documents upon approval. Account officers will provide actual computations based on prevalent rates
+L90: 
+L91: [Input]
+L92: 
+L93: [Input] [Input]
+L94: #### Borrower's Information
+L95: 
+L96: Last Name [Input: Enter last name]
+L97: 
+L98: First Name [Input: Enter first name]
+L99: 
+L100: Middle Name [Input: Enter middle name]
+L101: 
+L102: Date of Birth (MM / DD / YYYY) [Input]
+L103: 
+L104: Place of Birth [Input: Enter place of birth]
+L105: 
+L106: Citizenship [Input: Enter citizenship]
+L107: 
+L108: Civil Status [Select]
+L109: 
+L110: Gender [Select]
+L111: 
+L112: Mother's Maiden Name [Input: Enter name]
+L113: 
+L114: Landline Number [Input: Enter landline number]
+L115: 
+L116: Mobile Number [Input: Enter mobile number]
+L117: Permanent Address (Number / Street / Barangay / District / City / Province) [Input: Enter address]
+L118: 
+L119: Ownership [Select]
+L120: 
+L121: Neighborhood [Select]
+L122: 
+L123: Length of Stay [Input: Enter length of stay]
+L124: 
+L125: ZIP Code [Input: Enter ZIP code]
+L126: 
+L127: Present Address (Number / Street / Barangay / District / City / Province) [Input: Enter address]
+L128: 
+L129: Ownership [Select]
+L130: 
+L131: Neighborhood [Select]
+L132: 
+L133: Length of Stay [Input: Enter length of stay]
+L134: 
+L135: ZIP Code [Input: Enter ZIP code]
+L136: 
+L137: Educational Attainment [Select]
+L138: Email Address [Input: Enter email address]
+L139: 
+L140: TIN Number [Input: Enter TIN]
+L141: 
+L142: GSIS / SSS Number [Input: Enter GSIS / SSS]
+L143: 
+L144: Name(s) of relative(s) working in CBS or China Banking Corporation [Input: Enter name]
+L145: 
+L146: Position [Input: Enter position]
+L147: 
+L148: Relation [Input: Enter relation]
+L149: #### Borrower's Employment / Business Information
+L150: 
+L151: Employment Status [Select]
+L152: 
+L153: Position [Select]
+L154: 
+L155: Source of Funds [Select]
+L156: 
+L157: Status (if employed) [Select]
+L158: 
+L159: Employer's / Business Name [Input: Enter name]
+L160: 
+L161: Office Landline Number [Input: Enter landline number]
+L162: 
+L163: Fax Number [Input: Enter fax number]
+L164: 
+L165: Office / Business Address [Input: Enter address]
+L166: 
+L167: Office Email Address [Input: Enter email address]
+L168: 
+L169: Nature of Work / Business [Input: Enter nature of work]
+L170: 
+L171: Rank / Position Title [Input: Enter rank]

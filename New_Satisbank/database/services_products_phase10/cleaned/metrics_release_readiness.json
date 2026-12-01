@@ -1,0 +1,56 @@
+[
+  {
+    "Entity Type": "BANK",
+    "Audited Candidate Rows": 49,
+    "Fact Packages Ready For Review": 0,
+    "Operational Insert Eligible Now": 0,
+    "Would Be Eligible After Approval Of Currently Complete Packages": 0,
+    "Operational Release Readiness": 0,
+    "Missing Parent/Approval Caveat": "No complete current-operation bank package or real reviewer/verification/validity approvals; a Ready for Review leaf is not a releasable graph."
+  },
+  {
+    "Entity Type": "PROFILE",
+    "Audited Candidate Rows": 49,
+    "Fact Packages Ready For Review": 0,
+    "Operational Insert Eligible Now": 0,
+    "Would Be Eligible After Approval Of Currently Complete Packages": 0,
+    "Operational Release Readiness": 0,
+    "Missing Parent/Approval Caveat": "No complete current-operation bank package or real reviewer/verification/validity approvals; a Ready for Review leaf is not a releasable graph."
+  },
+  {
+    "Entity Type": "PRODUCT",
+    "Audited Candidate Rows": 605,
+    "Fact Packages Ready For Review": 54,
+    "Operational Insert Eligible Now": 0,
+    "Would Be Eligible After Approval Of Currently Complete Packages": 0,
+    "Operational Release Readiness": 0,
+    "Missing Parent/Approval Caveat": "No complete current-operation bank package or real reviewer/verification/validity approvals; a Ready for Review leaf is not a releasable graph."
+  },
+  {
+    "Entity Type": "SERVICE",
+    "Audited Candidate Rows": 1615,
+    "Fact Packages Ready For Review": 0,
+    "Operational Insert Eligible Now": 0,
+    "Would Be Eligible After Approval Of Currently Complete Packages": 0,
+    "Operational Release Readiness": 0,
+    "Missing Parent/Approval Caveat": "No complete current-operation bank package or real reviewer/verification/validity approvals; a Ready for Review leaf is not a releasable graph."
+  },
+  {
+    "Entity Type": "RATE",
+    "Audited Candidate Rows": 455,
+    "Fact Packages Ready For Review": 5,
+    "Operational Insert Eligible Now": 0,
+    "Would Be Eligible After Approval Of Currently Complete Packages": 0,
+    "Operational Release Readiness": 0,
+    "Missing Parent/Approval Caveat": "No complete current-operation bank package or real reviewer/verification/validity approvals; a Ready for Review leaf is not a releasable graph."
+  },
+  {
+    "Entity Type": "FEE",
+    "Audited Candidate Rows": 558,
+    "Fact Packages Ready For Review": 0,
+    "Operational Insert Eligible Now": 0,
+    "Would Be Eligible After Approval Of Currently Complete Packages": 0,
+    "Operational Release Readiness": 0,
+    "Missing Parent/Approval Caveat": "No complete current-operation bank package or real reviewer/verification/validity approvals; a Ready for Review leaf is not a releasable graph."
+  }
+]

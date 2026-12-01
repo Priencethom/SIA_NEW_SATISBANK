@@ -1,0 +1,23 @@
+{
+  "app.py": true,
+  "auth.py": true,
+  "bank_data.py": true,
+  "migrate_auth.py": true,
+  "modules.py": true,
+  "module_data.py": true,
+  "onboarding.py": true,
+  "recommendation_config.py": true,
+  "recommendation_engine.py": true,
+  "test_auth.py": true,
+  "database/phase8/scripts/assessment_tests.py": true,
+  "database/phase8/scripts/boundary_tests.py": true,
+  "database/phase8/scripts/database_assessment.py": true,
+  "database/phase8/scripts/regressions.py": true,
+  "database/phase8/scripts/report.py": true,
+  "database/phase8/scripts/responsive_browser.py": true,
+  "database/phase8/scripts/run_tests.py": true,
+  "database/phase8/scripts/snapshot.py": true,
+  "database/phase8/scripts/stabilization_tests.py": true,
+  "database/phase8/scripts/startup_tests.py": true,
+  "database/phase8/scripts/verify.py": true
+}

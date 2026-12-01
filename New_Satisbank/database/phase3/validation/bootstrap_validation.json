@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "schema_only_bootstrap_tables": 36,
+  "views": 6,
+  "dataset_rows_inserted": 0,
+  "final_schema_sha256": "e148da0ca7e046dad0937c1ac3ab5cab7fe3dd24c761d46e1e25d65e210aacf6",
+  "test_database_removed": true
+}

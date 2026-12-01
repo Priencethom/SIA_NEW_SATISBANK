@@ -1,0 +1,12 @@
+Aspect,Target_Limit,Maximum_Observed,Result,Action
+Product_ID,40,8,PASS_WIDTH,Schema-only inspection; not a live import
+Official_Product_Name,512,76,PASS_WIDTH,Schema-only inspection; not a live import
+Bank_ID,16,6,PASS_WIDTH,Schema-only inspection; not a live import
+Record_ID,120,21,PASS_WIDTH,Schema-only inspection; not a live import
+Rate period enums,,,ADAPTER_REQUIRED,PER_ANNUM→ANNUAL; PER_MONTH→MONTHLY; other/multiple periods→UNKNOWN with raw basis retained; never annualize.
+Verification/status enums,,,ADAPTER_REQUIRED,Historical/conflicting/unresolved/disclosure states do not map directly to VERIFIED. Preserve raw/status in staging payload.
+Controlled VERIFIED evidence,,,NOT_OPERATIONALLY_IMPORT_READY,"Schema requires reviewed_by, verified_on and valid_until; do not invent a reviewer or source validity date."
+Classification discrepancies,,,APPROVAL_REQUIRED_BEFORE_MASTER_CHANGE,Four canonical vs BSP classification conflicts retained; no master reclassification.
+Date precision,,,ADAPTER_REQUIRED,Non-day dates cannot be inserted as invented SQLDATEs; keep NULL plus original precision/payload.
+Import/source keys,,,ADAPTER_REQUIRED,String evidence/source IDs need explicit BIGINT crosswalk and source-file/batch registration; generated CSV row numbering must meet source_row>=2.
+Live MySQL execution,,,NOT_EXECUTED,No live SQL/credentials/database writes; static schema and SQLite logical tests only.

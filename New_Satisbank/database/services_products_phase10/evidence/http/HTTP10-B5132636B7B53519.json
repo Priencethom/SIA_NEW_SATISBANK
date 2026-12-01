@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.producersbank.com.ph/loans/",
+  "Bank_IDs": [
+    "SB-028"
+  ],
+  "Source_Keys": [
+    "P3|SRC-B5132636B7B5",
+    "P4|SRC-B5132636B7B5"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "b134d36fa3bc47a16aa8074a6c32e1d7cb8eba26cb2e2bfcaa8b557e42700d76"
+  ],
+  "Evidence_ID": "HTTP10-B5132636B7B53519",
+  "Access_UTC": "2026-11-29T10:28:09.451212+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.producersbank.com.ph/loans/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-B5132636B7B53519.html",
+  "Archive_SHA256": "9f13b430194298d806c94c48467c472f97b1ba6bbe3c793f0b589ef8fce31660",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-B5132636B7B53519.txt",
+  "Text_SHA256": "7fe1d630d3c5ca3dc47d86363d5057102a26e2dfd9177791f608ace9e165b8ed",
+  "Bytes": 71670,
+  "Text_Characters": 7853,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

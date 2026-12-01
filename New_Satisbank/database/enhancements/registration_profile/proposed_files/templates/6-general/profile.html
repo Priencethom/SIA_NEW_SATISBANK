@@ -1,0 +1,84 @@
+{% extends 'module_base.html' %}
+{% block page_css %}{{ super() }}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/6-general/profile.css') }}">
+<script defer src="{{ url_for('static',filename='js/auth.js') }}"></script>
+{% endblock %}
+{% macro password_field(id,name,label,placeholder,autocomplete='current-password',minimum=0) %}
+<div class="profile-field"><label for="{{ id }}">{{ label }}</label><div class="profile-input">
+<i class="ri-lock-line" aria-hidden="true"></i>
+<input id="{{ id }}" name="{{ name }}" type="password" placeholder="{{ placeholder }}" autocomplete="{{ autocomplete }}" maxlength="256" {% if minimum %}minlength="{{ minimum }}"{% endif %} required>
+<button type="button" class="password-toggle" data-password="{{ id }}" aria-label="Show {{ label|lower }}" aria-pressed="false"><i class="ri-eye-line" aria-hidden="true"></i></button>
+</div></div>
+{% endmacro %}
+{% macro current_banks(view) %}
+{% if view.answers.client_type=='prospective' %}You are a prospective client with no current bank selected.
+{% elif view.display.current_banks %}{{ view.display.current_banks|join(', ') }}
+{% else %}No current banks saved.{% endif %}
+{% if view.legacy.current_banks %}<span class="profile-note">Saved history: {{ view.legacy.current_banks|join(', ') }}</span>{% endif %}
+{% endmacro %}
+{% block content %}
+<div class="module-content profile-content">
+    <section class="module-card" data-profile-section="personal" aria-labelledby="personal-heading">
+        <div class="profile-card-heading">
+            <div><span class="profile-eyebrow">YOUR ACCOUNT</span><h2 id="personal-heading">Personal Information</h2></div>
+            {% if not editing %}<a class="module-button secondary" data-edit-profile href="{{ url_for('profile',edit=1) }}"><i class="ri-edit-line" aria-hidden="true"></i> Edit Profile</a>{% endif %}
+        </div>
+        <div class="profile-identity"><span class="profile-initials" aria-hidden="true">{% for part in (account.full_name or username).split()[:2] %}{{ part[0]|upper }}{% endfor %}</span>
+        <div><h3>{{ account.full_name or username }}</h3><p>Manage your personal details and banking preferences.</p></div></div>
+        {% if editing %}
+        <form method="post" action="{{ url_for('profile') }}" data-email-verification="{{ account.email or '' }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="profile_action" value="edit_profile">
+            {% if profile_errors %}<div class="profile-alert" role="alert"><p>Please check your personal information.</p><ul>{% for error in profile_errors.values() %}<li>{{ error }}</li>{% endfor %}</ul></div>{% endif %}
+            <div class="profile-form-grid">
+                <div class="profile-field"><label for="profile_full_name">Full Name</label><div class="profile-input"><i class="ri-user-line" aria-hidden="true"></i><input id="profile_full_name" name="full_name" value="{{ profile_values.full_name or '' }}" autocomplete="name" minlength="2" maxlength="100" required></div></div>
+                <div class="profile-field"><label for="profile_email">Email Address</label><div class="profile-input"><i class="ri-mail-line" aria-hidden="true"></i><input id="profile_email" name="email" value="{{ profile_values.email or '' }}" type="email" autocomplete="email" maxlength="254" required></div></div>
+                <div class="profile-field profile-wide"><label for="profile_address">Address</label><div class="profile-input"><i class="ri-map-pin-line" aria-hidden="true"></i><input id="profile_address" name="address" value="{{ profile_values.address or '' }}" placeholder="e.g. Macalong, Asingan, Pangasinan" autocomplete="address-line1" minlength="5" maxlength="255" required></div><small>Your address stays private to your account.</small></div>
+                <div class="profile-field profile-wide"><label for="email_current_password">Current Password</label><div class="profile-input"><i class="ri-lock-line" aria-hidden="true"></i><input id="email_current_password" name="current_password" type="password" placeholder="Required when changing your email" autocomplete="current-password" maxlength="256"><button type="button" class="password-toggle" data-password="email_current_password" aria-label="Show current password" aria-pressed="false"><i class="ri-eye-line" aria-hidden="true"></i></button></div><small>Required only when your registered email changes.</small></div>
+            </div>
+            <div class="module-actions"><button class="module-button" type="submit">Save Profile</button><a class="module-button secondary" data-cancel-profile href="{{ url_for('profile') }}">Cancel</a></div>
+        </form>
+        {% else %}
+        <dl class="profile-details">
+            <dt>Full Name</dt><dd>{{ account.full_name or username }}</dd>
+            <dt>Address</dt><dd>{{ account.address or 'No address saved. Use Edit Profile to add your address.' }}</dd>
+            <dt>Email Address</dt><dd>{{ account.email or 'No email saved.' }}</dd>
+            <dt>Client Type</dt><dd>{{ preferences.display.client_type or 'Complete your onboarding questionnaire.' }}</dd>
+            <dt>Current Bank(s)</dt><dd>{{ current_banks(preferences) }}</dd>
+        </dl>
+        {% endif %}
+    </section>
+    <section class="module-card" data-profile-section="preferences" aria-labelledby="preferences-heading">
+        <span class="profile-eyebrow">PERSONALIZE YOUR EXPERIENCE</span><h2 id="preferences-heading">Banking Preferences</h2>
+        <p>Your answers describe what matters to you. Importance ratings are your preferences and are not bank satisfaction scores.</p>
+        {% if preferences.updated_at %}
+        <dl class="profile-details">
+            <dt>Client Type</dt><dd>{{ preferences.display.client_type or 'Not answered' }}</dd>
+            <dt>Current Bank(s)</dt><dd>{{ current_banks(preferences) }}</dd>
+            {% for key,label in [('services','Preferred Banking Services'),('preferences','Banking Priorities'),('service_quality','Service Quality Importance'),('trust_security','Trust and Security Importance'),('digital_banking','Digital Banking Importance'),('accessibility','Banking Accessibility Preferences')] %}
+            {% set answer=preferences.display.get(key) %}<dt>{{ label }}</dt><dd>{{ (answer if answer is string else answer|join(', ')) or 'Not answered' }}</dd>
+            {% endfor %}
+        </dl>
+        {% for key,values in preferences.legacy.items() %}{% if values and key!='current_banks' %}<p class="profile-note">Saved history: {{ key|replace('_',' ')|title }} — {{ values|join(', ') }}</p>{% endif %}{% endfor %}
+        <p class="profile-note">Last saved {{ preferences.updated_at }}</p>
+        {% else %}<p class="empty-state">Complete your onboarding questionnaire to save your banking preferences.</p>{% endif %}
+        <a class="module-button" href="{{ url_for('survey') }}"><i class="ri-survey-line" aria-hidden="true"></i> Update Onboarding Questionnaire</a>
+    </section>
+    <section class="module-card" data-profile-section="settings" aria-labelledby="settings-heading">
+        <span class="profile-eyebrow">KEEP YOUR ACCOUNT SECURE</span><h2 id="settings-heading">Account Settings</h2>
+        {% if changing_password %}
+        <form method="post" action="{{ url_for('profile') }}" data-password-form>
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="profile_action" value="change_password">
+            {% if profile_errors %}<div class="profile-alert" role="alert"><p>Your password was not changed.</p><ul>{% for error in profile_errors.values() %}<li>{{ error }}</li>{% endfor %}</ul></div>{% endif %}
+            {{ password_field('current_password','current_password','Current Password','Enter your current password') }}
+            {{ password_field('new_password','new_password','New Password','Enter your new password','new-password',15) }}
+            <div class="profile-strength" aria-live="polite"><meter data-strength-for="new_password" min="0" max="4" value="0" aria-label="New password strength guidance"></meter><small data-strength-text>Use 15 to 256 characters. Choose a unique passphrase.</small></div>
+            {{ password_field('confirm_new_password','confirm_new_password','Confirm New Password','Confirm your new password','new-password',15) }}
+            <p class="profile-note">Other signed-in sessions will be signed out after this change.</p>
+            <div class="module-actions"><button class="module-button" type="submit">Save New Password</button><a class="module-button secondary" href="{{ url_for('profile') }}">Cancel</a></div>
+        </form>
+        {% else %}
+        <p>Choose a unique passphrase and keep it private.</p><a class="module-button secondary" href="{{ url_for('profile',password=1) }}"><i class="ri-lock-password-line" aria-hidden="true"></i> Change Password</a>
+        {% endif %}
+    </section>
+</div>
+{% endblock %}

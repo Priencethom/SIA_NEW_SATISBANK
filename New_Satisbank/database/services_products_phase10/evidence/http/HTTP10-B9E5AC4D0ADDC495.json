@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bdo.com.ph/",
+  "Bank_IDs": [
+    "SB-007"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-B9E5AC4D0ADDC495",
+  "Access_UTC": "2026-11-29T10:28:33.680946+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bdo.com.ph/personal",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sat, 28 Nov 2026 00:03:12 GMT",
+  "HTTP_ETag": "\"9d1c1-6614ae7123b0e-gzip\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-B9E5AC4D0ADDC495.html",
+  "Archive_SHA256": "6e286e67a70e44e2401b532dec3b8d0583f8acdfb56375b014e3cd1e5efc1ae4",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-B9E5AC4D0ADDC495.txt",
+  "Text_SHA256": "f0b07e49822473da012062243421af2dda3b306f00f9161fd1c18d728132807a",
+  "Bytes": 644486,
+  "Text_Characters": 33679,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

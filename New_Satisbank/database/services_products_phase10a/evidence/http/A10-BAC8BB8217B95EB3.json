@@ -1,0 +1,38 @@
+{
+  "URL": "https://www.citysavings.com.ph/loans/pensionado-loan",
+  "Bank_IDs": [
+    "SB-013"
+  ],
+  "Source_Keys": [
+    "P4|S4-BAC8BB8217B9"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "025be9f305e578aaa3007db17d2b9bf6120e9ebd4b1981e14a02fd99b4b3800b"
+  ],
+  "Evidence_ID": "A10-BAC8BB8217B95EB3",
+  "Access_UTC": "2026-11-29T10:28:18.551856+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.citysavings.com.ph/loans/pensionado-loan",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:28:18 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-BAC8BB8217B95EB3.html",
+  "Archive_SHA256": "025be9f305e578aaa3007db17d2b9bf6120e9ebd4b1981e14a02fd99b4b3800b",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-BAC8BB8217B95EB3.txt",
+  "Text_SHA256": "91a6da085f75f569df35767d5633df0b0deb6b83c2fa1c6a8df4a7baa66f2027",
+  "Bytes": 29165,
+  "Text_Characters": 2332,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-BAC8BB8217B95EB3",
+  "Original Phase10 URL": "https://www.citysavings.com.ph/loans/pensionado-loan"
+}

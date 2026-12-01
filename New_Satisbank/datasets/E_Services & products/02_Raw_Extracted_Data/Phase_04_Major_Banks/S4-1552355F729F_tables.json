@@ -1,0 +1,27 @@
+[
+  {
+    "Table": 1,
+    "Heading": "SAVINGS ACCOUNT",
+    "Rows": [
+      [
+        "Opening Balance",
+        "3,000.00 pesos"
+      ],
+      [
+        "Maintaining Balance",
+        "3,000.00 pesos"
+      ],
+      [
+        "Average Daily Balance to Earn Interest",
+        "3,000.00 pesos"
+      ],
+      [
+        "Interest Rate (per annum)",
+        "0.10%"
+      ],
+      [
+        "Option to have passbook only, ATM only or both passbook and ATM"
+      ]
+    ]
+  }
+]

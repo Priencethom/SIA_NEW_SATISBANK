@@ -1,0 +1,12 @@
+Entity Type,Candidate Status,Rows
+BANK,Requires Additional Evidence,45
+BANK,Conflicting Information,4
+PROFILE,Requires Additional Evidence,49
+PRODUCT,Requires Additional Evidence,482
+PRODUCT,Ready for Review,54
+PRODUCT,Rejected,69
+SERVICE,Requires Additional Evidence,1615
+RATE,Requires Additional Evidence,392
+RATE,Conflicting Information,58
+RATE,Ready for Review,5
+FEE,Requires Additional Evidence,558

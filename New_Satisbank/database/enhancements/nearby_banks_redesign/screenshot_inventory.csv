@@ -1,0 +1,43 @@
+relative_path,bytes,kind
+screenshots/after/current_1366.png,151318,live data empty state
+screenshots/after/current_1920.png,157331,live data empty state
+screenshots/after/current_360.png,149177,live data empty state
+screenshots/after/current_390.png,150626,live data empty state
+screenshots/after/current_768.png,159671,live data empty state
+screenshots/after/manual_1366.png,157330,live data empty state
+screenshots/after/manual_1920.png,163299,live data empty state
+screenshots/after/manual_360.png,156949,live data empty state
+screenshots/after/manual_390.png,158441,live data empty state
+screenshots/after/manual_768.png,165183,live data empty state
+screenshots/before/current_1366.png,69555,historical before
+screenshots/before/current_1920.png,74473,historical before
+screenshots/before/current_360.png,64185,historical before
+screenshots/before/current_390.png,65173,historical before
+screenshots/before/current_768.png,75478,historical before
+screenshots/before/manual_1366.png,69747,historical before
+screenshots/before/manual_1920.png,74674,historical before
+screenshots/before/manual_360.png,64344,historical before
+screenshots/before/manual_390.png,65334,historical before
+screenshots/before/manual_768.png,75696,historical before
+screenshots/live_online_empty.png,487802,live data empty state
+screenshots/live_online_map_viewport.png,377705,live data empty state
+screenshots/populated/chrome_current_1366.png,193770,fictional isolated fixture
+screenshots/populated/chrome_current_1920.png,199633,fictional isolated fixture
+screenshots/populated/chrome_current_360.png,181621,fictional isolated fixture
+screenshots/populated/chrome_current_390.png,183439,fictional isolated fixture
+screenshots/populated/chrome_current_768.png,191007,fictional isolated fixture
+screenshots/populated/chrome_manual_1366.png,194011,fictional isolated fixture
+screenshots/populated/chrome_manual_1920.png,205384,fictional isolated fixture
+screenshots/populated/chrome_manual_360.png,183786,fictional isolated fixture
+screenshots/populated/chrome_manual_390.png,187726,fictional isolated fixture
+screenshots/populated/chrome_manual_768.png,194524,fictional isolated fixture
+screenshots/populated/edge_current_1366.png,193770,fictional isolated fixture
+screenshots/populated/edge_current_1920.png,199156,fictional isolated fixture
+screenshots/populated/edge_current_360.png,181621,fictional isolated fixture
+screenshots/populated/edge_current_390.png,183439,fictional isolated fixture
+screenshots/populated/edge_current_768.png,191007,fictional isolated fixture
+screenshots/populated/edge_manual_1366.png,194011,fictional isolated fixture
+screenshots/populated/edge_manual_1920.png,205381,fictional isolated fixture
+screenshots/populated/edge_manual_360.png,183786,fictional isolated fixture
+screenshots/populated/edge_manual_390.png,187726,fictional isolated fixture
+screenshots/populated/edge_manual_768.png,194524,fictional isolated fixture

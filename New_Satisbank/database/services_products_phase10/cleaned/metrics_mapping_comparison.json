@@ -1,0 +1,57 @@
+[
+  {
+    "Cohort": "Original RATE records",
+    "Fixed Denominator": 362,
+    "Phase8 Cleaned Structural Links": 299,
+    "Phase8 Identity-Supported Links": 295,
+    "Phase9 Live Structural Links": 27,
+    "Phase10 Live Structural Links": 27,
+    "Phase10 Supported Mapping Proposals": 295,
+    "Mapping Rate": 0.8149171270718232,
+    "Interpretation": "Same record-ID cohort; Phase8 cleaned mappings were proposals not applied to immutable legacy rows in Phase9. Phase10 has not applied links or verified prices."
+  },
+  {
+    "Cohort": "Original FEE records",
+    "Fixed Denominator": 96,
+    "Phase8 Cleaned Structural Links": 77,
+    "Phase8 Identity-Supported Links": 66,
+    "Phase9 Live Structural Links": 32,
+    "Phase10 Live Structural Links": 32,
+    "Phase10 Supported Mapping Proposals": 66,
+    "Mapping Rate": 0.6875,
+    "Interpretation": "Same record-ID cohort; Phase8 cleaned mappings were proposals not applied to immutable legacy rows in Phase9. Phase10 has not applied links or verified prices."
+  },
+  {
+    "Cohort": "All Rates",
+    "Fixed Denominator": 455,
+    "Phase9 Live Structural Links": 120,
+    "Phase10 Live Structural Links": 120,
+    "Mapping Rate": 0.26373626373626374,
+    "Not Applicable Bank-Rail Rows": 0,
+    "Applicable-Or-Unresolved Denominator": 455,
+    "Applicable Mapping Rate": 0.26373626373626374,
+    "Interpretation": "Bank/rail/client/channel fees can legitimately have NULL product IDs. Applicability is not inferred from classification."
+  },
+  {
+    "Cohort": "All Fees",
+    "Fixed Denominator": 558,
+    "Phase9 Live Structural Links": 385,
+    "Phase10 Live Structural Links": 385,
+    "Mapping Rate": 0.6899641577060932,
+    "Not Applicable Bank-Rail Rows": 109,
+    "Applicable-Or-Unresolved Denominator": 449,
+    "Applicable Mapping Rate": 0.8574610244988864,
+    "Interpretation": "Bank/rail/client/channel fees can legitimately have NULL product IDs. Applicability is not inferred from classification."
+  },
+  {
+    "Cohort": "517 publication-version category mappings",
+    "Fixed Denominator": 517,
+    "Phase9 Live Structural Links": 456,
+    "Phase10 Live Structural Links": 456,
+    "Phase10 Supported Mapping Proposals": 496,
+    "Mapping Rate": 0.9593810444874274,
+    "Live Unresolved": 61,
+    "Proposal Unresolved": 21,
+    "Interpretation": "Category proposals are pending approval and are not financial value verification."
+  }
+]

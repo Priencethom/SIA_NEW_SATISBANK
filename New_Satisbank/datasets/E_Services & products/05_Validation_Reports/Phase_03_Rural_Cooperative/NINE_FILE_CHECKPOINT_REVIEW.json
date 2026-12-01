@@ -1,0 +1,89 @@
+[
+  {
+    "file": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_001_initial.txt",
+    "bytes": 26759,
+    "sha256": "77ab5d3f1d8aa8e9ed891b430e7a14a9b29898e3f2c7b505c92460d3606b1bc4",
+    "url_count": 16,
+    "role": "Preserved research evidence; not an executable instruction source"
+  },
+  {
+    "file": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_002_discovery.txt",
+    "bytes": 34407,
+    "sha256": "fdd5addf2e15a3a05509547d96ecc0be05e9866ab73804eefd979f793cbb8240",
+    "url_count": 23,
+    "role": "Preserved research evidence; not an executable instruction source"
+  },
+  {
+    "file": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_003_discovery.txt",
+    "bytes": 27922,
+    "sha256": "4fa74ed75ae52c7a670535a019f2d69ae32d9d4366cb5319d8183107c39765cc",
+    "url_count": 22,
+    "role": "Preserved research evidence; not an executable instruction source"
+  },
+  {
+    "file": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_004_discovery.txt",
+    "bytes": 24207,
+    "sha256": "2124ca05d7bc24ee4eca36c18d962d710ed3a59fa0328d6b613cd6874c2b77ed",
+    "url_count": 24,
+    "role": "Preserved research evidence; not an executable instruction source"
+  },
+  {
+    "file": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_005_discovery.txt",
+    "bytes": 24562,
+    "sha256": "82866cc17108f333db69456e1a701fee923e3ca0049eec3d59bbc29312fc240c",
+    "url_count": 19,
+    "role": "Preserved research evidence; not an executable instruction source"
+  },
+  {
+    "file": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_006_discovery.txt",
+    "bytes": 26432,
+    "sha256": "4c0aa176b11fb7fc7ff62540bcfc132f504b53e3c849d550fb7fc5d93508bc6f",
+    "url_count": 28,
+    "role": "Preserved research evidence; not an executable instruction source"
+  },
+  {
+    "file": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_007_identity.txt",
+    "bytes": 4073,
+    "sha256": "f244158341a108c9640e0f0bfb1d858eb89cae4194cdecd22589c4f08298c948",
+    "url_count": 6,
+    "role": "Preserved research evidence; not an executable instruction source"
+  },
+  {
+    "file": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/archive_sources.py",
+    "bytes": 3659,
+    "sha256": "5ab1cf7973213a842c63ffa81ec18a8a1c82ea0c01ae6d7f2d9c1a57b925f71c",
+    "syntax": "PASS",
+    "functions": [
+      "fetch",
+      "main"
+    ]
+  },
+  {
+    "file": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/phase03_model.py",
+    "bytes": 9292,
+    "sha256": "5b53a2457389167ccc0514e445ef7271c91ef9f7c3f8371c289aa8e2ddeb9306",
+    "syntax": "PASS",
+    "functions": [
+      "load",
+      "dump",
+      "sha",
+      "compact",
+      "norm",
+      "sheetrows",
+      "source",
+      "lines",
+      "block",
+      "html",
+      "product",
+      "claim",
+      "setfield",
+      "classify",
+      "segment",
+      "table_data",
+      "tableclaims",
+      "kvtable",
+      "issue",
+      "csvout"
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.cbs.com.ph/personal/loan_products/Easi_APDS_Loans.aspx",
+  "Bank_IDs": [
+    "SB-011"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "OFFICIAL_NAVIGATION_PRODUCT_DISCOVERY"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-D8B8A3C586926592",
+  "Access_UTC": "2026-11-29T10:36:56.309382+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.cbs.com.ph/personal/loan_products/Easi_APDS_Loans.aspx",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-D8B8A3C586926592.html",
+  "Archive_SHA256": "12c03fdf246354a783dfa0f179483ceb79a0b89f9fa652a28fc3ce50a3a91aca",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-D8B8A3C586926592.txt",
+  "Text_SHA256": "f114bcf00fbbda46cc16a33ce5dccbb028a9d0f77374e35556f22a19c079a167",
+  "Bytes": 29596,
+  "Text_Characters": 3395,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "Table": 1,
+    "Heading": null,
+    "Rows": [
+      [
+        "",
+        "1PIA",
+        "Future Secure Time Deposit",
+        "Regular Time Deposit",
+        "One Year Time Deposit",
+        "USD TD",
+        "EUR TD"
+      ],
+      [
+        "Minimum Placement",
+        "PHP 50,000 (30 days to one year) PHP 1,000,000 (overnight to less than 30 days)",
+        "PHP 50,000",
+        "PHP 10,000",
+        "PHP 10,000",
+        "USD 1,000",
+        "EUR 1,000"
+      ],
+      [
+        "Term",
+        "2/3/5 years",
+        "30 days to less than a year",
+        "One year",
+        "30 days to one year",
+        "30 days"
+      ],
+      [
+        "Interest Crediting",
+        "Interest credited to settlement account; or added to the principal upon renewal",
+        "N/A"
+      ],
+      [
+        "Documentation",
+        "Passbook",
+        "Certificate of Time Deposit"
+      ],
+      [
+        "Documentary Stamp Taxes (DST)",
+        "Bank of Commerce shoulders DST unless placement is pre-terminated",
+        "N/A"
+      ]
+    ]
+  }
+]

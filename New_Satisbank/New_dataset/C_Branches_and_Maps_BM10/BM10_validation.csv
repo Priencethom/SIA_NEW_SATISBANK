@@ -1,0 +1,24 @@
+﻿check,result,detail
+Source ZIP integrity,PASS,Archive CRC
+Branch IDs preserved,PASS,135 original IDs
+Unique branch IDs,PASS,No duplicate IDs
+Unique bank / municipality / address,PASS,No duplicate same-bank premises key
+Required identity fields,PASS,Required identity and source fields nonblank
+Bank ID format,PASS,Canonical ID syntax
+Bank registry alignment,PASS,"Against inherited 49-bank coverage registry, not live DB"
+Bank coverage counts,PASS,49 master records
+Locality counts,PASS,40 localities
+Partition complete,PASS,71 map ready / 64 unresolved
+Valid numeric pairs,PASS,No nonnumeric map pins
+Regional bounding screen,PASS,Coarse range only; not official boundary test
+Unique coordinate pairs,PASS,No exact duplicate coordinate pairs
+Unresolved coordinates null-ready,PASS,Blank numeric fields; display No Records Found
+Map coordinate source presence,PASS,"URLs present, not reverified"
+URL format,PASS,Syntax only
+Original core values preserved,PASS,Only display precision labels changed among existing fields
+Precision classification,PASS,"65 branch/premises, 4 camera, 2 mall"
+Display fallback consistency,PASS,"Text fallback, no fabricated values"
+GeoJSON identity and coordinates,PASS,Longitude first
+Research log linkage,PASS,"66 reviewed, including all 64 pending"
+Distance eligibility,PASS,"Demo only, approximate distance"
+CSV round trip,PASS,No encoding or data loss

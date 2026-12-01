@@ -1,0 +1,34 @@
+{
+  "passed": 5,
+  "failed": 0,
+  "checks": {
+    "fresh_protected_backup_verified": true,
+    "only_one_approved_table_added": true,
+    "all_original_records_and_objects_preserved": true,
+    "all_original_normalized_schemas_preserved": true,
+    "new_table_empty_no_live_test_records": true
+  },
+  "authorization": {
+    "date": "2026-11-27",
+    "timezone": "Asia/Taipei",
+    "table_approval": "Approve the tested table proposal",
+    "flag_approval": "Approve the proposed 75% / 60% flag policy",
+    "scope": "One new sb_saved_comparisons table after validation and fresh protected backup; Comparison presentation thresholds only; no Phase 7 scoring changes"
+  },
+  "migration_sha256": "610d34cf971e85f938d68822ac06599a60842f6ff8b9ab102fa7fb0b2ba5e3ce",
+  "new_table": {
+    "records": 0,
+    "schema_sha256": "7ea6aa0276da5e1d361d5aae6f0db61739314e1208c5c7aa2b7b1a486d606fb3",
+    "records_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "new_table_normalized_schema_sha256": "7ea6aa0276da5e1d361d5aae6f0db61739314e1208c5c7aa2b7b1a486d606fb3",
+  "before_counts": {
+    "users": 7,
+    "user_preferences": 2,
+    "sb_saved_banks": 2,
+    "sb_bank_identities": 49
+  },
+  "protected_backup_relative": ".local-backups\\comparison_redesign\\pre_deployment.dpapi",
+  "protected_backup_sha256": "4e52e4f33c5e661e9847640e5451e94048d04cbbc7aaf9c880de58bc8f010541",
+  "note": "Authorized new table documented separately from earlier schema baselines. No original table/schema/data changed."
+}

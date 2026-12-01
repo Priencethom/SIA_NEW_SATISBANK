@@ -1,0 +1,2 @@
+Gap_ID,Bank_ID,Official_Name,Existing_Product_ID,Finding,Source_URL,Evidence_File,Locator,Status
+P7-CATALOG-UNO-EASY,SB-049,#UNOeasy,,Official FAQ names sales-finance loan not represented in Phase6 catalog; no invented product ID or completeness denominator.,https://www.uno.bank/FAQs/,datasets/02_Raw_Extracted_Data/Phase_07_Validation/WEB_002_uno_fee_and_missing_product.txt,Official FAQ L1218–1267,CATALOG_COVERAGE_GAP_REQUIRES_PRODUCT_COLLECTION_AND_REVIEW

@@ -1,0 +1,35 @@
+{
+  "URL": "https://online.aub.ph/creditcards/feesAndCharges",
+  "Bank_IDs": [
+    "SB-002"
+  ],
+  "Source_Keys": [
+    "P4|S4-900E7EEBA4E8"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "3ddcf6b59227a25e2ebb57dd29efca710a9a529442eed057a9a18b4b3ac5fb41"
+  ],
+  "Evidence_ID": "HTTP10-900E7EEBA4E856A4",
+  "Access_UTC": "2026-11-29T10:28:19.618991+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://online.aub.ph/creditcards/feesAndCharges",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=windows-1252",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-900E7EEBA4E856A4.html",
+  "Archive_SHA256": "c00b7bb24a53c942f25e2b8ef7bfa4546536baf4e794c97a1c4d12e415a880d9",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-900E7EEBA4E856A4.txt",
+  "Text_SHA256": "b5911838e509d9a669044b701a5becbbfdb4d980a450509564c08a292354ede0",
+  "Bytes": 28580,
+  "Text_Characters": 5270,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

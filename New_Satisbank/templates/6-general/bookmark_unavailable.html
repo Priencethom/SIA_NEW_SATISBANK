@@ -1,0 +1,5 @@
+{% extends 'module_base.html' %}
+{% block page_css %}{{ super() }}<link rel="stylesheet" href="{{ url_for('static',filename='css/6-general/bookmarks.css') }}">{% endblock %}
+{% block content %}
+<div class="bookmarks-content"><section class="bm-card" data-bm-card role="alert"><h2>Saved Comparison Unavailable</h2><p>{{ reason }}</p><p>Saved bank identifiers: {{ saved_banks|join(', ') }}. Saved service category: {{ saved_service or 'All Services' }}.</p><p>One or more saved banks or the selected service category is unavailable. Your saved record has been retained; no selection was replaced.</p><div class="bm-actions"><a class="bm-button" href="{{ url_for('comparison') }}">Adjust Comparison</a><a class="bm-button bm-secondary" href="{{ url_for('saveBanks',tab='comparisons') }}">View Bookmarks</a></div></section></div>
+{% endblock %}

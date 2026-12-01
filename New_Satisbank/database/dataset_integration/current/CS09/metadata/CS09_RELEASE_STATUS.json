@@ -1,0 +1,23 @@
+{
+  "release_id": "SATISBANK-CS09-PROVISIONAL-DEMO-v1",
+  "date": "2026-11-29",
+  "status": "PROVISIONAL_OFFLINE_ACADEMIC_DEMO",
+  "database_import_authorized": false,
+  "operational_recommendation_eligible": false,
+  "verified_research_release_authorized": false,
+  "canonical_alignment_status": "PENDING_CS03",
+  "scoring_policy": "CS08-v1",
+  "validation": {
+    "PASS": 230,
+    "BLOCKED": 8
+  },
+  "primary_demo_survey_records": 500,
+  "primary_demo_review_records": 392,
+  "verified_survey_records": 0,
+  "verified_review_records": 0,
+  "verified_rankings": 0,
+  "official_secondary_records": 81,
+  "working_dataset_files": 20,
+  "integration_manifest_csv_entries": 63,
+  "archive_count": 8
+}

@@ -1,0 +1,816 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 30-45 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 39,999",
+        "0.500%"
+      ],
+      [
+        "PHP 40,000 to PHP 99,999",
+        "0.625%"
+      ],
+      [
+        "PHP 100,000 to PHP 999,000",
+        "0.625%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 4,999,999",
+        "0.750%"
+      ],
+      [
+        "PHP 5,000,000 to PHP 9,999,999",
+        "0.750%"
+      ],
+      [
+        "PHP 10,000,000 and up",
+        "0.875%"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 46-60 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 39,999",
+        "0.500%"
+      ],
+      [
+        "PHP 40,000 to PHP 99,999",
+        "0.625%"
+      ],
+      [
+        "PHP 100,000 to PHP 999,000",
+        "0.625%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 4,999,999",
+        "0.750%"
+      ],
+      [
+        "PHP 5,000,000 to PHP 9,999,999",
+        "0.750%"
+      ],
+      [
+        "PHP 10,000,000 and up",
+        "0.875%"
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 61-90 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 39,999",
+        "0.500%"
+      ],
+      [
+        "PHP 40,000 to PHP 99,999",
+        "0.625%"
+      ],
+      [
+        "PHP 100,000 to PHP 999,000",
+        "0.625%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 4,999,999",
+        "0.750%"
+      ],
+      [
+        "PHP 5,000,000 to PHP 9,999,999",
+        "0.750%"
+      ],
+      [
+        "PHP 10,000,000 and up",
+        "0.875%"
+      ]
+    ]
+  },
+  {
+    "Table": 4,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 91-180 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 39,999",
+        "0.625%"
+      ],
+      [
+        "PHP 40,000 to PHP 99,999",
+        "0.750%"
+      ],
+      [
+        "PHP 100,000 to PHP 999,000",
+        "0.750%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 4,999,999",
+        "0.875%"
+      ],
+      [
+        "PHP 5,000,000 to PHP 9,999,999",
+        "0.875%"
+      ],
+      [
+        "PHP 10,000,000 and up",
+        "1.000%"
+      ]
+    ]
+  },
+  {
+    "Table": 5,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 181-364 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 39,999",
+        "1.000%"
+      ],
+      [
+        "PHP 40,000 to PHP 99,999",
+        "1.125%"
+      ],
+      [
+        "PHP 100,000 to PHP 999,000",
+        "1.125%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 4,999,999",
+        "1.250%"
+      ],
+      [
+        "PHP 5,000,000 to PHP 9,999,999",
+        "1.250%"
+      ],
+      [
+        "PHP 10,000,000 and up",
+        "1.375%"
+      ]
+    ]
+  },
+  {
+    "Table": 6,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 1 Year"
+      ],
+      [
+        "PHP 5,000 to PHP 39,999",
+        "1.000%"
+      ],
+      [
+        "PHP 40,000 to PHP 99,999",
+        "1.125%"
+      ],
+      [
+        "PHP 100,000 to PHP 999,000",
+        "1.125%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 4,999,999",
+        "1.250%"
+      ],
+      [
+        "PHP 5,000,000 to PHP 9,999,999",
+        "1.250%"
+      ],
+      [
+        "PHP 10,000,000 and up",
+        "1.375%"
+      ]
+    ]
+  },
+  {
+    "Table": 7,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 2 years"
+      ],
+      [
+        "PHP 100,000 to PHP 999,999",
+        "1.625%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 9,999,999",
+        "1.750%"
+      ],
+      [
+        "PHP 10,000,000 and up",
+        "1.875%"
+      ]
+    ]
+  },
+  {
+    "Table": 8,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 3 years"
+      ],
+      [
+        "PHP 100,000 to PHP 999,999",
+        "1.750%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 9,999,999",
+        "1.875%"
+      ],
+      [
+        "PHP 10,000,000 and up",
+        "2.000%"
+      ]
+    ]
+  },
+  {
+    "Table": 9,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 4 years"
+      ],
+      [
+        "PHP 100,000 to PHP 999,999",
+        "2.000%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 9,999,999",
+        "2.125%"
+      ],
+      [
+        "PHP 10,000,000 and up",
+        "2.250%"
+      ]
+    ]
+  },
+  {
+    "Table": 10,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 5 Years + 1 Day"
+      ],
+      [
+        "PHP 100,000 to PHP 999,999",
+        "2.250%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 9,999,999",
+        "2.375%"
+      ],
+      [
+        "PHP 10,000,000 and up",
+        "2.500%"
+      ]
+    ]
+  },
+  {
+    "Table": 11,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 30-45 Days"
+      ],
+      [
+        "PHP 1,000 to PHP 10,999",
+        "0.250%"
+      ],
+      [
+        "PHP 11,000 to PHP 99,999",
+        "0.250%"
+      ],
+      [
+        "PHP 100,000 to PHP 499,999",
+        "0.375%"
+      ],
+      [
+        "PHP 500,000 and up",
+        "0.500%"
+      ]
+    ]
+  },
+  {
+    "Table": 12,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 46-89 Days"
+      ],
+      [
+        "PHP 1,000 to PHP 10,999",
+        "0.375%"
+      ],
+      [
+        "PHP 11,000 to PHP 99,999",
+        "0.375%"
+      ],
+      [
+        "PHP 100,000 to PHP 499,999",
+        "0.500%"
+      ],
+      [
+        "PHP 500,000 and up",
+        "0.625%"
+      ]
+    ]
+  },
+  {
+    "Table": 13,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 90-179 Days"
+      ],
+      [
+        "PHP 1,000 to PHP 10,999",
+        "0.750%"
+      ],
+      [
+        "PHP 11,000 to PHP 99,999",
+        "0.750%"
+      ],
+      [
+        "PHP 100,000 to PHP 499,999",
+        "0.875%"
+      ],
+      [
+        "PHP 500,000 and up",
+        "1.000%"
+      ]
+    ]
+  },
+  {
+    "Table": 14,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 180-359 Days"
+      ],
+      [
+        "PHP 1,000 to PHP 10,999",
+        "1.000%"
+      ],
+      [
+        "PHP 11,000 to PHP 99,999",
+        "1.000%"
+      ],
+      [
+        "PHP 100,000 to PHP 499,999",
+        "1.125%"
+      ],
+      [
+        "PHP 500,000 and up",
+        "1.250%"
+      ]
+    ]
+  },
+  {
+    "Table": 15,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 1 Year"
+      ],
+      [
+        "PHP 1,000 to PHP 10,999",
+        "1.125%"
+      ],
+      [
+        "PHP 11,000 to PHP 99,999",
+        "1.125%"
+      ],
+      [
+        "PHP 100,000 to PHP 499,999",
+        "1.250%"
+      ],
+      [
+        "PHP 500,000 and up",
+        "1.375%"
+      ]
+    ]
+  },
+  {
+    "Table": 16,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 2 Years"
+      ],
+      [
+        "PHP 1,000 to PHP 10,999",
+        "1.875%"
+      ],
+      [
+        "PHP 11,000 to PHP 99,999",
+        "1.875%"
+      ],
+      [
+        "PHP 100,000 to PHP 499,999",
+        "2.000%"
+      ],
+      [
+        "PHP 500,000 and up",
+        "2.125%"
+      ]
+    ]
+  },
+  {
+    "Table": 17,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 3 Years"
+      ],
+      [
+        "PHP 1,000 to PHP 10,999",
+        "2.000%"
+      ],
+      [
+        "PHP 11,000 to PHP 99,999",
+        "2.000%"
+      ],
+      [
+        "PHP 100,000 to PHP 499,999",
+        "2.125%"
+      ],
+      [
+        "PHP 500,000 and up",
+        "2.250%"
+      ]
+    ]
+  },
+  {
+    "Table": 18,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 4 Years"
+      ],
+      [
+        "PHP 1,000 to PHP 10,999",
+        "2.125%"
+      ],
+      [
+        "PHP 11,000 to PHP 99,999",
+        "2.125%"
+      ],
+      [
+        "PHP 100,000 to PHP 499,999",
+        "2.250%"
+      ],
+      [
+        "PHP 500,000 and up",
+        "2.375%"
+      ]
+    ]
+  },
+  {
+    "Table": 19,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 5 Years"
+      ],
+      [
+        "PHP 1,000 to PHP 10,999",
+        "2.250%"
+      ],
+      [
+        "PHP 11,000 to PHP 99,999",
+        "2.250%"
+      ],
+      [
+        "PHP 100,000 to PHP 499,999",
+        "2.375%"
+      ],
+      [
+        "PHP 500,000 and up",
+        "2.500%"
+      ]
+    ]
+  },
+  {
+    "Table": 20,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 30-45 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 39,999",
+        "0.750%"
+      ],
+      [
+        "PHP 40,000 to PHP 999,999",
+        "0.875%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 5,000,000",
+        "1.000%"
+      ]
+    ]
+  },
+  {
+    "Table": 21,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 46-60 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 39,999",
+        "0.750%"
+      ],
+      [
+        "PHP 40,000 to PHP 999,999",
+        "0.875%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 5,000,000",
+        "1.000%"
+      ]
+    ]
+  },
+  {
+    "Table": 22,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 61-90 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 39,999",
+        "0.750%"
+      ],
+      [
+        "PHP 40,000 to PHP 999,999",
+        "0.875%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 5,000,000",
+        "1.000%"
+      ]
+    ]
+  },
+  {
+    "Table": 23,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 91-180 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 39,999",
+        "0.875%"
+      ],
+      [
+        "PHP 40,000 to PHP 999,999",
+        "1.000%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 5,000,000",
+        "1.125%"
+      ]
+    ]
+  },
+  {
+    "Table": 24,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 181-364 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 39,999",
+        "1.250%"
+      ],
+      [
+        "PHP 40,000 to PHP 999,999",
+        "1.375%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 5,000,000",
+        "1.500%"
+      ]
+    ]
+  },
+  {
+    "Table": 25,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 1 Year"
+      ],
+      [
+        "PHP 5,000 to PHP 39,999",
+        "1.250%"
+      ],
+      [
+        "PHP 40,000 to PHP 999,999",
+        "1.375%"
+      ],
+      [
+        "PHP 1,000,000 to PHP 5,000,000",
+        "1.500%"
+      ]
+    ]
+  },
+  {
+    "Table": 26,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 30-45 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 99,999",
+        "0.98%"
+      ],
+      [
+        "PHP 100,000 to PHP 199,999",
+        "0.98%"
+      ],
+      [
+        "PHP 200,000 to PHP 399,000",
+        "0.98%"
+      ],
+      [
+        "PHP 400,000 and above",
+        "0.98%"
+      ]
+    ]
+  },
+  {
+    "Table": 27,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 46-89 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 99,999",
+        "1.01%"
+      ],
+      [
+        "PHP 100,000 to PHP 199,999",
+        "1.01%"
+      ],
+      [
+        "PHP 200,000 to PHP 399,000",
+        "1.01%"
+      ],
+      [
+        "PHP 400,000 and above",
+        "1.01%"
+      ]
+    ]
+  },
+  {
+    "Table": 28,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 90-179 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 99,999",
+        "1.04%"
+      ],
+      [
+        "PHP 100,000 to PHP 199,999",
+        "1.04%"
+      ],
+      [
+        "PHP 200,000 to PHP 399,000",
+        "1.04%"
+      ],
+      [
+        "PHP 400,000 and above",
+        "1.04%"
+      ]
+    ]
+  },
+  {
+    "Table": 29,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 180-269 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 99,999",
+        "1.14%"
+      ],
+      [
+        "PHP 100,000 to PHP 199,999",
+        "1.14%"
+      ],
+      [
+        "PHP 200,000 to PHP 399,000",
+        "1.14%"
+      ],
+      [
+        "PHP 400,000 and above",
+        "1.14%"
+      ]
+    ]
+  },
+  {
+    "Table": 30,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 270-359 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 99,999",
+        "1.17%"
+      ],
+      [
+        "PHP 100,000 to PHP 199,999",
+        "1.17%"
+      ],
+      [
+        "PHP 200,000 to PHP 399,000",
+        "1.17%"
+      ],
+      [
+        "PHP 400,000 and above",
+        "1.17%"
+      ]
+    ]
+  },
+  {
+    "Table": 31,
+    "Heading": "Calculate your Savings:",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Interest Rate 365 Days"
+      ],
+      [
+        "PHP 5,000 to PHP 99,999",
+        "1.20%"
+      ],
+      [
+        "PHP 100,000 to PHP 199,999",
+        "1.20%"
+      ],
+      [
+        "PHP 200,000 to PHP 399,000",
+        "1.20%"
+      ],
+      [
+        "PHP 400,000 and above",
+        "1.20%"
+      ]
+    ]
+  }
+]

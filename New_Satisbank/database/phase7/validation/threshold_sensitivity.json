@@ -1,0 +1,20 @@
+[
+  {
+    "threshold": 50,
+    "evidence_coverage": 75,
+    "qualifying": 1,
+    "population": "Fictional isolated scenario; four applicable criteria, three assessable"
+  },
+  {
+    "threshold": 70,
+    "evidence_coverage": 75,
+    "qualifying": 1,
+    "population": "Fictional isolated scenario; four applicable criteria, three assessable"
+  },
+  {
+    "threshold": 90,
+    "evidence_coverage": 75,
+    "qualifying": 0,
+    "population": "Fictional isolated scenario; four applicable criteria, three assessable"
+  }
+]

@@ -1,0 +1,61 @@
+<header class="top-header">
+    <div class="header-page-info">
+        {% if request.endpoint == 'dashboard' and dashboard is defined %}
+        <p class="dash-eyebrow">{% if dashboard.first_name %}Welcome back, {{ dashboard.first_name }}!{% else %}Welcome to SatisBank{% endif %}</p>
+        {% else %}
+        <h1>{{ page_title }}</h1>
+        {% endif %}
+        <p>{{ page_description }}</p>
+    </div>
+
+    <div class="header-actions">
+
+        <!-- Notifications: actual owner-specific records; no live demonstration entries. -->
+        <div class="notification-wrapper" id="notificationWrapper"
+             data-notifications-authenticated="{{ 'true' if session.get('user_id') else 'false' }}"
+             data-notifications-list="{{ url_for('notifications_list') }}"
+             data-notifications-read="{{ url_for('notifications_mark_read') }}"
+             data-notifications-read-all="{{ url_for('notifications_mark_all_read') }}"
+             data-notifications-token="{{ csrf_token() }}" data-notifications-timezone="{{ notification_timezone }}"
+             data-notifications-login="{{ url_for('login') }}">
+            <button type="button" class="notification-btn" id="notificationButton" aria-label="Open notifications"
+                    aria-expanded="false" aria-controls="notificationMenu" aria-haspopup="dialog">
+                <i class="ri-notification-3-line" aria-hidden="true"></i>
+                <span class="notification-counter" data-notification-badge aria-hidden="true" hidden></span>
+            </button>
+            <section class="notification-menu" id="notificationMenu" role="dialog" aria-modal="false"
+                     aria-labelledby="notification-heading" hidden>
+                <div class="notification-menu-header"><div><h2 id="notification-heading">Notifications</h2>
+                    <p class="notification-count" data-notification-count role="status" aria-live="polite" aria-atomic="true">Loading notifications?</p></div>
+                    <button type="button" class="notification-mark-all" data-notification-mark-all disabled>Mark all as read</button>
+                </div>
+                <div class="notification-filters" role="group" aria-label="Filter notifications">
+                    <button type="button" data-notification-filter="all" aria-pressed="true" aria-controls="notification-list">All</button>
+                    <button type="button" data-notification-filter="unread" aria-pressed="false" aria-controls="notification-list">Unread</button>
+                </div>
+                <p class="notification-operation-error" data-notification-action-error role="alert" hidden></p>
+                <div class="notification-scroll" tabindex="0" role="region" aria-label="Recent notifications" data-notification-scroll>
+                    <div class="notification-state" data-notification-state role="status"></div>
+                    <ul class="notification-list" id="notification-list" data-notification-list></ul>
+                    <button type="button" class="notification-load-more" data-notification-more hidden>Load more</button>
+                </div>
+            </section>
+        </div>
+
+        <!-- Profile shortcut -->
+        <a
+            href="{{ url_for('profile') }}"
+            class="profile-chip"
+            aria-label="Open profile"
+        >
+            <img
+                src="{{ url_for('static', filename='images/profile1.png') }}"
+                alt="Profile photo"
+                class="profile-avatar"
+            >
+            <span>{{ username | default('User', true) }}</span>
+        </a>
+    </div>
+</header>
+
+<script defer src="{{ url_for('static',filename='js/notifications.js') }}"></script>

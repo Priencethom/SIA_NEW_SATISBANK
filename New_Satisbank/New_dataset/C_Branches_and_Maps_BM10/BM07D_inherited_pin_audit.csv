@@ -1,0 +1,62 @@
+﻿branch_id,branch_name,latitude,longitude,coordinate_source_url,coordinate_status,structural_status,factual_status
+NB-025,Rural Bank of Mangaldan Aguilar,15.892756,120.23703,https://www.google.com/maps/embed?pb=!4v1748309904556!6m8!1m7!1savTpuyq8NXF72ezcpfCDZQ!2m2!1d15.89275610163364!2d120.237029725269!3f233.77974712890136!4f4.249097416917252!5f0.7820865974627469,Official linked street-view camera; approximate,Pass,Inherited; not independently reverified
+NB-086,BHF Rural Bank Alaminos City,16.154113,119.981328,https://www.lookph.com/p/bhf-bank-0938c.html,Public Plus Code center; approximate premises,Pass,Inherited; not independently reverified
+NB-033,BPI Alaminos,16.157688,119.977328,https://www.lookph.com/sual-pangasinan/,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-022,Pangasinan Bank Alaminos,16.15338,119.98298,https://mapcarta.com/N5483755656,Public map; approximate,Pass,Inherited; not independently reverified
+NB-102,Rural Bank of Alaminos Alaminos,16.155587,119.979734,https://www.lookph.com/p/rural-bank-of-alaminos-57729.html,Public Plus Code center; approximate premises,Pass,Inherited; not independently reverified
+NB-037,Producers Bank Asingan,16.004963,120.667891,https://www.cybo.com/PH/asingan-pangasinan/banks/,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-099,Rural Bank of Balungao Balungao,15.8980875,120.6721719,https://www.lookph.com/san-quintin-pangasinan/banks/,Public Plus Code center; approximate,Pass,Inherited; not independently reverified
+NB-105,ASENSO Rural Bank of Bautista Bautista,15.81060,120.47525,https://mapcarta.com/N5930447091,OSM named bank point; approximate,Pass,Inherited; not independently reverified
+NB-104,CSFirst Bank Bayambang,15.809963,120.457172,https://www.lookph.com/p/csfirst-bank-ef08b.html,Public Plus Code center; approximate premises,Pass,Inherited; not independently reverified
+NB-064,Producers Bank Bayambang,15.806873,120.458111,https://nearme.3o9.in/stores/Philippines/Pangasinan/Bayambang/PRODUCERS%20BANK%20BAYAMBANG,Public map premises; approximate,Pass,Inherited; not independently reverified
+NB-103,Rural Bank of Bayambang Bayambang,15.81167,120.45659,https://mapcarta.com/W275688022,OSM named bank building; approximate,Pass,Inherited; not independently reverified
+NB-106,Land Bank of the Philippines Binalonan,16.0462625,120.5920469,https://www.lookph.com/p/producers-bank-binalonan-f59dc.html,Public Plus Code center; approximate,Pass,Inherited; not independently reverified
+NB-040,Producers Bank Binalonan,16.046195,120.591195,https://nearme.3o9.in/stores/Philippines/Pangasinan/Binalonan/PRODUCERS%20BANK%20BINALONAN?id=API640063,Public map premises; approximate,Pass,Inherited; not independently reverified
+NB-024,Rural Bank of Mangaldan Binalonan,16.045671,120.591285,https://www.google.com/maps/embed?pb=!4v1748309847709!6m8!1m7!1sFk7GX6NN4JQyoHV61DEEkg!2m2!1d16.04567093156648!2d120.5912850758686!3f250.7481369785655!4f-0.5516408910165751!5f0.7820865974627469,Official linked street-view camera; approximate,Pass,Inherited; not independently reverified
+NB-080,Rural Bank of Central Pangasinan Binmaley,16.02241,120.27708,https://mapcarta.com/N12405095026,Public map premises; approximate,Pass,Inherited; not independently reverified
+NB-036,BPI Robinsons Place Calasiao,16.02231,120.35873,https://mapcarta.com/W320331230,OSM host mall centroid; approximate,Pass,Inherited; not independently reverified
+NB-072,Rural Bank of Central Pangasinan Calasiao,16.01207,120.35759,https://mapcarta.com/N9067164739,OSM named bank point; approximate,Pass,Inherited; not independently reverified
+DEMO-BR-006,Asia United Bank Dagupan,16.04798,120.34261,https://mapcarta.com/N9010446208,Public map; approximate,Pass,Inherited; not independently reverified
+NB-028,BPI Dagupan Arellano,16.046463,120.342828,https://www.bizippines.com/bpi-ms-dagupan-branch_10-075-515-3808,Public Plus Code center; approximate premises,Pass,Inherited; not independently reverified
+NB-031,BPI Dagupan Lucao,16.021088,120.323266,https://www.lookph.com/city-of-dagupan-pangasinan/,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+BC-0203,EastWest Dagupan-Perez,16.04031,120.33874,https://mapcarta.com/W974112909,Public map; approximate,Pass,Inherited; not independently reverified
+NB-088,Maybank Dagupan,16.04448,120.33929,https://philippines.worldplaces.me/review/126496226-maybank.html,Public map premises; approximate,Pass,Inherited; not independently reverified
+DEMO-BR-005,RCBC Dagupan,16.04436,120.33657,https://mapcarta.com/W1058284123,Public map; approximate,Pass,Inherited; not independently reverified
+NB-100,Rural Bank of Balungao Dagupan,16.04533,120.34179,https://mapcarta.com/N3950076991,OSM named bank point; approximate,Pass,Inherited; not independently reverified
+NB-107,BDO Unibank Lingayen,16.0220600,120.2342100,https://philippines.worldplaces.me/review/85389771-bdo-unibank.html,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-090,LANDBANK Lingayen,16.021887,120.233703,https://azifind.com/business/ilocos-region/lingayen-pangasinan/landbank-lingayen-3915,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-108,Metrobank Lingayen,16.0218655,120.2335383,https://www.scribd.com/document/850193892/1723012457-Branch-Locator-Generic-File-Saturday,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-097,Philippine National Bank Lingayen,16.0227625,120.2361719,https://azifind.com/business/ilocos-region/lingayen-pangasinan,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-095,Producers Bank Malasiqui,15.9185125,120.4147344,https://www.lookph.com/p/producers-bank-de3e7.html,Public Plus Code center; approximate,Pass,Inherited; not independently reverified
+NB-076,Rural Bank of Central Pangasinan Malasiqui,15.91973,120.41612,https://mapcarta.com/N9152610669,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-077,Rural Bank of Central Pangasinan Manaoag,16.04468,120.48487,https://mapcarta.com/N10009670301,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-023,Rural Bank of Mangaldan Branch,16.06872,120.403695,https://www.google.com/maps/embed?pb=!4v1698639842302!6m8!1m7!1s6Lzzlxgo62HaI8aLsnMitw!2m2!1d16.06872036472206!2d120.4036953657032!3f161.49314322912508!4f-4.399877125791292!5f0.4000000000000002,Official linked street-view camera; approximate,Pass,Inherited; not independently reverified
+NB-085,BHF Rural Bank Mangatarem,15.791688,120.294297,https://www.cybo.com/PH/mangatarem-pangasinan/banks/,Public Plus Code center; approximate premises,Pass,Inherited; not independently reverified
+NB-043,Producers Bank Mangatarem,15.79181,120.294725,https://nearme.3o9.in/stores/Philippines/Pangasinan/Mangatarem/PRODUCERS%20BANK%20MANGATAREM?id=API641471,Public map premises; approximate,Pass,Inherited; not independently reverified
+NB-078,Rural Bank of Central Pangasinan Mangatarem,15.78962,120.29442,https://mapcarta.com/N8861781902,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-018,Producers Bank Pozorrubio,16.11525,120.54335,https://ph.geoview.info/producers_bank%2C10130824444n,Public map; approximate,Pass,Inherited; not independently reverified
+NB-029,BPI Rosales,15.8831413,120.5987571,https://www.lookph.com/p/bpi-rosales-branch-0bcd8.html,Public map premises; approximate,Pass,Inherited; not independently reverified
+NB-017,Metrobank Carmen Rosales,15.88023,120.60009,https://mapcarta.com/N8861653907,Public map; approximate,Pass,Inherited; not independently reverified
+NB-057,Producers Bank Carmen,15.879988,120.600422,https://www.lookph.com/villasis-pangasinan/banks/,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-016,Producers Bank Rosales,15.89351,120.63062,https://mapcarta.com/W275586984,Public map; approximate,Pass,Inherited; not independently reverified
+DEMO-BR-004,BDO Pangasinan - San Carlos,15.93194,120.34606,https://mapcarta.com/N8153473682,Public map; approximate,Pass,Inherited; not independently reverified
+NB-035,BPI San Carlos City Town Center,15.93294,120.34714,https://mapcarta.com/W868256277,OSM host mall centroid; approximate,Pass,Inherited; not independently reverified
+NB-054,Producers Bank San Carlos City,15.923788,120.345828,https://www.lookph.com/urbiztondo-pangasinan/banks/,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-074,Rural Bank of Central Pangasinan San Carlos City,15.92353,120.34538,https://mapcarta.com/N9261133685,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-019,Banco Sual Sual,16.06334,120.09932,https://mapcarta.com/W320333829,Public map; approximate,Pass,Inherited; not independently reverified
+NB-092,BDO Pangasinan – Tayug,16.02796,120.746915,https://nearme.3o9.in/stores/Philippines/Pangasinan/Tayug/BDO%20PANGASINAN%20%20TAYUG?id=API984934,Public map premises; approximate,Pass,Inherited; not independently reverified
+NB-084,BHF Rural Bank Tayug,16.0272875,120.7476406,https://www.lookph.com/p/bhf-a-rural-bank-1a8f0.html,Public Plus Code center; approximate,Pass,Inherited; not independently reverified
+NB-096,Philippine National Bank Tayug,16.0269625,120.7453906,https://www.google.com/maps/search/?api=1&query=Phil+National+Bank+Tayug&query_place_id=ChIJF8KU9bEZkTMR6AdmvsZhuCk,Public Plus Code center; approximate,Pass,Inherited; not independently reverified
+NB-053,Producers Bank Tayug,16.027438,120.745453,https://www.bizippines.com/producers-bank-tayug_10-075-572-4334,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-026,Rural Bank of Mangaldan Tayug,16.02964,120.745269,https://www.google.com/maps/embed?pb=!4v1748309749012!6m8!1m7!1surT4Ai_b_oSS_o18V5HqEg!2m2!1d16.0296396245586!2d120.7452694181655!3f56.6355220695462!4f6.6657256143864885!5f0.7820865974627469,Official linked street-view camera; approximate,Pass,Inherited; not independently reverified
+NB-027,BPI Urdaneta Alexander,15.975913,120.568047,https://www.lookph.com/laoac-pangasinan/,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+DEMO-BR-001,BPI Urdaneta McArthur,15.96948,120.5723,https://mapcarta.com/W301646381,Public map; approximate,Pass,Inherited; not independently reverified
+DEMO-BR-003,Chinabank Pangasinan-Urdaneta,15.97338,120.57122,https://mapcarta.com/N8985960662,Public map; approximate,Pass,Inherited; not independently reverified
+NB-087,Maybank Urdaneta,15.975613,120.570984,https://www.lookph.com/city-of-urdaneta-pangasinan/banks/,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+DEMO-BR-002,Metrobank Urdaneta,15.96934,120.57164,https://mapcarta.com/N4040253096,Public map; approximate,Pass,Inherited; not independently reverified
+NB-051,Producers Bank Urdaneta City,15.975913,120.567547,https://www.lookph.com/p/bpi-urdaneta-alexander-branch-7fefc.html,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-089,PSBank Urdaneta,15.971862,120.571578,https://www.cybo.com/PH/urdaneta-pangasinan/banks/,Approximate branch/premises pin,Pass,Inherited; not independently reverified
+NB-015,RCBC Urdaneta,15.97351,120.5712,https://mapcarta.com/N8985960664,Public map; approximate,Pass,Inherited; not independently reverified
+NB-079,Rural Bank of Central Pangasinan Urdaneta City,15.97579,120.5653,https://mapcarta.com/N8980671831,Public map premises; approximate,Pass,Inherited; not independently reverified
+NB-020,ICCB Villasis,15.9019,120.58711,https://mapcarta.com/N10037564748,Public map; approximate,Pass,Inherited; not independently reverified
+NB-052,Producers Bank Villasis,15.898987,120.588953,https://www.lookph.com/p/producers-bank-villasis-branch-05d72.html,Approximate branch/premises pin,Pass,Inherited; not independently reverified

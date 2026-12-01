@@ -1,0 +1,517 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_011_official_fallback.txt SHA256: 758fd9f9544ebc8a7cf4772f1d1060286b647cadb3d7bafd63279b34d65c3c05
+Credit Cards | Apply Online | Security Bank Philippines (https://www.securitybank.com/personal/credit-cards/)
+citeturn92view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.securitybank.com/personal/credit-cards/","lineno":null}); Total lines: 1895
+L0: 【0†Image: fbpx†www.facebook.com】 【1†iframe†www.googletagmanager.com】
+L1: 
+L2:   * 【2†Personal】
+L3:     * 【3†Accounts】
+L4:       * 【3†Overview】
+L5:       * 【4†Apply Online】
+L6:       * 【5†All Access Account】
+L7:       * 【6†Money Builder Account】
+L8:       * 【7†USD Savings Account】
+L9:       * 【8†Easy Savings Account】
+L10:       * 【9†GoalSetter】
+L11:       * 【10†Account Promos】
+L12:     * 【11†Gold Circle Membership】
+L13:     * 【12†Loans】
+L14:       * 【12†Overview】
+L15:       * 【13†Auto Loan】
+L16:       * 【14†Home Loan】
+L17:       * 【15†Repossessed Assets】
+L18:     * 【16†Cards】
+L19:       * 【16†Overview】
+L20:       * 【17†Apply Online†creditcardsapplication.securitybank.com】
+L21:       * 【18†Rebate Cards】
+L22:       * 【19†Rewards Cards】
+L23:       * 【20†Travel Cards】
+L24:       * 【21†Supplementary Card†creditcardsapplication.securitybank.com】
+L25:       * 【22†Promos】
+L26:       * 【23†BetterBanking Rewards】
+L27:       * 【24†Installments & Payments】
+L28:       * 【25†Payment Centers】
+L29:     * 【26†All-new Security Bank app】
+L30:     * 【27†Bank Advisories】
+L31:     * 【28†Investments】
+L32:       * 【28†Overview】
+L33:       * 【29†Trust Products】
+L34:       * 【30†Fixed Income Securities】
+L35:       * 【31†Time Deposit】
+L36:       * 【32†Bancassurance】
+L37:       * 【33†Security Bank Capital】
+L38:     * 【34†Online Services】
+L39:       * 【35†Bank Services】
+L40:       * 【36†Card Services】
+L41:       * 【37†Loans Services】
+L42:       * 【38†Card Application Status†creditcardsapplication.securitybank.com】
+L43:       * 【39†Auto Loan Application Status】
+L44:       * 【40†Case Status Inquiry】
+L45:       * 【41†Customer Info Update】
+L46:       * 【42†Online Booking Appointment†onlineappointment.securitybank.ph】
+L47:       * 【43†eSignature】
+L48:   * 【44†Business】
+L49:     * 【45†BusinessPlus Account】
+L50:     * 【46†Business Elite】
+L51:     * 【47†Corporate Card】
+L52:     * 【48†Loans】
+L53:       * 【49†Business Express Loan】
+L54:       * 【50†Business Mortgage Loan】
+L55:       * 【51†Business Working Capital】
+L56:       * 【52†Business Auto Financing】
+L57:     * 【53†Apps and Platforms】
+L58:       * 【54†DigiBanker Pro】
+L59:       * 【55†DigiBanker】
+L60:       * 【56†DigiBanker Application Form】
+L61:       * 【57†Case Status Inquiry】
+L62:     * 【58†Service Request Form】
+L63:     * 【59†Trade】
+L64:       * 【60†Trade and International Services】
+L65:       * 【61†Remittances and Foreign Transfers】
+L66:     * 【62†Market】
+L67:       * 【63†Trust Products】
+L68:       * 【64†Treasury Services】
+L69:       * 【65†Investment Banking】
+L70:     * 【66†Business Insurance】
+L71:     * 【67†Leasing】
+L72:     * 【68†Partners】
+L73:     * 【69†Book a Call】
+L74:     * 【70†Promos】
+L75:   * 【71†Wealth】
+L76:   * About us
+L77:     * 【72†About Us】
+L78:       * 【73†Company Overview】
+L79:       * 【74†Corporate Governance】
+L80:       * 【75†Company Disclosures】
+L81:       * 【76†What Matters To Us / Whistleblower Program】
+L82:       * 【77†Subsidiaries】
+L83:       * 【78†Investor Relations】
+L84:       * 【79†75th Anniversary】
+L85:     * 【80†Sustainability】
+L86:       * 【81†Our Framework】
+L87:       * 【82†Security Bank Foundation Inc.】
+L88:       * 【83†Partnerships】
+L89:     * 【72†More Services】
+L90:       * 【84†Branches & ATMs】
+L91:       * 【85†Online Forms】
+L92:       * 【86†Online Banking】
+L93:       * 【87†eGiveCash】
+L94:     * 【88†Careers】
+L95:     * 【89†News】
+L96:     * 【90†Blog】
+L97: Login
+L98: 
+L99:   * 【91†Personal†retail.securitybank.com】
+L100:   * 【53†Business】
+L101: 
+L102:   * 【2†Personal】
+L103:   * 【44†Business】
+L104:   * 【71†Wealth】
+L105:   * About us
+L106:   * 【3†Accounts】
+L107:     * 【3†Overview】
+L108:     * 【4†Apply Online】
+L109:     * 【5†All Access Account】
+L110:     * 【6†Money Builder Account】
+L111:     * 【7†USD Savings Account】
+L112:     * 【8†Easy Savings Account】
+L113:     * 【9†GoalSetter】
+L114:     * 【10†Account Promos】
+L115:   * 【11†Gold Circle Membership】
+L116:   * 【12†Loans】
+L117:     * 【12†Overview】
+L118:     * 【13†Auto Loan】
+L119:     * 【14†Home Loan】
+L120:     * 【15†Repossessed Assets】
+L121:   * 【16†Cards】
+L122:     * 【16†Overview】
+L123:     * 【17†Apply Online†creditcardsapplication.securitybank.com】
+L124:     * 【18†Rebate Cards】
+L125:     * 【19†Rewards Cards】
+L126:     * 【20†Travel Cards】
+L127:     * 【21†Supplementary Card†creditcardsapplication.securitybank.com】
+L128:     * 【22†Promos】
+L129:     * 【23†BetterBanking Rewards】
+L130:     * 【24†Installments & Payments】
+L131:     * 【25†Payment Centers】
+L132:   * 【26†All-new Security Bank app】
+L133:   * 【27†Bank Advisories】
+L134:   * 【28†Investments】
+L135:     * 【28†Overview】
+L136:     * 【29†Trust Products】
+L137:     * 【30†Fixed Income Securities】
+L138:     * 【31†Time Deposit】
+L139:     * 【32†Bancassurance】
+L140:     * 【33†Security Bank Capital】
+L141:   * 【34†Online Services】
+L142:     * 【35†Bank Services】
+L143:     * 【36†Card Services】
+L144:     * 【37†Loans Services】
+L145:     * 【38†Card Application Status†creditcardsapplication.securitybank.com】
+L146:     * 【39†Auto Loan Application Status】
+L147:     * 【40†Case Status Inquiry】
+L148:     * 【41†Customer Info Update】
+L149:     * 【42†Online Booking Appointment†onlineappointment.securitybank.ph】
+L150:     * 【43†eSignature】
+L151:   * 【45†BusinessPlus Account】
+L152:   * 【46†Business Elite】
+L153:   * 【47†Corporate Card】
+L154:   * 【48†Loans】
+L155:     * 【49†Business Express Loan】
+L156:     * 【50†Business Mortgage Loan】
+L157:     * 【51†Business Working Capital】
+L158:     * 【52†Business Auto Financing】
+L159:   * 【53†Apps and Platforms】
+L160:     * 【54†DigiBanker Pro】
+L161:     * 【55†DigiBanker】
+L162:     * 【56†DigiBanker Application Form】
+L163:     * 【57†Case Status Inquiry】
+L164:   * 【58†Service Request Form】
+L165:   * 【59†Trade】
+L166:     * 【60†Trade and International Services】
+L167:     * 【61†Remittances and Foreign Transfers】
+L168:   * 【62†Market】
+L169:     * 【63†Trust Products】
+L170:     * 【64†Treasury Services】
+L171:     * 【65†Investment Banking】
+L172:   * 【66†Business Insurance】
+L173:   * 【67†Leasing】
+L174:   * 【68†Partners】
+L175:   * 【69†Book a Call】
+L176:   * 【70†Promos】
+L177:   * 【72†About Us】
+L178:     * 【73†Company Overview】
+L179:     * 【74†Corporate Governance】
+L180:     * 【75†Company Disclosures】
+L181:     * 【76†What Matters To Us / Whistleblower Program】
+L182:     * 【77†Subsidiaries】
+L183:     * 【78†Investor Relations】
+L184:     * 【79†75th Anniversary】
+L185:   * 【80†Sustainability】
+L186:     * 【81†Our Framework】
+L187:     * 【82†Security Bank Foundation Inc.】
+L188:     * 【83†Partnerships】
+L189:   * 【72†More Services】
+L190:     * 【84†Branches & ATMs】
+L191:     * 【85†Online Forms】
+L192:     * 【86†Online Banking】
+L193:     * 【87†eGiveCash】
+L194:   * 【88†Careers】
+L195:   * 【89†News】
+L196:   * 【90†Blog】
+L197: By continuing to browse, you give consent for cookies to be used. For more details please read our 【92†Privacy Notice.】 You can simply opt out by setting your browser to not receive any cookies from this website.
+L198: 
+L199: 【93†Image】
+L200: # 【94†Credit Cards†creditcardsapplication.securitybank.com】
+L201: 
+L202: Get up to triple non-expiring rewards points for every PHP20 spent, and enjoy exclusive offers from over 100 merchants with Security Bank credit cards.
+L203: 
+L204: 【94†Apply now†creditcardsapplication.securitybank.com】【95†Maximize miles】
+L205: 
+L206: # Earn up to 3x non-expiring points
+L207: 
+L208: for every PHP20 spent using Security Bank rewards credit card.
+L209: # Convert your points into airline miles
+L210: 
+L211: with our partners, including Philippine Airlines, Cathay Pacific, Cebu Pacific, AirAsia, and more.
+L212: 
+L213: # Redeem rewards from 100+ partners
+L214: 
+L215: Now made more convenient with our 【96†BetterBanking Rewards】 platform.
+L216: 
+L217: # Enjoy promos from 100+ merchants
+L218: 
+L219: ranging from travel, dining, shopping, installments & more. See our 【22†Promos】 page for more details.
+L220: 
+L221: # SimplyPay
+L222: 
+L223: Use your credit card to make bank deposit payments for rent, tuition, business suppliers, and more.
+L224: ## Compare credit cards
+L225: 
+L226: Card Type  | Rewards  | Benefits
+L227: --- | --- | ---
+L228: 【97†Image】 【98†World Mastercard →】  |
+L229: 
+L230:   * 3 BetterBanking points for every PHP20 spend
+L231:   * Use your points to redeem free flights, shopping sprees and more through BetterBanking Rewards
+L232:  | • 【99†Unlimited local airport】 lounge access (A Lounge, Marhaba Lounge, PAGSS Lounge) • 【99†6 complimentary passes】 to international airport lounges • 【100†Free travel insurance】
+L233: --- | --- | ---
+L234: 【101†Image】 【102†Platinum Mastercard →】  |
+L235:   * 2 BetterBanking points for every PHP20 spend
+L236:   * Redeem miles, shopping vouchers, dining GCs, and more, through BetterBanking Rewards
+L237:  | • 【99†2 complimentary passes】 to local and international airport lounges  • 【100†Free travel insurance】
+L238: --- | --- | ---
+L239: 【103†Image】 【104†Complete Cashback Platinum Mastercard →】  | 5% cashback on groceries 4% cashback on gas
+L240: 3% cashback on utilities 2% cashback on dining 1% cashback on shopping  | • Waived annual fee for the first year • L ocal lounge access at a preferential rate
+L241: --- | --- | ---
+L242: 【105†Image】 【106†Gold Mastercard →】 *This credit card is currently unavailable.  |
+L243:   * 1 BetterBanking point for every PHP20 spend
+L244:   * Use your points to redeem free flights, shopping sprees and more through BetterBanking Rewards
+L245:  | • Enjoy exclusive deals and promos
+L246: --- | --- | ---
+L247: 【107†Image】 【108†Wave Mastercard →】 *This credit card is currently unavailable.  | 1% cashback on online purchase A minimum of PHP1,000 spend is required to earn.  | • No Annual Fee Forever (no spend condition) • Local lounge access at a preferential rate • E-Commerce Purchase Protection insuranc e
+L248: --- | --- | ---
+L249: ## Convert your rewards points into airline miles
+L250: Redeemable via Redeem Rewards
+L251: Airline partner  | BetterBanking Rewards Points Needed  | Airline Miles Conversion
+L252:  【109†Image】  | 6,667  | 1,000
+L253: 【110†Image】  | 11,250  | 1,000
+L254: 【111†Image】 *Can be used for Cebu Pacific flights  | 2,227  | 100
+L255: 【112†Image】  | 11,667  | 1,000
+L256: Redeemable via Points Exchange
+L257: Airline partner  | BetterBanking Rewards Points Needed  | Airline Miles Conversion
+L258: 【113†Image】  | 24,272  | 1,000
+L259: 【114†Image】  | 14,563  | 1,000
+L260: 【115†Image】  | 13,621  | 1,000
+L261: ## Features and services
+L262: 
+L263: 
+L264: 
+L265: ## Ready cash
+L266: 
+L267: Convert available credit card limit to cash and pay in monthly fixed installments.
+L268: 
+L269: 【116†Learn more】
+L270: 
+L271: 
+L272: 
+L273: ## Check application status
+L274: 
+L275: Get quick updates regarding the status of your credit card application.
+L276: 
+L277: 【117†Learn more】
+L278: 
+L279: 
+L280: 
+L281: ## Bills
+L282: payment
+L283: 
+L284: Automate bills payments using your credit card and remember just 1 due date.
+L285: 
+L286: 【118†Learn more】
+L287: 
+L288: 
+L289: 
+L290: ## Update credit card Information
+L291: 
+L292: Easily update your information through our online form.
+L293: 
+L294: 【119†Learn more】
+L295: 
+L296: 
+L297: ## ChargeLight
+L298: 
+L299: Pay big purchases in light installments with our lower rates.
+L300: 
+L301: 【120†Learn more】
+L302: 
+L303: 
+L304: 
+L305: ## Increase credit limit
+L306: 
+L307: Easily apply for a higher credit limit through our online form.
+L308: 
+L309: 【121†Learn more】
+L310: 
+L311: 
+L312: 
+L313: ## eSoA enrollment
+L314: 
+L315: Get your credit card statements through email.
+L316: 
+L317: 【36†Learn more】
+L318: 
+L319: ### What is BetterBanking Rewards?
+L320: 
+L321: BetterBanking Rewards is our new rewards program that helps you easily track and use your rewards points. 【122†Click here to know more.】
+L322: 
+L323: 【123†Image】
+L324: #### Real-time viewing of points balance
+L325: 
+L326: Instantly check your BetterBanking points without waiting for your eSOA.
+L327: 
+L328: 【124†Image】
+L329: 
+L330: #### Easier rewards redemption
+L331: 
+L332: Enjoy a faster, more convenient platform powered by Mastercard Rewards System—the first of its kind in the country!
+L333: 
+L334: 【125†Image】
+L335: 
+L336: #### Exclusive rewards for you
+L337: 
+L338: Redeem points for shopping, dining, travel, charities, and more from partner merchants.
+L339: 
+L340: 【126†Image: registration-header-v2】
+L341: 
+L342: 【127†Image】
+L343: #### Step 1
+L344: 
+L345: Skip this step if you're already registered to the new SBC app.
+L346: 
+L347: Download and register to the new Security Bank app. 【26†Click here to learn more】 about the new platform.
+L348: 
+L349: 【128†Image】
+L350: 
+L351: #### Step 2
+L352: 
+L353: Log in the new Security Bank app, click "Services" then select "Redeem Rewards"
+L354: 
+L355: 【129†Image】
+L356: 
+L357: #### Step 3
+L358: 
+L359: Register to BetterBanking Rewards by entering your details
+L360: 
+L361: 【130†Image】
+L362: 
+L363: #### Step 4
+L364: 
+L365: View your BetterBanking points and start redeeming rewards!
+L366: # Ready to apply for a credit card?
+L367: 
+L368: 【94†Apply online now†creditcardsapplication.securitybank.com】
+L369: 
+L370: #### Eligibility
+L371: 
+L372:   * Filipino Citizen and Philippine Resident
+L373:   * Principal Cardholder must be between 21-65 years old
+L374:   * Employed as a Regular Employee for at least 1 year or Self-Employed Profitably for at least 3 years
+L375:   * For Self-Employed: must be a Security Bank depositor for at least 12 months
+L376:   * Must have a landline number and email address
+L377: #### Required documents
+L378: 
+L379:   * Government-issued Photo-bearing ID
+L380:   * For Employed applicants: 1 month Payslip or Signed COE or ITR
+L381:   * For Self-employed applicants: ITR and 2 years AFS Business Permit and DTI/SEC Registration
+L382: 
+L383: ## Frequently asked questions
+L384: 
+L385: ##### How do I apply for Security Bank credit cards?
+L386: 
+L387: You may apply for a credit card 【131†online】 or at any Security Bank branch.
+L388: ##### What are the requirements and eligibility needed to apply for Security Bank credit cards?
+L389: 
+L390: Requirements:
+L391:   * Filipino Citizen and Philippine Resident
+L392:   * Principal Cardholder must be between 21-65 years old
+L393:   * Employed as a Regular Employee for at least 1 year
+L394: – OR Self-Employed Profitably for at least 3 years
+L395: – OR should be an existing Primary Cardholder for at least 1 year
+L396:   * Must have a landline number and email address
+L397:   * Must have UMID, SSS, GSIS, or TIN (you’ll need to encode any of this government numbers online)
+L398:   * Must submit a Proof of Income as follows:
+L399: – For Self-Employed: ITR and 2 years AFS and Business Permit and DTI/SEC Registration
+L400: – For Employed: 1 month Payslip or signed COE or ITR
+L401: ##### What is the income required to have a Security Bank credit card?
+L402:   * Gold Mastercard – at least PHP480,000
+L403:   * Wave Mastercard
+L404: – For those with an existing credit card: at least PHP360,000
+L405: – For First Time Cardholders: at least PHP480,000
+L406:   * Cashback Platinum Mastercard – at least PHP780,000
+L407:   * Platinum Mastercard – at least PHP780,000
+L408:   * World Mastercard – at least PHP3,000,000
+L409:   * For Fast Track Secured credit card, a minimum hold-out deposit amount of PHP25,000 is required for any savings account and PHP100,000 for time deposit account.
+L410: ##### How much is the annual fee of Primary and Supplementary cardholders of Security Bank credit cards?
+L411: 
+L412: Below is the table of fees and charges as of August 29, 2024.
+L413:  | WAVE  | CLASSIC  | COMPLETE CASHBACK PLATINUM  | GOLD  | NEXT^{8}  | PLATINUM  | WORLD
+L414: Annual Membership Fee Primary  | No annual fee  | PHP2,000  | PHP3,000  | PHP2,500  | No annual fee  | PHP4,000  | PHP5,000
+L415: Annual Membership Fee Supplementary  | No annual fee  | First supplementary card waived for life Only for cards issued July 2022 onwards^{7}   Succeeding supplementary cards: PHP1,000  | PHP1,500  | First supplementary card waived for life Only for cards issued July 2022 onwards^{7}   Succeeding supplementary cards: PHP1,500  | No annual fee  | First supplementary card waived for life Only for cards issued July 2022 onwards^{7}   Succeeding supplementary cards: PHP2,500  | First supplementary card: waived for life.
+L416: Succeeding supplementary cards: PHP2,500
+L417: Interest  | 3% per month
+L418: Late Payment fee  | PHP1,000 (USD20) or unpaid minimum amount due^{5}, whichever is lower
+L419: Cash Advance fee  | PHP200 or USD3 per transaction^{1}
+L420: ChargeLight Plan Pre-Termination Fee  | 5% of unbilled portion of the principal amount
+L421: Charge Slip Retrieval Fee  | PHP400 per sales slip
+L422: Lost Card Fee/Card Replacement Fee  | PHP400 per card
+L423: Card Certification Fee  | PHP200 for full statement of account PHP300 for good credit standing  | Free for the first request PHP150 for succeeding request
+L424: Returned Check Fee  | PHP1,250 for peso per returned check or USD25 for dollar per returned check
+L425: Statement of Account Fee  | PHP50 per page for paper SOA request PHP50 per page if requested billing statement is more than 3 months old for electronic SOA request
+L426: Foreign Exchange Transactions  | All charges, advances, or amounts in currencies other than Philippine Peso (PHP) shall be converted to PHP. For dual currency, all charges, advances, or amounts in currencies other than Philippine Peso (PHP) shall be billed in US Dollar (USD). All transactions will be converted using Mastercard’s currency conversion rate at the time of posting.
+L427: All converted transactions shall be charged with 1% Mastercard assessment fee and 1.5% service fee, of the rates of which may be adjusted from time to time.  The service fee shall likewise apply to transactions involving foreign currencies converted to PHP at point of sale, whether executed in the Philippines, abroad, or online. Service fees may also be charged to cover costs incurred to discharge the amount(s) due to Mastercard and/or acquiring bank and/or foreign merchant affiliates.
+L428: Minimum Amount Due  | The Minimum Amount Due (MAD) for your credit card will be computed as follows: 3% of total amount due or PHP500 (USD10), whichever is higher, plus overlimit and overdue amount if any.
+L429:   The Total Amount Due will comprise of the following: 1.      Previous Balance 2.     Straight Purchases 3.      Amortization amount for Installment Transactions 4.      Transaction Fee/s (e.g., Cash Advance Fee, SimplyPay Fee, Quasi-cash fee) 5.      Service Fee/s (e.g., Account Maintenance Fee, ADA Fee) 6.      Interest Charge/s 7.      Late Payment Fee/s
+L430: Overlimit Fee^{3}  | PHP500 will be charged at any time the outstanding balance exceeds the approved credit limit. Overlimit fee will be charged once within the statement cycle.
+L431: ADA Fee  | PHP250 for peso account, if ADA account has insufficient funds. USD5 for dollar account, if ADA account has insufficient funds.
+L432: Account Maintenance Fee  | PHP250 or amount equivalent to the credit balance whichever is lower will be charged to the accounts with credit balance that are closed or with no activity for the past 12 months. USD5 or amount equivalent to the credit balance whichever is lower will be charged to the accounts with credit balance that are closed or with no activity for the past 12 months.
+L433: Payment Transfer Fee  | PHP100 if transferring from a peso account
+L434: USD2.5 if transferring from a dollar account
+L435: Refund Fee  | PHP500 will be charged for every refund request made to a cardholder’s overpayment amounting to PHP1,000 and above PHP200 will be charged for every refund request made to a cardholder’s overpayment for amount below PHP1,000
+L436: Quasi-cash Fee^{2}  | 2.5% of transacted amount (effec tive u ntil October 11, 2025) | 5% of the transacted amount (effective starting October 1 2, 2025)
+L437: Change in credit card statement cut-off Fee^{4}  | PHP2,000
+L438: Reinstatement Fee^{6}  | PHP200
+L439: ^{1 }Cash Advance made overseas shall be subject to the fees of the servicing foreign franchise or bank.
+L440: ^{2}Quasi-cash or cash-like transactions are based on the Merchant Category Code (MCC) assigned by the acquiring bank.  Quasi-cash fee will be applied to transactions involving gaming or gambling activities, including wagers, lottery tickets, and gaming chips, as well as any other values in conjunction with any gaming or gambling activity.  Effective October 12, 2025, the same fee will also apply to purchases of cryptocurrency*, and deposit accounts funding transactions— including cash-ins through financial institutions, e-wallets, and other similar platforms.   *Cryptocurrency is defined as a digital or virtual currency that can be used to buy goods and services, investments, or for trading purposes.  Please refer to the Frequently Asked Questions (FAQs) for the list of Quasi-cash MCCs.  ^{3}Overlimit fee will be charged once the outstanding balance exceeds the approved limit.
+L441: Please refer to 【132†Credit Cards Terms and Conditions】 for the full description. ^{4}Change in credit card statement cut-off fee shall be charged for every request to change your Security Bank Credit Card’s Statement Cut-off. ^{5}Unpaid minimum amount due refers to the total minimum amount due charged against the client for the latest billing cycle.
+L442: Partial payment of the minimum amount due as appearing on the SOA will not reduce the “minimum amount due” to be imposed against the client as late payment fee. ^{6}A reinstatement fee will be charged to past due accounts and cancelled cards that have been reinstated. Please refer to 【132†Credit Cards Terms and Conditions】 for the full description. ^{7}The annual fee for the first supplementary card will be waived if the primary cardholder’s account is in active status and in good credit standing.
+L443: For bills not paid in full, the corresponding interest per card type will be applied to the Total Amount Due in your Statement of Account based on your average daily balance. A corresponding Late Payment Fee per card type will be charged to your card account if payment is not received on or before the Payment Due Date. Security Bank reserves the right to change said fees and charges from time to time with prior notice. ^{8}Next Mastercard feature is auto-installment.
+L444: Please refer to 【133†Supplemental Terms and Conditions for Next Mastercard】 for the full description. This product is not a deposit. This financial product of Security Bank Corporation is not insured by the Philippine Deposit Insurance Corporation (PDIC).
+L445: ##### Can the Annual Membership Fee be waived?
+L446: 
+L447: The A nnu a l Membership Fee is a st a nd a rd ch a rge described in the C a rd Terms a nd Conditions a nd is not gener a lly w a ived.
+L448: 
+L449: ##### How many supplementary cards can I have for my Security Bank credit card?
+L450: 
+L451: You may have up to five (5) supplementary cards.
+L452: ##### How can I check the status of my credit card application?
+L453: 
+L454: You can quickly check your application status by visiting 【117†www.securitybank.com/personal/credit-cards/check-application-status/】 and keying in your Reference Number and Last Name.
+L455: ##### How do I activate my new Security Bank credit card via SMS?
+L456: 
+L457: You may activate your new Security Bank credit card using your registered mobile number by texting the following:
+L458: 
+L459: SBCARDS[space]ACTIVATE[space]Birthdate(MMDDYY)/Expiry Date(MMYY)/Last four digits of your card number
+L460: 
+L461: Example: SBCARDS ACTIVATE 052274/1217/6813
+L462: 
+L463: Send it to 2086 (for GLOBE and TM) or 4629 (for SMART and TNT).
+L464: ##### Who can activate their credit cards via SMS?
+L465: 
+L466: Both Primary Cardholders and Supplementary Cardholders can activate their own Security Bank credit cards via SMS using their registered mobile number.
+L467: ##### Is the credit card activation feature via SMS available to all mobile subscribers and networks?
+L468: 
+L469: The SMS facility is only available to all Security Bank Cardholders with a registered SMART, Globe, TM, or TNT mobile number. Below are the short code numbers to use for credit card activation per mobile network:
+L470: 
+L471: – Send to 4629 for SMART and TNT subscribers
+L472: – Send to 2086 for Globe and TM subscribers
+L473: ##### Are there other ways to activate Security Bank credit cards?
+L474: 
+L475: Aside from card activation via SMS, you may also activate your card by calling our Customer Service Hotline at (02) 8887-9188.
+L476: 
+L477: Log in to the Security Bank app then tap “Activate Now” next to your inactive credit card.
+L478: ##### Can I check my credit card balance via SMS?
+L479: 
+L480: Yes, you may inquire your Security Bank credit card balance by sending an SMS using your registered mobile number.  Use any of the following formats:
+L481: 
+L482: For Available Credit Limit:
+L483: Text SB[space]ACL[space]last 4 digits of your card number.
+L484: Example: SB ACL 6813
+L485: *If you have outstanding installment transactions on your credit card, your actual ACL may differ from what you will receive via SMS. Please call our Customer Service Hotline at (02) 8887-9188 to know your latest Available Credit Limit.
+L486: 
+L487: For Outstanding Balance:
+L488: Text SB[space]OB[space]last 4 digits of your card number.
+L489: Example: SB OB 6813
+L490: 
+L491: For Total Amount Due and Minimum Amount Due:
+L492: Text SB[space]TADMAD[space]last 4 digits of your card number.
+L493: Example: SB TADMAD 6813
+L494: Send it to 2086 (for GLOBE and TM) or 4629 (for SMART and TNT).
+L495: ##### Who can access their credit card balance via SMS?
+L496: 
+L497: Only Primary Cardholders can access their credit card balances via SMS using their registered mobile number.
+L498: 
+L499: ##### Are there other ways to check my credit card balance?
+L500: 
+L501: Aside from balance inquiry via SMS, you may also check your credit card balance by calling our Customer Service Hotline at (02) 8887-9188.
+L502: ##### What is Credit Card Rewards?
+L503: 
+L504: Credit Card Rewards is a program that allows you to accumulate non-expiring rewards points whenever you use Security Bank rewards credit cards.
+L505: 
+L506: You can use your points any time to redeem the latest gadgets, flyer miles, dining and shopping deals, and even waive annual fees. Choose from a wide variety of products, services, and exclusive deals from our 【23†rewards catalogue】.
+L507: *Required amount of points to redeem rewards may change without prior notice. Terms and Conditions apply.
+L508: ##### How do I earn rewards points?
+L509: 
+L510: You will earn 1 rewards point for every PHP20 spent using Security Bank rewards credit cards. The points earned can be used to redeem rewards such as items, flyer miles, electronic gift certificates, and more. Rewards points do not expire. To track your points, visit our BetterBanking Rewards page at 【134†https://bit.ly/BetterBanking-Rewards†apc01.safelinks.protection.outlook.com】
+L511: Note: Wave Mastercard, Next Mastercard and Complete Cashback Platinum Mastercard do not earn points.
+L512: ##### Where can I check how many rewards points I have earned?
+L513: 

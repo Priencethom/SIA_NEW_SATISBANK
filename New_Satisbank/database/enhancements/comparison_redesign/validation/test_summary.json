@@ -1,0 +1,38 @@
+{
+  "functional_results": {
+    "passed": 78,
+    "failed": 0
+  },
+  "regression_cases": {
+    "passed": 53,
+    "failed": 0
+  },
+  "after_browser": {
+    "passed": 134,
+    "failed": 0
+  },
+  "populated_browser": {
+    "passed": 18,
+    "failed": 0
+  },
+  "catalog_validation": {
+    "passed": 7,
+    "failed": 0
+  },
+  "storage_proposal_results": {
+    "passed": 9,
+    "failed": 0
+  },
+  "deployment_results": {
+    "passed": 5,
+    "failed": 0
+  },
+  "local_smoke": {
+    "passed": 9,
+    "failed": 0
+  },
+  "integrity_after": {
+    "passed": 98,
+    "failed": 0
+  }
+}

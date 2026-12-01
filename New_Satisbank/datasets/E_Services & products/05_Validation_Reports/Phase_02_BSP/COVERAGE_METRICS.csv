@@ -1,0 +1,5 @@
+﻿Dataset,Records,Matched_Records,Canonical_Banks,Denominator,Bank_Coverage,Dated_Nonconflicting_Matched,Existing_Product_ID_Links,Provenance_Coverage,Current_Financial_Verification_Rate,Definition
+BDA products,172,20,20,49,0.40816326530612246,19,0,1,,"Bank evidence coverage, not completion of all Phase 1 fields; dated snapshots not current tariff guarantee"
+Demand regulatory listing,159,16,16,49,0.32653061224489793,16,0,1,,"Bank evidence coverage, not completion of all Phase 1 fields; dated snapshots not current tariff guarantee"
+Transfer fee cells,444,136,29,49,0.5918367346938775,130,0,1,,"Bank evidence coverage, not completion of all Phase 1 fields; dated snapshots not current tariff guarantee"
+Undated card cells,468,338,13,49,0.2653061224489796,0,0,1,,"Bank evidence coverage, not completion of all Phase 1 fields; dated snapshots not current tariff guarantee"

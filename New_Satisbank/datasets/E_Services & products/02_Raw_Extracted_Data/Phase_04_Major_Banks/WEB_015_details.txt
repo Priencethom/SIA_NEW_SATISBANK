@@ -1,0 +1,611 @@
+Internal Error ()
+citeturn96view0 [wordlim: 200] Source: open({"ref_id":"https://www.aub.com.ph/deposit/savings","lineno":40}); 
+Failed to fetch https://www.aub.com.ph/deposit/savings: (400) Timeout fetching--------------------------------------------------------------------------------
+Apply for BDO Personal Loan online | Low Rates, Flexible Payment Terms (https://www.bdo.com.ph/personal/loans/personal-loan)
+citeturn96view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.bdo.com.ph/personal/loans/personal-loan","lineno":null}); Total lines: 1133
+L0: *   * Personal
+L1:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L2:     * 【1†BDO Trust】
+L3:     * 【2†BDO Securities】
+L4:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L5:   * Business
+L6:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L7:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L8:     * 【6†Business Online Banking】
+L9:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L10: 
+L11: * 【8†Apply】
+L12:   * 【9†Apply for a Product】
+L13:   * 【10†Continue Accounts Application†www.applynow.bdo.com.ph】
+L14:   * 【11†Continue Credit Cards Application†www.apply.bdo.com.ph】
+L15:   * 【10†Continue Loans Application†www.applynow.bdo.com.ph】
+L16: * 【12†Image: login-icon】 【13†Image: login-icon】Login
+L17:   * Personal
+L18:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L19:     * 【1†BDO Trust】
+L20:     * 【2†BDO Securities】
+L21:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L22:   * Business
+L23:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L24:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L25:     * 【6†Business Online Banking】
+L26:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L27: 
+L28: 【14†Image】
+L29:   * 【15†Branches】
+L30:     * 【16†Book a Visit】
+L31:     * 【17†Branch and ATM Locator】
+L32:     * 【18†Singapore】
+L33:     * 【19†Hong Kong】
+L34:   * 【20†Subsidiaries】
+L35:     * 【21†BDO Capital】
+L36:     * 【22†BDO Finance】
+L37:     * 【23†BDO Foundation】
+L38:     * 【24†BDO Insure】
+L39:     * 【25†BDO Life】
+L40:     * 【26†BDO Network Bank】
+L41:     * 【27†BDO Private Bank】
+L42:     * 【28†BDO Remit】
+L43:     * 【29†BDO Securities】
+L44:   * 【30†About BDO】
+L45:     *     * Corporate Profile
+L46:       * 【31†Corporate Profile Overview】
+L47:       * 【32†Annual Report】
+L48:       * 【33†Corporate Documents】
+L49:       * 【34†Awards & Recognition】
+L50:       * 【35†Shareholder Structure】
+L51:       * 【36†Organizational Structure】
+L52:     *     * Investor Relations
+L53:       * 【37†Investor Relations Overview】
+L54:       * 【38†Financials】
+L55:       * 【39†Presentations & Events】
+L56:       * 【40†Capital & Funding】
+L57:       * 【41†Share Information】
+L58:       * 【42†Frequently Asked Questions】
+L59:       * 【43†Contact Information】
+L60:     *     * Corporate Governance
+L61:       * 【44†Corporate Governance Overview】
+L62:       * 【45†Governance Structure】
+L63:       * 【46†Governance Manual】
+L64:       * 【47†Company Policies】
+L65:       * 【48†Governance Standards】
+L66:       * 【49†Enterprise Risk Management】
+L67:     *     * Sustainability
+L68:       * 【50†Sustainability Overview】
+L69:       * 【51†Sustainable Finance】
+L70:       * 【52†Sustainability Reporting】
+L71:       * 【53†News & Features】
+L72:       * 【54†ESG Awards】
+L73:     *     * All Disclosures
+L74:       * 【55†All Disclosures Overview】
+L75:       * 【56†Ownership】
+L76:       * 【57†Annual Stockholders' Meeting】
+L77:       * 【58†SEC Filings】
+L78:       * 【55†All Disclosures】
+L79:       * 【59†Compliance and AMLA】
+L80:     *     * Learn
+L81:       * 【60†Learn Overview】
+L82:       * 【61†News and Features】
+L83:       * 【62†BDO StopScam】
+L84:       * 【63†Help & Support】
+L85:   * 【8†Apply】
+L86:     * 【9†Apply for a Product】
+L87:     * 【10†Continue Accounts Application†www.applynow.bdo.com.ph】
+L88:     * 【11†Continue Credit Cards Application†www.apply.bdo.com.ph】
+L89:     * 【10†Continue Loans Application†www.applynow.bdo.com.ph】
+L90:     * 【64†Overview】
+L91:   * 【65†Image: right-arrow-icon】
+L92:   * 【65†Image: right-arrow-icon】
+L93:   * 【65†Image: right-arrow-icon】
+L94:   * 【65†Image: right-arrow-icon】
+L95: 
+L96: Open an Account Now
+L97:   * 【66†Overview】
+L98:   * 【9†Open a Savings Account】
+L99:   * 【10†Continue Application†www.applynow.bdo.com.ph】
+L100: 
+L101: Explore Savings Account
+L102:   * 【67†View Peso Savings Accounts】
+L103:   * 【68†View US Dollar Savings Accounts】
+L104:   * 【69†View Kabayan Savings Accounts】
+L105: Tools and Services
+L106:   * 【70†Downloadable Forms】
+L107:   * 【71†Visit a Branch†www.branch-appointment.bdo.com.ph】
+L108: 
+L109: Explore Checking Accounts
+L110:   * 【72†Overview】
+L111:   * 【73†View Peso Checking Accounts】
+L112:   * 【74†View Smart Checking Accounts】
+L113: 
+L114: Tools and Services
+L115:   * 【70†Downloadable Forms】
+L116:   * 【71†Visit a Branch†www.branch-appointment.bdo.com.ph】
+L117: 
+L118: Explore Time Deposit Accounts
+L119:   * 【75†Overview】
+L120:   * 【76†View Peso Time Deposit Accounts】
+L121:   * 【77†View Dollar Time Deposit Accounts】
+L122: Tools and Services
+L123:   * 【70†Downloadable Forms】
+L124:   * 【71†Visit a Branch†www.branch-appointment.bdo.com.ph】
+L125: 
+L126: Explore Foreign Exchange Services
+L127:   * 【78†Overview】
+L128:   * 【79†View Foreign Exchange】
+L129: 
+L130:     * 【80†Overview】
+L131:   * 【65†Image: right-arrow-icon】
+L132:   * 【65†Image: right-arrow-icon】
+L133:   * 【65†Image: right-arrow-icon】
+L134:   * 【65†Image: right-arrow-icon】
+L135:   * 【65†Image: right-arrow-icon】
+L136: Explore BDO Online
+L137:   * 【81†Overview】
+L138:   * 【82†Download BDO Online Mobile App†bdoonline.onelink.me】
+L139:   * 【81†View BDO Online Mobile App】
+L140:   * 【0†Log in to BDO Online Banking†onlinebanking.bdo.com.ph】
+L141: 
+L142: Learn
+L143:   * 【81†Frequently Asked Questions (FAQs)】
+L144:   * 【83†App Support】
+L145: 
+L146: Terms and Conditions
+L147:   * 【84†BDO Online App】
+L148:   * 【85†BDO Online Banking Website and Digital Banking App】
+L149:   * 【86†BDO Digital Banking App Biometrics】
+L150: Explore BDO Pay Mobile App
+L151:   * 【87†Overview】
+L152:   * 【88†Download BDO Pay Mobile App†bdopay.onelink.me】
+L153:   * 【87†View BDO Pay Mobile App】
+L154:   * 【89†BDO Pay App Terms and Conditions】
+L155: 
+L156: Explore Basic Account
+L157:   * 【90†Open a Basic Account†www.applynow.bdo.com.ph】
+L158:   * 【91†View Basic Account】
+L159:   * 【92†View BDO Pay Card】
+L160:   * 【93†Basic Account Terms and Conditions】
+L161: 
+L162: Learn
+L163:   * 【83†App Support】
+L164:   * 【94†Data Privacy Statement】
+L165: 
+L166: Download Now
+L167:   * 【95†Overview】
+L168:   * 【96†Download BDO Singapore Mobile App†onelink.to】
+L169: Explore BDO Singapore
+L170:   * 【97†Log in to BDO Singapore†online.bdounibank.com.sg】
+L171: 
+L172: Explore BDO Securities Online Trading
+L173:   * 【98†Overview】
+L174:   * 【99†View BDO Securities Online Trading】
+L175:   * 【100†Log in to BDO Securities Online Trading】
+L176: 
+L177: Explore BDO Network Bank Online Banking
+L178:   * 【101†Overview】
+L179:   * 【102†View BDO Network Bank Online Banking】
+L180: 
+L181:     * 【103†Overview】
+L182:   * 【65†Image: right-arrow-icon】
+L183:   * 【65†Image: right-arrow-icon】
+L184:   * 【65†Image: right-arrow-icon】
+L185:   * 【65†Image: right-arrow-icon】
+L186: Apply Now
+L187:   * 【104†Overview】
+L188:   * 【104†Apply for a Credit Card】
+L189:   * 【11†Continue Application†www.apply.bdo.com.ph】
+L190:   * 【105†View Application Status†www.apply.bdo.com.ph】
+L191: 
+L192: Deals
+L193:   * 【106†Credit Card Promos†www.deals.bdo.com.ph】
+L194:   * 【107†Installment Promos】
+L195:   * 【108†Travel Promos】
+L196: 
+L197: Tools and Services
+L198:   * 【109†More Cards to Choose From】
+L199:   * 【110†Card Activation】
+--------------------------------------------------------------------------------
+Apply for BDO Auto Loan online | Low Rates, Flexible Payment Terms (https://www.bdo.com.ph/personal/loans/auto-loan)
+citeturn96view2 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.bdo.com.ph/personal/loans/auto-loan","lineno":null}); Total lines: 1291
+L0: *   * Personal
+L1:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L2:     * 【1†BDO Trust】
+L3:     * 【2†BDO Securities】
+L4:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L5:   * Business
+L6:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L7:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L8:     * 【6†Business Online Banking】
+L9:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L10: 
+L11: * 【8†Apply】
+L12:   * 【9†Apply for a Product】
+L13:   * 【10†Continue Accounts Application†www.applynow.bdo.com.ph】
+L14:   * 【11†Continue Credit Cards Application†www.apply.bdo.com.ph】
+L15:   * 【10†Continue Loans Application†www.applynow.bdo.com.ph】
+L16: * 【12†Image: login-icon】 【13†Image: login-icon】Login
+L17:   * Personal
+L18:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L19:     * 【1†BDO Trust】
+L20:     * 【2†BDO Securities】
+L21:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L22:   * Business
+L23:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L24:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L25:     * 【6†Business Online Banking】
+L26:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L27: 
+L28: 【14†Image】
+L29:   * 【15†Branches】
+L30:     * 【16†Book a Visit】
+L31:     * 【17†Branch and ATM Locator】
+L32:     * 【18†Singapore】
+L33:     * 【19†Hong Kong】
+L34:   * 【20†Subsidiaries】
+L35:     * 【21†BDO Capital】
+L36:     * 【22†BDO Finance】
+L37:     * 【23†BDO Foundation】
+L38:     * 【24†BDO Insure】
+L39:     * 【25†BDO Life】
+L40:     * 【26†BDO Network Bank】
+L41:     * 【27†BDO Private Bank】
+L42:     * 【28†BDO Remit】
+L43:     * 【29†BDO Securities】
+L44:   * 【30†About BDO】
+L45:     *     * Corporate Profile
+L46:       * 【31†Corporate Profile Overview】
+L47:       * 【32†Annual Report】
+L48:       * 【33†Corporate Documents】
+L49:       * 【34†Awards & Recognition】
+L50:       * 【35†Shareholder Structure】
+L51:       * 【36†Organizational Structure】
+L52:     *     * Investor Relations
+L53:       * 【37†Investor Relations Overview】
+L54:       * 【38†Financials】
+L55:       * 【39†Presentations & Events】
+L56:       * 【40†Capital & Funding】
+L57:       * 【41†Share Information】
+L58:       * 【42†Frequently Asked Questions】
+L59:       * 【43†Contact Information】
+L60:     *     * Corporate Governance
+L61:       * 【44†Corporate Governance Overview】
+L62:       * 【45†Governance Structure】
+L63:       * 【46†Governance Manual】
+L64:       * 【47†Company Policies】
+L65:       * 【48†Governance Standards】
+L66:       * 【49†Enterprise Risk Management】
+L67:     *     * Sustainability
+L68:       * 【50†Sustainability Overview】
+L69:       * 【51†Sustainable Finance】
+L70:       * 【52†Sustainability Reporting】
+L71:       * 【53†News & Features】
+L72:       * 【54†ESG Awards】
+L73:     *     * All Disclosures
+L74:       * 【55†All Disclosures Overview】
+L75:       * 【56†Ownership】
+L76:       * 【57†Annual Stockholders' Meeting】
+L77:       * 【58†SEC Filings】
+L78:       * 【55†All Disclosures】
+L79:       * 【59†Compliance and AMLA】
+L80:     *     * Learn
+L81:       * 【60†Learn Overview】
+L82:       * 【61†News and Features】
+L83:       * 【62†BDO StopScam】
+L84:       * 【63†Help & Support】
+L85:   * 【8†Apply】
+L86:     * 【9†Apply for a Product】
+L87:     * 【10†Continue Accounts Application†www.applynow.bdo.com.ph】
+L88:     * 【11†Continue Credit Cards Application†www.apply.bdo.com.ph】
+L89:     * 【10†Continue Loans Application†www.applynow.bdo.com.ph】
+L90:     * 【64†Overview】
+L91:   * 【65†Image: right-arrow-icon】
+L92:   * 【65†Image: right-arrow-icon】
+L93:   * 【65†Image: right-arrow-icon】
+L94:   * 【65†Image: right-arrow-icon】
+L95: 
+L96: Open an Account Now
+L97:   * 【66†Overview】
+L98:   * 【9†Open a Savings Account】
+L99:   * 【10†Continue Application†www.applynow.bdo.com.ph】
+L100: 
+L101: Explore Savings Account
+L102:   * 【67†View Peso Savings Accounts】
+L103:   * 【68†View US Dollar Savings Accounts】
+L104:   * 【69†View Kabayan Savings Accounts】
+L105: Tools and Services
+L106:   * 【70†Downloadable Forms】
+L107:   * 【71†Visit a Branch†www.branch-appointment.bdo.com.ph】
+L108: 
+L109: Explore Checking Accounts
+L110:   * 【72†Overview】
+L111:   * 【73†View Peso Checking Accounts】
+L112:   * 【74†View Smart Checking Accounts】
+L113: 
+L114: Tools and Services
+L115:   * 【70†Downloadable Forms】
+L116:   * 【71†Visit a Branch†www.branch-appointment.bdo.com.ph】
+L117: 
+L118: Explore Time Deposit Accounts
+L119:   * 【75†Overview】
+L120:   * 【76†View Peso Time Deposit Accounts】
+L121:   * 【77†View Dollar Time Deposit Accounts】
+L122: Tools and Services
+L123:   * 【70†Downloadable Forms】
+L124:   * 【71†Visit a Branch†www.branch-appointment.bdo.com.ph】
+L125: 
+L126: Explore Foreign Exchange Services
+L127:   * 【78†Overview】
+L128:   * 【79†View Foreign Exchange】
+L129: 
+L130:     * 【80†Overview】
+L131:   * 【65†Image: right-arrow-icon】
+L132:   * 【65†Image: right-arrow-icon】
+L133:   * 【65†Image: right-arrow-icon】
+L134:   * 【65†Image: right-arrow-icon】
+L135:   * 【65†Image: right-arrow-icon】
+L136: Explore BDO Online
+L137:   * 【81†Overview】
+L138:   * 【82†Download BDO Online Mobile App†bdoonline.onelink.me】
+L139:   * 【81†View BDO Online Mobile App】
+L140:   * 【0†Log in to BDO Online Banking†onlinebanking.bdo.com.ph】
+L141: 
+L142: Learn
+L143:   * 【81†Frequently Asked Questions (FAQs)】
+L144:   * 【83†App Support】
+L145: 
+L146: Terms and Conditions
+L147:   * 【84†BDO Online App】
+L148:   * 【85†BDO Online Banking Website and Digital Banking App】
+L149:   * 【86†BDO Digital Banking App Biometrics】
+L150: Explore BDO Pay Mobile App
+L151:   * 【87†Overview】
+L152:   * 【88†Download BDO Pay Mobile App†bdopay.onelink.me】
+L153:   * 【87†View BDO Pay Mobile App】
+L154:   * 【89†BDO Pay App Terms and Conditions】
+L155: 
+L156: Explore Basic Account
+L157:   * 【90†Open a Basic Account†www.applynow.bdo.com.ph】
+L158:   * 【91†View Basic Account】
+L159:   * 【92†View BDO Pay Card】
+L160:   * 【93†Basic Account Terms and Conditions】
+L161: 
+L162: Learn
+L163:   * 【83†App Support】
+L164:   * 【94†Data Privacy Statement】
+L165: 
+L166: Download Now
+L167:   * 【95†Overview】
+L168:   * 【96†Download BDO Singapore Mobile App†onelink.to】
+L169: Explore BDO Singapore
+L170:   * 【97†Log in to BDO Singapore†online.bdounibank.com.sg】
+L171: 
+L172: Explore BDO Securities Online Trading
+L173:   * 【98†Overview】
+L174:   * 【99†View BDO Securities Online Trading】
+L175:   * 【100†Log in to BDO Securities Online Trading】
+L176: 
+L177: Explore BDO Network Bank Online Banking
+L178:   * 【101†Overview】
+L179:   * 【102†View BDO Network Bank Online Banking】
+L180: 
+L181:     * 【103†Overview】
+L182:   * 【65†Image: right-arrow-icon】
+L183:   * 【65†Image: right-arrow-icon】
+L184:   * 【65†Image: right-arrow-icon】
+L185:   * 【65†Image: right-arrow-icon】
+--------------------------------------------------------------------------------
+Apply for BDO Home Loan online | Low Rates, Flexible Payment Terms (https://www.bdo.com.ph/personal/loans/home-loan)
+citeturn96view3 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.bdo.com.ph/personal/loans/home-loan","lineno":null}); Total lines: 1450
+L0: *   * Personal
+L1:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L2:     * 【1†BDO Trust】
+L3:     * 【2†BDO Securities】
+L4:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L5:   * Business
+L6:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L7:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L8:     * 【6†Business Online Banking】
+L9:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L10: 
+L11: * 【8†Apply】
+L12:   * 【9†Apply for a Product】
+L13:   * 【10†Continue Accounts Application†www.applynow.bdo.com.ph】
+L14:   * 【11†Continue Credit Cards Application†www.apply.bdo.com.ph】
+L15:   * 【10†Continue Loans Application†www.applynow.bdo.com.ph】
+L16: * 【12†Image: login-icon】 【13†Image: login-icon】Login
+L17:   * Personal
+L18:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L19:     * 【1†BDO Trust】
+L20:     * 【2†BDO Securities】
+L21:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L22:   * Business
+L23:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L24:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L25:     * 【6†Business Online Banking】
+L26:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L27: 
+L28: 【14†Image】
+L29:   * 【15†Branches】
+L30:     * 【16†Book a Visit】
+L31:     * 【17†Branch and ATM Locator】
+L32:     * 【18†Singapore】
+L33:     * 【19†Hong Kong】
+L34:   * 【20†Subsidiaries】
+L35:     * 【21†BDO Capital】
+L36:     * 【22†BDO Finance】
+L37:     * 【23†BDO Foundation】
+L38:     * 【24†BDO Insure】
+L39:     * 【25†BDO Life】
+L40:     * 【26†BDO Network Bank】
+L41:     * 【27†BDO Private Bank】
+L42:     * 【28†BDO Remit】
+L43:     * 【29†BDO Securities】
+L44:   * 【30†About BDO】
+L45:     *     * Corporate Profile
+L46:       * 【31†Corporate Profile Overview】
+L47:       * 【32†Annual Report】
+L48:       * 【33†Corporate Documents】
+L49:       * 【34†Awards & Recognition】
+L50:       * 【35†Shareholder Structure】
+L51:       * 【36†Organizational Structure】
+L52:     *     * Investor Relations
+L53:       * 【37†Investor Relations Overview】
+L54:       * 【38†Financials】
+L55:       * 【39†Presentations & Events】
+L56:       * 【40†Capital & Funding】
+L57:       * 【41†Share Information】
+L58:       * 【42†Frequently Asked Questions】
+L59:       * 【43†Contact Information】
+L60:     *     * Corporate Governance
+L61:       * 【44†Corporate Governance Overview】
+L62:       * 【45†Governance Structure】
+L63:       * 【46†Governance Manual】
+L64:       * 【47†Company Policies】
+L65:       * 【48†Governance Standards】
+L66:       * 【49†Enterprise Risk Management】
+L67:     *     * Sustainability
+L68:       * 【50†Sustainability Overview】
+L69:       * 【51†Sustainable Finance】
+L70:       * 【52†Sustainability Reporting】
+L71:       * 【53†News & Features】
+L72:       * 【54†ESG Awards】
+L73:     *     * All Disclosures
+L74:       * 【55†All Disclosures Overview】
+L75:       * 【56†Ownership】
+L76:       * 【57†Annual Stockholders' Meeting】
+L77:       * 【58†SEC Filings】
+L78:       * 【55†All Disclosures】
+L79:       * 【59†Compliance and AMLA】
+L80:     *     * Learn
+L81:       * 【60†Learn Overview】
+L82:       * 【61†News and Features】
+L83:       * 【62†BDO StopScam】
+L84:       * 【63†Help & Support】
+L85:   * 【8†Apply】
+L86:     * 【9†Apply for a Product】
+L87:     * 【10†Continue Accounts Application†www.applynow.bdo.com.ph】
+L88:     * 【11†Continue Credit Cards Application†www.apply.bdo.com.ph】
+L89:     * 【10†Continue Loans Application†www.applynow.bdo.com.ph】
+L90:     * 【64†Overview】
+L91:   * 【65†Image: right-arrow-icon】
+L92:   * 【65†Image: right-arrow-icon】
+L93:   * 【65†Image: right-arrow-icon】
+L94:   * 【65†Image: right-arrow-icon】
+L95: 
+L96: Open an Account Now
+L97:   * 【66†Overview】
+L98:   * 【9†Open a Savings Account】
+L99:   * 【10†Continue Application†www.applynow.bdo.com.ph】
+L100: 
+L101: Explore Savings Account
+L102:   * 【67†View Peso Savings Accounts】
+L103:   * 【68†View US Dollar Savings Accounts】
+L104:   * 【69†View Kabayan Savings Accounts】
+L105: Tools and Services
+L106:   * 【70†Downloadable Forms】
+L107:   * 【71†Visit a Branch†www.branch-appointment.bdo.com.ph】
+L108: 
+L109: Explore Checking Accounts
+L110:   * 【72†Overview】
+L111:   * 【73†View Peso Checking Accounts】
+L112:   * 【74†View Smart Checking Accounts】
+L113: 
+L114: Tools and Services
+L115:   * 【70†Downloadable Forms】
+L116:   * 【71†Visit a Branch†www.branch-appointment.bdo.com.ph】
+L117: 
+L118: Explore Time Deposit Accounts
+L119:   * 【75†Overview】
+L120:   * 【76†View Peso Time Deposit Accounts】
+L121:   * 【77†View Dollar Time Deposit Accounts】
+L122: Tools and Services
+L123:   * 【70†Downloadable Forms】
+L124:   * 【71†Visit a Branch†www.branch-appointment.bdo.com.ph】
+L125: 
+L126: Explore Foreign Exchange Services
+L127:   * 【78†Overview】
+L128:   * 【79†View Foreign Exchange】
+L129: 
+L130:     * 【80†Overview】
+L131:   * 【65†Image: right-arrow-icon】
+L132:   * 【65†Image: right-arrow-icon】
+L133:   * 【65†Image: right-arrow-icon】
+L134:   * 【65†Image: right-arrow-icon】
+L135:   * 【65†Image: right-arrow-icon】
+L136: Explore BDO Online
+L137:   * 【81†Overview】
+L138:   * 【82†Download BDO Online Mobile App†bdoonline.onelink.me】
+L139:   * 【81†View BDO Online Mobile App】
+L140:   * 【0†Log in to BDO Online Banking†onlinebanking.bdo.com.ph】
+L141: 
+L142: Learn
+L143:   * 【81†Frequently Asked Questions (FAQs)】
+L144:   * 【83†App Support】
+L145: 
+L146: Terms and Conditions
+L147:   * 【84†BDO Online App】
+L148:   * 【85†BDO Online Banking Website and Digital Banking App】
+L149:   * 【86†BDO Digital Banking App Biometrics】
+L150: Explore BDO Pay Mobile App
+L151:   * 【87†Overview】
+L152:   * 【88†Download BDO Pay Mobile App†bdopay.onelink.me】
+L153:   * 【87†View BDO Pay Mobile App】
+L154:   * 【89†BDO Pay App Terms and Conditions】
+L155: 
+L156: Explore Basic Account
+L157:   * 【90†Open a Basic Account†www.applynow.bdo.com.ph】
+L158:   * 【91†View Basic Account】
+L159:   * 【92†View BDO Pay Card】
+L160:   * 【93†Basic Account Terms and Conditions】
+L161: 
+L162: Learn
+L163:   * 【83†App Support】
+L164:   * 【94†Data Privacy Statement】
+L165: 
+L166: Download Now
+L167:   * 【95†Overview】
+L168:   * 【96†Download BDO Singapore Mobile App†onelink.to】
+L169: Explore BDO Singapore
+L170:   * 【97†Log in to BDO Singapore†online.bdounibank.com.sg】
+L171: 
+L172: Explore BDO Securities Online Trading
+L173:   * 【98†Overview】
+L174:   * 【99†View BDO Securities Online Trading】
+L175:   * 【100†Log in to BDO Securities Online Trading】
+L176: 
+L177: Explore BDO Network Bank Online Banking
+L178:   * 【101†Overview】
+L179:   * 【102†View BDO Network Bank Online Banking】
+L180: 
+L181:     * 【103†Overview】
+L182:   * 【65†Image: right-arrow-icon】
+L183:   * 【65†Image: right-arrow-icon】
+L184:   * 【65†Image: right-arrow-icon】
+L185:   * 【65†Image: right-arrow-icon】
+--------------------------------------------------------------------------------
+Accounts | Checking Accounts | China Bank Philippines | Chinabank Website (https://www.chinabank.ph/accounts-peso-checking)
+citeturn96view4 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn95view5","id":13}); Total lines: 136
+--------------------------------------------------------------------------------
+Accounts | Peso Time Deposit | China Bank Philippines | Chinabank Website (https://www.chinabank.ph/accounts-peso-term)
+citeturn96view5 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: click({"ref_id":"turn95view5","id":14}); Total lines: 151
+--------------------------------------------------------------------------------
+Loans | HomePlus | Chinabank Philippines | Chinabank Website (https://www.chinabank.ph/loans-homeplus)
+citeturn96view6 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn95view5","id":34}); Total lines: 164
+--------------------------------------------------------------------------------
+Loans | AutoPlus | Chinabank Philippines | Chinabank Website (https://www.chinabank.ph/loans-autoplus)
+citeturn96view7 [wordlim: 200] Crawled: 4 days ago; Content type: text/html; Source: click({"ref_id":"turn95view5","id":35}); Total lines: 181
+--------------------------------------------------------------------------------
+SalaryPlus Loan | Eligibility and Requirements | China Bank Philippines | Chinabank Website (https://www.chinabank.ph/loans-salaryplus)
+citeturn96view8 [wordlim: 200] Crawled: 2 days ago; Content type: text/html; Source: click({"ref_id":"turn95view5","id":36}); Total lines: 158
+--------------------------------------------------------------------------------
+Business Express Loan - Up to ₱7.5M Unsecured | Security Bank Philippines (https://www.securitybank.com/business/loans/sme-business-express/)
+citeturn96view9 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn95view6","id":49}); Total lines: 1246
+--------------------------------------------------------------------------------
+Car Loan Brand New, Second Hand | Security Bank Philippines (https://www.securitybank.com/personal/loans/auto-loan-car-loan/)
+citeturn96view10 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn95view6","id":13}); Total lines: 1360
+--------------------------------------------------------------------------------
+Home Loan | Approved In 5 Days | Housing Loan | Security Bank (https://www.securitybank.com/personal/loans/home-loan-housing-mortgage/)
+citeturn96view11 [wordlim: 200] Crawled: today; Content type: text/html; Source: click({"ref_id":"turn95view6","id":14}); Total lines: 1500
+--------------------------------------------------------------------------------
+Philtrust Online | Philtrust Bank Corporate Website (https://www.philtrustbank.com/services/philtrust-online)
+citeturn96view12 [wordlim: 200] Crawled: 3 weeks ago; Content type: text/html; Source: click({"ref_id":"turn95view1","id":2}); Total lines: 42
+

@@ -1,0 +1,160 @@
+{
+  "passed": 8,
+  "failed": 0,
+  "checks": {
+    "original directory 43 all resolved": true,
+    "canonical identities remain 49": true,
+    "genuine survey store unavailable": true,
+    "genuine app review store unavailable": true,
+    "secondary indicators have no eligible current records": true,
+    "demo respondents 150 with 130 actual clients": true,
+    "demo prospective 20 explicitly excluded from actual ratings": true,
+    "demo reviews 130 separately classified": true
+  },
+  "counts": {
+    "users": 7,
+    "user_preferences": 2,
+    "sb_saved_banks": 2,
+    "sb_saved_comparisons": 1,
+    "sb_bank_identities": 49,
+    "sb_demo_responses": 150,
+    "sb_demo_metrics": 150,
+    "sb_demo_reviews": 130,
+    "sb_secondary_indicators": 0
+  },
+  "evidence_classification_counts": [
+    {
+      "evidence_scope": "HISTORICAL_IDENTITY",
+      "verification_status": "CORROBORATED",
+      "n": 1
+    },
+    {
+      "evidence_scope": "LOCATOR_LISTING",
+      "verification_status": "CORROBORATED",
+      "n": 1
+    },
+    {
+      "evidence_scope": "DATED_CLOSURE",
+      "verification_status": "CORROBORATED",
+      "n": 1
+    },
+    {
+      "evidence_scope": "PRODUCT_TERMS",
+      "verification_status": "UNVERIFIED",
+      "n": 2
+    },
+    {
+      "evidence_scope": "RATE_TERMS",
+      "verification_status": "UNVERIFIED",
+      "n": 1
+    },
+    {
+      "evidence_scope": "OTHER",
+      "verification_status": "UNVERIFIED",
+      "n": 7
+    }
+  ],
+  "staging_classification_counts": [
+    {
+      "data_class": "BANKING",
+      "n": 3312
+    },
+    {
+      "data_class": "SECONDARY",
+      "n": 10
+    }
+  ],
+  "table_names": [
+    "sb_bank_aliases",
+    "sb_bank_identities",
+    "sb_confirmed_map_locations",
+    "sb_dataset_registry",
+    "sb_demo_metrics",
+    "sb_demo_responses",
+    "sb_demo_reviews",
+    "sb_import_batches",
+    "sb_import_errors",
+    "sb_legacy_bank_crosswalk",
+    "sb_localities",
+    "sb_onboarding_option_mappings",
+    "sb_operational_banks",
+    "sb_operational_branches",
+    "sb_operational_fees",
+    "sb_operational_products",
+    "sb_operational_profiles",
+    "sb_operational_rates",
+    "sb_operational_services",
+    "sb_product_mapping_decisions",
+    "sb_public_banks",
+    "sb_public_fees",
+    "sb_public_products",
+    "sb_public_rates",
+    "sb_public_services",
+    "sb_saved_banks",
+    "sb_saved_comparisons",
+    "sb_schema_migrations",
+    "sb_secondary_indicators",
+    "sb_service_aliases",
+    "sb_service_categories",
+    "sb_source_evidence",
+    "sb_source_files",
+    "sb_stage_bank_evidence",
+    "sb_stage_branch_candidates",
+    "sb_stage_fees",
+    "sb_stage_presence",
+    "sb_stage_products",
+    "sb_stage_rates",
+    "sb_stage_records",
+    "sb_stage_service_evidence",
+    "user_preferences",
+    "users"
+  ],
+  "genuine_raw_stores": "No approved genuine survey observation, app review or sentiment observation store is available.",
+  "synthetic": {
+    "respondents": 150,
+    "respondent_types": [
+      {
+        "label": "Existing",
+        "count": 130,
+        "percent": 86.66666666666667,
+        "offset": 0
+      },
+      {
+        "label": "Prospective",
+        "count": 20,
+        "percent": 13.333333333333334,
+        "offset": 86.66666666666667
+      },
+      {
+        "label": "Unknown",
+        "count": 0,
+        "percent": 0.0,
+        "offset": 100.0
+      }
+    ],
+    "valid_overall_n": 130,
+    "app_reviews": 130,
+    "sentiment": [
+      {
+        "label": "Positive",
+        "count": 61,
+        "percent": 46.92307692307692
+      },
+      {
+        "label": "Neutral",
+        "count": 47,
+        "percent": 36.15384615384615
+      },
+      {
+        "label": "Negative",
+        "count": 22,
+        "percent": 16.923076923076923
+      }
+    ],
+    "methods": [
+      "Designed label; not model prediction"
+    ]
+  },
+  "bsp_eligible": 0,
+  "read_policy": "Only schema, aggregates, canonical catalogs and whitelisted existing synthetic fields inspected. No account values, private preferences, review texts or quarantine files read."
+}

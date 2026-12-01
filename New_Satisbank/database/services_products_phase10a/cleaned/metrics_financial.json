@@ -1,0 +1,18 @@
+[
+  {
+    "Dataset": "Rates",
+    "Rows": 31,
+    "Review Ready Complete Terms": 6,
+    "Review-Ready Percentage": 0.1935483870967742,
+    "Current Human-Approved Financial Validity": 0,
+    "Actual Eligibility": 0
+  },
+  {
+    "Dataset": "Fees and Balances",
+    "Rows": 75,
+    "Review Ready Complete Terms": 0,
+    "Review-Ready Percentage": 0,
+    "Current Human-Approved Financial Validity": 0,
+    "Actual Eligibility": 0
+  }
+]

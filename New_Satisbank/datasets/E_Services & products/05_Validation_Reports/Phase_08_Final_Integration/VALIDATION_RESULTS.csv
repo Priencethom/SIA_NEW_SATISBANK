@@ -1,0 +1,117 @@
+Check,Result,Detail
+Prior inputs byte-for-byte unchanged,PASS,"{""Files"":2401,""Changed"":[]}"
+Original and Phase 8 backup hash match,PASS,null
+Phase 1 original backup still matches,PASS,null
+XLSX archive readable and CRC valid,PASS,null
+All original sheet names and order preserved,PASS,null
+Required new Bank Master exists,PASS,null
+Original column prefix preserved: Completion,PASS,null
+Original column prefix preserved: Service Availability,PASS,null
+Original column prefix preserved: Loan Types,PASS,null
+Original column prefix preserved: Loan Product Details,PASS,null
+Original column prefix preserved: Product Catalog,PASS,null
+Original column prefix preserved: Interest Rates,PASS,null
+Original column prefix preserved: Fees and Balances,PASS,null
+Original column prefix preserved: Source Provenance,PASS,null
+Original column prefix preserved: Validation,PASS,null
+Original column prefix preserved: Bank Coverage,PASS,null
+Original column prefix preserved: Pangasinan LGU Matrix,PASS,null
+Original column prefix preserved: Pangasinan LGU Summary,PASS,null
+Original column prefix preserved: Newly Collected Raw Data,PASS,null
+Original column prefix preserved: Historical Offers,PASS,null
+Original column prefix preserved: Data Dictionary,PASS,null
+Original column prefix preserved: Data Quality Summary,PASS,null
+Original column prefix preserved: Change Log,PASS,null
+Original column prefix preserved: Raw Earlier Rates,PASS,null
+Original column prefix preserved: Raw Earlier Services,PASS,null
+Original column prefix preserved: Raw Updated Rates,PASS,null
+Original column prefix preserved: Raw Updated Services,PASS,null
+Raw/history/local-presence cells preserved: Pangasinan LGU Matrix,PASS,null
+Raw/history/local-presence cells preserved: Pangasinan LGU Summary,PASS,null
+Raw/history/local-presence cells preserved: Newly Collected Raw Data,PASS,null
+Raw/history/local-presence cells preserved: Historical Offers,PASS,null
+Raw/history/local-presence cells preserved: Raw Earlier Rates,PASS,null
+Raw/history/local-presence cells preserved: Raw Earlier Services,PASS,null
+Raw/history/local-presence cells preserved: Raw Updated Rates,PASS,null
+Raw/history/local-presence cells preserved: Raw Updated Services,PASS,null
+Unique primary IDs: Product Catalog,PASS,545
+Original IDs retained: Product Catalog,PASS,null
+Unique primary IDs: Interest Rates,PASS,466
+Original IDs retained: Interest Rates,PASS,null
+Unique primary IDs: Fees and Balances,PASS,559
+Original IDs retained: Fees and Balances,PASS,null
+Unique primary IDs: Loan Product Details,PASS,195
+Original IDs retained: Loan Product Details,PASS,null
+Unique primary IDs: Source Provenance,PASS,1917
+Original IDs retained: Source Provenance,PASS,null
+Unique primary IDs: Validation,PASS,178
+Original IDs retained: Validation,PASS,null
+49 canonical bank IDs,PASS,null
+Product and bank FKs: Interest Rates,PASS,[]
+Product and bank FKs: Fees and Balances,PASS,[]
+Product and bank FKs: Loan Product Details,PASS,[]
+Product and bank FKs: Source Provenance,PASS,[]
+"All sheets frozen, filtered, styled",PASS,null
+No Excel formulas execute,PASS,null
+No BOM/mojibake in sheet titles and headers,PASS,null
+Conditional formatting applied,PASS,null
+All workbook CSVs match saved Excel cell values,PASS,[]
+All 5458 Phase 7 occurrences preserved,PASS,null
+Every raw claim JSON preserved,PASS,null
+"30 exact duplicate claims flagged, never silently erased",PASS,null
+Approved claims gated by Phase 7 and Phase 8 semantic review,PASS,null
+12 traceable historical claims separate,PASS,null
+Every integrated claim has specific provenance,PASS,null
+Every approved and historical claim passes traceable-evidence gate,PASS,null
+Every integrated source archive hash valid,PASS,[]
+517 supported identities separated from unresolved references,PASS,null
+Identity evidence and financial evidence not conflated,PASS,null
+Four canonical/BSP classification conflicts retained,PASS,null
+Canonical classifications unchanged,PASS,null
+Fixed original cohort mapping: Interest Rates,PASS,"{""Mapped"":299,""Original Rows"":362}"
+Fixed original cohort mapping: Fees and Balances,PASS,"{""Mapped"":77,""Original Rows"":96}"
+No integrated financial claim claims current-use approval,PASS,null
+Recalculated actual final completeness: Service Availability,PASS,null
+Recalculated actual final completeness: Loan Types,PASS,null
+Recalculated actual final completeness: Loan Product Details,PASS,null
+Recalculated actual final completeness: Product Catalog,PASS,null
+Recalculated actual final completeness: Interest Rates,PASS,null
+Recalculated actual final completeness: Fees and Balances,PASS,null
+Recalculated actual final completeness: Source Provenance,PASS,null
+Recalculated actual final completeness: Validation,PASS,null
+Completion aggregate D012,PASS,null
+Completion aggregate D013,PASS,null
+Completion aggregate D014,PASS,null
+Completion aggregate D015,PASS,null
+Completion aggregate D016,PASS,null
+Completion aggregate D017,PASS,null
+Completion aggregate D018,PASS,null
+Exact existing-schema CSV columns: sb_source_files,PASS,null
+Exact existing-schema CSV columns: sb_dataset_registry,PASS,null
+Exact existing-schema CSV columns: sb_import_batches,PASS,null
+Exact existing-schema CSV columns: sb_source_evidence,PASS,null
+Exact existing-schema CSV columns: sb_stage_records,PASS,null
+Exact existing-schema CSV columns: sb_stage_bank_evidence,PASS,null
+Exact existing-schema CSV columns: sb_stage_products,PASS,null
+Exact existing-schema CSV columns: sb_stage_rates,PASS,null
+Exact existing-schema CSV columns: sb_stage_fees,PASS,null
+Exact existing-schema CSV columns: sb_stage_service_evidence,PASS,null
+"Existing-schema types, lengths and isolated relational load",PASS,[]
+Isolated FK audit clean,PASS,null
+Isolated staging count matches manifest,PASS,null
+"No staged unresolved, held, duplicate or historical financial claims",PASS,null
+No invented operational VERIFIED reviewer or validity dates,PASS,null
+No current availability invented in services,PASS,null
+All staged raw_payloads exact source JSON,PASS,null
+Every approved claim represented exactly once in staging,PASS,null
+Staging CSV manifests match files,PASS,[]
+Negative isolated test: invalid bank FK,PASS,null
+Negative isolated test: cross-bank product FK,PASS,null
+Negative isolated test: unsupported enum,PASS,null
+Negative isolated test: unjustified VERIFIED evidence,PASS,null
+Negative isolated test: invalid raw JSON,PASS,null
+Negative isolated test: product scope missing FK,PASS,null
+Negative isolated test: negative fee,PASS,null
+Negative isolated test: mismatched rate period,PASS,null
+Negative isolated test: reversed effective dates,PASS,null
+Negative isolated test: duplicate product ID,PASS,null

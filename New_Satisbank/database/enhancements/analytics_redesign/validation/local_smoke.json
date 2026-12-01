@@ -1,0 +1,111 @@
+{
+  "passed": 52,
+  "failed": 0,
+  "checks": {
+    "5000 verified HTTP 200": true,
+    "5000 verified all thirteen sections": true,
+    "5000 verified 44 bank choices and 18 service choices": true,
+    "5000 verified correct demo boundary": true,
+    "5000 synthetic HTTP 200": true,
+    "5000 synthetic all thirteen sections": true,
+    "5000 synthetic 44 bank choices and 18 service choices": true,
+    "5000 synthetic correct demo boundary": true,
+    "5000 bsp HTTP 200": true,
+    "5000 bsp all thirteen sections": true,
+    "5000 bsp 44 bank choices and 18 service choices": true,
+    "5000 bsp correct demo boundary": true,
+    "5000 prospective HTTP 200": true,
+    "5000 prospective all thirteen sections": true,
+    "5000 prospective 44 bank choices and 18 service choices": true,
+    "5000 prospective correct demo boundary": true,
+    "5000 prospective actual satisfaction unavailable": true,
+    "5000 service HTTP 200": true,
+    "5000 service all thirteen sections": true,
+    "5000 service 44 bank choices and 18 service choices": true,
+    "5000 service correct demo boundary": true,
+    "5000 service unsupported survey service explained": true,
+    "5000 serves /static/js/analytics.js": true,
+    "5000 serves /static/css/3-analytics/analytics.css": true,
+    "5000 serves /static/css/3-analytics/bootstrap-grid.scoped.css": true,
+    "5000 Comparison search removal preserved": true,
+    "5001 verified HTTP 200": true,
+    "5001 verified all thirteen sections": true,
+    "5001 verified 44 bank choices and 18 service choices": true,
+    "5001 verified correct demo boundary": true,
+    "5001 synthetic HTTP 200": true,
+    "5001 synthetic all thirteen sections": true,
+    "5001 synthetic 44 bank choices and 18 service choices": true,
+    "5001 synthetic correct demo boundary": true,
+    "5001 bsp HTTP 200": true,
+    "5001 bsp all thirteen sections": true,
+    "5001 bsp 44 bank choices and 18 service choices": true,
+    "5001 bsp correct demo boundary": true,
+    "5001 prospective HTTP 200": true,
+    "5001 prospective all thirteen sections": true,
+    "5001 prospective 44 bank choices and 18 service choices": true,
+    "5001 prospective correct demo boundary": true,
+    "5001 prospective actual satisfaction unavailable": true,
+    "5001 service HTTP 200": true,
+    "5001 service all thirteen sections": true,
+    "5001 service 44 bank choices and 18 service choices": true,
+    "5001 service correct demo boundary": true,
+    "5001 service unsupported survey service explained": true,
+    "5001 serves /static/js/analytics.js": true,
+    "5001 serves /static/css/3-analytics/analytics.css": true,
+    "5001 serves /static/css/3-analytics/bootstrap-grid.scoped.css": true,
+    "5001 Comparison search removal preserved": true
+  },
+  "timings": [
+    {
+      "port": 5000,
+      "state": "verified",
+      "elapsed_ms": 131.59
+    },
+    {
+      "port": 5000,
+      "state": "synthetic",
+      "elapsed_ms": 227.9
+    },
+    {
+      "port": 5000,
+      "state": "bsp",
+      "elapsed_ms": 36.92
+    },
+    {
+      "port": 5000,
+      "state": "prospective",
+      "elapsed_ms": 138.92
+    },
+    {
+      "port": 5000,
+      "state": "service",
+      "elapsed_ms": 97.09
+    },
+    {
+      "port": 5001,
+      "state": "verified",
+      "elapsed_ms": 98.73
+    },
+    {
+      "port": 5001,
+      "state": "synthetic",
+      "elapsed_ms": 183.41
+    },
+    {
+      "port": 5001,
+      "state": "bsp",
+      "elapsed_ms": 86.0
+    },
+    {
+      "port": 5001,
+      "state": "prospective",
+      "elapsed_ms": 152.1
+    },
+    {
+      "port": 5001,
+      "state": "service",
+      "elapsed_ms": 107.05
+    }
+  ],
+  "policy": "Guest cookies held only in memory. Live records read, never modified. Timings are local sequential warm/cold request observations, not a load-capacity guarantee."
+}

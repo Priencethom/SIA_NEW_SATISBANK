@@ -1,0 +1,128 @@
+question_code,original_value,mapping_status,target_kind,bank_id,service_id,canonical_value,importance_weight,support_notes
+Q1,existing,RESOLVED,CLIENT,,,CLIENT_EXISTING,,Controlled client type | User declaration; not bank performance
+Q1,prospective,RESOLVED,CLIENT,,,CLIENT_PROSPECTIVE,,Controlled client type | User declaration; not bank performance
+Q2,Other,UNSUPPORTED,BANK,,,,,"No invented bank ID | Manual user category, not master institution"
+Q2,asenso-rural-bank-of-bautista,RESOLVED,BANK,SB-001,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,asia-united-bank,RESOLVED,BANK,SB-002,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,bank-of-pangasinan,UNRESOLVED,BANK,,,,,No unique exact legal/name match; selection preserved | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,bayanihan-bank,RESOLVED,BANK,SB-005,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,bdo-network-bank,RESOLVED,BANK,SB-006,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,bdo-unibank,RESOLVED,BANK,SB-007,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,bolinao-bank,RESOLVED,BANK,SB-037,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,bolinao-rural-bank,RESOLVED,BANK,SB-037,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,bpi,RESOLVED,BANK,SB-009,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,camiling-rural-bank,RESOLVED,BANK,SB-010,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,china-bank-savings,RESOLVED,BANK,SB-011,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,china-banking-corp,RESOLVED,BANK,SB-012,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,city-savings-bank,RESOLVED,BANK,SB-013,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,csfirst-bank,RESOLVED,BANK,SB-015,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,eastwest-bank,RESOLVED,BANK,SB-016,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,family-savings-bank,UNRESOLVED,BANK,,,,,No unique exact legal/name match; selection preserved | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,ficobank,RESOLVED,BANK,SB-017,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,gm-bank,RESOLVED,BANK,SB-018,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,ilocos-consolidated-cooperative-bank,RESOLVED,BANK,SB-019,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,land-bank-of-the-philippines,RESOLVED,BANK,SB-020,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,malayan-bank,RESOLVED,BANK,SB-021,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,maybank-philippines,RESOLVED,BANK,SB-022,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,metrobank,RESOLVED,BANK,SB-023,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,pangasinan-bank,RESOLVED,BANK,SB-024,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,philippine-business-bank,RESOLVED,BANK,SB-025,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,philippine-national-bank,RESOLVED,BANK,SB-026,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,philtrust-bank,RESOLVED,BANK,SB-027,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,pr-bank,UNRESOLVED,BANK,,,,,No unique exact legal/name match; selection preserved | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,producers-bank,RESOLVED,BANK,SB-028,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,psbank,RESOLVED,BANK,SB-029,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,queen-city-development-bank,RESOLVED,BANK,SB-030,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,rcbc,RESOLVED,BANK,SB-031,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,rural-bank-of-anda,RESOLVED,BANK,SB-033,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,rural-bank-of-angeles,RESOLVED,BANK,SB-034,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,rural-bank-of-balungao,RESOLVED,BANK,SB-035,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,rural-bank-of-bayambang,RESOLVED,BANK,SB-036,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,rural-bank-of-central-pangasinan,RESOLVED,BANK,SB-038,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,rural-bank-of-mangaldan,RESOLVED,BANK,SB-039,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,rural-bank-of-pangasinan,UNRESOLVED,BANK,,,,,No unique exact legal/name match; selection preserved | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,rural-bank-of-rosario,RESOLVED,BANK,SB-040,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,rural-bank-of-san-fabian,UNRESOLVED,BANK,,,,,No unique exact legal/name match; selection preserved | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,security-bank,RESOLVED,BANK,SB-041,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,summit-bank,RESOLVED,BANK,SB-042,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q2,unionbank,RESOLVED,BANK,SB-043,,,,Unique normalized official/legal/name match; explicit (Pang.) province abbreviation expanded to (Pangasinan) if present | bank_master bank_id/name; identity mapping does not verify operating status
+Q3,ATM,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,ATM Services,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Agricultural Loans,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Asset Management,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Auto Loans,RESOLVED,SERVICE,,SVC_AUTO_LOAN,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Business Loans,RESOLVED,SERVICE,,SVC_BUSINESS_LOAN,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Checking,RESOLVED,SERVICE,,SVC_CHECKING,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Commercial Loans,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Consumer Banking,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Corporate Loans,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Credit Cards,RESOLVED,SERVICE,,SVC_CREDIT_CARD,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Current Accounts,RESOLVED,SERVICE,,SVC_CHECKING,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Demand Deposits,RESOLVED,SERVICE,,SVC_CHECKING,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Deposits,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Deposits & Investments,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Digital Banking,RESOLVED,SERVICE,,SVC_DIGITAL_BANKING,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Enterprise Loans,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Financing & Leasing,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Home & Auto Loans,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Home & Car Loans,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Home Financing,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Home Loans,RESOLVED,SERVICE,,SVC_HOUSING_LOAN,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,InstaPay / PESONet,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Insurance,RESOLVED,SERVICE,,SVC_INSURANCE,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Internet Banking,RESOLVED,SERVICE,,SVC_ONLINE_BANKING,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Islamic Banking,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Jewelry Loans,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Loans,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Micro Loans,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Microfinance,RESOLVED,SERVICE,,SVC_MICROFINANCE,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Microinsurance,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Mortgage Loans,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Motorcycle Loan,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Mutual Funds,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Online Banking,RESOLVED,SERVICE,,SVC_ONLINE_BANKING,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Other,RESOLVED,SERVICE,,SVC_OTHER,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,PESONet Transfers,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Pensionado Loan,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Personal Loans,RESOLVED,SERVICE,,SVC_PERSONAL_LOAN,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Peso & Dollar Deposits,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Remittance,RESOLVED,SERVICE,,SVC_REMITTANCE,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Remittances,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Safety Deposit Box,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Savings,RESOLVED,SERVICE,,SVC_SAVINGS,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Savings & Deposits,RESOLVED,SERVICE,,SVC_SAVINGS,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Teachers' Salary Loan,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Time Deposits,RESOLVED,SERVICE,,SVC_TIME_DEPOSIT,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Trust,UNSUPPORTED,SERVICE,,,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q3,Trust & Investments,RESOLVED,SERVICE,,SVC_INVESTMENT,,,Explicit service alias only; composite/prose labels not inferred | Taxonomy only; not an assertion of bank availability
+Q4,Accessible bank branches and ATMs,RESOLVED,PREFERENCE,,,PREF_09,,Existing option retained | PARTIAL_UNVERIFIED_DATA
+Q4,Convenient banking hours,RESOLVED,PREFERENCE,,,PREF_07,,Existing option retained | MEASUREMENT_UNAVAILABLE
+Q4,Fast transaction processing,RESOLVED,PREFERENCE,,,PREF_05,,Existing option retained | MEASUREMENT_UNAVAILABLE
+Q4,Good customer service,RESOLVED,PREFERENCE,,,PREF_06,,Existing option retained | MEASUREMENT_UNAVAILABLE
+Q4,High savings interest rates,RESOLVED,PREFERENCE,,,PREF_03,,Existing option retained | PARTIAL_UNVERIFIED_DATA
+Q4,Low loan interest rates,RESOLVED,PREFERENCE,,,PREF_02,,Existing option retained | PARTIAL_UNVERIFIED_DATA
+Q4,Low maintaining balance,RESOLVED,PREFERENCE,,,PREF_04,,Existing option retained | PARTIAL_UNVERIFIED_DATA
+Q4,Low service fees,RESOLVED,PREFERENCE,,,PREF_01,,Existing option retained | PARTIAL_UNVERIFIED_DATA
+Q4,Reliable mobile banking application,RESOLVED,PREFERENCE,,,PREF_08,,Existing option retained | MEASUREMENT_UNAVAILABLE
+Q4,Strong security and fraud protection,RESOLVED,PREFERENCE,,,PREF_10,,Existing option retained | MEASUREMENT_UNAVAILABLE
+Q5,1,RESOLVED,IMPORTANCE,,,SERVICE_QUALITY_1,1,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q5,2,RESOLVED,IMPORTANCE,,,SERVICE_QUALITY_2,2,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q5,3,RESOLVED,IMPORTANCE,,,SERVICE_QUALITY_3,3,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q5,4,RESOLVED,IMPORTANCE,,,SERVICE_QUALITY_4,4,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q5,5,RESOLVED,IMPORTANCE,,,SERVICE_QUALITY_5,5,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q6,1,RESOLVED,IMPORTANCE,,,TRUST_SECURITY_1,1,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q6,2,RESOLVED,IMPORTANCE,,,TRUST_SECURITY_2,2,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q6,3,RESOLVED,IMPORTANCE,,,TRUST_SECURITY_3,3,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q6,4,RESOLVED,IMPORTANCE,,,TRUST_SECURITY_4,4,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q6,5,RESOLVED,IMPORTANCE,,,TRUST_SECURITY_5,5,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q7,1,RESOLVED,IMPORTANCE,,,DIGITAL_IMPORTANCE_1,1,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q7,2,RESOLVED,IMPORTANCE,,,DIGITAL_IMPORTANCE_2,2,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q7,3,RESOLVED,IMPORTANCE,,,DIGITAL_IMPORTANCE_3,3,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q7,4,RESOLVED,IMPORTANCE,,,DIGITAL_IMPORTANCE_4,4,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q7,5,RESOLVED,IMPORTANCE,,,DIGITAL_IMPORTANCE_5,5,Importance scale; not a research response | Weight can be stored; verified comparable quality scores unavailable
+Q8,Combination of physical and digital banking,RESOLVED,ACCESS,,,ACCESS_06,,Existing accessibility option retained | No verified distance/ATM/hour data
+Q8,Digital-only banking,RESOLVED,ACCESS,,,ACCESS_05,,Existing accessibility option retained | Digital availability partially documented; quality not verified
+Q8,Mobile banking applications,RESOLVED,ACCESS,,,ACCESS_03,,Existing accessibility option retained | Digital availability partially documented; quality not verified
+Q8,Nearby ATMs,RESOLVED,ACCESS,,,ACCESS_02,,Existing accessibility option retained | No verified distance/ATM/hour data
+Q8,Online banking websites,RESOLVED,ACCESS,,,ACCESS_04,,Existing accessibility option retained | Digital availability partially documented; quality not verified
+Q8,Physical bank branches,RESOLVED,ACCESS,,,ACCESS_01,,Existing accessibility option retained | No verified distance/ATM/hour data

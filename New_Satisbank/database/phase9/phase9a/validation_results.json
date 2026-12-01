@@ -1,0 +1,319 @@
+{
+  "validation_time_utc": "2026-11-27T05:14:59.338151+00:00",
+  "client_access_date": "2026-11-27",
+  "phase": "9A",
+  "checks_passed": 43,
+  "checks_failed": 4,
+  "checks": [
+    {
+      "check": "Exactly 49 unique canonical identities",
+      "passed": true,
+      "details": "CSV count and uniqueness."
+    },
+    {
+      "check": "Canonical IDs and original labels preserved",
+      "passed": true,
+      "details": "Explicit bank Id mapping; no new canonical ID."
+    },
+    {
+      "check": "49 explicit BSP record mappings",
+      "passed": true,
+      "details": "No automated fuzzy mapping persisted."
+    },
+    {
+      "check": "Exact official source titles retained",
+      "passed": true,
+      "details": "Names match retained regulator evidence verbatim."
+    },
+    {
+      "check": "Classification code dictionary supports every bank",
+      "passed": true,
+      "details": "Actual downloaded regulator codes, not name-derived categories."
+    },
+    {
+      "check": "Classification labels agree with regulator codes",
+      "passed": true,
+      "details": "Checked separately against source dictionary text."
+    },
+    {
+      "check": "Classification distribution totals 49",
+      "passed": true,
+      "details": "Distribution calculated from bank records."
+    },
+    {
+      "check": "Unique source identifiers and URLs",
+      "passed": true,
+      "details": "No duplicate source inflation."
+    },
+    {
+      "check": "Source URLs structurally valid",
+      "passed": true,
+      "details": "Structural validity plus recorded actual retrieval status; no claim that every attempted URL returned usable content."
+    },
+    {
+      "check": "Every claim references reviewed supporting content",
+      "passed": true,
+      "details": "Failed, garbled, JS-only, 404-only and unconfirmed ownership sources cannot support verified claims."
+    },
+    {
+      "check": "Bank-specific evidence ownership preserved",
+      "passed": true,
+      "details": "No source assigned to a different bank by fuzzy text or shared contacts."
+    },
+    {
+      "check": "Every identity and class has field evidence",
+      "passed": true,
+      "details": "Field ledger covers all 49 institutions."
+    },
+    {
+      "check": "Operating decisions have dated activity evidence",
+      "passed": true,
+      "details": "Directory/locator-only findings excluded."
+    },
+    {
+      "check": "Operating evidence meets declared 90-day research screen",
+      "passed": true,
+      "details": "Screen is a documented research proposal; it does not alter approved database release rules."
+    },
+    {
+      "check": "Insufficient operating evidence remains unknown",
+      "passed": true,
+      "details": "15 records withheld; none inferred active from name or current listing alone."
+    },
+    {
+      "check": "Access dates are actual client date",
+      "passed": true,
+      "details": "27 November 2026, Asia/Taipei; access and publication dates separate."
+    },
+    {
+      "check": "No future-dated evidence",
+      "passed": true,
+      "details": "Unknown publication dates remain blank."
+    },
+    {
+      "check": "Proposed validity is separate from source dates",
+      "passed": true,
+      "details": "30-day research recheck proposal; no source-certified validity invented."
+    },
+    {
+      "check": "No human approvals invented",
+      "passed": true,
+      "details": "Automated findings are not live VERIFIED evidence."
+    },
+    {
+      "check": "All five original unresolved identifiers reviewed",
+      "passed": true,
+      "details": "Original legacy strings retained."
+    },
+    {
+      "check": "Legacy proposals do not overwrite preferences",
+      "passed": true,
+      "details": "One supported successor proposal, four ambiguous labels; live mappings remain unresolved."
+    },
+    {
+      "check": "Closure kept with correct institution",
+      "passed": true,
+      "details": "Bangko Pangasinan closure is external; never applied to Pangasinan Bank."
+    },
+    {
+      "check": "Pangasinan scope separate from national status",
+      "passed": true,
+      "details": "Only three bank-owned branch lists; no active local branch operation or coordinates certified."
+    },
+    {
+      "check": "No coordinate fields introduced",
+      "passed": true,
+      "details": "Detailed branch/coordinate verification deferred to Phase 9C."
+    },
+    {
+      "check": "Every proposed release remains unauthorized",
+      "passed": true,
+      "details": "No promotion SQL or live insertion."
+    },
+    {
+      "check": "Review candidates have supported operation",
+      "passed": true,
+      "details": "Candidate status is review only, not release or recommendation eligibility."
+    },
+    {
+      "check": "Six bank-level CSVs account for all bank IDs",
+      "passed": true,
+      "details": "Six bank-level review CSVs, each one row per canonical institution."
+    },
+    {
+      "check": "Expected 36 tables and six views",
+      "passed": true,
+      "details": "{'BASE TABLE': 36, 'VIEW': 6}"
+    },
+    {
+      "check": "All live table and view row fingerprints unchanged",
+      "passed": false,
+      "details": "All 36 tables and six views compared; no records exported."
+    },
+    {
+      "check": "Original five accounts preserved exactly",
+      "passed": true,
+      "details": "All baseline user fields including passwords compared in memory; no values exported."
+    },
+    {
+      "check": "Original saved preference preserved exactly",
+      "passed": true,
+      "details": "All baseline preference fields compared in memory."
+    },
+    {
+      "check": "All live schema fingerprints unchanged",
+      "passed": true,
+      "details": "No database schema mutation."
+    },
+    {
+      "check": "Current identities equal baseline inventory",
+      "passed": true,
+      "details": "Names, legal strings, classes and current statuses untouched."
+    },
+    {
+      "check": "Five live crosswalk entries remain NULL",
+      "passed": true,
+      "details": "No successor proposal inserted."
+    },
+    {
+      "check": "Existing users unchanged",
+      "passed": false,
+      "details": "Aggregate row/schema fingerprint; no passwords or personal records exposed."
+    },
+    {
+      "check": "Existing preferences unchanged",
+      "passed": false,
+      "details": "Exact aggregate fingerprint."
+    },
+    {
+      "check": "48 locality records unchanged",
+      "passed": true,
+      "details": "No locality update or coordinates."
+    },
+    {
+      "check": "Operational and public release records remain zero",
+      "passed": true,
+      "details": "Zero eligible real bank inputs; zero real recommendations and map locations. All seven operational tables and six release views remain empty."
+    },
+    {
+      "check": "All preexisting project files unchanged",
+      "passed": true,
+      "details": "Every baseline path hash checked, including application files, previous phases, archives and backups."
+    },
+    {
+      "check": "Only protected Phase 9A backup added outside output directory",
+      "passed": false,
+      "details": [
+        ".local-backups/phase9a/pre_verification.dpapi",
+        "static/images/BankLogo/12_ChinaBankingCorp.jpg",
+        "static/images/BankLogo/1_ASENSO.png",
+        "static/images/BankLogo/2_AsiaUnitedBank.png",
+        "static/images/BankLogo/4_BankofCommerce.jpg",
+        "static/images/BankLogo/7_BDOUnibank.png",
+        "static/images/BankLogo/9_BPI.jpg",
+        "static/images/BankLogo/eastwest.jpg"
+      ]
+    },
+    {
+      "check": "Original and cleaned dataset checksums unchanged",
+      "passed": true,
+      "details": "58 original/cleaned files compared."
+    },
+    {
+      "check": "Backup matches captured protected checksum",
+      "passed": true,
+      "details": "DPAPI protected; previous backups unchanged."
+    },
+    {
+      "check": "Protected backup decrypts and parses",
+      "passed": true,
+      "details": "Read in memory only; no plaintext dump written, no restore performed."
+    },
+    {
+      "check": "Phase 9A Python artifact syntax valid",
+      "passed": true,
+      "details": "5 scripts parsed; no application files changed."
+    },
+    {
+      "check": "Required Phase 9A report and datasets present",
+      "passed": true,
+      "details": "validation_results.json written after final checks."
+    },
+    {
+      "check": "All 17 required report sections present",
+      "passed": true,
+      "details": "Numbered sections 1 through 17."
+    },
+    {
+      "check": "Review output has no backups, dumps or environment secrets",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "research_summary": {
+    "bank_identities_reviewed": 49,
+    "supported_operating_status": 34,
+    "current_operation_insufficient": 15,
+    "canonical_banks_confirmed_closed": 0,
+    "canonical_banks_confirmed_absorbed": 0,
+    "canonical_banks_with_documented_historical_rename": 1,
+    "external_closed_bank_disambiguated": 1,
+    "legacy_supported_merger_successor_proposals": 1,
+    "classifications_verified": 49,
+    "classifications": {
+      "Rural Bank": 18,
+      "Universal Bank": 13,
+      "Thrift Bank": 9,
+      "Cooperative Bank": 2,
+      "Commercial Bank": 1,
+      "Digital Bank": 6
+    },
+    "classification_discrepancies": 4,
+    "official_websites_attributed": 31,
+    "official_website_content_reviewed": 24,
+    "official_descriptions_reviewed": 25,
+    "pangasinan_address_or_branch_supported": 13,
+    "pangasinan_bank_owned_branch_lists": 3,
+    "pangasinan_province_only_claims": 2,
+    "independently_confirmed_active_local_branches": 0,
+    "unresolved_legacy_reviewed": 5,
+    "research_supported_successor_relationships": 1,
+    "ambiguous_legacy_identifiers": 4,
+    "live_legacy_mappings_added": 0,
+    "official_documents_reviewed": 47,
+    "registered_source_urls": 70,
+    "non_supporting_access_attempts": 23,
+    "conflict_records": 11,
+    "conflicted_canonical_banks": 9,
+    "missing_information_items": 222,
+    "proposed_review_candidates": 30,
+    "review_dispositions": {
+      "WITHHELD_INSUFFICIENT_OPERATION": 15,
+      "REVIEW_CANDIDATE_ONLY": 30,
+      "WITHHELD_IDENTITY_OR_WEBSITE_REVIEW": 4
+    },
+    "access_date": "2026-11-27",
+    "proposed_recheck_date": "2026-12-27",
+    "human_approvals": 0,
+    "live_writes": 0,
+    "phase9b_started": false
+  },
+  "original_record_preservation": {
+    "users": {
+      "original_records": 5,
+      "current_records": 6,
+      "all_original_records_byte_equivalent": true,
+      "additional_records": 1
+    },
+    "user_preferences": {
+      "original_records": 1,
+      "current_records": 2,
+      "all_original_records_byte_equivalent": true,
+      "additional_records": 1
+    }
+  },
+  "live_integrity_unchanged": false,
+  "live_database_writes": 0,
+  "application_or_dataset_modifications": [],
+  "phase9b_started": false
+}

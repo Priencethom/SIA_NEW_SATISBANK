@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.citysavings.com.ph/digital-channel",
+  "Bank_IDs": [
+    "SB-013"
+  ],
+  "Source_Keys": [
+    "P4|S4-C66C9B9B753A"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "b527abb6e5245dbc449ddce6911c3ae394fbab24be32e86a17253d81fe9fc7cc"
+  ],
+  "Evidence_ID": "HTTP10-C66C9B9B753ABF77",
+  "Access_UTC": "2026-11-29T10:28:18.572067+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.citysavings.com.ph/digital-channel",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:28:18 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-C66C9B9B753ABF77.html",
+  "Archive_SHA256": "b527abb6e5245dbc449ddce6911c3ae394fbab24be32e86a17253d81fe9fc7cc",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-C66C9B9B753ABF77.txt",
+  "Text_SHA256": "ca96d6c965e8a68721d9d920b66cd0aeaf3866aa0185144e9788062336cda382",
+  "Bytes": 29672,
+  "Text_Characters": 1097,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

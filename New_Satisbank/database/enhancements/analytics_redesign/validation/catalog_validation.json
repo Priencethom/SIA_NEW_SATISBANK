@@ -1,0 +1,109 @@
+{
+  "passed": 7,
+  "failed": 0,
+  "checks": {
+    "original_43_reconciliation_reused": true,
+    "canonical_ids_equal": true,
+    "unique_directory": true,
+    "taxonomy_exact": true,
+    "aliases_exact": true,
+    "all_alias_targets_supported": true,
+    "original_workbook_structurally_readable": true
+  },
+  "directory_entries": 43,
+  "selectable": 43,
+  "unresolved": 0,
+  "canonical_categories": 17,
+  "service_aliases": 42,
+  "dropdown_options": 18,
+  "reused_reconciliation_path": "database/enhancements/bank_profile_redesign/original_inventory_reconciliation.csv",
+  "reused_reconciliation_sha256": "75f735ddced5880cd4e3c0652980758538c7d109b256b20a50c76028c5e2d137",
+  "categories": [
+    {
+      "service_id": "SVC_AUTO_LOAN",
+      "service_code": "AUTO_LOAN",
+      "service_name": "Auto Loans"
+    },
+    {
+      "service_id": "SVC_BUSINESS_LOAN",
+      "service_code": "BUSINESS_LOAN",
+      "service_name": "Business Loans"
+    },
+    {
+      "service_id": "SVC_CHECKING",
+      "service_code": "CHECKING",
+      "service_name": "Checking Accounts"
+    },
+    {
+      "service_id": "SVC_CREDIT_CARD",
+      "service_code": "CREDIT_CARD",
+      "service_name": "Credit Cards"
+    },
+    {
+      "service_id": "SVC_DEBIT_CARD",
+      "service_code": "DEBIT_CARD",
+      "service_name": "Debit Cards"
+    },
+    {
+      "service_id": "SVC_DIGITAL_BANKING",
+      "service_code": "DIGITAL_BANKING",
+      "service_name": "Digital Banking"
+    },
+    {
+      "service_id": "SVC_HOUSING_LOAN",
+      "service_code": "HOUSING_LOAN",
+      "service_name": "Housing Loans"
+    },
+    {
+      "service_id": "SVC_INSURANCE",
+      "service_code": "INSURANCE",
+      "service_name": "Insurance"
+    },
+    {
+      "service_id": "SVC_INVESTMENT",
+      "service_code": "INVESTMENT",
+      "service_name": "Investments"
+    },
+    {
+      "service_id": "SVC_MICROFINANCE",
+      "service_code": "MICROFINANCE",
+      "service_name": "Microfinance"
+    },
+    {
+      "service_id": "SVC_MOBILE_BANKING",
+      "service_code": "MOBILE_BANKING",
+      "service_name": "Mobile Banking"
+    },
+    {
+      "service_id": "SVC_ONLINE_BANKING",
+      "service_code": "ONLINE_BANKING",
+      "service_name": "Online Banking"
+    },
+    {
+      "service_id": "SVC_OTHER",
+      "service_code": "OTHER",
+      "service_name": "Other Banking Services"
+    },
+    {
+      "service_id": "SVC_PERSONAL_LOAN",
+      "service_code": "PERSONAL_LOAN",
+      "service_name": "Personal Loans"
+    },
+    {
+      "service_id": "SVC_REMITTANCE",
+      "service_code": "REMITTANCE",
+      "service_name": "Remittance Services"
+    },
+    {
+      "service_id": "SVC_SAVINGS",
+      "service_code": "SAVINGS",
+      "service_name": "Savings Accounts"
+    },
+    {
+      "service_id": "SVC_TIME_DEPOSIT",
+      "service_code": "TIME_DEPOSIT",
+      "service_name": "Time Deposits"
+    }
+  ],
+  "operational_source": "MariaDB only; source files inspected only in this one-time audit."
+}

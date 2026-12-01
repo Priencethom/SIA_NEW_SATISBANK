@@ -1,0 +1,44 @@
+﻿[
+    {
+        "File":  "BANK_CLASSIFICATION_CONFLICT_REVIEW.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  4,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "FEE_AND_BALANCE_VERIFICATION_REPORT.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  5,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "INTEREST_RATE_VERIFICATION_REPORT.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  5,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "OPERATIONAL_RELEASE_CANDIDATES.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  11,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  6,
+        "SavedByValidation":  false
+    },
+    {
+        "File":  "UPDATED_COMPLETENESS_REPORT.xlsx",
+        "Result":  "PASS",
+        "ReadOnly":  true,
+        "Worksheets":  11,
+        "SavedByValidation":  false
+    }
+]

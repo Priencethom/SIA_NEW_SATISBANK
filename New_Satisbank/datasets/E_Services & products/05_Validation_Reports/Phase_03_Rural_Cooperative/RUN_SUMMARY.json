@@ -1,0 +1,47 @@
+{
+  "products": 219,
+  "claims": 1183,
+  "variant_rows": 225,
+  "regulatory_rows": 56,
+  "core_banks": 20,
+  "supplemental_thrift_banks": 1,
+  "core_banks_with_named_products": 15,
+  "product_ids": [
+    "PRD-0048",
+    "PRD-0267"
+  ],
+  "source_attempts": 170,
+  "successful_downloads": 159,
+  "carried_phase2_sources": 3,
+  "source_supported_unflagged_candidates": 173,
+  "passes": 30,
+  "failures": 0,
+  "sheets": 18,
+  "by_bank": {
+    "SB-039": 17,
+    "SB-005": 14,
+    "SB-015": 12,
+    "SB-038": 9,
+    "SB-008": 12,
+    "SB-024": 15,
+    "SB-040": 23,
+    "SB-018": 20,
+    "SB-017": 36,
+    "SB-034": 13,
+    "SB-019": 17,
+    "SB-028": 27,
+    "SB-010": 1,
+    "SB-033": 1,
+    "SB-035": 1,
+    "SB-036": 1
+  },
+  "evidence_methods": {
+    "EXACT_ORIGINAL_TEXT_LINE": 17,
+    "EXACT_CONTENT_LINES": 727,
+    "PUBLIC_EMBEDDED_PRODUCT_JSON": 69,
+    "SOURCE_NAME_OCCURRENCE_PLUS_DECLARED_LOCATOR": 39,
+    "EXACT_HTML_TABLE_CELLS": 326,
+    "EXACT_CONTIGUOUS_SOURCE_NAME_LINES": 1,
+    "DATED_BSP_ROW_REFERENCE_WITH_ORIGINAL_ARCHIVE": 4
+  }
+}

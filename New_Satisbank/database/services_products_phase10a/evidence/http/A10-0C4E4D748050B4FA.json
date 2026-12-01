@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.maya.ph/stories/savings-account-and-time-deposit-account-how-to-maximize-your-use-of-each-type-of-banking-account",
+  "Evidence_ID": "A10-0C4E4D748050B4FA",
+  "Access_UTC": "2026-11-29T11:51:41.148391+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.maya.ph/stories/savings-account-and-time-deposit-account-how-to-maximize-your-use-of-each-type-of-banking-account",
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Thu, 12 Nov 2026 00:14:30 GMT",
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-0C4E4D748050B4FA.html",
+  "Archive_SHA256": "dede8bedb70821589c08a930718984eab8fa1ffdcba9ea2794ef9758d7306d1d",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-0C4E4D748050B4FA.txt",
+  "Text_SHA256": "fe327c4afe6454461fb65c3260742d4db614b821b7658a35892600bbf6f3260e",
+  "Bytes": 116769,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 0
+}

@@ -1,0 +1,29 @@
+{
+  "passed": 22,
+  "failed": 0,
+  "checks": {
+    "edge guide works": true,
+    "edge guide compare": true,
+    "edge guide nearby": true,
+    "edge guide bank": true,
+    "edge guide matches": true,
+    "edge guide bookmark": true,
+    "edge guide save": true,
+    "edge guide preferences": true,
+    "edge guide password": true,
+    "edge guide ratings": true,
+    "edge troubleshooting Dashboard": true,
+    "chrome guide works": true,
+    "chrome guide compare": true,
+    "chrome guide nearby": true,
+    "chrome guide bank": true,
+    "chrome guide matches": true,
+    "chrome guide bookmark": true,
+    "chrome guide save": true,
+    "chrome guide preferences": true,
+    "chrome guide password": true,
+    "chrome guide ratings": true,
+    "chrome troubleshooting Dashboard": true
+  },
+  "scope": "Actual native guide navigation in Edge/Chrome. Existing guest Profile/Bookmarks destinations correctly lead to login; authenticated destinations separately checked in isolated functional suite."
+}

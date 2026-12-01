@@ -1,0 +1,6 @@
+Cohort,Fixed Denominator,Phase8 Cleaned Structural Links,Phase8 Identity-Supported Links,Phase9 Live Structural Links,Phase10 Live Structural Links,Phase10 Supported Mapping Proposals,Mapping Rate,Interpretation,Not Applicable Bank-Rail Rows,Applicable-Or-Unresolved Denominator,Applicable Mapping Rate,Live Unresolved,Proposal Unresolved
+Original RATE records,362,299,295,27,27,295,0.8149171270718232,Same record-ID cohort; Phase8 cleaned mappings were proposals not applied to immutable legacy rows in Phase9. Phase10 has not applied links or verified prices.,,,,,
+Original FEE records,96,77,66,32,32,66,0.6875,Same record-ID cohort; Phase8 cleaned mappings were proposals not applied to immutable legacy rows in Phase9. Phase10 has not applied links or verified prices.,,,,,
+All Rates,455,,,120,120,,0.26373626373626374,Bank/rail/client/channel fees can legitimately have NULL product IDs. Applicability is not inferred from classification.,0,455,0.26373626373626374,,
+All Fees,558,,,385,385,,0.6899641577060932,Bank/rail/client/channel fees can legitimately have NULL product IDs. Applicability is not inferred from classification.,109,449,0.8574610244988864,,
+517 publication-version category mappings,517,,,456,456,496,0.9593810444874274,Category proposals are pending approval and are not financial value verification.,,,,61,21

@@ -1,0 +1,50 @@
+provisional_bank_id,bank_name,bank_classification,canonical_bank_id,mapping_status
+SB-001,ASENSO Rural Bank of Bautista,Rural Bank,,PENDING_CS03
+SB-002,Asia United Bank,Commercial Bank,,PENDING_CS03
+SB-003,Banco Sual,Rural Bank,,PENDING_CS03
+SB-004,Bank of Commerce,Commercial Bank,,PENDING_CS03
+SB-005,Bayanihan Bank,Rural Bank,,PENDING_CS03
+SB-006,BDO Network Bank,Thrift Bank,,PENDING_CS03
+SB-007,BDO Unibank,Universal Bank,,PENDING_CS03
+SB-008,BHF Rural Bank,Rural Bank,,PENDING_CS03
+SB-009,BPI,Universal Bank,,PENDING_CS03
+SB-010,Camiling Rural Bank,Rural Bank,,PENDING_CS03
+SB-011,China Bank Savings,Thrift Bank,,PENDING_CS03
+SB-012,China Banking Corp.,Universal Bank,,PENDING_CS03
+SB-013,City Savings Bank,Thrift Bank,,PENDING_CS03
+SB-014,Citystate Savings Bank,Thrift Bank,,PENDING_CS03
+SB-015,CSFirst Bank,Rural Bank,,PENDING_CS03
+SB-016,EastWest Bank,Commercial Bank,,PENDING_CS03
+SB-017,FICOBank,Cooperative Bank,,PENDING_CS03
+SB-018,GM Bank,Rural Bank,,PENDING_CS03
+SB-019,Ilocos Consolidated Cooperative Bank,Cooperative Bank,,PENDING_CS03
+SB-020,Land Bank of the Philippines,Universal Bank,,PENDING_CS03
+SB-021,Malayan Bank,Thrift Bank,,PENDING_CS03
+SB-022,Maybank Philippines,Commercial Bank,,PENDING_CS03
+SB-023,Metrobank,Universal Bank,,PENDING_CS03
+SB-024,Pangasinan Bank,Rural Bank,,PENDING_CS03
+SB-025,Philippine Business Bank,Thrift Bank,,PENDING_CS03
+SB-026,Philippine National Bank,Universal Bank,,PENDING_CS03
+SB-027,Philtrust Bank,Commercial Bank,,PENDING_CS03
+SB-028,Producers Bank,Thrift Bank,,PENDING_CS03
+SB-029,PSBank,Thrift Bank,,PENDING_CS03
+SB-030,Queen City Development Bank,Thrift Bank,,PENDING_CS03
+SB-031,RCBC,Universal Bank,,PENDING_CS03
+SB-032,Rural Bank of Alaminos,Rural Bank,,PENDING_CS03
+SB-033,Rural Bank of Anda,Rural Bank,,PENDING_CS03
+SB-034,Rural Bank of Angeles,Rural Bank,,PENDING_CS03
+SB-035,Rural Bank of Balungao,Rural Bank,,PENDING_CS03
+SB-036,Rural Bank of Bayambang,Rural Bank,,PENDING_CS03
+SB-037,Rural Bank of Bolinao,Rural Bank,,PENDING_CS03
+SB-038,Rural Bank of Central Pangasinan,Rural Bank,,PENDING_CS03
+SB-039,Rural Bank of Mangaldan,Rural Bank,,PENDING_CS03
+SB-040,Rural Bank of Rosario,Rural Bank,,PENDING_CS03
+SB-041,Security Bank,Universal Bank,,PENDING_CS03
+SB-042,Summit Bank,Rural Bank,,PENDING_CS03
+SB-043,UnionBank,Universal Bank,,PENDING_CS03
+SB-044,GoTyme Bank Corporation,Digital Bank,,PENDING_CS03
+SB-045,"Maya Bank, Inc.",Digital Bank,,PENDING_CS03
+SB-046,"Overseas Filipino Bank, Inc.",Digital Bank,,PENDING_CS03
+SB-047,"Tonik Digital Bank, Inc.",Digital Bank,,PENDING_CS03
+SB-048,Union Digital Bank,Digital Bank,,PENDING_CS03
+SB-049,"UNObank, Inc.",Digital Bank,,PENDING_CS03

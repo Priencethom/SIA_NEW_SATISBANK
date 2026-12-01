@@ -1,0 +1,11 @@
+<button class="button secondary quick-tour-button" type="button" data-tour-open aria-haspopup="dialog"><i class="ri-compass-3-line" aria-hidden="true"></i>Take a Quick Tour</button>
+<dialog class="ui-dialog ui-tour" data-quick-tour aria-labelledby="tour-title" aria-describedby="tour-description">
+<div class="ui-dialog-heading"><p>Welcome to SatisBank 2.0</p><button class="ui-icon-button" type="button" data-tour-exit aria-label="Close quick tour">&times;</button></div>
+<div class="ui-tour-body" aria-live="polite" aria-atomic="true">
+<p class="ui-tour-step" data-tour-progress>Step 1 of 9</p><span class="ui-tour-icon"><i data-tour-icon class="ri-home-5-line" aria-hidden="true"></i></span>
+<h2 id="tour-title">Dashboard</h2><p id="tour-description">Get an overview of available banking research and recommendations. Missing verified evidence is clearly marked.</p>
+<p data-tour-tip></p>
+</div>
+<div class="ui-tour-controls"><button class="ui-button ui-secondary" type="button" data-tour-exit>Skip</button><button class="ui-button ui-secondary" type="button" data-tour-previous disabled>Previous</button><button class="ui-button" type="button" data-tour-next>Next</button><button class="ui-button" type="button" data-tour-finish hidden>Finish</button></div>
+</dialog>
+<script defer src="{{ url_for('static',filename='js/quick_tour.js') }}"></script>

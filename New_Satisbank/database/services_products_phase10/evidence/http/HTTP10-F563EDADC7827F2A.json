@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.bankcom.com.ph/personal/deposit-accounts/savings/",
+  "Bank_IDs": [
+    "SB-004"
+  ],
+  "Source_Keys": [
+    "P4|S4-F563EDADC782"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "b4d485805f51d8e9ac8467b3f9054ee5aef77c1fd615e5a68bd265f2c125873b"
+  ],
+  "Evidence_ID": "HTTP10-F563EDADC7827F2A",
+  "Access_UTC": "2026-11-29T10:27:39.545705+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bankcom.com.ph/personal/deposit-accounts/savings/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-F563EDADC7827F2A.html",
+  "Archive_SHA256": "c60ec13eea441d1392281fc64023fa4806ba2b4f314970f428f822d32d9c502b",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-F563EDADC7827F2A.txt",
+  "Text_SHA256": "4f50adaa2cb3941ff69892e0dccb678c415e040a54d5b54c3f3f9e42f7974a65",
+  "Bytes": 85255,
+  "Text_Characters": 9963,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,133 @@
+/* Shared SatisBank tokens and accessible interaction surfaces. Loaded after page CSS. */
+:root {
+  --ui-blue:#0052cc; --ui-slate:#1e293b; --ui-muted:#64748b; --ui-teal:#0f766e;
+  --ui-canvas:#f4f6fa; --ui-white:#fff; --ui-border:#e2e8f0; --ui-radius:16px;
+  --ui-raised:5px 5px 14px #94a3b82e,-4px -4px 10px #ffffffd9;
+  --ui-inset:inset 2px 2px 5px #94a3b826,inset -2px -2px 5px #fff;
+}
+body {font-family:Inter,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;}
+[hidden] {display:none!important;}
+body > .sidebar {position:static;align-self:stretch;height:auto;min-height:100vh;overflow:visible;}
+.main-content > .top-header {position:static;height:auto;min-height:88px;}
+.top-header .header-page-info {min-width:0;}
+.top-header .header-page-info :is(h1,p.dash-eyebrow),.auth-panel .page-heading h2 {font-size:clamp(26px,2.2vw,32px);line-height:1.25;}
+.top-header .header-actions {flex-shrink:0;}
+.main-content :is(h2,.comp-section-heading h2) {font-size:22px;line-height:1.35;}
+.main-content h3 {font-size:17px;line-height:1.4;}
+.main-content :is(h4,h5) {font-size:16px;line-height:1.4;}
+.main-content :is(p,li,dd),.auth-panel :is(p,label,.button,.field input) {font-size:14px;}
+.main-content :is(small,dt,label,figcaption),.auth-panel :is(small,.helper) {font-size:12px;}
+.main-content :is(button,input,select,textarea,[class$="-button"]) {font-size:14px;}
+.main-content :is(.dash-surface,.comp-card,.ana-card,.rec-card,.bp-card,.nb-card,.bm-card,.profile-card,.how-card,.how-subcard,.help-card,.module-card) {
+  background:#fff;border-radius:var(--ui-radius);box-shadow:var(--ui-raised);
+}
+.dashboard-content {--dash-surface:#fff;}
+.dashboard-content :is(.dash-recommendation,.dash-insight) {background:#fff;}
+.main-content :is(.dash-empty,.comp-empty,.ana-empty,.rec-empty,.nb-empty,.profile-empty) {overflow-wrap:anywhere;}
+.main-content :is(.comp-flag,.rec-rank,.profile-client-type,.dash-status) {font-size:12px;}
+.how-it-works-content .how-highlight {background:#fff;border:1px solid var(--ui-border);border-radius:var(--ui-radius);box-shadow:var(--ui-raised);padding:22px;}
+.comparison-content .comp-bank-card-header {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px;}
+.comparison-content .comp-bank-card-header .comp-bank-heading {flex:1 1 180px;min-width:0;align-items:center;}
+.comparison-content .comp-bank-heading > div {min-width:0;}
+.comparison-content .comp-bank-card-header .comp-flag-row {flex:0 1 auto;max-width:100%;margin:0;}
+.comparison-content .comp-bank-heading p {font-size:12px;}
+.comparison-content .comp-bank-card-header .comp-flag {white-space:normal;text-align:left;overflow-wrap:anywhere;}
+.ui-button {display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border:1px solid var(--ui-blue);border-radius:12px;background:var(--ui-blue);color:#fff;font:600 14px/1.4 Inter,Arial,sans-serif;box-shadow:var(--ui-raised);cursor:pointer;text-decoration:none;}
+.ui-button.ui-secondary {background:#fff;border-color:var(--ui-border);color:var(--ui-blue);}
+.ui-icon-button {display:inline-grid;place-items:center;flex:0 0 40px;width:40px;height:40px;border:1px solid var(--ui-border);border-radius:12px;background:#fff;color:var(--ui-slate);font-size:24px;cursor:pointer;}
+:is(.ui-button,.ui-icon-button,.ui-combobox input,.ui-toast button):focus-visible {outline:3px solid var(--ui-blue);outline-offset:3px;}
+.ui-combobox {position:relative;width:100%;min-width:0;}
+.ui-combobox input[role="combobox"] {display:block;width:100%;min-height:44px;padding:11px 36px 11px 13px;border:1px solid var(--ui-border);border-radius:12px;background:var(--ui-canvas);box-shadow:var(--ui-inset);color:var(--ui-slate);font:inherit;font-size:14px;line-height:1.5;text-overflow:ellipsis;}
+.ui-combobox::after {content:"\2304";position:absolute;right:13px;top:10px;color:var(--ui-muted);pointer-events:none;}
+.ui-combobox input:disabled {opacity:.65;cursor:not-allowed;}
+.ui-native-select {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;border:0!important;margin:0!important;clip-path:inset(50%)!important;overflow:hidden!important;white-space:nowrap!important;}
+.ui-combobox-list {position:fixed;z-index:2000;margin:0;padding:5px;list-style:none;max-height:250px;overflow-y:auto;overscroll-behavior:contain;background:#fff;border:1px solid var(--ui-border);border-radius:12px;box-shadow:0 10px 28px #1e293b2b;color:var(--ui-slate);font:14px/1.5 Inter,Arial,sans-serif;}
+.ui-combobox-list [role="option"] {padding:10px 12px;border-radius:8px;cursor:pointer;overflow-wrap:anywhere;}
+.ui-combobox-list [role="option"][data-active] {background:#e8f0ff;outline:2px solid var(--ui-blue);outline-offset:-2px;}
+.ui-combobox-list [role="option"][aria-selected="true"] {font-weight:700;color:var(--ui-blue);}
+.ui-combobox-list [aria-disabled="true"] {color:var(--ui-muted);cursor:not-allowed;}
+.ui-combobox-empty {padding:12px;color:var(--ui-muted);}
+.ui-toasts {position:fixed;top:16px;right:16px;z-index:5000;display:flex;flex-direction:column;gap:12px;width:min(390px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow-y:auto;pointer-events:none;padding:4px;}
+.ui-toast {--toast-color:var(--ui-blue);display:flex;align-items:flex-start;gap:10px;padding:15px;background:#fff;border:1px solid var(--ui-border);border-left:4px solid var(--toast-color);border-radius:12px;box-shadow:0 8px 24px #1e293b24;pointer-events:auto;color:var(--ui-slate);}
+.ui-toast-success {--toast-color:#0f766e;}
+.ui-toast-error {--toast-color:#b91c1c;}
+.ui-toast-warning {--toast-color:#a16207;}
+.ui-toast > i {color:var(--toast-color);font-size:22px;}
+.ui-toast p {flex:1;min-width:0;margin:0;font-size:14px;overflow-wrap:anywhere;}
+.ui-toast button {flex:0 0 30px;background:transparent;border:0;color:var(--ui-muted);font-size:22px;line-height:1;min-height:30px;cursor:pointer;}
+.ui-dialog {box-sizing:border-box;margin:auto;width:min(760px,calc(100vw - 28px));max-width:none;max-height:calc(100dvh - 28px);overflow-y:auto;overscroll-behavior:contain;padding:26px;border:1px solid var(--ui-border);border-radius:20px;background:#fff;color:var(--ui-slate);box-shadow:0 20px 70px #0f172a40;font:15px/1.6 Inter,Arial,sans-serif;}
+.ui-dialog::backdrop {background:#0f172a66;}
+.ui-dialog-heading {display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:22px;}
+.ui-dialog h2 {font-size:24px;margin:0;}
+.ui-dialog p {font-size:14px;}
+.ui-dialog-heading p {margin:8px 0 0;color:var(--ui-muted);}
+.ui-dialog-footer {display:flex;justify-content:flex-end;gap:12px;margin-top:18px;}
+.ui-dialog-status {color:var(--ui-muted);margin-top:12px;}
+.ui-dialog-status[data-error] {color:#b91c1c;}
+body:has(dialog[open]) {overflow:hidden;}
+.ui-questionnaire {--primary:var(--ui-blue);--muted:var(--ui-muted);--border:var(--ui-border);max-width:none;}
+.ui-questionnaire form {padding:0;box-shadow:none;background:#fff;border:0;}
+.ui-questionnaire fieldset {border:0;margin:0 0 18px;min-width:0;}
+.ui-questionnaire legend {font-size:18px;font-weight:700;margin:10px 0;}
+.ui-questionnaire .question {font-size:16px;}
+.ui-questionnaire .choice-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.ui-questionnaire .choice {display:flex;align-items:center;gap:10px;min-height:46px;padding:12px;border:1px solid var(--ui-border);border-radius:12px;background:#fff;font-size:14px;cursor:pointer;}
+.ui-questionnaire .choice:has(input:checked) {background:#e8f0ff;border-color:var(--ui-blue);}
+.ui-questionnaire .choice input {width:16px;height:16px;flex:0 0 16px;accent-color:var(--ui-blue);}
+.ui-questionnaire .bank-options {display:grid;gap:8px;max-height:240px;overflow-y:auto;margin:12px 0;}
+.ui-questionnaire .rating {display:grid;grid-template-columns:repeat(5,1fr);gap:8px;}
+.ui-questionnaire .rating .choice {justify-content:center;padding:10px 4px;}
+.ui-questionnaire .input-wrap input {width:100%;padding:12px;border:1px solid var(--ui-border);border-radius:12px;background:var(--ui-canvas);font-size:14px;}
+.ui-questionnaire .helper {font-size:13px;color:var(--ui-muted);margin:10px 0;}
+.ui-questionnaire .step-indicators {display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:12px;margin:8px 0 20px;}
+.ui-questionnaire progress {width:100%;height:8px;accent-color:var(--ui-blue);}
+.ui-questionnaire .wizard-actions {display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;}
+.ui-questionnaire .button {display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border:1px solid var(--ui-border);border-radius:12px;background:var(--ui-blue);color:#fff;font-size:14px;cursor:pointer;}
+.ui-questionnaire .button.secondary {background:#fff;color:var(--ui-blue);}
+.ui-questionnaire .error,.ui-questionnaire .alert.error {color:#b91c1c;}
+.ui-questionnaire .alert {padding:12px;border:1px solid #fecaca;border-radius:12px;background:#fff7f7;}
+.ui-questionnaire #review {margin-top:20px;overflow-wrap:anywhere;}
+.ui-questionnaire #review dt {font-weight:700;margin-top:10px;}
+.ui-questionnaire .sr-only {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+.ui-importance {display:inline-flex;align-items:center;gap:4px;font-size:20px;white-space:nowrap;line-height:1.5;}
+.ui-importance [data-active="true"] {color:#b77900;}
+.ui-importance [data-active="false"] {color:#cbd5e1;}
+.ui-tour {width:min(620px,calc(100vw - 28px));}
+.ui-tour-icon {display:grid;place-items:center;width:64px;height:64px;margin-bottom:18px;border-radius:18px;color:var(--ui-blue);background:#fff;box-shadow:var(--ui-raised);font-size:32px;}
+.ui-tour-step {font-size:13px;color:var(--ui-muted);margin-bottom:8px;}
+.ui-tour-body {min-height:150px;}
+.ui-tour-controls {display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;justify-content:flex-end;}
+.auth-panel .quick-tour-button {width:100%;margin-top:12px;}
+@media(max-width:800px) {
+ body > .sidebar {min-height:0;height:auto;flex-basis:auto;}
+ .main-content > .top-header {flex-wrap:wrap;gap:12px;padding:16px;}
+ .main-content > .top-header .header-page-info {flex:1 1 180px;}
+ .ui-dialog {padding:20px;}
+}
+@media(max-width:440px) {
+ .ui-questionnaire .choice-grid {grid-template-columns:1fr;}
+ .main-content h2 {font-size:20px;}
+ .ui-dialog {padding:16px;}
+ .ui-tour-controls .ui-button {flex:1 1 auto;}
+}
+@media(prefers-reduced-motion:reduce) {
+ .ui-combobox-list,.ui-toast,.ui-dialog {scroll-behavior:auto;}
+}
+
+/* Approved private profile-picture editor; existing profile layout remains in place. */
+.profile-picture {display:inline-flex;align-items:center;justify-content:center;flex:0 0 72px;width:72px;height:72px;margin:8px 0 16px;}
+.profile-photo {width:72px;height:72px;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:var(--ui-raised);}
+.profile-picture .profile-initials {margin:0;width:72px;height:72px;flex-basis:72px;}
+.profile-photo-editor {display:flex;align-items:center;gap:20px;min-width:0;margin:18px 0;}
+.profile-photo-editor .profile-field {flex:1;min-width:0;}
+.profile-photo-editor input[type=file] {max-width:100%;width:100%;font-size:14px;}
+@media(max-width:440px){.profile-photo-editor{align-items:flex-start;flex-direction:column;gap:6px;}}
+
+/* Supporting text uses one readable minimum across existing module-specific styles. */
+.main-content > [class$="-content"] :is(small,figcaption,dt,label,[class$="-footnote"],[class$="-note"],[class$="-muted"],[class$="-subtitle"],[class$="-scope"],[class$="-tag"],[class$="-label"],[class$="-meta"],[class$="-legend"],[class$="-hint"],.comp-selector-save,.ana-context,.ana-demo-control,.rec-notices,.bp-eyebrow,.bp-research-context,.bp-details-label,.nb-privacy,.nb-address,.nb-locality,.nb-rating,.how-comparison span,.ana-histogram-column > span) {font-size:12px;}
+.main-content > [class$="-content"] :is(.ana-kpi,.ana-filter-footer,.ana-rating-card,.rec-filter-footer,.rec-bank-title,.nb-filter-footer) p,
+.main-content > [class$="-content"] .comp-match-values span,
+.main-content > [class$="-content"] label > span,
+.main-content > [class$="-content"] table thead th {font-size:12px;}
+.main-content :is(.notification-counter,.notification-time,.notification-read-status) {font-size:12px;}
+.auth-panel :is(.divider,.step-indicators),.brand-footer {font-size:12px;}

@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bpi.com.ph/personal/bank/savings-accounts",
+  "Bank_IDs": [
+    "SB-009"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-F8F6B2B3CFBB550E",
+  "Access_UTC": "2026-11-29T10:27:38.123101+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bpi.com.ph/personal/bank/savings-accounts",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sat, 28 Nov 2026 17:48:20 GMT",
+  "HTTP_ETag": "\"4e1b4-66159c8426f18\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-F8F6B2B3CFBB550E.html",
+  "Archive_SHA256": "4c44c784d7e1502b7b94f39203ef026c9340c27bb9b252eb53793ecaabfbe454",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-F8F6B2B3CFBB550E.txt",
+  "Text_SHA256": "7fef9068d703cc879b49ce4331824ae239644f048c7b084cde353ed5fb0ab455",
+  "Bytes": 319924,
+  "Text_Characters": 8341,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

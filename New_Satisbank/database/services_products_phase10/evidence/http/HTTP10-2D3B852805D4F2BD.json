@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.ficobank.com/",
+  "Bank_IDs": [
+    "SB-017"
+  ],
+  "Source_Keys": [
+    "P3|SRC-2D3B852805D4"
+  ],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "0bf06233d32eccd5d5febb6b8c078bf831ff2e981d8a6640677de118d592c5ce"
+  ],
+  "Evidence_ID": "HTTP10-2D3B852805D4F2BD",
+  "Access_UTC": "2026-11-29T10:28:09.517806+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ficobank.com/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-2D3B852805D4F2BD.html",
+  "Archive_SHA256": "0bf06233d32eccd5d5febb6b8c078bf831ff2e981d8a6640677de118d592c5ce",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-2D3B852805D4F2BD.txt",
+  "Text_SHA256": "3cf1b557f8b3342d5bc4359ba1f93a0558146102eb2d8cad305bcdc48a24c83f",
+  "Bytes": 32613,
+  "Text_Characters": 2482,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.maya.ph/stories/the-main-differences-between-a-savings-account-and-a-time-deposit-account",
+  "Bank_IDs": [
+    "SB-045"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-D62B77BB4EF4909C",
+  "Access_UTC": "2026-11-29T10:27:40.818945+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.maya.ph/stories/the-main-differences-between-a-savings-account-and-a-time-deposit-account",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Thu, 12 Nov 2026 00:31:36 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-D62B77BB4EF4909C.html",
+  "Archive_SHA256": "44671559818c6138bd14a17543cb16e63c476f1adc4b91cf15256ce053154467",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-D62B77BB4EF4909C.txt",
+  "Text_SHA256": "3bc1841ae64ad8739fc272fe4ccc0f80ab826c6d6433c2fb7b6554159150de3e",
+  "Bytes": 113874,
+  "Text_Characters": 9743,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

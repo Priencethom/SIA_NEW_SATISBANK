@@ -1,0 +1,8 @@
+﻿issue,records,action
+Unresolved coordinates,64,Keep searchable; exclude from map and distance
+Street-view camera positions,4,Label approximate; demo distance only
+Mall centroid positions,2,Label approximate host mall; demo distance only
+Phone present without dedicated source URL,65,"Retain inherited value, confirm before calling"
+Hours present without dedicated source URL,4,"Retain inherited value, confirm before visit"
+Missing branch-specific hours,108,Do not substitute network hours as verified branch hours
+Master banks with no branch rows,15,"Coverage gap, not proof no branches exist"

@@ -1,0 +1,437 @@
+﻿dataset,a_original_id,bank_id,final_canonical_id,final_product_id,decision,reason
+Product Catalog,PRD-0006,SB-023,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0007,SB-009,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0008,SB-009,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0012,SB-026,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0021,SB-041,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0039,SB-048,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0051,SB-004,,,Review,Possible aliases: PRD-0270
+Product Catalog,PRD-0058,SB-007,,,Review,Possible aliases: PRD-0492
+Product Catalog,PRD-0064,SB-009,,,Review,Possible aliases: PRD-0292
+Product Catalog,PRD-0068,SB-011,,,Review,Possible aliases: PRD-0499
+Product Catalog,PRD-0072,SB-014,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0083,SB-018,,,Review,Possible aliases: PRD-0147
+Product Catalog,PRD-0084,SB-018,,,Review,Possible aliases: PRD-0148
+Product Catalog,PRD-0085,SB-018,,,Review,Possible aliases: PRD-0149
+Product Catalog,PRD-0086,SB-018,,,Review,Possible aliases: PRD-0150
+Product Catalog,PRD-0087,SB-018,,,Review,Possible aliases: PRD-0151
+Product Catalog,PRD-0092,SB-020,,,Review,Possible aliases: PRD-0540
+Product Catalog,PRD-0101,SB-022,,,Review,Possible aliases: PRD-0560
+Product Catalog,PRD-0107,SB-022,,,Review,Possible aliases: PRD-0565
+Product Catalog,PRD-0120,SB-028,,,Review,"Possible aliases: PRD-0237, PRD-0238"
+Product Catalog,PRD-0131,SB-034,,,Review,Possible aliases: PRD-0208
+Product Catalog,PRD-0153,SB-040,,,Review,Possible aliases: PRD-A-0152
+Product Catalog,PRD-0155,SB-040,,,Review,Possible aliases: PRD-A-0152
+Product Catalog,PRD-0179,SB-025,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0180,SB-025,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0181,SB-025,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0182,SB-025,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0183,SB-025,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0184,SB-025,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0185,SB-025,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0199,SB-006,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0203,SB-007,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0204,SB-047,,,Audit only,Distinct supported name not established
+Product Catalog,PRD-0205,SB-049,,,Audit only,Distinct supported name not established
+Loan Product Details,LN-0001,SB-002,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0002,SB-002,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0003,SB-002,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0005,SB-002,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0006,SB-004,,PRD-0026,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0007,SB-004,,PRD-0276,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0008,SB-004,,PRD-0277,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0014,SB-006,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0016,SB-007,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0017,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0018,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0023,SB-011,,PRD-0512,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0026,SB-011,,PRD-0511,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0029,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0030,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0031,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0032,SB-013,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0033,SB-013,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0034,SB-013,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0035,SB-013,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0036,SB-016,,PRD-0331,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0037,SB-016,,PRD-0332,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0038,SB-016,,PRD-0333,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0040,SB-017,,PRD-0185,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0041,SB-017,,PRD-0178,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0042,SB-017,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0043,SB-020,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0044,SB-020,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0045,SB-020,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0046,SB-021,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0047,SB-021,,PRD-0408,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0048,SB-021,,PRD-0410,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0049,SB-022,,PRD-0569,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0051,SB-023,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0052,SB-023,,PRD-0357,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0053,SB-023,,PRD-0356,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0056,SB-028,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0057,SB-029,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0058,SB-029,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0060,SB-029,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0062,SB-031,,PRD-0017,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0063,SB-031,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0070,SB-002,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0071,SB-002,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0072,SB-002,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0073,SB-005,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0074,SB-006,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0075,SB-006,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0076,SB-007,,PRD-0487,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0077,SB-007,,PRD-0489,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0078,SB-007,,PRD-0488,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0079,SB-007,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0080,SB-007,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0081,SB-008,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0082,SB-008,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0083,SB-008,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0084,SB-008,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0085,SB-008,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0086,SB-008,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0087,SB-008,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0088,SB-008,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0089,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0090,SB-009,,PRD-0682,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0091,SB-014,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0092,SB-014,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0093,SB-015,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0094,SB-015,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0095,SB-015,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0096,SB-015,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0097,SB-015,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0098,SB-015,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0099,SB-016,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0100,SB-016,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0101,SB-017,,PRD-0184,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0102,SB-018,,PRD-0165,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0103,SB-018,,PRD-0166,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0104,SB-018,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0105,SB-018,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0106,SB-018,,PRD-0163,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0107,SB-018,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0108,SB-019,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0109,SB-019,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0110,SB-019,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0111,SB-019,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0112,SB-019,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0113,SB-020,,PRD-0551,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0114,SB-021,,PRD-0412,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0115,SB-021,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0116,SB-021,,PRD-0407,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0117,SB-021,,PRD-0406,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0118,SB-021,,PRD-0409,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0119,SB-021,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0120,SB-022,,PRD-0567,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0121,SB-023,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0122,SB-023,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0123,SB-024,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0124,SB-025,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0125,SB-025,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0126,SB-026,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0127,SB-026,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0128,SB-026,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0129,SB-028,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0130,SB-028,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0131,SB-028,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0132,SB-028,,PRD-0250,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0133,SB-028,,PRD-0251,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0134,SB-028,,PRD-0253,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0135,SB-028,,PRD-0246,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0136,SB-028,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0137,SB-028,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0138,SB-031,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0139,SB-034,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0140,SB-034,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0141,SB-034,,PRD-0212,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0142,SB-034,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0143,SB-034,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0148,SB-040,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0149,SB-040,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0150,SB-040,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0151,SB-040,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0152,SB-040,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0153,SB-040,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0154,SB-041,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0155,SB-041,,PRD-0657,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0156,SB-041,,PRD-0658,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0157,SB-041,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0158,SB-041,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0159,SB-043,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0160,SB-043,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0161,SB-043,,PRD-0662,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0162,SB-043,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0163,SB-043,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0164,SB-044,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0165,SB-045,,PRD-0697,Review,Same-product observations in B; differing granularity/terms retained for review
+Loan Product Details,LN-0166,SB-047,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0167,SB-048,,,Review,No unique exact named product mapping; original evidence retained
+Loan Product Details,LN-0168,SB-049,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0363,SB-028,,PRD-0236,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0364,SB-028,,PRD-0237,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0365,SB-028,,PRD-0238,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0366,SB-028,,,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0368,SB-028,,PRD-0240,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0369,SB-028,,PRD-0240,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0370,SB-028,,PRD-0240,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0371,SB-028,,PRD-0241,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0372,SB-028,,PRD-0241,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0373,SB-028,,PRD-0241,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0374,SB-028,,PRD-0241,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0375,SB-028,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0377,SB-028,,PRD-0243,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0378,SB-018,,,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0379,SB-018,,,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0380,SB-018,,,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0381,SB-018,,,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0382,SB-018,,PRD-0154,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0383,SB-021,,PRD-0395,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0384,SB-021,,PRD-0396,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0385,SB-030,,PRD-0446,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0386,SB-030,,PRD-0447,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0387,SB-030,,PRD-0447,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0388,SB-030,,PRD-0447,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0389,SB-030,,PRD-0447,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0390,SB-030,,PRD-0447,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0394,SB-007,,PRD-0486,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0395,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0396,SB-023,,PRD-0004,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0397,SB-016,,PRD-0308,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0404,SB-031,,PRD-0715,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0405,SB-031,,PRD-0715,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0406,SB-031,,PRD-0715,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0407,SB-031,,PRD-0715,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0408,SB-031,,PRD-0715,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0409,SB-031,,PRD-0715,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0410,SB-031,,PRD-0715,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0411,SB-031,,PRD-0715,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0412,SB-046,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0413,SB-046,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0414,SB-046,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0415,SB-046,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0416,SB-046,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0417,SB-046,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0418,SB-046,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0419,SB-046,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0420,SB-047,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0421,SB-047,,PRD-0705,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0422,SB-047,,PRD-0706,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0423,SB-047,,PRD-0706,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0424,SB-047,,PRD-0036,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0425,SB-047,,PRD-0036,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0426,SB-047,,PRD-0036,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0427,SB-047,,PRD-0036,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0428,SB-047,,PRD-0036,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0429,SB-047,,PRD-0036,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0430,SB-047,,PRD-0036,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0431,SB-047,,PRD-0036,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0432,SB-047,,PRD-0036,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0433,SB-047,,PRD-0036,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0434,SB-045,,PRD-0032,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0435,SB-045,,PRD-0032,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0436,SB-045,,PRD-0034,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0437,SB-045,,PRD-0697,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0438,SB-045,,PRD-0697,Review,Same-product observations in B; differing granularity/terms retained for review
+Interest Rates,RT-0439,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0440,SB-041,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0441,SB-041,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0443,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0444,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0445,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0446,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0447,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0448,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0449,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0450,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0451,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0452,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0453,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0454,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0455,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0456,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0457,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0458,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0459,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0460,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0461,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0462,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0463,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0464,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0465,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0466,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0467,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0468,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0469,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0470,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0471,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0472,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Interest Rates,RT-0473,SB-015,,,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0474,SB-017,,PRD-0171,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0475,SB-038,,PRD-A-0133,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0476,SB-039,,PRD-A-0137,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0477,SB-040,,,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0478,SB-027,,,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0479,SB-004,,,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0480,SB-014,,,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0481,SB-029,,,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0482,SB-049,,PRD-0042,Audit only,Not sufficiently supported for canonical supplement
+Interest Rates,RT-0483,SB-049,,PRD-0042,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0097,SB-007,,PRD-0486,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0098,SB-007,,PRD-0486,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0099,SB-007,,PRD-0486,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0100,SB-007,,PRD-0486,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0101,SB-009,,PRD-0007,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0102,SB-009,,PRD-0282,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0103,SB-009,,PRD-0283,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0104,SB-009,,PRD-0284,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0105,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0106,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0107,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0108,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0109,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0110,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0111,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0113,SB-023,,PRD-0004,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0114,SB-023,,PRD-0347,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0116,SB-023,,PRD-0005,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0117,SB-023,,PRD-0005,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0118,SB-041,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0119,SB-041,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0120,SB-041,,PRD-0651,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0121,SB-041,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0122,SB-041,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0123,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0124,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0125,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0126,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0127,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0128,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0129,SB-016,,PRD-0308,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0130,SB-016,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0131,SB-016,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0132,SB-016,,PRD-0310,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0133,SB-016,,PRD-0311,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0134,SB-016,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0135,SB-016,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0136,SB-016,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0137,SB-004,,PRD-0269,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0138,SB-004,,PRD-0270,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0139,SB-004,,PRD-0271,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0140,SB-028,,PRD-0232,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0141,SB-028,,PRD-0233,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0142,SB-028,,PRD-0234,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0143,SB-028,,PRD-0235,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0145,SB-028,,PRD-0237,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0146,SB-028,,PRD-0238,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0147,SB-028,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0148,SB-028,,PRD-0240,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0150,SB-028,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0151,SB-018,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0152,SB-018,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0153,SB-018,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0154,SB-018,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0155,SB-018,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0156,SB-018,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0157,SB-018,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0158,SB-018,,PRD-0154,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0162,SB-038,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0163,SB-038,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0164,SB-038,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0169,SB-021,,PRD-0397,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0170,SB-021,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0171,SB-021,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0172,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0173,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0174,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0175,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0176,SB-027,,PRD-0600,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0177,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0178,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0179,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0180,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0181,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0182,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0183,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0184,SB-029,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0185,SB-029,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0186,SB-029,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0187,SB-029,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0188,SB-031,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0190,SB-022,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0191,SB-022,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0193,SB-045,,PRD-0032,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0194,SB-045,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0197,SB-049,,PRD-0042,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0198,SB-011,,PRD-0502,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0199,SB-034,,PRD-0203,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0200,SB-008,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0201,SB-014,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0202,SB-043,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0204,SB-047,,PRD-0704,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0205,SB-047,,PRD-0704,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0206,SB-047,,PRD-0704,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0207,SB-047,,PRD-0704,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0208,SB-047,,PRD-0704,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0209,SB-047,,PRD-0704,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0210,SB-047,,PRD-0704,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0211,SB-047,,PRD-0704,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0212,SB-047,,PRD-0704,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0213,SB-047,,PRD-0704,Review,Same-product observations in B; differing granularity/terms retained for review
+Fees and Balances,FEE-0214,SB-002,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0215,SB-002,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0216,SB-004,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0217,SB-004,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0218,SB-007,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0219,SB-007,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0220,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0221,SB-009,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0222,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0223,SB-012,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0224,SB-016,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0225,SB-016,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0226,SB-020,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0227,SB-020,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0228,SB-023,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0229,SB-023,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0230,SB-026,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0231,SB-026,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0232,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0233,SB-027,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0234,SB-031,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0235,SB-031,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0236,SB-041,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0237,SB-041,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0238,SB-043,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0239,SB-043,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0240,SB-011,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0241,SB-011,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0242,SB-013,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0243,SB-013,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0244,SB-021,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0245,SB-021,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0246,SB-029,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0247,SB-029,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0248,SB-006,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0249,SB-030,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0250,SB-034,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0251,SB-022,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0252,SB-022,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0253,SB-048,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0254,SB-048,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0255,SB-044,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0256,SB-044,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0257,SB-049,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0258,SB-049,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0259,SB-045,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0260,SB-045,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0261,SB-039,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0262,SB-028,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0263,SB-044,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0264,SB-015,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0265,SB-015,,,Review,No unique exact named product mapping; original evidence retained
+Fees and Balances,FEE-0266,SB-017,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0267,SB-017,,,Audit only,Not sufficiently supported for canonical supplement
+Fees and Balances,FEE-0268,SB-023,,,Review,No unique exact named product mapping; original evidence retained

@@ -1,0 +1,693 @@
+Internal Error ()
+citeturn120view0 [wordlim: 200] Source: open({"ref_id":"https://www.securitybank.com/?p=4690117","lineno":null}); 
+Failed to fetch https://www.securitybank.com/?p=4690117: Cache miss--------------------------------------------------------------------------------
+Save More with a Time Deposit Account | RCBC (https://www.rcbc.com/rcbc-time-deposit)
+citeturn120view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.rcbc.com/rcbc-time-deposit","lineno":null}); Total lines: 825
+L0: 【0†Image†www.facebook.com】 【1†Image†www.facebook.com】 【2†iframe†www.googletagmanager.com】
+L1: #### Advisory
+L2: 
+L3:   * 【3†Personal】
+L4:     * 【3†Bank with us】
+L5:       * 【4†RCBC Pulz】
+L6:       * 【5†Online Account Opening】
+L7:       * 【6†RCBC Assist Online】
+L8:       * 【7†ATMGo】
+L9:       * 【8†Track Your Transfer】
+L10:     * 【3†Deposits】
+L11:       * 【9†Savings Accounts】
+L12:       * 【10†Checking Accounts】
+L13:       * 【11†Time Deposit】
+L14:       * 【12†Foreign Currency】
+L15:     * 【3†Loans】
+L16:       * 【13†Home Loans】
+L17:       * 【14†Auto Loans】
+L18:       * 【15†Personal Loans】
+L19:     * 【3†Investments】
+L20:       * 【16†RCBC Trust Corporation Homepage】
+L21:       * 【17†UITF】
+L22:       * 【18†Corporate Trust】
+L23:       * 【19†Estate Planning】
+L24:       * 【20†Fixed Income Securities】
+L25:     * 【3†Cards】
+L26:       * 【21†RCBC Credit Cards†rcbccredit.com】
+L27:       * 【22†MyDebit】
+L28:       * 【23†YGC Rewards Plus】
+L29:     * 【3†Insurance】
+L30:       * 【24†Sun Life GREPA】
+L31:       * 【25†Malayan Insurance】
+L32:     * 【3†Global Filipino Products】
+L33:       * 【26†Remit】
+L34:       * 【27†Remittance Inquiry†rcbctelemoney.rcbc.com.ph】
+L35:       * 【28†International Network】
+L36:     * 【3†Acquired Assets】
+L37:       * 【29†RCBC Properties For Sale】
+L38:       * 【30†RCBC Cars for Sale】
+L39:   * 【3†Corporate】
+L40: 
+L41:     * 【3†Accounts】
+L42:       * 【31†Savings】
+L43:       * 【32†Checking】
+L44:     * 【3†Loans】
+L45:       * 【33†Corporate Loans】
+L46:       * 【34†Corporate Salary Loan】
+L47:     * 【3†Cash Management】
+L48:       * 【35†Receivables Services】
+L49:       * 【36†Disbursement Solutions】
+L50:     * 【3†Investments】
+L51:       * 【17†UITF】
+L52:       * 【20†Fixed Income Securities】
+L53:     * 【3†Online Services】
+L54:       * 【37†RCBC Online Corporate†rcbconline-corporate.com】
+L55:     * 【3†Other Services】
+L56:       * 【38†Other Corporate Services】
+L57: 
+L58:   * 【3†Premium Banking】
+L59:     * 【3†Hexagon Club】
+L60:       * 【39†Hexagon Club】
+L61:       * 【40†Hexagon Club Privilege】
+L62:       * 【41†Hexagon Club Priority】
+L63:       * 【42†Hexagon Club Family】
+L64:       * 【43†Hexagon Club Prestige】
+L65:     * 【3†Wealth Management】
+L66:       * 【44†RCBC Wealth】
+L67: 
+L68:   * 【3†About Us】
+L69: 
+L70:     * 【3†About RCBC】
+L71:       * 【45†Our Company】
+L72:       * 【46†Sustainability】
+L73:       * 【47†Inclusive Finance】
+L74:       * 【48†Corporate Governance】
+L75:       * 【49†Investor Relations】
+L76:       * 【50†Company Disclosures】
+L77:       * 【51†Newsroom】
+L78:   * 【52†Branch & ATM Finder】
+L79: 
+L80:   * 【3†Personal】
+L81:     * 【3†Bank with us】
+L82:       * 【4†RCBC Pulz】
+L83:       * 【5†Online Account Opening】
+L84:       * 【6†RCBC Assist Online】
+L85:       * 【7†ATMGo】
+L86:       * 【8†Track Your Transfer】
+L87:     * 【3†Deposits】
+L88:       * 【9†Savings Accounts】
+L89:       * 【10†Checking Accounts】
+L90:       * 【11†Time Deposit】
+L91:       * 【12†Foreign Currency】
+L92:     * 【3†Loans】
+L93:       * 【13†Home Loans】
+L94:       * 【14†Auto Loans】
+L95:       * 【15†Personal Loans】
+L96:     * 【3†Investments】
+L97:       * 【16†RCBC Trust Corporation Homepage】
+L98:       * 【17†UITF】
+L99:       * 【18†Corporate Trust】
+L100:       * 【19†Estate Planning】
+L101:       * 【20†Fixed Income Securities】
+L102:     * 【3†Cards】
+L103:       * 【21†RCBC Credit Cards†rcbccredit.com】
+L104:       * 【22†MyDebit】
+L105:       * 【23†YGC Rewards Plus】
+L106:     * 【3†Insurance】
+L107:       * 【24†Sun Life GREPA】
+L108:       * 【25†Malayan Insurance】
+L109:     * 【3†Global Filipino Products】
+L110:       * 【26†Remit】
+L111:       * 【27†Remittance Inquiry†rcbctelemoney.rcbc.com.ph】
+L112:       * 【28†International Network】
+L113:     * 【3†Acquired Assets】
+L114:       * 【29†RCBC Properties For Sale】
+L115:       * 【30†RCBC Cars for Sale】
+L116:   * 【3†Corporate】
+L117: 
+L118:     * 【3†Accounts】
+L119:       * 【31†Savings】
+L120:       * 【32†Checking】
+L121:     * 【3†Loans】
+L122:       * 【33†Corporate Loans】
+L123:       * 【34†Corporate Salary Loan】
+L124:     * 【3†Cash Management】
+L125:       * 【35†Receivables Services】
+L126:       * 【36†Disbursement Solutions】
+L127:     * 【3†Investments】
+L128:       * 【17†UITF】
+L129:       * 【20†Fixed Income Securities】
+L130:     * 【3†Online Services】
+L131:       * 【37†RCBC Online Corporate†rcbconline-corporate.com】
+L132:     * 【3†Other Services】
+L133:       * 【38†Other Corporate Services】
+L134: 
+L135:   * 【3†Premium Banking】
+L136:     * 【3†Hexagon Club】
+L137:       * 【39†Hexagon Club】
+L138:       * 【40†Hexagon Club Privilege】
+L139:       * 【41†Hexagon Club Priority】
+L140:       * 【42†Hexagon Club Family】
+L141:       * 【43†Hexagon Club Prestige】
+L142:     * 【3†Wealth Management】
+L143:       * 【44†RCBC Wealth】
+L144: 
+L145:   * 【3†About Us】
+L146: 
+L147:     * 【3†About RCBC】
+L148:       * 【45†Our Company】
+L149:       * 【46†Sustainability】
+L150:       * 【47†Inclusive Finance】
+L151:       * 【48†Corporate Governance】
+L152:       * 【49†Investor Relations】
+L153:       * 【50†Company Disclosures】
+L154:       * 【51†Newsroom】
+L155:   * 【52†Branch & ATM Finder】
+L156: 
+L157: Search
+L158: 
+L159: [Input: How can we help you?]
+L160: 
+L161: No Results Found
+L162: 
+L163: Log In
+L164: 
+L165:   * Personal
+L166:   * 【53†Personal Online Banking†www.rcbconlinebanking.com】
+L167:   * 【54†RCBC Assist Online†assist.rcbc.com】
+L168:   * Corporate
+L169:   * 【55†Corporate Online Banking†rcbconline-corporate.com】
+L170: ## Increase your earnings with RCBC Time Deposit!
+L171: 
+L172: RCBC's time deposit is a secure, high-interest option for savers looking to grow their funds reliably. Open yours online and enjoy competitive time deposit interest rates in the Philippines for a hassle-free way to save smarter.
+L173: 
+L174:   * 【56†Image: Revamp-rcbc-competitive-interest-rateicon】
+L175: 
+L176: Competitive Interest Rates
+L177: 
+L178: Ensure your savings grow faster
+L179: 
+L180:   * 【57†Image: Revamp-rcbc-flexible-maturity-terms-icon】
+L181: 
+L182: Flexible Maturity Terms
+L183: Fit your financial goals with flexible tenure options.
+L184: 
+L185:   * 【58†Image: Revamp-rcbc-guaranteed-returns-icon】
+L186: 
+L187: Guaranteed Returns
+L188: 
+L189: Acquire a safe investment opportunity with high interest rates.
+L190: 
+L191:   * 【59†Image: Revamp-rcbc-secure-convenient-icon】
+L192: 
+L193: Secure and Convenient
+L194: 
+L195: Experience convenience and security with the option to open time deposits online.
+--------------------------------------------------------------------------------
+AUB • Deposit Products • Time Deposit (https://www.aub.com.ph/deposit/timeDeposit)
+citeturn120view2 [wordlim: 200] Crawled: 3 days ago; Content type: text/html; Source: open({"ref_id":"https://www.aub.com.ph/deposit/timeDeposit","lineno":null}); Total lines: 245
+L0: 【0†iframe†www.googletagmanager.com】
+L1: 
+L2: 【1†Branches】 |  【2†FAQ】 |  【3†Contact US】
+L3: 
+L4: FOREX RATES |  UITF NAVPU |  ONLINE BANKING
+L5: 
+L6:   * 【1†Branches】  |  【2†FAQ】  |  【3†Contact US】
+L7:   * 【4†About Us】
+L8:     * About Us
+L9: 
+L10: * * *
+L11: 
+L12: 【5†Our Business】 【6†Our Company】 【1†Branches and ATMs】 【7†Investor Relations】 【8†Branch Disclosures】
+L13: 
+L14:   * Online Banking | Login |  Security
+L15:   * Enroll Now!
+L16:   * Forex Rates |  UITF NAVPU
+L17:   * 【4†Other Services】
+L18:     * Other Services
+L19: 
+L20: * * *
+L21: 【9†Remittance】 【10†Trade Financing】 【11†Properties for Sale】 【12†AUB Leasing】 【13†ADA Facility】 【14†AUB PayMate†online.aub.ph】 【15†InstaPay】 【16†PESONet】 【17†QRPh】 Online & Mobile Guide
+L22:   * 【4†Services Login】
+L23:     * Services Login
+L24: 
+L25: * * *
+L26: 
+L27: GintongHatid/Remittance RediMoney/Card Inquiry HRIS Check Banker E-Gov
+L28: 
+L29:   * 【4†About Us】
+L30:     * About Us
+L31: 
+L32: * * *
+L33: 
+L34: 【5†Our Business】 【6†Our Company】 【1†Branches and ATMs】 【7†Investor Relations】 【8†Branch Disclosures】
+L35:   * 【4†Other Services】
+L36:     * Other Services
+L37: 
+L38: * * *
+L39: 【9†Remittance】 【10†Trade Financing】 【11†Properties for Sale】 【12†AUB Leasing】 【13†ADA Facility】 【14†AUB PayMate†online.aub.ph】 【15†InstaPay】 【16†PESONet】 【17†QRPh】 Online & Mobile Guide
+L40:   * 【4†Services Login】
+L41:     * Services Login
+L42: 
+L43: * * *
+L44: 
+L45: GintongHatid/Remittance RediMoney/Card Inquiry HRIS Check Banker E-Gov
+L46:   * 【4†Deposits】
+L47:     * Deposits
+L48: 
+L49: * * *
+L50: 
+L51: 【18†Savings Account】 【19†Current Account】 【20†Time Deposit】 【21†Other Currency Accounts】
+L52:   * 【4†Prepaid Accounts】
+L53:     * Prepaid Accounts
+L54: 
+L55: * * *
+L56: 【22†HelloMoney】 【23†Hello Pag-IBIG】
+L57:   * 【4†Loans】
+L58:     * Loans
+L59: 
+L60: * * *
+L61: 
+L62: 【24†Motor Vehicle Loans】 【25†Home Loans】 【26†Salary Loans】 【27†Commercial Loans】
+L63:   * 【4†Investments】
+L64:     * Investments
+L65: 
+L66: * * *
+L67: 
+L68: 【28†Treasury Products】 【29†Trust Products】
+L69:   * 【4†Cash Management】
+L70:     * Cash Management
+L71: 
+L72: * * *
+L73: 
+L74: 【30†BizKit】 【31†Collection Products】 【32†Disbursement Products】 【33†Reconciliation Product】 【34†Terms and Conditions】
+L75:   * 【35†Credit Cards†online.aub.ph】
+L76: 
+L77:   * 【4†About Us】
+L78:     * About Us
+L79: 
+L80: * * *
+L81: 【5†Our Business】 【6†Our Company】 【1†Branches and ATMs】 【7†Investor Relations】 【8†Branch Disclosures】
+L82:   * 【4†Other Services】
+L83:     * Other Services
+L84: 
+L85: * * *
+L86: 
+L87: 【9†Remittance】 【10†Trade Financing】 【11†Properties for Sale】 【12†AUB Leasing】 【13†ADA Facility】 【14†AUB PayMate†online.aub.ph】 【15†InstaPay】 【16†PESONet】 【17†QRPh】 Online & Mobile Guide
+L88:   * 【4†Services Login】
+L89:     * Services Login
+L90: 
+L91: * * *
+L92: 
+L93: GintongHatid/Remittance RediMoney/Card Inquiry HRIS Check Banker E-Gov
+L94:   * 【4†Deposits】
+L95:     * Deposits
+L96: 
+L97: * * *
+L98: 【18†Savings Account】 【19†Current Account】 【20†Time Deposit】 【21†Other Currency Accounts】
+L99:   * 【4†Prepaid Accounts】
+L100:     * Prepaid Accounts
+L101: 
+L102: * * *
+L103: 
+L104: 【22†HelloMoney】 【23†Hello Pag-IBIG】
+L105:   * 【4†Loans】
+L106:     * Loans
+L107: 
+L108: * * *
+L109: 
+L110: 【24†Motor Vehicle Loans】 【25†Home Loans】 【26†Salary Loans】 【27†Commercial Loans】
+L111:   * 【4†Investments】
+L112:     * Investments
+L113: 
+L114: * * *
+L115: 
+L116: 【28†Treasury Products】 【29†Trust Products】
+L117:   * 【4†Cash Management】
+L118:     * Cash Management
+L119: 
+L120: * * *
+L121: 【30†BizKit】 【31†Collection Products】 【32†Disbursement Products】 【33†Reconciliation Product】 【34†Terms and Conditions】
+L122:   * 【35†Credit Cards†online.aub.ph】
+L123: ## Time Deposit
+L124: 
+L125: * * *
+L126: 
+L127: Terms And Conditions
+L128: Fees and Charges
+L129: Data Privacy Consent Form
+L130: 
+L131: ### Preferred Peso Time (Time Deposit)
+L132: #### Description:
+L133:   * Certificate of deposit (in pesos) with the Bank for a fixed period of time, in return for a fixed interest payable at the end of the term.
+L134: Details  | Terms
+L135: --- | ---
+L136: Minimum Placement  | Php 1,000
+L137: Interest Rate  | Based on market rates
+L138: Withholding Tax  | 20%
+L139: Term/Repricing Cycle  | Minimum term is 30 days
+L140: Interest Credited  | At maturity
+L141: Fund Access  | Branch of account renewal, viewing for Internet* and Mobile Banking*
+L142: Transaction Record  | Certificate of Time Deposit
+L143: Deposits are insured by PDIC up to P1,000,000 per depositor.
+L144: Charges/Fees
+L145: ---
+L146: Early Closure (accounts closed within 30 days from opening)  | N.A.
+L147: Below Maintaining Balance  | N.A.
+L148: Inactivity Fee  | N.A.
+L149: Lost Passbook/ATM Card  | N.A.
+L150: Others  | Pre-termination: interest based on prevailing savings rate
+L151: Doc. Stamps Tax: Php1.50 for every Php200 of placed amount
+L152: MAZIMIZE YOUR
+L153: MOBILE BANKING
+L154: EXPERIENCE!
+L155: 
+L156: 【36†Image】
+L157: 
+L158: GET THE
+L159: 
+L160: AUB MOBILE APP NOW!
+L161: 
+L162: 【37†Home】
+L163: 
+L164: 【5†Our Business】
+L165: 
+L166: 【6†Our Company】
+L167: 
+L168: 【1†Branches and ATMs】
+L169: 
+L170: 【7†Investor Relations】
+L171: 
+L172: 【18†Savings Account】
+L173: 
+L174: 【19†Current Account】
+L175: 
+L176: 【20†Time Deposit】
+L177: 
+L178: 【21†Other Currency Accounts】
+L179: 
+L180: 【30†Bizkit Overview】
+L181: 
+L182: HRIS
+L183: 
+L184: Check Banker
+L185: 
+L186: E-Gov
+L187: 
+L188: 【28†Treasury Products】
+L189: 
+L190: 【29†Trust Products】
+L191: 
+L192: 【35†Credit Cards†online.aub.ph】
+L193: 
+L194: 【24†Motor Vehicle Loans】
+L195: 
+L196: 【25†Home Loans】
+L197: 
+L198: 【26†Salary Loans】
+L199: 
+L200: 【27†Commercial Loans】
+L201: 
+L202: 【9†Remittance】
+L203: 【10†Trade Financing】
+L204: 
+L205: 【11†Properties for Sale】
+L206: 
+L207: 【12†AUB Leasing】
+L208: 
+L209: 【13†ADA Facility】
+L210: 
+L211: 【38†AUB PayMate】
+L212: 
+L213: Careers
+L214: 
+L215: References
+L216: 
+L217: FOLOW US ON
+L218: 
+L219: 【39†Image】 【40†Image】 【41†Image】 【42†Image】 【43†Image】
+L220: 
+L221: Asia United Bank. v2.7.3
+L222: Copyright
+L223: 
+L224: Deposits are insured by PDIC up to P1 Million per depositor.
+L225: For inquiries, concerns and complaints, you may contact AUB Customer Care through Customer Service Hotline (632) 8282-8888 or send an email to customercare@aub.com.ph.
+L226: AUB is regulated by the Bangko Sentral ng Pilipinas.
+L227: https://www.bsp.gov.ph/
+L228: 
+L229: A proud member of 【44†Image】
+L230: 
+L231: 【45†Image】
+L232: 
+L233: Deposits are insured by PDIC up to P1 Million per depositor.
+L234: For inquiries, concerns and complaints, you may contact AUB Customer Care through Customer Service Hotline (632) 8282-8888 or send an email to customercare@aub.com.ph.
+L235: AUB is regulated by the Bangko Sentral ng Pilipinas.
+L236: https://www.bsp.gov.ph/
+L237: 
+L238: 【46†Image】
+L239: 
+L240: 【47†Image】
+L241: 
+L242: 【48†Image】
+--------------------------------------------------------------------------------
+Client Advisory / or input heading here (https://www.pnb.com.ph/storage/asset-libraries/vlvOeA1XGMLOBhZfFoKv2TKwK26xuYiqjRduTZE0.pdf)
+citeturn120view3 [wordlim: 200] Crawled: today; Content type: application/pdf; Number of pages: 7; Source: open({"ref_id":"https://www.pnb.com.ph/storage/asset-libraries/vlvOeA1XGMLOBhZfFoKv2TKwK26xuYiqjRduTZE0.pdf","lineno":null}); Total lines: 336
+L0@P0: Updating of Savings and
+L1@P0: Checking Accounts
+L2@P0: Ifyou need further assistance,please contact PNBCustomerCare at
+L3@P0: customercare@pnb.com.ph or call (02)85738888.
+L4@P0: Philippine National Bank (PNB) isregulatedby theBangko Sentralng Pilipinas
+L5@P0: https://www.bsp.gov.ph
+L6@P0: Date Published: June 13, 2025
+L7@P0: Please be advised that we will conduct an update of our
+L8@P0: deposit account products on August 15, 2025.
+L9@P0: Prior to the account update, affected clients will be
+L10@P0: notified through their registered email addresses and
+L11@P0: mobile numbers.
+L12@P0: Rest assured, there will be NO changes in your Account
+L13@P0: Numbers.
+L14@P0: Kindly refer to the table below for the expected changes.
+L15@P0: Please be guided accordingly.
+L16@P0-1: Thank you.Updating of Savings and
+L17@P1: Checking Accounts
+L18@P1: Ifyou need further assistance,please contact PNBCustomerCare at
+L19@P1: customercare@pnb.com.ph or call (02)85738888.
+L20@P1: Philippine National Bank (PNB) isregulatedby theBangko Sentralng Pilipinas
+L21@P1: https://www.bsp.gov.ph
+L22@P1: Date Published: June 13, 2025
+L23@P1: PRODUCT CODE &
+L24@P1: PRODUCT NAME
+L25@P1: FROM TO
+L26@P1: PAYROLL
+L27@P1: CHECKING
+L28@P1: ACCOUNT
+L29@P1: REGULAR
+L30@P1: CHECKING
+L31@P1: INDIVIDUAL
+L32@P1: BUDGET
+L33@P1: CHECKING
+L34@P1: REGULAR CHECKING
+L35@P1: CORPORATE
+L36@P1: CURRENCY
+L37@P1: PHP PHP PHP PHP
+L38@P1: PROOF OF
+L39@P1: DEPOSIT
+L40@P1: Checkbook &
+L41@P1: Debit Card Checkbook Checkbook Checkbook
+L42@P1: INITIAL DEPOSIT
+L43@P1: N/A PHP10,000 PHP5,000 PHP10,000
+L44@P1: MINIMUM
+L45@P1: MAINTAINING
+L46@P1: BALANCE
+L47@P1: N/A PHP10,000 PHP5,000 PHP10,000
+L48@P1: BALANCE TO EARN
+L49@P1: INTEREST
+L50@P1: N/A
+L51@P1: INTEREST RATE N/A
+L52@P1: WITHHOLDING TAX N/A
+L53@P1: MINIMUM
+L54@P1: MAINTAINING
+L55@P1: BALANCE PENALTY
+L56@P1: N/A PHP350 PHP500
+L57@P1: DORMANCY
+L58@P1: PERIOD
+L59@P1: 1 YEAR
+L60@P1: DORMANCY FEE
+L61@P1: PHP30/MO. *Applicable only to dormant accounts after 5 years of non-activity and if
+L62@P1: the balance falls below required Minimum Maintaining Balance
+L63@P1: EARLY CLOSURE
+L64@P1: PENALTY
+L65@P1: PHP500
+L66@P1: CHECKING ACCOUNT
+L67@P1-2: PRODUCT FEATURESUpdating of Savings and
+L68@P2: Checking Accounts
+L69@P2: Ifyou need further assistance,please contact PNBCustomerCare at
+L70@P2: customercare@pnb.com.ph or call (02)85738888.
+L71@P2: Philippine National Bank (PNB) isregulatedby theBangko Sentralng Pilipinas
+L72@P2: https://www.bsp.gov.ph
+L73@P2: Date Published: June 13, 2025
+L74@P2: PRODUCT CODE &
+L75@P2: PRODUCT NAME
+L76@P2: FROM TO
+L77@P2: PRIORITY CHECKING INDIVIDUAL PRIORITY CHECKING CORPORATE
+L78@P2: CURRENCY
+L79@P2: PHP PHP
+L80@P2: PROOF OF DEPOSIT Checkbook, Passbook & Debit Card Checkbook & Passbook
+L81@P2: INITIAL DEPOSIT
+L82@P2: PHP25,000 PHP50,000
+L83@P2: MINIMUM MAINTAINING
+L84@P2: BALANCE
+L85@P2: PHP25,000 PHP50,000
+L86@P2: BALANCE TO EARN
+L87@P2: INTEREST
+L88@P2: PHP25,000 PHP50,000
+L89@P2: INTEREST RATE 0.10%
+L90@P2: WITHHOLDING TAX 20%
+L91@P2: MINIMUM MAINTAINING
+L92@P2: BALANCE PENALTY
+L93@P2: PHP350 PHP500
+L94@P2: DORMANCY PERIOD
+L95@P2: 1 YEAR
+L96@P2: DORMANCY FEE
+L97@P2: PHP30/MO. *Applicable only to dormant accounts after 5 years of non-activity
+L98@P2: and if the balance falls below required Minimum Maintaining Balance
+L99@P2: EARLY CLOSURE
+L100@P2: PENALTY
+L101@P2: PHP500
+L102@P2: CHECKING ACCOUNT
+L103@P2-3: PRODUCT FEATURESUpdating of Savings and
+L104@P3: Checking Accounts
+L105@P3: Ifyou need further assistance,please contact PNBCustomerCare at
+L106@P3: customercare@pnb.com.ph or call (02)85738888.
+L107@P3: Philippine National Bank (PNB) isregulatedby theBangko Sentralng Pilipinas
+L108@P3: https://www.bsp.gov.ph
+L109@P3: Date Published: June 13, 2025
+L110@P3: PRODUCT
+L111@P3: CODE &
+L112@P3: PRODUCT
+L113@P3: NAME
+L114@P3: FROM TO FROM TO FROM TO
+L115@P3: PRIORITY
+L116@P3: CHECKING
+L117@P3: CORPORATE
+L118@P3: PRIORITY
+L119@P3: CHECKING
+L120@P3: INDIVIDUAL
+L121@P3: REGULAR
+L122@P3: CHECKING
+L123@P3: CORPORATE
+L124@P3: REGULAR
+L125@P3: CHECKING
+L126@P3: INDIVIDUAL
+L127@P3: EGOV
+L128@P3: CHECKING
+L129@P3: REGULAR
+L130@P3: CHECKING
+L131@P3: CORPORATE
+L132@P3: CURRENCY
+L133@P3: PHP PHP PHP PHP PHP PHP
+L134@P3: PROOF OF
+L135@P3: DEPOSIT
+L136@P3: Checkbook &
+L137@P3: Passbook
+L138@P3: Checkbook,
+L139@P3: Passbook &
+L140@P3: Debit Card
+L141@P3: Checkbook Checkbook Debit Card Checkbook
+L142@P3: INITIAL
+L143@P3: DEPOSIT
+L144@P3: PHP50,000 PHP25,000 PHP10,000 PHP10,000 N/A PHP10,000
+L145@P3: MINIMUM
+L146@P3: MAINTAINING
+L147@P3: BALANCE
+L148@P3: PHP50,000 PHP25,000 PHP10,000 PHP10,000 N/A PHP10,000
+L149@P3: BALANCE TO
+L150@P3: EARN
+L151@P3: INTEREST
+L152@P3: PHP50,000 PHP25,000 N/A
+L153@P3: INTEREST RATE 0.10% N/A
+L154@P3: WITHHOLDING
+L155@P3: TAX 20% N/A
+L156@P3: MINIMUM
+L157@P3: MAINTAINING
+L158@P3: BALANCE
+L159@P3: PENALTY
+L160@P3: PHP500 PHP350 PHP500 PHP350 N/A PHP500
+L161@P3: DORMANCY
+L162@P3: PERIOD
+L163@P3: 1 YEAR
+L164@P3: DORMANCY
+L165@P3: FEE
+L166@P3: PHP30/MO. *Applicable only to dormant accounts after 5 years of non-activity and if the balance falls
+L167@P3: below required Minimum Maintaining Balance
+L168@P3: EARLY
+L169@P3: CLOSURE
+L170@P3: PENALTY
+L171@P3: PHP500
+L172@P3: CHECKING ACCOUNT
+L173@P3-4: PRODUCT FEATURESUpdating of Savings and
+L174@P4: Checking Accounts
+L175@P4: Ifyou need further assistance,please contact PNBCustomerCare at
+L176@P4: customercare@pnb.com.ph or call (02)85738888.
+L177@P4: Philippine National Bank (PNB) isregulatedby theBangko Sentralng Pilipinas
+L178@P4: https://www.bsp.gov.ph
+L179@P4: Date Published: June 13, 2025
+L180@P4: PRODUCT
+L181@P4: CODE &
+L182@P4: PRODUCT
+L183@P4: NAME
+L184@P4: FROM TO
+L185@P4: PASSBOOK
+L186@P4: SA REG
+L187@P4: INDIVIDUAL
+L188@P4: DEBIT
+L189@P4: SAVINGS
+L190@P4: PAYROLL
+L191@P4: DEBIT
+L192@P4: SAVINGS
+L193@P4: OFW PESO
+L194@P4: SAVINGS
+L195@P4: SSS
+L196@P4: PENSIONER
+L197@P4: SAVINGS
+L198@P4: PASSBOOK
+L199@P4: SAVINIGS
+L200@P4: CORPORATE
+L201@P4: CURRENCY PHP PHP PHP PHP PHP PHP
+L202@P4: PROOF OF
+L203@P4: DEPOSIT Passbook Debit Card Passbook Debit Card / Passbook
+L204@P4: Debit Card /
+L205@P4: Passbook (*if
+L206@P4: ITF)
+L207@P4: Passbook
+L208@P4: INITIAL
+L209@P4: DEPOSIT PHP10,000 PHP3,000 NONE NONE PHP100 PHP10,000
+L210@P4: MINIMUM
+L211@P4: MAINTAINING
+L212@P4: BALANCE
+L213@P4: PHP10,000 PHP3,000 NONE NONE PHP100 PHP10,000
+L214@P4: BALANCE TO
+L215@P4: EARN
+L216@P4: INTEREST
+L217@P4: PHP10,000 PHP10,000 PHP5,000 PHP10,000 PHP5,000 PHP10,000
+L218@P4: INTEREST RATE 0.10%
+L219@P4: WITHHOLDING
+L220@P4: TAX 20%
+L221@P4: MINIMUM
+L222@P4: MAINTIANING
+L223@P4: BALANCE
+L224@P4: PENALTY
+L225@P4: PHP350 PHP350 NONE NONE PHP150 PHP500
+L226@P4: DORMANCY
+L227@P4: PERIOD 2 YEARS
+L228@P4: DORMANCY
+L229@P4: FEE
+L230@P4: PHP30/mo *Applicable only to dormant accounts after 5 years of non-activity and if the balance falls below
+L231@P4: required Minimum Maintaining Balance
+L232@P4: EARLY
+L233@P4: CLOSURE
+L234@P4: PENALTY
+L235@P4: PHP500
+L236@P4: SAVINGS ACCOUNT
+L237@P4-5: PRODUCT FEATURESUpdating of Savings and
+L238@P5: Checking Accounts
+L239@P5: Ifyou need further assistance,please contact PNBCustomerCare at
+L240@P5: customercare@pnb.com.ph or call (02)85738888.
+L241@P5: Philippine National Bank (PNB) isregulatedby theBangko Sentralng Pilipinas
+

@@ -1,0 +1,24 @@
+[
+  {
+    "Table": 1,
+    "Heading": "TEACHERS' SALARY LOAN",
+    "Rows": [
+      [
+        "Max. Loanable Amount",
+        "Aggregate of 2,000,000.00 pesos"
+      ],
+      [
+        "Bank Charge",
+        "6% of Loan Amount"
+      ],
+      [
+        "Term",
+        "12 - 60 months flexible depending on your needs"
+      ],
+      [
+        "Interest Rate (per annum)",
+        "Interest rate is variable depending on the tenor of your loan."
+      ]
+    ]
+  }
+]

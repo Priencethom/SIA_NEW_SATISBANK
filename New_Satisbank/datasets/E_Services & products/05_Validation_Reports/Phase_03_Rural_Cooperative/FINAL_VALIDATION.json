@@ -1,0 +1,128 @@
+{
+  "Completed": "2026-11-29",
+  "Timezone": "Asia/Taipei",
+  "Passes": 24,
+  "Failures": 0,
+  "Checks": [
+    {
+      "Check": "Original input preserved datasets\\E_Services & products.xlsx",
+      "Status": "PASS",
+      "Details": "Independent final hash comparison"
+    },
+    {
+      "Check": "Original input preserved datasets\\06_Backup\\Phase_01_Audit\\B_Bank master & scope_REFERENCE_BACKUP.xlsx",
+      "Status": "PASS",
+      "Details": "Independent final hash comparison"
+    },
+    {
+      "Check": "Original input preserved datasets\\05_Validation_Reports\\Phase_02_BSP\\PHASE_02_BSP_DATA.xlsx",
+      "Status": "PASS",
+      "Details": "Independent final hash comparison"
+    },
+    {
+      "Check": "Original input preserved datasets\\05_Validation_Reports\\Phase_02_BSP\\PHASE_02_REPORT.md",
+      "Status": "PASS",
+      "Details": "Independent final hash comparison"
+    },
+    {
+      "Check": "Original backup still exact",
+      "Status": "PASS",
+      "Details": "No replacement or mutation of original workbook/backup"
+    },
+    {
+      "Check": "Catalog count and stable IDs",
+      "Status": "PASS",
+      "Details": "219 distinct research records"
+    },
+    {
+      "Check": "Excluded newsletter reserved, not recycled",
+      "Status": "PASS",
+      "Details": "No identity/ID reassignment"
+    },
+    {
+      "Check": "No duplicate bank/name keys",
+      "Status": "PASS",
+      "Details": "No responsive/new-run product duplication"
+    },
+    {
+      "Check": "Every product has evidence",
+      "Status": "PASS",
+      "Details": "Named-product provenance retained"
+    },
+    {
+      "Check": "All original source bytes retained",
+      "Status": "PASS",
+      "Details": "Original HTML/PDF and error bytes still match"
+    },
+    {
+      "Check": "No unlocated claims",
+      "Status": "PASS",
+      "Details": "All evidence excerpt methods resolved"
+    },
+    {
+      "Check": "Missing five not invented",
+      "Status": "PASS",
+      "Details": "No products from classification/directory inference"
+    },
+    {
+      "Check": "Bank coverage and matrix",
+      "Status": "PASS",
+      "Details": "All 20 core and one supplemental bank documented"
+    },
+    {
+      "Check": "All issue IDs unique",
+      "Status": "PASS",
+      "Details": "Source errors and inquiry register not duplicated by finalizer"
+    },
+    {
+      "Check": "Core checks all pass",
+      "Status": "PASS",
+      "Details": "30 saved core checks"
+    },
+    {
+      "Check": "Offline scripts syntax",
+      "Status": "PASS",
+      "Details": "All Phase 3 Python scripts parse"
+    },
+    {
+      "Check": "Final XLSX CRC",
+      "Status": "PASS",
+      "Details": "No corrupted workbook members"
+    },
+    {
+      "Check": "Final workbook rows/sheets",
+      "Status": "PASS",
+      "Details": "All final data and validation records readable"
+    },
+    {
+      "Check": "No executable spreadsheet formulas",
+      "Status": "PASS",
+      "Details": "Original strings remain literal"
+    },
+    {
+      "Check": "JSON CSV reconciliation",
+      "Status": "PASS",
+      "Details": "11 paired result files"
+    },
+    {
+      "Check": "Report and every bank included",
+      "Status": "PASS",
+      "Details": "Complete report with 21-bank table"
+    },
+    {
+      "Check": "BDA actual money fields",
+      "Status": "PASS",
+      "Details": "Document/ID text not misread as money"
+    },
+    {
+      "Check": "FCDU separate thresholds",
+      "Status": "PASS",
+      "Details": "Distinct from US$200 ADB to earn interest"
+    },
+    {
+      "Check": "Old checkpoint transcripts unchanged",
+      "Status": "PASS",
+      "Details": "Seven valid research files reused byte-for-byte"
+    }
+  ]
+}

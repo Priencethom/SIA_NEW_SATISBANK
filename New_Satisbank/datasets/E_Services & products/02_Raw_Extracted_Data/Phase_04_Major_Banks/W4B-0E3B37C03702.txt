@@ -1,0 +1,62 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_016_detail_sections.txt SHA256: c44176dee10832d64f939bdf9dc40cbb768830db1b2314bc85cf92913119c00d
+
+Loans | HomePlus | Chinabank Philippines | Chinabank Website (https://www.chinabank.ph/loans-homeplus)
+citeturn97view2 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn96view6","lineno":32}); Total lines: 164
+L18:   * 【1†ABOUT US】
+L19:   * 【2†CONTACT US】
+L20:   * 【3†PERSONAL】
+L21:     * 【5†SAVE】
+L22:     * 【6†CARDS】
+L23:     * 【7†BORROW】
+L24:     * 【8†INVEST】
+L25:     * 【9†PROTECT】
+L26:     * 【10†CHANNELS】
+L27:     * 【11†LOG IN†digital.chinabank.ph】
+L28:   * 【4†BUSINESS】
+L29: 
+L30: 【12†Eligibilities and Requirements】 【13†Promos】 【14†Calculator】
+L31: ##
+L32: 
+L33: ###
+L34: 
+L35: 【15†Image】
+L36: 
+L37: ### Flexible Loan Purpose
+L38: 
+L39: Apply for a home loan for acquisition of lot, house and lot, townhouse, condominium unit, house construction, home renovation, loan take out, or reimbursement of a newly-acquired property.
+L40: 
+L41: 【16†Image】
+L42: 
+L43: ### Low Interest Rates
+L44: 
+L45: Enjoy affordable monthly payments and get to choose to have your rates fixed for one, three, and five years, to protect you from future rate increases.
+L46: 
+L47: 【17†Image】
+L48: ### Easy Payment Options
+L49: 
+L50: Choose to pay your home loan in a shorter or longer term via auto debit arrangement on your Chinabank Account.
+L51: 
+L52: Application
+L53: 
+L54: ### Ready to own your dream home?
+L55: 
+L56: Visit the nearest Chinabank Branch or Consumer Loans Center to get started with your loan application.
+L57: 
+L58: 【18†Locate Us】
+L59: 
+L60: ## Related Links
+L61: 
+L62: ###
+L63: 
+L64: 【19†Consumer Loans Centers】
+L65: 
+L66: 【20†Fees and Charges】
+L67: 
+L68: 【21†Downloadable Forms】
+L69: 
+L70: 【18†Branch Locator】
+L71: 
+L72: Blog and Related Articles
+L73: ### Six tips for first-time homebuyers
+L74: One of the biggest and perhaps most important decisions in life is buying your own place. Home ownership is a huge step up from renting or staying with parents or in-laws. It's exciting but also overwhelming to go through the process of finding the right property, inspecting it, securing financing, and closing on the purchase. Here are some tips to ease your home buying experience and make your first home a blessing, not a financial burden.
+L75: Check your finances

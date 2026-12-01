@@ -1,0 +1,127 @@
+[
+  {
+    "number": 1,
+    "name": "Main report",
+    "path": "NOTIFICATION_DROPDOWN_REPORT.md"
+  },
+  {
+    "number": 2,
+    "name": "Existing implementation assessment",
+    "path": "EXISTING_IMPLEMENTATION_ASSESSMENT.md"
+  },
+  {
+    "number": 3,
+    "name": "Modified inventory",
+    "path": "modified_file_inventory.csv"
+  },
+  {
+    "number": 4,
+    "name": "Before/after header",
+    "path": "screenshot_inventory.csv"
+  },
+  {
+    "number": 5,
+    "name": "Dropdown",
+    "path": "screenshots/after/edge_1366_open.png"
+  },
+  {
+    "number": 6,
+    "name": "Unread counter",
+    "path": "screenshots/after/counter_99_plus_1366.png"
+  },
+  {
+    "number": 7,
+    "name": "All filter",
+    "path": "screenshots/after/edge_1366_open.png"
+  },
+  {
+    "number": 8,
+    "name": "Unread filter",
+    "path": "screenshots/after/unread_filter_1366.png"
+  },
+  {
+    "number": 9,
+    "name": "Read/unread",
+    "path": "screenshots/after/read_unread_1366.png"
+  },
+  {
+    "number": 10,
+    "name": "Empty notifications",
+    "path": "screenshots/after/empty_notifications_1366.png"
+  },
+  {
+    "number": 11,
+    "name": "Empty unread",
+    "path": "screenshots/after/empty_unread_1366.png"
+  },
+  {
+    "number": 12,
+    "name": "Desktop",
+    "path": "screenshots/after/edge_1280_open.png"
+  },
+  {
+    "number": 13,
+    "name": "Tablet",
+    "path": "screenshots/after/edge_768_open.png"
+  },
+  {
+    "number": 14,
+    "name": "Mobile",
+    "path": "screenshots/after/edge_360_open.png"
+  },
+  {
+    "number": 15,
+    "name": "Event mapping",
+    "path": "EVENT_MAPPING.md"
+  },
+  {
+    "number": 16,
+    "name": "Schema assessment",
+    "path": "DATABASE_SCHEMA_ASSESSMENT.md"
+  },
+  {
+    "number": 17,
+    "name": "Proposed migration",
+    "path": "migrations/001_notifications.proposed.sql"
+  },
+  {
+    "number": 18,
+    "name": "Proposed rollback",
+    "path": "migrations/001_notifications.rollback.proposed.sql"
+  },
+  {
+    "number": 19,
+    "name": "Functional results",
+    "path": "validation/functional_results.json"
+  },
+  {
+    "number": 20,
+    "name": "Security results",
+    "path": "validation/security_results.json"
+  },
+  {
+    "number": 21,
+    "name": "Responsive results",
+    "path": "validation/browser_results.json"
+  },
+  {
+    "number": 22,
+    "name": "Sidebar/header preservation",
+    "path": "validation/header_sidebar_preservation.json"
+  },
+  {
+    "number": 23,
+    "name": "DB/dataset integrity",
+    "path": "validation/integrity_after.json"
+  },
+  {
+    "number": 24,
+    "name": "Remaining limitations",
+    "path": "FUTURE_EVENT_TRACKING_PROPOSAL.md"
+  },
+  {
+    "number": 25,
+    "name": "Rollback instructions",
+    "path": "ROLLBACK_INSTRUCTIONS.md"
+  }
+]

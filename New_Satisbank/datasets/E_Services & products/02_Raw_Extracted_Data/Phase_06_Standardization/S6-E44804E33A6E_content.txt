@@ -1,0 +1,622 @@
+C1: Save More with a Time Deposit Account | RCBC
+C2: Advisory
+C3: Home
+C4: RCBC Time Deposit
+C5: RCBC Regular Time Deposit
+C6: An RCBC time deposit account lets you earn on your own terms, with the rate and flexibility that you want. Discover how much you can save with our time deposit calculator.
+C7: Increase your earnings with RCBC Time Deposit!
+C8: RCBC's time deposit is a secure, high-interest option for savers looking to grow their funds reliably. Open yours online and enjoy competitive time deposit interest rates in the Philippines for a hassle-free way to save smarter.
+C9: Competitive Interest Rates
+C10: Ensure your savings grow faster
+C11: Flexible Maturity Terms
+C12: Fit your financial goals with flexible tenure options.
+C13: Guaranteed Returns
+C14: Acquire a safe investment opportunity with high interest rates.
+C15: Secure and Convenient
+C16: Experience convenience and security with the option to open time deposits online.
+C17: PHP Time Deposit
+C18: Tenure Option
+C19: 30 Days to 1 Year
+C20: Minimum Investment
+C21: PHP 5,000
+C22: Minimum Term
+C23: 30 days
+C24: Interest Rate per annum
+C25: 0.500% - 1.375%
+C26: Calculate Savings
+C27: Tenure Option
+C28: 2 Years to 4 Years
+C29: Minimum Investment
+C30: PHP 100,000
+C31: Minimum Term
+C32: 2 years
+C33: Interest Rate per annum
+C34: 1.625% - 2.250%
+C35: Calculate Savings
+C36: Tenure Option
+C37: 5 years + 1 day
+C38: Minimum Investment
+C39: PHP 100,000
+C40: Minimum Term
+C41: 5 years
+C42: Interest Rate per annum
+C43: 2.250% - 2.500%
+C44: Calculate Savings
+C45: USD Time Deposit
+C46: Tenure Option
+C47: 30 Days to 1 Year
+C48: Minimum Investment
+C49: USD 1,000
+C50: Minimum Term
+C51: 30 days
+C52: Interest Rate per annum
+C53: 0.250% - 1.375%
+C54: Calculate Savings
+C55: Tenure Option
+C56: 2 Years to 5 Years
+C57: Minimum Investment
+C58: USD 1,000
+C59: Minimum Term
+C60: 2 years
+C61: Interest Rate per annum
+C62: 1.875% - 2.500%
+C63: Calculate Savings
+C64: CNY Time Deposit
+C65: Tenure Option
+C66: 30 Days to 1 Year
+C67: Minimum Investment
+C68: CNY 5,000
+C69: Minimum Term
+C70: 30 Days
+C71: Interest Rate per annum
+C72: 0.98% - 1.20%
+C73: Calculate Savings
+C74: Peso Green Time Deposit
+C75: Tenure Option
+C76: 30 Days to 1 Year
+C77: Minimum Investment
+C78: PHP 5,000
+C79: Minimum Term
+C80: 30 days
+C81: Interest Rate per annum
+C82: 0.750% - 1.500%
+C83: Calculate Savings
+C84: JPY Time Deposit
+C85: Tenure Option
+C86: 2 Years to 5 Years
+C87: Minimum Investment
+C88: JPY 4,000,000
+C89: Maximum Investment
+C90: JPY 30,000,000,000
+C91: Minimum Term
+C92: 2 years
+C93: Maximum Term
+C94: 5 years
+C95: Interest Rate per annum
+C96: 0.000%
+C97: Frequently Asked Questions (FAQs)
+C98: Will my Hexagon Club add-on rates be applied on top of the given rates?
+C99: Unfortunately, Hexagon Club add-on rates are not applicable for this product.
+C100: Will it always be labelled as a green product?
+C101: If on the date of deposit there are no more qualified green assets to reference against your time deposit, your branch of account will reach out and advise you that your time deposit cannot be labelled green and will direct you to alternative investments.
+C102: What is meant by RCBC's Sustainable Finance Framework?
+C103: RCBC’s Sustainable Finance Framework of April 2019 articulates the Bank’s strategy to prioritize fund raising and lending to sectors whose activities have clear environmental and social benefits. RCBC obtained a Second Party Opinion (SPO) from Sustainalytics. In its SPO, Sustainalytics declared that RCBC's Sustainable Finance Framework is “credible and impactful”, citing alignment with core components of global sustainability bond standards: the Social Bond Principles, Green Bond Principles, Sustainability Bond Guidelines, Green Loan Principles, ASEAN Social Bond Standards, ASEAN Green Bond Standard and ASEAN Sustainability Bond Standards.
+C104: Visit the
+C105: RCBC Sustainability Page
+C106: and download a copy of RCBC's Sustainable Finance Framework.
+C107: What is Sustainalytics?
+C108: Sustainalytics is a leading independent ESG and corporate governance research, ratings and analytics firm that support investors around the world with the development and implementation of responsible investment strategies. With 13 offices globally, the firm partners with institutional investors who integrate ESG information and assessments into their investment processes. Spanning 30 countries, the world’s leading issuers, from multinational corporations to financial institutions to governments, turn to Sustainalytics for second-party opinions on green and sustainable bond frameworks. Sustainalytics has been certified by the Climate Bonds Standard Board as a verifier organization, and supports various stakeholders in the development and verification of their frameworks.
+C109: Personal Banking Guidelines
+C110: Here are some more of the information that you'll need to bank with us!
+C111: Banking Fees and Charges
+C112: Banking Requirements
+C113: Terms & Conditions
+C114: Back to Deposit
+C115: Calculate your Savings:
+C116: PHP TIME DEPOSIT
+C117: Tenure Option
+C118: 30 Days to 1 Year
+C119: Minimum Investment
+C120: PHP 5,000
+C121: Minimum Term
+C122: 30 days
+C123: Interest Rate per annum
+C124: 0.500% - 1.375%
+C125: Click on the applicable interest rate in the table to calculate your savings.
+C126: Tenure Period
+C127: 30-45 Days
+C128: 30-45 Days
+C129: 46-60 Days
+C130: 61-90 Days
+C131: 91-180 Days
+C132: 181-364 Days
+C133: 1 Year
+C134: Principal Amount
+C135: Interest Rate 30-45 Days
+C136: PHP 5,000 to PHP 39,999
+C137: 0.500%
+C138: PHP 40,000 to PHP 99,999
+C139: 0.625%
+C140: PHP 100,000 to PHP 999,000
+C141: 0.625%
+C142: PHP 1,000,000 to PHP 4,999,999
+C143: 0.750%
+C144: PHP 5,000,000 to PHP 9,999,999
+C145: 0.750%
+C146: PHP 10,000,000 and up
+C147: 0.875%
+C148: Principal Amount
+C149: Interest Rate 46-60 Days
+C150: PHP 5,000 to PHP 39,999
+C151: 0.500%
+C152: PHP 40,000 to PHP 99,999
+C153: 0.625%
+C154: PHP 100,000 to PHP 999,000
+C155: 0.625%
+C156: PHP 1,000,000 to PHP 4,999,999
+C157: 0.750%
+C158: PHP 5,000,000 to PHP 9,999,999
+C159: 0.750%
+C160: PHP 10,000,000 and up
+C161: 0.875%
+C162: Principal Amount
+C163: Interest Rate 61-90 Days
+C164: PHP 5,000 to PHP 39,999
+C165: 0.500%
+C166: PHP 40,000 to PHP 99,999
+C167: 0.625%
+C168: PHP 100,000 to PHP 999,000
+C169: 0.625%
+C170: PHP 1,000,000 to PHP 4,999,999
+C171: 0.750%
+C172: PHP 5,000,000 to PHP 9,999,999
+C173: 0.750%
+C174: PHP 10,000,000 and up
+C175: 0.875%
+C176: Principal Amount
+C177: Interest Rate 91-180 Days
+C178: PHP 5,000 to PHP 39,999
+C179: 0.625%
+C180: PHP 40,000 to PHP 99,999
+C181: 0.750%
+C182: PHP 100,000 to PHP 999,000
+C183: 0.750%
+C184: PHP 1,000,000 to PHP 4,999,999
+C185: 0.875%
+C186: PHP 5,000,000 to PHP 9,999,999
+C187: 0.875%
+C188: PHP 10,000,000 and up
+C189: 1.000%
+C190: Principal Amount
+C191: Interest Rate 181-364 Days
+C192: PHP 5,000 to PHP 39,999
+C193: 1.000%
+C194: PHP 40,000 to PHP 99,999
+C195: 1.125%
+C196: PHP 100,000 to PHP 999,000
+C197: 1.125%
+C198: PHP 1,000,000 to PHP 4,999,999
+C199: 1.250%
+C200: PHP 5,000,000 to PHP 9,999,999
+C201: 1.250%
+C202: PHP 10,000,000 and up
+C203: 1.375%
+C204: Principal Amount
+C205: Interest Rate 1 Year
+C206: PHP 5,000 to PHP 39,999
+C207: 1.000%
+C208: PHP 40,000 to PHP 99,999
+C209: 1.125%
+C210: PHP 100,000 to PHP 999,000
+C211: 1.125%
+C212: PHP 1,000,000 to PHP 4,999,999
+C213: 1.250%
+C214: PHP 5,000,000 to PHP 9,999,999
+C215: 1.250%
+C216: PHP 10,000,000 and up
+C217: 1.375%
+C218: Disclaimer: Rates are indicative and subject to change without prior notice. Please confirm
+C219: with your branch when making placements.
+C220: Principal Amount (PHP)
+C221: Tenure Period
+C222: Interest Rate (%)
+C223: Net Interest
+C224: PHP
+C225: 312.50
+C226: Total Savings
+C227: PHP
+C228: 500,312.20
+C229: PHP TIME DEPOSIT
+C230: Tenure Option
+C231: 2 Years to 4 Years
+C232: Minimum Investment
+C233: PHP 100,000
+C234: Minimum Term
+C235: 2 years
+C236: Interest Rate per annum
+C237: 1.625% - 2.250%
+C238: Click on the applicable interest rate in the table to calculate your savings.
+C239: Tenure Period
+C240: 2 Years
+C241: 2 Years
+C242: 3 Years
+C243: 4 Years
+C244: Principal Amount
+C245: Interest Rate 2 years
+C246: PHP 100,000 to PHP 999,999
+C247: 1.625%
+C248: PHP 1,000,000 to PHP 9,999,999
+C249: 1.750%
+C250: PHP 10,000,000 and up
+C251: 1.875%
+C252: Principal Amount
+C253: Interest Rate 3 years
+C254: PHP 100,000 to PHP 999,999
+C255: 1.750%
+C256: PHP 1,000,000 to PHP 9,999,999
+C257: 1.875%
+C258: PHP 10,000,000 and up
+C259: 2.000%
+C260: Principal Amount
+C261: Interest Rate 4 years
+C262: PHP 100,000 to PHP 999,999
+C263: 2.000%
+C264: PHP 1,000,000 to PHP 9,999,999
+C265: 2.125%
+C266: PHP 10,000,000 and up
+C267: 2.250%
+C268: Disclaimer: Rates are indicative and subject to change without prior notice. Please confirm
+C269: with your branch when making placements.
+C270: Principal Amount (PHP)
+C271: Tenure Period
+C272: Interest Rate (%)
+C273: Net Interest
+C274: PHP
+C275: 312.50
+C276: Total Savings
+C277: PHP
+C278: 500,312.20
+C279: PHP TIME DEPOSIT
+C280: Tenure Option
+C281: 5 years + 1 day
+C282: Minimum Investment
+C283: PHP 100,000
+C284: Minimum Term
+C285: 5 years
+C286: Interest Rate per annum
+C287: 2.250% - 2.500%
+C288: Click on the applicable interest rate in the table to calculate your savings.
+C289: Tenure Period
+C290: 5 Years and 1 Day
+C291: 5 Years and 1 Day
+C292: Principal Amount
+C293: Interest Rate 5 Years + 1 Day
+C294: PHP 100,000 to PHP 999,999
+C295: 2.250%
+C296: PHP 1,000,000 to PHP 9,999,999
+C297: 2.375%
+C298: PHP 10,000,000 and up
+C299: 2.500%
+C300: Disclaimer: Rates are indicative and subject to change without prior notice. Please confirm
+C301: with your branch when making placements.
+C302: Principal Amount (PHP)
+C303: Tenure Period
+C304: Interest Rate (%)
+C305: Net Interest
+C306: PHP
+C307: 312.50
+C308: Total Savings
+C309: PHP
+C310: 500,312.20
+C311: USD TIME DEPOSIT
+C312: Tenure Option
+C313: 30 Days to 1 Year
+C314: Minimum Investment
+C315: USD 1,000
+C316: Minimum Term
+C317: 30 days
+C318: Interest Rate per annum
+C319: 0.250% - 1.375%
+C320: Click on the applicable interest rate in the table to calculate your savings.
+C321: Tenure Period
+C322: 30-45 Days
+C323: 30-45 Days
+C324: 46-89 Days
+C325: 91-179 Days
+C326: 180-359
+C327: 1 Year
+C328: Principal Amount
+C329: Interest Rate 30-45 Days
+C330: PHP 1,000 to PHP 10,999
+C331: 0.250%
+C332: PHP 11,000 to PHP 99,999
+C333: 0.250%
+C334: PHP 100,000 to PHP 499,999
+C335: 0.375%
+C336: PHP 500,000 and up
+C337: 0.500%
+C338: Principal Amount
+C339: Interest Rate 46-89 Days
+C340: PHP 1,000 to PHP 10,999
+C341: 0.375%
+C342: PHP 11,000 to PHP 99,999
+C343: 0.375%
+C344: PHP 100,000 to PHP 499,999
+C345: 0.500%
+C346: PHP 500,000 and up
+C347: 0.625%
+C348: Principal Amount
+C349: Interest Rate 90-179 Days
+C350: PHP 1,000 to PHP 10,999
+C351: 0.750%
+C352: PHP 11,000 to PHP 99,999
+C353: 0.750%
+C354: PHP 100,000 to PHP 499,999
+C355: 0.875%
+C356: PHP 500,000 and up
+C357: 1.000%
+C358: Principal Amount
+C359: Interest Rate 180-359 Days
+C360: PHP 1,000 to PHP 10,999
+C361: 1.000%
+C362: PHP 11,000 to PHP 99,999
+C363: 1.000%
+C364: PHP 100,000 to PHP 499,999
+C365: 1.125%
+C366: PHP 500,000 and up
+C367: 1.250%
+C368: Principal Amount
+C369: Interest Rate 1 Year
+C370: PHP 1,000 to PHP 10,999
+C371: 1.125%
+C372: PHP 11,000 to PHP 99,999
+C373: 1.125%
+C374: PHP 100,000 to PHP 499,999
+C375: 1.250%
+C376: PHP 500,000 and up
+C377: 1.375%
+C378: Disclaimer: Rates are indicative and subject to change without prior notice. Please confirm
+C379: with your branch when making placements.
+C380: Principal Amount (USD)
+C381: Tenure Period
+C382: Interest Rate (%)
+C383: Net Interest
+C384: USD
+C385: 312.50
+C386: Total Savings
+C387: USD
+C388: 500,312.20
+C389: USD TIME DEPOSIT
+C390: Tenure Option
+C391: 2 Years to 5 Years
+C392: Minimum Investment
+C393: USD 1,000
+C394: Minimum Term
+C395: 2 years
+C396: Interest Rate per annum
+C397: 1.875% - 2.500%
+C398: Click on the applicable interest rate in the table to calculate your savings.
+C399: Tenure Period
+C400: 2 Years
+C401: 2 Years
+C402: 3 Years
+C403: 4 Years
+C404: 5 Years
+C405: Principal Amount
+C406: Interest Rate 2 Years
+C407: PHP 1,000 to PHP 10,999
+C408: 1.875%
+C409: PHP 11,000 to PHP 99,999
+C410: 1.875%
+C411: PHP 100,000 to PHP 499,999
+C412: 2.000%
+C413: PHP 500,000 and up
+C414: 2.125%
+C415: Principal Amount
+C416: Interest Rate 3 Years
+C417: PHP 1,000 to PHP 10,999
+C418: 2.000%
+C419: PHP 11,000 to PHP 99,999
+C420: 2.000%
+C421: PHP 100,000 to PHP 499,999
+C422: 2.125%
+C423: PHP 500,000 and up
+C424: 2.250%
+C425: Principal Amount
+C426: Interest Rate 4 Years
+C427: PHP 1,000 to PHP 10,999
+C428: 2.125%
+C429: PHP 11,000 to PHP 99,999
+C430: 2.125%
+C431: PHP 100,000 to PHP 499,999
+C432: 2.250%
+C433: PHP 500,000 and up
+C434: 2.375%
+C435: Principal Amount
+C436: Interest Rate 5 Years
+C437: PHP 1,000 to PHP 10,999
+C438: 2.250%
+C439: PHP 11,000 to PHP 99,999
+C440: 2.250%
+C441: PHP 100,000 to PHP 499,999
+C442: 2.375%
+C443: PHP 500,000 and up
+C444: 2.500%
+C445: Disclaimer: Rates are indicative and subject to change without prior notice. Please confirm
+C446: with your branch when making placements.
+C447: Principal Amount (USD)
+C448: Tenure Period
+C449: Interest Rate (%)
+C450: Net Interest
+C451: USD
+C452: 312.50
+C453: Total Savings
+C454: USD
+C455: 500,312.20
+C456: PESO GREEN TIME DEPOSIT
+C457: Tenure Option
+C458: 30 Days to 1 Year
+C459: Minimum Investment
+C460: PHP 5,000
+C461: Minimum Term
+C462: 30 days
+C463: Interest Rate per annum
+C464: 0.750% - 1.500%
+C465: Click on the applicable interest rate in the table to calculate your savings.
+C466: Tenure Period
+C467: 30-45 Days
+C468: 30-45 Days
+C469: 46-60 Days
+C470: 61-90
+C471: 91-180 Days
+C472: 181-364 Days
+C473: 1 Year
+C474: Principal Amount
+C475: Interest Rate 30-45 Days
+C476: PHP 5,000 to PHP 39,999
+C477: 0.750%
+C478: PHP 40,000 to PHP 999,999
+C479: 0.875%
+C480: PHP 1,000,000 to PHP 5,000,000
+C481: 1.000%
+C482: Principal Amount
+C483: Interest Rate 46-60 Days
+C484: PHP 5,000 to PHP 39,999
+C485: 0.750%
+C486: PHP 40,000 to PHP 999,999
+C487: 0.875%
+C488: PHP 1,000,000 to PHP 5,000,000
+C489: 1.000%
+C490: Principal Amount
+C491: Interest Rate 61-90 Days
+C492: PHP 5,000 to PHP 39,999
+C493: 0.750%
+C494: PHP 40,000 to PHP 999,999
+C495: 0.875%
+C496: PHP 1,000,000 to PHP 5,000,000
+C497: 1.000%
+C498: Principal Amount
+C499: Interest Rate 91-180 Days
+C500: PHP 5,000 to PHP 39,999
+C501: 0.875%
+C502: PHP 40,000 to PHP 999,999
+C503: 1.000%
+C504: PHP 1,000,000 to PHP 5,000,000
+C505: 1.125%
+C506: Principal Amount
+C507: Interest Rate 181-364 Days
+C508: PHP 5,000 to PHP 39,999
+C509: 1.250%
+C510: PHP 40,000 to PHP 999,999
+C511: 1.375%
+C512: PHP 1,000,000 to PHP 5,000,000
+C513: 1.500%
+C514: Principal Amount
+C515: Interest Rate 1 Year
+C516: PHP 5,000 to PHP 39,999
+C517: 1.250%
+C518: PHP 40,000 to PHP 999,999
+C519: 1.375%
+C520: PHP 1,000,000 to PHP 5,000,000
+C521: 1.500%
+C522: Disclaimer: Rates are indicative and subject to change without prior notice. Please confirm
+C523: with your branch when making placements.
+C524: Principal Amount (PHP)
+C525: Tenure Period
+C526: Interest Rate (%)
+C527: Net Interest
+C528: PHP
+C529: 312.50
+C530: Total Savings
+C531: PHP
+C532: 500,312.20
+C533: CNY TIME DEPOSIT
+C534: Tenure Option
+C535: 30 Days to 1 Year
+C536: Minimum Investment
+C537: CNY 5,000
+C538: Minimum Term
+C539: 30 Days
+C540: Interest Rate per annum
+C541: 0.98% - 1.20%
+C542: Click on the applicable interest rate in the table to calculate your savings.
+C543: Tenure Period
+C544: 30-45 Days
+C545: 30-45 Days
+C546: 46-89 Days
+C547: 90-179 Days
+C548: 180-269 Days
+C549: 270-359 Days
+C550: 1 Year
+C551: Principal Amount
+C552: Interest Rate 30-45 Days
+C553: PHP 5,000 to PHP 99,999
+C554: 0.98%
+C555: PHP 100,000 to PHP 199,999
+C556: 0.98%
+C557: PHP 200,000 to PHP 399,000
+C558: 0.98%
+C559: PHP 400,000 and above
+C560: 0.98%
+C561: Principal Amount
+C562: Interest Rate 46-89 Days
+C563: PHP 5,000 to PHP 99,999
+C564: 1.01%
+C565: PHP 100,000 to PHP 199,999
+C566: 1.01%
+C567: PHP 200,000 to PHP 399,000
+C568: 1.01%
+C569: PHP 400,000 and above
+C570: 1.01%
+C571: Principal Amount
+C572: Interest Rate 90-179 Days
+C573: PHP 5,000 to PHP 99,999
+C574: 1.04%
+C575: PHP 100,000 to PHP 199,999
+C576: 1.04%
+C577: PHP 200,000 to PHP 399,000
+C578: 1.04%
+C579: PHP 400,000 and above
+C580: 1.04%
+C581: Principal Amount
+C582: Interest Rate 180-269 Days
+C583: PHP 5,000 to PHP 99,999
+C584: 1.14%
+C585: PHP 100,000 to PHP 199,999
+C586: 1.14%
+C587: PHP 200,000 to PHP 399,000
+C588: 1.14%
+C589: PHP 400,000 and above
+C590: 1.14%
+C591: Principal Amount
+C592: Interest Rate 270-359 Days
+C593: PHP 5,000 to PHP 99,999
+C594: 1.17%
+C595: PHP 100,000 to PHP 199,999
+C596: 1.17%
+C597: PHP 200,000 to PHP 399,000
+C598: 1.17%
+C599: PHP 400,000 and above
+C600: 1.17%
+C601: Principal Amount
+C602: Interest Rate 365 Days
+C603: PHP 5,000 to PHP 99,999
+C604: 1.20%
+C605: PHP 100,000 to PHP 199,999
+C606: 1.20%
+C607: PHP 200,000 to PHP 399,000
+C608: 1.20%
+C609: PHP 400,000 and above
+C610: 1.20%
+C611: Disclaimer: Rates are indicative and subject to change without prior notice. Please confirm
+C612: with your branch when making placements.
+C613: Principal Amount (cny)
+C614: Tenure Period
+C615: Interest Rate (%)
+C616: Net Interest
+C617: CNY
+C618: 0
+C619: Total Savings
+C620: CNY
+C621: 0
+C622: Back to top

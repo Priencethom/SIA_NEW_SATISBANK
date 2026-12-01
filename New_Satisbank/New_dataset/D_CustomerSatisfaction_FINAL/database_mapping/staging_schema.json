@@ -1,0 +1,3523 @@
+[
+  {
+    "name": "provisional_banks",
+    "path": "reference/provisional_banks.csv",
+    "fields": [
+      {
+        "name": "provisional_bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "canonical_bank_id",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "mapping_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "provisional_bank_id"
+    ],
+    "foreign_keys": [],
+    "rows": 49,
+    "sha256": "e3d4553da098874c4ff7232cd1eac10f7a9fa5cbc41f1fc9d70e577dfc693b75"
+  },
+  {
+    "name": "provisional_services",
+    "path": "reference/provisional_services.csv",
+    "fields": [
+      {
+        "name": "provisional_service_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "service_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "canonical_service_id",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "mapping_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "provisional_service_id"
+    ],
+    "foreign_keys": [],
+    "rows": 15,
+    "sha256": "7b111973da1a84b08395dbd9510beca8ff199cf3c2f6d02e92ff48109a81bf0b"
+  },
+  {
+    "name": "observed_localities",
+    "path": "reference/observed_localities.csv",
+    "fields": [
+      {
+        "name": "locality_name",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "canonical_locality_id",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "mapping_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "locality_name"
+    ],
+    "foreign_keys": [],
+    "rows": 48,
+    "sha256": "8ce661fbbb4fecde59b9e88ff91e6ce081594195697881e344aa55fb0d7db4e9"
+  },
+  {
+    "name": "synthetic_customer_survey_responses",
+    "path": "datasets/demo/synthetic_customer_survey_responses.csv",
+    "fields": [
+      {
+        "name": "respondent_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "verification_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "consent_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "survey_simulation_date",
+        "type": "DATE",
+        "kind": "date",
+        "nullable": true
+      },
+      {
+        "name": "client_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "city_municipality",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "age_group",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "employment_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "occupation_category",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_experience_duration",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_usage_frequency",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_services_used",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_banking_services",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_channel",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_user",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "reliability",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "responsiveness",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "convenience",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "accessibility",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "trust",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "privacy",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "perceived_security",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "ease_of_use",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "digital_reliability",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "app_experience",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "overall_satisfaction",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "recommend",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "retention_intention",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "transaction_speed",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "staff_professionalism",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "customer_support_quality",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "fraud_prevention_confidence",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "account_protection_confidence",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "online_transaction_convenience",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "digital_service_accessibility",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "preference_to_remain",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "preferred_bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_banking_service",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_banking_channel",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_accessibility",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "reason_for_choosing_a_bank",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "intention_to_open_an_account",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "has_account_with_another_bank",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_service_offered_class_level",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_service_quality",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_trust_and_security",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_digital_banking",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_low_transaction_fees",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_low_maintaining_balance",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_high_savings_interest_rates",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_low_loan_interest_rates",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_fast_transaction_processing",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_accessible_branches",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_atm_availability",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_mobile_application_usability",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_customer_support",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_bank_reputation",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_convenient_banking_hours",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "expected_service_quality",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "expected_convenience",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "expected_security",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "expected_digital_banking_performance",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "customer_comment",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "comment_language",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "comment_type",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "comment_sentiment_designed_label",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "mixed_opinion_flag",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "respondent_id"
+    ],
+    "foreign_keys": [
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ],
+      [
+        "city_municipality",
+        "observed_localities",
+        "locality_name"
+      ],
+      [
+        "preferred_bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ]
+    ],
+    "rows": 500,
+    "sha256": "02a5f69eab253921769ce0fdf64f375d4971c26c0b98b2ce76cb6334ba5d2175"
+  },
+  {
+    "name": "customer_reviews_synthetic",
+    "path": "datasets/demo/customer_reviews_synthetic.csv",
+    "fields": [
+      {
+        "name": "review_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "branch_id",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "application_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "platform",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "review_publication_date",
+        "type": "DATE",
+        "kind": "date",
+        "nullable": true
+      },
+      {
+        "name": "collection_date",
+        "type": "DATE",
+        "kind": "date",
+        "nullable": true
+      },
+      {
+        "name": "rating",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "review_text",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "language",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "sentiment",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_service_category",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "geographic_scope",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "source_url",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "source_review_identifier",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "collection_method",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "permission_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "verification_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "mixed_opinion_flag",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "review_id"
+    ],
+    "foreign_keys": [
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ]
+    ],
+    "rows": 392,
+    "sha256": "c98c4a1120aa4a53d8a735e95dfc628eebc39e6a81d0c08a35c6db80b3497412"
+  },
+  {
+    "name": "bsp_secondary_data",
+    "path": "datasets/secondary/bsp_secondary_data.csv",
+    "fields": [
+      {
+        "name": "record_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "publication_title",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "indicator",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "reference_year",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "value",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "unit",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "institution",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "geographic_coverage",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "official_source_url",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "verification_date",
+        "type": "DATE",
+        "kind": "date",
+        "nullable": true
+      },
+      {
+        "name": "verification_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "verification_note",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "source_id",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "indicator_code",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "category",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "reference_period",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "period_type",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "geographic_level",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "population_or_denominator",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "source_locator",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "verification_method",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "precision_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "usage_scope",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_rating_eligible",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "recommendation_eligible",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "record_id"
+    ],
+    "foreign_keys": [],
+    "rows": 81,
+    "sha256": "e3e4c3a943f048cd3d8464b5fadd9b07e475cb5727ee8126dbe637e282669287"
+  },
+  {
+    "name": "bank_rankings",
+    "path": "datasets/demo/bank_rankings.csv",
+    "fields": [
+      {
+        "name": "rank",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "eligible_responses",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "avg_overall_satisfaction",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "avg_service_quality",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "avg_trust_and_security",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "avg_digital_banking",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "avg_customer_loyalty",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "ranking_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "display_order",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "ranking_score_exact",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "ranking_tied_count",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_valid_n",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "scoring_policy_version",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "canonical_alignment_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "recommendation_eligible",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "usage_scope",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "bank_id"
+    ],
+    "foreign_keys": [
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ]
+    ],
+    "rows": 34,
+    "sha256": "71ab62570eec1727a755b936ac5de14284cce12d46d9baa1b10f728ac5039e9f"
+  },
+  {
+    "name": "bank_satisfaction_summary",
+    "path": "datasets/demo/bank_satisfaction_summary.csv",
+    "fields": [
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "total_existing_client_respondents",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "total_prospective_client_respondents",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "eligible_satisfaction_response_count",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "average_service_quality",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "average_trust_and_security",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "average_digital_banking",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "average_customer_loyalty",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "average_overall_satisfaction",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "review_count",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "positive_sentiment_count",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "neutral_sentiment_count",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "negative_sentiment_count",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "positive_sentiment_proportion",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "neutral_sentiment_proportion",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "negative_sentiment_proportion",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "data_coverage",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "evidence_quality",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "ranking_eligibility",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_ranking",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "scoring_policy_version",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "aggregation_cohort",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "canonical_alignment_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "minimum_display_n",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "minimum_ranking_n",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "ranking_threshold_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "excluded_existing_client_count",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "eligible_existing_fraction",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "service_quality_valid_n",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "trust_and_security_valid_n",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_valid_n",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "customer_loyalty_valid_n",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "overall_satisfaction_valid_n",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "service_quality_display_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "trust_and_security_display_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_display_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "customer_loyalty_display_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "overall_satisfaction_display_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "display_order",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "ranking_score_exact",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "ranking_tied_count",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "recommendation_eligible",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "usage_scope",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "bank_id"
+    ],
+    "foreign_keys": [
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ]
+    ],
+    "rows": 49,
+    "sha256": "6daae2e2f1ad1e2506d596f233c54f20ce78630e95fc10659acc9d34d385ea24"
+  },
+  {
+    "name": "bank_sentiment_summary",
+    "path": "datasets/demo/bank_sentiment_summary.csv",
+    "fields": [
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "review_count",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "positive_reviews",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "neutral_reviews",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "negative_reviews",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "positive_proportion",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "neutral_proportion",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "negative_proportion",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "avg_review_rating",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "client_comments_with_sentiment_label",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "positive_comments",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "neutral_comments",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "negative_comments",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "dominant_review_sentiment",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "evidence_note",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "bank_id"
+    ],
+    "foreign_keys": [
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ]
+    ],
+    "rows": 49,
+    "sha256": "e2dc7c5277b9616635793e8879c8e36e126179f2a55f1357f626cca0688fa3b9"
+  },
+  {
+    "name": "customer_banking_preferences",
+    "path": "datasets/demo/customer_banking_preferences.csv",
+    "fields": [
+      {
+        "name": "respondent_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "verification_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "consent_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "survey_simulation_date",
+        "type": "DATE",
+        "kind": "date",
+        "nullable": true
+      },
+      {
+        "name": "client_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "city_municipality",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_services_used",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_banking_services",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_channel",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_user",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_banking_service",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_banking_channel",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_accessibility",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "reason_for_choosing_a_bank",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "intention_to_open_an_account",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "has_account_with_another_bank",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_service_offered_class_level",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_service_quality",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_trust_and_security",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_digital_banking",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_low_transaction_fees",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_low_maintaining_balance",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_high_savings_interest_rates",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_low_loan_interest_rates",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_fast_transaction_processing",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_accessible_branches",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_atm_availability",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_mobile_application_usability",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_customer_support",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_bank_reputation",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_convenient_banking_hours",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "expected_service_quality",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "expected_convenience",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "expected_security",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "expected_digital_banking_performance",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "respondent_id"
+    ],
+    "foreign_keys": [
+      [
+        "respondent_id",
+        "synthetic_customer_survey_responses",
+        "respondent_id"
+      ],
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ],
+      [
+        "city_municipality",
+        "observed_localities",
+        "locality_name"
+      ],
+      [
+        "preferred_bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ]
+    ],
+    "rows": 500,
+    "sha256": "9907181ae8bc69b4deabcd2e53bc9ee1257e902d13f853203bee04b0cc208a9c"
+  },
+  {
+    "name": "customer_digital_banking",
+    "path": "datasets/demo/customer_digital_banking.csv",
+    "fields": [
+      {
+        "name": "respondent_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "verification_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "consent_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "survey_simulation_date",
+        "type": "DATE",
+        "kind": "date",
+        "nullable": true
+      },
+      {
+        "name": "client_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "city_municipality",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_user",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "ease_of_use",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "digital_reliability",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "app_experience",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "online_transaction_convenience",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "digital_service_accessibility",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_score",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "eligible_satisfaction_response",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "respondent_id"
+    ],
+    "foreign_keys": [
+      [
+        "respondent_id",
+        "synthetic_customer_survey_responses",
+        "respondent_id"
+      ],
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ],
+      [
+        "city_municipality",
+        "observed_localities",
+        "locality_name"
+      ]
+    ],
+    "rows": 350,
+    "sha256": "7250830d58e07816c1cf4421809bff6ca37d233e4772e16348a98080f9b439ee"
+  },
+  {
+    "name": "customer_loyalty",
+    "path": "datasets/demo/customer_loyalty.csv",
+    "fields": [
+      {
+        "name": "respondent_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "verification_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "consent_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "survey_simulation_date",
+        "type": "DATE",
+        "kind": "date",
+        "nullable": true
+      },
+      {
+        "name": "client_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "city_municipality",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_user",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "recommend",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "retention_intention",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "preference_to_remain",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "customer_loyalty_score",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "eligible_satisfaction_response",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "respondent_id"
+    ],
+    "foreign_keys": [
+      [
+        "respondent_id",
+        "synthetic_customer_survey_responses",
+        "respondent_id"
+      ],
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ],
+      [
+        "city_municipality",
+        "observed_localities",
+        "locality_name"
+      ]
+    ],
+    "rows": 350,
+    "sha256": "856985e48d40fa697a4c558a9966107e0261713dfe839f8b003c12fab0b561d7"
+  },
+  {
+    "name": "customer_satisfaction_metrics",
+    "path": "datasets/demo/customer_satisfaction_metrics.csv",
+    "fields": [
+      {
+        "name": "respondent_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "client_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "city_municipality",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "age_group",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_user",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "urbanicity_tier_simulation_assumption",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "service_quality_score",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "trust_and_security_score",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_score",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "customer_loyalty_score",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "overall_satisfaction_score",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "eligible_satisfaction_response",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "respondent_id"
+    ],
+    "foreign_keys": [
+      [
+        "respondent_id",
+        "synthetic_customer_survey_responses",
+        "respondent_id"
+      ],
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ],
+      [
+        "city_municipality",
+        "observed_localities",
+        "locality_name"
+      ]
+    ],
+    "rows": 500,
+    "sha256": "0dd84319ea6b8dec026af1174ed487bf9baeb9234ac16c174b0084e6ad05a790"
+  },
+  {
+    "name": "customer_service_quality",
+    "path": "datasets/demo/customer_service_quality.csv",
+    "fields": [
+      {
+        "name": "respondent_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "verification_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "consent_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "survey_simulation_date",
+        "type": "DATE",
+        "kind": "date",
+        "nullable": true
+      },
+      {
+        "name": "client_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "city_municipality",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_user",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "reliability",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "responsiveness",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "convenience",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "accessibility",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "transaction_speed",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "staff_professionalism",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "customer_support_quality",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "service_quality_score",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "eligible_satisfaction_response",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "respondent_id"
+    ],
+    "foreign_keys": [
+      [
+        "respondent_id",
+        "synthetic_customer_survey_responses",
+        "respondent_id"
+      ],
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ],
+      [
+        "city_municipality",
+        "observed_localities",
+        "locality_name"
+      ]
+    ],
+    "rows": 350,
+    "sha256": "f3902c273d4ba252f75298f46db172d5ad9fe519da7ba82ecd57b16f147c8a66"
+  },
+  {
+    "name": "customer_trust_security",
+    "path": "datasets/demo/customer_trust_security.csv",
+    "fields": [
+      {
+        "name": "respondent_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "verification_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "consent_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "survey_simulation_date",
+        "type": "DATE",
+        "kind": "date",
+        "nullable": true
+      },
+      {
+        "name": "client_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "city_municipality",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_user",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "trust",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "privacy",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "perceived_security",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "fraud_prevention_confidence",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "account_protection_confidence",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "trust_and_security_score",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "eligible_satisfaction_response",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "respondent_id"
+    ],
+    "foreign_keys": [
+      [
+        "respondent_id",
+        "synthetic_customer_survey_responses",
+        "respondent_id"
+      ],
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ],
+      [
+        "city_municipality",
+        "observed_localities",
+        "locality_name"
+      ]
+    ],
+    "rows": 350,
+    "sha256": "1f6d96caf0aa0a792ab4079b15190c4b0363cbd7bf2844f0e07ea6bb21ae29ba"
+  },
+  {
+    "name": "existing_client_responses",
+    "path": "datasets/demo/existing_client_responses.csv",
+    "fields": [
+      {
+        "name": "respondent_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "verification_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "consent_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "survey_simulation_date",
+        "type": "DATE",
+        "kind": "date",
+        "nullable": true
+      },
+      {
+        "name": "client_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "city_municipality",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "age_group",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "employment_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "occupation_category",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_experience_duration",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_usage_frequency",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_services_used",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_banking_services",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_channel",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_user",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "reliability",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "responsiveness",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "convenience",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "accessibility",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "trust",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "privacy",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "perceived_security",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "ease_of_use",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "digital_reliability",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "app_experience",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "overall_satisfaction",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "recommend",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "retention_intention",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "transaction_speed",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "staff_professionalism",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "customer_support_quality",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "fraud_prevention_confidence",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "account_protection_confidence",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "online_transaction_convenience",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "digital_service_accessibility",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "preference_to_remain",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "preferred_bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_banking_service",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_banking_channel",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_accessibility",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "reason_for_choosing_a_bank",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "intention_to_open_an_account",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "has_account_with_another_bank",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_service_offered_class_level",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_service_quality",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_trust_and_security",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_digital_banking",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_low_transaction_fees",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_low_maintaining_balance",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_high_savings_interest_rates",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_low_loan_interest_rates",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_fast_transaction_processing",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_accessible_branches",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_atm_availability",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_mobile_application_usability",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_customer_support",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_bank_reputation",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_convenient_banking_hours",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "expected_service_quality",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "expected_convenience",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "expected_security",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "expected_digital_banking_performance",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "customer_comment",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "comment_language",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "comment_type",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "comment_sentiment_designed_label",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "mixed_opinion_flag",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "respondent_id"
+    ],
+    "foreign_keys": [
+      [
+        "respondent_id",
+        "synthetic_customer_survey_responses",
+        "respondent_id"
+      ],
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ],
+      [
+        "city_municipality",
+        "observed_localities",
+        "locality_name"
+      ],
+      [
+        "preferred_bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ]
+    ],
+    "rows": 350,
+    "sha256": "e833ebb11513c3ac6463d0179b9134169354b0e962152476a4c81c177b3862f0"
+  },
+  {
+    "name": "prospective_client_responses",
+    "path": "datasets/demo/prospective_client_responses.csv",
+    "fields": [
+      {
+        "name": "respondent_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "verification_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "consent_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "survey_simulation_date",
+        "type": "DATE",
+        "kind": "date",
+        "nullable": true
+      },
+      {
+        "name": "client_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "city_municipality",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "age_group",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "employment_status",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "occupation_category",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_experience_duration",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_usage_frequency",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_services_used",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_banking_services",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "banking_channel",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "digital_banking_user",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "reliability",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "responsiveness",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "convenience",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "accessibility",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "trust",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "privacy",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "perceived_security",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "ease_of_use",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "digital_reliability",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "app_experience",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "overall_satisfaction",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "recommend",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "retention_intention",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "transaction_speed",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "staff_professionalism",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "customer_support_quality",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "fraud_prevention_confidence",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "account_protection_confidence",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "online_transaction_convenience",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "digital_service_accessibility",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preference_to_remain",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_bank_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_bank_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_bank_classification",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_banking_service",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_banking_channel",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_accessibility",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "reason_for_choosing_a_bank",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "intention_to_open_an_account",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "has_account_with_another_bank",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "preferred_service_offered_class_level",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "importance_service_quality",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_trust_and_security",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_digital_banking",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_low_transaction_fees",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_low_maintaining_balance",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_high_savings_interest_rates",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_low_loan_interest_rates",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_fast_transaction_processing",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_accessible_branches",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_atm_availability",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_mobile_application_usability",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_customer_support",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_bank_reputation",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "importance_convenient_banking_hours",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "expected_service_quality",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "expected_convenience",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "expected_security",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "expected_digital_banking_performance",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "customer_comment",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "comment_language",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "comment_type",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "comment_sentiment_designed_label",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "mixed_opinion_flag",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "respondent_id"
+    ],
+    "foreign_keys": [
+      [
+        "respondent_id",
+        "synthetic_customer_survey_responses",
+        "respondent_id"
+      ],
+      [
+        "bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ],
+      [
+        "city_municipality",
+        "observed_localities",
+        "locality_name"
+      ],
+      [
+        "preferred_bank_id",
+        "provisional_banks",
+        "provisional_bank_id"
+      ]
+    ],
+    "rows": 150,
+    "sha256": "246236ad36a60a0898d8a743eb62c11afc3e0cf4c34b94a30f18e17552e09fa0"
+  },
+  {
+    "name": "service_satisfaction_summary",
+    "path": "datasets/demo/service_satisfaction_summary.csv",
+    "fields": [
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "dimension",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "service_category",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "n_clients_or_reviews",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "avg_overall_satisfaction_existing_clients",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "avg_review_rating",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "positive_reviews",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "neutral_reviews",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "negative_reviews",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "positive_proportion",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "negative_proportion",
+        "type": "DOUBLE",
+        "kind": "float",
+        "nullable": true
+      },
+      {
+        "name": "evidence_note",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "all_existing_service_users",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "eligible_service_users",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "valid_overall_n",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "aggregation_cohort",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "scoring_policy_version",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "recommendation_eligible",
+        "type": "BIGINT",
+        "kind": "int",
+        "nullable": true
+      },
+      {
+        "name": "usage_scope",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "dimension",
+      "service_category"
+    ],
+    "foreign_keys": [],
+    "rows": 28,
+    "sha256": "4bca5cac1a0d238c6bfac987025caced041adcf19548e4ad62d95cfc8c5c0941"
+  },
+  {
+    "name": "respondent_service_links",
+    "path": "datasets/demo/respondent_service_links.csv",
+    "fields": [
+      {
+        "name": "respondent_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "provisional_service_id",
+        "type": "VARCHAR(64)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "service_name",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      },
+      {
+        "name": "relationship",
+        "type": "VARCHAR(191)",
+        "kind": "text",
+        "nullable": false
+      },
+      {
+        "name": "data_origin",
+        "type": "TEXT",
+        "kind": "text",
+        "nullable": true
+      }
+    ],
+    "primary_key": [
+      "respondent_id",
+      "provisional_service_id",
+      "relationship"
+    ],
+    "foreign_keys": [
+      [
+        "respondent_id",
+        "synthetic_customer_survey_responses",
+        "respondent_id"
+      ],
+      [
+        "provisional_service_id",
+        "provisional_services",
+        "provisional_service_id"
+      ]
+    ],
+    "rows": 2591,
+    "sha256": "4864f155919d756473d341999bbbe45297c1917ca636deab4afae04f798426e8"
+  }
+]

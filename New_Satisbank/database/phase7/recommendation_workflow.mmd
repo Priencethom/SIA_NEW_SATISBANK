@@ -1,0 +1,14 @@
+flowchart TD
+    A[Authenticated session or guest] --> B[Read existing preference service]
+    B --> C{Preferences ready}
+    C -->|No| D[Return onboarding or guest state]
+    C -->|Yes| E[Read complete released evidence batches]
+    E --> F{Read complete and candidates eligible}
+    F -->|No| G[Return evidence or availability state]
+    F -->|Yes| H[Build weighted applicable criteria]
+    H --> I[Evaluate facts and comparable financial groups]
+    I --> J[Compute match and separate coverage]
+    J --> K{Coverage count and relevance gates}
+    K -->|No| L[Explain missing or nonmatching evidence]
+    K -->|Yes| M[Deterministic ranking and tied ranks]
+    M --> N[Shared Dashboard and Recommendations presentation]

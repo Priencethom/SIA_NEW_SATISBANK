@@ -1,0 +1,24 @@
+Bank ID,Bank Name,Classification,Catalog Records,Published Claims,Applicable Field Cells,Source Supported Field Cells,Field Disclosure Capture %,Requirements With Any Evidence,Main Limitation
+SB-002,Asia United Bank,Commercial Bank,9,39,39,8,20.51,8,503 / indexed-only deposit and housing evidence
+SB-004,Bank of Commerce,Commercial Bank,23,72,102,42,41.18,13,Starred credit-card fee alternatives
+SB-006,BDO Network Bank,Thrift Bank,16,21,83,2,2.41,10,Legacy digital-service and TD terms
+SB-007,BDO Unibank,Universal Bank,12,28,53,15,28.3,16,Product listing / numerical detail gaps
+SB-009,BPI,Universal Bank,36,160,162,93,57.41,18,Plan Ahead tax language requires reconfirmation
+SB-011,China Bank Savings,Thrift Bank,22,33,122,10,8.2,15,Eligibility inconsistency; Dated CBS savings rates and inaccessible pages
+SB-012,China Banking Corp.,Universal Bank,18,53,78,32,41.03,13,"Currentness, exhaustive product coverage and local branch offers require confirmation."
+SB-013,City Savings Bank,Thrift Bank,9,26,46,13,28.26,10,Power Savings incomplete page
+SB-014,Citystate Savings Bank,Thrift Bank,14,40,78,26,33.33,13,"Currentness, exhaustive product coverage and local branch offers require confirmation."
+SB-016,EastWest Bank,Commercial Bank,37,134,162,96,59.26,16,"Currentness, exhaustive product coverage and local branch offers require confirmation."
+SB-020,Land Bank of the Philippines,Universal Bank,20,92,88,64,72.73,12,Dated deposit schedule / interactive site
+SB-021,Malayan Bank,Thrift Bank,19,76,103,31,30.1,15,"Currentness, exhaustive product coverage and local branch offers require confirmation."
+SB-022,Maybank Philippines,Commercial Bank,19,44,89,24,26.97,17,Conflicting MP1 rate schedules
+SB-023,Metrobank,Universal Bank,30,382,122,80,65.57,18,Malformed SSS pensioner interest rate
+SB-025,Philippine Business Bank,Thrift Bank,17,31,105,14,13.33,9,Deposit-detail and weekly-rate limitations
+SB-026,Philippine National Bank,Universal Bank,24,79,92,54,58.7,10,Account conversion and dated card tariffs
+SB-027,Philtrust Bank,Commercial Bank,6,22,28,15,53.57,12,Legacy standalone personal loan not reverified
+SB-028,Producers Bank,Thrift Bank,27,153,129,75,58.14,16,Known Phase3 fee conflicts retained
+SB-029,PSBank,Thrift Bank,10,20,49,6,12.24,10,Co-branded issuer identity; Rates-page extraction limitation
+SB-030,Queen City Development Bank,Thrift Bank,31,101,168,59,35.12,15,Image rate dates
+SB-031,RCBC,Universal Bank,38,135,138,69,50.0,10,Rate notices and replaced card channels
+SB-041,Security Bank,Universal Bank,11,37,51,24,47.06,16,Unavailable card / old combined personal-loan record
+SB-043,UnionBank,Universal Bank,19,50,69,0,0.0,6,Indexed-only and inconsistent legacy FAQ

@@ -1,0 +1,84 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_016_detail_sections.txt SHA256: c44176dee10832d64f939bdf9dc40cbb768830db1b2314bc85cf92913119c00d
+Accounts | Checking Accounts | China Bank Philippines | Chinabank Website (https://www.chinabank.ph/accounts-peso-checking)
+citeturn97view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn96view4","lineno":38}); Total lines: 136
+L0: 【0†iframe†www.googletagmanager.com】
+L1: 
+L2:   * 【1†ABOUT US】
+L3:   * 【2†CONTACT US】
+L4:   *   * 【3†PERSONAL】
+L5:   * 【4†BUSINESS】
+L6: 
+L7: [Input: Search keyword] [Button: Search]
+L8: 
+L9: [Button: Close]
+L10: 
+L11:   * 【5†SAVE】
+L12:   * 【6†CARDS】
+L13:   * 【7†BORROW】
+L14:   * 【8†INVEST】
+L15:   * 【9†PROTECT】
+L16:   * 【10†CHANNELS】
+L17:   * 【11†LOG IN†digital.chinabank.ph】
+L18:   * 【1†ABOUT US】
+L19:   * 【2†CONTACT US】
+L20:   * 【3†PERSONAL】
+L21:     * 【5†SAVE】
+L22:     * 【6†CARDS】
+L23:     * 【7†BORROW】
+L24:     * 【8†INVEST】
+L25:     * 【9†PROTECT】
+L26:     * 【10†CHANNELS】
+L27:     * 【11†LOG IN†digital.chinabank.ph】
+L28:   * 【4†BUSINESS】
+L29: ## Choose an account that meets your needs.
+L30: 
+L31:   * 【12†Peso Savings Accounts】
+L32:   * 【13†Peso Checking Account】
+L33:   * 【14†Peso Term Deposits】
+L34:   * 【15†Remittance Accounts】
+L35:   * 【16†Foreign Currency Savings Accounts】
+L36:   * 【17†Foreign Currency Term Deposits】
+L37: 
+L38: [Select]
+L39: 
+L40: 【18†Image: DEPOSIT】
+L41: 
+L42: DEPOSIT
+L43: ### CBC Check Plus
+L44: 
+L45: Initial Deposit Requirement: P5,000
+L46: Minimum Monthly Average Daily Balance Requirement: P5,000
+L47: Minimum Balance to Earn Interest: P50,000
+L48: Comes with: Debit Card, Monthly Statement of Account, Passbook
+L49: Interest Rate: 0.125% p.a., subject to 20% withholding tax
+L50: 
+L51: 【19†Check the Requirements】
+L52: ### How can we help you today?
+L53: 
+L54: Get fast answers to your queries. Check out our Help Center.
+L55: 
+L56: 【20†Visit our FAQs Page】
+L57: 
+L58: 【21†Save】
+L59: 
+L60:   * 【12†Peso Savings Accounts】
+L61:   * 【13†Peso Checking Account】
+L62:   * 【14†Peso Term Deposits】
+L63:   * 【15†Remittance Accounts】
+L64:   * 【16†Foreign Currency Savings Accounts】
+L65:   * 【17†Foreign Currency Term Deposits】
+L66: 
+L67: 【22†Cards】
+L68:   * 【23†Chinabank World Mastercard】
+L69:   * 【24†Chinabank Cash Rewards Mastercard】
+L70:   * 【25†Chinabank Platinum Mastercard】
+L71:   * 【26†Chinabank Freedom Mastercard】
+L72:   * 【27†Chinabank Prime Mastercard】
+L73: 
+L74: 【28†Borrow】
+L75: 
+L76:   * 【29†Chinabank HomePlus】
+L77:   * 【30†Chinabank AutoPlus】
+L78:   * 【31†Chinabank SalaryPlus】
+L79: 
+L80: 【32†Invest】

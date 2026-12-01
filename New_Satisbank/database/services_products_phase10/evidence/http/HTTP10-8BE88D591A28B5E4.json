@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.maybank.com.ph/iwov-resources/maybank-ph/html/mp1-savings-account/index.html",
+  "Bank_IDs": [
+    "SB-022"
+  ],
+  "Source_Keys": [
+    "P4|S4-8BE88D591A28"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "81bbee73344c07661ca0b77a671ab338dfd4f68714d697def54a1d0b4a16e9c8"
+  ],
+  "Evidence_ID": "HTTP10-8BE88D591A28B5E4",
+  "Access_UTC": "2026-11-29T10:27:43.404515+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.maybank.com.ph/iwov-resources/maybank-ph/html/mp1-savings-account/index.html",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Wed, 07 Oct 2026 06:14:03 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-8BE88D591A28B5E4.html",
+  "Archive_SHA256": "2694358c27314322ff561cf9194ceb92ab58e15ebd10e3876971531c2f241e5e",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-8BE88D591A28B5E4.txt",
+  "Text_SHA256": "f09cb36a506702b495c4104cedd4c7fe43d58da596062724d1e2f571c3266455",
+  "Bytes": 27421,
+  "Text_Characters": 2598,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

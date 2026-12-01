@@ -1,0 +1,5 @@
+{
+  "protected_path": ".local-backups/stage1_controlled_release/isolated_rehearsal_ledger_7af1ccd6faf44ef8bd3bab5a5065e1a3.dpapi",
+  "sha256": "15f015997abce48b930d13b7cf49aa99b23360df0ace28b07bab7fd734e61134",
+  "scope": "ISOLATED REHEARSAL ONLY; not live approval or live release ledger"
+}

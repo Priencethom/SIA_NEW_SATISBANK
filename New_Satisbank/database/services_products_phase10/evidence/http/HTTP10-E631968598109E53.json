@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.eastwestbanker.com/cards/creditcards/priority-visa-infinite",
+  "Bank_IDs": [
+    "SB-016"
+  ],
+  "Source_Keys": [
+    "P4|S4-E63196859810"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "d81f2ac6c1dd5fb9cf3e01c91b29e297d29f57f6ce87263c5c72fd2ebd78d6ec"
+  ],
+  "Evidence_ID": "HTTP10-E631968598109E53",
+  "Access_UTC": "2026-11-29T10:28:12.824688+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.eastwestbanker.com/cards/creditcards/priority-visa-infinite",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:21:11 GMT",
+  "HTTP_ETag": "\"1795947671\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-E631968598109E53.html",
+  "Archive_SHA256": "812cdb76186439f78c43a136c4d6e3bcd891dffa799f857eaf44d5cfaa92509f",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-E631968598109E53.txt",
+  "Text_SHA256": "a198165a8fa3d2ae3d7df0c3131ce8baff7b5a84e954c44761c44acca41511f9",
+  "Bytes": 285254,
+  "Text_Characters": 35056,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,19 @@
+{
+  "1366 registration no overflow": true,
+  "1366 registration card scrolls": true,
+  "1366 password toggle": true,
+  "1366 profile no overflow": true,
+  "768 registration no overflow": true,
+  "768 registration card scrolls": true,
+  "768 password toggle": true,
+  "768 profile no overflow": true,
+  "390 registration no overflow": true,
+  "390 registration card scrolls": true,
+  "390 password toggle": true,
+  "390 profile no overflow": true,
+  "360 registration no overflow": true,
+  "360 registration card scrolls": true,
+  "360 password toggle": true,
+  "360 profile no overflow": true,
+  "external_assets": "Blocked HTTPS fonts/icons during browser checks; local layout and functionality tested."
+}

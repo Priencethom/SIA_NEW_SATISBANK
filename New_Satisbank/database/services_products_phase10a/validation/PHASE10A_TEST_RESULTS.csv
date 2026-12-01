@@ -1,0 +1,111 @@
+check,result,detail
+All49 original bank IDs retained with exact canonical names,PASS,null
+All18 explicit priorities selected,PASS,null
+17 priority and34 total operating packages supported,PASS,null
+GM Bank is not promoted by stale news or registration alone,PASS,null
+Current bank evidence uses actual dated sources within90days,PASS,null
+PDIC name matches have recorded row/page evidence and dated scope,PASS,null
+No local branch activity inferred from national or PDIC listings,PASS,null
+All61 category cases retained;32high8medium21unresolved,PASS,null
+All40 proposals remain within existing17 categories,PASS,null
+Four exact regulator corrections preserved as proposals,PASS,null
+All54 correct prior product packages preserved,PASS,null
+59 selected native product IDs have same-bank ownership,PASS,null
+56 products have review-ready required source terms,PASS,null
+New Tonik account and TD requirements fully scoped,PASS,null
+Maybank incomplete documents and EW TD eligibility remain explicit holds,PASS,null
+54 conditional product graphs have supported bank parents,PASS,null
+Rates31 and fees75 stable unique identities,PASS,null
+Six review-ready rate packages retain real native staging FKs,PASS,null
+Five Tonik dated terms preserve original values and explicit bonus exclusion,PASS,null
+Maya source-supported date correction preserves imported original date,PASS,null
+No fee effective date invented to clear release gate,PASS,null
+Genuine zero and unknown fee values remain distinct,PASS,null
+EW dated window does not turn tax-p.a. wording into rate basis,PASS,null
+Maybank document version is not financial effective date,PASS,null
+Every conditional rate depends on a supported product and bank,PASS,null
+Services35 are consolidated unique bank/category keys,PASS,null
+Services reference supporting named products and valid categories,PASS,null
+All33 conditional services have exact native bank/service parents,PASS,null
+Recovered13 rows match original recorded checksum URL and summary,PASS,null
+Recovered file is byte-identical to a preserved original,PASS,null
+All298 candidates have stable unique identities,PASS,null
+All candidate states use the approved vocabulary,PASS,null
+All actual human/validity decisions remain blank,PASS,null
+No candidate evidence auto-promoted and no actual release flags,PASS,null
+Conditional counts are graph-filtered by record type,PASS,null
+Every proposed value and source summary can be reviewed per record,PASS,null
+All98 source entries preserve valid retained byte/text hashes,PASS,"{""Sources"": 98, ""Bad"": []}"
+79 prior captures reused with original access timestamps,PASS,null
+Three inaccessible alternatives do not acquire fake evidence,PASS,null
+Frozen overall completeness uses identical Phase10 denominators,PASS,null
+Targeted field completeness recomputes explicit cell fractions,PASS,null
+PRIORITY_BANK_VERIFICATION.xlsx valid ZIP/XML container,PASS,null
+PRIORITY_BANK_VERIFICATION.xlsx exact sheet counts/formula safety/styles,PASS,null
+PRIORITY_BANK_VERIFICATION.xlsx/Priority18 approval cells genuinely blank,PASS,null
+PRIORITY_BANK_VERIFICATION.xlsx/All49 Banks approval cells genuinely blank,PASS,null
+PRIORITY_BANK_VERIFICATION.xlsx UTF8 principal-sheet CSV row count,PASS,null
+BANK_OPERATING_STATUS_REVIEW.xlsx valid ZIP/XML container,PASS,null
+BANK_OPERATING_STATUS_REVIEW.xlsx exact sheet counts/formula safety/styles,PASS,null
+BANK_OPERATING_STATUS_REVIEW.xlsx/All49 Operation approval cells genuinely blank,PASS,null
+BANK_OPERATING_STATUS_REVIEW.xlsx UTF8 principal-sheet CSV row count,PASS,null
+BANK_CLASSIFICATION_CORRECTIONS.xlsx valid ZIP/XML container,PASS,null
+BANK_CLASSIFICATION_CORRECTIONS.xlsx exact sheet counts/formula safety/styles,PASS,null
+BANK_CLASSIFICATION_CORRECTIONS.xlsx/Four Proposals approval cells genuinely blank,PASS,null
+BANK_CLASSIFICATION_CORRECTIONS.xlsx/Current49 Registry approval cells genuinely blank,PASS,null
+BANK_CLASSIFICATION_CORRECTIONS.xlsx UTF8 principal-sheet CSV row count,PASS,null
+PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx valid ZIP/XML container,PASS,null
+PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx exact sheet counts/formula safety/styles,PASS,null
+PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx/All61 Decisions approval cells genuinely blank,PASS,null
+PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx UTF8 principal-sheet CSV row count,PASS,null
+MINIMUM_VIABLE_PRODUCT_DATASET.xlsx valid ZIP/XML container,PASS,null
+MINIMUM_VIABLE_PRODUCT_DATASET.xlsx exact sheet counts/formula safety/styles,PASS,null
+MINIMUM_VIABLE_PRODUCT_DATASET.xlsx/Selected59 Products approval cells genuinely blank,PASS,null
+MINIMUM_VIABLE_PRODUCT_DATASET.xlsx/Service35 Assertions approval cells genuinely blank,PASS,null
+MINIMUM_VIABLE_PRODUCT_DATASET.xlsx UTF8 principal-sheet CSV row count,PASS,null
+ESSENTIAL_INTEREST_RATES.xlsx valid ZIP/XML container,PASS,null
+ESSENTIAL_INTEREST_RATES.xlsx exact sheet counts/formula safety/styles,PASS,null
+ESSENTIAL_INTEREST_RATES.xlsx/Rates31 approval cells genuinely blank,PASS,null
+ESSENTIAL_INTEREST_RATES.xlsx UTF8 principal-sheet CSV row count,PASS,null
+ESSENTIAL_FEES_AND_BALANCES.xlsx valid ZIP/XML container,PASS,null
+ESSENTIAL_FEES_AND_BALANCES.xlsx exact sheet counts/formula safety/styles,PASS,null
+ESSENTIAL_FEES_AND_BALANCES.xlsx/Fees75 approval cells genuinely blank,PASS,null
+ESSENTIAL_FEES_AND_BALANCES.xlsx UTF8 principal-sheet CSV row count,PASS,null
+OPERATIONAL_BANK_CANDIDATES.xlsx valid ZIP/XML container,PASS,null
+OPERATIONAL_BANK_CANDIDATES.xlsx exact sheet counts/formula safety/styles,PASS,null
+OPERATIONAL_BANK_CANDIDATES.xlsx/Bank49 Candidates approval cells genuinely blank,PASS,null
+OPERATIONAL_BANK_CANDIDATES.xlsx/Profile49 Candidates approval cells genuinely blank,PASS,null
+OPERATIONAL_BANK_CANDIDATES.xlsx UTF8 principal-sheet CSV row count,PASS,null
+OPERATIONAL_RELEASE_CANDIDATES.xlsx valid ZIP/XML container,PASS,null
+OPERATIONAL_RELEASE_CANDIDATES.xlsx exact sheet counts/formula safety/styles,PASS,null
+OPERATIONAL_RELEASE_CANDIDATES.xlsx/All298 Candidates approval cells genuinely blank,PASS,null
+OPERATIONAL_RELEASE_CANDIDATES.xlsx/Service35 Assertions approval cells genuinely blank,PASS,null
+OPERATIONAL_RELEASE_CANDIDATES.xlsx UTF8 principal-sheet CSV row count,PASS,null
+CONSOLIDATED_HUMAN_REVIEW.xlsx valid ZIP/XML container,PASS,null
+CONSOLIDATED_HUMAN_REVIEW.xlsx exact sheet counts/formula safety/styles,PASS,null
+CONSOLIDATED_HUMAN_REVIEW.xlsx/Record Specific Review approval cells genuinely blank,PASS,null
+CONSOLIDATED_HUMAN_REVIEW.xlsx/Bank Review Groups approval cells genuinely blank,PASS,null
+CONSOLIDATED_HUMAN_REVIEW.xlsx/61 Category Decisions approval cells genuinely blank,PASS,null
+CONSOLIDATED_HUMAN_REVIEW.xlsx/4 Class Corrections approval cells genuinely blank,PASS,null
+CONSOLIDATED_HUMAN_REVIEW.xlsx UTF8 principal-sheet CSV row count,PASS,null
+UPDATED_COMPLETENESS_REPORT.xlsx valid ZIP/XML container,PASS,null
+UPDATED_COMPLETENESS_REPORT.xlsx exact sheet counts/formula safety/styles,PASS,null
+UPDATED_COMPLETENESS_REPORT.xlsx UTF8 principal-sheet CSV row count,PASS,null
+Native rehearsal uses random disposable database,PASS,null
+Isolated server date consistent with client research date,PASS,null
+Native proposed graphs expose2banks2products2services6rates,PASS,null
+No fee without explicit financial dates is rehearsed as eligible,PASS,null
+Native duplicate candidate rate rejected,PASS,"{""error_type"": ""IntegrityError"", ""code"": 1062}"
+Rejected duplicate leaves every fixture row intact,PASS,null
+Native wrong-bank product ownership rejected,PASS,"{""error_type"": ""IntegrityError"", ""code"": 1452}"
+Native unreviewed source-status release rejected,PASS,"{""error_type"": ""IntegrityError"", ""code"": 4025}"
+Native invalid category rejected,PASS,"{""error_type"": ""IntegrityError"", ""code"": 1452}"
+Real engine does not compare savings against TD to fabricate relative scores,PASS,null
+Real engine still rejects undated financial inputs,PASS,null
+Undated test rollback restores exact approved-fixture values,PASS,null
+All97 native candidate FK relationships have zero orphans,PASS,null
+Candidate graph rollback restores all pre-fixture records and definitions,PASS,null
+Live records schema and views equal accepted Phase10 and fresh baseline,PASS,null
+All97 live FK relationships remain orphan-free,PASS,null
+Protected live account identity and taxonomy counts preserved,PASS,null
+All live operational tables and release views still empty,PASS,null

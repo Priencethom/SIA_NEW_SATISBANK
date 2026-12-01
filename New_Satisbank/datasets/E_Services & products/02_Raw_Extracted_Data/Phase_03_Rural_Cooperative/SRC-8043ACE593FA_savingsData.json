@@ -1,0 +1,117 @@
+{
+  "kiddie": {
+    "title": "Kiddie Savings",
+    "icon": "assets/images/savings/kiddie.png",
+    "alt": "Kiddie Savings",
+    "desc": "We offer the Kiddie Savings program designed to teach children ages 7-16 years old to develop the habit of saving at an early age. This account encourages financial discipline, goal-setting, and smart money management in a fun and simple way, allowing parents or guardians to guide their children in building a secure financial future.",
+    "requirements": [
+      {
+        "heading": "Applicant Requirements:",
+        "sub-title": "",
+        "items": [
+          "Student ID",
+          "Birth certificate",
+          "₱100.00 minimum deposit amount"
+        ]
+      }
+    ]
+  },
+  "regular": {
+    "title": "Regular Savings Deposit",
+    "icon": "assets/images/savings/regular.png",
+    "alt": "Regular Savings Deposit",
+    "desc": "We offer our Savings Deposit account designed for safe and convenient money saving. It allows clients to deposit and withdraw funds anytime while earning interest, helping them build and manage their savings with ease and security.",
+    "requirements": [
+      {
+        "heading": "Requirements for a personal account:",
+        "sub-title": "",
+        "items": [
+          "A. Individual Account",
+          "2 x 2 ID picture",
+          "Two (2) valid government-issued IDs",
+          "B. Joint Account",
+          "2 x 2 ID picture of each depositor",
+          "Two (2) valid government-issued IDs of each depositor",
+          "C. ITF or FAO Account",
+          "2 x 2 ID picture of guardian or representative",
+          "Two (2) valid government-issued IDs of guardian or representative",
+          "Birth certificate of the account owner"
+        ]
+      },
+      {
+        "heading": "Requirements for a corporate or commercial account:",
+        "sub-title": "",
+        "items": [
+          "A. Sole Single Proprietorship",
+          "2 x 2 picture",
+          "Two (2) valid government-issued IDs",
+          "Business permit",
+          "DTI or BIR certificate of registration",
+          "B. Partnership",
+          "2 x 2 picture of authorized signatory/ies",
+          "Two (2) valid government-issued IDs of authorized signatory/ies",
+          "Partner's resolution authorizing to open an account",
+          "SEC certificate of registration",
+          "Articles of partnership and bylaws",
+          "Latest General Information Sheet (GIS)",
+          "C. Domestic Corporation",
+          "2 x 2 picture (2 copies) of authorized signatory/ies",
+          "Two (2) valid government-issued IDs of authorized signatory/ies",
+          "Board resolution authorizing to open an account",
+          "SEC certificate of registration",
+          "Articles of corporation and bylaws",
+          "Latest General Information Sheet (GIS)"
+        ]
+      }
+    ]
+  },
+  "time": {
+    "title": "Time Deposit",
+    "icon": "assets/images/savings/time.png",
+    "alt": "Time Deposit",
+    "desc": "We offer the Time Deposit account for clients who want to grow their money at higher interest rates over a fixed period. Funds are placed for a set term, encouraging disciplined saving while maximizing earnings until maturity.",
+    "requirements": [
+      {
+        "heading": "Requirements for a personal account:",
+        "sub-title": "",
+        "items": [
+          "A. Individual Account",
+          "2 x 2 ID picture",
+          "Two (2) valid government-issued IDs",
+          "B. Joint Account",
+          "2 x 2 ID picture of each depositor",
+          "Two (2) valid government-issued IDs of each depositor",
+          "C. ITF or FAO Account",
+          "2 x 2 ID picture of guardian or representative",
+          "Two (2) valid government-issued IDs of guardian or representative",
+          "Birth certificate of the account owner"
+        ]
+      },
+      {
+        "heading": "Requirements for a corporate or commercial account:",
+        "sub-title": "",
+        "items": [
+          "A. Sole Single Proprietorship",
+          "2 x 2 picture",
+          "Two (2) valid government-issued IDs",
+          "Business permit",
+          "DTI or BIR certificate of registration",
+          "B. Partnership",
+          "2 x 2 picture of authorized signatory/ies",
+          "Two (2) valid government-issued IDs of authorized signatory/ies",
+          "Partner's resolution authorizing to open an account",
+          "SEC certificate of registration",
+          "Articles of partnership and bylaws",
+          "Latest General Information Sheet (GIS)",
+          "C. Domestic Corporation",
+          "2 x 2 picture (2 copies) of authorized signatory/ies",
+          "Two (2) valid government-issued IDs of authorized signatory/ies",
+          "Board resolution authorizing to open an account",
+          "SEC certificate of registration",
+          "Articles of corporation and bylaws",
+          "Latest General Information Sheet (GIS)"
+        ]
+      }
+    ]
+  }
+}

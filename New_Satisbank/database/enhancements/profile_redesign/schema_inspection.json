@@ -1,0 +1,230 @@
+{
+  "passed": 5,
+  "failed": 0,
+  "checks": {
+    "existing nullable address varchar255": true,
+    "actual preference timestamp exists": true,
+    "existing unique preference owner": true,
+    "existing email uniqueness": true,
+    "all required references inspected exist": true
+  },
+  "columns": [
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "id",
+      "COLUMN_TYPE": "int(11)",
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "username",
+      "COLUMN_TYPE": "varchar(100)",
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "password",
+      "COLUMN_TYPE": "varchar(255)",
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "role",
+      "COLUMN_TYPE": "enum('user','admin')",
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "created_at",
+      "COLUMN_TYPE": "timestamp",
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "profile_photo",
+      "COLUMN_TYPE": "varchar(255)",
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "email",
+      "COLUMN_TYPE": "varchar(254)",
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "full_name",
+      "COLUMN_TYPE": "varchar(100)",
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "terms_accepted_at",
+      "COLUMN_TYPE": "datetime",
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "onboarding_completed",
+      "COLUMN_TYPE": "tinyint(1)",
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "session_version",
+      "COLUMN_TYPE": "int(11)",
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "is_demo",
+      "COLUMN_TYPE": "tinyint(1)",
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "updated_at",
+      "COLUMN_TYPE": "timestamp",
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "TABLE_NAME": "users",
+      "COLUMN_NAME": "address",
+      "COLUMN_TYPE": "varchar(255)",
+      "IS_NULLABLE": "YES"
+    },
+    {
+      "TABLE_NAME": "user_preferences",
+      "COLUMN_NAME": "user_id",
+      "COLUMN_TYPE": "int(11)",
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "TABLE_NAME": "user_preferences",
+      "COLUMN_NAME": "responses",
+      "COLUMN_TYPE": "longtext",
+      "IS_NULLABLE": "NO"
+    },
+    {
+      "TABLE_NAME": "user_preferences",
+      "COLUMN_NAME": "updated_at",
+      "COLUMN_TYPE": "timestamp",
+      "IS_NULLABLE": "NO"
+    }
+  ],
+  "indices": [
+    {
+      "TABLE_NAME": "users",
+      "INDEX_NAME": "auth_email_unique",
+      "NON_UNIQUE": 0,
+      "COLUMN_NAME": "email"
+    },
+    {
+      "TABLE_NAME": "users",
+      "INDEX_NAME": "PRIMARY",
+      "NON_UNIQUE": 0,
+      "COLUMN_NAME": "id"
+    },
+    {
+      "TABLE_NAME": "users",
+      "INDEX_NAME": "username",
+      "NON_UNIQUE": 0,
+      "COLUMN_NAME": "username"
+    },
+    {
+      "TABLE_NAME": "user_preferences",
+      "INDEX_NAME": "PRIMARY",
+      "NON_UNIQUE": 0,
+      "COLUMN_NAME": "user_id"
+    }
+  ],
+  "counts": {
+    "users": 7,
+    "user_preferences": 2,
+    "sb_saved_banks": 2,
+    "sb_saved_comparisons": 1
+  },
+  "references": [
+    {
+      "path": "database/enhancements/registration_profile/REGISTRATION_PROFILE_ENHANCEMENT_REPORT.md",
+      "exists": true,
+      "sha256": "5e69e929095ebea8d498315dc027561459bca1d1f215e6db8ef2a911eb56df16"
+    },
+    {
+      "path": "database/enhancements/registration_profile/AUTHORIZED_SCHEMA_CHANGE.md",
+      "exists": true,
+      "sha256": "98942de78723d489b651909667f6febcd21ab27c71e0d797c52d5e6feb99b9bc"
+    },
+    {
+      "path": "app.py",
+      "exists": true,
+      "sha256": "28dac468050de230dfb1426ba8d1d1beba67f7034f4d87b306e0e15b42fd2748"
+    },
+    {
+      "path": "onboarding.py",
+      "exists": true,
+      "sha256": "c10c6c5f5626699199716839dc20706a29a53173feb3b677ca119bc802536302"
+    },
+    {
+      "path": "module_data.py",
+      "exists": true,
+      "sha256": "66dafc868f90d70e56f2a8e10200863d02e0142035887484a15ff26e87e374b8"
+    },
+    {
+      "path": "templates/auth/register.html",
+      "exists": true,
+      "sha256": "176b7f327ab1c2a0177bc80554a2642d5dcbe4c115a2fa69ec57a55957b7ffe5"
+    },
+    {
+      "path": "templates/auth/base_auth.html",
+      "exists": true,
+      "sha256": "c46c3a6901e758cce8b50e5b2db723a7169851ed6cb145bbd52e858caaa5e4ea"
+    },
+    {
+      "path": "templates/module_base.html",
+      "exists": true,
+      "sha256": "f6dda44b5f39086d1d2fbdb9bf100e735684b05ba96d864317fb92128a791739"
+    },
+    {
+      "path": "templates/module_parts.html",
+      "exists": true,
+      "sha256": "fc220dcf3c455bfe0dea810932f768a1a3a89e2b0dcbd46de191b2c92cf33e18"
+    },
+    {
+      "path": "templates/components/_header.html",
+      "exists": true,
+      "sha256": "4b69dcb864eaa7d067168d8804b0649e85ae9db688a7c1ff1eba152737094398"
+    },
+    {
+      "path": "templates/components/_sidebar.html",
+      "exists": true,
+      "sha256": "8e12f128f7a6ce65e86f56f281f4fc7759ba1731ed74522fe330e82c1b710306"
+    },
+    {
+      "path": "static/js/auth.js",
+      "exists": true,
+      "sha256": "1a59226bf90395707b7f1b972c840e02b99f2bf165a210f85747565bba9f2b50"
+    },
+    {
+      "path": "static/css/1-dashboard/dashboard.css",
+      "exists": true,
+      "sha256": "45a5f345e3ab71b4f5a5706649a085632f49096500b85d725e15d2e7ef54a217"
+    },
+    {
+      "path": "static/css/5-bankInfo/bankProfile.css",
+      "exists": true,
+      "sha256": "abc74a6ebe24f40f24c73ba4b5eded30430fb5a5e9df1caa07112d543e682500"
+    },
+    {
+      "path": "static/css/system_modules.css",
+      "exists": true,
+      "sha256": "b88ec794e33d53a19ec7240267a855ed076f28ddfc392983db649f93cc5fc4be"
+    },
+    {
+      "path": "static/js/system_modules.js",
+      "exists": true,
+      "sha256": "a9a1972ebce04413af7292e1e56108df3e7fa647e46b3f8f484a29910da1814f"
+    }
+  ],
+  "schema_decision": "No migration needed or executed. Existing nullable address, secure credential field and unique preference owner/timestamp reused."
+}

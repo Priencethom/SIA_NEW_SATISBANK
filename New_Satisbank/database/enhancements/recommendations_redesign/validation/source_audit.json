@@ -1,0 +1,33 @@
+{
+  "passed": 8,
+  "failed": 0,
+  "checks": {
+    "original_43_directory": true,
+    "canonical_49_preserved": true,
+    "canonical_17_services": true,
+    "existing_42_aliases": true,
+    "no_live_released_candidates": true,
+    "genuine_satisfaction_unavailable": true,
+    "original_coverage_70": true,
+    "original_configuration_7_1": true
+  },
+  "counts": {
+    "users": 7,
+    "user_preferences": 2,
+    "sb_saved_banks": 2,
+    "sb_saved_comparisons": 0,
+    "sb_bank_identities": 49,
+    "sb_service_categories": 17,
+    "sb_service_aliases": 42,
+    "sb_public_banks": 0
+  },
+  "live_eligible_banks": 0,
+  "live_recommendation_count": 0,
+  "limitations": "No released operational bank candidates or eligible satisfaction measurements; no synthetic or quarantined facts read.",
+  "configuration": {
+    "version": "7.1",
+    "minimum_coverage": 70,
+    "minimum_assessable_criteria": 2,
+    "minimum_match": 0
+  }
+}

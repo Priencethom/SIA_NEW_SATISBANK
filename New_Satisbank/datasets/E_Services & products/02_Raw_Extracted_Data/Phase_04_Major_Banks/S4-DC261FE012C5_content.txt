@@ -1,0 +1,420 @@
+C1: BUSINESS - DEPOSITS
+C2: Business Time Deposit
+C3: Time Deposits
+C4: A deposit which earns interest based on a pre-determined fixed interest rate for a fixed period of time/tenor and is supported by a Certificate.
+C5: Time Deposit Accounts
+C6: Time Deposit Currencies
+C7: Philippine Peso Time Deposit
+C8: US Dollar Time Deposit
+C9: Euro Time Deposit
+C10: Singapore Dollar Time Deposit
+C11: Chinese Yuan Time Deposit
+C12: Japanese Yen Time Deposit
+C13: Australian Dollar Time Deposit
+C14: Rates
+C15: Peso Time Deposit
+C16: November 24 to December 1, 2026
+C17: Amount Range
+C18: 30 Days
+C19: 60 Days
+C20: 90 Days
+C21: 180 Days
+C22: 270 Days
+C23: 360 Days
+C24: PhP 10,000 to < 100,000
+C25: 0.625%
+C26: 0.675%
+C27: 0.725%
+C28: 0.825%
+C29: 1.125%
+C30: 1.125%
+C31: PhP 100,000 to < 500,000
+C32: 3.050%
+C33: 3.170%
+C34: 3.280%
+C35: 3.520%
+C36: 3.520%
+C37: 3.570%
+C38: PhP 500,000 to < 1 million
+C39: 3.050%
+C40: 3.170%
+C41: 3.280%
+C42: 3.520%
+C43: 3.520%
+C44: 3.570%
+C45: PhP 1 million to < 3 million
+C46: 3.050%
+C47: 3.170%
+C48: 3.280%
+C49: 3.520%
+C50: 3.520%
+C51: 3.570%
+C52: PhP 3 million to < 5 million
+C53: 3.050%
+C54: 3.170%
+C55: 3.280%
+C56: 3.520%
+C57: 3.520%
+C58: 3.570%
+C59: PhP 5 million to < 10 million
+C60: 3.050%
+C61: 3.170%
+C62: 3.280%
+C63: 3.520%
+C64: 3.520%
+C65: 3.570%
+C66: > PhP10,000,000 to 100,000,000
+C67: 3.270%
+C68: 3.390%
+C69: 3.500%
+C70: 3.700%
+C71: 3.700%
+C72: 3.750%
+C73: PhP Gross Interest Rates are subject to 20.00% p.a. withholding tax
+C74: Online Peso Time Deposit (inclusive of 0.25% bonus rate)
+C75: ONLINE TIME DEPOSIT - INCLUSIVE OF 0.25% BONUS RATE
+C76: PhP TIME DEPOSIT
+C77: 30 Days
+C78: 60 Days
+C79: 90 Days
+C80: 180 Days
+C81: 270 Days
+C82: 360 Days
+C83: PhP 10,000 to < 100,000
+C84: 0.875%
+C85: 0.925%
+C86: 1.225%
+C87: 1.075%
+C88: 1.375%
+C89: 1.375%
+C90: PhP 100,000 to < 500,000
+C91: 3.300%
+C92: 3.420%
+C93: 3.780%
+C94: 3.770%
+C95: 3.770%
+C96: 3.820%
+C97: PhP 500,000 to < 1,000,000
+C98: 3.300%
+C99: 3.420%
+C100: 3.780%
+C101: 3.770%
+C102: 3.770%
+C103: 3.820%
+C104: PhP 1,000,000 to < 3,000,000
+C105: 3.300%
+C106: 3.420%
+C107: 3.780%
+C108: 3.770%
+C109: 3.770%
+C110: 3.820%
+C111: PhP 3,000,000 to < 5,000,000
+C112: 3.300%
+C113: 3.420%
+C114: 3.780%
+C115: 3.770%
+C116: 3.770%
+C117: 3.820%
+C118: PhP 5,000,000 to < 10,000,000
+C119: 3.300%
+C120: 3.420%
+C121: 3.780%
+C122: 3.770%
+C123: 3.770%
+C124: 3.820%
+C125: > PhP 10,000,000 to 100,000,000
+C126: 3.520%
+C127: 3.640%
+C128: 4.000%
+C129: 3.950%
+C130: 3.950%
+C131: 4.000%
+C132: Long Term PhP Time Deposit
+C133: Deposit Product
+C134: 2 years
+C135: 3 Years
+C136: 4 Years
+C137: 5 Years + 1 Day
+C138: PhP 10,000 and above
+C139: 4.400%
+C140: 4.400%
+C141: 4.400%
+C142: 4.40%
+C143: PhP Gross Interest Rates are subject to 20.00% p.a. withholding tax
+C144: USD Time Deposit
+C145: Amount Range
+C146: 30 Days
+C147: 60 Days
+C148: 90 Days
+C149: 180 Days
+C150: 270 Days
+C151: 360 Days
+C152: USD 1,000 to < 2,000
+C153: 0.135%
+C154: 0.135%
+C155: 0.135%
+C156: 0.135%
+C157: 0.160%
+C158: 0.170%
+C159: USD 2,000 to < 5,000
+C160: 2.40%
+C161: 2.550%
+C162: 2.750%
+C163: 2.800%
+C164: 2.800%
+C165: 2.800%
+C166: USD 5,000 to < 10,000
+C167: 2.40%
+C168: 2.550%
+C169: 2.750%
+C170: 2.800%
+C171: 2.800%
+C172: 2.800%
+C173: USD 10,000 < 20,000
+C174: 2.40%
+C175: 2.550%
+C176: 2.750%
+C177: 2.800%
+C178: 2.800%
+C179: 2.800%
+C180: USD 20,000 < 50,000
+C181: 2.40%
+C182: 2.550%
+C183: 2.750%
+C184: 2.800%
+C185: 2.800%
+C186: 2.800%
+C187: USD 50,000 < 100,000
+C188: 2.40%
+C189: 2.550%
+C190: 2.750%
+C191: 2.800%
+C192: 2.800%
+C193: 2.800%
+C194: USD 100,000 < 200,000
+C195: 2.40%
+C196: 2.550%
+C197: 2.750%
+C198: 2.800%
+C199: 2.800%
+C200: 2.800%
+C201: Gross Interest Rates for USD and 3rd currency deposits are subject to the following withholding tax p.a.:
+C202: > 20% for Domestic Corporation/Individual Citizen or Resident Alien
+C203: > 7.5% for Resident Foreign Corporation
+C204: Online USD Time Deposit (inclusive of 0.25% bonus rate)
+C205: Promo rate for 90D TD $5,000 and up valid from May 8 to August 31, 2025
+C206: ONLINE USD TIME DEPOSIT – INCLUSIVE OF 0.25% BONUS RATE
+C207: USD TIME DEPOSIT
+C208: 30 Days
+C209: 60 Days
+C210: 90 Days
+C211: 180 Days
+C212: 270 Days
+C213: 360 Days
+C214: USD 1,000 to < 2,000
+C215: 0.385%
+C216: 0.385%
+C217: 0.385%
+C218: 0.385%
+C219: 0.385%
+C220: 0.385%
+C221: USD 2,000 to < 5,000
+C222: 2.650%
+C223: 2.800%
+C224: 3.000%
+C225: 3.050%
+C226: 3.050%
+C227: 3.050%
+C228: USD 5,000 to < 10,000
+C229: 2.650%
+C230: 2.800%
+C231: 3.000%
+C232: 3.050%
+C233: 3.050%
+C234: 3.050%
+C235: USD 10,000 to < 20,000
+C236: 2.650%
+C237: 2.800%
+C238: 3.000%
+C239: 3.050%
+C240: 3.050%
+C241: 3.050%
+C242: USD 20,000 to < 50,000
+C243: 2.650%
+C244: 2.800%
+C245: 3.000%
+C246: 3.050%
+C247: 3.050%
+C248: 3.050%
+C249: USD 50,000 to < 100,000
+C250: 2.650%
+C251: 2.800%
+C252: 3.000%
+C253: 3.050%
+C254: 3.050%
+C255: 3.050%
+C256: USD 100,000 to < 200,000
+C257: 2.650%
+C258: 2.800%
+C259: 3.000%
+C260: 3.050%
+C261: 3.050%
+C262: 3.050%
+C263: Long Term USD Time Deposit
+C264: Amount Range
+C265: 2 Years
+C266: 3 Years
+C267: 4 Years
+C268: 5 Years + 1 Day
+C269: USD 1,000 and above
+C270: 3.300%
+C271: 3.300%
+C272: 3.300%
+C273: 3.300%
+C274: USD Gross Interest Rates are subject to 20% p.a. withholding tax
+C275: *Also available for terms of 360 days, up to 5 years
+C276: EURO Time Deposit
+C277: Amount Range
+C278: 30 Days
+C279: 60 Days
+C280: 90 Days
+C281: 180 Days
+C282: EUR 500 and above
+C283: 0.105%
+C284: 0.105%
+C285: 0.120%
+C286: 0.150%
+C287: EUR Gross Interest Rates are subject to 20% p.a. withholding tax
+C288: SGD Time Deposit
+C289: Amount Range
+C290: 30 Days
+C291: 60 Days
+C292: 90 Days
+C293: 180 Days
+C294: SGD 1,000 and above
+C295: 0.200%
+C296: 0.200%
+C297: 0.200%
+C298: 0.200%
+C299: SGD Gross Interest Rates are subject to 20% p.a. withholding tax
+C300: RMB Time Deposit
+C301: Amount Range
+C302: 30 Days
+C303: 60 Days
+C304: 90 Days
+C305: 180 Days
+C306: RMB 5,000 and above
+C307: 1.000%
+C308: 1.000%
+C309: 1.250%
+C310: 1.250%
+C311: RMB Gross Interest Rates are subject to 20% p.a. withholding tax
+C312: JPY Time Deposit
+C313: Amount Range
+C314: 30 Days
+C315: 60 Days
+C316: 90 Days
+C317: 180 Days
+C318: JPY 50,000 and above
+C319: 0.000%
+C320: 0.000%
+C321: 0.000%
+C322: 0.000%
+C323: JPY Gross Interest Rates are subject to 20% p.a. withholding tax
+C324: AUD Time Deposit
+C325: Amount Range
+C326: 30 Days
+C327: 60 Days
+C328: 90 Days
+C329: 180 Days
+C330: 360 Days
+C331: AUD 1,000 < 20,000
+C332: 0.500%
+C333: 0.500%
+C334: 0.75%
+C335: 1.000%
+C336: 1.000%
+C337: AUD 20,000 < 50,000
+C338: 0.500%
+C339: 0.500%
+C340: 0.75%
+C341: 1.000%
+C342: 1.000%
+C343: AUD 50,000 < 100,000
+C344: 0.500%
+C345: 0.500%
+C346: 0.75%
+C347: 1.000%
+C348: 1.000%
+C349: AUD 100,000 and above
+C350: 0.500%
+C351: 0.500%
+C352: 0.75%
+C353: 1.000%
+C354: 1.000%
+C355: AUD Gross Interest Rates are subject to 20% p.a. withholding tax
+C356: Want to know more about our Time Deposit? Contact us now.
+C357: Visit any EastWest Store.
+C358: Call 24-Hour Customer Service at
+C359: (+632) 8888-1700
+C360: Email us at
+C361: service@eastwestbanker.com.
+C362: Pre-requisite prior to opening a Time Deposit is an EastWest Savings or checking account bearing the same account name and ownership of the intended TD placement.
+C363: Let's give your business the growth it deserves
+C364: Find out how our products and services can bring you closer to achieving your goals. Share your contact details and let's talk.
+C365: Request for a call back
+C366: Request for a call back
+C367: News and Insights
+C368: Sharing with you the latest about EastWest, finance, and other related news and information.
+C369: See all News and Insights
+C370: See all News and Insights
+C371: EastWest Earns Great Place To Work Certification for Second Consecutive Year
+C372: November 24, 2026
+C373: News
+C374: Read more about this
+C375: Read more about this
+C376: EastWest’s Atty. Juan Alfonso D. Suarez named PMAP People Manager Exemplar
+C377: November 24, 2026
+C378: News
+C379: Read more about this
+C380: Read more about this
+C381: EastWest Wins Global Recognition for Making Digital Banking Easier for Filipinos
+C382: November 23, 2026
+C383: News
+C384: Read more about this
+C385: Read more about this
+C386: EastWest urges motorists to consider total ownership costs before buying a vehicle
+C387: November 20, 2026
+C388: News
+C389: Read more about this
+C390: Read more about this
+C391: EastWest partners with SeriousMD to expand healthcare ecosystem
+C392: November 20, 2026
+C393: News
+C394: Read more about this
+C395: Read more about this
+C396: EastWest expands retirement investing ecosystem through ATRAM partnership
+C397: November 19, 2026
+C398: News
+C399: Read more about this
+C400: Read more about this
+C401: Advisory: Prepaid Card Advisory Fee
+C402: November 13, 2026
+C403: News
+C404: Read more about this
+C405: Read more about this
+C406: EastWest Bank Prices ₱9 Billion Stock Rights Offering at ₱10.80 per Share
+C407: November 12, 2026
+C408: News
+C409: Read more about this
+C410: Read more about this
+C411: Beyond holiday spending: Making your bonus work harder for you
+C412: November 3, 2026
+C413: News
+C414: Read more about this
+C415: Read more about this
+C416: EastWest's nine-month net income at P5.0 billion
+C417: October 30, 2026
+C418: News
+C419: Read more about this
+C420: Read more about this

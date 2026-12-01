@@ -1,0 +1,657 @@
+[
+  {
+    "Source_Name": "ASENSO Rural Bank of Bautista",
+    "Bank_ID": "SB-001",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Asenso Rural Bank of Bautista, Inc. (formerly Rural Bank of Bautista, Inc.)",
+    "Bank_ID": "SB-001",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Asia United Bank",
+    "Bank_ID": "SB-002",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Asia United Bank Corporation",
+    "Bank_ID": "SB-002",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Banco Sual",
+    "Bank_ID": "SB-003",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Banco Sual (A Rural Bank), Inc.",
+    "Bank_ID": "SB-003",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Bank of Commerce",
+    "Bank_ID": "SB-004",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Bank of Commerce",
+    "Bank_ID": "SB-004",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Bayanihan Bank",
+    "Bank_ID": "SB-005",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Bayanihan Bank, Inc. (Bayanihan Bank, A Rural Bank)",
+    "Bank_ID": "SB-005",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "BDO Network Bank",
+    "Bank_ID": "SB-006",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "BDO Network Bank, Inc. (A Rural Bank) — Classified by BSP as Thrift Bank",
+    "Bank_ID": "SB-006",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "BDO Unibank",
+    "Bank_ID": "SB-007",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "BDO Unibank, Inc.",
+    "Bank_ID": "SB-007",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "BHF Rural Bank",
+    "Bank_ID": "SB-008",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "BHF Rural Bank, Inc. (BHF Bank)",
+    "Bank_ID": "SB-008",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "BPI",
+    "Bank_ID": "SB-009",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Bank of the Philippine Islands",
+    "Bank_ID": "SB-009",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Camiling Rural Bank",
+    "Bank_ID": "SB-010",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Camiling Rural Bank, Inc.",
+    "Bank_ID": "SB-010",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "China Bank Savings",
+    "Bank_ID": "SB-011",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "China Bank Savings, Inc.",
+    "Bank_ID": "SB-011",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "China Banking Corp.",
+    "Bank_ID": "SB-012",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "China Banking Corporation",
+    "Bank_ID": "SB-012",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "City Savings Bank",
+    "Bank_ID": "SB-013",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "City Savings Bank, Inc.",
+    "Bank_ID": "SB-013",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Citystate Savings Bank",
+    "Bank_ID": "SB-014",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Citystate Savings Bank, Inc.",
+    "Bank_ID": "SB-014",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "CSFirst Bank",
+    "Bank_ID": "SB-015",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "CSFirst Bank, Inc. - A Rural Bank (formerly CSF Rural Bank of Bayambang, Inc.)",
+    "Bank_ID": "SB-015",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "EastWest Bank",
+    "Bank_ID": "SB-016",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "East West Banking Corporation",
+    "Bank_ID": "SB-016",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "FICOBank",
+    "Bank_ID": "SB-017",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "First Isabela Cooperative Bank, Inc. (FICOBank)",
+    "Bank_ID": "SB-017",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "GM Bank",
+    "Bank_ID": "SB-018",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "GM Bank of Luzon, Inc. (A Rural Bank)",
+    "Bank_ID": "SB-018",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Ilocos Consolidated Cooperative Bank",
+    "Bank_ID": "SB-019",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Ilocos Consolidated Cooperative Bank (ICCB)",
+    "Bank_ID": "SB-019",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Land Bank of the Philippines",
+    "Bank_ID": "SB-020",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Land Bank of the Philippines",
+    "Bank_ID": "SB-020",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Malayan Bank",
+    "Bank_ID": "SB-021",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Malayan Bank Savings and Mortgage Bank, Inc.",
+    "Bank_ID": "SB-021",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Maybank Philippines",
+    "Bank_ID": "SB-022",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Maybank Philippines, Incorporated",
+    "Bank_ID": "SB-022",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Metrobank",
+    "Bank_ID": "SB-023",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Metropolitan Bank & Trust Company",
+    "Bank_ID": "SB-023",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Pangasinan Bank",
+    "Bank_ID": "SB-024",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Pangasinan Bank (A Rural Bank), Inc.",
+    "Bank_ID": "SB-024",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Philippine Business Bank",
+    "Bank_ID": "SB-025",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Philippine Business Bank, Inc. (A Savings Bank)",
+    "Bank_ID": "SB-025",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Philippine National Bank",
+    "Bank_ID": "SB-026",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Philippine National Bank",
+    "Bank_ID": "SB-026",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Philtrust Bank",
+    "Bank_ID": "SB-027",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Philippine Trust Company",
+    "Bank_ID": "SB-027",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Producers Bank",
+    "Bank_ID": "SB-028",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Producers Savings Bank Corporation",
+    "Bank_ID": "SB-028",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "PSBank",
+    "Bank_ID": "SB-029",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Philippine Savings Bank",
+    "Bank_ID": "SB-029",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Queen City Development Bank",
+    "Bank_ID": "SB-030",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Queen City Development Bank, Inc. (Queenbank)",
+    "Bank_ID": "SB-030",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "RCBC",
+    "Bank_ID": "SB-031",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rizal Commercial Banking Corporation",
+    "Bank_ID": "SB-031",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Alaminos",
+    "Bank_ID": "SB-032",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Alaminos (Pangasinan), Inc.",
+    "Bank_ID": "SB-032",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Anda",
+    "Bank_ID": "SB-033",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Anda (Pangasinan), Inc.",
+    "Bank_ID": "SB-033",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Angeles",
+    "Bank_ID": "SB-034",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Angeles, Inc.",
+    "Bank_ID": "SB-034",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Balungao",
+    "Bank_ID": "SB-035",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Balungao (Pangasinan), Inc.",
+    "Bank_ID": "SB-035",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Bayambang",
+    "Bank_ID": "SB-036",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Bayambang (Pangasinan), Inc.",
+    "Bank_ID": "SB-036",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Bolinao",
+    "Bank_ID": "SB-037",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Bolinao (Pangasinan), Inc.",
+    "Bank_ID": "SB-037",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Central Pangasinan",
+    "Bank_ID": "SB-038",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Central Pangasinan (Bayambang), Inc.",
+    "Bank_ID": "SB-038",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Mangaldan",
+    "Bank_ID": "SB-039",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Mangaldan, Inc. (Bangko Rural ng Mangaldan, Ink.)",
+    "Bank_ID": "SB-039",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Rosario",
+    "Bank_ID": "SB-040",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Rural Bank of Rosario (La Union), Inc.",
+    "Bank_ID": "SB-040",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Security Bank",
+    "Bank_ID": "SB-041",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Security Bank Corporation",
+    "Bank_ID": "SB-041",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Summit Bank",
+    "Bank_ID": "SB-042",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Summit Bank (Rural Bank of Tublay [Benguet], Inc.)",
+    "Bank_ID": "SB-042",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "UnionBank",
+    "Bank_ID": "SB-043",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Union Bank of the Philippines",
+    "Bank_ID": "SB-043",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "GoTyme Bank Corporation",
+    "Bank_ID": "SB-044",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "GoTyme Bank Corporation",
+    "Bank_ID": "SB-044",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Maya Bank, Inc.",
+    "Bank_ID": "SB-045",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Maya Bank, Inc.",
+    "Bank_ID": "SB-045",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Overseas Filipino Bank, Inc.",
+    "Bank_ID": "SB-046",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Overseas Filipino Bank, Inc., A Digital Bank of LANDBANK",
+    "Bank_ID": "SB-046",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Tonik Digital Bank, Inc.",
+    "Bank_ID": "SB-047",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Tonik Digital Bank, Inc.",
+    "Bank_ID": "SB-047",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Union Digital Bank",
+    "Bank_ID": "SB-048",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "UnionDigital Bank Inc.",
+    "Bank_ID": "SB-048",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "UNObank, Inc.",
+    "Bank_ID": "SB-049",
+    "Basis": "Canonical Official Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "UNObank, Inc.",
+    "Bank_ID": "SB-049",
+    "Basis": "Canonical Registered/Legal Bank Name; punctuation/case only"
+  },
+  {
+    "Source_Name": "Bayanihan Bank, Inc.",
+    "Bank_ID": "SB-005",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "BDO Network Bank, Inc.",
+    "Bank_ID": "SB-006",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "BHF Rural Bank Inc",
+    "Bank_ID": "SB-008",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "Bank of the Philippine Islands1/",
+    "Bank_ID": "SB-009",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "BPI",
+    "Bank_ID": "SB-009",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "Camiling RB Inc",
+    "Bank_ID": "SB-010",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "CHINABANK",
+    "Bank_ID": "SB-012",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "CSFirst Bank, Inc. -A Rural Bank",
+    "Bank_ID": "SB-015",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "First Isabela Cooperative Bank (FICOBANK)",
+    "Bank_ID": "SB-017",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "Ilocos Consolidated Cooperative Bank",
+    "Bank_ID": "SB-019",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "Malayan Savings Bank, Inc.",
+    "Bank_ID": "SB-021",
+    "Basis": "Canonical Official Website https://www.malayanbank.com/ identifies Malayan Savings Bank; supplemental evidence archived; legal-name discrepancy retained, master unchanged"
+  },
+  {
+    "Source_Name": "Metropolitan Bank and Trust Company",
+    "Bank_ID": "SB-023",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "METROBANK",
+    "Bank_ID": "SB-023",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "Philippine Business Bank, Inc., A Savings Bank",
+    "Bank_ID": "SB-025",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "PNB ABC",
+    "Bank_ID": "SB-026",
+    "Basis": "Contextual issuer association from aligned BSP Card Product/s and canonical names; bank-level only, not exact legal issuer/successor or current fee certification"
+  },
+  {
+    "Source_Name": "Queen City Development Bank, Inc. or Queenbank, A Thrift Bank",
+    "Bank_ID": "SB-030",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "Rizal Commercial Banking Corp (RCBC Group)",
+    "Bank_ID": "SB-031",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "RCBC BANKARD",
+    "Bank_ID": "SB-031",
+    "Basis": "Contextual issuer association from aligned BSP Card Product/s and canonical names; bank-level only, not exact legal issuer/successor or current fee certification"
+  },
+  {
+    "Source_Name": "RB of Anda (Pangasinan) Inc",
+    "Bank_ID": "SB-033",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "RB of Balungao (Pangasinan) Inc",
+    "Bank_ID": "SB-035",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "RB of Bayambang (Pangasinan) Inc",
+    "Bank_ID": "SB-036",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "RB of Central Pangasinan (Bayambang) Inc",
+    "Bank_ID": "SB-038",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "RB of Mangaldan Inc (Bangko Rural Ng Mangaldan Ink)",
+    "Bank_ID": "SB-039",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "Summit Bank (Rural Bank of Tublay, Inc.)",
+    "Bank_ID": "SB-042",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "Overseas Filipino Bank, Inc.",
+    "Bank_ID": "SB-046",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "UnionDigital Bank, Inc.",
+    "Bank_ID": "SB-048",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "BANCO DE ORO",
+    "Bank_ID": "SB-007",
+    "Basis": "Contextual issuer association from aligned BSP Card Product/s and canonical names; bank-level only, not exact legal issuer/successor or current fee certification"
+  },
+  {
+    "Source_Name": "ASIA UNITED BANK",
+    "Bank_ID": "SB-002",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "EWB",
+    "Bank_ID": "SB-016",
+    "Basis": "Contextual issuer association from aligned BSP Card Product/s and canonical names; bank-level only, not exact legal issuer/successor or current fee certification"
+  },
+  {
+    "Source_Name": "LBP",
+    "Bank_ID": "SB-020",
+    "Basis": "Contextual issuer association from aligned BSP Card Product/s and canonical names; bank-level only, not exact legal issuer/successor or current fee certification"
+  },
+  {
+    "Source_Name": "MPI",
+    "Bank_ID": "SB-022",
+    "Basis": "Contextual issuer association from aligned BSP Card Product/s and canonical names; bank-level only, not exact legal issuer/successor or current fee certification"
+  },
+  {
+    "Source_Name": "SECURITY BANK",
+    "Bank_ID": "SB-041",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  },
+  {
+    "Source_Name": "UNION BANK",
+    "Bank_ID": "SB-043",
+    "Basis": "Curated lexical variant of canonical name; no fuzzy acceptance"
+  }
+]

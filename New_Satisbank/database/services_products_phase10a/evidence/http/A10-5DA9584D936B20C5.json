@@ -1,0 +1,38 @@
+{
+  "URL": "https://tonikbank.com/savings-cards/stashes",
+  "Bank_IDs": [
+    "SB-047"
+  ],
+  "Source_Keys": [
+    "P5|S5-5DA9584D936B"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "9be641e075109baecebbc4111729baefe3737950fc995234302ce50c77f1caa4"
+  ],
+  "Evidence_ID": "A10-5DA9584D936B20C5",
+  "Access_UTC": "2026-11-29T10:28:31.843925+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://tonikbank.com/savings-cards/stashes",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 07:13:01 GMT",
+  "HTTP_ETag": "\"1795936381\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-5DA9584D936B20C5.html",
+  "Archive_SHA256": "9be641e075109baecebbc4111729baefe3737950fc995234302ce50c77f1caa4",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-5DA9584D936B20C5.txt",
+  "Text_SHA256": "7bedd2f6d6eb891b67e354ace12112887f84532a4a73ed6d4a26d1ef8d3be0dc",
+  "Bytes": 69239,
+  "Text_Characters": 5105,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-5DA9584D936B20C5",
+  "Original Phase10 URL": "https://tonikbank.com/savings-cards/stashes"
+}

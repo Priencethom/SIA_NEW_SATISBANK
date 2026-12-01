@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.eastwestbanker.com/cards/creditcards/foodpanda-visa",
+  "Bank_IDs": [
+    "SB-016"
+  ],
+  "Source_Keys": [
+    "P4|S4-1B4E8577DFD8"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "5de391f0798e6fdca29f846d12bd8b44a97461b5692f976ffce08fa7268a6ee3"
+  ],
+  "Evidence_ID": "HTTP10-1B4E8577DFD8CF3C",
+  "Access_UTC": "2026-11-29T10:28:13.636813+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.eastwestbanker.com/cards/creditcards/foodpanda-visa",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:10:22 GMT",
+  "HTTP_ETag": "\"1795947022\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-1B4E8577DFD8CF3C.html",
+  "Archive_SHA256": "c4710513068b831ee9c1ab4b8a96b61eece7999838c60241d0205b03f4026ada",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-1B4E8577DFD8CF3C.txt",
+  "Text_SHA256": "0a0aaa942380b67e3d071a8e9e2d8d83c14d0d87ed3f1f4c7d87a7bcfc6de3c6",
+  "Bytes": 266044,
+  "Text_Characters": 30601,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

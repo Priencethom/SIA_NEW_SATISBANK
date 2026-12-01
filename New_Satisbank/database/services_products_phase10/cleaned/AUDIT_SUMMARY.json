@@ -1,0 +1,82 @@
+{
+  "audited": {
+    "products": 605,
+    "publication_versions": 517,
+    "interest_rates": 455,
+    "fees_balances": 558,
+    "services": 1615,
+    "banks": 251,
+    "source_evidence": 1956,
+    "classification_review": 4,
+    "bank_identity_review": 49,
+    "mapping_review": 61,
+    "legacy_mapping_proposals": 458,
+    "duplicate_review": 0,
+    "candidates": 3331
+  },
+  "candidate_statuses": {
+    "Requires Additional Evidence": 3141,
+    "Ready for Review": 59,
+    "Rejected": 69,
+    "Conflicting Information": 62
+  },
+  "candidate_statuses_by_type": {
+    "BANK": {
+      "Requires Additional Evidence": 45,
+      "Conflicting Information": 4
+    },
+    "PROFILE": {
+      "Requires Additional Evidence": 49
+    },
+    "PRODUCT": {
+      "Requires Additional Evidence": 482,
+      "Ready for Review": 54,
+      "Rejected": 69
+    },
+    "SERVICE": {
+      "Requires Additional Evidence": 1615
+    },
+    "RATE": {
+      "Requires Additional Evidence": 392,
+      "Conflicting Information": 58,
+      "Ready for Review": 5
+    },
+    "FEE": {
+      "Requires Additional Evidence": 558
+    }
+  },
+  "operational_insert_eligible": 0,
+  "reviewable_fact_packages": 59,
+  "category_proposals": 40,
+  "category_unresolved": 21,
+  "source_current_fetch_statuses": {
+    "HTTP_404_UNAVAILABLE": 6,
+    "HTTP_200_PARSEABLE": 266,
+    "HTTP_200_INSUFFICIENT_TEXT": 9,
+    "NETWORK_OR_PARSE_FAILURE": 13,
+    "HTTP_403_UNAVAILABLE": 19,
+    "PDF_SCANNED_OR_UNEXTRACTABLE_REQUIRES_VISUAL_REVIEW": 1
+  },
+  "financial_effective_dates": {
+    "rates_stored": 78,
+    "rates_source_supported": 5,
+    "fees_stored": 25,
+    "fees_source_supported": 0
+  },
+  "current_operational_counts": {
+    "sb_confirmed_map_locations": 0,
+    "sb_operational_banks": 0,
+    "sb_operational_branches": 0,
+    "sb_operational_fees": 0,
+    "sb_operational_products": 0,
+    "sb_operational_profiles": 0,
+    "sb_operational_rates": 0,
+    "sb_operational_services": 0,
+    "sb_public_banks": 0,
+    "sb_public_fees": 0,
+    "sb_public_products": 0,
+    "sb_public_rates": 0,
+    "sb_public_services": 0
+  },
+  "live_data_modified": false
+}

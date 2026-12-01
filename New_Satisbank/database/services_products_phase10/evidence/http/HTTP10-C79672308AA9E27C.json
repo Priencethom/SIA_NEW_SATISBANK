@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.pdic.gov.ph/files/BSDStats/Bank%20Directory_TB%20_website.pdf",
+  "Bank_IDs": [
+    "SB-013",
+    "SB-021",
+    "SB-028",
+    "SB-030"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-C79672308AA9E27C",
+  "Access_UTC": "2026-11-29T10:27:43.019009+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.pdic.gov.ph/files/BSDStats/Bank%20Directory_TB%20_website.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Thu, 23 Apr 2026 02:26:12 GMT",
+  "HTTP_ETag": "\"69e98344-3e3f5\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-C79672308AA9E27C.pdf",
+  "Archive_SHA256": "cb9e9ca42f49f2ca1a5fe8eb136662d8c4369a27ee7f9a316221f06fdcfa8629",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-C79672308AA9E27C.txt",
+  "Text_SHA256": "564d56d46079fb1a1b3321ab89e10cf8383449d65a8f000e339a0b46e0de4d50",
+  "Bytes": 254965,
+  "Text_Characters": 6699,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

@@ -1,0 +1,180 @@
+check,result,detail
+All requested products records audited,PASS,null
+products audit primary keys unique and retained,PASS,null
+products legacy/import provenance explicit,PASS,null
+products staging foreign keys retained,PASS,null
+products bank/category references valid,PASS,null
+All requested publication_versions records audited,PASS,null
+publication_versions audit primary keys unique and retained,PASS,null
+publication_versions legacy/import provenance explicit,PASS,null
+publication_versions staging foreign keys retained,PASS,null
+publication_versions bank/category references valid,PASS,null
+All requested interest_rates records audited,PASS,null
+interest_rates audit primary keys unique and retained,PASS,null
+interest_rates legacy/import provenance explicit,PASS,null
+interest_rates staging foreign keys retained,PASS,null
+interest_rates bank/category references valid,PASS,null
+All requested fees_balances records audited,PASS,null
+fees_balances audit primary keys unique and retained,PASS,null
+fees_balances legacy/import provenance explicit,PASS,null
+fees_balances staging foreign keys retained,PASS,null
+fees_balances bank/category references valid,PASS,null
+All requested services records audited,PASS,null
+services audit primary keys unique and retained,PASS,null
+services legacy/import provenance explicit,PASS,null
+services staging foreign keys retained,PASS,null
+services bank/category references valid,PASS,null
+All requested banks records audited,PASS,null
+banks audit primary keys unique and retained,PASS,null
+banks legacy/import provenance explicit,PASS,null
+banks staging foreign keys retained,PASS,null
+banks bank/category references valid,PASS,null
+All requested source_evidence records audited,PASS,null
+source_evidence audit primary keys unique and retained,PASS,null
+source_evidence legacy/import provenance explicit,PASS,null
+sb_sp_product_versions same-bank product ownership,PASS,null
+sb_stage_rates same-bank product ownership,PASS,null
+sb_stage_fees same-bank product ownership,PASS,null
+Source evidence foreign keys valid,PASS,null
+All staging evidence pointers valid,PASS,null
+536 product IDs and 69 category-only references kept distinct,PASS,null
+517 publication identities reference real same-bank products,PASS,null
+Original 17 categories and all 49 bank IDs preserved,PASS,null
+All 61 mapping cases reconciled,PASS,null
+40 proposed existing categories and 21 unknowns,PASS,null
+All seven semantic fee holds remain excluded from approved staging,PASS,null
+Duplicate claim occurrences not reimported,PASS,null
+Historical claims not promoted into current-publication batch,PASS,null
+1943 import-owned records retain their original ownership ledger,PASS,null
+No classification-based agricultural mapping imposed,PASS,null
+All four conflicts matched to current BSP subtype code 2,PASS,null
+No invented exact AUB upgrade day,PASS,null
+All 49 regulator identity matches investigated,PASS,null
+RATE original values and financial units unaltered,PASS,null
+RATE zero preserved and not inferred from missing,PASS,null
+RATE access never substituted as effective date,PASS,null
+RATE valid effective dates require bounded current evidence,PASS,null
+RATE no automatic current financial verification,PASS,null
+FEE original values and financial units unaltered,PASS,null
+FEE zero preserved and not inferred from missing,PASS,null
+FEE access never substituted as effective date,PASS,null
+FEE valid effective dates require bounded current evidence,PASS,null
+FEE no automatic current financial verification,PASS,null
+Only five explicitly effective scoped rates pass fact preparation,PASS,null
+No fee effective dates inferred,PASS,null
+CBS employer documents excluded from borrower-document support,PASS,null
+Menu/contact-only product mentions not ready,PASS,null
+Legacy source metadata never upgraded automatically,PASS,null
+314 source requests unique and access-dated,PASS,null
+All retained current raw/text evidence hashes valid,PASS,[]
+HTTP 200 never marked certified current offer,PASS,null
+13 inherited source hash/evidence gaps explicitly retained,PASS,null
+No false same-amount fee/rail conflicts generated,PASS,null
+Duplicate/conflict scope includes attribute and field,PASS,null
+Unresolved legacy financial conflicts remain explicit,PASS,null
+3331 candidates have stable unique IDs,PASS,null
+Candidate labels are within the eight approved states,PASS,null
+All actual reviewer/approval/validity fields remain NULL,PASS,null
+No actual candidate passes release or recommendation gate,PASS,null
+59 reviewable facts are not release approvals,PASS,null
+Geographic limits disclosed rather than invented,PASS,null
+Fully explicit fictional zero-rate fixture passes preparation gate,PASS,null
+Release gate rejects Candidate Status=Historical,PASS,null
+Release gate rejects Candidate Status=Expired,PASS,null
+Release gate rejects Candidate Status=Rejected,PASS,null
+Release gate rejects Candidate Status=Conflicting Information,PASS,null
+Release gate rejects Candidate Status=Not Publicly Disclosed,PASS,null
+Release gate rejects Candidate Status=Not Applicable,PASS,null
+Release gate rejects Candidate Status=Requires Additional Evidence,PASS,null
+Release gate rejects Evidence Status=CORROBORATED,PASS,null
+Release gate rejects Reviewer Identity=None,PASS,null
+Release gate rejects Reviewer Approval=True,PASS,null
+Release gate rejects Current Operating Bank Proof=True,PASS,null
+Release gate rejects Parent Dependencies Approved=False,PASS,null
+Release gate rejects Source Scope Approved=False,PASS,null
+Release gate rejects Bank ID=SB-NONEXISTENT,PASS,null
+Release gate rejects Product ID=PRD-0001,PASS,null
+Release gate rejects Proposed Category ID=SVC-UNKNOWN,PASS,null
+Release gate rejects Verified On=2026-11-30,PASS,null
+Release gate rejects Valid Until=2026-11-28,PASS,null
+Release gate rejects Verified Effective Date=None,PASS,null
+Release gate rejects Verified Effective Date=2026-11-30,PASS,null
+Release gate rejects Expiration Date=bad-date,PASS,null
+Release gate rejects Expiration Date=2026-11-28,PASS,null
+Release gate rejects Scoped Current Value Supported=False,PASS,null
+Release gate rejects Currency=None,PASS,null
+Release gate rejects Rate Period=UNKNOWN,PASS,null
+Release gate rejects Rate Unit=UNKNOWN,PASS,null
+Release gate rejects Numeric Value=None,PASS,null
+Release gate rejects Numeric Value=nan,PASS,null
+Release gate rejects Financial Terms Complete For Human Review=False,PASS,null
+Release gate rejects Missing Operational Requirements=Unapproved parent,PASS,null
+Release gate rejects Category Mapping Requires Approval=True,PASS,null
+Release gate rejects Name Reconciliation Required=True,PASS,null
+Historical/expired/conflict status rules exercised,PASS,null
+PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx ZIP/XML container readable,PASS,null
+PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx sheets/counts match inventory,PASS,null
+PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx filters/freeze panes applied,PASS,null
+PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx values are not executable formulas,PASS,null
+BANK_CLASSIFICATION_CONFLICT_REVIEW.xlsx ZIP/XML container readable,PASS,null
+BANK_CLASSIFICATION_CONFLICT_REVIEW.xlsx sheets/counts match inventory,PASS,null
+BANK_CLASSIFICATION_CONFLICT_REVIEW.xlsx filters/freeze panes applied,PASS,null
+BANK_CLASSIFICATION_CONFLICT_REVIEW.xlsx values are not executable formulas,PASS,null
+OPERATIONAL_RELEASE_CANDIDATES.xlsx ZIP/XML container readable,PASS,null
+OPERATIONAL_RELEASE_CANDIDATES.xlsx sheets/counts match inventory,PASS,null
+OPERATIONAL_RELEASE_CANDIDATES.xlsx filters/freeze panes applied,PASS,null
+OPERATIONAL_RELEASE_CANDIDATES.xlsx values are not executable formulas,PASS,null
+INTEREST_RATE_VERIFICATION_REPORT.xlsx ZIP/XML container readable,PASS,null
+INTEREST_RATE_VERIFICATION_REPORT.xlsx sheets/counts match inventory,PASS,null
+INTEREST_RATE_VERIFICATION_REPORT.xlsx filters/freeze panes applied,PASS,null
+INTEREST_RATE_VERIFICATION_REPORT.xlsx values are not executable formulas,PASS,null
+FEE_AND_BALANCE_VERIFICATION_REPORT.xlsx ZIP/XML container readable,PASS,null
+FEE_AND_BALANCE_VERIFICATION_REPORT.xlsx sheets/counts match inventory,PASS,null
+FEE_AND_BALANCE_VERIFICATION_REPORT.xlsx filters/freeze panes applied,PASS,null
+FEE_AND_BALANCE_VERIFICATION_REPORT.xlsx values are not executable formulas,PASS,null
+UPDATED_COMPLETENESS_REPORT.xlsx ZIP/XML container readable,PASS,null
+UPDATED_COMPLETENESS_REPORT.xlsx sheets/counts match inventory,PASS,null
+UPDATED_COMPLETENESS_REPORT.xlsx filters/freeze panes applied,PASS,null
+UPDATED_COMPLETENESS_REPORT.xlsx values are not executable formulas,PASS,null
+Completeness fractional metrics use percent formatting,PASS,null
+UTF-8 candidate CSV has all 3331 unique IDs,PASS,null
+CSV NULL reviewer values stay empty,PASS,null
+"CSV preserves explicit boolean false, not truthy approval",PASS,null
+Excel and JSON candidate statuses reconcile,PASS,null
+Native candidate writes target a disposable schema,PASS,null
+Operational positive fixtures have scoped FK-linked parents,PASS,null
+Native duplicate product primary key rejected,PASS,"{""type"": ""IntegrityError"", ""code"": 1062}"
+Native duplicate product primary key rejected leaves database unchanged,PASS,null
+Native wrong-bank product ownership rejected,PASS,"{""type"": ""IntegrityError"", ""code"": 1451}"
+Native wrong-bank product ownership rejected leaves database unchanged,PASS,null
+Native unknown category rejected,PASS,"{""type"": ""IntegrityError"", ""code"": 1452}"
+Native unknown category rejected leaves database unchanged,PASS,null
+Native inverted validity dates rejected,PASS,"{""type"": ""IntegrityError"", ""code"": 4025}"
+Native inverted validity dates rejected leaves database unchanged,PASS,null
+Native annual numeric value with monthly basis rejected,PASS,"{""type"": ""IntegrityError"", ""code"": 4025}"
+Native annual numeric value with monthly basis rejected leaves database unchanged,PASS,null
+Native negative fee rejected,PASS,"{""type"": ""IntegrityError"", ""code"": 4025}"
+Native negative fee rejected leaves database unchanged,PASS,null
+Native undisclosed numeric fee rejected,PASS,"{""type"": ""IntegrityError"", ""code"": 4025}"
+Native undisclosed numeric fee rejected leaves database unchanged,PASS,null
+Native unverified financial evidence rejected,PASS,"{""type"": ""IntegrityError"", ""code"": 4025}"
+Native unverified financial evidence rejected leaves database unchanged,PASS,null
+Explicit rollback restores successful uncommitted changes,PASS,null
+Candidate savepoint rollback retains exact fixture state,PASS,null
+All native candidate FKs have zero orphans,PASS,97
+Real engine accepts two comparable isolated verified fixture banks,PASS,null
+Real recommendation engine excludes evidence_status=CORROBORATED,PASS,null
+Real recommendation engine excludes effective_date=None,PASS,null
+Real recommendation engine excludes expiration_date=2026-11-28,PASS,null
+Real recommendation engine excludes rate_period=MONTHLY,PASS,null
+Real recommendation engine excludes currency=None,PASS,null
+Real recommendation engine excludes valid_until=2026-11-28,PASS,null
+One-bank financial evidence cannot yield comparative financial scores,PASS,null
+Expired source evidence hidden by actual public views,PASS,null
+Zero monetary fees preserved by actual retrieval,PASS,null
+Isolated candidate graph rollback restores pre-fixture records exactly,PASS,null
+Live schema/records/views match accepted Phase9 and Phase10 baseline,PASS,null
+Every live FK retains zero orphan relationships,PASS,97
+All 4972 pinned application/dataset/Phase9/backup files unchanged,PASS,[]
+Phase9 protected recovery checkpoint hash unchanged,PASS,null
+All protected account/application row counts preserved,PASS,null

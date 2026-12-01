@@ -1,0 +1,352 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_018_financial_sections.txt SHA256: 76ceb4aeee5d8a681da105c73d8e732e5b3b8324cdabb487e33a3fb7e19fe4aa
+
+Loans (https://www.bdo.com.ph/bdonetworkbank/loans)
+citeturn99view3 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({"ref_id":"https://www.bdo.com.ph/bdonetworkbank/loans","lineno":null}); Total lines: 915
+L0: *   * Personal
+L1:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L2:     * 【1†BDO Trust】
+L3:     * 【2†BDO Securities】
+L4:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L5:   * Business
+L6:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L7:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L8:     * 【6†Business Online Banking】
+L9:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L10: 
+L11: * 【8†Apply】
+L12:   * 【9†Apply for a Product】
+L13:   * 【10†Continue Accounts Application†www.applynow.bdo.com.ph】
+L14:   * 【11†Continue Credit Cards Application†www.apply.bdo.com.ph】
+L15:   * 【10†Continue Loans Application†www.applynow.bdo.com.ph】
+L16: * 【12†Image: login-icon】 【13†Image: login-icon】Login
+L17:   * Personal
+L18:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L19:     * 【1†BDO Trust】
+L20:     * 【2†BDO Securities】
+
+
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_022_rcbc_network.txt SHA256: 97c0c63e28da403e67e055570476537a238084d207eb691696a7d8b9d696f2b4
+
+Loans (https://www.bdo.com.ph/bdonetworkbank/loans)
+citeturn103view1 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({"ref_id":"turn99view3","lineno":802}); Total lines: 915
+L594: Apply Now
+L595:   * 【284†Overview】
+L596:   * 【285†Apply to be a BDO Merchant】
+L597:   * 【286†Apply for other Payment Solutions】
+L598:   * 【287†Continue or Track Application】
+L599: 
+L600: Tools and Services
+L601:   * 【288†Merchant Online Reporting System】
+L602:   * 【289†Merchant Request for Adjustment†www.aem.bdo.com.ph】
+L603:   * 【290†Merchant Direct Credit Facility†www.aem.bdo.com.ph】
+L604: 
+L605: Learn
+L606:   * 【291†Mobile Pay】
+L607:   * 【292†No Signature Program】
+L608:   * 【293†Dynamic Currency Conversion】
+L609:   * 【294†Provincial Business Directory†www.aem.bdo.com.ph】
+L610: Explore Payment Solutions
+L611:   * 【284†View all Payment Solutions】
+L612:   * 【295†View Payment Requests】
+L613:   * 【296†View Point-of-Sale Terminal】
+L614:   * 【297†View miniPOS】
+L615: 
+L616: Inquire Now
+L617:   * 【298†Overview】
+L618:   * 【299†Inquire with an Institutional Sales Officer】
+L619: 
+L620: Explore Trust Products and Services
+L621:   * 【300†View Retirement Fund Management】
+L622:   * 【301†View Corporate Financial Strategy】
+L623:   * 【302†View Escrow】
+L624:   * 【303†View Facility Agency and Security Trusteeship】
+L625:     * 【304†Overview】
+L626:   * 【65†Image: right-arrow-icon】
+L627:   * 【65†Image: right-arrow-icon】
+L628: 
+L629: Inquire Now
+L630:   * 【305†Overview】
+L631:   * 【306†Connect with Treasury Marketing Traders】
+L632: 
+L633: Explore Treasury
+L634:   * 【307†View Bonds】
+L635:   * 【79†View Foreign Exchange】
+L636:   * 【308†View Derivatives】
+L637: 
+L638: Inquire Now
+L639:   * 【309†Overview】
+L640:   * 【310†Inquire with an Institutional Sales Officer】
+L641: 
+L642: Explore Trust Accounts
+L643:   * 【311†View Investment Management Account】
+L644:   * 【312†View Dollar Trust Account】
+L645: Explore Institutional Fund Options
+L646:   * 【313†View BDO Peso Money Market Fund】
+L647:   * 【314†View BDO Peso Bond Fund】
+L648:   * 【315†View BDO Institutional Equity Fund】
+L649: 
+L650: Learn
+L651:   * 【316†Portfolios and Perspective】
+L652:   * 【317†Outlook and Strategy】
+L653: 
+L654:     * 【318†Overview】
+L655:   * 【65†Image: right-arrow-icon】
+L656:   * 【65†Image: right-arrow-icon】
+L657:   * 【65†Image: right-arrow-icon】
+L658:   * 【65†Image: right-arrow-icon】
+L659:   * 【65†Image: right-arrow-icon】
+L660:   * 【65†Image: right-arrow-icon】
+L661: Inquire Now
+L662:   * 【319†Overview】
+L663:   * Inquire with an ASEAN/ Australia Desk Representative (aseandesk@bdo.com.ph)
+L664: 
+L665: Explore ASEAN Desk Products and Services
+L666:   * 【320†Personal Account】
+L667:   * 【321†Corporate Account】
+L668:   * 【322†Credit Card】
+L669:   * 【323†Cash Management Solutions】
+L670:   * 【324†Corporate Loan】
+L671: 
+L672: Inquire Now
+L673:   * 【325†Overview】
+L674:   * Inquire with a China Desk Representative (chinadesk@bdo.com.ph)
+L675: Explore China Desk Products and Services
+L676:   * 【326†Personal Account】
+L677:   * 【327†Corporate Account】
+L678:   * 【328†Credit Card】
+L679:   * 【329†Cash Management Solutions】
+L680:   * 【330†Corporate Insurance】
+L681: 
+L682: Inquire Now
+L683:   * 【331†Overview】
+L684:   * 【332†Inquire with a Europe and North America Representative】
+L685: 
+L686: Explore Europe and North America Desk Products and Services
+L687:   * 【333†Personal Account】
+L688:   * 【334†Corporate Account】
+L689:   * 【335†Credit Card】
+L690:   * 【336†Cash Management Solutions】
+L691:   * 【337†Corporate Loan】
+L692:   * 【338†Corporate Insurance】
+L693: Inquire Now
+L694:   * 【339†Overview】
+L695:   * 【340†Inquire with a Japanese Desk Representative】
+L696: 
+L697: Explore Japan Desk Products and Services
+L698:   * 【341†Personal Account】
+L699:   * 【342†Corporate Account】
+L700:   * 【343†Credit Card】
+L701:   * 【344†Cash Management Solutions】
+L702:   * 【345†Corporate Loan】
+L703:   * 【338†Corporate Insurance】
+L704: 
+L705: Inquire Now
+L706:   * 【346†Overview】
+L707:   * 【347†Inquire with a Korea Desk Representative】
+L708: Explore Korea Desk Products and Services
+L709:   * 【348†Personal Account】
+L710:   * 【349†Corporate Account】
+L711:   * 【350†Credit Card】
+L712:   * 【351†Cash Management Solutions】
+L713:   * 【352†Corporate Loan】
+L714:   * 【338†Corporate Insurance】
+L715: 
+L716: Inquire Now
+L717:   * 【353†Overview】
+L718:   * Inquire with a Taiwan Desk Representative (taiwandesk@bdo.com.ph)
+L719: 
+L720: Explore Taiwan Desk Products and Services
+L721:   * 【354†Personal Account】
+L722:   * 【355†Corporate Account】
+L723:   * 【356†Credit Card】
+L724:   * 【357†Cash Management Solutions】
+L725:   * 【358†Corporate Loan】
+L726:     * 【338†Overview】
+L727:   * 【65†Image: right-arrow-icon】
+L728:   * 【65†Image: right-arrow-icon】
+L729: 
+L730: Inquire Now
+L731:   * 【359†Overview】
+L732:   * 【360†Inquire about Business Insurance】
+L733: 
+L734: Explore Non-Life Insurance
+L735:   * 【361†View Business Package】
+L736:   * 【362†View Restaurant Package】
+L737:   * 【363†View Construction Package】
+L738:   * 【364†View Employee Care】
+L739: 
+L740: Learn
+L741:   * 【173†About BDO Insure】
+L742: 
+L743: Explore Group Life Insurance
+L744:   * 【365†Overview】
+L745:   * 【365†View Group Insurance】
+L746: 
+L747: Tools and Services
+L748:   * 【366†File a claim】
+L749:   * 【367†File a service request】
+L750: Learn
+L751:   * 【181†About BDO Life】
+L752:   * 【182†Frequently Asked Questions (FAQs)】
+L753: 
+L754:     * 【368†Overview】
+L755:   * 【65†Image: right-arrow-icon】
+L756: 
+L757: Explore Corporate Cards
+L758:   * 【368†Overview】
+L759:   * 【369†View American Express Corporate Card】
+L760:   * 【370†View Mastercard Corporate Card】
+L761:   * 【371†View Visa Corporate Card】
+L762:   * 【372†View Diners Corporate Card】
+L763: Tools and Services
+L764:   * 【373†BDO Biz Cards Online†www.clgmerchantreports.bdo.com.ph】
+L765:   * 【374†Credit Cards Quick Inquiry†www.clg.bdo.com.ph】
+L766:   * 【375†Forms and Related Information】
+L767: 
+L768: Learn
+L769:   * 【376†Credit Cards Security】
+L770: 
+L771:     * 【377†Overview】
+L772:   * 【65†Image: right-arrow-icon】
+L773:   * 【65†Image: right-arrow-icon】
+L774: 
+L775: Login
+L776:   * 【378†Overview】
+L777:   * 【266†Login to the NEW Business Online Banking†www.businessonline.bdo.com.ph】
+L778:   * 【267†Login to the CURRENT Business Online Banking†business.bdo.com.ph】
+L779: Explore Business Banking Online
+L780:   * 【265†View the Business Online Banking features】
+L781: 
+L782: Apply Now
+L783:   * 【379†Overview】
+L784:   * 【380†Apply to be a BDO Merchant partner】
+L785: 
+L786: Explore BDO Checkout
+L787:   * 【381†View BDO Checkout app】
+L788:   * 【295†View BDO Checkout Payment Request】
+L789:   * 【382†View BDO Checkout Website plug-in】
+L790: 
+L791:     * 【383†Overview】
+L792:   * 【65†Image: right-arrow-icon】
+L793:   * 【65†Image: right-arrow-icon】
+L794: 
+L795: Tools and Services
+L796:   * 【384†Overview】
+L797:   * 【385†Private Banking Centers】
+L798:   * 【386†Schedule an appointment】
+L799: Learn
+L800:   * 【387†BDO Private Banking Profile】
+L801:   * 【388†Our Clients】
+L802:   * 【389†Awards and Recognitions】
+L803: 
+L804: Corporate Governance
+L805:   * 【390†Overview】
+L806: 
+L807: Talk to Us
+L808:   * 【391†Overview】
+L809:   * 【386†Contact a Relationship Manager】
+L810:   * 【385†Visit a Private Banking Center】
+L811: 
+L812: 【392†Image: searchicon】 【393†Image: backicon】 [Input: How can we help you?] 【394†Image: closeicon】 【395†Image: closeicon】
+L813: 
+L814: * * *
+L815: 
+L816:   1. [Button: ] [Button: ]
+L817: ## Alamin ang loan para sa inyo
+L818: 
+L819: 【396†Image: personal-loan】
+L820: 
+L821: Salary Loan
+L822: 
+L823: Extra Pondo para sa Pamilya
+L824: 
+L825: 【397†Learn More】
+L826: 
+L827: 【398†Image: personal-loan】
+L828: 
+L829: Negosyante Loan
+L830: 
+L831: Dagdag Pondo sa Negosyo
+L832: 
+L833: 【399†Learn More】
+L834: 
+L835: 【400†Image: personal-loan】
+L836: 
+L837: Kabayan Loan
+L838: 
+L839: Dagdag na Budget
+L840: 
+L841: 【401†Learn More】
+L842: 
+L843: 【402†Image: personal-loan】
+L844: 
+L845: Pabahay Loan
+L846: 
+L847: Abot ang Sariling Bahay
+L848: 
+L849: 【403†Learn More】
+L850: ## Contact us
+L851: 
+L852: 【404†Image: home-icon】
+L853: 
+L854: BDO Network Bank Head Office:
+L855: 
+L856: Km. 9, Sasa, Davao City, Davao Del Sur, Philippines
+L857: 
+L858: 【405†Image: phone-icon】
+L859: 
+L860: BDO Network Bank Customer Service
+L861: 
+L862: Hotline: (+63) 82 233-7777
+L863: Mobile: (+63919) 058-5000 (accepts calls only)
+L864: 
+L865: 【406†Image: email-icon】
+L866: 
+L867: Email: customerservice@bdonetworkbank.com.ph
+L868: 
+L869: Facebook Page: 【407†https://www.facebook.com/BDONetworkBankPH†www.facebook.com】
+L870: 
+L871: 【408†Image】
+L872: Bilang savings bank subsidiary ng BDO Unibank Inc., ang BDO Network Bank (BDONB) ay naniniwala sa kakayahang umasenso ng bawat miyembro ng komunidad sa Pilipinas. Patuloy ang BDONB sa paglilingkod sa mga komunidad na nangangailangan ng banking access. Naghahatid ito ng mga produktong pinansiyal na akma sa mga pangangailangan ng mga nasabing komunidad tulad ng loans, deposits, cash management, remittance, at bills payment services.
+L873: Mahalaga sa BDONB na dumami pa ang matulungang maiangat ang kabuhayan at mapabuti ang kinabukasan. Prayoridad ng BDONB na bigyang buhay ang financial inclusion sa bansa, sa paniniwalang ito ay susi sa pag-unlad ng pangkalahatan.
+L874: BDO Network Bank is regulated by the Bangko Sentral ng Pilipinas. https://www.bsp.gov.ph
+L875: For concerns, please reach us through any of the channels listed in the 【409†BDO Network Bank Consumer Assistance page】.
+L876:   * 【410†Corporate Profile】
+L877:   * 【411†Milestones】
+L878:   * 【412†Annual Reports】
+L879:   * 【413†Corporate Governance】
+L880:   * 【413†News and Advisories】
+L881: 
+L882: 【414†Image: BDO Logo】
+L883: 
+L884: BDO Unibank is regulated by the Bangko Sentral ng Pilipinas. 【415†https://www.bsp.gov.ph†www.bsp.gov.ph】
+L885: 
+L886: For concerns, please reach us through any of the channels listed in the BDO 【416†Consumer Assistance page】
+L887: 
+L888: Ways to Bank
+L889: 
+L890:   * 【125†Locate Branches】
+L891:   * 【417†ATM】
+L892:   * 【63†Call】
+L893:   * 【418†Chat†www.facebook.com】
+L894:   * 【80†BDO Apps】
+L895: 
+L896: More about BDO
+L897:   * 【55†Company Disclosure】
+L898:   * 【61†News and Features】
+L899:   * 【183†Careers†www.careers.bdo.com.ph】
+L900:   * 【63†FAQs】
+L901: 
+L902: Follow us
+L903: 
+L904:   * 【419†Terms and Conditions】 【94†Privacy Statement】 【420†Site Map】
+L905: 
+L906: The BDO, BDO Unibank and other BDO-related trademarks are owned by BDO Unibank, Inc. © 2012. All Rights Reserved.
+L907: 
+L908: We use cookies to give you the best experience
+L909: Our website uses cookies and similar technologies to improve your experience. By clicking "I Agree", you allow us to enable these in your usage of BDO platforms.
+L910: View our 【421†Cookie Policy】 and 【94†Data Privacy Policy】 for more details.
+L911: 
+L912: [Button: I Agree ] [Button: Decline ]
+L913: 
+L914: 【422†Image】

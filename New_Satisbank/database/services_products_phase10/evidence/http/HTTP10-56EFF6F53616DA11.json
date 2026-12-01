@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.metrobank.com.ph/personal/loans/personal-loan",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [
+    "P4|S4-56EFF6F53616"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "9d4644461e8fc2464572fa873c5dfc2dc45362d4a3ece3769bf6186806a0ecd8"
+  ],
+  "Evidence_ID": "HTTP10-56EFF6F53616DA11",
+  "Access_UTC": "2026-11-29T10:27:46.672100+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/personal/loans/personal-loan",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"a8ucsg2pfs37cd\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-56EFF6F53616DA11.html",
+  "Archive_SHA256": "259eb9896b08329c1f7a890a1dbd34940fb24f4e3399d1988711dc64c4ef50ac",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-56EFF6F53616DA11.txt",
+  "Text_SHA256": "fb2e10f0e60b6cccb464ff3498b668a8ccc2b32343973697d001ae4d37394b6d",
+  "Bytes": 149500,
+  "Text_Characters": 49631,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

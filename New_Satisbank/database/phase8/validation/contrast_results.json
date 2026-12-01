@@ -1,0 +1,26 @@
+[
+  {
+    "foreground": "#111827",
+    "background": "#ffffff",
+    "contrast_ratio": 17.73971700407407,
+    "passes_normal_text": true
+  },
+  {
+    "foreground": "#ffffff",
+    "background": "#0647c8",
+    "contrast_ratio": 7.655669763124333,
+    "passes_normal_text": true
+  },
+  {
+    "foreground": "#53647c",
+    "background": "#f5f7fb",
+    "contrast_ratio": 5.623608986838488,
+    "passes_normal_text": true
+  },
+  {
+    "foreground": "#556984",
+    "background": "#f0f4fa",
+    "contrast_ratio": 5.086993764525865,
+    "passes_normal_text": true
+  }
+]

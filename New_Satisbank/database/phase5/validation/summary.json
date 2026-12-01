@@ -1,0 +1,22 @@
+{
+  "bank_options": 49,
+  "service_categories": 17,
+  "questions": 8,
+  "steps": 4,
+  "legacy_mapping_rows": 127,
+  "resolved_mappings": 91,
+  "unresolved_mappings_preserved": 5,
+  "unsupported_legacy_services": 30,
+  "unsupported_other_bank": 1,
+  "test_methods_passed": 10,
+  "test_methods_failed": 0,
+  "browser_assertions_passed": 20,
+  "integrity_checks_passed": 7,
+  "javascript_syntax_checks_passed": 1,
+  "total_validation_units_passed": 38,
+  "total_validation_units_failed": 0,
+  "users_before": 5,
+  "users_after": 5,
+  "preferences_before": 1,
+  "preferences_after": 1
+}

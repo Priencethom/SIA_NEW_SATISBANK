@@ -1,0 +1,27 @@
+{
+  "checked_utc": "2026-11-29T14:03:21.312693+00:00",
+  "manifest_package_sha256": "1de18b2707ae03fc7217ea6bca2bb3fd70cfa902f6eefaa6a69e6529fa7baf6e",
+  "group_counts": [
+    34,
+    34,
+    54,
+    33,
+    6,
+    32,
+    8,
+    4,
+    1
+  ],
+  "unique_supported_records": 206,
+  "unsupported_scopes_still_pending": 158,
+  "actual_approval_fields_blank": true,
+  "reviewer_identity_or_dates_invented": false,
+  "live_writes": false,
+  "original_workbook_modified": false,
+  "proposed_validity_periods_not_approved": true,
+  "files": {
+    "GROUPED_FINAL_HUMAN_REVIEW.md": "83435fba9eb3d3d1a1707f1aa0edd437dd0844dc6b03fe76055e643bc2e4119d",
+    "validation/GROUP_APPROVAL_MEMBERSHIP.json": "4c19bafeac6d2b6d1f62cf43dde93034b900922cd86779cec6bd86eaae7e20f4",
+    "scripts/build_group_review.py": "f581cdb4c848fe216bbcd1a919e42f695e3b2d2f34ddd0ae22a6680ef32c9754"
+  }
+}

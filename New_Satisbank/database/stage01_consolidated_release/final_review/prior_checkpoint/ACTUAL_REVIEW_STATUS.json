@@ -1,0 +1,8 @@
+{
+  "genuine_approved_records": 0,
+  "approved_connected_counts": {},
+  "blocked_approved_records": [],
+  "package_sha256": "1de18b2707ae03fc7217ea6bca2bb3fd70cfa902f6eefaa6a69e6529fa7baf6e",
+  "actual_live_release": false,
+  "deployment_permission": false
+}

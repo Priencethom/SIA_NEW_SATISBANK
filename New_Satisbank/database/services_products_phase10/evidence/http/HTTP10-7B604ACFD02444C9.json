@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.pbb.com.ph/",
+  "Bank_IDs": [
+    "SB-025"
+  ],
+  "Source_Keys": [
+    "P4|S4-7B604ACFD024"
+  ],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "bbe4b732fe978813e99ef899d90e4de356e4139a68e9c55a11910eea30e00f06"
+  ],
+  "Evidence_ID": "HTTP10-7B604ACFD02444C9",
+  "Access_UTC": "2026-11-29T10:28:19.388632+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://pbb.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-7B604ACFD02444C9.html",
+  "Archive_SHA256": "0fe9bf6eb0123b12db924e8bf35a450e42806f547e8eb06b175b31d4c856aebc",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-7B604ACFD02444C9.txt",
+  "Text_SHA256": "5edb11045432aa17d21b8e8945efe3e9fa0238effe5d2f1f02bb4b6f5b8144df",
+  "Bytes": 453855,
+  "Text_Characters": 155361,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

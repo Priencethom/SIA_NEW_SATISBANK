@@ -1,0 +1,32 @@
+{
+  "URL": "https://www.pnb.com.ph/storage/asset-libraries/4hJ8rx95yBG91k0qD2EV4L96LPea7812pzMcLzIk.pdf",
+  "Bank_IDs": [
+    "SB-026"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-FD6AFAB1234D563E",
+  "Access_UTC": "2026-11-29T10:27:38.839273+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.pnb.com.ph/storage/asset-libraries/4hJ8rx95yBG91k0qD2EV4L96LPea7812pzMcLzIk.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Mon, 22 Dec 2025 05:32:27 GMT",
+  "HTTP_ETag": "\"6948d7eb-1ae8d2\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-FD6AFAB1234D563E.pdf",
+  "Archive_SHA256": "f4b9de8731e8623b17f77a7bbb38f8c26cb29830899c45565840fc46e8506439",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-FD6AFAB1234D563E.txt",
+  "Text_SHA256": "bb7e80bfea880547bdb89c9fde18f6190dc07800fe382b84ef62826433dea349",
+  "Bytes": 1763538,
+  "Text_Characters": 89524,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

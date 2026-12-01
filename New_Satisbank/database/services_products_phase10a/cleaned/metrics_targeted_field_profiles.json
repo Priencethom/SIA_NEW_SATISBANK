@@ -1,0 +1,140 @@
+[
+  {
+    "Requirement": "D012",
+    "Phase10A Cohort Rows": 35,
+    "Required Field Names": [
+      "Bank ID",
+      "Service ID",
+      "Proposed Availability",
+      "Evidence Summary",
+      "Source Stage ID",
+      "Geographic Scope",
+      "Official Source URL",
+      "Archive SHA256",
+      "Source Access UTC"
+    ],
+    "Substantive Cells": 315,
+    "Cell Denominator": 315,
+    "Phase10A Field Completeness": 1.0,
+    "Meaning": "New targeted-cohort field population; different denominator from frozen overall profile. No review/verification approval implied."
+  },
+  {
+    "Requirement": "D013",
+    "Phase10A Cohort Rows": 28,
+    "Required Field Names": [
+      "Bank ID",
+      "Product ID",
+      "Service Category ID",
+      "Product Description",
+      "Eligibility Requirements",
+      "Application Requirements",
+      "Loan Amount Disclosure",
+      "Loan Term Disclosure",
+      "Official Source URL",
+      "Archive SHA256",
+      "Source Access UTC"
+    ],
+    "Substantive Cells": 300,
+    "Cell Denominator": 308,
+    "Phase10A Field Completeness": 0.974025974025974,
+    "Meaning": "New targeted-cohort field population; different denominator from frozen overall profile. No review/verification approval implied."
+  },
+  {
+    "Requirement": "D014",
+    "Phase10A Cohort Rows": 59,
+    "Required Field Names": [
+      "Product ID",
+      "Bank ID",
+      "Official Product Name",
+      "Service Category ID",
+      "Product Description",
+      "Eligibility Requirements",
+      "Application Requirements",
+      "Product Availability",
+      "Geographic Scope",
+      "Official Source URL",
+      "Archive SHA256",
+      "Source Access UTC"
+    ],
+    "Substantive Cells": 704,
+    "Cell Denominator": 708,
+    "Phase10A Field Completeness": 0.9943502824858758,
+    "Meaning": "New targeted-cohort field population; different denominator from frozen overall profile. No review/verification approval implied."
+  },
+  {
+    "Requirement": "D015",
+    "Phase10A Cohort Rows": 31,
+    "Required Field Names": [
+      "Bank ID",
+      "Product ID",
+      "Value",
+      "Currency",
+      "Rate Period",
+      "Rate Type",
+      "Amount Or Balance Tier",
+      "Conditions",
+      "Supported Effective Date",
+      "Official Source URL",
+      "Archive SHA256",
+      "Source Access UTC"
+    ],
+    "Substantive Cells": 358,
+    "Cell Denominator": 372,
+    "Phase10A Field Completeness": 0.9623655913978495,
+    "Meaning": "New targeted-cohort field population; different denominator from frozen overall profile. No review/verification approval implied."
+  },
+  {
+    "Requirement": "D016",
+    "Phase10A Cohort Rows": 75,
+    "Required Field Names": [
+      "Bank ID",
+      "Product ID",
+      "Published Terms",
+      "Conditions",
+      "Currency",
+      "Supported Effective Date",
+      "Official Source URL",
+      "Archive SHA256",
+      "Source Access UTC"
+    ],
+    "Substantive Cells": 487,
+    "Cell Denominator": 675,
+    "Phase10A Field Completeness": 0.7214814814814815,
+    "Meaning": "New targeted-cohort field population; different denominator from frozen overall profile. No review/verification approval implied."
+  },
+  {
+    "Requirement": "D017",
+    "Phase10A Cohort Rows": 337,
+    "Required Field Names": [
+      "Relevant Bank or Product ID",
+      "Supported Claim",
+      "Official Source URL",
+      "Source Access UTC",
+      "Archive File",
+      "Archive SHA256"
+    ],
+    "Substantive Cells": 2022,
+    "Cell Denominator": 2022,
+    "Phase10A Field Completeness": 1.0,
+    "Meaning": "New targeted-cohort field population; different denominator from frozen overall profile. No review/verification approval implied."
+  },
+  {
+    "Requirement": "D018",
+    "Phase10A Cohort Rows": 298,
+    "Required Field Names": [
+      "Candidate ID",
+      "Entity Type",
+      "Bank ID",
+      "Review Status",
+      "Missing Requirements",
+      "Official Source URL",
+      "Archive SHA256",
+      "Conditional Operational Eligibility",
+      "Actual Operational Eligibility"
+    ],
+    "Substantive Cells": 2682,
+    "Cell Denominator": 2682,
+    "Phase10A Field Completeness": 1.0,
+    "Meaning": "New targeted-cohort field population; different denominator from frozen overall profile. No review/verification approval implied."
+  }
+]

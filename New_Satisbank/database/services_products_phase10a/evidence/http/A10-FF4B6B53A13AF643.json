@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.ofbank.com.ph/search?key=2026",
+  "Evidence_ID": "A10-FF4B6B53A13AF643",
+  "Access_UTC": "2026-11-29T11:51:41.296821+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ofbank.com.ph/search?key=2026",
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-FF4B6B53A13AF643.html",
+  "Archive_SHA256": "03c9d8720c3808ffcb3ddd34bc419bd98d8fd64036df0affda5a768f47daba12",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-FF4B6B53A13AF643.txt",
+  "Text_SHA256": "abecbf7e3626af7d3916ecefe97a032d3d9b01b5c1a8157a3545cd68b75bdb9b",
+  "Bytes": 98084,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 0
+}

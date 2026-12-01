@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.unionbankph.com/personal-loan",
+  "Bank_IDs": [
+    "SB-043"
+  ],
+  "Source_Keys": [
+    "P4|W4B-0F3D0A8CE51E"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "e99911d44d55f8b3c88752137cf7e22466f94d644ebed689892f315283d11957"
+  ],
+  "Evidence_ID": "HTTP10-88C258D6EC3767E5",
+  "Access_UTC": "2026-11-29T10:28:26.104557+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.unionbankph.com/personal-loan",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-88C258D6EC3767E5.html",
+  "Archive_SHA256": "c6d1d6ab365764c2b715a2f822962aadfc9c9f37fe91a0f35277dbdf2f892741",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-88C258D6EC3767E5.txt",
+  "Text_SHA256": "14a5e03a0b2b3ab15c00d7b9655afd73fb63cae579edda2e03b08af10984b268",
+  "Bytes": 11264,
+  "Text_Characters": 57,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT"
+}

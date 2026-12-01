@@ -1,0 +1,140 @@
+{
+  "source_url": "https://www.bsp.gov.ph/_api/web/lists/getbytitle('Financial%20Institution')/items?%24select=Title%2CCode&%24top=5000",
+  "access_date": "2026-11-27",
+  "response": {
+    "value": [
+      {
+        "Title": "Universal & Commercial Banks",
+        "Code": 1.0
+      },
+      {
+        "Title": "   - Universal Banks (UBs)",
+        "Code": 2.0
+      },
+      {
+        "Title": "    -- Private Domestic UBs",
+        "Code": 3.0
+      },
+      {
+        "Title": "    -- Government UBs",
+        "Code": 4.0
+      },
+      {
+        "Title": "    -- Branches of Foreign Banks (UBs)",
+        "Code": 5.0
+      },
+      {
+        "Title": "   - Commercial Banks (KBs)",
+        "Code": 6.0
+      },
+      {
+        "Title": "    -- Private Domestic KBs",
+        "Code": 7.0
+      },
+      {
+        "Title": "    -- Subsidiaries of Foreign Banks (KBs)",
+        "Code": 8.0
+      },
+      {
+        "Title": "    -- Branches of Foreign Banks (KBs)",
+        "Code": 9.0
+      },
+      {
+        "Title": "Thrift Banks",
+        "Code": 10.0
+      },
+      {
+        "Title": "Rural & Cooperative Banks",
+        "Code": 11.0
+      },
+      {
+        "Title": "   - Rural Banks (RBs)",
+        "Code": 12.0
+      },
+      {
+        "Title": "   - Cooperative Banks (CBs)",
+        "Code": 13.0
+      },
+      {
+        "Title": "Non-Banks with Quasi-Banking Functions",
+        "Code": 18.0
+      },
+      {
+        "Title": " - Financing Company (FCQB)",
+        "Code": 19.0
+      },
+      {
+        "Title": " - Investment House (IHQB)",
+        "Code": 20.0
+      },
+      {
+        "Title": " - Other Non-Banks (With Quasi-Banking)",
+        "Code": 21.0
+      },
+      {
+        "Title": "Non-Banks without Quasi-Banking Functions",
+        "Code": 22.0
+      },
+      {
+        "Title": " - Non-Stock Savings and Loan Associations (NSSLAs)",
+        "Code": 23.0
+      },
+      {
+        "Title": " - AAB Forex Corporation",
+        "Code": 24.0
+      },
+      {
+        "Title": " - Credit Card Company",
+        "Code": 25.0
+      },
+      {
+        "Title": " - Financing Company (without Quasi-Banking)",
+        "Code": 26.0
+      },
+      {
+        "Title": " - Government NBFI",
+        "Code": 27.0
+      },
+      {
+        "Title": " - Investment Company",
+        "Code": 28.0
+      },
+      {
+        "Title": " - Investment House (without Quasi-Banking)",
+        "Code": 29.0
+      },
+      {
+        "Title": " - Lending Investor",
+        "Code": 30.0
+      },
+      {
+        "Title": " - Remittance Agent",
+        "Code": 31.0
+      },
+      {
+        "Title": " - Securities Dealer/Broker",
+        "Code": 32.0
+      },
+      {
+        "Title": " - Trust Corporation",
+        "Code": 33.0
+      },
+      {
+        "Title": "Offshore Banking Units in the Philippines (OBU)",
+        "Code": 16.0
+      },
+      {
+        "Title": "All Banks",
+        "Code": 0.0
+      },
+      {
+        "Title": "Digital Banks (DGBs)",
+        "Code": 14.0
+      },
+      {
+        "Title": "Representative Offices in the Philippines",
+        "Code": 17.0
+      }
+    ]
+  }
+}

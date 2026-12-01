@@ -1,0 +1,1162 @@
+{
+  "confirmed_by_user": true,
+  "confirmation": "Yes, I reorganized the datasets",
+  "original_dataset_files": 144,
+  "matched_files": 144,
+  "unmatched": [],
+  "archive_exception": "Original datasets.zip removed during user-confirmed reorganization; archive bytes cannot be checked at old path. Original dataset contents verified individually.",
+  "records": [
+    {
+      "original": "datasets/audit_inspection.py",
+      "sha256": "da51f3def5d4bd074d693fd6f7428fb3e6650eea71b250ea231dfd1f42131761",
+      "matches": [
+        "datasets/datasets/audit_inspection.py",
+        "datasets_Updated/audit_inspection.py"
+      ]
+    },
+    {
+      "original": "datasets/DATASET_AUDIT_REPORT.md",
+      "sha256": "4a32d63d4f867285e5fd3207d2b21f91dcedd6763bf196f70122eb7289360c7c",
+      "matches": [
+        "datasets/datasets/DATASET_AUDIT_REPORT.md",
+        "datasets_Updated/DATASET_AUDIT_REPORT.md"
+      ]
+    },
+    {
+      "original": "datasets/DATASET_CLEANING_REPORT.md",
+      "sha256": "67e0c7a34058b7af5d4848deb424c0766a4f79115f1f1ee0bdfb871282032e7a",
+      "matches": [
+        "datasets/datasets/DATASET_CLEANING_REPORT.md",
+        "datasets_Updated/DATASET_CLEANING_REPORT.md"
+      ]
+    },
+    {
+      "original": "datasets/README.md",
+      "sha256": "6748453b6c516f4e4374f7f8479ab947ce98277241efb84bf4bc4f88fba72b11",
+      "matches": [
+        "datasets/datasets/README.md",
+        "datasets_Updated/README.md"
+      ]
+    },
+    {
+      "original": "datasets/metadata/dataset_manifest.csv",
+      "sha256": "fc90dd7f6f01c5c3af36bc8a8d385c8ff02cb967efa11a809b508ef8876fd4a4",
+      "matches": [
+        "datasets/datasets/metadata/dataset_manifest.csv",
+        "datasets_Updated/metadata/dataset_manifest.csv"
+      ]
+    },
+    {
+      "original": "datasets/metadata/data_dictionary.csv",
+      "sha256": "85d1633380444a6cefa7d2efdf8060600492729fa779a358863fb40303bb19fb",
+      "matches": [
+        "datasets/datasets/metadata/data_dictionary.csv",
+        "datasets_Updated/metadata/data_dictionary.csv"
+      ]
+    },
+    {
+      "original": "datasets/metadata/data_quality_report.csv",
+      "sha256": "0b93db8729ee471df86a00b0fa630c2c744522c06b2f11ffe55938c39b7960a3",
+      "matches": [
+        "datasets/datasets/metadata/data_quality_report.csv",
+        "datasets_Updated/metadata/data_quality_report.csv"
+      ]
+    },
+    {
+      "original": "datasets/metadata/sources_and_references.csv",
+      "sha256": "bc839e2c26c0431268011b555a89e9a79ebcf24c0079cb895a882e47afb37854",
+      "matches": [
+        "datasets/datasets/metadata/sources_and_references.csv",
+        "datasets_Updated/metadata/sources_and_references.csv"
+      ]
+    },
+    {
+      "original": "datasets/original/A_Final_Pangasinan_Banks.docx",
+      "sha256": "9e5f5df46839fc2c10d8232dea88a4b2a199d2de78748149d21f19007fcfa543",
+      "matches": [
+        "datasets/datasets/original/A_Final_Pangasinan_Banks.docx",
+        "datasets_Updated/original/A_Final_Pangasinan_Banks.docx"
+      ]
+    },
+    {
+      "original": "datasets/original/B_Bank master & scope.xlsx",
+      "sha256": "6899827748d8ab56ffbada37be80b97e76b42ad785a9b0f5f805f95edac30fd4",
+      "matches": [
+        "datasets/datasets/original/B_Bank master & scope.xlsx",
+        "datasets_Updated/original/B_Bank master & scope.xlsx"
+      ]
+    },
+    {
+      "original": "datasets/original/C_Branches & maps.xlsx",
+      "sha256": "93074ec9bb9c34cbf4e4223c324240cd296e212a82a437c7f4733ede64a08217",
+      "matches": [
+        "datasets/datasets/original/C_Branches & maps.xlsx",
+        "datasets_Updated/original/C_Branches & maps.xlsx"
+      ]
+    },
+    {
+      "original": "datasets/original/D_Customer satisfaction.xlsx",
+      "sha256": "3d8d7fb0ed22b09b9d7806d860fe68c0e2621232dc112e17f74c9ce2ec163d71",
+      "matches": [
+        "datasets/datasets/original/D_Customer satisfaction.xlsx",
+        "datasets_Updated/original/D_Customer satisfaction.xlsx"
+      ]
+    },
+    {
+      "original": "datasets/original/E_Services & products.xlsx",
+      "sha256": "39cacc7d04060614b610583a3f5b5c569e7cf4c1d4afd231a8e15247a7cdf498",
+      "matches": [
+        "datasets/datasets/original/E_Services & products.xlsx",
+        "datasets_Updated/original/E_Services & products.xlsx"
+      ]
+    },
+    {
+      "original": "datasets/original/SatisBank_Compiled_Dataset.xlsx",
+      "sha256": "df3f9a2fd58bbcc8ba90573161e0bfdb9674e4cb00c82f5f9a1b0434dc30c931",
+      "matches": [
+        "datasets/datasets/original/SatisBank_Compiled_Dataset.xlsx",
+        "datasets_Updated/original/SatisBank_Compiled_Dataset.xlsx"
+      ]
+    },
+    {
+      "original": "datasets/scripts/clean_phase2.py",
+      "sha256": "57be5b464fe6b4104751bf4857857916f643ec34a95d51a589727ba72e48d5a8",
+      "matches": [
+        "datasets/datasets/scripts/clean_phase2.py",
+        "datasets_Updated/scripts/clean_phase2.py"
+      ]
+    },
+    {
+      "original": "datasets/scripts/phase2_common.py",
+      "sha256": "7984d2819bfcc5a1bd7e262aa731741fffd3ab870eca2ce132a86c6972baab80",
+      "matches": [
+        "datasets/datasets/scripts/phase2_common.py",
+        "datasets_Updated/scripts/phase2_common.py"
+      ]
+    },
+    {
+      "original": "datasets/scripts/report_phase2.py",
+      "sha256": "a9d31e4943300e4226c559b518e61253aa23d6c8c0c18e2d0bdb4e119aa9ed93",
+      "matches": [
+        "datasets/datasets/scripts/report_phase2.py",
+        "datasets_Updated/scripts/report_phase2.py"
+      ]
+    },
+    {
+      "original": "datasets/scripts/validate_phase2.py",
+      "sha256": "5069de768526504b6fa8fe71eebd7907b647d629d10ca07ab3b7be5f3772a024",
+      "matches": [
+        "datasets/datasets/scripts/validate_phase2.py",
+        "datasets_Updated/scripts/validate_phase2.py"
+      ]
+    },
+    {
+      "original": "datasets/scripts/verify_sources.py",
+      "sha256": "d5269d78329e3745f47544631dab70ca6001244121d4e72ad1e71eac6e9989b4",
+      "matches": [
+        "datasets/datasets/scripts/verify_sources.py",
+        "datasets_Updated/scripts/verify_sources.py"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/automated_validation_checks.csv",
+      "sha256": "d8cfb03107c9259a92f6beb40f012fa85d7a5f93d6efebc50ef4d6c8f255bfd7",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/automated_validation_checks.csv",
+        "datasets_Updated/validation/data_quality_reports/automated_validation_checks.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/bank_master_validation.csv",
+      "sha256": "f13e4d5c637d7e8606570243ce50f50330c1fa8ab092e5722c1613b6bf583059",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/bank_master_validation.csv",
+        "datasets_Updated/validation/data_quality_reports/bank_master_validation.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/before_after_counts.csv",
+      "sha256": "c7aaf5db96ab0801e97943f21835fc55a7fb78cd19839577e6fdb2ab9719ef5b",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/before_after_counts.csv",
+        "datasets_Updated/validation/data_quality_reports/before_after_counts.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/branch_verification_results.csv",
+      "sha256": "b15d29f40e2b4d6763dbdb520a88fa03e4f871c6cc07f26366dfe25d1a4c6c33",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/branch_verification_results.csv",
+        "datasets_Updated/validation/data_quality_reports/branch_verification_results.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/cleaned_dataset_manifest.csv",
+      "sha256": "e92f052550d554d419b449cb3b12e0717d8b0730b9cfa0d0b40e4c6b77a8915e",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/cleaned_dataset_manifest.csv",
+        "datasets_Updated/validation/data_quality_reports/cleaned_dataset_manifest.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/fee_mapping_validation.csv",
+      "sha256": "238bf9f7a107ec4acb6fee0dc4c908d0898f971599a2039932e68ea53c62f673",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/fee_mapping_validation.csv",
+        "datasets_Updated/validation/data_quality_reports/fee_mapping_validation.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/issue_summary.csv",
+      "sha256": "579116abec0fc9ff365961928077cbe1dab4539ec58c3367461ba0c6d073530c",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/issue_summary.csv",
+        "datasets_Updated/validation/data_quality_reports/issue_summary.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/missing_values_and_duplicates.csv",
+      "sha256": "d7e62c819b2279caba7047873df1505904c1f4b62a6db2a0c5963fde3999e4d0",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/missing_values_and_duplicates.csv",
+        "datasets_Updated/validation/data_quality_reports/missing_values_and_duplicates.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/phase2_summary.json",
+      "sha256": "45918df859a42d92e4c1722963fafc5a913da2c99827be766676859cc936bb3e",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/phase2_summary.json",
+        "datasets_Updated/validation/data_quality_reports/phase2_summary.json"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/rate_mapping_validation.csv",
+      "sha256": "f9aeecf13315a6ca73138409e1196877c3355d16e7d0fff8b1ff9a90742da985",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/rate_mapping_validation.csv",
+        "datasets_Updated/validation/data_quality_reports/rate_mapping_validation.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/reproducibility_before.json",
+      "sha256": "63caf0b655998be65feec0221f94b5d7c651c4f88f118418dee1fa533885f86e",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/reproducibility_before.json",
+        "datasets_Updated/validation/data_quality_reports/reproducibility_before.json"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/reproducibility_result.json",
+      "sha256": "c18e569c3030e7b58e39e65036add555ca6e517aea6752e9852219bb52cf8ced",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/reproducibility_result.json",
+        "datasets_Updated/validation/data_quality_reports/reproducibility_result.json"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/updated_data_dictionary.csv",
+      "sha256": "87c9bbe16b537903211a37ec1ab34a90df67c61bfa2a1ef8f0e7fe6c87c0197f",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/updated_data_dictionary.csv",
+        "datasets_Updated/validation/data_quality_reports/updated_data_dictionary.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/validation_findings.csv",
+      "sha256": "6fd2cc78e769c0270db4099a4300c73dec3bf006c3d8f26e6c4b20c9fbc064f3",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/validation_findings.csv",
+        "datasets_Updated/validation/data_quality_reports/validation_findings.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/data_quality_reports/validation_summary.json",
+      "sha256": "67257670ec770d5eb935c0ecfc9ed9223e670ef97918591b2a0271cb08c18a8c",
+      "matches": [
+        "datasets/datasets/validation/data_quality_reports/validation_summary.json",
+        "datasets_Updated/validation/data_quality_reports/validation_summary.json"
+      ]
+    },
+    {
+      "original": "datasets/validation/unresolved_records/branch_review.csv",
+      "sha256": "b15d29f40e2b4d6763dbdb520a88fa03e4f871c6cc07f26366dfe25d1a4c6c33",
+      "matches": [
+        "datasets/datasets/validation/unresolved_records/branch_review.csv",
+        "datasets_Updated/validation/unresolved_records/branch_review.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/unresolved_records/combined_unresolved_records.csv",
+      "sha256": "1c43bdd6350ea4b3c325833f9eb9c7c05bd7702407ab6d32c8ff4bc0c1f1355e",
+      "matches": [
+        "datasets/datasets/validation/unresolved_records/combined_unresolved_records.csv",
+        "datasets_Updated/validation/unresolved_records/combined_unresolved_records.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/unresolved_records/fee_mapping_review.csv",
+      "sha256": "1e5b0d5604e062d9c757278b932041ac9760b3293da1f4852e30860e0618a14d",
+      "matches": [
+        "datasets/datasets/validation/unresolved_records/fee_mapping_review.csv",
+        "datasets_Updated/validation/unresolved_records/fee_mapping_review.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/unresolved_records/rate_mapping_review.csv",
+      "sha256": "3a53f6f1052d69e45a6bc68b9ef83541e180427d4c320f7191854728b20376bf",
+      "matches": [
+        "datasets/datasets/validation/unresolved_records/rate_mapping_review.csv",
+        "datasets_Updated/validation/unresolved_records/rate_mapping_review.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/unresolved_records/unresolved_records.csv",
+      "sha256": "15295afca3a4e969d25d26dc4f778909c70c9b3d3f5cb3802b058f141c22d4b4",
+      "matches": [
+        "datasets/datasets/validation/unresolved_records/unresolved_records.csv",
+        "datasets_Updated/validation/unresolved_records/unresolved_records.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/verification_logs/official_evidence.json",
+      "sha256": "5b7cf990d35e7860e6ecc7d7fcc59f50b8314b71f4d25c481c1b0541ec136a73",
+      "matches": [
+        "datasets/datasets/validation/verification_logs/official_evidence.json",
+        "datasets_Updated/validation/verification_logs/official_evidence.json"
+      ]
+    },
+    {
+      "original": "datasets/validation/verification_logs/original_dataset_checksums.csv",
+      "sha256": "534afc97df25514d40573e45bf6f83c871a9ae31b9b1b0093f4e4af4d9c0068e",
+      "matches": [
+        "datasets/datasets/validation/verification_logs/original_dataset_checksums.csv",
+        "datasets_Updated/validation/verification_logs/original_dataset_checksums.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/verification_logs/phase2_integrity_baseline.json",
+      "sha256": "a122da1ac4125c3fbd14128d6c62298c5421452284060686ef1a2954476abcee",
+      "matches": [
+        "datasets/datasets/validation/verification_logs/phase2_integrity_baseline.json",
+        "datasets_Updated/validation/verification_logs/phase2_integrity_baseline.json"
+      ]
+    },
+    {
+      "original": "datasets/validation/verification_logs/source_access_checks.csv",
+      "sha256": "1cfc3c9570ddd196ab001087b8938bebd3faba8836687affaacedd017b32ce2b",
+      "matches": [
+        "datasets/datasets/validation/verification_logs/source_access_checks.csv",
+        "datasets_Updated/validation/verification_logs/source_access_checks.csv"
+      ]
+    },
+    {
+      "original": "datasets/validation/verification_logs/source_verification_log.csv",
+      "sha256": "e86b6efa85a32d3248372d9aa740059695d0a7fd1094be7b05429f8c0ddbaf99",
+      "matches": [
+        "datasets/datasets/validation/verification_logs/source_verification_log.csv",
+        "datasets_Updated/validation/verification_logs/source_verification_log.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/bank_master_and_scope/bank_classification.csv",
+      "sha256": "863d4f536a8ef8476aaca7ebe0292aea8dcfc58fb31ae19dff9167a46dab8edf",
+      "matches": [
+        "datasets/datasets/processed/bank_master_and_scope/bank_classification.csv",
+        "datasets_Updated/processed/bank_master_and_scope/bank_classification.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/bank_master_and_scope/bank_master.csv",
+      "sha256": "3b31d252384e83750e786f9cb27cfef5afd761003f3c3eb76155fee6be1a37ab",
+      "matches": [
+        "datasets/datasets/processed/bank_master_and_scope/bank_master.csv",
+        "datasets_Updated/processed/bank_master_and_scope/bank_master.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/bank_master_and_scope/bank_official_profiles.csv",
+      "sha256": "9b3d1c7bc7fd949c079d7fa9324b7fbfbfa60f2044a3d2d15de4dfe0b95449a4",
+      "matches": [
+        "datasets/datasets/processed/bank_master_and_scope/bank_official_profiles.csv",
+        "datasets_Updated/processed/bank_master_and_scope/bank_official_profiles.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/bank_master_and_scope/branch_presence_matrix.csv",
+      "sha256": "cdb1ecc4f2e73f044fe3f32c1745b77d3b736d80edd4d48e3df33bf41570d093",
+      "matches": [
+        "datasets/datasets/processed/bank_master_and_scope/branch_presence_matrix.csv",
+        "datasets_Updated/processed/bank_master_and_scope/branch_presence_matrix.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/bank_master_and_scope/digital_bank_coverage.csv",
+      "sha256": "d862dd75dea3cb9e334db3c4a53b5fe36057783f5c05f0cad3adfe84a9ed80f9",
+      "matches": [
+        "datasets/datasets/processed/bank_master_and_scope/digital_bank_coverage.csv",
+        "datasets_Updated/processed/bank_master_and_scope/digital_bank_coverage.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/bank_master_and_scope/operating_license_verification.csv",
+      "sha256": "3d5ac9debee0f5f9f0b53598e1c68ea956e1c2a08f0ed5255baa1f07972ea035",
+      "matches": [
+        "datasets/datasets/processed/bank_master_and_scope/operating_license_verification.csv",
+        "datasets_Updated/processed/bank_master_and_scope/operating_license_verification.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/bank_master_and_scope/pangasinan_geographic_coverage.csv",
+      "sha256": "5717349cafc283f766dd9a79e55b3807a469abbbfebcb528b59dce9ba85d0adc",
+      "matches": [
+        "datasets/datasets/processed/bank_master_and_scope/pangasinan_geographic_coverage.csv",
+        "datasets_Updated/processed/bank_master_and_scope/pangasinan_geographic_coverage.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/branches_and_maps/branch_candidates.csv",
+      "sha256": "477f3f4cf893a7b956afe9fe260bfeb02da36c5827e999340ea1a62464c03f2d",
+      "matches": [
+        "datasets/datasets/processed/branches_and_maps/branch_candidates.csv",
+        "datasets_Updated/processed/branches_and_maps/branch_candidates.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/branches_and_maps/locality_evidence.csv",
+      "sha256": "d846acd13bd896df2dcf9a55447cb35a452385ccd97afa57833fb7bdbd48b090",
+      "matches": [
+        "datasets/datasets/processed/branches_and_maps/locality_evidence.csv",
+        "datasets_Updated/processed/branches_and_maps/locality_evidence.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/customer_satisfaction/BSP_Secondary_Data.csv",
+      "sha256": "3fceb180c9bbeefbffd8e66511e60a73c6105604a6b8d7812d92164000a41426",
+      "matches": [
+        "datasets/datasets/processed/customer_satisfaction/BSP_Secondary_Data.csv",
+        "datasets_Updated/processed/customer_satisfaction/BSP_Secondary_Data.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/bank_coverage.csv",
+      "sha256": "2daf21daef3278569fed5e416099d38e0904362b84005116d94d3fa230861fa1",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/bank_coverage.csv",
+        "datasets_Updated/processed/services_and_products/bank_coverage.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/fees_and_balances.csv",
+      "sha256": "5e772d09356b07d9ca898cb8afcdf959664990d1145770e2b3242cb143e36dd5",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/fees_and_balances.csv",
+        "datasets_Updated/processed/services_and_products/fees_and_balances.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/interest_rates.csv",
+      "sha256": "e91415766586212da3c4781241f49cf91250c33a76cef52dacb97f474393cc94",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/interest_rates.csv",
+        "datasets_Updated/processed/services_and_products/interest_rates.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/loan_product_details.csv",
+      "sha256": "d06e30c32e11f5b613c5a59e927e44a476d8230fca0cf791ec4524f37f512dc6",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/loan_product_details.csv",
+        "datasets_Updated/processed/services_and_products/loan_product_details.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/loan_types.csv",
+      "sha256": "8ac72190e5215a63db2afa43c2866b6e7a331e52da079df9f9751c9a74481a42",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/loan_types.csv",
+        "datasets_Updated/processed/services_and_products/loan_types.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/pangasinan_lgu_matrix.csv",
+      "sha256": "07be5de1338a891baf55e297323da7e8f71559daca490250115a09e2c5024a95",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/pangasinan_lgu_matrix.csv",
+        "datasets_Updated/processed/services_and_products/pangasinan_lgu_matrix.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/pangasinan_lgu_summary.csv",
+      "sha256": "c5991c037c3ce923b0257dfe9f426205cbb5a30b7975bbf1d61b6a4905784f21",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/pangasinan_lgu_summary.csv",
+        "datasets_Updated/processed/services_and_products/pangasinan_lgu_summary.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/product_catalog.csv",
+      "sha256": "30ab7cae83d60d61b3f7c5434b5ced6cd61593ed9cdcbb896241e0c65c3dd422",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/product_catalog.csv",
+        "datasets_Updated/processed/services_and_products/product_catalog.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/service_availability.csv",
+      "sha256": "09b0fb89e1f88979c885fe3b1718e4f8c101365735f7524ae7e13a0aaa0afff8",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/service_availability.csv",
+        "datasets_Updated/processed/services_and_products/service_availability.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/reference/change_log.csv",
+      "sha256": "78bee2122d73015e8ee0c82f5c1bd1624f5c5bbb3c3153c8ba328a55680e49df",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/reference/change_log.csv",
+        "datasets_Updated/processed/services_and_products/reference/change_log.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/reference/completion.csv",
+      "sha256": "ef2c0551868d9fbed20200a8f867755b17c48d5649728567798f0cfa24303386",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/reference/completion.csv",
+        "datasets_Updated/processed/services_and_products/reference/completion.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/reference/data_dictionary.csv",
+      "sha256": "da8858a6259ad795d475d3127ee782b52b8ecca4ee6e3aaffe95fb4d5f7ec141",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/reference/data_dictionary.csv",
+        "datasets_Updated/processed/services_and_products/reference/data_dictionary.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/reference/data_quality_summary.csv",
+      "sha256": "d404acbbe38b6313375a890791594596835752dd759760948ee60acb187cbda1",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/reference/data_quality_summary.csv",
+        "datasets_Updated/processed/services_and_products/reference/data_quality_summary.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/reference/historical_offers.csv",
+      "sha256": "df9001a717bb9f888540ec287412b5403c2c63d4f93ee9657c9aa77f0057a3d7",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/reference/historical_offers.csv",
+        "datasets_Updated/processed/services_and_products/reference/historical_offers.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/reference/newly_collected_raw_data.csv",
+      "sha256": "930adc3b34565ee54fc60f06442c3b4db381c02b6c4c9c9a5a3275c35e192f7c",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/reference/newly_collected_raw_data.csv",
+        "datasets_Updated/processed/services_and_products/reference/newly_collected_raw_data.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/reference/raw_earlier_rates.csv",
+      "sha256": "c3acafe7e77160da35fb3d65a092337d07786a13de575139e95af74abd328fdc",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/reference/raw_earlier_rates.csv",
+        "datasets_Updated/processed/services_and_products/reference/raw_earlier_rates.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/reference/raw_earlier_services.csv",
+      "sha256": "07c0cd41c2612ce96bfa8551caf46469ad3e593d90488a9f92288961959d2937",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/reference/raw_earlier_services.csv",
+        "datasets_Updated/processed/services_and_products/reference/raw_earlier_services.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/reference/raw_updated_rates.csv",
+      "sha256": "f60b16dcecca67a96a2513a4f08d139c2cf576ced1f3abf174fad600436e85db",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/reference/raw_updated_rates.csv",
+        "datasets_Updated/processed/services_and_products/reference/raw_updated_rates.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/reference/raw_updated_services.csv",
+      "sha256": "c928f0dee27e54139abcb388fba88c5d320affea916de028766ebda226f080fe",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/reference/raw_updated_services.csv",
+        "datasets_Updated/processed/services_and_products/reference/raw_updated_services.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/reference/source_provenance.csv",
+      "sha256": "f6864b97aa64aae689219016d6f3afce280d05fb30aea8a26857438dbe27cb7d",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/reference/source_provenance.csv",
+        "datasets_Updated/processed/services_and_products/reference/source_provenance.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/services_and_products/reference/validation.csv",
+      "sha256": "fe2d1714ced4da3fc6f7c6065e3c7fc359bda88caef37ff93f81286f9bb66b12",
+      "matches": [
+        "datasets/datasets/processed/services_and_products/reference/validation.csv",
+        "datasets_Updated/processed/services_and_products/reference/validation.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/customer_satisfaction/reference/Ethics_and_Privacy.csv",
+      "sha256": "2339dce1acefd9526d4817cb05c6aaa860712057a2f540c0cffc79e59b6a4b3e",
+      "matches": [
+        "datasets/datasets/processed/customer_satisfaction/reference/Ethics_and_Privacy.csv",
+        "datasets_Updated/processed/customer_satisfaction/reference/Ethics_and_Privacy.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/customer_satisfaction/reference/Provenance_Checks.csv",
+      "sha256": "b7e9024ab8504d6043655f89494ccac193bf3fef0e67a853bcfc98bce628b4b3",
+      "matches": [
+        "datasets/datasets/processed/customer_satisfaction/reference/Provenance_Checks.csv",
+        "datasets_Updated/processed/customer_satisfaction/reference/Provenance_Checks.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/customer_satisfaction/reference/Questionnaire.csv",
+      "sha256": "d373c19087a7281d3873147ecd9862dd1d9295e63ecc77bbf9ec8c93c4008ebd",
+      "matches": [
+        "datasets/datasets/processed/customer_satisfaction/reference/Questionnaire.csv",
+        "datasets_Updated/processed/customer_satisfaction/reference/Questionnaire.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/customer_satisfaction/reference/README.csv",
+      "sha256": "05bbeeb8986c8ac84f5dab4d1bcf8f39bc377fa5e0698d32e6c121cdb6cb857a",
+      "matches": [
+        "datasets/datasets/processed/customer_satisfaction/reference/README.csv",
+        "datasets_Updated/processed/customer_satisfaction/reference/README.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/customer_satisfaction/restricted_review/Unverified_Metrics.csv",
+      "sha256": "4cc9ce25dd91c72ec1ae5ade4c59e54a249bbd6f25ded266328b9316afba7749",
+      "matches": [
+        "datasets/datasets/processed/customer_satisfaction/restricted_review/Unverified_Metrics.csv",
+        "datasets_Updated/processed/customer_satisfaction/restricted_review/Unverified_Metrics.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/customer_satisfaction/restricted_review/Unverified_Responses.csv",
+      "sha256": "eef52a0fc42ccdeb3864c4c58c7dbcb629d89756472f1e64fd355e504feb0492",
+      "matches": [
+        "datasets/datasets/processed/customer_satisfaction/restricted_review/Unverified_Responses.csv",
+        "datasets_Updated/processed/customer_satisfaction/restricted_review/Unverified_Responses.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/customer_satisfaction/restricted_review/Unverified_Reviews.csv",
+      "sha256": "891b908f11d140ddb4e428488ab3ec08c77f4a556fbf3682af5732cfb5a3975e",
+      "matches": [
+        "datasets/datasets/processed/customer_satisfaction/restricted_review/Unverified_Reviews.csv",
+        "datasets_Updated/processed/customer_satisfaction/restricted_review/Unverified_Reviews.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/customer_satisfaction/synthetic_demo/Synthetic_Metrics.csv",
+      "sha256": "0fec0ad9c8d070acaad2b25bad9c0332e4eed329d92d09f8ad4b47779402c22f",
+      "matches": [
+        "datasets/datasets/processed/customer_satisfaction/synthetic_demo/Synthetic_Metrics.csv",
+        "datasets_Updated/processed/customer_satisfaction/synthetic_demo/Synthetic_Metrics.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/customer_satisfaction/synthetic_demo/Synthetic_Responses.csv",
+      "sha256": "b2ecdbbcc583b964c92a275190a0da0b11813275a1139469022150f15c1da7d6",
+      "matches": [
+        "datasets/datasets/processed/customer_satisfaction/synthetic_demo/Synthetic_Responses.csv",
+        "datasets_Updated/processed/customer_satisfaction/synthetic_demo/Synthetic_Responses.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/customer_satisfaction/synthetic_demo/Synthetic_Reviews.csv",
+      "sha256": "b04d5639d76fef0bca222351c77073bec91221860d06bde5bc884b7132788043",
+      "matches": [
+        "datasets/datasets/processed/customer_satisfaction/synthetic_demo/Synthetic_Reviews.csv",
+        "datasets_Updated/processed/customer_satisfaction/synthetic_demo/Synthetic_Reviews.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/branches_and_maps/reference/completion.csv",
+      "sha256": "f4d47cba99735389b21861b0bc16c42d1130e8551d6dec72a68d7f3b8e5a18d3",
+      "matches": [
+        "datasets/datasets/processed/branches_and_maps/reference/completion.csv",
+        "datasets_Updated/processed/branches_and_maps/reference/completion.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/branches_and_maps/reference/map_requirements.csv",
+      "sha256": "07bcc27ba0435350601c3925881eb10ad34ef2eb4c2684fb007c7a7d01149e67",
+      "matches": [
+        "datasets/datasets/processed/branches_and_maps/reference/map_requirements.csv",
+        "datasets_Updated/processed/branches_and_maps/reference/map_requirements.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/branches_and_maps/reference/sources_and_qa.csv",
+      "sha256": "856030fd6c06611d12cdc8d61ab912207a14b260cfdc6c2378288dd2ac119f7e",
+      "matches": [
+        "datasets/datasets/processed/branches_and_maps/reference/sources_and_qa.csv",
+        "datasets_Updated/processed/branches_and_maps/reference/sources_and_qa.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/bank_master_and_scope/reference/d001_d006_completion.csv",
+      "sha256": "073859814b85db5e6d6ad05f0a30978914d8507f390bc1694625ddcc0fb264c3",
+      "matches": [
+        "datasets/datasets/processed/bank_master_and_scope/reference/d001_d006_completion.csv",
+        "datasets_Updated/processed/bank_master_and_scope/reference/d001_d006_completion.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/bank_master_and_scope/reference/data_quality_report.csv",
+      "sha256": "1e4dd2d08f8129977432a1ea6d2c8c912fbf072dc5982247c5e7febba4adefb8",
+      "matches": [
+        "datasets/datasets/processed/bank_master_and_scope/reference/data_quality_report.csv",
+        "datasets_Updated/processed/bank_master_and_scope/reference/data_quality_report.csv"
+      ]
+    },
+    {
+      "original": "datasets/processed/bank_master_and_scope/reference/sources_references.csv",
+      "sha256": "073276892a1a2afdb35a55c94ecc1526634413f5253328f535a570a456c822d6",
+      "matches": [
+        "datasets/datasets/processed/bank_master_and_scope/reference/sources_references.csv",
+        "datasets_Updated/processed/bank_master_and_scope/reference/sources_references.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/bank_master_and_scope/bank_classification.csv",
+      "sha256": "bedb9509026f31e29c7e13705457156bd9769e2bd54dd294886dd3102f52579d",
+      "matches": [
+        "datasets/datasets/cleaned/bank_master_and_scope/bank_classification.csv",
+        "datasets_Updated/cleaned/bank_master_and_scope/bank_classification.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/bank_master_and_scope/bank_master.csv",
+      "sha256": "0a67f7e853c628970b4cea11b8ec72c538c68954d418ed78de32cf8813333b98",
+      "matches": [
+        "datasets/datasets/cleaned/bank_master_and_scope/bank_master.csv",
+        "datasets_Updated/cleaned/bank_master_and_scope/bank_master.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/bank_master_and_scope/bank_official_profiles.csv",
+      "sha256": "c8b95704f9919bf7ff16dde4f22e511331191f5e179109fd311443b0b6b46901",
+      "matches": [
+        "datasets/datasets/cleaned/bank_master_and_scope/bank_official_profiles.csv",
+        "datasets_Updated/cleaned/bank_master_and_scope/bank_official_profiles.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/bank_master_and_scope/branch_presence_matrix.csv",
+      "sha256": "98ee00a0a56994694f6bb5edf4c70a2c2be1269e5e1490f13d7a38bf915a724c",
+      "matches": [
+        "datasets/datasets/cleaned/bank_master_and_scope/branch_presence_matrix.csv",
+        "datasets_Updated/cleaned/bank_master_and_scope/branch_presence_matrix.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/bank_master_and_scope/digital_bank_coverage.csv",
+      "sha256": "b1b63d1eaf088bad71c1601dd37bb23c86fa154de90089e6a7dbb67f0c42df1c",
+      "matches": [
+        "datasets/datasets/cleaned/bank_master_and_scope/digital_bank_coverage.csv",
+        "datasets_Updated/cleaned/bank_master_and_scope/digital_bank_coverage.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/bank_master_and_scope/operating_license_verification.csv",
+      "sha256": "c149426b6a3923d82ed149c0ae13b99cbac15c59b64f31da1559fc14ad9c56ad",
+      "matches": [
+        "datasets/datasets/cleaned/bank_master_and_scope/operating_license_verification.csv",
+        "datasets_Updated/cleaned/bank_master_and_scope/operating_license_verification.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/bank_master_and_scope/pangasinan_geographic_coverage.csv",
+      "sha256": "82b6530033d336d94a2fa444fb651879f04d572a1476d5fc200fb69d6a2b32ca",
+      "matches": [
+        "datasets/datasets/cleaned/bank_master_and_scope/pangasinan_geographic_coverage.csv",
+        "datasets_Updated/cleaned/bank_master_and_scope/pangasinan_geographic_coverage.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/branches_and_locations/branch_candidates.csv",
+      "sha256": "d5a9226ad5364476bc9018043a9c7a5b4a39e62f047cf047d578f9305ceb6581",
+      "matches": [
+        "datasets/datasets/cleaned/branches_and_locations/branch_candidates.csv",
+        "datasets_Updated/cleaned/branches_and_locations/branch_candidates.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/branches_and_locations/locality_evidence.csv",
+      "sha256": "311641b9bb70a25e2f52d892e55ceb195c480a9b3c1bf8fb0cae4be979e7c45b",
+      "matches": [
+        "datasets/datasets/cleaned/branches_and_locations/locality_evidence.csv",
+        "datasets_Updated/cleaned/branches_and_locations/locality_evidence.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/interest_rates_and_fees/fees_and_balances.csv",
+      "sha256": "fcb088ac26b1d32052133d5def1cf85f48eab73219a36509288d634a6d8a035b",
+      "matches": [
+        "datasets/datasets/cleaned/interest_rates_and_fees/fees_and_balances.csv",
+        "datasets_Updated/cleaned/interest_rates_and_fees/fees_and_balances.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/interest_rates_and_fees/interest_rates.csv",
+      "sha256": "bdc05bc8bbc6346181c92c6bf86e4a30311955baa4edd0a8ce7203d2199aafc9",
+      "matches": [
+        "datasets/datasets/cleaned/interest_rates_and_fees/interest_rates.csv",
+        "datasets_Updated/cleaned/interest_rates_and_fees/interest_rates.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/onboarding_mappings/bank_id_crosswalk.csv",
+      "sha256": "b2169b7a49df74c719fd2ed687473352816e53b7752e90525b1f48504b0da869",
+      "matches": [
+        "datasets/datasets/cleaned/onboarding_mappings/bank_id_crosswalk.csv",
+        "datasets_Updated/cleaned/onboarding_mappings/bank_id_crosswalk.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/onboarding_mappings/onboarding_option_mappings.csv",
+      "sha256": "2e59d6fa66c544ce4a3342a274104d62b32812877271fccc7a7c2de308c5cbc8",
+      "matches": [
+        "datasets/datasets/cleaned/onboarding_mappings/onboarding_option_mappings.csv",
+        "datasets_Updated/cleaned/onboarding_mappings/onboarding_option_mappings.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/secondary_data/BSP_Secondary_Data.csv",
+      "sha256": "65af87033ef300251831936d7a7c8bef78f40ea279df39db7012f7e25ecfe53f",
+      "matches": [
+        "datasets/datasets/cleaned/secondary_data/BSP_Secondary_Data.csv",
+        "datasets_Updated/cleaned/secondary_data/BSP_Secondary_Data.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/bank_coverage.csv",
+      "sha256": "d6aa3454f870a0d4bf57fa636f0285a850075e2d833db1fcefec7bf06dd1b399",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/bank_coverage.csv",
+        "datasets_Updated/cleaned/services_and_products/bank_coverage.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/bank_service_evidence.csv",
+      "sha256": "4a98af0d12a4d55988c087473d7bb8c3ce5a016d96dedf9433a5709bb0f16fad",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/bank_service_evidence.csv",
+        "datasets_Updated/cleaned/services_and_products/bank_service_evidence.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/loan_product_details.csv",
+      "sha256": "138244a849807165b5e9a4612290ed1db305dd021df9b0aececdc9ec48b1b4a4",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/loan_product_details.csv",
+        "datasets_Updated/cleaned/services_and_products/loan_product_details.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/loan_types.csv",
+      "sha256": "ac6e629369819f64b745761ed503b5ce6965f8d50ca63ebd0bfa6bef41b58bb5",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/loan_types.csv",
+        "datasets_Updated/cleaned/services_and_products/loan_types.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/pangasinan_lgu_matrix.csv",
+      "sha256": "c67695f0121861e1c8298f5b8d35519cae4bf89335054b198b8703638204fd08",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/pangasinan_lgu_matrix.csv",
+        "datasets_Updated/cleaned/services_and_products/pangasinan_lgu_matrix.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/pangasinan_lgu_summary.csv",
+      "sha256": "ab0d1eba32f2425efbd31628b1fb638c5ae07f8c7f139496fa6c9f5a2b1f05b0",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/pangasinan_lgu_summary.csv",
+        "datasets_Updated/cleaned/services_and_products/pangasinan_lgu_summary.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/product_catalog.csv",
+      "sha256": "242b6c5658db06c36e5d511a3f2b3952e0b508959440698cc5e46a5df2805216",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/product_catalog.csv",
+        "datasets_Updated/cleaned/services_and_products/product_catalog.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/product_mapping_crosswalk.csv",
+      "sha256": "755938ea75418a64034751df48b6388deb3642e9affac6730837cd1860fa808f",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/product_mapping_crosswalk.csv",
+        "datasets_Updated/cleaned/services_and_products/product_mapping_crosswalk.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/service_aliases.csv",
+      "sha256": "2234a31688109d6a4ccc976f610eb1c9056f2c1a83c8b3a79b99f1cdb8b26fe6",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/service_aliases.csv",
+        "datasets_Updated/cleaned/services_and_products/service_aliases.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/service_availability.csv",
+      "sha256": "a7b0400ffacb0ca7fe711e31d7da768745e587c88360e1409f63c6e771c493f4",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/service_availability.csv",
+        "datasets_Updated/cleaned/services_and_products/service_availability.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/service_taxonomy.csv",
+      "sha256": "a4535224c25394daea5683fad7b6a0dff7ed8edf907d3ccb5f257edb80a5f243",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/service_taxonomy.csv",
+        "datasets_Updated/cleaned/services_and_products/service_taxonomy.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/reference/change_log.csv",
+      "sha256": "204b5b8de4bc3dcad9c154b95bbc5340963f58fd618ba2b7057e152f5645827e",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/reference/change_log.csv",
+        "datasets_Updated/cleaned/services_and_products/reference/change_log.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/reference/completion.csv",
+      "sha256": "a7cee453c273865810cd43e56ef0de573dd7528c1e054af5291eb42b213fa7d8",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/reference/completion.csv",
+        "datasets_Updated/cleaned/services_and_products/reference/completion.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/reference/data_dictionary.csv",
+      "sha256": "ddbc9af802572be21a69d959e43757bd34b9396d78a460d304e36d028cfb8ada",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/reference/data_dictionary.csv",
+        "datasets_Updated/cleaned/services_and_products/reference/data_dictionary.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/reference/data_quality_summary.csv",
+      "sha256": "5d1829ef0bfc7d06b5cbadec9c9ccc59df80666eee82ccdccca7d06d1bb5bea2",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/reference/data_quality_summary.csv",
+        "datasets_Updated/cleaned/services_and_products/reference/data_quality_summary.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/reference/historical_offers.csv",
+      "sha256": "eb0bd75c9db1839a91a138ae5bf5e70159406ad3c00a606ad06ebfb2e36a1f59",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/reference/historical_offers.csv",
+        "datasets_Updated/cleaned/services_and_products/reference/historical_offers.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/reference/newly_collected_raw_data.csv",
+      "sha256": "491b518111424c1ac2e4996e82df118a96b705e0c61732ee577a50b33afb9467",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/reference/newly_collected_raw_data.csv",
+        "datasets_Updated/cleaned/services_and_products/reference/newly_collected_raw_data.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/reference/raw_earlier_rates.csv",
+      "sha256": "7f15fd71f4b682db4b1ff0e652e4376f91a175100a0bb4d293a3ef7462eab16e",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/reference/raw_earlier_rates.csv",
+        "datasets_Updated/cleaned/services_and_products/reference/raw_earlier_rates.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/reference/raw_earlier_services.csv",
+      "sha256": "76c5a4d69a36aba16c62c913965f741ba038d275e3eb63fe93697ac263aea2ca",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/reference/raw_earlier_services.csv",
+        "datasets_Updated/cleaned/services_and_products/reference/raw_earlier_services.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/reference/raw_updated_rates.csv",
+      "sha256": "f3cf381591dc2577d53ba99ba24ccd65dbeb183edf59ebef5bca1bcb55261644",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/reference/raw_updated_rates.csv",
+        "datasets_Updated/cleaned/services_and_products/reference/raw_updated_rates.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/reference/raw_updated_services.csv",
+      "sha256": "6ffe32a24715841ead4b14a09e96b1bcb205fdb85e9250d67b3df255e702a3e2",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/reference/raw_updated_services.csv",
+        "datasets_Updated/cleaned/services_and_products/reference/raw_updated_services.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/reference/source_provenance.csv",
+      "sha256": "f2edaf54c94ba67b00097ead3e3fcdb48bb7bf800532109e60f65464989cc141",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/reference/source_provenance.csv",
+        "datasets_Updated/cleaned/services_and_products/reference/source_provenance.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/services_and_products/reference/validation.csv",
+      "sha256": "4457939078134939bf950308ad573f8358225fbc0f5481dc83640207d5574564",
+      "matches": [
+        "datasets/datasets/cleaned/services_and_products/reference/validation.csv",
+        "datasets_Updated/cleaned/services_and_products/reference/validation.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/customer_satisfaction/quarantined/Unverified_Metrics.csv",
+      "sha256": "cef89216f34e251d5d1713ec321532db60a168ba0908c82602512c59849e443f",
+      "matches": [
+        "datasets/datasets/cleaned/customer_satisfaction/quarantined/Unverified_Metrics.csv",
+        "datasets_Updated/cleaned/customer_satisfaction/quarantined/Unverified_Metrics.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/customer_satisfaction/quarantined/Unverified_Responses.csv",
+      "sha256": "ed9200625d1b634c964dfbf460cd4e47cc27b2876dbade02341a4a751d9169e5",
+      "matches": [
+        "datasets/datasets/cleaned/customer_satisfaction/quarantined/Unverified_Responses.csv",
+        "datasets_Updated/cleaned/customer_satisfaction/quarantined/Unverified_Responses.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/customer_satisfaction/quarantined/Unverified_Reviews.csv",
+      "sha256": "c81799d0e0be5d3c80e0bd6737e4874142d7a7525f60f7e3e509539265ac063c",
+      "matches": [
+        "datasets/datasets/cleaned/customer_satisfaction/quarantined/Unverified_Reviews.csv",
+        "datasets_Updated/cleaned/customer_satisfaction/quarantined/Unverified_Reviews.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/customer_satisfaction/reference/Ethics_and_Privacy.csv",
+      "sha256": "620ace823cd4eee2d9f024636d67d3d5553a0a37d9048249208e8458d46ac374",
+      "matches": [
+        "datasets/datasets/cleaned/customer_satisfaction/reference/Ethics_and_Privacy.csv",
+        "datasets_Updated/cleaned/customer_satisfaction/reference/Ethics_and_Privacy.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/customer_satisfaction/reference/Provenance_Checks.csv",
+      "sha256": "2c06883b1e16ebb27441e165b38e586f67ff31057f4b56c8e6f240fbb69e701f",
+      "matches": [
+        "datasets/datasets/cleaned/customer_satisfaction/reference/Provenance_Checks.csv",
+        "datasets_Updated/cleaned/customer_satisfaction/reference/Provenance_Checks.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/customer_satisfaction/reference/Questionnaire.csv",
+      "sha256": "dd73e3409d0e28ffd8f2ce4918460f1f99da511e812897db6ec8e21b98687f30",
+      "matches": [
+        "datasets/datasets/cleaned/customer_satisfaction/reference/Questionnaire.csv",
+        "datasets_Updated/cleaned/customer_satisfaction/reference/Questionnaire.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/customer_satisfaction/reference/README.csv",
+      "sha256": "38f1318f38738ffcecd9e360b0e5e5eb3ce009f68a35f8f0dfbf94682ea659d0",
+      "matches": [
+        "datasets/datasets/cleaned/customer_satisfaction/reference/README.csv",
+        "datasets_Updated/cleaned/customer_satisfaction/reference/README.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/customer_satisfaction/synthetic_demo/Synthetic_Metrics.csv",
+      "sha256": "96a8205bccf86a564ea552fcdab04c0ed534398ad3b7f198115b3fcd09fd698c",
+      "matches": [
+        "datasets/datasets/cleaned/customer_satisfaction/synthetic_demo/Synthetic_Metrics.csv",
+        "datasets_Updated/cleaned/customer_satisfaction/synthetic_demo/Synthetic_Metrics.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/customer_satisfaction/synthetic_demo/Synthetic_Responses.csv",
+      "sha256": "262a520ecfb38a53b8a767db24216a8c24bd9ef0c0a779c872f37fffbb61d398",
+      "matches": [
+        "datasets/datasets/cleaned/customer_satisfaction/synthetic_demo/Synthetic_Responses.csv",
+        "datasets_Updated/cleaned/customer_satisfaction/synthetic_demo/Synthetic_Responses.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/customer_satisfaction/synthetic_demo/Synthetic_Reviews.csv",
+      "sha256": "64da8a77c39f3075980beb50d4504dffacd5b78a841018cbe9f128848057cd99",
+      "matches": [
+        "datasets/datasets/cleaned/customer_satisfaction/synthetic_demo/Synthetic_Reviews.csv",
+        "datasets_Updated/cleaned/customer_satisfaction/synthetic_demo/Synthetic_Reviews.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/branches_and_locations/reference/completion.csv",
+      "sha256": "b333b5b9297f64801e303a55663146b19c7211297eeca8137bd74d2471c8a5c0",
+      "matches": [
+        "datasets/datasets/cleaned/branches_and_locations/reference/completion.csv",
+        "datasets_Updated/cleaned/branches_and_locations/reference/completion.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/branches_and_locations/reference/map_requirements.csv",
+      "sha256": "bb2149231651a4379649890fcb6cf2458f270e412dbc85de5fa333cd88314fe1",
+      "matches": [
+        "datasets/datasets/cleaned/branches_and_locations/reference/map_requirements.csv",
+        "datasets_Updated/cleaned/branches_and_locations/reference/map_requirements.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/branches_and_locations/reference/sources_and_qa.csv",
+      "sha256": "712ee4c8da379adbf17a5deeda5163406159f25289cd1bcf128b3dd8fa6e6aac",
+      "matches": [
+        "datasets/datasets/cleaned/branches_and_locations/reference/sources_and_qa.csv",
+        "datasets_Updated/cleaned/branches_and_locations/reference/sources_and_qa.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/bank_master_and_scope/reference/d001_d006_completion.csv",
+      "sha256": "b32bbf858413b16fae4d053cd7013fd9d4f2ded1784a99ce837b24dbe5812000",
+      "matches": [
+        "datasets/datasets/cleaned/bank_master_and_scope/reference/d001_d006_completion.csv",
+        "datasets_Updated/cleaned/bank_master_and_scope/reference/d001_d006_completion.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/bank_master_and_scope/reference/data_quality_report.csv",
+      "sha256": "8ec9fd8f958be7cbd4303cd2a3332fd2b48eac3f8da1b6182b4c64fcf5cede46",
+      "matches": [
+        "datasets/datasets/cleaned/bank_master_and_scope/reference/data_quality_report.csv",
+        "datasets_Updated/cleaned/bank_master_and_scope/reference/data_quality_report.csv"
+      ]
+    },
+    {
+      "original": "datasets/cleaned/bank_master_and_scope/reference/sources_references.csv",
+      "sha256": "716ececb04bcafbc39b1b3cf24ea03fe6d9adc9f65486138b3e1d26854995e20",
+      "matches": [
+        "datasets/datasets/cleaned/bank_master_and_scope/reference/sources_references.csv",
+        "datasets_Updated/cleaned/bank_master_and_scope/reference/sources_references.csv"
+      ]
+    }
+  ]
+}

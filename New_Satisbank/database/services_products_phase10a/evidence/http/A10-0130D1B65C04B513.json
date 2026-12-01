@@ -1,0 +1,15 @@
+{
+  "URL": "https://www.eastwestbanker.com/deposits/peso-time-deposit",
+  "Evidence_ID": "A10-0130D1B65C04B513",
+  "Access_UTC": "2026-11-29T11:51:41.104499+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 404,
+  "Final_URL": "https://www.eastwestbanker.com/deposits/peso-time-deposit",
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 11:51:42 GMT",
+  "Fetch_Result": "HTTP_404_UNAVAILABLE",
+  "Error_Type": "HTTPError"
+}

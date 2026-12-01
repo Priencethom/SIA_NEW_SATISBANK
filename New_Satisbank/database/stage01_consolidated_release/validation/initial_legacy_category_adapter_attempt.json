@@ -1,0 +1,163 @@
+{
+  "passed": 21,
+  "failed": 1,
+  "results": [
+    {
+      "check": "All364 record decisions preserved with genuine approvals blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Exact manifest contains206 supported scopes only",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Maximum release scopes match accepted candidates and separate Maya date",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Blank actual approvals produce zero connected release records",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Complete isolated decision fixture produces exact planned scopes",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Missing Maya date decision holds Maya rate while preserving other five rates",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Unapproved category blocks only dependent products/services",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Approved leaf without approved bank does not enter release graph",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Approval validation rejects Reviewer Identity=None",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Approval validation rejects Actual Verification Date=None",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Approval validation rejects Actual Verification Date=2026-11-30",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Approval validation rejects Approved Valid Until=None",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Approval validation rejects Approved Valid Until=2026-11-28",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Real approval parser rejects fictional reviewer identity",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Unsupported fee approval refused rather than zero-filled",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "No fee or unresolved mapping is in manifest",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Edited proposed values cannot be approved under original manifest",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Live-target mutation guard refuses apply before any write",
+      "result": "PASS",
+      "detail": {
+        "error_type": "PermissionError",
+        "code": null
+      }
+    },
+    {
+      "check": "Fresh protected current checkpoint restores all46 objects exactly",
+      "result": "PASS",
+      "detail": {
+        "objects": 46
+      }
+    },
+    {
+      "check": "Injected mid-release failure rolls back all operations",
+      "result": "PASS",
+      "detail": {
+        "error_type": "RuntimeError",
+        "code": null
+      }
+    },
+    {
+      "check": "Injected failure preserves all original records and schema",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Unexpected validation error",
+      "result": "FAIL",
+      "detail": {
+        "type": "RuntimeError",
+        "frames": [
+          [
+            "test_release.py",
+            64,
+            "main"
+          ],
+          [
+            "controlled_release.py",
+            156,
+            "apply"
+          ]
+        ]
+      }
+    }
+  ],
+  "scope": "Isolated native current-checkpoint restore and record-specific release/rollback; actual owner approvals remain blank; no live writes"
+}

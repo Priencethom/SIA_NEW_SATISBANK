@@ -1,0 +1,220 @@
+{
+  "tests": 53,
+  "passed": 53,
+  "failed": 0,
+  "skipped": 0,
+  "cases": [
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_csrf_required_for_registration_and_profile",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_dashboard_profile_and_recommendations_reuse_latest_preferences",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_edit_duplicate_email_atomic",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_edit_email_requires_current_password",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_edit_email_success_rotates_session",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_edit_full_name_address",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_edit_invalid_values",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_email_change_invalidates_other_sessions",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_escaped_rejected_values_and_parameterized_address",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_existing_null_address_can_be_added",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_invalid_action_rejected",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_no_operational_promotion",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_onboarding_fields_cannot_be_changed_through_profile",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_passphrase_unicode_and_whitespace",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_password_change_hash_and_session_version",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_password_change_invalidates_other_sessions",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_password_mismatch_rejected",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_password_reuse_rejected",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_password_tampered_owner_rejected",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_password_weak_rejected",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_password_wrong_current_rejected",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_private_address_retrieval",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_profile_guest_and_anonymous_blocked",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_profile_private_cache_and_no_password_output",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_profile_tampered_owner_rejected",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_questionnaire_prefill_and_single_record",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_registration_address_and_onboarding_redirect",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_registration_duplicate_email_case_insensitive",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_registration_invalid_email",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_registration_invalid_name_and_address",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_registration_missing_address",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_registration_password_strength_and_match",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_registration_terms_required",
+      "status": "passed"
+    },
+    {
+      "test": "preserved_profile_regressions.EnhancementTests.test_valid_fields_preserved_without_passwords",
+      "status": "passed"
+    },
+    {
+      "test": "test_auth.AuthIntegration.test_full_flow",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_conflicting_measurement_scales",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_conflicting_service_claims",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_coverage_sensitivity",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_current_and_prospective_same_quality",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_duplicate_candidate_excluded",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_expired_and_unverified_candidates",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_financial_comparability",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_incomplete_retrieval_blocks_results",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_invalid_criterion_value",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_minmax_edge_cases",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_missing_weights_and_preferences",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_no_assessable_and_single_criterion",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_no_double_counting",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_non_match_and_unknown_distinction",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_partial_match_and_weights",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_perfect_supported_match",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_ties_and_reproducibility",
+      "status": "passed"
+    },
+    {
+      "test": "engine_tests.EngineScenarios.test_unsupported_legacy_and_manual",
+      "status": "passed"
+    }
+  ]
+}

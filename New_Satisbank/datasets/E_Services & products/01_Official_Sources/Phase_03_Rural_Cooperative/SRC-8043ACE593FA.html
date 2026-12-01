@@ -1,0 +1,1439 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+        Savings | Bayanihan Bank    </title>
+
+    <!-- SEO META TAGS -->
+    <meta name="description"
+        content="Discover the savings services of Bayanihan Bank.">
+
+    <!-- ALLOW GOOGLE INDEXING -->
+    <meta name="robots" content="index, follow">
+
+    <!-- CANONICAL URL -->
+    <link rel="canonical"
+        href="https://bayanihanbank.com/?page=savings">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bayanihan Bank">
+
+    <meta property="og:title"
+        content="Savings | Bayanihan Bank">
+
+    <meta property="og:description"
+        content="Discover the savings services of Bayanihan Bank.">
+
+    <meta property="og:url"
+        content="https://bayanihanbank.com/?page=savings">
+
+    <link rel="icon" href="assets/bbnk-icon/bayanihan.ico">
+
+    <!-- PRECONNECT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+
+    <!-- BOOTSTRAP 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- BOOTSTRAP ICONS -->
+    <link rel="preload"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        as="style"
+        onload="this.onload=null;this.rel='stylesheet'" />
+
+    <noscript>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    </noscript>
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- YOUR STYLESHEET -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<!-- ========== NAVBAR ========== -->
+<nav id="mainNavbar" style="z-index: 999;">
+  <a class="logo" href="home"> 
+    <img src="assets/bbnk-icon/logo1.png" alt="Bayanihan Bank" class="logo-img" />
+  </a>
+  <ul class="nav-links">
+    <li>
+      <a href="#services">About us
+        <svg class="chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="1,3 5,7 9,3" />
+        </svg>
+      </a>
+      <ul class="dropdown">
+        <li><a href="mission">Our Mission</a></li>
+        <li><a href="story">Our Story</a></li>
+        <li><a href="people">Our People</a></li>
+        <li><a href="clients">Our Clients</a></li>
+        <li><a href="scholars">Our Scholars</a></li>
+        <li><a href="community">Our Community</a></li>
+
+      </ul>
+    </li>
+    <li>
+      <a href="#">Our Services
+        <svg class="chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="1,3 5,7 9,3" />
+        </svg>
+      </a>
+      <ul class="dropdown">
+        <li><a href="loans">Loans</a></li>
+        <li><a href="savings">Savings</a></li>
+        <li><a href="branches">Locations</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="balitang-bayanihan">Balitang Bayanihan</a>
+    </li>
+     <li>
+      <a href="careers">Careers</a>
+    </li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-search" aria-label="Search" onclick="openModal('searchModal')" id="navSearchBtn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <circle cx="11" cy="11" r="8" />
+        <path d="m21 21-4.35-4.35" />
+      </svg>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+ 
+<!-- SEARCH MODAL -->
+<div class="modal-overlay" id="searchModal" role="dialog" aria-modal="true" aria-label="Search">
+  <div class="modal-backdrop" onclick="closeModal('searchModal')"></div>
+  <div class="modal-panel">
+    <button class="modal-close" onclick="closeModal('searchModal')" aria-label="Close search">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </button>
+    <h2>Explore our site.</h2>
+    <label class="modal-label" for="siteSearch">Search</label>
+    <input class="modal-input" id="siteSearch" type="text" placeholder="" autocomplete="off" />
+    <button class="modal-btn" onclick="alert('Searching...')">VIEW RESULTS</button>
+  </div>
+</div>
+
+<div class="mobile-backdrop" id="mobileBackdrop"></div>
+<!-- MOBILE MENU DRAWER -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation menu">
+  <nav class="mobile-nav" style="padding-left: 0px;padding-right: 0px;">
+    <div class="mobile-header">
+      <a class="mobile-header-logo" href="home">
+        <img src="assets/bbnk-icon/logo1.png" alt="Bayanihan Bank"
+          class="mobile-logo-img" />
+      </a>
+      <button class="mobile-close" onclick="closeMobileMenu()" aria-label="Close menu">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav-body">
+      <!-- About us -->
+      <div class="mobile-item">
+        <button class="mobile-toggle" aria-expanded="false">
+          <span style="display:flex;align-items:center;gap:10px;">
+            About us
+          </span>
+          <svg class="mobile-chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="1,3 5,7 9,3" />
+          </svg>
+        </button>
+        <ul class="mobile-dropdown">
+          <li><a href="mission" onclick="closeMobileMenu()">Our Mission</a></li>
+          <li><a href="story" onclick="closeMobileMenu()">Our Story</a></li>
+          <li><a href="people" onclick="closeMobileMenu()">Our People</a></li>
+          <li><a href="clients" onclick="closeMobileMenu()">Our Clients</a></li>
+          <li><a href="scholars" onclick="closeMobileMenu()">Our Scholars</a></li>
+          <li><a href="community" onclick="closeMobileMenu()">Our Community</a></li>
+        </ul>
+      </div>
+
+      <!-- Our Services -->
+      <div class="mobile-item">
+        <button class="mobile-toggle" aria-expanded="false">
+          <span style="display:flex;align-items:center;gap:10px;">
+            Our Services
+          </span>
+          <svg class="mobile-chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="1,3 5,7 9,3" />
+          </svg>
+        </button>
+        <ul class="mobile-dropdown">
+          <li><a href="loans" onclick="closeMobileMenu()">Loans</a></li>
+          <li><a href="savings" onclick="closeMobileMenu()">Savings</a></li>
+          <li><a href="branches" onclick="closeMobileMenu()">Locations</a></li>
+        </ul>
+      </div>
+
+      <!-- Balitang Bayanihan -->
+      <div class="mobile-item">
+        <a class="mobile-direct-link" href="balitang-bayanihan" onclick="closeMobileMenu()">Balitang Bayanihan</a>
+      </div>
+
+      <!-- Careers -->
+      <div class="mobile-item">
+        <a class="mobile-direct-link" href="careers" onclick="closeMobileMenu()">Careers</a>
+      </div>
+
+    </div>
+
+    <div class="mobile-footer">
+      <p class="mobile-footer-info">PDIC-Insured · BSP Regulated · © 2026 Bayanihan Bank Inc.</p>
+    </div>
+  </nav>
+</div>
+<!-- PAGE CONTENT -->
+
+
+<!-- ========== SAVINGS SECTION STYLES ========== -->
+<style>
+    /* ---- Section spacing ---- */
+    .savings-section {
+        padding-top: 0;
+    }
+
+    .savings-section .mission-content-section {
+        padding-top: 50px;
+        padding-bottom: 90px;
+    }
+
+    /* ---- Header block ---- */
+    .savings-header {
+        text-align: center;
+        margin-bottom: 5px;
+    }
+
+    .savings-eyebrow {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--clr-gold);
+        background: rgba(251, 176, 64, 0.10);
+        border: 1px solid rgba(251, 176, 64, 0.25);
+        border-radius: 999px;
+        padding: 4px 16px;
+        margin-bottom: 14px;
+    }
+
+    .savings-header .savings-title-service {
+        font-size: clamp(1.9rem, 5vw, 3.25rem);
+        font-weight: 800;
+        color: var(--clr-green-primary) !important;
+        letter-spacing: -0.02em;
+        margin-bottom: 14px;
+    }
+
+    .savings-subtitle {
+        font-size: var(--standard-desc);
+        color: var(--clr-text-muted);
+        max-width: 600px;
+        margin: 0 auto 24px;
+        line-height: var(--standard-spacing);
+    }
+
+    .savings-title-line {
+        width: 48px;
+        height: 3px;
+        background: var(--clr-gold);
+        border-radius: 99px;
+        margin: 0 auto;
+    }
+
+    /* ---- Items row ---- */
+    .savings-items-row {
+        position: relative;
+    }
+
+    /* ---- Single item ---- */
+    .savings-item {
+        position: relative;
+        display: flex;
+        align-items: stretch;
+    }
+
+    .savings-item-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px 36px 48px;
+        width: 100%;
+        transition: transform 0.3s ease;
+    }
+
+    .savings-item:hover .savings-item-inner {
+        transform: translateY(-6px);
+    }
+
+    /* Vertical divider between columns (desktop) */
+    .savings-item-divider {
+        display: none;
+    }
+
+    @media (min-width: 992px) {
+        .savings-item-divider {
+            display: block;
+            position: absolute;
+            right: 0;
+            top: 10%;
+            height: 80%;
+            width: 1px;
+            background: linear-gradient(to bottom,
+                    transparent 0%,
+                    rgba(1, 64, 60, 0.15) 30%,
+                    rgba(1, 64, 60, 0.15) 70%,
+                    transparent 100%);
+        }
+    }
+
+    /* Horizontal rule on small screens */
+    @media (max-width: 991px) {
+        .savings-item {
+            border-bottom: 1px solid rgba(1, 64, 60, 0.10);
+            padding-bottom: 16px;
+            margin-bottom: 8px;
+        }
+
+        .savings-item:last-child {
+            border-bottom: none;
+        }
+
+        .savings-item-inner {
+            padding: 28px 20px 36px;
+        }
+    }
+
+    /* ---- Image wrap ---- */
+    .savings-img-wrap {
+        width: 250px;
+        height: 250px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 24px;
+        position: relative;
+        cursor: pointer;
+    }
+
+    .savings-img-wrap::before {
+        content: '';
+        position: absolute;
+        inset: -10px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(1, 64, 60, 0.07) 0%, transparent 70%);
+        transition: background 0.3s ease;
+    }
+
+    .savings-item:hover .savings-img-wrap::before {
+        background: radial-gradient(circle, rgba(251, 176, 64, 0.12) 0%, transparent 70%);
+    }
+
+    .savings-img {
+        width: 250px;
+        height: 250px;
+        object-fit: contain;
+        display: block;
+        transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .savings-item:hover .savings-img {
+        transform: scale(1.08) translateY(-3px);
+    }
+
+    /* ---- Title ---- */
+    .savings-item-title {
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--clr-green-dark);
+        margin-bottom: 12px;
+        line-height: 1.3;
+    }
+
+    /* ---- Description ---- */
+    .savings-item-desc {
+        font-size: var(--standard-desc);
+        text-align: justify;
+        color: var(--clr-text-muted);
+        line-height: var(--standard-spacing);
+        margin-bottom: 22px;
+        flex: 1;
+    }
+
+    /* ---- Learn More link ---- */
+    .savings-item-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--clr-green-primary);
+        text-decoration: none;
+        padding-bottom: 2px;
+        border-bottom: 1.5px solid rgba(1, 64, 60, 0.25);
+        transition: color 0.25s ease, border-color 0.25s ease, gap 0.25s ease;
+        cursor: pointer;
+    }
+
+    .savings-item-link:hover {
+        color: var(--clr-gold);
+        border-color: var(--clr-gold);
+        gap: 12px;
+    }
+
+    .savings-link-arrow {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: transform 0.25s ease;
+    }
+
+    .savings-item-link:hover .savings-link-arrow {
+        transform: translateX(3px);
+    }
+
+    /* ===============================
+       SAVINGS MODAL
+    =============================== */
+
+    .savings-modal-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: rgba(1, 27, 25, 0.55);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+    }
+
+    .savings-modal-overlay.active {
+        opacity: 1;
+        pointer-events: all;
+    }
+
+    .savings-modal {
+        background: #fff;
+        border-radius: 18px;
+        width: 100%;
+        max-width: 800px;
+        max-height: 90vh;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 24px 80px rgba(1, 64, 60, 0.22), 0 4px 20px rgba(0, 0, 0, 0.08);
+        transform: translateY(24px) scale(0.97);
+        transition: transform 0.35s cubic-bezier(0.34, 1.4, 0.64, 1), opacity 0.3s ease;
+        opacity: 0;
+    }
+
+    .savings-modal-overlay.active .savings-modal {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+
+    /* Header */
+    .savings-modal-header {
+        background: linear-gradient(135deg, var(--clr-green-dark) 0%, var(--clr-green-primary) 60%, #025c56 100%);
+        padding: 28px 28px 24px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        position: relative;
+        flex-shrink: 0;
+    }
+
+    .savings-modal-header-icon {
+        width: 68px;
+        height: 68px;
+        background: #fff;
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        border: 1.5px solid rgba(255, 255, 255, 0.18);
+        overflow: hidden;
+        padding: 8px;
+    }
+
+    .savings-modal-header-icon img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .savings-modal-header-text {
+        flex: 1;
+    }
+
+    .savings-modal-eyebrow {
+        display: block;
+        font-size: 0.62rem;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--clr-gold);
+        margin-bottom: 6px;
+        opacity: 0.9;
+    }
+
+    .savings-modal-title {
+        font-size: 22px;
+        font-weight: 800;
+        color: #fff;
+        line-height: 1.2;
+        margin: 0;
+    }
+
+    .savings-modal-close {
+        position: absolute;
+        top: 18px;
+        right: 18px;
+        width: 34px;
+        height: 34px;
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        color: #fff;
+        font-size: 0.85rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: background 0.2s ease, transform 0.2s ease;
+        line-height: 1;
+    }
+
+    .savings-modal-close:hover {
+        background: rgba(255, 255, 255, 0.22);
+        transform: rotate(90deg);
+    }
+
+    /* Body */
+    .savings-modal-body {
+        padding: 28px 28px 20px;
+        overflow-y: auto;
+        flex: 1;
+    }
+
+    .savings-modal-desc {
+        font-size: var(--standard-desc);
+        text-align: justify;
+        color: var(--clr-text-muted);
+        line-height: var(--standard-spacing);
+        margin-bottom: 0;
+    }
+
+    .savings-modal-divider {
+        height: 1px;
+        background: linear-gradient(90deg, rgba(1, 64, 60, 0.12), transparent);
+        margin: 22px 0;
+    }
+
+    /* Requirement groups */
+    .savings-req-group {
+        margin-bottom: 20px;
+    }
+
+    .savings-req-group:last-child {
+        margin-bottom: 0;
+    }
+
+    .savings-req-heading {
+        font-size: 18px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--clr-green-primary);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+
+    .savings-req-icon {
+        color: var(--clr-gold);
+        font-size: 0.9rem;
+        flex-shrink: 0;
+    }
+
+    .savings-req-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .savings-req-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 4px;
+        font-size: 18px;
+        color: var(--clr-text-dark);
+        line-height: 1.55;
+        background: rgba(1, 64, 60, 0.035);
+        border-left: 3px solid rgba(1, 64, 60, 0.15);
+        border-radius: 0 6px 6px 0;
+        padding: 6px 12px 6px 8px;
+    }
+
+    .savings-req-list li i.bi-dot {
+        color: var(--clr-gold);
+        font-size: 1.3rem;
+        line-height: 1.2;
+        flex-shrink: 0;
+        margin-top: -1px;
+    }
+
+    /* Footer */
+    .savings-modal-footer {
+        padding: 16px 28px 22px;
+        display: flex;
+        gap: 12px;
+        justify-content: flex-end;
+        border-top: 1px solid rgba(1, 64, 60, 0.08);
+        flex-shrink: 0;
+    }
+
+    .savings-modal-btn-close {
+        padding: 10px 22px;
+        border-radius: 8px;
+        border: 1.5px solid rgba(1, 64, 60, 0.2);
+        background: transparent;
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--clr-text-muted);
+        cursor: pointer;
+        transition: all 0.2s ease;
+        font-family: var(--font-body);
+    }
+
+    .savings-modal-btn-close:hover {
+        background: rgba(1, 64, 60, 0.05);
+        border-color: rgba(1, 64, 60, 0.35);
+        color: var(--clr-green-dark);
+    }
+
+    .savings-modal-btn-apply {
+        padding: 10px 24px;
+        border-radius: 8px;
+        background: linear-gradient(135deg, var(--clr-green-primary), var(--clr-green-light));
+        color: #fff;
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: all 0.25s ease;
+        box-shadow: 0 4px 14px rgba(1, 64, 60, 0.25);
+    }
+
+    .savings-modal-btn-apply:hover {
+        background: linear-gradient(135deg, var(--clr-gold), #e09a28);
+        color: #fff;
+        box-shadow: 0 6px 18px rgba(251, 176, 64, 0.3);
+        gap: 12px;
+    }
+
+    .savings-modal-body::-webkit-scrollbar {
+        width: 5px;
+    }
+
+    .savings-modal-body::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .savings-modal-body::-webkit-scrollbar-thumb {
+        background: rgba(1, 64, 60, 0.2);
+        border-radius: 99px;
+    }
+
+    /* ---- Responsive ---- */
+    @media (max-width: 575px) {
+        .savings-modal {
+            max-height: 95vh;
+            border-radius: 14px;
+        }
+
+        .savings-modal-header {
+            padding: 20px 18px 18px;
+        }
+
+        .savings-modal-header-icon {
+            width: 52px;
+            height: 52px;
+        }
+
+        .savings-modal-title {
+            font-size: 22px;
+        }
+
+        .savings-modal-body {
+            padding: 20px 18px 16px;
+        }
+
+        .savings-modal-footer {
+            padding: 12px 18px 18px;
+            flex-direction: column-reverse;
+        }
+
+        .savings-modal-btn-close,
+        .savings-modal-btn-apply {
+            width: 100%;
+            justify-content: center;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .savings-subtitle {
+            font-size: 16px;
+        }
+
+        .savings-modal-desc {
+            font-size: 16px;
+        }
+
+        .savings-req-heading {
+            font-size: 16px;
+        }
+
+        .savings-req-list li {
+            font-size: 16px;
+        }
+    }
+
+    .savings-req-subtitle {
+        font-size: 20px;
+        font-weight: 500;
+        color: var(--clr-green-dark);
+        margin-bottom: 8px;
+    }
+</style>
+
+<!-- ========== OUR STORY SECTION ========== -->
+<div class="profile-banner"></div>
+
+<!-- ========== SAVINGS SECTION ========== -->
+<section class="savings-section">
+    <div class="mission-content-section">
+        <div class="container-xl">
+
+            <!-- Section Header -->
+            <div class="savings-header reveal reveal-delay-1 visible">
+                <h2 class="savings-title-service">SAVINGS</h2>
+                <p class="savings-subtitle">
+                    Grow your hard-earned money safely and securely. <br />
+Start the habit and build your future with us.                </p>
+                <div class="savings-title-line"></div>
+            </div>
+
+            <!-- Items Row -->
+            <div class="row g-0 savings-items-row">
+                                                            <div class="col-12 col-sm-6 col-lg-4 savings-item reveal reveal-delay-1">
+                            <div class="savings-item-inner">
+                                <div class="savings-img-wrap" onclick="openSavingsModal('kiddie')">
+                                                                            <img src="assets/images/savings/kiddie.png" 
+                                             alt="Kiddie Savings" 
+                                             class="savings-img"
+                                             onerror="this.style.display='none'; this.parentElement.querySelector('.savings-img-placeholder')?.style.display='flex';">
+                                                                                                        </div>
+                                <h5 class="savings-item-title">Kiddie Savings</h5>
+                                <a href="#" class="savings-item-link" onclick="openSavingsModal('kiddie'); return false;">
+                                    Learn More
+                                    <span class="savings-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                                            <div class="savings-item-divider"></div>
+                                                    </div>
+                                            <div class="col-12 col-sm-6 col-lg-4 savings-item reveal reveal-delay-2">
+                            <div class="savings-item-inner">
+                                <div class="savings-img-wrap" onclick="openSavingsModal('regular')">
+                                                                            <img src="assets/images/savings/regular.png" 
+                                             alt="Regular Savings Deposit" 
+                                             class="savings-img"
+                                             onerror="this.style.display='none'; this.parentElement.querySelector('.savings-img-placeholder')?.style.display='flex';">
+                                                                                                        </div>
+                                <h5 class="savings-item-title">Regular Savings Deposit</h5>
+                                <a href="#" class="savings-item-link" onclick="openSavingsModal('regular'); return false;">
+                                    Learn More
+                                    <span class="savings-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                                            <div class="savings-item-divider"></div>
+                                                    </div>
+                                            <div class="col-12 col-sm-6 col-lg-4 savings-item reveal reveal-delay-3">
+                            <div class="savings-item-inner">
+                                <div class="savings-img-wrap" onclick="openSavingsModal('time')">
+                                                                            <img src="assets/images/savings/time.png" 
+                                             alt="Time Deposit" 
+                                             class="savings-img"
+                                             onerror="this.style.display='none'; this.parentElement.querySelector('.savings-img-placeholder')?.style.display='flex';">
+                                                                                                        </div>
+                                <h5 class="savings-item-title">Time Deposit</h5>
+                                <a href="#" class="savings-item-link" onclick="openSavingsModal('time'); return false;">
+                                    Learn More
+                                    <span class="savings-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                                    </div>
+                                                </div>
+            <!-- /Items Row -->
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ========== SAVINGS MODAL ========== -->
+<div class="savings-modal-overlay" id="savingsModalOverlay" onclick="closeSavingsModal()">
+    <div class="savings-modal" id="savingsModal" onclick="event.stopPropagation()">
+
+        <!-- Header -->
+        <div class="savings-modal-header">
+            <div class="savings-modal-header-icon">
+                <img src="" alt="" id="savingsModalIcon" onerror="this.style.display='none'">
+            </div>
+            <div class="savings-modal-header-text">
+                <span class="savings-modal-eyebrow">DEPOSIT DETAILS</span>
+                <h3 class="savings-modal-title" id="savingsModalTitle"></h3>
+            </div>
+            <button class="savings-modal-close" onclick="closeSavingsModal()" aria-label="Close modal">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+
+        <!-- Body -->
+        <div class="savings-modal-body">
+            <p class="savings-modal-desc" id="savingsModalDesc"></p>
+            <div class="savings-modal-divider"></div>
+            <div class="savings-modal-reqs" id="savingsModalReqs"></div>
+        </div>
+
+        <!-- Footer -->
+        <div class="savings-modal-footer">
+            <button class="savings-modal-btn-close" onclick="closeSavingsModal()">Close</button>
+        </div>
+
+    </div>
+</div>
+ 
+
+<!-- ========== SAVINGS DATA & MODAL SCRIPT ========== -->
+<script>
+    const savingsData = {
+    "kiddie": {
+        "title": "Kiddie Savings",
+        "icon": "assets\/images\/savings\/kiddie.png",
+        "alt": "Kiddie Savings",
+        "desc": "We offer the Kiddie Savings program designed to teach children ages 7-16 years old to develop the habit of saving at an early age. This account encourages financial discipline, goal-setting, and smart money management in a fun and simple way, allowing parents or guardians to guide their children in building a secure financial future.",
+        "requirements": [
+            {
+                "heading": "Applicant Requirements:",
+                "sub-title": "",
+                "items": [
+                    "Student ID",
+                    "Birth certificate",
+                    "\u20b1100.00 minimum deposit amount"
+                ]
+            }
+        ]
+    },
+    "regular": {
+        "title": "Regular Savings Deposit",
+        "icon": "assets\/images\/savings\/regular.png",
+        "alt": "Regular Savings Deposit",
+        "desc": "We offer our Savings Deposit account designed for safe and convenient money saving. It allows clients to deposit and withdraw funds anytime while earning interest, helping them build and manage their savings with ease and security.",
+        "requirements": [
+            {
+                "heading": "Requirements for a personal account:",
+                "sub-title": "",
+                "items": [
+                    "A. Individual Account",
+                    "2 x 2 ID picture",
+                    "Two (2) valid government-issued IDs",
+                    "B. Joint Account",
+                    "2 x 2 ID picture of each depositor",
+                    "Two (2) valid government-issued IDs of each depositor",
+                    "C. ITF or FAO Account",
+                    "2 x 2 ID picture of guardian or representative",
+                    "Two (2) valid government-issued IDs of guardian or representative",
+                    "Birth certificate of the account owner"
+                ]
+            },
+            {
+                "heading": "Requirements for a corporate or commercial account:",
+                "sub-title": "",
+                "items": [
+                    "A. Sole Single Proprietorship",
+                    "2 x 2 picture",
+                    "Two (2) valid government-issued IDs",
+                    "Business permit",
+                    "DTI or BIR certificate of registration",
+                    "B. Partnership",
+                    "2 x 2 picture of authorized signatory\/ies",
+                    "Two (2) valid government-issued IDs of authorized signatory\/ies",
+                    "Partner\u0027s resolution authorizing to open an account",
+                    "SEC certificate of registration",
+                    "Articles of partnership and bylaws",
+                    "Latest General Information Sheet (GIS)",
+                    "C. Domestic Corporation",
+                    "2 x 2 picture (2 copies) of authorized signatory\/ies",
+                    "Two (2) valid government-issued IDs of authorized signatory\/ies",
+                    "Board resolution authorizing to open an account",
+                    "SEC certificate of registration",
+                    "Articles of corporation and bylaws",
+                    "Latest General Information Sheet (GIS)"
+                ]
+            }
+        ]
+    },
+    "time": {
+        "title": "Time Deposit",
+        "icon": "assets\/images\/savings\/time.png",
+        "alt": "Time Deposit",
+        "desc": "We offer the Time Deposit account for clients who want to grow their money at higher interest rates over a fixed period. Funds are placed for a set term, encouraging disciplined saving while maximizing earnings until maturity.",
+        "requirements": [
+            {
+                "heading": "Requirements for a personal account:",
+                "sub-title": "",
+                "items": [
+                    "A. Individual Account",
+                    "2 x 2 ID picture",
+                    "Two (2) valid government-issued IDs",
+                    "B. Joint Account",
+                    "2 x 2 ID picture of each depositor",
+                    "Two (2) valid government-issued IDs of each depositor",
+                    "C. ITF or FAO Account",
+                    "2 x 2 ID picture of guardian or representative",
+                    "Two (2) valid government-issued IDs of guardian or representative",
+                    "Birth certificate of the account owner"
+                ]
+            },
+            {
+                "heading": "Requirements for a corporate or commercial account:",
+                "sub-title": "",
+                "items": [
+                    "A. Sole Single Proprietorship",
+                    "2 x 2 picture",
+                    "Two (2) valid government-issued IDs",
+                    "Business permit",
+                    "DTI or BIR certificate of registration",
+                    "B. Partnership",
+                    "2 x 2 picture of authorized signatory\/ies",
+                    "Two (2) valid government-issued IDs of authorized signatory\/ies",
+                    "Partner\u0027s resolution authorizing to open an account",
+                    "SEC certificate of registration",
+                    "Articles of partnership and bylaws",
+                    "Latest General Information Sheet (GIS)",
+                    "C. Domestic Corporation",
+                    "2 x 2 picture (2 copies) of authorized signatory\/ies",
+                    "Two (2) valid government-issued IDs of authorized signatory\/ies",
+                    "Board resolution authorizing to open an account",
+                    "SEC certificate of registration",
+                    "Articles of corporation and bylaws",
+                    "Latest General Information Sheet (GIS)"
+                ]
+            }
+        ]
+    }
+};
+
+    function openSavingsModal(key) {
+        const data = savingsData[key];
+        if (!data) return;
+
+        document.getElementById('savingsModalTitle').textContent = data.title || '';
+        document.getElementById('savingsModalDesc').textContent = data.desc || '';
+
+        const icon = document.getElementById('savingsModalIcon');
+        if (data.icon) {
+            icon.src = data.icon;
+            icon.style.display = '';
+        } else {
+            icon.src = '';
+            icon.style.display = 'none';
+        }
+        icon.alt = data.alt || data.title || '';
+
+        let reqHTML = '';
+        if (data.requirements && data.requirements.length > 0) {
+            data.requirements.forEach(group => {
+                let itemCounter = 0;
+                let groupHTML = '';
+
+                if (group.items && group.items.length > 0) {
+                    group.items.forEach(item => {
+                        if (item === '') {
+                            // Blank line for spacing
+                            groupHTML += `<div style="height: 8px;"></div>`;
+                        } else if (/^[A-Z]\.\s/.test(item)) {
+                            // Section header (A., B., C., etc.) - not in li
+                            itemCounter = 0; // Reset counter for new section
+                            groupHTML += `<div style="font-weight: 600; margin-top: 12px; margin-bottom: 8px; color: var(--clr-green-primary);">${escapeHtml(item)}</div>`;
+                        } else {
+                            // Regular item - number goes outside li
+                            itemCounter++;
+                            groupHTML += `<li><span style="font-weight: 600; margin-right: 8px;">${itemCounter}.</span>${escapeHtml(item)}</li>`;
+                        }
+                    });
+                }
+
+                reqHTML += `
+                <div class="savings-req-group">
+                    <h6 class="savings-req-heading">
+                        <span class="savings-req-icon"><i class="bi bi-check-circle-fill"></i></span>
+                        ${escapeHtml(group.heading || '')}
+                    </h6>
+                    ${group['sub-title'] ? `<p class="savings-req-subtitle">${escapeHtml(group['sub-title'])}</p>` : ''}
+                    ${groupHTML ? `<ul class="savings-req-list" style="padding-left: 20px;">
+                        ${groupHTML}
+                    </ul>` : ''}
+                </div>`;
+            });
+        }
+        document.getElementById('savingsModalReqs').innerHTML = reqHTML;
+
+        const overlay = document.getElementById('savingsModalOverlay');
+        overlay.classList.add('active');
+        const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
+        document.body.style.overflow = 'hidden';
+        document.body.style.paddingRight = scrollbarWidth + 'px';
+        document.documentElement.style.overflow = 'hidden';
+    }
+
+    function closeSavingsModal() {
+        const overlay = document.getElementById('savingsModalOverlay');
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+        document.body.style.paddingRight = '';
+        document.documentElement.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') closeSavingsModal();
+    });
+
+    // XSS-safe HTML escape helper for JS-rendered modal content
+    function escapeHtml(text) {
+        if (text === null || text === undefined) return '';
+        const div = document.createElement('div');
+        div.textContent = String(text);
+        return div.innerHTML;
+    }
+</script>
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // ── Modal open/close ──
+  function openModal(id) {
+    const modal = document.getElementById(id);
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => {
+      const inp = modal.querySelector('input, select');
+      if (inp) inp.focus();
+    }, 350);
+  }
+
+  function closeModal(id) {
+    document.getElementById(id).classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  // Close modals & menus on Escape
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      topItems.forEach(i => i.classList.remove('open'));
+      closeMobileMenu();
+      closeModal('searchModal');
+    }
+  });
+
+  // ── Navbar scroll effect ──
+  const navbar = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 20);
+  }, {
+    passive: true
+  });
+
+  // ── Desktop Dropdown (click-based) ──
+  const topItems = document.querySelectorAll('.nav-links > li');
+
+  topItems.forEach(item => {
+    const trigger = item.querySelector(':scope > a');
+    const dropdown = item.querySelector(':scope > .dropdown');
+    if (!trigger || !dropdown) return;
+
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      const isOpen = item.classList.contains('open');
+      topItems.forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Sub-dropdown click
+  document.querySelectorAll('.dropdown li').forEach(li => {
+    const subTrigger = li.querySelector(':scope > a');
+    const subDrop = li.querySelector(':scope > .sub-dropdown');
+    if (!subTrigger || !subDrop) return;
+
+    subTrigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const isOpen = li.classList.contains('open');
+      li.closest('.dropdown').querySelectorAll('li').forEach(i => i.classList.remove('open'));
+      if (!isOpen) li.classList.add('open');
+    });
+  });
+
+  // Close dropdowns when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.nav-links')) {
+      topItems.forEach(i => i.classList.remove('open'));
+    }
+  });
+
+  // ── Hamburger / Mobile Menu ──
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const mobileBackdrop = document.getElementById('mobileBackdrop');
+
+  function openMobileMenu() {
+    hamburger.classList.add('open');
+    hamburger.setAttribute('aria-expanded', 'true');
+    mobileBackdrop.style.display = 'block';
+    mobileMenu.style.display = 'flex';
+    mobileMenu.style.pointerEvents = 'all';
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        mobileMenu.classList.add('open');
+        mobileBackdrop.classList.add('open');
+      });
+    });
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeMobileMenu() {
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    mobileMenu.classList.remove('open');
+    mobileBackdrop.classList.remove('open');
+    document.body.style.overflow = '';
+    setTimeout(() => {
+      mobileMenu.style.display = 'none';
+      mobileMenu.style.pointerEvents = '';
+      mobileBackdrop.style.display = 'none';
+    }, 300);
+  }
+
+  hamburger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    hamburger.classList.contains('open') ? closeMobileMenu() : openMobileMenu();
+  });
+
+  mobileBackdrop.addEventListener('click', closeMobileMenu);
+
+  // ── Mobile accordion toggles ──
+  document.querySelectorAll('.mobile-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.mobile-item');
+      const panel = item.querySelector('.mobile-dropdown');
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+      document.querySelectorAll('.mobile-toggle').forEach(b => {
+        b.setAttribute('aria-expanded', 'false');
+        b.closest('.mobile-item').querySelector('.mobile-dropdown').classList.remove('open');
+      });
+
+      if (!isOpen) {
+        btn.setAttribute('aria-expanded', 'true');
+        panel.classList.add('open');
+      }
+    });
+  });
+
+  document.querySelectorAll('.mobile-sub-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const panel = btn.nextElementSibling;
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+      btn.closest('.mobile-dropdown').querySelectorAll('.mobile-sub-toggle').forEach(b => {
+        b.setAttribute('aria-expanded', 'false');
+        if (b.nextElementSibling) b.nextElementSibling.classList.remove('open');
+      });
+
+      if (!isOpen) {
+        btn.setAttribute('aria-expanded', 'true');
+        panel.classList.add('open');
+      }
+    });
+  });
+
+  // ── Scroll reveal ──
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        revealObserver.unobserve(e.target);
+      }
+    });
+  }, {
+    threshold: 0.10
+  });
+
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+</script><!-- ========== FOOTER ========== -->
+<footer>
+  <div class="footer-top">
+    <!-- BRAND -->
+    <div class="footer-brand mb-3">
+      <img src="assets/bbnk-icon/BB_Logo_White.png" alt="Bayanihan Bank"
+        class="footer-logo-img" />
+      <div class="footer-socials">
+        <a class="social-icon" href="https://www.linkedin.com/company/bayanihan-bank/about/" target="_blank" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a class="social-icon" href="https://www.facebook.com/BayanihanBank" target="_blank" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+          </svg>
+        </a>
+        <a class="social-icon" href="https://www.tiktok.com/@bayanihan.bank?is_from_webapp=1&sender_device=pc" target="_blank" aria-label="Tiktok">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-tiktok" viewBox="0 0 16 16">
+            <path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <details class="footer-details" open>
+        <summary>
+          <svg class="footer-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="2,4 6,8 10,4"></polyline>
+          </svg>
+        </summary>
+        <div class="footer-details-content">
+          <ul>
+            <li><a href="mission">About Us</a></li>
+            <li><a href="branches">Locations</a></li>
+            <li><a href="#" class="footer-contact-trigger" data-bs-toggle="modal" data-bs-target="#contactModal">Contact Us</a></li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <details class="footer-details" open>
+        <summary>
+          <svg class="footer-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="2,4 6,8 10,4"></polyline>
+          </svg>
+        </summary>
+        <div class="footer-details-content">
+          <ul>
+            <li><a href="balitang-bayanihan">Stay Informed</a></li>
+            <li><a href="careers">Career Opportunities</a></li>
+            <li><a href="holiday-schedule">Holiday Schedule</a></li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <!-- LEGAL -->
+    <div class="footer-col">
+      <details class="footer-details" open>
+        <summary>
+          <svg class="footer-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="2,4 6,8 10,4"></polyline>
+          </svg>
+        </summary>
+        <div class="footer-details-content">
+          <ul>
+            <li><a href="data-privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER BOTTOM ========== -->
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+
+      <!-- Regulatory Badge Images -->
+      <div class="footer-reg-badges">
+        <img src="assets/images/footer/npc_img.png" alt="DPO/DPS Registered" class="footer-reg-img" />
+        
+        <!-- for new additional image logo uncomment this line
+        <img src="assets/images/footer/npc_img.png" alt="DPO/DPS Registered" class="footer-reg-img" /> -->
+        
+                <img src="assets/images/footer/pdic-logo-v2.png" alt="PDIC Insured" class="footer-reg-img" />
+              </div>
+
+      <!-- Regulatory Text -->
+      <div class="footer-reg-text">
+        <p>Bayanihan Bank is an active member of <a href="https://www.bancnetonline.com" target="_blank" rel="noopener noreferrer">BancNet</a></p>
+                <p>Deposits are insured by <a href="https://www.pdic.gov.ph/" target="_blank" rel="noopener noreferrer">PDIC up to &#8369;1,000,000</a> per depositor.</p>
+                <p>Bayanihan Bank is regulated by the Bangko Sentral ng Pilipinas &nbsp;
+          <a href="https://www.bsp.gov.ph" target="_blank" rel="noopener noreferrer">https://www.bsp.gov.ph</a>
+        </p>
+      </div>
+
+      <!-- Copyright -->
+      <span class="copyright">&#169; 2026 Bayanihan Bank Inc.</span>
+
+    </div>
+  </div>
+</footer>
+
+<!-- ========== CONTACT US MODAL ========== -->
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content contact-modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header contact-modal-header">
+        <!-- Icon Box -->
+        <div class="contact-modal-icon-box">
+          <i class="bi bi-link-45deg" style="font-size: 2.5rem; color: white"></i>
+        </div>
+        <!-- Title Group -->
+        <div class="contact-modal-title-group">
+          <h5 class="modal-title" id="contactModalLabel">Get in Touch</h5>
+          <div class="contact-modal-badge">
+            <span class="contact-modal-badge-dot"></span>
+            We'd love to hear from you
+          </div>
+        </div>
+        <!-- Close -->
+        <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--clr-gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <style>
+          .btn-close-custom {
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s ease;
+          }
+          .btn-close-custom:hover {
+            transform: scale(1.1);
+          }
+        </style>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="modal-body contact-modal-body">
+        <p class="contact-section-title">Ways to Reach Us</p>
+        <div class="contact-section-divider"></div>
+
+        <div class="contact-items-list">
+
+          <!-- Email Card -->
+          <a href="mailto:concerns@bayanihanbank.com" class="contact-item-card">
+            
+            <div class="contact-item-icon-wrap">
+              <i class="bi bi-envelope-fill"></i>
+            </div>
+            <div class="contact-item-content">
+              <p class="contact-item-label">Email Us</p>
+              <p class="contact-item-value">concerns@bayanihanbank.com</p>
+            </div>
+            <svg class="contact-item-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+
+          <!-- Facebook Card -->
+          <a href="https://www.facebook.com/BayanihanBank" target="_blank" class="contact-item-card">
+            
+            <div class="contact-item-icon-wrap">
+              <i class="bi bi-facebook"></i>
+            </div>
+            <div class="contact-item-content">
+              <p class="contact-item-label">Facebook Page</p>
+              <p class="contact-item-value">www.facebook.com/BayanihanBank</p>
+            </div>
+            <svg class="contact-item-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+
+          <!-- LinkedIn Card -->
+          <a href="https://www.linkedin.com/company/bayanihan-bank/about/" target="_blank" class="contact-item-card">
+            
+            <div class="contact-item-icon-wrap">
+              <i class="bi bi-linkedin"></i>
+            </div>
+            <div class="contact-item-content">
+              <p class="contact-item-label">LinkedIn</p>
+              <p class="contact-item-value">www.linkedin.com/company/bayanihan-bank</p>
+            </div>
+            <svg class="contact-item-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>

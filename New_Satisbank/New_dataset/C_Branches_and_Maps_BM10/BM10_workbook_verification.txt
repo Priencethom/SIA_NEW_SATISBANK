@@ -1,0 +1,2 @@
+All 11 workbook worksheets reconciled cell-by-cell with generated dataset records (including numeric coordinates and summary formula cached value). XLSX ZIP CRC passed.
+23 structural dataset checks passed; workbook reconciliation is a separate post-export verification.

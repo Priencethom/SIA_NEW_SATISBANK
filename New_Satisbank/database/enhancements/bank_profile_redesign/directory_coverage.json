@@ -1,0 +1,26 @@
+{
+  "original_entries": 43,
+  "database_canonical_identities": 49,
+  "displayed_entries": 43,
+  "resolved": 43,
+  "unresolved": 0,
+  "unique_ids": 43,
+  "all_cleaned_match": true,
+  "all_phase9a_present": true,
+  "scope": "Imported bank-master physical-bank source inventory; source scope is not evidence of current local operation.",
+  "operational_source": "MariaDB lineage joins only. Word/CSV/Phase9A files read here once for audit, never by a request.",
+  "sources": {
+    "datasets\\original\\A_Final_Pangasinan_Banks.docx": "9e5f5df46839fc2c10d8232dea88a4b2a199d2de78748149d21f19007fcfa543",
+    "datasets\\cleaned\\bank_master_and_scope\\bank_master.csv": "0a67f7e853c628970b4cea11b8ec72c538c68954d418ed78de32cf8813333b98",
+    "database\\phase9\\phase9a\\bank_identity_verification.csv": "719183a4d2dcee9663d6ade9b8ee1142b7dc6067bdf10feedb36d862e650bcb2"
+  },
+  "available_logos": 12,
+  "neutral_logo_fallbacks": 31,
+  "classifications": {
+    "Rural Bank": 18,
+    "Commercial Bank": 5,
+    "Thrift Bank": 9,
+    "Universal Bank": 9,
+    "Cooperative Bank": 2
+  }
+}

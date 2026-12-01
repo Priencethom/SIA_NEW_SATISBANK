@@ -1,0 +1,20 @@
+{
+  "URL": "https://tonikbank.com/general-terms-and-conditions",
+  "Evidence_ID": "A10-CE99B43846F7EE8F",
+  "Access_UTC": "2026-11-29T11:55:19.973924+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://tonikbank.com/general-terms-and-conditions",
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 09:10:02 GMT",
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-CE99B43846F7EE8F.html",
+  "Archive_SHA256": "e83689c3b0d7a8854c6e8b09da846fad21e9dcb434afaa4a0330f2b1003fc33d",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-CE99B43846F7EE8F.txt",
+  "Text_SHA256": "b0674fe6ae69e6f352e13b44a1460c3103614867373902de33718012272ef1a7",
+  "Bytes": 159221,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 0
+}

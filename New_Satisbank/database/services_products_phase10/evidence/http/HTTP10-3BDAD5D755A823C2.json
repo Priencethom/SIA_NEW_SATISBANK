@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bankcom.com.ph/",
+  "Bank_IDs": [
+    "SB-004"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-3BDAD5D755A823C2",
+  "Access_UTC": "2026-11-29T10:28:33.537481+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bankcom.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-3BDAD5D755A823C2.html",
+  "Archive_SHA256": "41e599b094c29be9da15eb993c0bd1bd1c40668c79a84fedb76b885481908796",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-3BDAD5D755A823C2.txt",
+  "Text_SHA256": "24845c65640e3ecfcfa7dbbea7befd37da7c11f72e523501dbf5f3c8aad72613",
+  "Bytes": 98860,
+  "Text_Characters": 6131,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

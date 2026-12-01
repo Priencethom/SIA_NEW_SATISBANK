@@ -1,0 +1,62 @@
+[
+  {
+    "Source": "BDA",
+    "URL": "https://www.bsp.gov.ph/Lists/Directories/Attachments/18/BDA.pdf",
+    "Archive": "datasets\\01_Official_Sources\\Phase_02_BSP\\BSP_BDA.pdf",
+    "SHA256": "f2e2fef5731cb999cd6f127c45f29c3e6860257da65f2c9962cb37b430512f16",
+    "Bytes": 284114,
+    "HTTP_Status": 200,
+    "As_Of": "Q2 2026",
+    "Publication_Date": null,
+    "Effective_Date": null,
+    "Access_Date": "2026-11-28",
+    "Source_Compilation_Date": null,
+    "Access_Result": "ORIGINAL_PDF",
+    "Date_Notes": "HTTP Last-Modified/PDF metadata are not assumed publication/effective dates"
+  },
+  {
+    "Source": "DEMAND",
+    "URL": "https://www.bsp.gov.ph/Lists/Directories/Attachments/6/demand.pdf",
+    "Archive": "datasets\\01_Official_Sources\\Phase_02_BSP\\BSP_DEMAND.pdf",
+    "SHA256": "16a8796b95a5a31fe7e75546efc3ebca9c99e587faed62b0ead9a75394621fa7",
+    "Bytes": 202380,
+    "HTTP_Status": 200,
+    "As_Of": "2026-06-30",
+    "Publication_Date": null,
+    "Effective_Date": null,
+    "Access_Date": "2026-11-28",
+    "Source_Compilation_Date": null,
+    "Access_Result": "ORIGINAL_PDF",
+    "Date_Notes": "HTTP Last-Modified/PDF metadata are not assumed publication/effective dates"
+  },
+  {
+    "Source": "TRANSFER",
+    "URL": "https://www.bsp.gov.ph/PaymentAndSettlement/Fees.pdf",
+    "Archive": "datasets\\01_Official_Sources\\Phase_02_BSP\\BSP_TRANSFER.pdf",
+    "SHA256": "63668e62102e336f1c11f0ac620181b6cd9c29fc5cebc4ea1d6e1220a70afc41",
+    "Bytes": 311921,
+    "HTTP_Status": 200,
+    "As_Of": "2026-10-31",
+    "Publication_Date": null,
+    "Effective_Date": null,
+    "Access_Date": "2026-11-28",
+    "Source_Compilation_Date": "2026-11-12",
+    "Access_Result": "ORIGINAL_PDF",
+    "Date_Notes": "HTTP Last-Modified/PDF metadata are not assumed publication/effective dates"
+  },
+  {
+    "Source": "CARD",
+    "URL": "https://www.bsp.gov.ph/Pages/InclusiveFinance/TableOfFeesAndCharges.aspx",
+    "Archive": "datasets\\01_Official_Sources\\Phase_02_BSP\\BSP_CARD.html",
+    "SHA256": "75e3609f52d3e11791e7bdd8b511b63647ea2b351146c7b814b401c0089a57fe",
+    "Bytes": 431,
+    "HTTP_Status": 403,
+    "As_Of": null,
+    "Publication_Date": null,
+    "Effective_Date": null,
+    "Access_Date": "2026-11-28",
+    "Source_Compilation_Date": null,
+    "Access_Result": "403_BODY_ONLY_PUBLIC_WEB_TEXT_ARCHIVED_SEPARATELY",
+    "Date_Notes": "HTTP Last-Modified/PDF metadata are not assumed publication/effective dates"
+  }
+]

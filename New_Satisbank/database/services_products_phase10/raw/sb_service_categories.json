@@ -1,0 +1,104 @@
+[
+  {
+    "service_id": "SVC_AUTO_LOAN",
+    "service_code": "AUTO_LOAN",
+    "service_name": "Auto Loans",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_BUSINESS_LOAN",
+    "service_code": "BUSINESS_LOAN",
+    "service_name": "Business Loans",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_CHECKING",
+    "service_code": "CHECKING",
+    "service_name": "Checking Accounts",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_CREDIT_CARD",
+    "service_code": "CREDIT_CARD",
+    "service_name": "Credit Cards",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_DEBIT_CARD",
+    "service_code": "DEBIT_CARD",
+    "service_name": "Debit Cards",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_DIGITAL_BANKING",
+    "service_code": "DIGITAL_BANKING",
+    "service_name": "Digital Banking",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_HOUSING_LOAN",
+    "service_code": "HOUSING_LOAN",
+    "service_name": "Housing Loans",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_INSURANCE",
+    "service_code": "INSURANCE",
+    "service_name": "Insurance",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_INVESTMENT",
+    "service_code": "INVESTMENT",
+    "service_name": "Investments",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_MICROFINANCE",
+    "service_code": "MICROFINANCE",
+    "service_name": "Microfinance",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_MOBILE_BANKING",
+    "service_code": "MOBILE_BANKING",
+    "service_name": "Mobile Banking",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_ONLINE_BANKING",
+    "service_code": "ONLINE_BANKING",
+    "service_name": "Online Banking",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_OTHER",
+    "service_code": "OTHER",
+    "service_name": "Other Banking Services",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_PERSONAL_LOAN",
+    "service_code": "PERSONAL_LOAN",
+    "service_name": "Personal Loans",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_REMITTANCE",
+    "service_code": "REMITTANCE",
+    "service_name": "Remittance Services",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_SAVINGS",
+    "service_code": "SAVINGS",
+    "service_name": "Savings Accounts",
+    "taxonomy_version": "1"
+  },
+  {
+    "service_id": "SVC_TIME_DEPOSIT",
+    "service_code": "TIME_DEPOSIT",
+    "service_name": "Time Deposits",
+    "taxonomy_version": "1"
+  }
+]

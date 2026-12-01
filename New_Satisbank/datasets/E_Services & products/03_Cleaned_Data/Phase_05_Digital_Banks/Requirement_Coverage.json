@@ -1,0 +1,542 @@
+[
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Digital savings accounts",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Time deposits",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Regular interest rates",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Promotional savings rates",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Interest tiers",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Maximum eligible balances",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Minimum opening deposits",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Maintaining balances",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Transaction/InstaPay/PESONet fees",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Account opening requirements",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Eligibility requirements",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Digital loan products",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Mobile banking features",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Promotional conditions",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Requirement": "Product/rate effective dates",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Digital savings accounts",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Time deposits",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Regular interest rates",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Promotional savings rates",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Interest tiers",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Maximum eligible balances",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Minimum opening deposits",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Maintaining balances",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Transaction/InstaPay/PESONet fees",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Account opening requirements",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Eligibility requirements",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Digital loan products",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Mobile banking features",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Promotional conditions",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Requirement": "Product/rate effective dates",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Digital savings accounts",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Time deposits",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Regular interest rates",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Promotional savings rates",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Interest tiers",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Maximum eligible balances",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Minimum opening deposits",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Maintaining balances",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Transaction/InstaPay/PESONet fees",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Account opening requirements",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Eligibility requirements",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Digital loan products",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Mobile banking features",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Promotional conditions",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Requirement": "Product/rate effective dates",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Digital savings accounts",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Time deposits",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Regular interest rates",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Promotional savings rates",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Interest tiers",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Maximum eligible balances",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Minimum opening deposits",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Maintaining balances",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Transaction/InstaPay/PESONet fees",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Account opening requirements",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Eligibility requirements",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Digital loan products",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Mobile banking features",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Promotional conditions",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Requirement": "Product/rate effective dates",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Digital savings accounts",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Time deposits",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Regular interest rates",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Promotional savings rates",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Interest tiers",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Maximum eligible balances",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Minimum opening deposits",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Maintaining balances",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Transaction/InstaPay/PESONet fees",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Account opening requirements",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Eligibility requirements",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Digital loan products",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Mobile banking features",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Promotional conditions",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Requirement": "Product/rate effective dates",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Digital savings accounts",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Time deposits",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Regular interest rates",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Promotional savings rates",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Interest tiers",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Maximum eligible balances",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Minimum opening deposits",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Maintaining balances",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Transaction/InstaPay/PESONet fees",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Account opening requirements",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Eligibility requirements",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Digital loan products",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Mobile banking features",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Promotional conditions",
+    "Capture_Status": "EVIDENCE_CAPTURED_MAY_BE_CONDITIONAL_OR_CONFLICTED",
+    "Gap_Action": "Read record-level status; reconcile conflicts before any import"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Requirement": "Product/rate effective dates",
+    "Capture_Status": "NOT_ESTABLISHED_IN_REVIEWED_SOURCES",
+    "Gap_Action": "Request official current schedule/terms; do not invent or infer nonavailability"
+  }
+]

@@ -1,0 +1,600 @@
+{
+  "Checks": 116,
+  "Passed": 116,
+  "Failed": 0,
+  "Results": [
+    {
+      "Check": "Prior inputs byte-for-byte unchanged",
+      "Result": "PASS",
+      "Detail": {
+        "Files": 2401,
+        "Changed": []
+      }
+    },
+    {
+      "Check": "Original and Phase 8 backup hash match",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Phase 1 original backup still matches",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "XLSX archive readable and CRC valid",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "All original sheet names and order preserved",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Required new Bank Master exists",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Completion",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Service Availability",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Loan Types",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Loan Product Details",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Product Catalog",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Interest Rates",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Fees and Balances",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Source Provenance",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Validation",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Bank Coverage",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Pangasinan LGU Matrix",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Pangasinan LGU Summary",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Newly Collected Raw Data",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Historical Offers",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Data Dictionary",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Data Quality Summary",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Change Log",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Raw Earlier Rates",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Raw Earlier Services",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Raw Updated Rates",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Original column prefix preserved: Raw Updated Services",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Raw/history/local-presence cells preserved: Pangasinan LGU Matrix",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Raw/history/local-presence cells preserved: Pangasinan LGU Summary",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Raw/history/local-presence cells preserved: Newly Collected Raw Data",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Raw/history/local-presence cells preserved: Historical Offers",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Raw/history/local-presence cells preserved: Raw Earlier Rates",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Raw/history/local-presence cells preserved: Raw Earlier Services",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Raw/history/local-presence cells preserved: Raw Updated Rates",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Raw/history/local-presence cells preserved: Raw Updated Services",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Unique primary IDs: Product Catalog",
+      "Result": "PASS",
+      "Detail": 545
+    },
+    {
+      "Check": "Original IDs retained: Product Catalog",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Unique primary IDs: Interest Rates",
+      "Result": "PASS",
+      "Detail": 466
+    },
+    {
+      "Check": "Original IDs retained: Interest Rates",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Unique primary IDs: Fees and Balances",
+      "Result": "PASS",
+      "Detail": 559
+    },
+    {
+      "Check": "Original IDs retained: Fees and Balances",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Unique primary IDs: Loan Product Details",
+      "Result": "PASS",
+      "Detail": 195
+    },
+    {
+      "Check": "Original IDs retained: Loan Product Details",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Unique primary IDs: Source Provenance",
+      "Result": "PASS",
+      "Detail": 1917
+    },
+    {
+      "Check": "Original IDs retained: Source Provenance",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Unique primary IDs: Validation",
+      "Result": "PASS",
+      "Detail": 178
+    },
+    {
+      "Check": "Original IDs retained: Validation",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "49 canonical bank IDs",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Product and bank FKs: Interest Rates",
+      "Result": "PASS",
+      "Detail": []
+    },
+    {
+      "Check": "Product and bank FKs: Fees and Balances",
+      "Result": "PASS",
+      "Detail": []
+    },
+    {
+      "Check": "Product and bank FKs: Loan Product Details",
+      "Result": "PASS",
+      "Detail": []
+    },
+    {
+      "Check": "Product and bank FKs: Source Provenance",
+      "Result": "PASS",
+      "Detail": []
+    },
+    {
+      "Check": "All sheets frozen, filtered, styled",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "No Excel formulas execute",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "No BOM/mojibake in sheet titles and headers",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Conditional formatting applied",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "All workbook CSVs match saved Excel cell values",
+      "Result": "PASS",
+      "Detail": []
+    },
+    {
+      "Check": "All 5458 Phase 7 occurrences preserved",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Every raw claim JSON preserved",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "30 exact duplicate claims flagged, never silently erased",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Approved claims gated by Phase 7 and Phase 8 semantic review",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "12 traceable historical claims separate",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Every integrated claim has specific provenance",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Every approved and historical claim passes traceable-evidence gate",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Every integrated source archive hash valid",
+      "Result": "PASS",
+      "Detail": []
+    },
+    {
+      "Check": "517 supported identities separated from unresolved references",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Identity evidence and financial evidence not conflated",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Four canonical/BSP classification conflicts retained",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Canonical classifications unchanged",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Fixed original cohort mapping: Interest Rates",
+      "Result": "PASS",
+      "Detail": {
+        "Mapped": 299,
+        "Original Rows": 362
+      }
+    },
+    {
+      "Check": "Fixed original cohort mapping: Fees and Balances",
+      "Result": "PASS",
+      "Detail": {
+        "Mapped": 77,
+        "Original Rows": 96
+      }
+    },
+    {
+      "Check": "No integrated financial claim claims current-use approval",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Recalculated actual final completeness: Service Availability",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Recalculated actual final completeness: Loan Types",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Recalculated actual final completeness: Loan Product Details",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Recalculated actual final completeness: Product Catalog",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Recalculated actual final completeness: Interest Rates",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Recalculated actual final completeness: Fees and Balances",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Recalculated actual final completeness: Source Provenance",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Recalculated actual final completeness: Validation",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Completion aggregate D012",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Completion aggregate D013",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Completion aggregate D014",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Completion aggregate D015",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Completion aggregate D016",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Completion aggregate D017",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Completion aggregate D018",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Exact existing-schema CSV columns: sb_source_files",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Exact existing-schema CSV columns: sb_dataset_registry",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Exact existing-schema CSV columns: sb_import_batches",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Exact existing-schema CSV columns: sb_source_evidence",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Exact existing-schema CSV columns: sb_stage_records",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Exact existing-schema CSV columns: sb_stage_bank_evidence",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Exact existing-schema CSV columns: sb_stage_products",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Exact existing-schema CSV columns: sb_stage_rates",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Exact existing-schema CSV columns: sb_stage_fees",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Exact existing-schema CSV columns: sb_stage_service_evidence",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Existing-schema types, lengths and isolated relational load",
+      "Result": "PASS",
+      "Detail": []
+    },
+    {
+      "Check": "Isolated FK audit clean",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Isolated staging count matches manifest",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "No staged unresolved, held, duplicate or historical financial claims",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "No invented operational VERIFIED reviewer or validity dates",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "No current availability invented in services",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "All staged raw_payloads exact source JSON",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Every approved claim represented exactly once in staging",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Staging CSV manifests match files",
+      "Result": "PASS",
+      "Detail": []
+    },
+    {
+      "Check": "Negative isolated test: invalid bank FK",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Negative isolated test: cross-bank product FK",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Negative isolated test: unsupported enum",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Negative isolated test: unjustified VERIFIED evidence",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Negative isolated test: invalid raw JSON",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Negative isolated test: product scope missing FK",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Negative isolated test: negative fee",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Negative isolated test: mismatched rate period",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Negative isolated test: reversed effective dates",
+      "Result": "PASS",
+      "Detail": null
+    },
+    {
+      "Check": "Negative isolated test: duplicate product ID",
+      "Result": "PASS",
+      "Detail": null
+    }
+  ],
+  "Input_Files_Checked": 2401,
+  "Input_Changes": [],
+  "Live_Database_Accessed": false,
+  "Engine_Limitation": "SQLite compatibility harness derived from existing MySQL DDL. No MySQL server or live connection used."
+}

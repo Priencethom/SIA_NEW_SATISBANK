@@ -1,0 +1,33 @@
+{
+  "passed": 27,
+  "failed": 0,
+  "checks": {
+    "events exclude private values": true,
+    "only public notification fields": true,
+    "all destinations generated internal": true,
+    "cache protected": true,
+    "unauthenticated no list": true,
+    "GET cannot mark one": true,
+    "GET cannot mark all": true,
+    "missing CSRF rejected": true,
+    "wrong CSRF rejected": true,
+    "cross-account mark rejected": true,
+    "cross-account read unchanged": true,
+    "bad/owner query rejected 0": true,
+    "bad/owner query rejected 1": true,
+    "bad/owner query rejected 2": true,
+    "bad/owner query rejected 3": true,
+    "bad/owner query rejected 4": true,
+    "bad/owner query rejected 5": true,
+    "invalid mark ID rejected 0": true,
+    "invalid mark ID rejected 1": true,
+    "invalid mark ID rejected 2": true,
+    "invalid mark ID rejected 3": true,
+    "invalid mark ID rejected 4": true,
+    "owner override rejected": true,
+    "arbitrary redirect input rejected": true,
+    "Mark all leaves other account untouched": true,
+    "unsafe stored targets blocked": true,
+    "missing storage generic safe error": true
+  }
+}

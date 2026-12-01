@@ -1,0 +1,10 @@
+{# One flash outlet for authentication and module pages. Jinja escapes message text. #}
+<div class="ui-toasts" data-toast-region aria-label="Notifications" aria-live="polite" aria-relevant="additions">
+{% for category,message in get_flashed_messages(with_categories=true) %}
+{% set kind=category if category in ['success','error','warning','info'] else 'error' if category=='danger' else 'info' %}
+<article class="ui-toast ui-toast-{{ kind }}" data-toast data-kind="{{ kind }}" role="{{ 'alert' if kind=='error' else 'status' }}">
+<i class="ri-{{ {'success':'checkbox-circle','error':'error-warning','warning':'alert','info':'information'}[kind] }}-line" aria-hidden="true"></i>
+<p data-toast-message>{{ message }}</p><button type="button" data-toast-close aria-label="Dismiss notification">&times;</button>
+</article>
+{% endfor %}
+</div>

@@ -1,0 +1,15 @@
+{
+  "manifest_entries": 57,
+  "datasets_imported": 22,
+  "datasets_excluded": 29,
+  "datasets_deferred": 6,
+  "accepted_source_rows": 3811,
+  "rejected": 0,
+  "unresolved_product_links": 399,
+  "unresolved_legacy_bank_links": 5,
+  "unresolved_onboarding_rows": 5,
+  "unsupported_onboarding_rows": 31,
+  "unsupported_service_evidence_rows": 735,
+  "checks_passed": 346,
+  "checks_failed": 0
+}

@@ -1,0 +1,13 @@
+defect,modified_files,resolution,retest
+D001,recommendation_engine.py,Reject nonpositive/nonfinite weights before arithmetic,passed
+D002,recommendation_config.py,"Validate finite ranges, integer count and nonempty version",passed
+D003,recommendation_engine.py; templates/recommendation_parts.html,Use relative_low state and relative comparison explanation; keep score unchanged,passed
+D004,module_data.py,Catch malformed-host parsing failures,passed
+D005,auth.py,Compare UTF-8 token bytes,passed
+D006,app.py,Bind loopback and require explicit SATISBANK_DEBUG=1,passed
+D007,app.py,Add environment overrides; preserve local compatibility and redact connector messages,passed
+D008,templates/auth/privacy_policy.html; templates/auth/terms_and_conditions.html,"Update handling of manual text, bookmarks and evidence-limited results",passed
+D009,static/js/auth.js; templates/auth/base_auth.html,Use explicit JavaScript Unicode escapes and clear loading text,passed
+D010,templates/support/help_center.html,Reuse module layout with real local assistance guidance,passed
+D011,auth.py,Apply no-store to authenticated nonstatic responses,passed
+D012,requirements.txt,Pin mysql-connector-python to the recorded tested version,passed

@@ -1,0 +1,1777 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+        Loans | Bayanihan Bank    </title>
+
+    <!-- SEO META TAGS -->
+    <meta name="description"
+        content="Explore the loan products and financial services offered by Bayanihan Bank.">
+
+    <!-- ALLOW GOOGLE INDEXING -->
+    <meta name="robots" content="index, follow">
+
+    <!-- CANONICAL URL -->
+    <link rel="canonical"
+        href="https://bayanihanbank.com/?page=loans">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Bayanihan Bank">
+
+    <meta property="og:title"
+        content="Loans | Bayanihan Bank">
+
+    <meta property="og:description"
+        content="Explore the loan products and financial services offered by Bayanihan Bank.">
+
+    <meta property="og:url"
+        content="https://bayanihanbank.com/?page=loans">
+
+    <link rel="icon" href="assets/bbnk-icon/bayanihan.ico">
+
+    <!-- PRECONNECT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+
+    <!-- BOOTSTRAP 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- BOOTSTRAP ICONS -->
+    <link rel="preload"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        as="style"
+        onload="this.onload=null;this.rel='stylesheet'" />
+
+    <noscript>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    </noscript>
+
+    <!-- GOOGLE FONTS -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- YOUR STYLESHEET -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<!-- ========== NAVBAR ========== -->
+<nav id="mainNavbar" style="z-index: 999;">
+  <a class="logo" href="home"> 
+    <img src="assets/bbnk-icon/logo1.png" alt="Bayanihan Bank" class="logo-img" />
+  </a>
+  <ul class="nav-links">
+    <li>
+      <a href="#services">About us
+        <svg class="chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="1,3 5,7 9,3" />
+        </svg>
+      </a>
+      <ul class="dropdown">
+        <li><a href="mission">Our Mission</a></li>
+        <li><a href="story">Our Story</a></li>
+        <li><a href="people">Our People</a></li>
+        <li><a href="clients">Our Clients</a></li>
+        <li><a href="scholars">Our Scholars</a></li>
+        <li><a href="community">Our Community</a></li>
+
+      </ul>
+    </li>
+    <li>
+      <a href="#">Our Services
+        <svg class="chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="1,3 5,7 9,3" />
+        </svg>
+      </a>
+      <ul class="dropdown">
+        <li><a href="loans">Loans</a></li>
+        <li><a href="savings">Savings</a></li>
+        <li><a href="branches">Locations</a></li>
+      </ul>
+    </li>
+    <li>
+      <a href="balitang-bayanihan">Balitang Bayanihan</a>
+    </li>
+     <li>
+      <a href="careers">Careers</a>
+    </li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-search" aria-label="Search" onclick="openModal('searchModal')" id="navSearchBtn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <circle cx="11" cy="11" r="8" />
+        <path d="m21 21-4.35-4.35" />
+      </svg>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+ 
+<!-- SEARCH MODAL -->
+<div class="modal-overlay" id="searchModal" role="dialog" aria-modal="true" aria-label="Search">
+  <div class="modal-backdrop" onclick="closeModal('searchModal')"></div>
+  <div class="modal-panel">
+    <button class="modal-close" onclick="closeModal('searchModal')" aria-label="Close search">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </button>
+    <h2>Explore our site.</h2>
+    <label class="modal-label" for="siteSearch">Search</label>
+    <input class="modal-input" id="siteSearch" type="text" placeholder="" autocomplete="off" />
+    <button class="modal-btn" onclick="alert('Searching...')">VIEW RESULTS</button>
+  </div>
+</div>
+
+<div class="mobile-backdrop" id="mobileBackdrop"></div>
+<!-- MOBILE MENU DRAWER -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation menu">
+  <nav class="mobile-nav" style="padding-left: 0px;padding-right: 0px;">
+    <div class="mobile-header">
+      <a class="mobile-header-logo" href="home">
+        <img src="assets/bbnk-icon/logo1.png" alt="Bayanihan Bank"
+          class="mobile-logo-img" />
+      </a>
+      <button class="mobile-close" onclick="closeMobileMenu()" aria-label="Close menu">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav-body">
+      <!-- About us -->
+      <div class="mobile-item">
+        <button class="mobile-toggle" aria-expanded="false">
+          <span style="display:flex;align-items:center;gap:10px;">
+            About us
+          </span>
+          <svg class="mobile-chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="1,3 5,7 9,3" />
+          </svg>
+        </button>
+        <ul class="mobile-dropdown">
+          <li><a href="mission" onclick="closeMobileMenu()">Our Mission</a></li>
+          <li><a href="story" onclick="closeMobileMenu()">Our Story</a></li>
+          <li><a href="people" onclick="closeMobileMenu()">Our People</a></li>
+          <li><a href="clients" onclick="closeMobileMenu()">Our Clients</a></li>
+          <li><a href="scholars" onclick="closeMobileMenu()">Our Scholars</a></li>
+          <li><a href="community" onclick="closeMobileMenu()">Our Community</a></li>
+        </ul>
+      </div>
+
+      <!-- Our Services -->
+      <div class="mobile-item">
+        <button class="mobile-toggle" aria-expanded="false">
+          <span style="display:flex;align-items:center;gap:10px;">
+            Our Services
+          </span>
+          <svg class="mobile-chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="1,3 5,7 9,3" />
+          </svg>
+        </button>
+        <ul class="mobile-dropdown">
+          <li><a href="loans" onclick="closeMobileMenu()">Loans</a></li>
+          <li><a href="savings" onclick="closeMobileMenu()">Savings</a></li>
+          <li><a href="branches" onclick="closeMobileMenu()">Locations</a></li>
+        </ul>
+      </div>
+
+      <!-- Balitang Bayanihan -->
+      <div class="mobile-item">
+        <a class="mobile-direct-link" href="balitang-bayanihan" onclick="closeMobileMenu()">Balitang Bayanihan</a>
+      </div>
+
+      <!-- Careers -->
+      <div class="mobile-item">
+        <a class="mobile-direct-link" href="careers" onclick="closeMobileMenu()">Careers</a>
+      </div>
+
+    </div>
+
+    <div class="mobile-footer">
+      <p class="mobile-footer-info">PDIC-Insured · BSP Regulated · © 2026 Bayanihan Bank Inc.</p>
+    </div>
+  </nav>
+</div>
+<!-- PAGE CONTENT -->
+
+<!-- ========== LOANS SECTION STYLES ========== -->
+<style>
+    /* ---- Section Spacing & Header ---- */
+    .loans-section {
+        padding-top: 0;
+    }
+
+    .loans-section .mission-content-section {
+        padding-top: 30px;
+        padding-bottom: 70px;
+    }
+
+    .loans-header {
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .loans-header .loan-title-service {
+        font-size: clamp(2rem, 5vw, 3.25rem);
+        font-weight: 800;
+        color: var(--clr-green-primary, #1b4332) !important;
+        letter-spacing: -0.02em;
+        margin-bottom: 8px;
+        text-transform: uppercase;
+    }
+
+    /* PERFECT FIT FOR ADMIN TEXTAREA BREAKS */
+    .loans-subtitle {
+        font-size: var(--standard-desc, 1rem);
+        color: var(--clr-text-muted, #555);
+        max-width: 750px;
+        margin: 0 auto 12px;
+        line-height: 1.35 !important; /* Binawasan para tight ang espasyo ng bawat linya */
+        white-space: pre-line !important; /* Sinusundan nito ang Enter sa Admin Textarea */
+    }
+
+    .loans-title-line {
+        width: 56px;
+        height: 3px;
+        background: linear-gradient(90deg, var(--clr-green-primary, #1b4332), var(--clr-gold, #d4af37));
+        border-radius: 99px;
+        margin: 0 auto;
+    }
+
+    /* ---- FEATURED LOAN (HERO SECTION) ---- */
+    .featured-loan-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        max-width: 1100px;
+        margin: 0 auto 50px;
+    }
+
+    .featured-media-col {
+        flex: 1.2;
+        max-width: 580px;
+    }
+
+    .featured-media {
+        position: relative;
+        border-radius: 8px;
+        overflow: hidden;
+        cursor: pointer;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    .featured-media img {
+        width: 100%;
+        height: 380px;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.4s ease;
+    }
+
+    .featured-media:hover img {
+        transform: scale(1.03);
+    }
+
+    .featured-content-col {
+        flex: 1;
+    }
+
+    .featured-title {
+        font-size: 24px;
+        font-weight: 800;
+        color: var(--clr-green-dark, #111);
+        margin-bottom: 4px;
+        line-height: 1.2;
+    }
+
+    .featured-subtitle {
+        font-size: 15px;
+        font-weight: 500;
+        color: var(--clr-text-muted, #666);
+        margin-bottom: 18px;
+        white-space: pre-line;
+    }
+
+    .featured-desc {
+        font-size: var(--standard-desc, 15px);
+        color: var(--clr-text-muted, #444);
+        line-height: var(--standard-spacing, 1.6);
+        margin-bottom: 24px;
+        white-space: pre-line;
+    }
+
+    /* ---- 4-COLUMN GRID LAYOUT ---- */
+    .loans-grid-divider {
+        border: 0;
+        height: 1px;
+        background: rgba(1, 64, 60, 0.08);
+        margin: 40px auto;
+        max-width: 1100px;
+    }
+
+    .loans-grid-4col {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 35px 24px;
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+
+    .loan-grid-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 15px;
+        transition: transform 0.3s ease;
+    }
+
+    .loan-grid-item:hover {
+        transform: translateY(-4px);
+    }
+
+    .loan-grid-img-wrap {
+        width: 100%;
+        height: 210px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 16px;
+        cursor: pointer;
+    }
+
+    .loan-grid-img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        transition: transform 0.3s ease;
+    }
+
+    .loan-grid-item:hover .loan-grid-img {
+        transform: scale(1.06);
+    }
+
+    .loan-grid-title {
+        font-size: 17px;
+        font-weight: 700;
+        color: var(--clr-green-dark, #111);
+        margin-bottom: 2px;
+        line-height: 1.3;
+    }
+
+    .loan-grid-subtitle {
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--clr-text-muted, #666);
+        margin-bottom: 14px;
+        white-space: pre-line;
+    }
+
+    /* ---- Learn More Links ---- */
+    .loan-item-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--clr-green-primary, #1b4332);
+        text-decoration: none;
+        cursor: pointer;
+        transition: color 0.25s ease, gap 0.25s ease;
+    }
+
+    .loan-item-link:hover {
+        color: var(--clr-gold, #d4af37);
+        gap: 10px;
+    }
+
+    .loan-link-arrow {
+        display: inline-flex;
+        align-items: center;
+        transition: transform 0.25s ease;
+    }
+
+    .loan-item-link:hover .loan-link-arrow {
+        transform: translateX(3px);
+    }
+
+    /* ===============================
+       LOAN MODAL STYLES
+    =============================== */
+    .loan-modal-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: rgba(1, 27, 25, 0.55);
+        backdrop-filter: blur(5px);
+        -webkit-backdrop-filter: blur(5px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+    }
+
+    .loan-modal-overlay.active {
+        opacity: 1;
+        pointer-events: all;
+    }
+
+    .loan-modal {
+        background: #fff;
+        border-radius: 18px;
+        width: 100%;
+        max-width: 800px;
+        max-height: 90vh;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 24px 80px rgba(1, 64, 60, 0.22), 0 4px 20px rgba(0, 0, 0, 0.08);
+        transform: translateY(24px) scale(0.97);
+        transition: transform 0.35s cubic-bezier(0.34, 1.4, 0.64, 1), opacity 0.3s ease;
+        opacity: 0;
+    }
+
+    .loan-modal-overlay.active .loan-modal {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+
+    .loan-modal-header {
+        background: linear-gradient(135deg, var(--clr-green-dark, #0d281e) 0%, var(--clr-green-primary, #1b4332) 60%, #025c56 100%);
+        padding: 28px 28px 24px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        position: relative;
+        flex-shrink: 0;
+    }
+
+    .loan-modal-header-icon {
+        width: 80px;
+        height: 80px;
+        background: #fff;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        border: 2px solid rgba(255, 255, 255, 0.35);
+        overflow: hidden;
+        padding: 8px;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+        position: relative;
+    }
+
+    .loan-modal-header-icon img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .loan-modal-header-text {
+        flex: 1;
+    }
+
+    .loan-modal-eyebrow {
+        display: block;
+        font-size: 0.62rem;
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--clr-gold, #d4af37);
+        margin-bottom: 6px;
+        opacity: 0.9;
+    }
+
+    .loan-modal-title {
+        font-size: 22px;
+        font-weight: 800;
+        color: #fff;
+        line-height: 1.2;
+        margin: 0;
+    }
+
+    .loan-modal-close {
+        position: absolute;
+        top: 18px;
+        right: 18px;
+        width: 34px;
+        height: 34px;
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        color: #fff;
+        font-size: 0.85rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: background 0.2s ease, transform 0.2s ease;
+        line-height: 1;
+    }
+
+    .loan-modal-close:hover {
+        background: rgba(255, 255, 255, 0.22);
+        transform: rotate(90deg);
+    }
+
+    .loan-modal-body {
+        padding: 28px 28px 20px;
+        overflow-y: auto;
+        flex: 1;
+    }
+
+    .loan-modal-desc {
+        font-size: var(--standard-desc, 1rem);
+        text-align: justify;
+        color: var(--clr-text-muted, #555);
+        line-height: var(--standard-spacing, 1.6);
+        margin-bottom: 0;
+        white-space: pre-line;
+    }
+
+    .loan-modal-apply-now {
+        margin: 20px 0 16px;
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--clr-green-primary, #1b4332);
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+    }
+
+    .loan-modal-divider {
+        height: 1px;
+        background: linear-gradient(90deg, rgba(1, 64, 60, 0.12), transparent);
+        margin: 18px 0 22px;
+    }
+
+    .loan-req-group {
+        margin-bottom: 20px;
+    }
+
+    .loan-req-heading {
+        font-size: 18px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--clr-green-primary, #1b4332);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+
+    .loan-req-icon {
+        color: var(--clr-gold, #d4af37);
+        font-size: 0.9rem;
+        flex-shrink: 0;
+    }
+
+    .loan-req-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .loan-req-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 4px;
+        font-size: var(--standard-desc, 1rem);
+        color: var(--clr-text-dark, #222);
+        line-height: var(--standard-spacing, 1.6);
+        background: rgba(1, 64, 60, 0.035);
+        border-left: 3px solid rgba(1, 64, 60, 0.15);
+        border-radius: 0 6px 6px 0;
+        padding: 6px 12px 6px 8px;
+        white-space: pre-line;
+    }
+
+    /* ---- DOWNLOAD & FOOTER STYLES ---- */
+    .loan-download {
+        padding: 0;
+        margin-right: auto;
+    }
+
+    .loan-download-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 8px 16px;
+        background: rgba(1, 64, 60, 0.06);
+        border: 1.5px dashed var(--clr-green-primary, #1b4332);
+        border-radius: 8px;
+        color: var(--clr-green-primary, #1b4332);
+        font-weight: 700;
+        font-size: 0.85rem;
+        text-decoration: none;
+        transition: all 0.25s ease;
+    }
+
+    .loan-download-btn:hover {
+        background: var(--clr-green-primary, #1b4332);
+        color: #ffffff;
+        border-style: solid;
+    }
+
+    .loan-modal-footer {
+        padding: 16px 28px 22px;
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        justify-content: space-between;
+        border-top: 1px solid rgba(1, 64, 60, 0.08);
+        flex-shrink: 0;
+    }
+
+    .loan-modal-btn-close {
+        padding: 10px 22px;
+        border-radius: 8px;
+        border: 1.5px solid rgba(1, 64, 60, 0.2);
+        background: transparent;
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: var(--clr-text-muted, #666);
+        cursor: pointer;
+        transition: all 0.2s ease;
+    }
+
+    .loan-modal-btn-close:hover {
+        background: rgba(1, 64, 60, 0.05);
+        color: var(--clr-green-dark, #111);
+    }
+
+    /* ---- Responsive ---- */
+    @media (max-width: 991px) {
+        .featured-loan-wrapper {
+            flex-direction: column;
+            gap: 25px;
+            text-align: center;
+        }
+
+        .featured-media-col {
+            max-width: 100%;
+            width: 100%;
+        }
+
+        .featured-media img {
+            height: 300px;
+        }
+
+        .loans-grid-4col {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px 15px;
+        }
+    }
+
+    @media (max-width: 575px) {
+        .loans-grid-4col {
+            grid-template-columns: 1fr;
+        }
+
+        .featured-media img {
+            height: 240px;
+        }
+
+        .loan-grid-img-wrap {
+            height: 160px;
+        }
+
+        .loan-modal-footer {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .loan-download {
+            margin-right: 0;
+            width: 100%;
+        }
+
+        .loan-download-btn,
+        .loan-modal-btn-close {
+            width: 100%;
+        }
+    }
+</style>
+
+<!-- ========== OUR STORY SECTION BANNER ========== -->
+<div class="profile-banner"></div>
+
+<!-- ========== LOANS SECTION ========== -->
+<section class="loans-section">
+    <div class="mission-content-section">
+        <div class="container-xl">
+
+            <!-- Header Block -->
+            <div class="loans-header reveal reveal-delay-1 visible">
+                <h2 class="loan-title-service">LOANS</h2>
+                
+                                    <!-- INALIS ANG nl2br() PARA WALANG EXTRA BR TAGS, WHITE-SPACE: PRE-LINE ANG MAG-AALAGA NG ENTER BREAKS -->
+                    <p class="loans-subtitle">Designed to meet your needs at every stage.
+From family beginnings to business ventures and life changes,
+we are committed to see you through each milestone.</p>
+                
+                                    <div class="loans-title-line"></div>
+                            </div>
+
+            
+                <!-- 1. FEATURED LOAN (Hero / First Loan Item) -->
+                                    <div class="featured-loan-wrapper reveal reveal-delay-1">
+                        <div class="featured-media-col">
+                            <div class="featured-media" onclick="openLoanModal('balikatan')">
+                                                                    <img src="https://staging.bayanihanbank.com/assets/images/loans/viber_image_2026-07-29_12-00-01-884_1785299222_ca23dd.png" alt="Balikatan Loan">
+                                                            </div>
+                        </div>
+
+                        <div class="featured-content-col">
+                            <h3 class="featured-title">Balikatan Loan</h3>
+                                                            <div class="featured-subtitle">Microfinance Loan</div>
+                            
+                            <div class="featured-desc">
+                                Our most impactful and life-changing 
+financial service to Filipinos.                            </div>
+
+                            <a href="#" class="loan-item-link" onclick="openLoanModal('balikatan'); return false;">
+                                LEARN MORE <span class="loan-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                            </a>
+                        </div>
+                    </div>
+                
+                                    <hr class="loans-grid-divider">
+
+                    <!-- 2. OTHER LOANS GRID (4-Columns) -->
+                    <div class="loans-grid-4col">
+                                                    <div class="loan-grid-item reveal reveal-delay-1">
+                                <div class="loan-grid-img-wrap" onclick="openLoanModal('agricultural')">
+                                                                            <img src="https://staging.bayanihanbank.com/assets/images/loans/viber_image_2026-07-28_15-55-25-526_1785226170_a1665a.png" alt="Agricultural Loan" class="loan-grid-img">
+                                                                    </div>
+
+                                <h5 class="loan-grid-title">Agricultural Loan</h5>
+                                
+                                <a href="#" class="loan-item-link" onclick="openLoanModal('agricultural'); return false;">
+                                    LEARN MORE <span class="loan-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                                    <div class="loan-grid-item reveal reveal-delay-2">
+                                <div class="loan-grid-img-wrap" onclick="openLoanModal('palengke')">
+                                                                            <img src="https://staging.bayanihanbank.com/assets/images/loans/palengke.png" alt="Palengke Loan" class="loan-grid-img">
+                                                                    </div>
+
+                                <h5 class="loan-grid-title">Palengke Loan</h5>
+                                                                    <div class="loan-grid-subtitle">Public Market Loan</div>
+                                
+                                <a href="#" class="loan-item-link" onclick="openLoanModal('palengke'); return false;">
+                                    LEARN MORE <span class="loan-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                                    <div class="loan-grid-item reveal reveal-delay-3">
+                                <div class="loan-grid-img-wrap" onclick="openLoanModal('barangay')">
+                                                                            <img src="https://staging.bayanihanbank.com/assets/images/loans/barangay.png" alt="Barangay Loan" class="loan-grid-img">
+                                                                    </div>
+
+                                <h5 class="loan-grid-title">Barangay Loan</h5>
+                                
+                                <a href="#" class="loan-item-link" onclick="openLoanModal('barangay'); return false;">
+                                    LEARN MORE <span class="loan-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                                    <div class="loan-grid-item reveal reveal-delay-4">
+                                <div class="loan-grid-img-wrap" onclick="openLoanModal('pension')">
+                                                                            <img src="https://staging.bayanihanbank.com/assets/images/loans/pension.png" alt="Pension Loan" class="loan-grid-img">
+                                                                    </div>
+
+                                <h5 class="loan-grid-title">Pension Loan</h5>
+                                
+                                <a href="#" class="loan-item-link" onclick="openLoanModal('pension'); return false;">
+                                    LEARN MORE <span class="loan-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                                    <div class="loan-grid-item reveal reveal-delay-1">
+                                <div class="loan-grid-img-wrap" onclick="openLoanModal('teachers')">
+                                                                            <img src="https://staging.bayanihanbank.com/assets/images/loans/viber_image_2026-07-28_15-55-20-486_1785226170_01c1dd.png" alt="Teachers Loan" class="loan-grid-img">
+                                                                    </div>
+
+                                <h5 class="loan-grid-title">Teachers Loan</h5>
+                                
+                                <a href="#" class="loan-item-link" onclick="openLoanModal('teachers'); return false;">
+                                    LEARN MORE <span class="loan-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                                    <div class="loan-grid-item reveal reveal-delay-2">
+                                <div class="loan-grid-img-wrap" onclick="openLoanModal('sme')">
+                                                                            <img src="https://staging.bayanihanbank.com/assets/images/loans/sme.png" alt="SME Business Loan" class="loan-grid-img">
+                                                                    </div>
+
+                                <h5 class="loan-grid-title">SME Business Loan</h5>
+                                
+                                <a href="#" class="loan-item-link" onclick="openLoanModal('sme'); return false;">
+                                    LEARN MORE <span class="loan-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                                    <div class="loan-grid-item reveal reveal-delay-3">
+                                <div class="loan-grid-img-wrap" onclick="openLoanModal('motorcycle')">
+                                                                            <img src="https://staging.bayanihanbank.com/assets/images/loans/motorcycle.png" alt="Motorcycle Loan" class="loan-grid-img">
+                                                                    </div>
+
+                                <h5 class="loan-grid-title">Motorcycle Loan</h5>
+                                
+                                <a href="#" class="loan-item-link" onclick="openLoanModal('motorcycle'); return false;">
+                                    LEARN MORE <span class="loan-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                                    <div class="loan-grid-item reveal reveal-delay-4">
+                                <div class="loan-grid-img-wrap" onclick="openLoanModal('home')">
+                                                                            <img src="https://staging.bayanihanbank.com/assets/images/loans/home.png" alt="Home Loan" class="loan-grid-img">
+                                                                    </div>
+
+                                <h5 class="loan-grid-title">Home Loan</h5>
+                                
+                                <a href="#" class="loan-item-link" onclick="openLoanModal('home'); return false;">
+                                    LEARN MORE <span class="loan-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                                    <div class="loan-grid-item reveal reveal-delay-1">
+                                <div class="loan-grid-img-wrap" onclick="openLoanModal('transportation')">
+                                                                            <img src="https://staging.bayanihanbank.com/assets/images/loans/transportation.png" alt="Transportation Loan" class="loan-grid-img">
+                                                                    </div>
+
+                                <h5 class="loan-grid-title">Transportation Loan</h5>
+                                
+                                <a href="#" class="loan-item-link" onclick="openLoanModal('transportation'); return false;">
+                                    LEARN MORE <span class="loan-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                                    <div class="loan-grid-item reveal reveal-delay-2">
+                                <div class="loan-grid-img-wrap" onclick="openLoanModal('jewelry')">
+                                                                            <img src="https://staging.bayanihanbank.com/assets/images/loans/jewelry.png" alt="Jewelry Loan" class="loan-grid-img">
+                                                                    </div>
+
+                                <h5 class="loan-grid-title">Jewelry Loan</h5>
+                                
+                                <a href="#" class="loan-item-link" onclick="openLoanModal('jewelry'); return false;">
+                                    LEARN MORE <span class="loan-link-arrow"><i class="bi bi-arrow-right"></i></span>
+                                </a>
+                            </div>
+                                            </div>
+                
+            
+        </div>
+    </div>
+</section>
+
+<!-- ========== LOAN MODAL ========== -->
+<div class="loan-modal-overlay" id="loanModalOverlay" onclick="closeLoanModal()">
+    <div class="loan-modal" id="loanModal" onclick="event.stopPropagation()">
+
+        <!-- Modal Header -->
+        <div class="loan-modal-header">
+            <div class="loan-modal-header-icon">
+                <img src="" alt="" id="loanModalIcon" onerror="this.style.display='none'">
+            </div>
+            <div class="loan-modal-header-text">
+                <span class="loan-modal-eyebrow">LOAN DETAILS</span>
+                <h3 class="loan-modal-title" id="loanModalTitle"></h3>
+            </div>
+            <button class="loan-modal-close" onclick="closeLoanModal()" aria-label="Close modal">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+
+        <!-- Modal Body -->
+        <div class="loan-modal-body">
+            <p class="loan-modal-desc" id="loanModalDesc"></p>
+
+            <div class="loan-modal-apply-now">
+                REQUIREMENTS:
+            </div>
+
+            <div class="loan-modal-divider"></div>
+
+            <div class="loan-modal-reqs" id="loanModalReqs">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+
+        <!-- Modal Footer -->
+        <div class="loan-modal-footer">
+            <div class="loan-download" id="loanDownloadWrapper" style="display: none;">
+                <a href="#" id="loanDownloadBtn" class="loan-download-btn" target="_blank" download>
+                    <i class="bi bi-file-earmark-arrow-down"></i> Click to download the Application Form
+                </a>
+            </div>
+            <button class="loan-modal-btn-close" onclick="closeLoanModal()">Close</button>
+        </div>
+
+    </div>
+</div>
+
+<!-- ========== LOAN DATA & MODAL SCRIPT ========== -->
+<script>
+    const loanData = {
+    "balikatan": {
+        "title": "Balikatan Loan",
+        "icon": "assets\/images\/loans\/viber_image_2026-07-29_12-00-01-884_1785299222_ca23dd.png",
+        "image": "assets\/images\/loans\/viber_image_2026-07-29_12-00-01-884_1785299222_ca23dd.png",
+        "application_form": "assets\/application_forms\/balikatan_loan_application_form_1784852321.pdf",
+        "desc": "Our most impactful and life-changing \nfinancial service to Filipinos.",
+        "requirements": [
+            {
+                "heading": "Group of at least five (5) borrowers",
+                "items": []
+            },
+            {
+                "heading": "Each borrower must provide:",
+                "items": [
+                    "Barangay clearance",
+                    "Valid ID, birth certificate or marriage certificate of the co-Insured"
+                ]
+            }
+        ]
+    },
+    "agricultural": {
+        "title": "Agricultural Loan",
+        "icon": "assets\/images\/loans\/viber_image_2026-07-28_15-55-25-526_1785226170_a1665a.png",
+        "image": "assets\/images\/loans\/viber_image_2026-07-28_15-55-25-526_1785226170_a1665a.png",
+        "application_form": "assets\/application_forms\/agricultural_loan_application_form_1784852321.pdf",
+        "desc": "We provide financial assistance to farmers, livestock raisers, and fishermen to help support farming operations, purchase of agricultural supplies and equipment, livestock production, fishing needs, and other livelihood-related expenses to improve productivity and income.",
+        "requirements": [
+            {
+                "heading": "Proof of Identity",
+                "items": [
+                    "Two (2) 2x2 ID pictures",
+                    "Two (2 )valid government-issued IDs",
+                    "Community Tax Certificate (Cedula)"
+                ]
+            },
+            {
+                "heading": "Proof of Capacity",
+                "items": [
+                    "Income Tax Return",
+                    "Audited or External Financial Statement",
+                    "Certificate of Compensation or Employment",
+                    "Payslip",
+                    "Copy of the business permit or Mayor\u0027s permit",
+                    "Bank statement",
+                    "Other proof of income"
+                ]
+            },
+            {
+                "heading": "Proof of Residency",
+                "items": [
+                    "Community Tax Certificate (Cedula)",
+                    "Barangay clearance",
+                    "Utility bills (electric, water, telephone, or credit card)"
+                ]
+            },
+            {
+                "heading": "Additional Requirements ",
+                "items": [
+                    "Certification of Registration in the Registry System for Basic Sectors in Agriculture (RSBSA)",
+                    "Farm plan and budget"
+                ]
+            }
+        ]
+    },
+    "palengke": {
+        "title": "Palengke Loan",
+        "icon": "assets\/images\/loans\/palengke.png",
+        "image": "assets\/images\/loans\/palengke.png",
+        "application_form": "assets\/application_forms\/palengke_loan_application_form_1784852436.pdf",
+        "desc": "We provide financial access to vegetable and fruit vendors, meat and fish vendors, sari-sari store operators, and other small business owners in public markets to help expand their business capital and improve their livelihood.",
+        "requirements": [
+            {
+                "heading": "Proof of Identity",
+                "items": [
+                    "2x2 ID picture",
+                    "(Two) 2 valid government-issued IDs"
+                ]
+            },
+            {
+                "heading": "Proof of Capacity",
+                "items": [
+                    "Copy of the business permit or Mayor\u0027s permit",
+                    "Copy of the Income Tax Return  (if available)",
+                    "Delivery receipt or sales invoice"
+                ]
+            },
+            {
+                "heading": "Proof of Residency",
+                "items": [
+                    "Community Tax Certificate (Cedula)",
+                    "Barangay clearance",
+                    "Billing Statement (electricity, water, telephone, or credit card bill)"
+                ]
+            }
+        ]
+    },
+    "barangay": {
+        "title": "Barangay Loan",
+        "icon": "assets\/images\/loans\/barangay.png",
+        "image": "assets\/images\/loans\/barangay.png",
+        "application_form": "assets\/application_forms\/barangay_loan_application_form_1785109535.pdf",
+        "desc": "We provide financial assistance to barangay officials and employees for personal needs such as emergency expenses, household needs, education, medical expenses, and other important financial obligations through affordable and flexible payment terms.",
+        "requirements": [
+            {
+                "heading": "From the Barangay Official (Client)",
+                "items": [
+                    "Two (2) valid government-issued IDs",
+                    "2x2 ID picture",
+                    "Oath of office",
+                    "One (1) valid government-issued ID of the co-maker"
+                ]
+            },
+            {
+                "heading": "From the Barangay Office:",
+                "items": [
+                    "Barangay payroll sheet",
+                    "Barangay resolution authorizing the loan",
+                    "Memorandum of Agreement"
+                ]
+            }
+        ]
+    },
+    "pension": {
+        "title": "Pension Loan",
+        "icon": "assets\/images\/loans\/pension.png",
+        "image": "assets\/images\/loans\/pension.png",
+        "application_form": "assets\/application_forms\/pension_loan_application_form_1784852436.pdf",
+        "desc": "We offer this loan to qualified pensioners of SSS, GSIS and PVAO who are currently receiving monthly pensions and have no existing loan of the same type from other lending institutions. The loan is intended for consumer needs such as medication and other personal purposes. It is secured through the ATM account where the pension is credited monthly.",
+        "requirements": [
+            {
+                "heading": "Pension Related Documents",
+                "items": [
+                    "Pensioner UMID Card or any valid government-issued ID",
+                    "Pensioner certification",
+                    "Bank statement (last 3 months)",
+                    "ATM card",
+                    "One (1)  co-maker with proof of income and valid goverment-issued ID",
+                    "Statement of Account  (for buyout)"
+                ]
+            }
+        ]
+    },
+    "teachers": {
+        "title": "Teachers Loan",
+        "icon": "assets\/images\/loans\/viber_image_2026-07-28_15-55-20-486_1785226170_01c1dd.png",
+        "image": "assets\/images\/loans\/viber_image_2026-07-28_15-55-20-486_1785226170_01c1dd.png",
+        "application_form": "assets\/application_forms\/teacher_s_loan_application_form_1784852436.pdf",
+        "desc": "We provide financial assistance to permanent employees of the Department of Education (DepEd), supporting their personal and professional needs such as education, healthcare, travel, home improvement, and other essential expenses. The loan is secured through salary crediting via ATM payroll arrangement.",
+        "requirements": [
+            {
+                "heading": "Proof of Identity",
+                "items": [
+                    "PRC ID or any valid government-issued ID valid"
+                ]
+            },
+            {
+                "heading": "Proof of Capacity",
+                "items": [
+                    "Updated payslip",
+                    "Bank statement",
+                    "Letter of Appointment"
+                ]
+            },
+            {
+                "heading": "Other Requirements",
+                "items": [
+                    "Picture of ATM card",
+                    "Two (2) co-makers with proof of income and two (2) valid government-issued IDs.",
+                    "Statement of Account (for buyout)"
+                ]
+            }
+        ]
+    },
+    "sme": {
+        "title": "SME Business Loan",
+        "icon": "assets\/images\/loans\/sme.png",
+        "image": "assets\/images\/loans\/sme.png",
+        "application_form": "assets\/application_forms\/sme_business_loan_application_form_1784852436.pdf",
+        "desc": "We support small and medium enterprises such as caf\u00e9s and restaurants, clothing lines, bake shops, grocery stores, and many others by providing financial assistance that helps them grow, expand operations, and strengthen working capital.",
+        "requirements": [
+            {
+                "heading": "Proof of Identity ",
+                "items": [
+                    "Two 2x2 ID pictures",
+                    "2 valid government-issued IDs",
+                    "TIN (Tax Identification Number)"
+                ]
+            },
+            {
+                "heading": "Proof of Capacity",
+                "items": [
+                    "Income Tax Return",
+                    "Audited or External Financial Statement",
+                    "Certificate of Compensation or Employment",
+                    "Payslip",
+                    "Copy of the business permit or Mayor\u0027s permit",
+                    "Bank statement",
+                    "Other proof of income"
+                ]
+            },
+            {
+                "heading": "Proof of Residency",
+                "items": [
+                    "Community Tax Certificate (Cedula)",
+                    "Barangay clearance",
+                    "Utility bills (electric, water, telephone, or credit card)"
+                ]
+            },
+            {
+                "heading": "Collateral Documents",
+                "items": [
+                    "Title (original \u0026 CTC)",
+                    "Tax declaration (certified true copy)",
+                    "Tax clearance (current year)",
+                    "Sketch plan \/ vicinity map \/ lot plan",
+                    "OR\/CR (Official Receipt and Certificate of Registration)"
+                ]
+            }
+        ]
+    },
+    "motorcycle": {
+        "title": "Motorcycle Loan",
+        "icon": "assets\/images\/loans\/motorcycle.png",
+        "image": "assets\/images\/loans\/motorcycle.png",
+        "application_form": "assets\/application_forms\/motorcycle_loan_application_form_1784852436.pdf",
+        "desc": "We provide affordable and flexible financing assistance to individuals who wish to acquire a brand-new motorcycle for personal use, daily transportation, or livelihood purposes such as delivery services and other income-generating activities.",
+        "requirements": [
+            {
+                "heading": "Proof of Identity ",
+                "items": [
+                    "Two 2x2 ID pictures",
+                    "Two (2) valid government-issued IDs"
+                ]
+            },
+            {
+                "heading": "Proof of Capacity",
+                "items": [
+                    "Payslip, barangay certificate, business permit, etc."
+                ]
+            },
+            {
+                "heading": "Proof of Residency",
+                "items": [
+                    "Community Tax Certificate (Cedula)",
+                    "Barangay clearance",
+                    "Proof of billing (electric, water, telephone, or credit card)"
+                ]
+            },
+            {
+                "heading": "Other Requirements",
+                "items": [
+                    "LTO client ID or LTMS portal account",
+                    "Two (2) co-makers with proof of income and valid government-issued IDs"
+                ]
+            }
+        ]
+    },
+    "home": {
+        "title": "Home Loan",
+        "icon": "assets\/images\/loans\/home.png",
+        "image": "assets\/images\/loans\/home.png",
+        "application_form": "assets\/application_forms\/home_loan_application_form_1784852436.pdf",
+        "desc": "We provide financial assistance to professionals, salaried employees (public and private), Overseas Filipino Workers (OFWs), and business owners to support their housing needs. This includes purchase of residential property, construction, home improvement, refinancing, and reimbursement of housing expenses.",
+        "requirements": [
+            {
+                "heading": "Additional Requirements:",
+                "items": [
+                    "Two 2x2 ID pictures",
+                    "2 valid government-issued IDs",
+                    "TIN (Tax Identification Number)"
+                ]
+            },
+            {
+                "heading": "Proof of Capacity",
+                "items": [
+                    "Income Tax Return",
+                    "Audited or External Financial Statement",
+                    "Certificate of Compensation or Employment",
+                    "Payslip",
+                    "Copy of the business permit or Mayor\u0027s permit",
+                    "Bank statement",
+                    "Other proof of income"
+                ]
+            },
+            {
+                "heading": "Proof of Residency",
+                "items": [
+                    "Community Tax Certificate (Cedula)",
+                    "Barangay clearance",
+                    "Utility bills (electric, water, telephone, or credit card)"
+                ]
+            },
+            {
+                "heading": "Collateral Documents",
+                "items": [
+                    "Title (original \u0026 CTC)",
+                    "Tax declaration (certified true copy)",
+                    "Tax Clearance (current year)",
+                    "Sketch plan \/ vicinity map \/ lot plan"
+                ]
+            }
+        ]
+    },
+    "transportation": {
+        "title": "Transportation Loan",
+        "icon": "assets\/images\/loans\/transportation.png",
+        "image": "assets\/images\/loans\/transportation.png",
+        "application_form": "assets\/application_forms\/transportation_loan_application_form_1784852436.pdf",
+        "desc": "Our financial services also extend to transport groups through loan assistance for the purchase of vans and public utility vehicles. We likewise support businesses in acquiring jeeps and trucks for goods transport, as well as individuals needing assistance in purchasing personal vehicles, helping drive mobility, connectivity, and economic progress across communities.",
+        "requirements": [
+            {
+                "heading": "Proof of Identity",
+                "items": [
+                    "2x2 ID pictures",
+                    "2 valid government-issued IDs",
+                    "TIN (Tax Identification Number)"
+                ]
+            },
+            {
+                "heading": "Proof of Capacity",
+                "items": [
+                    "Income Tax Return",
+                    "Audited or External Financial Statement",
+                    "Certificate of Compensation or Employment",
+                    "Payslip",
+                    "Copy of the business permit or Mayor\u0027s permit",
+                    "Bank statement",
+                    "Other proof of income"
+                ]
+            },
+            {
+                "heading": " Proof of Residency",
+                "items": [
+                    "Community Tax Certificate (Cedula)",
+                    "Barangay clearance",
+                    "Utility bills (electric, water, telephone, or credit card)"
+                ]
+            },
+            {
+                "heading": "Collateral Documents",
+                "items": [
+                    "OR\/CR (Official Receipt and Certificate of Registration)"
+                ]
+            }
+        ]
+    },
+    "jewelry": {
+        "title": "Jewelry Loan",
+        "icon": "assets\/images\/loans\/jewelry.png",
+        "image": "assets\/images\/loans\/jewelry.png",
+        "application_form": "assets\/application_forms\/jewelry_loan_application_form_1784852436.pdf",
+        "desc": "Compared to pawnshops that charge high interest rates, Bayanihan Bank offers Jewelry Loans with lower interest rates. Gold jewelry serves as collateral for the loan, subject to the bank\u0027s terms and conditions.",
+        "requirements": [
+            {
+                "heading": "Proof of Identity",
+                "items": [
+                    "2 valid government-issued IDs"
+                ]
+            },
+            {
+                "heading": "Proof of Capacity",
+                "items": [
+                    "Payslip, business permit, or remittances"
+                ]
+            },
+            {
+                "heading": "Other Documents",
+                "items": [
+                    "Pawn ticket (for buyout)"
+                ]
+            }
+        ]
+    }
+};
+
+    function openLoanModal(key) {
+        const data = loanData[key];
+
+        if (!data) return;
+
+        document.getElementById('loanModalTitle').textContent = data.title || '';
+        document.getElementById('loanModalDesc').textContent = data.desc || '';
+
+        const icon = document.getElementById('loanModalIcon');
+        const iconPath = data.image || data.icon || '';
+        if (iconPath) {
+            icon.src = 'https://staging.bayanihanbank.com/' + iconPath;
+            icon.style.display = 'block';
+        } else {
+            icon.src = '';
+            icon.style.display = 'none';
+        }
+        icon.alt = data.title || '';
+
+        // Build requirements HTML
+        let reqHTML = '';
+        const requirements = data.requirements || [];
+
+        if (requirements.length === 0) {
+            reqHTML = '<p style="color: var(--clr-text-muted); font-style: italic;">No requirements listed.</p>';
+        } else {
+            requirements.forEach(function(group) {
+                if (!group || !group.items) return;
+
+                let groupHTML = '';
+
+                group.items.forEach(function(item) {
+                    if (item === '' || item === null || item === undefined) {
+                        groupHTML += '<div style="height: 8px;"></div>';
+                    } else {
+                        groupHTML += '<li><span style="font-size: 1.2rem; line-height: 1; margin-right: 10px; color: var(--clr-green-primary, #1b4332);">&bull;</span>' + item + '</li>';
+                    }
+                });
+
+                const headingText = (group.heading || '').trim();
+                let headingHTML = '';
+
+                if (headingText !== '') {
+                    headingHTML = '<h6 class="loan-req-heading">' +
+                        '<span class="loan-req-icon"><i class="bi bi-check-circle-fill"></i></span>' +
+                        headingText +
+                        '</h6>';
+                }
+
+                reqHTML += '<div class="loan-req-group">' +
+                    headingHTML +
+                    (groupHTML ? '<ul class="loan-req-list" style="padding-left: 20px;">' + groupHTML + '</ul>' : '') +
+                    '</div>';
+            });
+        }
+
+        document.getElementById('loanModalReqs').innerHTML = reqHTML;
+
+        // Check and toggle Application Form Download Button
+        const wrapper = document.getElementById('loanDownloadWrapper');
+        const btn = document.getElementById('loanDownloadBtn');
+
+        if (data.application_form && data.application_form.trim() !== '') {
+            btn.href = 'https://staging.bayanihanbank.com/' + data.application_form;
+            wrapper.style.display = 'block';
+        } else {
+            btn.removeAttribute('href');
+            wrapper.style.display = 'none';
+        }
+
+        // Show overlay & lock background scroll
+        const overlay = document.getElementById('loanModalOverlay');
+        overlay.classList.add('active');
+        const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
+        document.body.style.overflow = 'hidden';
+        document.body.style.paddingRight = scrollbarWidth + 'px';
+        document.documentElement.style.overflow = 'hidden';
+    }
+
+    function closeLoanModal() {
+        const overlay = document.getElementById('loanModalOverlay');
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+        document.body.style.paddingRight = '';
+        document.documentElement.style.overflow = '';
+    }
+
+    // Close on ESC key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') closeLoanModal();
+    });
+</script>
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // ── Modal open/close ──
+  function openModal(id) {
+    const modal = document.getElementById(id);
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => {
+      const inp = modal.querySelector('input, select');
+      if (inp) inp.focus();
+    }, 350);
+  }
+
+  function closeModal(id) {
+    document.getElementById(id).classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  // Close modals & menus on Escape
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      topItems.forEach(i => i.classList.remove('open'));
+      closeMobileMenu();
+      closeModal('searchModal');
+    }
+  });
+
+  // ── Navbar scroll effect ──
+  const navbar = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 20);
+  }, {
+    passive: true
+  });
+
+  // ── Desktop Dropdown (click-based) ──
+  const topItems = document.querySelectorAll('.nav-links > li');
+
+  topItems.forEach(item => {
+    const trigger = item.querySelector(':scope > a');
+    const dropdown = item.querySelector(':scope > .dropdown');
+    if (!trigger || !dropdown) return;
+
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      const isOpen = item.classList.contains('open');
+      topItems.forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+
+  // Sub-dropdown click
+  document.querySelectorAll('.dropdown li').forEach(li => {
+    const subTrigger = li.querySelector(':scope > a');
+    const subDrop = li.querySelector(':scope > .sub-dropdown');
+    if (!subTrigger || !subDrop) return;
+
+    subTrigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const isOpen = li.classList.contains('open');
+      li.closest('.dropdown').querySelectorAll('li').forEach(i => i.classList.remove('open'));
+      if (!isOpen) li.classList.add('open');
+    });
+  });
+
+  // Close dropdowns when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.nav-links')) {
+      topItems.forEach(i => i.classList.remove('open'));
+    }
+  });
+
+  // ── Hamburger / Mobile Menu ──
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const mobileBackdrop = document.getElementById('mobileBackdrop');
+
+  function openMobileMenu() {
+    hamburger.classList.add('open');
+    hamburger.setAttribute('aria-expanded', 'true');
+    mobileBackdrop.style.display = 'block';
+    mobileMenu.style.display = 'flex';
+    mobileMenu.style.pointerEvents = 'all';
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        mobileMenu.classList.add('open');
+        mobileBackdrop.classList.add('open');
+      });
+    });
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeMobileMenu() {
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    mobileMenu.classList.remove('open');
+    mobileBackdrop.classList.remove('open');
+    document.body.style.overflow = '';
+    setTimeout(() => {
+      mobileMenu.style.display = 'none';
+      mobileMenu.style.pointerEvents = '';
+      mobileBackdrop.style.display = 'none';
+    }, 300);
+  }
+
+  hamburger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    hamburger.classList.contains('open') ? closeMobileMenu() : openMobileMenu();
+  });
+
+  mobileBackdrop.addEventListener('click', closeMobileMenu);
+
+  // ── Mobile accordion toggles ──
+  document.querySelectorAll('.mobile-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.mobile-item');
+      const panel = item.querySelector('.mobile-dropdown');
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+      document.querySelectorAll('.mobile-toggle').forEach(b => {
+        b.setAttribute('aria-expanded', 'false');
+        b.closest('.mobile-item').querySelector('.mobile-dropdown').classList.remove('open');
+      });
+
+      if (!isOpen) {
+        btn.setAttribute('aria-expanded', 'true');
+        panel.classList.add('open');
+      }
+    });
+  });
+
+  document.querySelectorAll('.mobile-sub-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const panel = btn.nextElementSibling;
+      const isOpen = btn.getAttribute('aria-expanded') === 'true';
+
+      btn.closest('.mobile-dropdown').querySelectorAll('.mobile-sub-toggle').forEach(b => {
+        b.setAttribute('aria-expanded', 'false');
+        if (b.nextElementSibling) b.nextElementSibling.classList.remove('open');
+      });
+
+      if (!isOpen) {
+        btn.setAttribute('aria-expanded', 'true');
+        panel.classList.add('open');
+      }
+    });
+  });
+
+  // ── Scroll reveal ──
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        revealObserver.unobserve(e.target);
+      }
+    });
+  }, {
+    threshold: 0.10
+  });
+
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+</script><!-- ========== FOOTER ========== -->
+<footer>
+  <div class="footer-top">
+    <!-- BRAND -->
+    <div class="footer-brand mb-3">
+      <img src="assets/bbnk-icon/BB_Logo_White.png" alt="Bayanihan Bank"
+        class="footer-logo-img" />
+      <div class="footer-socials">
+        <a class="social-icon" href="https://www.linkedin.com/company/bayanihan-bank/about/" target="_blank" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a class="social-icon" href="https://www.facebook.com/BayanihanBank" target="_blank" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+          </svg>
+        </a>
+        <a class="social-icon" href="https://www.tiktok.com/@bayanihan.bank?is_from_webapp=1&sender_device=pc" target="_blank" aria-label="Tiktok">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-tiktok" viewBox="0 0 16 16">
+            <path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <details class="footer-details" open>
+        <summary>
+          <svg class="footer-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="2,4 6,8 10,4"></polyline>
+          </svg>
+        </summary>
+        <div class="footer-details-content">
+          <ul>
+            <li><a href="mission">About Us</a></li>
+            <li><a href="branches">Locations</a></li>
+            <li><a href="#" class="footer-contact-trigger" data-bs-toggle="modal" data-bs-target="#contactModal">Contact Us</a></li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <details class="footer-details" open>
+        <summary>
+          <svg class="footer-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="2,4 6,8 10,4"></polyline>
+          </svg>
+        </summary>
+        <div class="footer-details-content">
+          <ul>
+            <li><a href="balitang-bayanihan">Stay Informed</a></li>
+            <li><a href="careers">Career Opportunities</a></li>
+            <li><a href="holiday-schedule">Holiday Schedule</a></li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <!-- LEGAL -->
+    <div class="footer-col">
+      <details class="footer-details" open>
+        <summary>
+          <svg class="footer-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="2,4 6,8 10,4"></polyline>
+          </svg>
+        </summary>
+        <div class="footer-details-content">
+          <ul>
+            <li><a href="data-privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER BOTTOM ========== -->
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+
+      <!-- Regulatory Badge Images -->
+      <div class="footer-reg-badges">
+        <img src="assets/images/footer/npc_img.png" alt="DPO/DPS Registered" class="footer-reg-img" />
+        
+        <!-- for new additional image logo uncomment this line
+        <img src="assets/images/footer/npc_img.png" alt="DPO/DPS Registered" class="footer-reg-img" /> -->
+        
+              </div>
+
+      <!-- Regulatory Text -->
+      <div class="footer-reg-text">
+        <p>Bayanihan Bank is an active member of <a href="https://www.bancnetonline.com" target="_blank" rel="noopener noreferrer">BancNet</a></p>
+                <p>Bayanihan Bank is regulated by the Bangko Sentral ng Pilipinas &nbsp;
+          <a href="https://www.bsp.gov.ph" target="_blank" rel="noopener noreferrer">https://www.bsp.gov.ph</a>
+        </p>
+      </div>
+
+      <!-- Copyright -->
+      <span class="copyright">&#169; 2026 Bayanihan Bank Inc.</span>
+
+    </div>
+  </div>
+</footer>
+
+<!-- ========== CONTACT US MODAL ========== -->
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content contact-modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header contact-modal-header">
+        <!-- Icon Box -->
+        <div class="contact-modal-icon-box">
+          <i class="bi bi-link-45deg" style="font-size: 2.5rem; color: white"></i>
+        </div>
+        <!-- Title Group -->
+        <div class="contact-modal-title-group">
+          <h5 class="modal-title" id="contactModalLabel">Get in Touch</h5>
+          <div class="contact-modal-badge">
+            <span class="contact-modal-badge-dot"></span>
+            We'd love to hear from you
+          </div>
+        </div>
+        <!-- Close -->
+        <button type="button" class="btn-close-custom" data-bs-dismiss="modal" aria-label="Close">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--clr-gold)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <style>
+          .btn-close-custom {
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s ease;
+          }
+          .btn-close-custom:hover {
+            transform: scale(1.1);
+          }
+        </style>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="modal-body contact-modal-body">
+        <p class="contact-section-title">Ways to Reach Us</p>
+        <div class="contact-section-divider"></div>
+
+        <div class="contact-items-list">
+
+          <!-- Email Card -->
+          <a href="mailto:concerns@bayanihanbank.com" class="contact-item-card">
+            
+            <div class="contact-item-icon-wrap">
+              <i class="bi bi-envelope-fill"></i>
+            </div>
+            <div class="contact-item-content">
+              <p class="contact-item-label">Email Us</p>
+              <p class="contact-item-value">concerns@bayanihanbank.com</p>
+            </div>
+            <svg class="contact-item-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+
+          <!-- Facebook Card -->
+          <a href="https://www.facebook.com/BayanihanBank" target="_blank" class="contact-item-card">
+            
+            <div class="contact-item-icon-wrap">
+              <i class="bi bi-facebook"></i>
+            </div>
+            <div class="contact-item-content">
+              <p class="contact-item-label">Facebook Page</p>
+              <p class="contact-item-value">www.facebook.com/BayanihanBank</p>
+            </div>
+            <svg class="contact-item-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+
+          <!-- LinkedIn Card -->
+          <a href="https://www.linkedin.com/company/bayanihan-bank/about/" target="_blank" class="contact-item-card">
+            
+            <div class="contact-item-icon-wrap">
+              <i class="bi bi-linkedin"></i>
+            </div>
+            <div class="contact-item-content">
+              <p class="contact-item-label">LinkedIn</p>
+              <p class="contact-item-value">www.linkedin.com/company/bayanihan-bank</p>
+            </div>
+            <svg class="contact-item-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>

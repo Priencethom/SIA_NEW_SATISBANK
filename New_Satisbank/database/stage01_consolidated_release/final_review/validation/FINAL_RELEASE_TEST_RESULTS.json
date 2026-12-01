@@ -1,0 +1,326 @@
+{
+  "passed": 53,
+  "failed": 0,
+  "results": [
+    {
+      "check": "Original reviewed package hash preserved",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "197 connected approved decisions;153 operational records",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Nine former supported decisions held;158 unsupported scopes remain pending",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Five held products and all Maya approvals absent",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Actual owner review date and approved validity recorded",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Live deployment approval remains explicitly absent",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "False/null deployment approval template cannot authorize release",
+      "result": "PASS",
+      "detail": {
+        "error_type": "PermissionError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Tampered manifest refused",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Fictional reviewer refused even with recomputed hashes",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Missing actual date refused even with recomputed hashes",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Wrong record-specific approval refused even with recomputed hashes",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Overextended validity refused even with recomputed hashes",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Rehearsal approval origin refused even with recomputed hashes",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Expired operational approvals refuse release",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Nine Metrobank products use bounded product-specific evidence",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Tonik fresh source archive pinned; unchanged base rates and conditions preserved",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Unsupported Tonik cap excluded;conditional bonus kept separate from numeric base",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Rehearsal entry refuses live target",
+      "result": "PASS",
+      "detail": {
+        "error_type": "PermissionError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Live entry refuses missing final deployment permission",
+      "result": "PASS",
+      "detail": {
+        "error_type": "PermissionError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Fresh protected checkpoint restores all46 objects exactly",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Both import/release locks owned before final baseline verification",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Concurrent release lock refused",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All account tables protected by independent read barrier",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Concurrent application write blocked by read barrier",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Final baseline under locks/barrier matches restored checkpoint",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Injected failure rolls back entire corrected subset",
+      "result": "PASS",
+      "detail": {
+        "error_type": "RuntimeError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Injected failure preserves all46 fingerprints",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Corrected native release and validation complete",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Public views expose34banks49products31services5rates0fees",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All existing users/preferences/saved banks/comparisons unchanged",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All49banks17categories retained; no schema changes",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "153 new scoped evidence records; old publication evidence retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Every rehearsal evidence row is marked isolated; genuine owner decisions remain distinct",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No Maya rate or held product in public views",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BDO Network canonical and profile class agree as Thrift Bank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All40 approved mappings applied to both typed tables",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Held PSBank category remains untouched",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All97 foreign keys remain valid",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Existing application retrieval sees49products5rates0fees",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No unverified or incomparable financial values enter savings recommendations",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Replaying exact protected ledger creates no duplicates",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Reimport without prior ledger refuses duplicate release",
+      "result": "PASS",
+      "detail": {
+        "error_type": "RuntimeError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Rollback refuses later edits to release-owned data",
+      "result": "PASS",
+      "detail": {
+        "error_type": "RuntimeError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Rollback refuses later unowned dependent record",
+      "result": "PASS",
+      "detail": {
+        "error_type": "IntegrityError",
+        "sql_errno": 1451
+      }
+    },
+    {
+      "check": "Refused dependency rollback is atomic",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Protected rehearsal ledger roundtrip verified",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All197 genuine record decisions retained in protected ledger; no invented final approval",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Rehearsal ledger cannot impersonate live replay ownership",
+      "result": "PASS",
+      "detail": {
+        "error_type": "RuntimeError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Rehearsal ledger cannot be used as live rollback ledger",
+      "result": "PASS",
+      "detail": {
+        "error_type": "PermissionError",
+        "sql_errno": null
+      }
+    },
+    {
+      "check": "Corrected release rollback restores all46 original fingerprints",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Read barrier released after protected section",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Live database entirely unchanged from fresh protected baseline",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All97 live foreign keys remain orphan free",
+      "result": "PASS",
+      "detail": null
+    }
+  ],
+  "manifest_sha256": "7f17a9b8d0018b473e1aac1f59343019a0fbe708df2539a1738501c509df4381",
+  "writer_sha256": "a3ebfd48161dd7076956d15977f439c28247936668dbf688bcfa40abcdb2c93e",
+  "support_sha256": "0165281f030bcc49dd9f13374782d76e0e74945e17b6e8c15a5165aaf06f3a80",
+  "execution_scope": "ISOLATED_REHEARSAL",
+  "genuine_owner_review_used": true,
+  "live_changes_executed": false,
+  "tested_utc": "2026-11-29T14:36:39.233065+00:00"
+}

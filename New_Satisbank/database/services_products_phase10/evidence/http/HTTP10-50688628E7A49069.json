@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.metrobank.com.ph/personal/accounts/savings/sss-pensioner-savings-account",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [
+    "P4|S4-50688628E7A4"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "7954aaa3f2099a23df85a7927de876e0cf94308beb1d790c6e03c2c8fdde1022"
+  ],
+  "Evidence_ID": "HTTP10-50688628E7A49069",
+  "Access_UTC": "2026-11-29T10:28:16.420775+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/personal/accounts/savings/sss-pensioner-savings-account",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"5lueuieyzf2ojz\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-50688628E7A49069.html",
+  "Archive_SHA256": "8571bf6ed28458c1dfba389e2fbf90dff6af5d51974eb03e2a2da65673abc4f5",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-50688628E7A49069.txt",
+  "Text_SHA256": "bd979025e5d6a7dcbe8359c0b7f4b356ef45d35b692006e1725095b6185d1ec1",
+  "Bytes": 125151,
+  "Text_Characters": 46839,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

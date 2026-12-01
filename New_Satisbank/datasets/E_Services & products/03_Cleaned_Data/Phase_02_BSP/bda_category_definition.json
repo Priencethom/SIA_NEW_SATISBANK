@@ -1,0 +1,46 @@
+[
+  {
+    "Fact": "Opening amount cap",
+    "Operator": "LESS_THAN_OR_EQUAL",
+    "Value": 100,
+    "Currency": "PHP",
+    "Source_URL": "https://www.bsp.gov.ph/Lists/Directories/Attachments/18/BDA.pdf",
+    "Page": 1,
+    "As_Of": "Q2 2026",
+    "Access_Date": "2026-11-28",
+    "Scope": "BDA_CATEGORY_DEFINITION_ONLY_NOT_EXACT_BANK_SPECIFIC_TARIFF"
+  },
+  {
+    "Fact": "No maintaining balance",
+    "Operator": "SOURCE_DEFINITION",
+    "Value": null,
+    "Currency": null,
+    "Source_URL": "https://www.bsp.gov.ph/Lists/Directories/Attachments/18/BDA.pdf",
+    "Page": 1,
+    "As_Of": "Q2 2026",
+    "Access_Date": "2026-11-28",
+    "Scope": "BDA_CATEGORY_DEFINITION_ONLY_NOT_EXACT_BANK_SPECIFIC_TARIFF"
+  },
+  {
+    "Fact": "No dormancy charges",
+    "Operator": "SOURCE_DEFINITION",
+    "Value": null,
+    "Currency": null,
+    "Source_URL": "https://www.bsp.gov.ph/Lists/Directories/Attachments/18/BDA.pdf",
+    "Page": 1,
+    "As_Of": "Q2 2026",
+    "Access_Date": "2026-11-28",
+    "Scope": "BDA_CATEGORY_DEFINITION_ONLY_NOT_EXACT_BANK_SPECIFIC_TARIFF"
+  },
+  {
+    "Fact": "Simple identification requirements",
+    "Operator": "SOURCE_DEFINITION",
+    "Value": null,
+    "Currency": null,
+    "Source_URL": "https://www.bsp.gov.ph/Lists/Directories/Attachments/18/BDA.pdf",
+    "Page": 1,
+    "As_Of": "Q2 2026",
+    "Access_Date": "2026-11-28",
+    "Scope": "BDA_CATEGORY_DEFINITION_ONLY_NOT_EXACT_BANK_SPECIFIC_TARIFF"
+  }
+]

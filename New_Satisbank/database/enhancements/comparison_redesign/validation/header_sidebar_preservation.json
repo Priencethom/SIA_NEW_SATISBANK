@@ -1,0 +1,212 @@
+{
+  "1920-initial .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 1680,
+    "width_after": 1680,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "1920-initial .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 240,
+    "width_after": 240,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "1920-two .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 1665,
+    "width_after": 1665,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "1920-two .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 240,
+    "width_after": 240,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "1920-three .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 1665,
+    "width_after": 1665,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "1920-three .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 240,
+    "width_after": 240,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "1366-initial .top-header": {
+    "dom_styles_geometry_equal": false,
+    "interior_pixels_equal": true,
+    "width_before": 1111,
+    "width_after": 1126,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "1366-initial .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 240,
+    "width_after": 240,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "1366-two .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 1111,
+    "width_after": 1111,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "1366-two .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 240,
+    "width_after": 240,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "1366-three .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 1111,
+    "width_after": 1111,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "1366-three .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 240,
+    "width_after": 240,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "768-initial .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 753,
+    "width_after": 753,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "768-initial .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 753,
+    "width_after": 753,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "768-two .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 753,
+    "width_after": 753,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "768-two .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 753,
+    "width_after": 753,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "768-three .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 753,
+    "width_after": 753,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "768-three .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 753,
+    "width_after": 753,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "390-initial .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 390,
+    "width_after": 390,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "390-initial .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 390,
+    "width_after": 390,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "390-two .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 390,
+    "width_after": 390,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "390-two .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 390,
+    "width_after": 390,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "390-three .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 390,
+    "width_after": 390,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "390-three .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 390,
+    "width_after": 390,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "360-initial .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 360,
+    "width_after": 360,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "360-initial .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 360,
+    "width_after": 360,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "360-two .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 360,
+    "width_after": 360,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "360-two .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 360,
+    "width_after": 360,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "360-three .top-header": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 360,
+    "width_after": 360,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  },
+  "360-three .sidebar": {
+    "dom_styles_geometry_equal": true,
+    "interior_pixels_equal": true,
+    "width_before": 360,
+    "width_after": 360,
+    "context": "A 15px header width change, when present, is native scrollbar removal from the compact initial content, not a header CSS/layout edit."
+  }
+}

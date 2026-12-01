@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.maybank.com.ph/en/personal/cards/credit-cards/fees-charges.html",
+  "Bank_IDs": [
+    "SB-022"
+  ],
+  "Source_Keys": [
+    "P4|S4-C63B27A9F085"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "8b879b541e11b1d6921b7a6811aab362e7d3d1fb9567e302d5914ef17776667d"
+  ],
+  "Evidence_ID": "HTTP10-C63B27A9F085D649",
+  "Access_UTC": "2026-11-29T10:28:23.740343+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.maybank.com.ph/en/personal/cards/credit-cards/fees-charges.html",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Wed, 07 Oct 2026 03:00:14 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-C63B27A9F085D649.html",
+  "Archive_SHA256": "03756e13cb4b80deec3645ec86f8e5b58dcabf36c2a99355e8cf600127f68ad6",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-C63B27A9F085D649.txt",
+  "Text_SHA256": "771ff9af9ee18cc3e3f4673d90fb230968728cfcc46a1908296e2594c9de7bb2",
+  "Bytes": 83837,
+  "Text_Characters": 4797,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

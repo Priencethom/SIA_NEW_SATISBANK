@@ -1,0 +1,9 @@
+Requirement,Dataset,Rows,Banks With Records,Bank Denominator,Bank Coverage Rate,Caveat
+D012,Service Evidence,1615,49,49,1.0,Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts.
+D013,Named Loan Versions and Category References,195,32,49,0.6530612244897959,Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts.
+D014,Staged Products,605,33,49,0.673469387755102,Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts.
+D014,Named Product IDs,536,32,49,0.6530612244897959,Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts.
+D014,Supported Publication Versions,517,32,49,0.6530612244897959,Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts.
+D015,Staged Rates,455,49,49,1.0,Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts.
+D016,Staged Fee-Balance Records,558,33,49,0.673469387755102,Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts.
+D017,Source Evidence,1956,49,49,1.0,Row presence is not verified service/product/financial availability. Category-reference loan rows are not named contracts.

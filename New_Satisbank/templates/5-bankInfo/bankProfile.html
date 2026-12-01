@@ -1,0 +1,53 @@
+{% extends 'module_base.html' %}
+{% block page_css %}
+{{ super() }}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/5-bankInfo/bootstrap-grid.scoped.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/5-bankInfo/bankProfile.css') }}">
+<script defer src="{{ url_for('static',filename='js/bank_profile.js') }}"></script>
+{% endblock %}
+{% macro bank_logo(bank,large=false) %}
+{% if bank.bank_id and bank_profile.logos.get(bank.bank_id) %}<img class="bp-logo{{ ' bp-logo-large' if large else '' }}" src="{{ url_for('static',filename=bank_profile.logos[bank.bank_id]) }}" alt="{{ bank.official_name }} logo" loading="lazy">
+{% else %}<span class="bp-logo bp-logo-fallback{{ ' bp-logo-large' if large else '' }}" aria-label="Bank logo unavailable"><i class="ri-bank-line" aria-hidden="true"></i><span>{{ bank.official_name[:2]|upper }}</span></span>{% endif %}
+{% endmacro %}
+{% block content %}
+<div class="bankProfile-content" data-bank-profile>
+    <div class="bp-layout row">
+        <aside class="col-12 col-lg-3 bp-directory-column" aria-labelledby="bp-directory-title">
+            <section class="bp-card bp-directory" data-bp-card data-requirement="1">
+                <div class="bp-directory-heading"><span class="bp-icon"><i class="ri-bank-line" aria-hidden="true"></i></span><h2 id="bp-directory-title">Pangasinan Banks</h2></div>
+                <p class="bp-subtitle">Select a bank to explore its information.</p>
+                <form action="{{ url_for('bankProfile') }}" method="get" class="bp-directory-search">
+                    {% if bank_profile.selected %}<input type="hidden" name="bank" value="{{ bank_profile.selected.bank_id }}">{% endif %}
+                    <label for="bp-classification">Bank Classification</label>
+                    <select data-searchable id="bp-classification" name="classification" aria-controls="bp-bank-list"><option value="">All Banks</option>{% for classification in bank_profile.classifications %}<option value="{{ classification }}" {% if classification==classification_filter %}selected{% endif %}>{{ classification }}</option>{% endfor %}</select>
+                    <noscript><button class="bp-button bp-secondary" type="submit">Apply Search</button><a class="bp-text-link" href="{{ url_for('bankProfile',bank=bank_profile.selected.bank_id) if bank_profile.selected else url_for('bankProfile') }}">Clear Search</a></noscript>
+                </form>
+                <p class="bp-directory-count"><strong>{{ bank_profile.count }} Banks Listed</strong><span data-result-count aria-live="polite"></span></p>
+                <div class="bp-bank-list" id="bp-bank-list" data-bank-list role="region" aria-label="Scrollable bank directory" tabindex="0">
+                    {% set directory_matches=namespace(count=0) %}
+                    {% for bank in bank_profile.entries %}
+                    {% set is_selected=(bank_profile.selected and bank_profile.selected.bank_id==bank.bank_id) or (bank_profile.unresolved and bank_profile.unresolved.inventory_key==bank.inventory_key) %}
+                    {% set search_text=(bank.official_name ~ ' ' ~ bank.aliases|join(' '))|lower %}
+                    {% set matches=(not search_query or search_query|lower in search_text) and (not classification_filter or bank.classification==classification_filter) %}
+                    {% if matches %}{% set directory_matches.count=directory_matches.count+1 %}{% endif %}
+                    <div data-directory-entry data-search="{{ search_text }}" data-classification="{{ bank.classification }}" {% if not matches and not is_selected %}hidden{% endif %}>
+                        <a class="bp-bank-option" data-bank-link data-bank-id="{{ bank.bank_id or '' }}" data-inventory-key="{{ bank.inventory_key }}" href="{{ url_for('bankProfile',bank=bank.bank_id,q=search_query,classification=classification_filter) if bank.resolved else url_for('bankProfile',inventory=bank.inventory_key,q=search_query,classification=classification_filter) }}" {% if is_selected %}aria-current="true"{% endif %}>
+                            {{ bank_logo(bank) }}<span class="bp-directory-bank-text"><strong>{{ bank.official_name }}</strong><small>{{ bank.classification or 'Identity verification pending' }}</small><span class="bp-details-label">View Details <span aria-hidden="true">›</span></span></span><span class="bp-selected-indicator" aria-hidden="true">✓</span>
+                        </a>
+                    </div>
+                    {% endfor %}
+                    <div class="bp-search-empty" data-search-empty {% if directory_matches.count %}hidden{% endif %}><strong>No matching banks found.</strong><p>Try searching using another bank name or abbreviation.</p><button class="bp-button bp-secondary" type="button" data-clear-empty>Clear Search</button></div>
+                    <noscript><p class="bp-subtitle">Search filters apply after selecting Apply Search.</p></noscript>
+                </div>
+                <p class="bp-scope-note">Historical inventory scope. Current operation and Pangasinan branch presence require verified evidence. Classifications are catalog labels.</p>
+            </section>
+        </aside>
+        <div class="col-12 col-lg-9">
+            <p class="bp-live-status" data-profile-status role="status" aria-live="polite"></p>
+            <div class="bp-profile-panel" data-profile-panel aria-busy="false">
+                {% include '5-bankInfo/_profile_panel.html' %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,76 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Deposit Interest Rates",
+    "Rows": [
+      [
+        "Balance",
+        "Rate (per annum)"
+      ],
+      [
+        "End of Day Balance",
+        "0.1% p.a."
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Deposit Interest Rates",
+    "Rows": [
+      [
+        "Balance",
+        "Rate (per annum)"
+      ],
+      [
+        "End of Day Balance",
+        "3.25% p.a."
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": "Deposit Interest Rates",
+    "Rows": [
+      [
+        "Balance",
+        "Rate (per annum)",
+        "Rate (owner + at least 2 participants)"
+      ],
+      [
+        "End of Day Balance",
+        "3.25% p.a.",
+        "3.75% p.a."
+      ]
+    ]
+  },
+  {
+    "Table": 4,
+    "Heading": "Deposit Interest Rates",
+    "Rows": [
+      [
+        "Term",
+        "New Rate effective August 24, 2026 onwards"
+      ],
+      [
+        "6 months",
+        "4% + 1% p.a.**"
+      ],
+      [
+        "9 months",
+        "3.50% + 1% p.a.**"
+      ],
+      [
+        "12 months",
+        "3.50% + 1% p.a.**"
+      ],
+      [
+        "18 months",
+        "3.50% + 1% p.a.**"
+      ],
+      [
+        "24 months",
+        "3.50% + 1% p.a.**"
+      ]
+    ]
+  }
+]

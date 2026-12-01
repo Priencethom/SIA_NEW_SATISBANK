@@ -1,0 +1,24 @@
+{
+  "status": "PASSED",
+  "actual_account_values_exported": false,
+  "credentials_or_session_secrets_included": false,
+  "redacted_files": [
+    {
+      "path": "database/phase9/phase9a/evidence/producers_history_public.html",
+      "actions": [
+        "Removed 6 public website script blocks, including public AJAX nonce."
+      ],
+      "original_sha256": "4a3e604e12a27934dfe2989a3df87f56762aeaf46d6efdd5058779ff36ed9c48",
+      "packaged_sha256": "c092237f1b2b2d5f5dae6d4f1cd2ee08c4f43b49c23ec59ea28c4584f5bda4a0"
+    }
+  ],
+  "sensitive_findings_after_sanitization": [],
+  "public_pdf_scope": "Existing public BSP Factbook only; not a database dump.",
+  "exclusion_policy": [
+    "Protected backups and .local-backups contents",
+    "Environment/credential files and private account records",
+    "Database dumps, virtual environments, caches, browser sessions and confidential logs",
+    "Original DOCX documents with author metadata; comparison uses digests and text-equivalence booleans instead"
+  ],
+  "original_workspace_files_modified": false
+}

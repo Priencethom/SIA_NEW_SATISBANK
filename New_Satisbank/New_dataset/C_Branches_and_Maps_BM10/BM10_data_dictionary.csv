@@ -1,0 +1,49 @@
+﻿field,suggested_staging_type,missing_value,description
+branch_id,VARCHAR(32),not allowed,Stable branch identifier; primary key
+bank_id,VARCHAR(32),not allowed,Canonical bank ID; verify against actual database before integration
+bank_name,TEXT,NULL,Inherited or derived staging field; preserve source context
+branch_name,TEXT,NULL,Inherited or derived staging field; preserve source context
+municipality,TEXT,NULL,Inherited or derived staging field; preserve source context
+address,TEXT,NULL,Inherited or derived staging field; preserve source context
+latitude,"DECIMAL(10,7)",NULL,Numeric WGS84; NULL when unavailable
+longitude,"DECIMAL(10,7)",NULL,Numeric WGS84; NULL when unavailable
+phone,TEXT,NULL,Inherited or derived staging field; preserve source context
+operating_hours,TEXT,NULL,Branch-specific hours only
+record_status,TEXT,NULL,Inherited or derived staging field; preserve source context
+coordinate_status,TEXT,NULL,Inherited or derived staging field; preserve source context
+demo_pin,TINYINT,not allowed,1 for approximate demo map pins; 0 otherwise
+directions_url,TEXT,NULL,Inherited or derived staging field; preserve source context
+branch_source_url,TEXT,NULL,Inherited or derived staging field; preserve source context
+coordinate_source_url,TEXT,NULL,Inherited or derived staging field; preserve source context
+phone_status,TEXT,NULL,Inherited or derived staging field; preserve source context
+hours_status,TEXT,NULL,Inherited or derived staging field; preserve source context
+phone_source_url,TEXT,NULL,Inherited or derived staging field; preserve source context
+hours_source_url,TEXT,NULL,Inherited or derived staging field; preserve source context
+branch_email,TEXT,NULL,Inherited or derived staging field; preserve source context
+email_source_url,TEXT,NULL,Inherited or derived staging field; preserve source context
+alternate_phone,TEXT,NULL,Inherited or derived staging field; preserve source context
+alternate_phone_source_url,TEXT,NULL,Inherited or derived staging field; preserve source context
+general_banking_hours,TEXT,NULL,Network-wide hours; separate from branch-specific schedule
+general_hours_source_url,TEXT,NULL,Inherited or derived staging field; preserve source context
+general_hours_scope,TEXT,NULL,Inherited or derived staging field; preserve source context
+contact_review_note,TEXT,NULL,Inherited or derived staging field; preserve source context
+bm08_research_date,TEXT,NULL,Inherited or derived staging field; preserve source context
+phone_display,TEXT,NULL,Inherited or derived staging field; preserve source context
+operating_hours_display,TEXT,NULL,Inherited or derived staging field; preserve source context
+branch_email_display,TEXT,NULL,Inherited or derived staging field; preserve source context
+general_banking_hours_display,TEXT,NULL,Inherited or derived staging field; preserve source context
+research_scope,TEXT,NULL,Inherited or derived staging field; preserve source context
+coordinate_display,TEXT,NULL,User-facing location availability / approximation label
+bm07d_coordinate_review,TEXT,NULL,Inherited or derived staging field; preserve source context
+bm07e_coordinate_review,TEXT,NULL,Inherited or derived staging field; preserve source context
+bm07f_coordinate_review,TEXT,NULL,Inherited or derived staging field; preserve source context
+coordinate_availability,TEXT,NULL,Inherited or derived staging field; preserve source context
+coordinate_precision,TEXT,NULL,Location evidence granularity; not verified exact coordinates
+distance_eligible,TINYINT,not allowed,1 only for approximate demo distance; not exact navigation
+distance_disclaimer,TEXT,NULL,Inherited or derived staging field; preserve source context
+phone_availability,TEXT,NULL,Inherited or derived staging field; preserve source context
+hours_availability,TEXT,NULL,Inherited or derived staging field; preserve source context
+email_availability,TEXT,NULL,Inherited or derived staging field; preserve source context
+contact_provenance,TEXT,NULL,Inherited or derived staging field; preserve source context
+hours_provenance,TEXT,NULL,Inherited or derived staging field; preserve source context
+release_scope,TEXT,NULL,Inherited or derived staging field; preserve source context

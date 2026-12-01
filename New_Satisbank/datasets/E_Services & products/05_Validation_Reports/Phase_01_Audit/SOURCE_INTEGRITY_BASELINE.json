@@ -1,0 +1,37 @@
+{
+  "datasets/E_Services & products.xlsx": {
+    "bytes": 289681,
+    "sha256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347"
+  },
+  "datasets_updated_2/original/E_Services & products.xlsx": {
+    "bytes": 289681,
+    "sha256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347"
+  },
+  "datasets_updated_1/original/E_Services & products.xlsx": {
+    "bytes": 298539,
+    "sha256": "39cacc7d04060614b610583a3f5b5c569e7cf4c1d4afd231a8e15247a7cdf498"
+  },
+  "1datasets/datasets/original/E_Services & products.xlsx": {
+    "bytes": 298539,
+    "sha256": "39cacc7d04060614b610583a3f5b5c569e7cf4c1d4afd231a8e15247a7cdf498"
+  },
+  "datasets_updated_2/original/B_Bank master & scope.xlsx": {
+    "bytes": 85051,
+    "sha256": "92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541"
+  },
+  "datasets_updated_1/original/B_Bank master & scope.xlsx": {
+    "bytes": 81957,
+    "sha256": "6899827748d8ab56ffbada37be80b97e76b42ad785a9b0f5f805f95edac30fd4"
+  },
+  "1datasets/datasets/original/B_Bank master & scope.xlsx": {
+    "bytes": 81957,
+    "sha256": "6899827748d8ab56ffbada37be80b97e76b42ad785a9b0f5f805f95edac30fd4"
+  },
+  "audit_context": {
+    "date": "2026-11-28",
+    "timezone": "Asia/Taipei",
+    "primary": "datasets/E_Services & products.xlsx",
+    "master": "datasets_updated_2/original/B_Bank master & scope.xlsx",
+    "database_access": "None; no database connection or SQL will be used"
+  }
+}

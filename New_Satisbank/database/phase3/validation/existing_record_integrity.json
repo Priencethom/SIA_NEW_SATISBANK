@@ -1,0 +1,29 @@
+{
+  "before": {
+    "user_preferences": {
+      "records": 1,
+      "schema_sha256": "1a3c3fabd8292c8a82c41e552d248e238219d9f0a65850e4d800b1a3979fc7cb",
+      "records_sha256": "0dd2e01d3c0676f8d7dfd6f8e8f2dd081905317a48844c6d685eafd95c36a007"
+    },
+    "users": {
+      "records": 5,
+      "schema_sha256": "1529a16d72778bbd02a926316ec6c7ca8d369886a7a1dc046de8af92b8eb73ce",
+      "records_sha256": "1f805e486a5c552a86d77cd7174c7eeb07d553c83a20795f1db694e54a99638a"
+    }
+  },
+  "after": {
+    "users": {
+      "records": 5,
+      "schema_sha256": "1529a16d72778bbd02a926316ec6c7ca8d369886a7a1dc046de8af92b8eb73ce",
+      "records_sha256": "1f805e486a5c552a86d77cd7174c7eeb07d553c83a20795f1db694e54a99638a"
+    },
+    "user_preferences": {
+      "records": 1,
+      "schema_sha256": "1a3c3fabd8292c8a82c41e552d248e238219d9f0a65850e4d800b1a3979fc7cb",
+      "records_sha256": "0dd2e01d3c0676f8d7dfd6f8e8f2dd081905317a48844c6d685eafd95c36a007"
+    }
+  },
+  "unchanged": true,
+  "source_and_application_file_count": 217,
+  "phase2_baseline_preserved": true
+}

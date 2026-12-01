@@ -1,0 +1,7 @@
+{
+  "Permission denial fallback": true,
+  "Permission granted distance": true,
+  "Distance calculation": true,
+  "Geolocation unavailable": true,
+  "Coordinate plot": true
+}

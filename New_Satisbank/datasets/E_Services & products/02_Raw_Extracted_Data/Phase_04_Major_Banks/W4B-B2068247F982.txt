@@ -1,0 +1,43 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_016_detail_sections.txt SHA256: c44176dee10832d64f939bdf9dc40cbb768830db1b2314bc85cf92913119c00d
+
+Philtrust Online | Philtrust Bank Corporate Website (https://www.philtrustbank.com/services/philtrust-online)
+citeturn97view7 [wordlim: 200] Crawled: 3 weeks ago; Content type: text/html; Source: open({"ref_id":"turn96view12","lineno":30}); Total lines: 42
+L3:   * 【1†Personal】
+L4:     * 【2†Philtrust Online】
+L5:       * 【3†Billls Payment】
+L6:       * 【4†Instapay】
+L7:       * 【5†PESONet】
+L8:     * 【6†Loans】
+L9:     * 【7†Savings & Deposits】
+L10:     * 【8†Personal Trust Services】
+L11:     * 【9†Other Services】
+L12:       * 【10†Safety Deposit Box】
+L13:   * 【1†Business】
+L14:     * 【6†Corporate Loans】
+L15:     * 【11†International Services】
+L16:     * 【12†Institutional Trust Services】
+L17:   * 【1†Our Bank】
+L18:     * 【13†Corporate Profile】
+L19:     * 【14†History】
+L20:     * 【15†Mission, Vision and Values】
+L21:     * 【16†The Management】
+L22:     * 【17†Organizational Chart】
+L23:     * 【18†Shareholding Structure】
+L24:     * 【19†Article of Incorporation, By-Laws and Amendments】
+L25:   * 【1†For Investors】
+L26:     * 【20†Corporate Governance】
+L27:     * 【21†Company Policies】
+L28:     * 【22†Company Disclosures】
+L29:   * 【23†  Branch Locator】
+L30:   * 【24†  Properties】
+L31:   * 【25†  Careers】
+L32:   * 【26†  LOGIN†www.philtrustbankonline.com】
+L33: # Philtrust Online
+L34: 
+L35: 【27†Image†philtrustbank.com】
+L36: 
+L37: Philtrust Online is the internet banking channel of Philtrust Bank that allows you to access your Philtrust Accounts and perform banking transactions via a secured browser-based internet application.
+L38: 
+L39: 【28†Philtrust Online Faqs - Click Here to View More📄†philtrustbank.com】
+L40: 
+L41:     Philtrust Bank is supervised by the Bangko Sentral ng Pilipinas (+632 708-7087 | consumeraffairs@bsp.gov.ph).   © 2025 Philtrust Bank Corporate Website - All rights reserved.

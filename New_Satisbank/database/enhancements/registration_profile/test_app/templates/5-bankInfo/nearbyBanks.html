@@ -1,0 +1,16 @@
+﻿{% extends 'module_base.html' %}
+{% block content %}<div class="module-content"><section class="module-card"><h2>Confirmed bank branches</h2>
+<form method="get" class="filter-grid"><label>Bank<select name="bank"><option value="">All banks</option>{% for b in banks %}<option value="{{ b.bank_id }}" {% if request.args.get('bank')==b.bank_id %}selected{% endif %}>{{ b.official_name }}</option>{% endfor %}</select></label>
+<label>Locality<select name="locality"><option value="">All localities</option>{% for l in localities %}<option value="{{ l.lgu_id }}" {% if request.args.get('locality')==l.lgu_id %}selected{% endif %}>{{ l.locality_name }}</option>{% endfor %}</select></label><button class="module-button">Filter branches</button></form>
+{% if locations %}<button class="module-button" type="button" id="locate-me">Use my location</button>
+<p id="location-status" role="status">Location stays in this browser. Distances show straight-line kilometres.</p>
+<div id="branch-map" class="branch-map" role="img" aria-label="Confirmed branch coordinate plot"></div>
+<div class="branch-list">{% for row in locations %}<article class="fact" data-lat="{{ row.latitude }}" data-lon="{{ row.longitude }}">
+<h3>{{ row.official_name }} · {{ row.branch_name }}</h3><p>{{ row.street_address }} · {{ row.locality_name }}</p><p>Latitude {{ row.latitude }} · Longitude {{ row.longitude }}</p>
+<p data-distance>Distance requires your location permission.</p>
+<a href="https://www.google.com/maps/dir/?api=1&destination={{ row.latitude }},{{ row.longitude }}" rel="noopener noreferrer">Branch directions</a>
+</article>{% endfor %}</div>
+{% else %}<p class="empty-state">No confirmed branch locations are available for these filters. Candidate branches await verification.</p>
+<p>Location access becomes available when confirmed branches are published.</p>{% endif %}
+</section></div>{% endblock %}
+

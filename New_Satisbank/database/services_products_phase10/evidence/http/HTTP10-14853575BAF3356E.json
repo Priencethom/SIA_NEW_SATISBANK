@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.ficobank.com/OtherServices/i2i.htm",
+  "Bank_IDs": [
+    "SB-017"
+  ],
+  "Source_Keys": [
+    "P3|SRC-14853575BAF3"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "bdee03886c373feeb0a0190318882dc3ae19320703cb3c8b300fefd3038ad1ef"
+  ],
+  "Evidence_ID": "HTTP10-14853575BAF3356E",
+  "Access_UTC": "2026-11-29T10:28:08.814903+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ficobank.com/OtherServices/i2i.htm",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Thu, 19 Sep 2024 07:03:37 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-14853575BAF3356E.html",
+  "Archive_SHA256": "bdee03886c373feeb0a0190318882dc3ae19320703cb3c8b300fefd3038ad1ef",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-14853575BAF3356E.txt",
+  "Text_SHA256": "bcadca9944a0766d70e8f5e9858212d7ca76fb0ad74309695edae311f4d9e43c",
+  "Bytes": 11579,
+  "Text_Characters": 1538,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

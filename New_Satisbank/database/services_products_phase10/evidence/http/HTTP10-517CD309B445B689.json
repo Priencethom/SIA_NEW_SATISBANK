@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bdo.com.ph/mobile/personal/accounts/time-deposit/peso-time-deposit",
+  "Bank_IDs": [
+    "SB-007"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-517CD309B445B689",
+  "Access_UTC": "2026-11-29T10:27:41.677064+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bdo.com.ph/personal/accounts/time-deposit/peso-time-deposit",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sat, 28 Nov 2026 02:32:22 GMT",
+  "HTTP_ETag": "\"8495b-6614cfc8568b6-gzip\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-517CD309B445B689.html",
+  "Archive_SHA256": "e134be5dd203a3b9109ee4d6b353c8d023c69f5e56e6ba2e211c4eba2bc89aff",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-517CD309B445B689.txt",
+  "Text_SHA256": "c6776d280581a5102517047c4f227748309fb49920c4f5e173d225c19fe36e6f",
+  "Bytes": 544032,
+  "Text_Characters": 19515,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

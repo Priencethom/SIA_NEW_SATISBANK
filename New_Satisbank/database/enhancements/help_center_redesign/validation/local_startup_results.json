@@ -1,0 +1,17 @@
+{
+  "passed": 10,
+  "failed": 0,
+  "checks": {
+    "5000 anonymous guard": true,
+    "5000 existing guest route": true,
+    "5000 current redesigned content": true,
+    "5000 current config rendered": true,
+    "5000 scoped stylesheet served": true,
+    "5001 anonymous guard": true,
+    "5001 existing guest route": true,
+    "5001 current redesigned content": true,
+    "5001 current config rendered": true,
+    "5001 scoped stylesheet served": true
+  },
+  "scope": "Existing local session-only guest action, no account/DB mutation. No secrets or cookies exported."
+}

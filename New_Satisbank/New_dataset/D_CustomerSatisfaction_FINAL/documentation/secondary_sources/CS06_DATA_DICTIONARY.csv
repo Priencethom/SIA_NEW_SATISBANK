@@ -1,0 +1,27 @@
+field,logical_type,definition
+record_id,string,Stable record identifier; original BSP IDs retained; CS06 IDs assigned to new observations.
+publication_title,string,Title of primary official publication.
+indicator,string,Human-readable statistic.
+reference_year,integer,"Calendar year associated with reference period, not publication year."
+value,decimal,Numeric value in published unit; no percent conversion.
+unit,string,"Published scale or unit, percentages 0–100."
+institution,string,Official publishing agency.
+geographic_coverage,string,Named population/geographic scope.
+official_source_url,string,Direct official document or table URL.
+verification_date,string,Date source inspected; not observation date.
+verification_status,string,"Official source match, not validation of underlying customer data."
+verification_note,string,Source and interpretation caveats.
+source_id,string,Foreign key to CS06_SOURCE_REGISTRY.csv.
+indicator_code,string,"Stable series label, provisional CS06 code, not a database service ID."
+category,string,Analytic topic group.
+reference_period,string,YYYY for annual estimate or ISO date for point/effective date.
+period_type,string,"YEAR, AS_OF_DATE, EFFECTIVE_DATE."
+geographic_level,string,"NATIONAL, REGIONAL, PROVINCIAL."
+population_or_denominator,string,Basis or denominator; do not combine incompatible populations.
+source_locator,string,"Specific table, figure or section."
+verification_method,string,Text or visual source verification method.
+precision_status,string,AS_PUBLISHED or APPROXIMATE; preserve source precision caveats.
+data_origin,string,"OFFICIAL_SECONDARY_AGGREGATE, not primary research."
+usage_scope,string,CONTEXT_ANALYTICS_ONLY.
+bank_rating_eligible,integer,Always 0; cannot enter ratings.
+recommendation_eligible,integer,Always 0; cannot bypass recommendation gates.

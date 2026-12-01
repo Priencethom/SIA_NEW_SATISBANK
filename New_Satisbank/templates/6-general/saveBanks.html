@@ -1,0 +1,74 @@
+{% extends 'module_base.html' %}
+{% block page_css %}
+{{ super() }}
+<link rel="stylesheet" href="{{ url_for('static',filename='css/6-general/bookmarks.css') }}">
+<script defer src="{{ url_for('static',filename='js/bookmarks.js') }}"></script>
+{% endblock %}
+{% macro logo(bank) %}
+{% if bank.logo %}<img class="bm-logo" src="{{ url_for('static',filename=bank.logo) }}" alt="{{ bank.name }} logo" width="48" height="48">{% else %}<span class="bm-logo bm-fallback" role="img" aria-label="Bank logo unavailable"><i class="ri-bank-line" aria-hidden="true"></i></span>{% endif %}
+{% endmacro %}
+{% block content %}
+<div class="bookmarks-content" data-bookmarks data-bm-owner="{{ session.get('user_id','') }}" data-bm-feedback="{{ get_flashed_messages()|join(' ') }}">
+    <div class="bm-overview" aria-label="Bookmark totals">
+        <section class="bm-card bm-summary" data-bm-card><span class="bm-summary-icon"><i class="ri-bookmark-fill" aria-hidden="true"></i></span><div><h2>Saved Banks</h2><strong data-bm-total="banks">{{ bookmarks.bank_count if bookmarks.bank_count is not none else 'N/A' }}</strong></div></section>
+        <section class="bm-card bm-summary" data-bm-card><span class="bm-summary-icon"><i class="ri-scales-3-line" aria-hidden="true"></i></span><div><h2>Saved Comparisons</h2><strong data-bm-total="comparisons">{{ bookmarks.comparison_count if bookmarks.comparison_count is not none else 'N/A' }}</strong></div></section>
+    </div>
+    {% if not bookmarks.ready %}
+    <section class="bm-card bm-empty" data-bm-card role="alert"><i class="ri-error-warning-line" aria-hidden="true"></i><h2>Unable to Load Bookmarks</h2><p>We could not retrieve your saved records. Please try again.</p><a class="bm-button" href="{{ url_for('saveBanks') }}">Retry</a></section>
+    {% else %}
+    <nav class="bm-card bm-tabs" data-bm-card role="tablist" aria-label="Bookmark types">
+        {% for key,label,count in [('banks','Saved Banks',bookmarks.bank_count),('comparisons','Saved Comparisons',bookmarks.comparison_count)] %}
+        <a id="bm-tab-{{ key }}" role="tab" href="{{ url_for('saveBanks',tab=key) }}" aria-controls="bm-panel-{{ key }}" aria-selected="{{ 'true' if bookmarks.tab==key else 'false' }}" tabindex="{{ 0 if bookmarks.tab==key else -1 }}" data-bm-tab="{{ key }}">{{ label }} <span data-bm-tab-count>{{ count if count is not none else 'N/A' }}</span></a>
+        {% endfor %}
+    </nav>
+    <p class="bm-status" data-bm-status role="status" aria-live="polite"></p>
+    <section id="bm-panel-banks" role="tabpanel" aria-labelledby="bm-tab-banks" tabindex="0" data-bm-panel="banks" {% if bookmarks.tab!='banks' %}hidden{% endif %}>
+        {% if bookmarks.banks %}
+        <form class="bm-card bm-search" data-bm-card data-bm-search-form role="search"><label for="bm-search">Search Saved Banks</label><div class="bm-search-control"><i class="ri-search-line" aria-hidden="true"></i><input id="bm-search" type="search" placeholder="Search saved banks..." maxlength="100" autocomplete="off"><button type="button" class="bm-text" data-bm-clear>Clear</button></div><p class="bm-muted" data-bm-matching role="status">{{ bookmarks.bank_count }} matching saved banks</p></form>
+        <div class="bm-grid" data-bm-bank-grid>
+        {% for bank in bookmarks.banks %}
+        <article class="bm-card bm-bank" data-bm-card data-bm-bank="{{ bank.bank_id }}" data-bm-search="{{ bank.search }}">
+            <div class="bm-bank-head">{{ logo(bank) }}<div><h2>{{ bank.name }}</h2><p class="bm-muted">{{ bank.classification or 'Classification: N/A' }}</p></div><span class="bm-saved" title="Saved Bank" aria-label="Saved Bank"><i class="ri-bookmark-fill" aria-hidden="true"></i></span></div>
+            <p>Overall Satisfaction: <strong>{% if bank.rating.value is not none %}{{ '%.2f'|format(bank.rating.value) }}/{{ bank.rating.high }}{% else %}N/A{% endif %}</strong></p>
+            <p class="bm-muted">{% if bank.rating.value is not none %}Bank-level research · {{ bank.rating.count }} valid observations · Scale {{ bank.rating.low }}–{{ bank.rating.high }}{% else %}No verified customer satisfaction rating is currently available.{% endif %}</p>
+            <p class="bm-date">Saved: <time>{{ bank.saved_display }}</time></p>
+            {% if not bank.available %}<p class="bm-warning">This saved identity is unavailable. Your bookmark has been retained.</p>{% endif %}
+            <div class="bm-actions">{% if bank.available %}<a class="bm-button" href="{{ url_for('bankProfile',bank=bank.bank_id) }}">View Bank Profile</a>{% else %}<span class="bm-muted">Profile Unavailable</span>{% endif %}<button type="button" class="bm-button bm-remove" data-bm-remove data-bm-kind="bank" data-bm-id="{{ bank.bank_id }}" data-bm-name="{{ bank.name }}"><i class="ri-delete-bin-line" aria-hidden="true"></i>Remove</button></div>
+        </article>
+        {% endfor %}
+        </div>
+        <div class="bm-card bm-empty" data-bm-card data-bm-no-match hidden><i class="ri-search-line" aria-hidden="true"></i><h2>No Matching Saved Banks</h2><p>Try searching with a different bank name.</p><button type="button" class="bm-button" data-bm-clear>Clear Search</button></div>
+        {% else %}
+        <div class="bm-card bm-empty" data-bm-card><i class="ri-bookmark-line" aria-hidden="true"></i><h2>No Saved Banks at the Moment</h2><p>Explore bank profiles and bookmark your favorite banks to access them easily later.</p><a class="bm-button" href="{{ url_for('bankProfile') }}">Browse Banks</a></div>
+        {% endif %}
+    </section>
+    <section id="bm-panel-comparisons" role="tabpanel" aria-labelledby="bm-tab-comparisons" tabindex="0" data-bm-panel="comparisons" {% if bookmarks.tab!='comparisons' %}hidden{% endif %}>
+        {% if not bookmarks.comparison_ready %}<div class="bm-card bm-empty" data-bm-card role="alert"><h2>Saved Comparison Storage Unavailable</h2><p>Saved comparisons cannot be retrieved at the moment. Your saved-bank records remain available.</p></div>
+        {% elif bookmarks.comparisons %}
+        <div class="bm-grid bm-comparison-grid">
+        {% for comparison in bookmarks.comparisons %}
+        <article class="bm-card bm-comparison" data-bm-card data-bm-comparison="{{ comparison.comparison_id }}">
+            <h2>{{ comparison.display_name }}</h2><p class="bm-muted">{{ comparison.members|length }} banks compared</p>
+            <ol class="bm-members" aria-label="Selected banks in saved order">{% for bank in comparison.members %}<li>{{ logo(bank) }}<span>{{ bank.name }}</span></li>{% endfor %}</ol>
+            <p>Service Category: <strong>{{ comparison.category }}</strong></p><p class="bm-date">Saved: <time>{{ comparison.saved_display }}</time></p>
+            {% if comparison.issues %}<ul class="bm-warning">{% for issue in comparison.issues %}<li>{{ issue }}</li>{% endfor %}</ul><p class="bm-muted">Open Comparison to review the saved configuration; unavailable choices will not be replaced.</p>{% endif %}
+            <div class="bm-actions"><a class="bm-button" href="{{ comparison.open_url }}">Open Comparison</a><button type="button" class="bm-button bm-remove" data-bm-remove data-bm-kind="comparison" data-bm-id="{{ comparison.comparison_id }}" data-bm-name="{{ comparison.members|map(attribute='name')|join(' vs ') }}"><i class="ri-delete-bin-line" aria-hidden="true"></i>Remove</button></div>
+        </article>
+        {% endfor %}
+        </div>
+        {% else %}
+        <div class="bm-card bm-empty" data-bm-card><i class="ri-scales-3-line" aria-hidden="true"></i><h2>No Saved Comparisons at the Moment</h2><p>Compare two or three banks and save your comparison for future reference.</p><a class="bm-button" href="{{ url_for('comparison') }}">Compare Banks</a></div>
+        {% endif %}
+    </section>
+    <dialog class="bm-dialog" data-bm-dialog aria-labelledby="bm-dialog-title" aria-describedby="bm-dialog-description">
+        <form action="{{ url_for('saveBanks') }}" method="post" data-bm-remove-form>
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="action" value="remove"><input type="hidden" name="kind"><input type="hidden" name="record"><input type="hidden" name="tab" value="{{ bookmarks.tab }}"><input type="hidden" name="confirm" value="yes">
+            <button type="button" class="bm-dialog-close" aria-label="Close confirmation" data-bm-cancel>×</button>
+            <h2 id="bm-dialog-title">Remove Saved Bank?</h2><p id="bm-dialog-description"></p><p class="bm-muted" data-bm-dialog-names></p><p class="bm-error" data-bm-dialog-error role="alert"></p>
+            <div class="bm-actions"><button type="button" class="bm-button bm-secondary" data-bm-cancel autofocus>Cancel</button><button type="submit" class="bm-button bm-danger" data-bm-confirm>Remove Bank</button></div>
+        </form>
+    </dialog>
+    <noscript><p class="bm-muted">Tabs and profile/comparison links work without JavaScript. Enable JavaScript to search saved banks and confirm removal.</p></noscript>
+    {% endif %}
+</div>
+{% endblock %}

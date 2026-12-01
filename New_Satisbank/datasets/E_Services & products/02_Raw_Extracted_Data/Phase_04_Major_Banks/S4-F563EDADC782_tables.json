@@ -1,0 +1,166 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Savings Account Plus",
+    "Rows": [
+      [
+        "Initial deposit and maintaining ADB",
+        "PHP 10,000"
+      ],
+      [
+        "Required ADB to earn interest",
+        "PHP 50,000"
+      ],
+      [
+        "Interest rate",
+        "See Rates and Fees"
+      ],
+      [
+        "Interest crediting",
+        "Monthly"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Savings Account with Passbook",
+    "Rows": [
+      [
+        "Initial deposit and maintaining ADB",
+        "PHP 5,000"
+      ],
+      [
+        "Required ADB to earn interest",
+        "PHP 10,000"
+      ],
+      [
+        "Interest rate",
+        "See Rates and Fees"
+      ],
+      [
+        "Interest crediting",
+        "Monthly"
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": "Savings Account with ATM Debit Card",
+    "Rows": [
+      [
+        "Initial deposit and maintaining ADB",
+        "PHP 500"
+      ],
+      [
+        "Required ADB to earn interest",
+        "PHP 5,000"
+      ],
+      [
+        "Interest rate",
+        "See Rates and Fees"
+      ],
+      [
+        "Interest crediting",
+        "Monthly"
+      ]
+    ]
+  },
+  {
+    "Table": 4,
+    "Heading": "SikapPinoy",
+    "Rows": [
+      [
+        "Initial deposit and maintaining ADB",
+        "PHP 0"
+      ],
+      [
+        "Required ADB to earn interest",
+        "PHP 5,000"
+      ],
+      [
+        "Interest rate",
+        "See Rates and Fees"
+      ],
+      [
+        "Interest crediting",
+        "Monthly"
+      ]
+    ]
+  },
+  {
+    "Table": 5,
+    "Heading": "Junior Smart Savers",
+    "Rows": [
+      [
+        "Initial deposit and maintaining ADB",
+        "PHP 200"
+      ],
+      [
+        "Required ADB to earn interest",
+        "PHP 10,000"
+      ],
+      [
+        "Interest rate",
+        "See Rates and Fees"
+      ],
+      [
+        "Interest crediting",
+        "Monthly"
+      ]
+    ]
+  },
+  {
+    "Table": 6,
+    "Heading": "US Dollar Savings Account",
+    "Rows": [
+      [
+        "Initial deposit and maintaining ADB",
+        "USD 200"
+      ],
+      [
+        "Required ADB to earn interest",
+        "USD 200"
+      ],
+      [
+        "Interest rate",
+        "See Rates and Fees"
+      ],
+      [
+        "Interest crediting",
+        "Quarterly"
+      ]
+    ]
+  },
+  {
+    "Table": 7,
+    "Heading": "Euro Savings Account",
+    "Rows": [
+      [
+        "Initial deposit and maintaining ADB",
+        "EUR 500"
+      ]
+    ]
+  },
+  {
+    "Table": 8,
+    "Heading": "Yuan Savings Account",
+    "Rows": [
+      [
+        "Initial deposit and maintaining ADB",
+        "CNY 3,500"
+      ],
+      [
+        "Required ADB to earn interest",
+        "CNY 3,500"
+      ],
+      [
+        "Interest rate",
+        "See Rates and Fees"
+      ],
+      [
+        "Interest crediting",
+        "Quarterly"
+      ]
+    ]
+  }
+]

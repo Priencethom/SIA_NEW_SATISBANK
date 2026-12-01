@@ -1,0 +1,125 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_006_official_fallback.txt SHA256: 5e4e4d38e2dc0bb54956a42215d12fe77cf1ac4dd86477355fef3769cfef1d26
+
+News and Advisories (https://www.bdo.com.ph/bdonetworkbank/about-us/news-and-advisories)
+citeturn87view3 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.bdo.com.ph/bdonetworkbank/about-us/news-and-advisories","lineno":null}); Total lines: 2959
+L0: *   * Personal
+L1:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L2:     * 【1†BDO Trust】
+L3:     * 【2†BDO Securities】
+L4:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L5:   * Business
+L6:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L7:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L8:     * 【6†Business Online Banking】
+L9:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L10: 
+L11: * 【8†Apply】
+L12:   * 【9†Apply for a Product】
+L13:   * 【10†Continue Accounts Application†www.applynow.bdo.com.ph】
+L14:   * 【11†Continue Credit Cards Application†www.apply.bdo.com.ph】
+L15:   * 【10†Continue Loans Application†www.applynow.bdo.com.ph】
+L16: * 【12†Image: login-icon】 【13†Image: login-icon】Login
+L17:   * Personal
+L18:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L19:     * 【1†BDO Trust】
+L20:     * 【2†BDO Securities】
+L21:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L22:   * Business
+L23:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L24:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L25:     * 【6†Business Online Banking】
+L26:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L27: 
+L28: 【14†Image】
+L29:   * 【15†Branches】
+L30:     * 【16†Book a Visit】
+L31:     * 【17†Branch and ATM Locator】
+L32:     * 【18†Singapore】
+L33:     * 【19†Hong Kong】
+L34:   * 【20†Subsidiaries】
+L35:     * 【21†BDO Capital】
+L36:     * 【22†BDO Finance】
+L37:     * 【23†BDO Foundation】
+L38:     * 【24†BDO Insure】
+L39:     * 【25†BDO Life】
+L40:     * 【26†BDO Network Bank】
+L41:     * 【27†BDO Private Bank】
+L42:     * 【28†BDO Remit】
+L43:     * 【29†BDO Securities】
+L44:   * 【30†About BDO】
+L45:     *     * Corporate Profile
+L46:       * 【31†Corporate Profile Overview】
+L47:       * 【32†Annual Report】
+L48:       * 【33†Corporate Documents】
+L49:       * 【34†Awards & Recognition】
+L50:       * 【35†Shareholder Structure】
+L51:       * 【36†Organizational Structure】
+L52:     *     * Investor Relations
+L53:       * 【37†Investor Relations Overview】
+L54:       * 【38†Financials】
+L55:       * 【39†Presentations & Events】
+L56:       * 【40†Capital & Funding】
+L57:       * 【41†Share Information】
+L58:       * 【42†Frequently Asked Questions】
+L59:       * 【43†Contact Information】
+L60:     *     * Corporate Governance
+L61:       * 【44†Corporate Governance Overview】
+L62:       * 【45†Governance Structure】
+L63:       * 【46†Governance Manual】
+L64:       * 【47†Company Policies】
+L65:       * 【48†Governance Standards】
+L66:       * 【49†Enterprise Risk Management】
+L67:     *     * Sustainability
+L68:       * 【50†Sustainability Overview】
+L69:       * 【51†Sustainable Finance】
+L70:       * 【52†Sustainability Reporting】
+L71:       * 【53†News & Features】
+L72:       * 【54†ESG Awards】
+L73:     *     * All Disclosures
+L74:       * 【55†All Disclosures Overview】
+L75:       * 【56†Ownership】
+L76:       * 【57†Annual Stockholders' Meeting】
+L77:       * 【58†SEC Filings】
+L78:       * 【55†All Disclosures】
+
+
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_007_official_sections.txt SHA256: 930fd2713413a34d5b38ffc442bff4eb7c0ef4407de969303d938bf4785fec6f
+
+News and Advisories (https://www.bdo.com.ph/bdonetworkbank/about-us/news-and-advisories)
+citeturn88view4 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn87view3","pattern":"2 Year Time Deposit Update"}); Total lines: 2959
+L1798: ### Scheduled System Maintenance Activity on June 4, 2026
+L1799: 
+L1800: Notice of Scheduled System Maintenance Activity
+L1801: 
+L1802: Please be advised of an upcoming system maintenance scheduled on June 4, 2026 (Thursday) from 12:00am to 6:00am. During this period, InstaPay send-receive money transactions will be temporarily unavailable.
+L1803: 
+L1804: We encourage our valued BDO Network Bank clients to complete any necessary InstaPay transactions before the scheduled activity.
+L1805: We apologize for any inconvenience this may cause and appreciate your understanding as we work to enhance our services.
+L1806: 
+L1807: Thank you for banking with us!
+L1808: ### 2 Year Time Deposit Update Effective June 1, 2026
+L1809: 
+L1810: Please be advised that we have updated our 2-Year Time Deposit (TD) offering to help you grow your savings faster.
+L1811: 
+L1812: 
+L1813: 
+L1814: Effective June 1, 2026, you may now open a 2-Year Time Deposit account with a minimum placement of only Php 500,000.00.
+L1815: 
+L1816: 
+L1817: 
+L1818: Visit your nearest branch to learn more about our latest Time Deposit rates and offerings.
+L1819: ### Important Advisory: Deactivation of Personal Online Banking (POB) on August 3, 2026
+L1820: 
+L1821: Please be advised that the Personal Online Banking (POB) facility will be fully deactivated on August 3, 2026. To ensure a seamless and secure digital banking experience, we encourage you to download, sign up, and use the BDO Pay app.
+L1822: 
+L1823: 
+L1824: 
+L1825: We also wish to remind clients that effective June 1, 2026, the following transactions will no longer be available via POB:
+L1826:   * Sending money to your own or other BDO Network Bank accounts
+L1827:   * Stop Payment requests
+L1828:   * Checkbook orders
+L1829:   * All scheduled or recurring transactions
+L1830: 
+L1831: Clients may still log in to POB temporarily after June 1; however, the services listed above will no longer be accessible.
+L1832: 
+L1833: For Stop Payment and Checkbook Requests, please visit the nearest BDO Network Bank branch for assistance.

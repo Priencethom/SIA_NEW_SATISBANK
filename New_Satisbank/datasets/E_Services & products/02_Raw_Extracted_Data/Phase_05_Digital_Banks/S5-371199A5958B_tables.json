@@ -1,0 +1,132 @@
+[
+  {
+    "Table": 1,
+    "Heading": "17. Customer Service",
+    "Rows": [
+      [
+        "Channel",
+        "Details"
+      ],
+      [
+        "Maya Bank, Inc. Support Page",
+        "https://support.mayabank.ph/"
+      ],
+      [
+        "Help Center",
+        "Access the Help Center by logging in to the Maya app, tapping the Menu button on the upper left corner, and tapping ‘Help’."
+      ],
+      [
+        "Email",
+        "[email protected]"
+      ],
+      [
+        "Maya Bank Customers Hotline",
+        "Maya Bank Customer Service No.: (+632) 884577-88 Domestic Toll-Free Landline: 1-800-1084-57788 Using your Smart number: *788"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Annex A Table of Interest Rates",
+    "Rows": [
+      [
+        "Product",
+        "Balance Earning Interest",
+        "Base Interest Rate p.a.",
+        "Boosted Interest Rate p.a.*"
+      ],
+      [
+        "Maya Savings",
+        "PHP 0.01 – PHP 100,000.00",
+        "3.5% p.a.",
+        "Up to 11.0% p.a."
+      ],
+      [
+        "PHP 100,000.01 – PHP 5,000,000.00",
+        "3.5% p.a.",
+        "0.00% p.a."
+      ],
+      [
+        "PHP 5,000,000.01 and above",
+        "0.00% p.a.",
+        "0.00% p.a."
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": "Annex A Table of Interest Rates",
+    "Rows": [
+      [
+        "Product",
+        "Balance Earning Interest",
+        "Interest Rate p.a."
+      ],
+      [
+        "Personal Goal (per goal account)",
+        "PHP 0.01 – PHP 1,000,000.00",
+        "4.00%"
+      ],
+      [
+        "PHP 1,000,000.01 and above",
+        "0.00%"
+      ]
+    ]
+  },
+  {
+    "Table": 4,
+    "Heading": "Annex B Table of Fees and Charges",
+    "Rows": [
+      [
+        "Fees & Charges",
+        "Amount",
+        "Remarks"
+      ],
+      [
+        "Dormancy Fee",
+        "Waived*",
+        "Charged after five (5) years from last activity"
+      ],
+      [
+        "Account Closure",
+        "Waived*",
+        "Charged if the account is closed within 30 days from account opening"
+      ],
+      [
+        "ADB falls below the minimum required",
+        "Waived*",
+        "Charged if the account’s ADB falls below the required ADB"
+      ],
+      [
+        "Bank Statement Generation Coming Soon",
+        "Waived*",
+        "Charged for requests to generate bank statements"
+      ],
+      [
+        "Bank Certificate Generation Coming Soon",
+        "Waived*",
+        "Charged for requests to generate bank certificates"
+      ],
+      [
+        "Transfer to Maya wallet",
+        "Free",
+        "Charged for transactions made to Maya wallets"
+      ],
+      [
+        "Transfer to other Maya Bank Accounts",
+        "Free",
+        "Charged for transactions made to another Maya Bank account"
+      ],
+      [
+        "Transfer via InstaPay",
+        "PHP 15.00 per transaction",
+        "Charged for transactions done via InstaPay"
+      ],
+      [
+        "Transfer via PESONet",
+        "PHP 15.00 per transaction*",
+        "Charged for transactions done via PESONet"
+      ]
+    ]
+  }
+]

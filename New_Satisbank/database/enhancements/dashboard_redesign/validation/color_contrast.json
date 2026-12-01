@@ -1,0 +1,50 @@
+[
+  {
+    "pair": "primary button",
+    "foreground": "#ffffff",
+    "background": "#075cff",
+    "ratio": 5.271,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "heading on card",
+    "foreground": "#102442",
+    "background": "#f0f4fa",
+    "ratio": 14.061,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "muted on card",
+    "foreground": "#556984",
+    "background": "#f0f4fa",
+    "ratio": 5.087,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "muted on background",
+    "foreground": "#556984",
+    "background": "#e9eef6",
+    "ratio": 4.82,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "secondary link on card",
+    "foreground": "#073283",
+    "background": "#f0f4fa",
+    "ratio": 10.611,
+    "minimum": 4.5,
+    "passed": true
+  },
+  {
+    "pair": "focus against card",
+    "foreground": "#075cff",
+    "background": "#f0f4fa",
+    "ratio": 4.776,
+    "minimum": 3,
+    "passed": true
+  }
+]

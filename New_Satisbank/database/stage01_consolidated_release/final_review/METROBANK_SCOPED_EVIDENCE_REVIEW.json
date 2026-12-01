@@ -1,0 +1,86 @@
+[
+  {
+    "Product ID": "PRD-0004",
+    "Disposition": "HOLD",
+    "Reason": "Bounded official product body provides application steps but no sufficiently explicit product-specific eligibility; shared Personal Loan/navigation text excluded.",
+    "Product Body File": "database/stage01_consolidated_release/final_review/evidence/PRD-0004_product_body.txt",
+    "Product Body SHA256": "4f757cdc48f99e03ae7d5b6a04b10cd4ec76db85b11d4da97cea65119bf5e3cf"
+  },
+  {
+    "Product ID": "PRD-0005",
+    "Disposition": "INCLUDE with bounded source/scope",
+    "Reason": "Product-specific eligibility and application statements found; review corrected excerpts in final manifest.",
+    "Product Body File": "database/stage01_consolidated_release/final_review/evidence/PRD-0005_product_body.txt",
+    "Product Body SHA256": "9c850631a4c79bab386b0997d201bda523e259c1966633ff01c70a8ba540d4fa"
+  },
+  {
+    "Product ID": "PRD-0345",
+    "Disposition": "INCLUDE with bounded source/scope",
+    "Reason": "Product-specific eligibility and application statements found; review corrected excerpts in final manifest.",
+    "Product Body File": "database/stage01_consolidated_release/final_review/evidence/PRD-0345_product_body.txt",
+    "Product Body SHA256": "0c8b33149d16d657029a0be09ed45f60d5ee21cd4342b8f2dc22111aad83e54c"
+  },
+  {
+    "Product ID": "PRD-0346",
+    "Disposition": "HOLD",
+    "Reason": "Bounded official product body provides application steps but no sufficiently explicit product-specific eligibility; shared Personal Loan/navigation text excluded.",
+    "Product Body File": "database/stage01_consolidated_release/final_review/evidence/PRD-0346_product_body.txt",
+    "Product Body SHA256": "1f234e2a7e619169012431d438ecf5585c08e6fe582648d9c88a64c8dc4d7274"
+  },
+  {
+    "Product ID": "PRD-0347",
+    "Disposition": "INCLUDE with bounded source/scope",
+    "Reason": "Product-specific eligibility and application statements found; review corrected excerpts in final manifest.",
+    "Product Body File": "database/stage01_consolidated_release/final_review/evidence/PRD-0347_product_body.txt",
+    "Product Body SHA256": "265d124754744e5ed8f944c800b7a45e8d6174cff293fa3febe1387d02f6d609"
+  },
+  {
+    "Product ID": "PRD-0348",
+    "Disposition": "INCLUDE with bounded source/scope",
+    "Reason": "Product-specific eligibility and application statements found; review corrected excerpts in final manifest.",
+    "Product Body File": "database/stage01_consolidated_release/final_review/evidence/PRD-0348_product_body.txt",
+    "Product Body SHA256": "62969a5ecc76be0903b8a79b884e5e23db97edfb3eb6b581e401393b4663d11f"
+  },
+  {
+    "Product ID": "PRD-0350",
+    "Disposition": "INCLUDE with bounded source/scope",
+    "Reason": "Product-specific eligibility and application statements found; review corrected excerpts in final manifest.",
+    "Product Body File": "database/stage01_consolidated_release/final_review/evidence/PRD-0350_product_body.txt",
+    "Product Body SHA256": "aa931d839383f51f30df41d73bcc9eb797292486fade8f62a9224fa9c68cefcd"
+  },
+  {
+    "Product ID": "PRD-0351",
+    "Disposition": "INCLUDE with bounded source/scope",
+    "Reason": "Product-specific eligibility and application statements found; review corrected excerpts in final manifest.",
+    "Product Body File": "database/stage01_consolidated_release/final_review/evidence/PRD-0351_product_body.txt",
+    "Product Body SHA256": "6dee1566ad498dbb9e7f647a13b7a73be5a971105358c6fad0e30a5456f5e884"
+  },
+  {
+    "Product ID": "PRD-0352",
+    "Disposition": "HOLD",
+    "Reason": "Bounded official product body provides application steps but no sufficiently explicit product-specific eligibility; shared Personal Loan/navigation text excluded.",
+    "Product Body File": "database/stage01_consolidated_release/final_review/evidence/PRD-0352_product_body.txt",
+    "Product Body SHA256": "b58e516c2cd58773d5b165487540beb152ef2faf4af8df324402c7e6ce5f05d2"
+  },
+  {
+    "Product ID": "PRD-0354",
+    "Disposition": "INCLUDE with bounded source/scope",
+    "Reason": "Product-specific eligibility and application statements found; review corrected excerpts in final manifest.",
+    "Product Body File": "database/stage01_consolidated_release/final_review/evidence/PRD-0354_product_body.txt",
+    "Product Body SHA256": "9aa94ff233614d804dcdf5d9bb1890ad9be644a8c2f9144a92a1e4c9458138e3"
+  },
+  {
+    "Product ID": "PRD-0356",
+    "Disposition": "INCLUDE with bounded source/scope",
+    "Reason": "Product-specific eligibility and application statements found; review corrected excerpts in final manifest.",
+    "Product Body File": "database/stage01_consolidated_release/final_review/evidence/PRD-0356_product_body.txt",
+    "Product Body SHA256": "af332a11ff60173c1476e06f18df4cfb02fc2dac3dfacb4420e548f7cd78761d"
+  },
+  {
+    "Product ID": "PRD-0357",
+    "Disposition": "INCLUDE with bounded source/scope",
+    "Reason": "Product-specific eligibility and application statements found; review corrected excerpts in final manifest.",
+    "Product Body File": "database/stage01_consolidated_release/final_review/evidence/PRD-0357_product_body.txt",
+    "Product Body SHA256": "73ecf24317004549fc972696c3b55be193ab19b256ea5ebfb1445cad8668b9e0"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "URL": "https://www.rcbc.com/changes-to-rcbcs-checking-and-savings-account-interest-rate",
+  "Bank_IDs": [
+    "SB-031"
+  ],
+  "Source_Keys": [
+    "P4|S4-F5515866863E"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "1b042252b97593bcdffab37adbff6e1ee2bd45b274918a7f0f23b3b7fdbd9077"
+  ],
+  "Evidence_ID": "HTTP10-F5515866863EF65B",
+  "Access_UTC": "2026-11-29T10:27:45.770484+00:00",
+  "Completed": true,
+  "HTTP_Status": null,
+  "Final_URL": null,
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Fetch_Result": "NETWORK_OR_PARSE_FAILURE",
+  "Error_Type": "URLError"
+}

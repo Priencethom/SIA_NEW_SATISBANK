@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.maybank.com.ph/en/personal/loans/personal-loan.page",
+  "Bank_IDs": [
+    "SB-022"
+  ],
+  "Source_Keys": [
+    "P4|S4-3AAD4AFEC5F2"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "e96ea45fd06d94174efe67f14a39bf938b7c661a0563c84fd57a195bafb08c34"
+  ],
+  "Evidence_ID": "HTTP10-3AAD4AFEC5F28F76",
+  "Access_UTC": "2026-11-29T10:28:23.653014+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.maybank.com.ph/en/personal/loans/personal-loan.page",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-3AAD4AFEC5F28F76.html",
+  "Archive_SHA256": "c50575918bd3bfb45528ced6743f09685c4e9683ca999cd39aa80c3032cb7091",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-3AAD4AFEC5F28F76.txt",
+  "Text_SHA256": "3c5f3caf5a51760e10c77f3cb57a89f6b2681be84675440deba12e94c4bd9515",
+  "Bytes": 55591,
+  "Text_Characters": 14839,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

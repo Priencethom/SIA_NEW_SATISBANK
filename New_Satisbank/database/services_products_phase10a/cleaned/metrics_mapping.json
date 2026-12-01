@@ -1,0 +1,50 @@
+[
+  {
+    "Measure": "Publication category links — live",
+    "Numerator": 456,
+    "Denominator": 517,
+    "Percentage": 0.8820116054158608,
+    "Phase10": 0.8820116054158608,
+    "Meaning": "Live unchanged; 61 publication categories remain NULL."
+  },
+  {
+    "Measure": "Publication category links — proposal",
+    "Numerator": 496,
+    "Denominator": 517,
+    "Percentage": 0.9593810444874274,
+    "Phase10": 0.9593810444874274,
+    "Meaning": "40 existing-category proposals pending; no invented increase. 32 High,8 Medium,21 unresolved."
+  },
+  {
+    "Measure": "All live rate product links",
+    "Numerator": 120,
+    "Denominator": 455,
+    "Percentage": 0.26373626373626374,
+    "Phase10": 0.26373626373626374,
+    "Meaning": "No legacy mapping writes."
+  },
+  {
+    "Measure": "All live fee product links",
+    "Numerator": 385,
+    "Denominator": 558,
+    "Percentage": 0.6899641577060932,
+    "Phase10": 0.6899641577060932,
+    "Meaning": "109 bank/rail/channel rows have no applicable product ID; applicable denominator449."
+  },
+  {
+    "Measure": "Targeted product IDs with same-bank native identities",
+    "Numerator": 59,
+    "Denominator": 59,
+    "Percentage": 1,
+    "Phase10": null,
+    "Meaning": "All59 are existing IDs, not invented products."
+  },
+  {
+    "Measure": "Targeted rate product identity links",
+    "Numerator": 31,
+    "Denominator": 31,
+    "Percentage": 1.0,
+    "Phase10": null,
+    "Meaning": "Identity linkage does not verify terms/dates."
+  }
+]

@@ -1,0 +1,44 @@
+bank_id,name,resolved,eligible_branches
+SB-001,ASENSO Rural Bank of Bautista,True,0
+SB-002,Asia United Bank,True,0
+SB-003,Banco Sual,True,0
+SB-004,Bank of Commerce,True,0
+SB-005,Bayanihan Bank,True,0
+SB-006,BDO Network Bank,True,0
+SB-007,BDO Unibank,True,0
+SB-008,BHF Rural Bank,True,0
+SB-009,BPI,True,0
+SB-010,Camiling Rural Bank,True,0
+SB-011,China Bank Savings,True,0
+SB-012,China Banking Corp.,True,0
+SB-013,City Savings Bank,True,0
+SB-014,Citystate Savings Bank,True,0
+SB-015,CSFirst Bank,True,0
+SB-016,EastWest Bank,True,0
+SB-017,FICOBank,True,0
+SB-018,GM Bank,True,0
+SB-019,Ilocos Consolidated Cooperative Bank,True,0
+SB-020,Land Bank of the Philippines,True,0
+SB-021,Malayan Bank,True,0
+SB-022,Maybank Philippines,True,0
+SB-023,Metrobank,True,0
+SB-024,Pangasinan Bank,True,0
+SB-025,Philippine Business Bank,True,0
+SB-026,Philippine National Bank,True,0
+SB-027,Philtrust Bank,True,0
+SB-028,Producers Bank,True,0
+SB-029,PSBank,True,0
+SB-030,Queen City Development Bank,True,0
+SB-031,RCBC,True,0
+SB-032,Rural Bank of Alaminos,True,0
+SB-033,Rural Bank of Anda,True,0
+SB-034,Rural Bank of Angeles,True,0
+SB-035,Rural Bank of Balungao,True,0
+SB-036,Rural Bank of Bayambang,True,0
+SB-037,Rural Bank of Bolinao,True,0
+SB-038,Rural Bank of Central Pangasinan,True,0
+SB-039,Rural Bank of Mangaldan,True,0
+SB-040,Rural Bank of Rosario,True,0
+SB-041,Security Bank,True,0
+SB-042,Summit Bank,True,0
+SB-043,UnionBank,True,0

@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bpi.com.ph/personal/loans",
+  "Bank_IDs": [
+    "SB-009"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-595D9275F67541E8",
+  "Access_UTC": "2026-11-29T10:27:38.126569+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bpi.com.ph/personal/loans",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 01:13:44 GMT",
+  "HTTP_ETag": "\"472c0-6616001304784\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-595D9275F67541E8.html",
+  "Archive_SHA256": "b7da54d669d3e20d1f213a31d170d17d87ef29312deaa5200c8fee01ca95f775",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-595D9275F67541E8.txt",
+  "Text_SHA256": "c9d67c476424d950df326c998f26839dc59a8c85550e2d243348f44408c00ced",
+  "Bytes": 291520,
+  "Text_Characters": 6824,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

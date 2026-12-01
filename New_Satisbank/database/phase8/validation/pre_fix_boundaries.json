@@ -1,0 +1,22 @@
+{
+  "tests": 29,
+  "failures": [
+    "test_invalid_configuration_rejected (boundary_tests.BoundaryTests.test_invalid_configuration_rejected) (parameters=\"{'minimum_match': nan}\")",
+    "test_invalid_configuration_rejected (boundary_tests.BoundaryTests.test_invalid_configuration_rejected) (parameters=\"{'minimum_match': inf}\")",
+    "test_invalid_configuration_rejected (boundary_tests.BoundaryTests.test_invalid_configuration_rejected) (parameters=\"{'minimum_match': -1}\")",
+    "test_invalid_configuration_rejected (boundary_tests.BoundaryTests.test_invalid_configuration_rejected) (parameters=\"{'minimum_match': 101}\")",
+    "test_invalid_configuration_rejected (boundary_tests.BoundaryTests.test_invalid_configuration_rejected) (parameters=\"{'minimum_assessable_criteria': 2.5}\")",
+    "test_invalid_configuration_rejected (boundary_tests.BoundaryTests.test_invalid_configuration_rejected) (parameters=\"{'minimum_coverage': True}\")",
+    "test_invalid_configuration_rejected (boundary_tests.BoundaryTests.test_invalid_configuration_rejected) (parameters=\"{'version': ''}\")",
+    "test_invalid_weights_rejected (boundary_tests.BoundaryTests.test_invalid_weights_rejected) (weight='0')",
+    "test_invalid_weights_rejected (boundary_tests.BoundaryTests.test_invalid_weights_rejected) (weight='-1')",
+    "test_invalid_weights_rejected (boundary_tests.BoundaryTests.test_invalid_weights_rejected) (weight='nan')",
+    "test_relative_financial_zero_explanation (boundary_tests.BoundaryTests.test_relative_financial_zero_explanation)"
+  ],
+  "errors": [
+    "test_invalid_weights_rejected (boundary_tests.BoundaryTests.test_invalid_weights_rejected) (weight='inf')",
+    "test_invalid_weights_rejected (boundary_tests.BoundaryTests.test_invalid_weights_rejected) (weight='-inf')",
+    "test_invalid_weights_rejected (boundary_tests.BoundaryTests.test_invalid_weights_rejected) (weight='True')",
+    "test_malformed_source_url_is_safe (boundary_tests.BoundaryTests.test_malformed_source_url_is_safe)"
+  ]
+}

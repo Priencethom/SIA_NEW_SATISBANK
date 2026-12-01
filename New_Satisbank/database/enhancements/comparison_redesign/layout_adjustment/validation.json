@@ -1,0 +1,31 @@
+{
+  "passed": 24,
+  "failed": 0,
+  "checks": {
+    "requested section order": true,
+    "selected service in both headings": true,
+    "identity cards preserved": true,
+    "top Save Comparison links to existing save form": true,
+    "no duplicate IDs": true,
+    "1366 initial no overflow": true,
+    "1366 initial search hidden until requested": true,
+    "1366 initial action buttons below dropdowns": true,
+    "1366 initial Save at top right": true,
+    "1366 selected no overflow": true,
+    "1366 selected search hidden until requested": true,
+    "1366 selected action buttons below dropdowns": true,
+    "1366 selected Save at top right": true,
+    "390 initial no overflow": true,
+    "390 initial search hidden until requested": true,
+    "390 selected no overflow": true,
+    "390 selected search hidden until requested": true,
+    "search toggle opens and focuses": true,
+    "alias search retained": true,
+    "search Escape closes": true,
+    "category updates new headings": true,
+    "routine update message removed": true,
+    "reset still clears results": true,
+    "routine reset message removed": true
+  },
+  "scope": "Three frontend files only; no live DB or schema mutations."
+}

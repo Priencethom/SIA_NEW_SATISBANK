@@ -1,0 +1,37 @@
+[
+  {
+    "Table": 1,
+    "Heading": "PENSIONADO LOAN",
+    "Rows": [
+      [
+        "",
+        "GSIS",
+        "SSS"
+      ],
+      [
+        "Max. Loanable Amount",
+        "Up to Php 1,500,000",
+        "Up to Php 180,000"
+      ],
+      [
+        "Bank Charge",
+        "5%",
+        "5%"
+      ],
+      [
+        "Term",
+        "12 to 24 months",
+        "12 to 24 months"
+      ],
+      [
+        "Interest Rate (per month)",
+        "1.5%",
+        "2%"
+      ],
+      [
+        "Credit Life Insurance",
+        "One-time credit life insurance premium, calculated based on your loan amount."
+      ]
+    ]
+  }
+]

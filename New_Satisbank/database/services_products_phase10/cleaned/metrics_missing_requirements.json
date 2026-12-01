@@ -1,0 +1,167 @@
+[
+  {
+    "Unresolved Requirement": "Current operating-bank proof",
+    "Affected Candidate Rows": 3233,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Current service-specific availability proof",
+    "Affected Candidate Rows": 1615,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Eligibility/geographic/channel scope",
+    "Affected Candidate Rows": 1615,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Real reviewer and operational validity approval",
+    "Affected Candidate Rows": 1615,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Real reviewer approval and scope-matched VERIFIED evidence",
+    "Affected Candidate Rows": 1013,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Explicit approved verification/validity dates",
+    "Affected Candidate Rows": 1013,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Source-supported effective date; access/as-of/publication dates are not substituted",
+    "Affected Candidate Rows": 1008,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Canonical service mapping",
+    "Affected Candidate Rows": 795,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Current record-specific official-source value/period proof",
+    "Affected Candidate Rows": 715,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Real reviewer and operational verification/validity approval",
+    "Affected Candidate Rows": 605,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Pangasinan product applicability, if claimed",
+    "Affected Candidate Rows": 605,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Approved released product parent",
+    "Affected Candidate Rows": 505,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Product-specific borrower/application documents",
+    "Affected Candidate Rows": 462,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Product-specific customer eligibility",
+    "Affected Candidate Rows": 455,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Correct approved product mapping",
+    "Affected Candidate Rows": 399,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Explicit financial value or fully labelled schedule",
+    "Affected Candidate Rows": 360,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Consolidate repeated source claims for the same bank/service key",
+    "Affected Candidate Rows": 212,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Explicit denomination/currency",
+    "Affected Candidate Rows": 195,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Current official named offering context",
+    "Affected Candidate Rows": 88,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Named product ID: legacy category disclosure is not a specific contract",
+    "Affected Candidate Rows": 69,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Applicable balance tier/tenor/explicit flat-rate scope",
+    "Affected Candidate Rows": 64,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Current-operation evidence scoped for operational release",
+    "Affected Candidate Rows": 49,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Real reviewer and explicit approval",
+    "Affected Candidate Rows": 49,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Verified-on/valid-until evidence horizon",
+    "Affected Candidate Rows": 49,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Official scoped description/website/profile review",
+    "Affected Candidate Rows": 49,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Approved operating bank parent",
+    "Affected Candidate Rows": 49,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Real profile reviewer/validity approval",
+    "Affected Candidate Rows": 49,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Rate period/unit and annual-versus-monthly basis",
+    "Affected Candidate Rows": 44,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Supported canonical category mapping",
+    "Affected Candidate Rows": 27,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Independent named-product proof",
+    "Affected Candidate Rows": 19,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Canonical/publication-name reconciliation without overwriting either version",
+    "Affected Candidate Rows": 6,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Approve regulator-supported classification correction",
+    "Affected Candidate Rows": 4,
+    "Denominator": 3331
+  },
+  {
+    "Unresolved Requirement": "Menu/contact mention does not establish an actively offered product",
+    "Affected Candidate Rows": 2,
+    "Denominator": 3331
+  }
+]

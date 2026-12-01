@@ -1,0 +1,31 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Example of Loan Waiver",
+    "Rows": [
+      [
+        "",
+        "Amount"
+      ],
+      [
+        "Outstanding Loan Balance",
+        "PHP 40,714.44"
+      ],
+      [
+        "Amount Waived Breakdown"
+      ],
+      [
+        "Principal",
+        "PHP 35,000.00"
+      ],
+      [
+        "Interest",
+        "PHP 5,714.44"
+      ],
+      [
+        "Remaining Loan Balance",
+        "PHP 0.00"
+      ]
+    ]
+  }
+]

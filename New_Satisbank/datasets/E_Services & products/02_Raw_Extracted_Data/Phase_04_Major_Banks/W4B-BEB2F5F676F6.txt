@@ -1,0 +1,515 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_006_official_fallback.txt SHA256: 5e4e4d38e2dc0bb54956a42215d12fe77cf1ac4dd86477355fef3769cfef1d26
+
+Fees and Charges | Security Bank Philippines (https://www.securitybank.com/personal/accounts/fees-charges/)
+citeturn87view5 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.securitybank.com/personal/accounts/fees-charges/","lineno":null}); Total lines: 1267
+L0: 【0†Image: fbpx†www.facebook.com】 【1†iframe†www.googletagmanager.com】
+L1: 
+L2:   * 【2†Personal】
+L3:     * 【3†Accounts】
+L4:       * 【3†Overview】
+L5:       * 【4†Apply Online】
+L6:       * 【5†All Access Account】
+L7:       * 【6†Money Builder Account】
+L8:       * 【7†USD Savings Account】
+L9:       * 【8†Easy Savings Account】
+L10:       * 【9†GoalSetter】
+L11:       * 【10†Account Promos】
+L12:     * 【11†Gold Circle Membership】
+L13:     * 【12†Loans】
+L14:       * 【12†Overview】
+L15:       * 【13†Auto Loan】
+L16:       * 【14†Home Loan】
+L17:       * 【15†Repossessed Assets】
+L18:     * 【16†Cards】
+L19:       * 【16†Overview】
+L20:       * 【17†Apply Online†creditcardsapplication.securitybank.com】
+L21:       * 【18†Rebate Cards】
+L22:       * 【19†Rewards Cards】
+L23:       * 【20†Travel Cards】
+L24:       * 【21†Supplementary Card†creditcardsapplication.securitybank.com】
+L25:       * 【22†Promos】
+L26:       * 【23†BetterBanking Rewards】
+L27:       * 【24†Installments & Payments】
+L28:       * 【25†Payment Centers】
+L29:     * 【26†All-new Security Bank app】
+L30:     * 【27†Bank Advisories】
+L31:     * 【28†Investments】
+L32:       * 【28†Overview】
+L33:       * 【29†Trust Products】
+L34:       * 【30†Fixed Income Securities】
+L35:       * 【31†Time Deposit】
+L36:       * 【32†Bancassurance】
+L37:       * 【33†Security Bank Capital】
+L38:     * 【34†Online Services】
+L39:       * 【35†Bank Services】
+L40:       * 【36†Card Services】
+L41:       * 【37†Loans Services】
+L42:       * 【38†Card Application Status†creditcardsapplication.securitybank.com】
+L43:       * 【39†Auto Loan Application Status】
+L44:       * 【40†Case Status Inquiry】
+L45:       * 【41†Customer Info Update】
+L46:       * 【42†Online Booking Appointment†onlineappointment.securitybank.ph】
+L47:       * 【43†eSignature】
+L48:   * 【44†Business】
+L49:     * 【45†BusinessPlus Account】
+L50:     * 【46†Business Elite】
+L51:     * 【47†Corporate Card】
+L52:     * 【48†Loans】
+L53:       * 【49†Business Express Loan】
+L54:       * 【50†Business Mortgage Loan】
+L55:       * 【51†Business Working Capital】
+L56:       * 【52†Business Auto Financing】
+L57:     * 【53†Apps and Platforms】
+L58:       * 【54†DigiBanker Pro】
+L59:       * 【55†DigiBanker】
+L60:       * 【56†DigiBanker Application Form】
+L61:       * 【57†Case Status Inquiry】
+L62:     * 【58†Service Request Form】
+L63:     * 【59†Trade】
+L64:       * 【60†Trade and International Services】
+L65:       * 【61†Remittances and Foreign Transfers】
+L66:     * 【62†Market】
+L67:       * 【63†Trust Products】
+L68:       * 【64†Treasury Services】
+L69:       * 【65†Investment Banking】
+L70:     * 【66†Business Insurance】
+L71:     * 【67†Leasing】
+L72:     * 【68†Partners】
+L73:     * 【69†Book a Call】
+L74:     * 【70†Promos】
+L75:   * 【71†Wealth】
+L76:   * About us
+L77:     * 【72†About Us】
+L78:       * 【73†Company Overview】
+L79:       * 【74†Corporate Governance】
+L80:       * 【75†Company Disclosures】
+L81:       * 【76†What Matters To Us / Whistleblower Program】
+L82:       * 【77†Subsidiaries】
+
+
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_007_official_sections.txt SHA256: 930fd2713413a34d5b38ffc442bff4eb7c0ef4407de969303d938bf4785fec6f
+
+Fees and Charges | Security Bank Philippines (https://www.securitybank.com/personal/accounts/fees-charges/)
+citeturn88view5 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn87view5","pattern":"Our Latest Account Summary"}); Total lines: 1267
+L177:   * 【72†About Us】
+L178:     * 【73†Company Overview】
+L179:     * 【74†Corporate Governance】
+L180:     * 【75†Company Disclosures】
+L181:     * 【76†What Matters To Us / Whistleblower Program】
+L182:     * 【77†Subsidiaries】
+L183:     * 【78†Investor Relations】
+L184:     * 【79†75th Anniversary】
+L185:   * 【80†Sustainability】
+L186:     * 【81†Our Framework】
+L187:     * 【82†Security Bank Foundation Inc.】
+L188:     * 【83†Partnerships】
+L189:   * 【72†More Services】
+L190:     * 【84†Branches & ATMs】
+L191:     * 【85†Online Forms】
+L192:     * 【86†Online Banking】
+L193:     * 【87†eGiveCash】
+L194:   * 【88†Careers】
+L195:   * 【89†News】
+L196:   * 【90†Blog】
+L197: By continuing to browse, you give consent for cookies to be used. For more details please read our 【92†Privacy Notice.】 You can simply opt out by setting your browser to not receive any cookies from this website.
+L198: ## Fees and charges
+L199: 
+L200: ## Personal
+L201: 
+L202: ##### Accounts Summary Details
+L203: ### Our Latest Account Summary Details
+L204: 
+L205: We are updating our account balance requirements and interest rates so you can get more out of banking with us. Effective 01 January 2024, the table below will apply.
+L206:  | Opening Balance  | Maintaining Balance  | Interest Rate
+L207: (% p.a)  | Debit Card  | Passbook  | Checkbook
+L208: --- | --- | --- | --- | --- | --- | ---
+L209: All Access  | No opening balance
+L210: (PHP5,000 before January 1, 2024)  | PHP10,000
+L211: (Starting July 31, 2026)  |  0.05%*  | ✓**  | ✓***  | ✓***
+L212: Easy Savings  | No opening balance
+L213: (PHP5,000 before January 1, 2024)  | PHP3,000
+L214: (Effective May 1, 2026)  |  0.05%*  | ✓**  | x  | x
+L215: GoalSetter  | PHP500  | PHP0 (Effective Sept 30, 2026)  | 0.5000% to 3.0000%****  | x  | x  | x
+L216: *earn this rate for an Average Daily Balance of PHP100,000 and above
+L217: ** get for FREE when you open an All Access or Easy Savings Account
+L218: ***get for FREE when you open an All Access Account and maintain PHP25,000
+L219: ****depends on maintaining balance. See the GoalSetter Interest Rate table.
+L220: ##### ATM and Debit Card Transactions
+L221: 
+L222: PROCESS/TRANSACTION  | FEES/CHARGES
+L223: --- | ---
+L224: Interbank ATM Withdrawal Fee  | PHP10 (PHP15; effectivity date April 07, 2021); PHP300 for Cirrus/Maestro
+L225: Interbank ATM Balance Inquiry Fee  | PHP1 (PHP2; effectivity date April 07, 2021)
+L226: Declined Transaction for Cirrus Maestro  | PHP60
+L227: Interbank Funds Transfer (IBFT):  |
+
+
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_014_official_fallback.txt SHA256: 85b8d8e0baed266c905b7e7e9a2a3d00a967239c4152d880ecc88231718dce4b
+
+Fees and Charges | Security Bank Philippines (https://www.securitybank.com/personal/accounts/fees-charges/)
+citeturn95view6 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.securitybank.com/personal/accounts/fees-charges/","lineno":null}); Total lines: 1267
+L0: 【0†Image: fbpx†www.facebook.com】 【1†iframe†www.googletagmanager.com】
+L1: 
+L2:   * 【2†Personal】
+L3:     * 【3†Accounts】
+L4:       * 【3†Overview】
+L5:       * 【4†Apply Online】
+L6:       * 【5†All Access Account】
+L7:       * 【6†Money Builder Account】
+L8:       * 【7†USD Savings Account】
+L9:       * 【8†Easy Savings Account】
+L10:       * 【9†GoalSetter】
+L11:       * 【10†Account Promos】
+L12:     * 【11†Gold Circle Membership】
+L13:     * 【12†Loans】
+L14:       * 【12†Overview】
+L15:       * 【13†Auto Loan】
+L16:       * 【14†Home Loan】
+L17:       * 【15†Repossessed Assets】
+L18:     * 【16†Cards】
+L19:       * 【16†Overview】
+L20:       * 【17†Apply Online†creditcardsapplication.securitybank.com】
+L21:       * 【18†Rebate Cards】
+L22:       * 【19†Rewards Cards】
+L23:       * 【20†Travel Cards】
+L24:       * 【21†Supplementary Card†creditcardsapplication.securitybank.com】
+L25:       * 【22†Promos】
+L26:       * 【23†BetterBanking Rewards】
+L27:       * 【24†Installments & Payments】
+L28:       * 【25†Payment Centers】
+L29:     * 【26†All-new Security Bank app】
+L30:     * 【27†Bank Advisories】
+L31:     * 【28†Investments】
+L32:       * 【28†Overview】
+L33:       * 【29†Trust Products】
+L34:       * 【30†Fixed Income Securities】
+L35:       * 【31†Time Deposit】
+L36:       * 【32†Bancassurance】
+L37:       * 【33†Security Bank Capital】
+L38:     * 【34†Online Services】
+L39:       * 【35†Bank Services】
+L40:       * 【36†Card Services】
+L41:       * 【37†Loans Services】
+L42:       * 【38†Card Application Status†creditcardsapplication.securitybank.com】
+L43:       * 【39†Auto Loan Application Status】
+L44:       * 【40†Case Status Inquiry】
+L45:       * 【41†Customer Info Update】
+L46:       * 【42†Online Booking Appointment†onlineappointment.securitybank.ph】
+L47:       * 【43†eSignature】
+L48:   * 【44†Business】
+L49:     * 【45†BusinessPlus Account】
+L50:     * 【46†Business Elite】
+L51:     * 【47†Corporate Card】
+L52:     * 【48†Loans】
+L53:       * 【49†Business Express Loan】
+L54:       * 【50†Business Mortgage Loan】
+L55:       * 【51†Business Working Capital】
+L56:       * 【52†Business Auto Financing】
+L57:     * 【53†Apps and Platforms】
+L58:       * 【54†DigiBanker Pro】
+L59:       * 【55†DigiBanker】
+L60:       * 【56†DigiBanker Application Form】
+L61:       * 【57†Case Status Inquiry】
+L62:     * 【58†Service Request Form】
+L63:     * 【59†Trade】
+L64:       * 【60†Trade and International Services】
+L65:       * 【61†Remittances and Foreign Transfers】
+L66:     * 【62†Market】
+L67:       * 【63†Trust Products】
+L68:       * 【64†Treasury Services】
+L69:       * 【65†Investment Banking】
+L70:     * 【66†Business Insurance】
+L71:     * 【67†Leasing】
+L72:     * 【68†Partners】
+L73:     * 【69†Book a Call】
+L74:     * 【70†Promos】
+L75:   * 【71†Wealth】
+L76:   * About us
+L77:     * 【72†About Us】
+L78:       * 【73†Company Overview】
+L79:       * 【74†Corporate Governance】
+L80:       * 【75†Company Disclosures】
+L81:       * 【76†What Matters To Us / Whistleblower Program】
+L82:       * 【77†Subsidiaries】
+L83:       * 【78†Investor Relations】
+L84:       * 【79†75th Anniversary】
+L85:     * 【80†Sustainability】
+L86:       * 【81†Our Framework】
+L87:       * 【82†Security Bank Foundation Inc.】
+L88:       * 【83†Partnerships】
+L89:     * 【72†More Services】
+L90:       * 【84†Branches & ATMs】
+L91:       * 【85†Online Forms】
+L92:       * 【86†Online Banking】
+L93:       * 【87†eGiveCash】
+L94:     * 【88†Careers】
+L95:     * 【89†News】
+L96:     * 【90†Blog】
+L97: Login
+L98: 
+L99:   * 【91†Personal†retail.securitybank.com】
+L100:   * 【53†Business】
+L101: 
+L102:   * 【2†Personal】
+L103:   * 【44†Business】
+L104:   * 【71†Wealth】
+L105:   * About us
+L106:   * 【3†Accounts】
+L107:     * 【3†Overview】
+L108:     * 【4†Apply Online】
+L109:     * 【5†All Access Account】
+L110:     * 【6†Money Builder Account】
+L111:     * 【7†USD Savings Account】
+L112:     * 【8†Easy Savings Account】
+L113:     * 【9†GoalSetter】
+L114:     * 【10†Account Promos】
+L115:   * 【11†Gold Circle Membership】
+L116:   * 【12†Loans】
+L117:     * 【12†Overview】
+L118:     * 【13†Auto Loan】
+L119:     * 【14†Home Loan】
+L120:     * 【15†Repossessed Assets】
+L121:   * 【16†Cards】
+L122:     * 【16†Overview】
+L123:     * 【17†Apply Online†creditcardsapplication.securitybank.com】
+L124:     * 【18†Rebate Cards】
+L125:     * 【19†Rewards Cards】
+L126:     * 【20†Travel Cards】
+L127:     * 【21†Supplementary Card†creditcardsapplication.securitybank.com】
+L128:     * 【22†Promos】
+L129:     * 【23†BetterBanking Rewards】
+L130:     * 【24†Installments & Payments】
+L131:     * 【25†Payment Centers】
+L132:   * 【26†All-new Security Bank app】
+L133:   * 【27†Bank Advisories】
+L134:   * 【28†Investments】
+L135:     * 【28†Overview】
+L136:     * 【29†Trust Products】
+L137:     * 【30†Fixed Income Securities】
+L138:     * 【31†Time Deposit】
+L139:     * 【32†Bancassurance】
+L140:     * 【33†Security Bank Capital】
+L141:   * 【34†Online Services】
+L142:     * 【35†Bank Services】
+L143:     * 【36†Card Services】
+L144:     * 【37†Loans Services】
+L145:     * 【38†Card Application Status†creditcardsapplication.securitybank.com】
+L146:     * 【39†Auto Loan Application Status】
+L147:     * 【40†Case Status Inquiry】
+L148:     * 【41†Customer Info Update】
+L149:     * 【42†Online Booking Appointment†onlineappointment.securitybank.ph】
+L150:     * 【43†eSignature】
+L151:   * 【45†BusinessPlus Account】
+L152:   * 【46†Business Elite】
+L153:   * 【47†Corporate Card】
+L154:   * 【48†Loans】
+L155:     * 【49†Business Express Loan】
+L156:     * 【50†Business Mortgage Loan】
+L157:     * 【51†Business Working Capital】
+L158:     * 【52†Business Auto Financing】
+L159:   * 【53†Apps and Platforms】
+L160:     * 【54†DigiBanker Pro】
+L161:     * 【55†DigiBanker】
+L162:     * 【56†DigiBanker Application Form】
+L163:     * 【57†Case Status Inquiry】
+L164:   * 【58†Service Request Form】
+L165:   * 【59†Trade】
+L166:     * 【60†Trade and International Services】
+L167:     * 【61†Remittances and Foreign Transfers】
+
+
+
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_018_financial_sections.txt SHA256: 76ceb4aeee5d8a681da105c73d8e732e5b3b8324cdabb487e33a3fb7e19fe4aa
+
+Fees and Charges | Security Bank Philippines (https://www.securitybank.com/personal/accounts/fees-charges/)
+citeturn99view10 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn95view6","pattern":"All Access Account"}); Total lines: 1267
+L3:     * 【3†Accounts】
+L4:       * 【3†Overview】
+L5:       * 【4†Apply Online】
+L6:       * 【5†All Access Account】
+L7:       * 【6†Money Builder Account】
+L8:       * 【7†USD Savings Account】
+L9:       * 【8†Easy Savings Account】
+L10:       * 【9†GoalSetter】
+L11:       * 【10†Account Promos】
+L12:     * 【11†Gold Circle Membership】
+L13:     * 【12†Loans】
+L14:       * 【12†Overview】
+L15:       * 【13†Auto Loan】
+L16:       * 【14†Home Loan】
+L17:       * 【15†Repossessed Assets】
+L18:     * 【16†Cards】
+L19:       * 【16†Overview】
+L20:       * 【17†Apply Online†creditcardsapplication.securitybank.com】
+L106:   * 【3†Accounts】
+L107:     * 【3†Overview】
+L108:     * 【4†Apply Online】
+L109:     * 【5†All Access Account】
+L110:     * 【6†Money Builder Account】
+L111:     * 【7†USD Savings Account】
+L112:     * 【8†Easy Savings Account】
+L113:     * 【9†GoalSetter】
+L114:     * 【10†Account Promos】
+L115:   * 【11†Gold Circle Membership】
+L116:   * 【12†Loans】
+L117:     * 【12†Overview】
+L118:     * 【13†Auto Loan】
+L119:     * 【14†Home Loan】
+L120:     * 【15†Repossessed Assets】
+L121:   * 【16†Cards】
+L122:     * 【16†Overview】
+L123:     * 【17†Apply Online†creditcardsapplication.securitybank.com】
+L124:     * 【18†Rebate Cards】
+L125:     * 【19†Rewards Cards】
+L126:     * 【20†Travel Cards】
+L127:     * 【21†Supplementary Card†creditcardsapplication.securitybank.com】
+L128:     * 【22†Promos】
+L129:     * 【23†BetterBanking Rewards】
+L130:     * 【24†Installments & Payments】
+L131:     * 【25†Payment Centers】
+L132:   * 【26†All-new Security Bank app】
+L133:   * 【27†Bank Advisories】
+L134:   * 【28†Investments】
+L135:     * 【28†Overview】
+L136:     * 【29†Trust Products】
+L137:     * 【30†Fixed Income Securities】
+L138:     * 【31†Time Deposit】
+L139:     * 【32†Bancassurance】
+L140:     * 【33†Security Bank Capital】
+L141:   * 【34†Online Services】
+L177:   * 【72†About Us】
+L178:     * 【73†Company Overview】
+L179:     * 【74†Corporate Governance】
+L180:     * 【75†Company Disclosures】
+L181:     * 【76†What Matters To Us / Whistleblower Program】
+L182:     * 【77†Subsidiaries】
+L183:     * 【78†Investor Relations】
+L184:     * 【79†75th Anniversary】
+L185:   * 【80†Sustainability】
+L186:     * 【81†Our Framework】
+L187:     * 【82†Security Bank Foundation Inc.】
+L188:     * 【83†Partnerships】
+L189:   * 【72†More Services】
+L190:     * 【84†Branches & ATMs】
+L191:     * 【85†Online Forms】
+L192:     * 【86†Online Banking】
+L193:     * 【87†eGiveCash】
+L194:   * 【88†Careers】
+L195:   * 【89†News】
+L197: By continuing to browse, you give consent for cookies to be used. For more details please read our 【92†Privacy Notice.】 You can simply opt out by setting your browser to not receive any cookies from this website.
+L198: ## Fees and charges
+L199: 
+L200: ## Personal
+L201: 
+L202: ##### Accounts Summary Details
+L203: ### Our Latest Account Summary Details
+L204: 
+L205: We are updating our account balance requirements and interest rates so you can get more out of banking with us. Effective 01 January 2024, the table below will apply.
+L206:  | Opening Balance  | Maintaining Balance  | Interest Rate
+L207: (% p.a)  | Debit Card  | Passbook  | Checkbook
+L208: --- | --- | --- | --- | --- | --- | ---
+L209: All Access  | No opening balance
+L210: (PHP5,000 before January 1, 2024)  | PHP10,000
+L211: (Starting July 31, 2026)  |  0.05%*  | ✓**  | ✓***  | ✓***
+L212: Easy Savings  | No opening balance
+L213: (PHP5,000 before January 1, 2024)  | PHP3,000
+L214: (Effective May 1, 2026)  |  0.05%*  | ✓**  | x  | x
+L215: GoalSetter  | PHP500  | PHP0 (Effective Sept 30, 2026)  | 0.5000% to 3.0000%****  | x  | x  | x
+L216: *earn this rate for an Average Daily Balance of PHP100,000 and above
+L217: ** get for FREE when you open an All Access or Easy Savings Account
+L218: ***get for FREE when you open an All Access Account and maintain PHP25,000
+L219: ****depends on maintaining balance. See the GoalSetter Interest Rate table.
+L220: ##### ATM and Debit Card Transactions
+L221: 
+L222: PROCESS/TRANSACTION  | FEES/CHARGES
+L223: --- | ---
+L224: Interbank ATM Withdrawal Fee  | PHP10 (PHP15; effectivity date April 07, 2021); PHP300 for Cirrus/Maestro
+L225: Interbank ATM Balance Inquiry Fee  | PHP1 (PHP2; effectivity date April 07, 2021)
+L226: Declined Transaction for Cirrus Maestro  | PHP60
+L227: Interbank Funds Transfer (IBFT):  |
+L228:   * One (1) to four (4) transactions per day: PHP25 per transaction
+L229:   * Five (5) or more IBFT per day: PHP80 per transaction
+L230: Foreign Currency Transactions  | 1.65% of the transaction amount
+L231: 
+L232: Note: Acquirer-based fee model will be implemented beginning April 7, 2021.
+L233: 
+L234: Effective January 11, 2026, ALL deposit products will be charged a transfer fee of PHP10.00 for each InstaPay transaction via the Security Bank Online app real time. Charges for Easy Account remain applicable.
+L235: No charges will be applied for Gold Circle and Wealth Management Clients.
+L236: ##### Checking and Savings Accounts
+L237: FEES AND CHARGES  | PESO SAVINGS ACCOUNT  | PESO CHECKING ACCOUNT   | DOLLAR SAVINGS ACCOUNT
+L238: --- | --- | --- | ---
+L239: Notarial Fee (notarization of affidavit of loss) for Lost Passbook  | PHP200
+L240: Replacement of Lost Passbook or Trackbook/Recordbook (for Peso Checking Account)  | PHP200                       PHP200                                                     USD5
+L241: Bank Certification  | PHP200 (including Bank Certification for the British Embassy)
+L242: InstaPay (No InstaPay charges to be applied for Gold Circle and Wealth clients) Starting January 11, 2026  | PHP10  | PHP10
+L243: PESONet (No PESONet charges to be applied for Gold Circle and Wealth clients)  | PHP50  | PHP50
+L244: Statement of Account (SOA)  | PHP100 per page (for Easy Account) PHP50 per page (for all other savings accounts)  | PHP50 per page  | PHP50 per page (SOA for previous year/s)
+L245: Electronic Statement of Account (eSOA)  | —  | Free-of-charge  | —
+L246: Dormancy Charges starting on the 61st month Reminders: 1.      You may visit your Depository Branch to reactivate your account and avoid dormancy charges.
+L247: 2.       Please bring the following: a.       For corporate accounts:
+L248:   * Two (2) valid IDs (2 primary IDs, or 1 primary ID and 1 secondary ID)
+L249:   * Passbook (as applicable)
+L250:   * Secretary Certificate and/or Board Resolution
+L251: b.       For Individual accounts:
+L252:   * Two (2) valid IDs (2 primary IDs, or 1 primary ID and 1 secondary ID)
+L253:   *   * Passbook (as applicable)
+L254:  | PHP30 per month  | PHP30 per month  | PHP30 per month (based on the prevailing exchange rate)
+L255: Minimum Balance Charges are to be collected only if the account falls below the minimum balance for two (2) consecutive months Note: 1.  Applicable to Active and Dormant accounts
+L256: 2. If your account remains dormant for ten (10) consecutive years, the remaining balance will be escheated in favor of the Treasury of the Philippines under the Unclaimed Balance Law (Republic Act No. 3936, as amended by Presidential Decree No. 679)  | PHP300 per month  |
+L257:   * For All-Access Account: Php500 per month
+L258:   * For BusinessPlus Account: Php1,000 per month after two (2) consecutive months of falling below the required minimum maintaining balance.
+L259:   * For other checking accounts: Php300 per month
+L260:  | USD10 per month
+L261: Early Closure Charges (within 30 days)  | PHP300 within 30 days (PHP500 starting September 15, 2021)  | USD5 within 30 days (USD 15 starting September 15, 2021)
+L262: Over-the-Counter (OTC) Deposit Fee, for GoalSetter Account only  | PHP100  | —  | —
+L263: Over-the-counter (OTC) Withdrawal Fee (up to PHP50,000.00)  | Effective April 1, 2025:
+L264: PHP 100: All products with ATM card
+L265: Free: Pensioner account
+L266: Waived for Gold Circle members, Wealth clients, persons with disabilities (PWD), and senior citizens
+L267: Over-the-counter (OTC) Fund Transfer (up to PHP500,000.00)  | Effective April 1, 2025:
+L268: PHP 100: All products with ATM card
+L269: Waived for Gold Circle members, Wealth clients, persons with disabilities (PWD), and senior citizens
+L270: Stop Payment Order (SPO) Request  | —  | PHP300 per check; For more than 5 checks, a maximum amount of PHP1,500 per SPO request  | —
+L271: Cost of Checkbook  | —  |
+L272:   * For All-Access, BusinessPlus, Regular Checking and All-In-One Checking Accounts: PHP250 (Personal)(PHP300 starting September 15, 2021)
+L273: ; PHP500 (Commercial); PHP750 (with voucher)
+L274: 
+L275:   * For CheckPower: PHP250 (Personal) (PHP300 starting September 15, 2021) ;
+L276: PHP500 (Commercial)
+L277: 
+L278:   * For CheckRight: PHP750 (with voucher); PHP500 (without voucher)
+L279:   * For CheckOne: PHP250 (Personal) (PHP300 starting September 15, 2021); PHP500 (Commercial)
+L280:  | —
+L281: Cost of Debit MasterCard Replacement  | PHP300 (for Easy Account)   PHP300 (for all other savings accounts)  | PHP300  | —
+L282: Cost of PIN Mailer Replacement  | PHP100  | PHP100  | —
+L283: Any Debit Card PIN-related request via branch (i.e. PIN reset or PIN replacement)  | PHP100 (for Easy Account)  | —  | —
+L491: ##### 【3†Accounts】
+L492: 
+L493:   * 【96†Open an Account】
+L494:   * 【97†All Access Checking Account】
+L495:   * 【8†Easy Savings Account】
+L496:   * 【98†GoalSetter】
+L497:   * 【7†USD Savings Account】
+L498:   * 【99†Third Currency Account】
+L499:   * 【100†Junior One Savings Account】
+L500:   * 【10†Promos】
+L501:   * 【31†Time Deposit】
+L502:   * 【101†Debit Card】
+L503:   * 【35†Bank Services】
+L504:   * 【26†All-new Security Bank app】
+L585: #### 【140†Accounts】
+L586: 
+L587:   * 【96†Open an Account】
+L588:   * 【97†All Access Checking Account】
+L589:   * 【8†Easy Savings Account】
+L590:   * 【98†GoalSetter】
+L591:   * 【7†USD Savings Account】
+L592:   * 【99†Third Currency Account】
+L593:   * 【100†Junior One Savings Account】
+L594:   * 【10†Promos】
+L595:   * 【31†Time Deposit】
+L596:   * 【101†Debit Card】
+L597:   * 【35†Bank Services】
+L598: 
+L599: #### 【26†All-new Security Bank app】
+

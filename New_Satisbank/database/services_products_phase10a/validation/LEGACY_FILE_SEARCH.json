@@ -1,0 +1,77 @@
+{
+  "ExpectedSHA256": "5b7cf990d35e7860e6ecc7d7fcc59f50b8314b71f4d25c481c1b0541ec136a73",
+  "Matches": [
+    {
+      "Archive": "datasets_Updated.zip",
+      "Member": "datasets_Updated/validation/verification_logs/official_evidence.json",
+      "SHA256": "5b7cf990d35e7860e6ecc7d7fcc59f50b8314b71f4d25c481c1b0541ec136a73"
+    },
+    {
+      "Archive": "datasets_updated_2.zip",
+      "Member": "datasets_updated_2/validation/verification_logs/official_evidence.json",
+      "SHA256": "5b7cf990d35e7860e6ecc7d7fcc59f50b8314b71f4d25c481c1b0541ec136a73"
+    },
+    {
+      "File": "1datasets/datasets/validation/verification_logs/official_evidence.json",
+      "SHA256": "5b7cf990d35e7860e6ecc7d7fcc59f50b8314b71f4d25c481c1b0541ec136a73"
+    },
+    {
+      "File": "datasets_updated_1/validation/verification_logs/official_evidence.json",
+      "SHA256": "5b7cf990d35e7860e6ecc7d7fcc59f50b8314b71f4d25c481c1b0541ec136a73"
+    },
+    {
+      "File": "datasets_updated_2/validation/verification_logs/official_evidence.json",
+      "SHA256": "5b7cf990d35e7860e6ecc7d7fcc59f50b8314b71f4d25c481c1b0541ec136a73"
+    }
+  ],
+  "ArchivesInspected": [
+    {
+      "Archive": "datasets.zip",
+      "Matches": 0
+    },
+    {
+      "Archive": "datasets_Updated.zip",
+      "Matches": 1
+    },
+    {
+      "Archive": "datasets_updated_2.zip",
+      "Matches": 1
+    },
+    {
+      "Archive": "SatisBank_Phase7_Review_Package.zip",
+      "Matches": 0
+    },
+    {
+      "Archive": "SatisBank_Phase8_Review_Package.zip",
+      "Matches": 0
+    },
+    {
+      "Archive": "SatisBank_Phase9A_Review_Package.zip",
+      "Matches": 0
+    },
+    {
+      "Archive": "database/requirements_audit.zip",
+      "Matches": 0
+    },
+    {
+      "Archive": "database/services_products_phase09.zip",
+      "Matches": 0
+    },
+    {
+      "Archive": "database/services_products_phase10.zip",
+      "Matches": 0
+    },
+    {
+      "Archive": "datasets_updated_2/original/0_New_RawDataset.zip",
+      "Matches": 0
+    },
+    {
+      "Archive": "datasets_updated_2/original/philippine_fintech_app_statistics/archive.zip",
+      "Matches": 0
+    },
+    {
+      "Archive": "datasets_updated_2/original/world_bank/PHL_2021_FINDEX_v02_M_csv.zip",
+      "Matches": 0
+    }
+  ]
+}

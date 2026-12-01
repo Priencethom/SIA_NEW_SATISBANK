@@ -1,0 +1,31 @@
+﻿Check,Status,Details
+Protected input unchanged: datasets\E_Services & products.xlsx,PASS,Original source/audit inputs retain exact bytes
+Protected input unchanged: datasets\06_Backup\Phase_01_Audit\B_Bank master & scope_REFERENCE_BACKUP.xlsx,PASS,Original source/audit inputs retain exact bytes
+Protected input unchanged: datasets\05_Validation_Reports\Phase_02_BSP\PHASE_02_BSP_DATA.xlsx,PASS,Original source/audit inputs retain exact bytes
+Protected input unchanged: datasets\05_Validation_Reports\Phase_02_BSP\PHASE_02_REPORT.md,PASS,Original source/audit inputs retain exact bytes
+All core banks reviewed,PASS,18 rural + 2 cooperative; Producers remains supplemental thrift
+Every bank initially without catalog,PASS,"Priority established from original workbook, not assumed"
+Unique product IDs,PASS,One PRD ID per canonical bank/name key
+No collision with original IDs,PASS,Existing PRD-0001 through PRD-0047 untouched
+Stable ID registry,PASS,Reruns preserve allocated IDs
+All product bank IDs canonical and in scope,PASS,No new bank identities or classification inferred
+Unique canonical bank/name products,PASS,Exact repeats do not create products
+Every claim has provenance,PASS,"URL, preserved bytes, digest, date, locator and exact excerpt/context"
+Claim product links valid,PASS,No orphan product evidence
+All claim source hashes match,PASS,Evidence resolves to immutable downloaded source bytes
+All archived sources match manifest,PASS,No valid downloaded data overwritten
+Unavailable statuses retained,PASS,"Explicit Not Publicly Disclosed / Not Applicable, no invented null-as-zero"
+No product for directory-only five banks,PASS,Identity/regulatory listing alone does not generate a product
+Producers remains thrift,PASS,User-named institution not reclassified rural
+ICCB crop percentages not interest,PASS,Unlabeled/placeholder crop graphics not zero-rate financial facts
+BDA and transfer exceptions held,PASS,No silent conflict reconciliation
+No loan terms mislabeled on deposits,PASS,Deposit placement periods kept separately
+Full bank requirement matrix,PASS,21 banks x 21 requested categories/fields = 441 rows
+Mangaldan opening amount semantics,PASS,Eight source-labelled money fields; no ID/document text mistaken for amounts
+Mangaldan salary documents,PASS,Actual borrower checklist retained
+No invented Mangaldan car checklist,PASS,Borrower/Comaker empty headings are not a document list
+Newsletter excluded from banking products,PASS,Newsletter archive is not a digital banking application; old reserved ID never reused
+FCDU opening amount not ADB or rate,PASS,Opening US$100 distinct from US$200 interest-earning threshold and 0.05% rate
+XLSX CRC,PASS,Saved workbook archive valid
+Workbook data rows reconcile,PASS,Every sheet data row preserved
+No spreadsheet formulas,PASS,"Source strings stored literally, no formula injection"

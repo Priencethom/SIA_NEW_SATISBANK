@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.gmbank.com.ph/loan-details-business-loan/",
+  "Bank_IDs": [
+    "SB-018"
+  ],
+  "Source_Keys": [
+    "P3|SRC-DB11FADC570D"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "8f1cff017852d75e28a500d39ba22130479cd32dd6f544023dd97d6e3c9a45d2"
+  ],
+  "Evidence_ID": "HTTP10-DB11FADC570D604D",
+  "Access_UTC": "2026-11-29T10:28:03.020794+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.gmbank.com.ph/loan-details-business-loan/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-DB11FADC570D604D.html",
+  "Archive_SHA256": "98c523299d1dbf5879fc91c422ed25dee5b39a22e3e96cbc569736d9018d27a0",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-DB11FADC570D604D.txt",
+  "Text_SHA256": "a93b8f2e6cad52d58b01a34572a305e45451828dbb4351d1aad4e8275272f843",
+  "Bytes": 76224,
+  "Text_Characters": 6497,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,266 @@
+[
+  {
+    "Source_ID": "S5-260253888C0A",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-260253888C0A_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"OFBank Visa Debit Card\", \"Rows\": [[\"\", \"\"], [\"Service Charge for falling below the minimum ADB\", \"P0.00\", \"\"], [\"Required Daily Balance to earn interest\", \"P500.00\", \"\"], [\"Interest rate (per annum)\", \"0.05%\", \"\"], [\"Maximum ATM Withdrawal\", \"P50,000.00 \\r\\n(per day)\", \"\"], [\"Interbank transfer fee via InstaPay\", \"P15.00\\r\\n(per transaction)\", \"\"], [\"Dormancy Fee\", \"P0.00\", \"\"], [\"PDIC Insurance\", \"P1,000,000.00\\r\\n(maximum deposit insurance per depositor)\", \"\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-260253888C0A",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-260253888C0A_tables.json / table[1]",
+    "Table_JSON": "{\"Table\": 2, \"Heading\": \"Foreign Exchange Rates\", \"Rows\": [[\"\", \"Buying\", \"Selling\"], [\"USD\", \"63.45\", \"63.95\"], [\"JPY\", \"0.392748\", \"0.407553\"], [\"EUR\", \"68.620894\", \"71.21197\"], [\"GBP\", \"82.018569\", \"85.115532\"], [\"HKD\", \"8.065008\", \"8.658127\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-371199A5958B",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-371199A5958B_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"17. Customer Service\", \"Rows\": [[\"Channel\", \"Details\"], [\"Maya Bank, Inc. Support Page\", \"https://support.mayabank.ph/\"], [\"Help Center\", \"Access the Help Center by logging in to the Maya app, tapping the Menu button on the upper left corner, and tapping ‘Help’.\"], [\"Email\", \"[email protected]\"], [\"Maya Bank Customers Hotline\", \"Maya Bank Customer Service No.: (+632) 884577-88 Domestic Toll-Free Landline: 1-800-1084-57788 Using your Smart number: *788\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-371199A5958B",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-371199A5958B_tables.json / table[1]",
+    "Table_JSON": "{\"Table\": 2, \"Heading\": \"Annex A Table of Interest Rates\", \"Rows\": [[\"Product\", \"Balance Earning Interest\", \"Base Interest Rate p.a.\", \"Boosted Interest Rate p.a.*\"], [\"Maya Savings\", \"PHP 0.01 – PHP 100,000.00\", \"3.5% p.a.\", \"Up to 11.0% p.a.\"], [\"PHP 100,000.01 – PHP 5,000,000.00\", \"3.5% p.a.\", \"0.00% p.a.\"], [\"PHP 5,000,000.01 and above\", \"0.00% p.a.\", \"0.00% p.a.\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-371199A5958B",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-371199A5958B_tables.json / table[2]",
+    "Table_JSON": "{\"Table\": 3, \"Heading\": \"Annex A Table of Interest Rates\", \"Rows\": [[\"Product\", \"Balance Earning Interest\", \"Interest Rate p.a.\"], [\"Personal Goal (per goal account)\", \"PHP 0.01 – PHP 1,000,000.00\", \"4.00%\"], [\"PHP 1,000,000.01 and above\", \"0.00%\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-371199A5958B",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-371199A5958B_tables.json / table[3]",
+    "Table_JSON": "{\"Table\": 4, \"Heading\": \"Annex B Table of Fees and Charges\", \"Rows\": [[\"Fees & Charges\", \"Amount\", \"Remarks\"], [\"Dormancy Fee\", \"Waived*\", \"Charged after five (5) years from last activity\"], [\"Account Closure\", \"Waived*\", \"Charged if the account is closed within 30 days from account opening\"], [\"ADB falls below the minimum required\", \"Waived*\", \"Charged if the account’s ADB falls below the required ADB\"], [\"Bank Statement Generation Coming Soon\", \"Waived*\", \"Charged for requests to generate bank statements\"], [\"Bank Certificate Generation Coming Soon\", \"Waived*\", \"Charged for requests to generate bank certificates\"], [\"Transfer to Maya wallet\", \"Free\", \"Charged for transactions made to Maya wallets\"], [\"Transfer to other Maya Bank Accounts\", \"Free\", \"Charged for transactions made to another Maya Bank account\"], [\"Transfer via InstaPay\", \"PHP 15.00 per transaction\", \"Charged for transactions done via InstaPay\"], [\"Transfer via PESONet\", \"PHP 15.00 per transaction*\", \"Charged for transactions done via PESONet\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-421639C42533",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-421639C42533_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"Your online transactions are covered with the Tonik virtual debit card\", \"Rows\": [[\"Tonik Debit Card\", \"Fees\"], [\"ATM Balance Inquiry\", \"FREE*\"], [\"ATM Withdrawal\", \"FREE*\"], [\"Card Ordering\", \"PHP 300.00\"], [\"\", \"(PHP 200.00 Production Fee + PHP 100.00 Delivery Fee)\", \"(PHP 200.00 Production Fee + PHP 100.00 Delivery Fee)\"], [\"(PHP 200.00 Production Fee + PHP 100.00 Delivery Fee)\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-421639C42533",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-421639C42533_tables.json / table[1]",
+    "Table_JSON": "{\"Table\": 2, \"Heading\": \"Your online transactions are covered with the Tonik virtual debit card\", \"Rows\": [[\"(PHP 200.00 Production Fee + PHP 100.00 Delivery Fee)\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-45FF198AF1E5",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-45FF198AF1E5_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"17. Customer Service\", \"Rows\": [[\"Channel\", \"Details\"], [\"Maya Bank, Inc. Support Page\", \"https://support.mayabank.ph/\"], [\"Help Center\", \"Access the Help Center by logging in to the Maya app, tapping the Menu button on the upper left corner, and tapping ‘Help’.\"], [\"Email\", \"[email protected]\"], [\"Maya Bank Customers Hotline\", \"Maya Bank Customer Service No.: (+632) 884577-88 Domestic Toll-Free Landline: 1-800-1084-57788 Using your Smart number: *788\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-45FF198AF1E5",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-45FF198AF1E5_tables.json / table[1]",
+    "Table_JSON": "{\"Table\": 2, \"Heading\": \"Annex A Table of Interest Rates\", \"Rows\": [[\"Product\", \"Balance Earning Interest\", \"Base Interest Rate p.a.\", \"Boosted Interest Rate p.a.*\"], [\"Maya Savings\", \"PHP 0.01 – PHP 100,000.00\", \"3.5% p.a.\", \"Up to 11.0% p.a.\"], [\"PHP 100,000.01 – PHP 5,000,000.00\", \"3.5% p.a.\", \"0.00% p.a.\"], [\"PHP 5,000,000.01 and above\", \"0.00% p.a.\", \"0.00% p.a.\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-45FF198AF1E5",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-45FF198AF1E5_tables.json / table[2]",
+    "Table_JSON": "{\"Table\": 3, \"Heading\": \"Annex A Table of Interest Rates\", \"Rows\": [[\"Product\", \"Balance Earning Interest\", \"Interest Rate p.a.\"], [\"Personal Goal (per goal account)\", \"PHP 0.01 – PHP 1,000,000.00\", \"4.00%\"], [\"PHP 1,000,000.01 and above\", \"0.00%\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-45FF198AF1E5",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-45FF198AF1E5_tables.json / table[3]",
+    "Table_JSON": "{\"Table\": 4, \"Heading\": \"Annex B Table of Fees and Charges\", \"Rows\": [[\"Fees & Charges\", \"Amount\", \"Remarks\"], [\"Dormancy Fee\", \"Waived*\", \"Charged after five (5) years from last activity\"], [\"Account Closure\", \"Waived*\", \"Charged if the account is closed within 30 days from account opening\"], [\"ADB falls below the minimum required\", \"Waived*\", \"Charged if the account’s ADB falls below the required ADB\"], [\"Bank Statement Generation Coming Soon\", \"Waived*\", \"Charged for requests to generate bank statements\"], [\"Bank Certificate Generation Coming Soon\", \"Waived*\", \"Charged for requests to generate bank certificates\"], [\"Transfer to Maya wallet\", \"Free\", \"Charged for transactions made to Maya wallets\"], [\"Transfer to other Maya Bank Accounts\", \"Free\", \"Charged for transactions made to another Maya Bank account\"], [\"Transfer via InstaPay\", \"PHP 15.00 per transaction\", \"Charged for transactions done via InstaPay\"], [\"Transfer via PESONet\", \"PHP 15.00 per transaction*\", \"Charged for transactions done via PESONet\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-516DD5BEBEB5",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-516DD5BEBEB5_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"As of Fri, November 27, 2026\", \"Rows\": [[\"\", \"Buying\", \"Selling\"], [\"USD\", \"63.45\", \"63.95\"], [\"JPY\", \"0.392748\", \"0.407553\"], [\"EUR\", \"68.620894\", \"71.21197\"], [\"GBP\", \"82.018569\", \"85.115532\"], [\"HKD\", \"8.065008\", \"8.658127\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-5B3B17457691",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-5B3B17457691_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"Deposit Interest Rates\", \"Rows\": [[\"Balance\", \"Rate (per annum)\"], [\"End of Day Balance\", \"0.1% p.a.\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-5B3B17457691",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-5B3B17457691_tables.json / table[1]",
+    "Table_JSON": "{\"Table\": 2, \"Heading\": \"Deposit Interest Rates\", \"Rows\": [[\"Balance\", \"Rate (per annum)\"], [\"End of Day Balance\", \"3.25% p.a.\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-5B3B17457691",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-5B3B17457691_tables.json / table[2]",
+    "Table_JSON": "{\"Table\": 3, \"Heading\": \"Deposit Interest Rates\", \"Rows\": [[\"Balance\", \"Rate (per annum)\", \"Rate (owner + at least 2 participants)\"], [\"End of Day Balance\", \"3.25% p.a.\", \"3.75% p.a.\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-5B3B17457691",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-5B3B17457691_tables.json / table[3]",
+    "Table_JSON": "{\"Table\": 4, \"Heading\": \"Deposit Interest Rates\", \"Rows\": [[\"Term\", \"New Rate effective August 24, 2026 onwards\"], [\"6 months\", \"4% + 1% p.a.**\"], [\"9 months\", \"3.50% + 1% p.a.**\"], [\"12 months\", \"3.50% + 1% p.a.**\"], [\"18 months\", \"3.50% + 1% p.a.**\"], [\"24 months\", \"3.50% + 1% p.a.**\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-5C58D9490F2E",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-5C58D9490F2E_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"Foreign Exchange Rates\", \"Rows\": [[\"\", \"Buying\", \"Selling\"], [\"USD\", \"63.45\", \"63.95\"], [\"JPY\", \"0.392748\", \"0.407553\"], [\"EUR\", \"68.620894\", \"71.21197\"], [\"GBP\", \"82.018569\", \"85.115532\"], [\"HKD\", \"8.065008\", \"8.658127\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-6D8538F7A474",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-6D8538F7A474_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"FAQs\", \"Rows\": [[\"Transaction/Services\", \"OFBank Visa Debit Card\", \"Proprietary\"], [\"OFBank Card Transactions via ATM\"], [\"Interbank Withdrawal\", \"Subject to fees set by other banks\"], [\"Interbank Balance Inquiry\"], [\"Fund Transfer via LANDBANK ATM OFBank to OFBank/LANDBANK\", \"PHP10.00\", \"PHP10.00\"], [\"OFBank to Other Banks\", \"PHP25.00\", \"PHP25.00\"], [\"Fund Transfer via Other Banks’ ATMs OFBank to OFBank/LANDBANK\", \"PHP25.00\", \"PHP25.00\"], [\"OFBank to Other Bank\", \"PHP25.00\", \"PHP25.00\"], [\"Bills Payment\", \"Free\", \"Free\"], [\"International Cash Withdrawal\", \"PHP150.00\", \"N/A\"], [\"International Balance Inquiry\", \"PHP50.00\", \"N/A\"], [\"Other Fees\"], [\"Inactivity Fee\", \"N/A\", \"N/A\"], [\"Card Replacement Fee\", \"PHP150.00\", \"PHP110.00\"], [\"Request for PIN Resetting\", \"Free\", \"Free\"], [\"ONLINE BANKING (FUND TRANSFER)\"], [\"InstaPay\", \"PHP25.00\", \"PHP25.00\"], [\"Transactions via LANDBANK ATM\"], [\"ATM Withdrawal\", \"Free\", \"Free\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-9F01A0ED69CF",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-9F01A0ED69CF_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"CASH-IN\", \"Rows\": [[\"Over-the-counter channel\", \"How to cash-in\"], [\"7-Eleven (CLIQQ)\", \"Generate your payment code in the Tonik App, then pay in cash via the CLIQQ app or kiosk.\"], [\"M Lhuillier, Cebuana Lhuillier, Palawan Express, or LBC\", \"Generate your payment code in the Tonik App, visit your chosen branch before it expires, and complete the required payment form to pay in cash. Keep your receipt, luv!\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-9F01A0ED69CF",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-9F01A0ED69CF_tables.json / table[1]",
+    "Table_JSON": "{\"Table\": 2, \"Heading\": \"CASH-IN\", \"Rows\": [[\"Online channel\", \"How to cash-in\"], [\"PESONet or InstaPay\", \"Use your bank's app to send money directly to your Tonik Account using your account details.\"], [\"Bank & e-wallet channels\", \"Use the available channels in the Tonik App, powered by Xendit.\"], [\"QRPh\", \"In the Tonik App, go to Profile > My QR, save your QR, then scan it using your other bank or e-wallet app.\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-9F01A0ED69CF",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-9F01A0ED69CF_tables.json / table[2]",
+    "Table_JSON": "{\"Table\": 3, \"Heading\": \"CASH-OUT\", \"Rows\": [[\"Options\", \"How it works\"], [\"Transfer to Tonik\", \"Send funds to another Tonik Account via the Tonik app.\"], [\"Transfer to other banks\", \"Send funds to your preferred bank account via the Tonik app.\"], [\"Withdraw via ATM\", \"Use your Tonik Debit Card at any nearby ATM.\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-9F01A0ED69CF",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-9F01A0ED69CF_tables.json / table[3]",
+    "Table_JSON": "{\"Table\": 4, \"Heading\": \"Transaction Fees\", \"Rows\": [[\"Channel\", \"Cash-in\", \"Cash-out\"], [\"InstaPay\", \"varies depending on sending bank\", \"PHP 8.00\"], [\"PESONet\", \"varies depending on sending bank\", \"PHP 8.00\"], [\"Mastercard ATMs (using Tonik Debit Card)\", \"N/A\", \"FREE*\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-A5571FEF1588",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-A5571FEF1588_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"Fees and Charges\", \"Rows\": [[\"Deposit Channels\", \"Transaction Fee (in PHP)\", \"Max. Amount / Transaction 1 (in PHP)\"], [\"InstaPay 1\", \"varies depending on sending bank\", \"varies depending on sending bank\"], [\"PESONet 1\", \"varies depending on sending bank\", \"varies depending on sending bank\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-A5571FEF1588",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-A5571FEF1588_tables.json / table[1]",
+    "Table_JSON": "{\"Table\": 2, \"Heading\": \"Fees and Charges\", \"Rows\": [[\"Withdrawal Channels\", \"Transaction Fee (in PHP) 2\", \"Max. Amount / Transaction (in PHP)\"], [\"Other Tonik Account\", \"FREE\", \"1,000,000.00 3\"], [\"PESONet\", \"8.00\", \"250,000.00 3\"], [\"QRPh InstaPay\", \"8.00\", \"50,000.00\"], [\"QRPh P2M payments\", \"FREE\", \"50,000.00\"], [\"QRPh P2B payments\", \"FREE\", \"50,000.00\"], [\"Non QRPh InstaPay\", \"8.00\", \"50,000.00\"], [\"Mastercard ATMs (local)\", \"varies depending on the acquiring bank 4\", \"varies depending on the acquiring bank up to 50,000 daily\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-A5571FEF1588",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-A5571FEF1588_tables.json / table[2]",
+    "Table_JSON": "{\"Table\": 3, \"Heading\": \"Fees and Charges\", \"Rows\": [[\"Card Payments Transaction Limit\", \"Daily Transaction Limit (in PHP)\"], [\"Virtual Debit Card (for account before submission of ID)\", \"50,000.00\"], [\"Virtual Debit Card (for account after Submission of ID)\", \"250,000.00\"], [\"Physical Debit Card\", \"450,000.00\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-A5571FEF1588",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-A5571FEF1588_tables.json / table[3]",
+    "Table_JSON": "{\"Table\": 4, \"Heading\": \"Fees and Charges\", \"Rows\": [[\"Account Related Charges\", \"Charges (in PHP)\"], [\"Monthly charge for falling below the required ADB\", \"waived\"], [\"Monthly account maintenance charge\", \"waived\"], [\"Monthly dormancy charge\", \"waived\"], [\"Account closure charge\", \"waived\"], [\"Request for a Bank Certificate\", \"waived\"], [\"Debit card issuance charge\", \"300.00\"], [\"Debit card replacement charge\", \"300.00\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-AEA437C8466B",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-AEA437C8466B_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"18. Customer Service\", \"Rows\": [[\"Channel\", \"Details\"], [\"Maya Bank Customers – Hotline\", \"Maya Bank Customer Service No.: (+632) 8845-7700 (Domestic Toll-Free: 1-800-1888-6571);\"], [\"Email\", \"[email protected]\"], [\"Maya Bank Support Web Page\", \"https://www.mayabank.ph/business-deposit/\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-CDDBC16357FD",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-CDDBC16357FD_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"OFBank Regular Debit Card\", \"Rows\": [[\"\", \"\"], [\"Service Charge for falling below the minimum ADB\", \"P0.00\", \"\"], [\"Required Daily Balance to earn interest\", \"P500.00\", \"\"], [\"Interest rate (per annum)\", \"0.05%\", \"\"], [\"Maximum ATM withdrawal\", \"P50,000.00 \\r\\n(per day)\", \"\"], [\"Interbank Transfer fee via Instapay\", \"P15.00 \\r\\n(per transaction)\", \"\"], [\"Dormancy fee\", \"P0.00\", \"\"], [\"PDIC Insurance\", \"P1,000,000.00\\r\\n(maximum deposit insurance per depositor)\", \"\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-CDDBC16357FD",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-CDDBC16357FD_tables.json / table[1]",
+    "Table_JSON": "{\"Table\": 2, \"Heading\": \"Foreign Exchange Rates\", \"Rows\": [[\"\", \"Buying\", \"Selling\"], [\"USD\", \"63.45\", \"63.95\"], [\"JPY\", \"0.392748\", \"0.407553\"], [\"EUR\", \"68.620894\", \"71.21197\"], [\"GBP\", \"82.018569\", \"85.115532\"], [\"HKD\", \"8.065008\", \"8.658127\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-D4A659C31038",
+    "Evidence_Locator": "datasets/02_Raw_Extracted_Data/Phase_05_Digital_Banks/S5-D4A659C31038_tables.json / table[0]",
+    "Table_JSON": "{\"Table\": 1, \"Heading\": \"Example of Loan Waiver\", \"Rows\": [[\"\", \"Amount\"], [\"Outstanding Loan Balance\", \"PHP 40,714.44\"], [\"Amount Waived Breakdown\"], [\"Principal\", \"PHP 35,000.00\"], [\"Interest\", \"PHP 5,714.44\"], [\"Remaining Loan Balance\", \"PHP 0.00\"]]}",
+    "Interpretation": "RAW_EVIDENCE_NOT_CURRENT_VALIDATED_RECORD"
+  },
+  {
+    "Source_ID": "S5-4BAD9D615244",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[1].sectionContent / table[0]",
+    "Table_JSON": "[[\"Payment Schedule\", \"Debit Payment Activity\", \"Debit Source\"], [\"At any time within 15 days before a loan amortization due date\", \"Upon receiving any salary, payroll, and/or pension credit, UnionBank will debit the primary account up to the amount of the loan amortization due, corresponding to partial or full payment of such loan amortization, and remit the amount collected to UnionDigital.\", \"Primary Account\"], [\"On the Due Date\", \"UnionBank will debit the outstanding loan amortization amount due, and remit the amount collected to UnionDigital.\", \"Primary Account\"], [\"Starting from the day after the Due Date\", \"UnionBank will continue to debit outstanding loan amortization amounts and other applicable fees due under Sections 6 & 7, and remit the amount collected to UnionDigital.\", \"Primary Account\"], [\"UnionBank has the right to debit loan amortization amounts due, and remit the amount collected to UnionDigital.\", \"Other Account/s\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  },
+  {
+    "Source_ID": "S5-67CD59A6401A",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[1].tabsWithContent[0].body / table[0]",
+    "Table_JSON": "[[\"Interest Rate P.A\"], [\"Balance Tier\", \"Rate\"], [\"Below P5 Million\", \"3.00%\"], [\"P5 Million and above\", \"3.25%\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  },
+  {
+    "Source_ID": "S5-67CD59A6401A",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[1].tabsWithContent[1].body / table[0]",
+    "Table_JSON": "[[\"Time Deposit Term\", \"Time Deposit Amount\"], [\"Php 1,000 - < Php 1M\", \"Php 1M - < Php 5M\", \"Php 5M - < Php 10M\", \"Php 10M and above\"], [\"30-59 days\", \"3.15%\", \"3.15%\", \"3.15%\", \"3.15%\"], [\"60-89 days\", \"3.10%\", \"3.10%\", \"3.125%\", \"3.125%\"], [\"90-119 days\", \"3.00%\", \"3.00%\", \"3.10%\", \"3.10%\"], [\"120-179 days\", \"2.75%\", \"2.75%\", \"2.80%\", \"2.80%\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  },
+  {
+    "Source_ID": "S5-67CD59A6401A",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[2].tabsWithContent[0].body / table[0]",
+    "Table_JSON": "[[\"Interest Rate P.A\"], [\"Balance Tier\", \"Rate\"], [\"Below P100 Million\", \"1.75%\"], [\"P100 Million and above\", \"2.00%\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  },
+  {
+    "Source_ID": "S5-67CD59A6401A",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[2].tabsWithContent[1].body / table[0]",
+    "Table_JSON": "[[\"Time Deposit Term\", \"Time Deposit Amount\"], [\"Php 10M - < Php 100M\", \"Php 100M and above\"], [\"30-59 days\", \"2.30%\", \"2.35%\"], [\"60-89 days\", \"2.30%\", \"2.35%\"], [\"90-119 days\", \"2.50%\", \"2.55%\"], [\"120-179 days\", \"2.50%\", \"2.55%\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  },
+  {
+    "Source_ID": "S5-67CD59A6401A",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[3].tabsWithContent[0].body / table[0]",
+    "Table_JSON": "[[\"Send Money to\", \"Send Money via\", \"Transfer Fee\", \"Max. Limit per Transaction\", \"Time to Send Money\"], [\"Other UD Accounts\", \"Internal Transfer\", \"FREE\", \"Up to P10Million\", \"Within minutes\"], [\"Other banks and e-wallets\", \"PESONet\", \"FREE\", \"Up to P10Million\", \"Same day (for transfers done before 3:00 PM) OR Next banking day (for transfers after 3:00 PM, on weekends, or on holidays)\"], [\"Other banks and e-wallets\", \"InstaPay\", \"P 10.00\", \"P50,000\", \"Within minutes\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  },
+  {
+    "Source_ID": "S5-67CD59A6401A",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[3].tabsWithContent[1].body / table[0]",
+    "Table_JSON": "[[\"Transaction\", \"Fees\"], [\"Bills Payment\", \"Service fee varies per biller. You will see the fee amount for each biller during the transaction confirmation.\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  },
+  {
+    "Source_ID": "S5-67CD59A6401A",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[4].tabsWithContent[0].body / table[0]",
+    "Table_JSON": "[[\"Agent Name\", \"Minimum Amount per transaction\", \"Maximum Amount per transaction\", \"Transaction Fee\"], [\"Cebuana\", \"Php 1.00\", \"Php 50,000.00\", \"Php 25.00\"], [\"Villarica\", \"Php 1.00\", \"Php 50,000.00\", \"\"], [\"Palawan Pawnshop\", \"Php 10.00\", \"Php 20,000.00\", \"\"], [\"M. Lhuillier\", \"Php 10.00\", \"Php 150,000.00\", \"\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  },
+  {
+    "Source_ID": "S5-67CD59A6401A",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[4].tabsWithContent[0].body / table[1]",
+    "Table_JSON": "[[\"Agent Name\", \"Minimum Amount per transaction\", \"Maximum Amount per transaction\"], [\"Cebuana\", \"Php 1.00\", \"Php 30,000.00\"], [\"Villarica\", \"\", \"Php 50,000.00\"], [\"M. Lhuillier\", \"\", \"Php 50,000.00\"], [\"RD Pawnshop\", \"\", \"Php 20,000.00\"], [\"LBC\", \"\", \"Php 50,000.00\"], [\"Bayad Center\", \"\", \"Php 20,000.00\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  },
+  {
+    "Source_ID": "S5-67CD59A6401A",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[4].tabsWithContent[0].body / table[2]",
+    "Table_JSON": "[[\"Agent Name\", \"Amount\", \"Transaction Fees\"], [\"Cebuana Lhuillier RD Pawnshop Bayad LBC Villarica M.Lhuillier\", \"0.01 - 800 800.01 - 2,000 2,000.01 - 4,000 4,000.01 - 10,000 10,000.01 - 15,000 15,000.01 - 20,000\", \"₱55.00 ₱105.00 ₱145.00 ₱155.00 ₱185.00 ₱225.00\"], [\"LBC Cebuana Lhuillier\", \"20,000.01 - 25,000\", \"₱275.00\"], [\"LBC\", \"25000.01 - 50,000\", \"₱555.00\"], [\"Cebuana Lhuillier\", \"25000.01 - 30,000\", \"₱325.00\"], [\"M.Lhuillier Villarica\", \"20,000.01 - 50,000\", \"1% + ₱25.00\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  },
+  {
+    "Source_ID": "S5-67CD59A6401A",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[5].tabsWithContent[0].body / table[0]",
+    "Table_JSON": "[[\"Type\", \"Fee\"], [\"Interest Rate\", \"7.50% per month\"], [\"Late Payment Fees & Penalties\", \"3% of total outstanding amount due per month\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  },
+  {
+    "Source_ID": "S5-67CD59A6401A",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[5].tabsWithContent[1].body / table[0]",
+    "Table_JSON": "[[\"UD Loan Amount\", \"Fixed\", \"% Based\"], [\"P1,000 to P1,999\", \"P100\", \"10% of loan amount\"], [\"P2,000 to P4,999\", \"P300\", \"10% of loan amount\"], [\"P5,000 to P9,999\", \"P500\", \"10% of loan amount\"], [\"P10,000 to P49,999\", \"P2,000\", \"10% of loan amount\"], [\"P50,000 and up\", \"\", \"10% of loan amount Capped at P10,000\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  },
+  {
+    "Source_ID": "S5-67CD59A6401A",
+    "Evidence_Locator": "$.props.pageProps.pageData.pageContents[5].tabsWithContent[1].body / table[1]",
+    "Table_JSON": "[[\"Type\", \"Fee\"], [\"Interest Rate\", \"29% to 72% per annum\"], [\"Late Payment Fees & Penalties\", \"36% per annum of total outstanding amount due\"], [\"E-Statement Request Fee\", \"PHP 100\"]]",
+    "Interpretation": "RAW_EVIDENCE_PRESERVE_SPANS_IN_ORIGINAL_HTML"
+  }
+]

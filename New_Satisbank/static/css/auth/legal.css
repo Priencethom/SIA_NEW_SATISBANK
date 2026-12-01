@@ -1,0 +1,23 @@
+/* Shared document styling for the Privacy Policy and Terms and Conditions. */
+
+.legal-document {
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.legal-document h3 {
+    font-size: 16px;
+    color: var(--text);
+    margin: 0 0 8px;
+}
+
+.legal-document section+section {
+    margin-top: 26px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+}
+
+.legal-document p {
+    color: var(--muted);
+    margin: 0;
+}

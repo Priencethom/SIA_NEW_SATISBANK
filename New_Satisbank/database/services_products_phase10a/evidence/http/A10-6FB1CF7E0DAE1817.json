@@ -1,0 +1,20 @@
+{
+  "URL": "https://tonikbank.com/faq/tonik-app",
+  "Evidence_ID": "A10-6FB1CF7E0DAE1817",
+  "Access_UTC": "2026-11-29T11:49:50.491731+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://tonikbank.com/faq/tonik-app",
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:05:22 GMT",
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-6FB1CF7E0DAE1817.html",
+  "Archive_SHA256": "7dee7e865618e278c38a5625b64909d7675a22f8e878a1f22009258d54f362e6",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-6FB1CF7E0DAE1817.txt",
+  "Text_SHA256": "a8b2e8244e4781b704d9176b41bc9f212c62d0507ced359f4765eb68e2ad013c",
+  "Bytes": 160600,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 0
+}

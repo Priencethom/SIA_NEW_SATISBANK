@@ -1,0 +1,38 @@
+{
+  "URL": "https://www.mayabank.ph/savings/personal-goals/",
+  "Bank_IDs": [
+    "SB-045"
+  ],
+  "Source_Keys": [
+    "P5|S5-371199A5958B"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "c38571a2bff671bcc454f7557485c35e8d5e0c81c4207d2a22cc6da22efa13b6"
+  ],
+  "Evidence_ID": "A10-371199A5958BA5FA",
+  "Access_UTC": "2026-11-29T10:27:49.500364+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.mayabank.ph/savings/personal-goals/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:27:49 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-371199A5958BA5FA.html",
+  "Archive_SHA256": "7e3a13e6b222d5d550cc452f5799a747db6781cd745919cb860ce27352fc8795",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-371199A5958BA5FA.txt",
+  "Text_SHA256": "8def50f4b43a7ba6865caeb0c8233534d9299bd087287c0b93ce66e0fc2586fa",
+  "Bytes": 257089,
+  "Text_Characters": 52722,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-371199A5958BA5FA",
+  "Original Phase10 URL": "https://www.mayabank.ph/savings/personal-goals/"
+}

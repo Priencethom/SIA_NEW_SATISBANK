@@ -1,0 +1,29 @@
+{
+  "Columns": [
+    "client_type",
+    "rows",
+    "missing_service_quality",
+    "missing_trust_security",
+    "missing_digital_banking",
+    "missing_loyalty"
+  ],
+  "Groups": [
+    [
+      "Existing",
+      130,
+      "0",
+      "0",
+      "35",
+      "0"
+    ],
+    [
+      "Prospective",
+      20,
+      "20",
+      "20",
+      "20",
+      "20"
+    ]
+  ],
+  "NoIndividualRecordsExported": true
+}

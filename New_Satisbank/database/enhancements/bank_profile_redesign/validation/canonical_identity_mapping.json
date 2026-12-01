@@ -1,0 +1,14 @@
+{
+  "original_entries": 43,
+  "displayed": 43,
+  "resolved": 43,
+  "unresolved": 0,
+  "unique_canonical_ids": 43,
+  "source": "Existing bank-master stage_id plus exact bank_id; only RESOLVED aliases; no inferred cross-bank association.",
+  "checks": {
+    "all_original_entries_accounted": true,
+    "no_duplicate_identities": true,
+    "cleaned_dataset_match": true,
+    "phase9a_identity_match": true
+  }
+}

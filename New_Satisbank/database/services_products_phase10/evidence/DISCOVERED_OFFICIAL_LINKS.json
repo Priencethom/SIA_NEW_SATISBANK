@@ -1,0 +1,32 @@
+[
+  {
+    "Product_ID": "PRD-0502",
+    "Bank_ID": "SB-011",
+    "Old_URL": "https://www.cbs.com.ph/Deposit_Products.aspx",
+    "Current_Official_URL": "https://www.cbs.com.ph/personal/deposit_products/savings_accounts/Basic_Deposit.aspx",
+    "Anchor_Text": "Basic Deposit",
+    "Discovered_On": "https://www.cbs.com.ph/business/sme_biz_loan/Domestic_Standby_LoC.aspx",
+    "Evidence_ID": "HTTP10-12E5854903CE4F4C",
+    "Fetch_Result": "HTTP_200_PARSEABLE"
+  },
+  {
+    "Product_ID": "PRD-0512",
+    "Bank_ID": "SB-011",
+    "Old_URL": "https://www.cbs.com.ph/Loan_Products.aspx",
+    "Current_Official_URL": "https://www.cbs.com.ph/personal/loan_products/consumer_loans/Easi_Funds_Salary_Loan.aspx",
+    "Anchor_Text": "Easi-Funds Salary Loan",
+    "Discovered_On": "https://www.cbs.com.ph/business/sme_biz_loan/Domestic_Standby_LoC.aspx",
+    "Evidence_ID": "HTTP10-2AAA006A613BB208",
+    "Fetch_Result": "HTTP_200_PARSEABLE"
+  },
+  {
+    "Product_ID": "PRD-0513",
+    "Bank_ID": "SB-011",
+    "Old_URL": "https://www.cbs.com.ph/Loan_Products.aspx",
+    "Current_Official_URL": "https://www.cbs.com.ph/personal/loan_products/Easi_APDS_Loans.aspx",
+    "Anchor_Text": "Easi-APDS Loan",
+    "Discovered_On": "https://www.cbs.com.ph/business/sme_biz_loan/Domestic_Standby_LoC.aspx",
+    "Evidence_ID": "HTTP10-D8B8A3C586926592",
+    "Fetch_Result": "HTTP_200_PARSEABLE"
+  }
+]

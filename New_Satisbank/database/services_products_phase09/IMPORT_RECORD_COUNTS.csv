@@ -1,0 +1,14 @@
+Table,Live_Baseline_Rows,Proposed_Inserted_Rows,Isolated_After_Rows,Live_After_Rows
+sb_source_files,58,222,280,58
+sb_dataset_registry,57,1,58,57
+sb_import_batches,22,1,23,22
+sb_source_evidence,13,1943,1956,13
+sb_stage_records,3322,1943,5265,3322
+sb_stage_bank_evidence,202,49,251,202
+sb_sp_product_versions,0,517,517,0
+sb_stage_products,116,489,605,116
+sb_stage_rates,362,93,455,362
+sb_stage_fees,96,462,558,96
+sb_stage_service_evidence,1421,194,1615,1421
+sb_sp_import_runs,0,1,1,0
+sb_sp_import_objects,0,5914,5914,0

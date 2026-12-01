@@ -1,0 +1,5 @@
+{
+  "file": "proposed_files/static/js/auth.js",
+  "command": "node --check",
+  "passed": true
+}

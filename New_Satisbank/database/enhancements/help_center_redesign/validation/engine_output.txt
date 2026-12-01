@@ -1,0 +1,23 @@
+test_conflicting_measurement_scales (engine_tests.EngineScenarios.test_conflicting_measurement_scales) ... ok
+test_conflicting_service_claims (engine_tests.EngineScenarios.test_conflicting_service_claims) ... ok
+test_coverage_sensitivity (engine_tests.EngineScenarios.test_coverage_sensitivity) ... ok
+test_current_and_prospective_same_quality (engine_tests.EngineScenarios.test_current_and_prospective_same_quality) ... ok
+test_duplicate_candidate_excluded (engine_tests.EngineScenarios.test_duplicate_candidate_excluded) ... ok
+test_expired_and_unverified_candidates (engine_tests.EngineScenarios.test_expired_and_unverified_candidates) ... ok
+test_financial_comparability (engine_tests.EngineScenarios.test_financial_comparability) ... ok
+test_incomplete_retrieval_blocks_results (engine_tests.EngineScenarios.test_incomplete_retrieval_blocks_results) ... ok
+test_invalid_criterion_value (engine_tests.EngineScenarios.test_invalid_criterion_value) ... ok
+test_minmax_edge_cases (engine_tests.EngineScenarios.test_minmax_edge_cases) ... ok
+test_missing_weights_and_preferences (engine_tests.EngineScenarios.test_missing_weights_and_preferences) ... ok
+test_no_assessable_and_single_criterion (engine_tests.EngineScenarios.test_no_assessable_and_single_criterion) ... ok
+test_no_double_counting (engine_tests.EngineScenarios.test_no_double_counting) ... ok
+test_non_match_and_unknown_distinction (engine_tests.EngineScenarios.test_non_match_and_unknown_distinction) ... ok
+test_partial_match_and_weights (engine_tests.EngineScenarios.test_partial_match_and_weights) ... ok
+test_perfect_supported_match (engine_tests.EngineScenarios.test_perfect_supported_match) ... ok
+test_ties_and_reproducibility (engine_tests.EngineScenarios.test_ties_and_reproducibility) ... ok
+test_unsupported_legacy_and_manual (engine_tests.EngineScenarios.test_unsupported_legacy_and_manual) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.004s
+
+OK

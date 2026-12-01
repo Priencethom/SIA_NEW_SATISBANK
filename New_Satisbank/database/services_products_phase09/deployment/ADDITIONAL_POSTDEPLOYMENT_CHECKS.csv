@@ -1,0 +1,25 @@
+check,result
+"Complete definitions, types/defaults/nullability, constraints, indexes and foreign keys match rehearsal",PASS
+Only the three authorized tables were added,PASS
+Every original row is preserved with identical values and original schemas,PASS
+All 8 users preserved,PASS
+All 2 preferences preserved,PASS
+All 2 saved banks preserved,PASS
+The saved comparison is preserved,PASS
+All 49 canonical bank identities preserved,PASS
+All 17 service categories preserved,PASS
+All 97 foreign-key relationships have zero orphans,PASS
+Exactly 1943 generic staging rows were added,PASS
+Exactly 489 product rows and 517 publication versions were added,PASS
+61 category mappings remain unresolved,PASS
+Seven held fee claims remain excluded,PASS
+"No duplicate, historical or unverified claim entered approved financial staging",PASS
+Publication proofs remain CORROBORATED without invented reviewer/validity metadata,PASS
+All operational tables and release views remain identical,PASS
+Existing application/dataset/previous-backup files remain unchanged,PASS
+All 57 Phase 8 deliverable checksums remain valid,PASS
+"Live repeat import changed no data, schema or audit rows",PASS
+Actual deployed checkpoint rollback restored every original table in isolation,PASS
+Import lock released,PASS
+No disposable integration databases remain,PASS
+Application write barrier released and prior processes resumed,PASS

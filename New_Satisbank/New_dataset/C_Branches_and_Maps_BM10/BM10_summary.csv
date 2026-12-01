@@ -1,0 +1,13 @@
+﻿metric,value,definition
+Total branches,135,Directory rows
+Represented banks,34,Distinct bank IDs
+Master bank registry,49,Inherited coverage registry
+Localities,40,Distinct municipality labels
+Map-ready,71,Approximate pins only
+Unresolved,64,No Records Found
+Map coverage,0.5259259259259259,Share with numeric coordinates
+Phone available,121,Not dial-tested
+Branch hours available,27,Not independently verified in BM10
+Email available,9,Branch email listed
+Validation passed,23,Structural checks only
+Validation failed,0,Structural checks only

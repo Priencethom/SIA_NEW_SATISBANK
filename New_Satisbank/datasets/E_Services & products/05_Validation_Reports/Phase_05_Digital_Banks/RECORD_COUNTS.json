@@ -1,0 +1,20 @@
+{
+  "Read_Me": 12,
+  "Bank_Status": 6,
+  "Bank_Summary": 6,
+  "Products": 32,
+  "Product_Facts": 92,
+  "Regular_Rate_Candidates": 68,
+  "All_Rate_Records": 107,
+  "Promotions_And_History": 39,
+  "Fee_Records": 54,
+  "Service_Availability": 40,
+  "Sources": 101,
+  "Conflicts": 18,
+  "Requirement_Coverage": 90,
+  "Product_Field_Gaps": 114,
+  "Product_ID_Mapping": 35,
+  "Legacy_Product_References": 14,
+  "Published_Tables": 44,
+  "Input_Integrity": 5
+}

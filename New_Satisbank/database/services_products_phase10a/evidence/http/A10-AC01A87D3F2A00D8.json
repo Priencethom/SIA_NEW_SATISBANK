@@ -1,0 +1,38 @@
+{
+  "URL": "https://www.metrobank.com.ph/personal/loans/car-loan",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [
+    "P4|S4-AC01A87D3F2A"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "c13a40043a503ee2c0f0dc4bc30df3427b3b10dc888847f8348cf3e1b70d4833"
+  ],
+  "Evidence_ID": "A10-AC01A87D3F2A00D8",
+  "Access_UTC": "2026-11-29T10:28:17.344091+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/personal/loans/car-loan",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"8zmfo5ks2n2w02\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-AC01A87D3F2A00D8.html",
+  "Archive_SHA256": "d992b55c1eeedaefbf1930e3bdb51ba21b4615dc469d33c722cc439fc5ad11c5",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-AC01A87D3F2A00D8.txt",
+  "Text_SHA256": "62f9c38f628da8c70359e6e8c56a4cbee88418b3f844c4ca57ffd010019b10e1",
+  "Bytes": 134825,
+  "Text_Characters": 49521,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-AC01A87D3F2A00D8",
+  "Original Phase10 URL": "https://www.metrobank.com.ph/personal/loans/car-loan"
+}

@@ -1,0 +1,121 @@
+Bank_ID,Observed_Name,Canonical_Name,Basis,Raw_Ref
+SB-001,ASENSO Rural Bank of Bautista,ASENSO Rural Bank of Bautista,CANONICAL_MASTER,
+SB-001,"Asenso Rural Bank of Bautista, Inc. (formerly Rural Bank of Bautista, Inc.)",ASENSO Rural Bank of Bautista,CANONICAL_MASTER,
+SB-002,Asia United Bank,Asia United Bank,CANONICAL_MASTER,
+SB-002,Asia United Bank Corporation,Asia United Bank,CANONICAL_MASTER,
+SB-003,Banco Sual,Banco Sual,CANONICAL_MASTER,
+SB-003,"Banco Sual (A Rural Bank), Inc.",Banco Sual,CANONICAL_MASTER,
+SB-004,Bank of Commerce,Bank of Commerce,CANONICAL_MASTER,
+SB-005,Bayanihan Bank,Bayanihan Bank,CANONICAL_MASTER,
+SB-005,"Bayanihan Bank, Inc. (Bayanihan Bank, A Rural Bank)",Bayanihan Bank,CANONICAL_MASTER,
+SB-006,BDO Network Bank,BDO Network Bank,CANONICAL_MASTER,
+SB-006,"BDO Network Bank, Inc. (A Rural Bank) — Classified by BSP as Thrift Bank",BDO Network Bank,CANONICAL_MASTER,
+SB-007,BDO Unibank,BDO Unibank,CANONICAL_MASTER,
+SB-007,"BDO Unibank, Inc.",BDO Unibank,CANONICAL_MASTER,
+SB-008,BHF Rural Bank,BHF Rural Bank,CANONICAL_MASTER,
+SB-008,"BHF Rural Bank, Inc. (BHF Bank)",BHF Rural Bank,CANONICAL_MASTER,
+SB-009,BPI,BPI,CANONICAL_MASTER,
+SB-009,Bank of the Philippine Islands,BPI,CANONICAL_MASTER,
+SB-010,Camiling Rural Bank,Camiling Rural Bank,CANONICAL_MASTER,
+SB-010,"Camiling Rural Bank, Inc.",Camiling Rural Bank,CANONICAL_MASTER,
+SB-011,China Bank Savings,China Bank Savings,CANONICAL_MASTER,
+SB-011,"China Bank Savings, Inc.",China Bank Savings,CANONICAL_MASTER,
+SB-012,China Banking Corp.,China Banking Corp.,CANONICAL_MASTER,
+SB-012,China Banking Corporation,China Banking Corp.,CANONICAL_MASTER,
+SB-013,City Savings Bank,City Savings Bank,CANONICAL_MASTER,
+SB-013,"City Savings Bank, Inc.",City Savings Bank,CANONICAL_MASTER,
+SB-014,Citystate Savings Bank,Citystate Savings Bank,CANONICAL_MASTER,
+SB-014,"Citystate Savings Bank, Inc.",Citystate Savings Bank,CANONICAL_MASTER,
+SB-015,CSFirst Bank,CSFirst Bank,CANONICAL_MASTER,
+SB-015,"CSFirst Bank, Inc. - A Rural Bank (formerly CSF Rural Bank of Bayambang, Inc.)",CSFirst Bank,CANONICAL_MASTER,
+SB-016,EastWest Bank,EastWest Bank,CANONICAL_MASTER,
+SB-016,East West Banking Corporation,EastWest Bank,CANONICAL_MASTER,
+SB-017,FICOBank,FICOBank,CANONICAL_MASTER,
+SB-017,"First Isabela Cooperative Bank, Inc. (FICOBank)",FICOBank,CANONICAL_MASTER,
+SB-018,GM Bank,GM Bank,CANONICAL_MASTER,
+SB-018,"GM Bank of Luzon, Inc. (A Rural Bank)",GM Bank,CANONICAL_MASTER,
+SB-019,Ilocos Consolidated Cooperative Bank,Ilocos Consolidated Cooperative Bank,CANONICAL_MASTER,
+SB-019,Ilocos Consolidated Cooperative Bank (ICCB),Ilocos Consolidated Cooperative Bank,CANONICAL_MASTER,
+SB-020,Land Bank of the Philippines,Land Bank of the Philippines,CANONICAL_MASTER,
+SB-021,Malayan Bank,Malayan Bank,CANONICAL_MASTER,
+SB-021,"Malayan Bank Savings and Mortgage Bank, Inc.",Malayan Bank,CANONICAL_MASTER,
+SB-022,Maybank Philippines,Maybank Philippines,CANONICAL_MASTER,
+SB-022,"Maybank Philippines, Incorporated",Maybank Philippines,CANONICAL_MASTER,
+SB-023,Metrobank,Metrobank,CANONICAL_MASTER,
+SB-023,Metropolitan Bank & Trust Company,Metrobank,CANONICAL_MASTER,
+SB-024,Pangasinan Bank,Pangasinan Bank,CANONICAL_MASTER,
+SB-024,"Pangasinan Bank (A Rural Bank), Inc.",Pangasinan Bank,CANONICAL_MASTER,
+SB-025,Philippine Business Bank,Philippine Business Bank,CANONICAL_MASTER,
+SB-025,"Philippine Business Bank, Inc. (A Savings Bank)",Philippine Business Bank,CANONICAL_MASTER,
+SB-026,Philippine National Bank,Philippine National Bank,CANONICAL_MASTER,
+SB-027,Philtrust Bank,Philtrust Bank,CANONICAL_MASTER,
+SB-027,Philippine Trust Company,Philtrust Bank,CANONICAL_MASTER,
+SB-028,Producers Bank,Producers Bank,CANONICAL_MASTER,
+SB-028,Producers Savings Bank Corporation,Producers Bank,CANONICAL_MASTER,
+SB-029,PSBank,PSBank,CANONICAL_MASTER,
+SB-029,Philippine Savings Bank,PSBank,CANONICAL_MASTER,
+SB-030,Queen City Development Bank,Queen City Development Bank,CANONICAL_MASTER,
+SB-030,"Queen City Development Bank, Inc. (Queenbank)",Queen City Development Bank,CANONICAL_MASTER,
+SB-031,RCBC,RCBC,CANONICAL_MASTER,
+SB-031,Rizal Commercial Banking Corporation,RCBC,CANONICAL_MASTER,
+SB-032,Rural Bank of Alaminos,Rural Bank of Alaminos,CANONICAL_MASTER,
+SB-032,"Rural Bank of Alaminos (Pangasinan), Inc.",Rural Bank of Alaminos,CANONICAL_MASTER,
+SB-033,Rural Bank of Anda,Rural Bank of Anda,CANONICAL_MASTER,
+SB-033,"Rural Bank of Anda (Pangasinan), Inc.",Rural Bank of Anda,CANONICAL_MASTER,
+SB-034,Rural Bank of Angeles,Rural Bank of Angeles,CANONICAL_MASTER,
+SB-034,"Rural Bank of Angeles, Inc.",Rural Bank of Angeles,CANONICAL_MASTER,
+SB-035,Rural Bank of Balungao,Rural Bank of Balungao,CANONICAL_MASTER,
+SB-035,"Rural Bank of Balungao (Pangasinan), Inc.",Rural Bank of Balungao,CANONICAL_MASTER,
+SB-036,Rural Bank of Bayambang,Rural Bank of Bayambang,CANONICAL_MASTER,
+SB-036,"Rural Bank of Bayambang (Pangasinan), Inc.",Rural Bank of Bayambang,CANONICAL_MASTER,
+SB-037,Rural Bank of Bolinao,Rural Bank of Bolinao,CANONICAL_MASTER,
+SB-037,"Rural Bank of Bolinao (Pangasinan), Inc.",Rural Bank of Bolinao,CANONICAL_MASTER,
+SB-038,Rural Bank of Central Pangasinan,Rural Bank of Central Pangasinan,CANONICAL_MASTER,
+SB-038,"Rural Bank of Central Pangasinan (Bayambang), Inc.",Rural Bank of Central Pangasinan,CANONICAL_MASTER,
+SB-039,Rural Bank of Mangaldan,Rural Bank of Mangaldan,CANONICAL_MASTER,
+SB-039,"Rural Bank of Mangaldan, Inc. (Bangko Rural ng Mangaldan, Ink.)",Rural Bank of Mangaldan,CANONICAL_MASTER,
+SB-040,Rural Bank of Rosario,Rural Bank of Rosario,CANONICAL_MASTER,
+SB-040,"Rural Bank of Rosario (La Union), Inc.",Rural Bank of Rosario,CANONICAL_MASTER,
+SB-041,Security Bank,Security Bank,CANONICAL_MASTER,
+SB-041,Security Bank Corporation,Security Bank,CANONICAL_MASTER,
+SB-042,Summit Bank,Summit Bank,CANONICAL_MASTER,
+SB-042,"Summit Bank (Rural Bank of Tublay [Benguet], Inc.)",Summit Bank,CANONICAL_MASTER,
+SB-043,UnionBank,UnionBank,CANONICAL_MASTER,
+SB-043,Union Bank of the Philippines,UnionBank,CANONICAL_MASTER,
+SB-044,GoTyme Bank Corporation,GoTyme Bank Corporation,CANONICAL_MASTER,
+SB-045,"Maya Bank, Inc.","Maya Bank, Inc.",CANONICAL_MASTER,
+SB-046,"Overseas Filipino Bank, Inc.","Overseas Filipino Bank, Inc.",CANONICAL_MASTER,
+SB-046,"Overseas Filipino Bank, Inc., A Digital Bank of LANDBANK","Overseas Filipino Bank, Inc.",CANONICAL_MASTER,
+SB-047,"Tonik Digital Bank, Inc.","Tonik Digital Bank, Inc.",CANONICAL_MASTER,
+SB-048,Union Digital Bank,Union Digital Bank,CANONICAL_MASTER,
+SB-048,UnionDigital Bank Inc.,Union Digital Bank,CANONICAL_MASTER,
+SB-049,"UNObank, Inc.","UNObank, Inc.",CANONICAL_MASTER,
+SB-044,GoTyme Bank,GoTyme Bank Corporation,EXISTING_EXPLICIT_BANK_ID_MAPPING,BASE|Newly Collected Raw Data|2
+SB-045,Maya Bank,"Maya Bank, Inc.",EXISTING_EXPLICIT_BANK_ID_MAPPING,BASE|Newly Collected Raw Data|3
+SB-046,OFBank,"Overseas Filipino Bank, Inc.",EXISTING_EXPLICIT_BANK_ID_MAPPING,BASE|Newly Collected Raw Data|4
+SB-047,Tonik Digital Bank,"Tonik Digital Bank, Inc.",EXISTING_EXPLICIT_BANK_ID_MAPPING,BASE|Newly Collected Raw Data|5
+SB-049,UNObank,"UNObank, Inc.",EXISTING_EXPLICIT_BANK_ID_MAPPING,BASE|Newly Collected Raw Data|7
+SB-009,Bank of the Philippine Islands1/,BPI,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|bda_products|2
+SB-031,Rizal Commercial Banking Corp (RCBC Group),RCBC,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|bda_products|5
+SB-005,"Bayanihan Bank, Inc.",Bayanihan Bank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|bda_products|42
+SB-008,BHF Rural Bank Inc,BHF Rural Bank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|bda_products|44
+SB-010,Camiling RB Inc,Camiling Rural Bank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|bda_products|50
+SB-033,RB of Anda (Pangasinan) Inc,Rural Bank of Anda,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|bda_products|94
+SB-035,RB of Balungao (Pangasinan) Inc,Rural Bank of Balungao,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|bda_products|98
+SB-036,RB of Bayambang (Pangasinan) Inc,Rural Bank of Bayambang,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|bda_products|101
+SB-038,RB of Central Pangasinan (Bayambang) Inc,Rural Bank of Central Pangasinan,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|bda_products|104
+SB-039,RB of Mangaldan Inc (Bangko Rural Ng Mangaldan Ink),Rural Bank of Mangaldan,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|bda_products|119
+SB-017,First Isabela Cooperative Bank (FICOBANK),FICOBank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|bda_products|166
+SB-021,"Malayan Savings Bank, Inc.",Malayan Bank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|demand_regulatory_listings|17
+SB-030,"Queen City Development Bank, Inc. or Queenbank, A Thrift Bank",Queen City Development Bank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|demand_regulatory_listings|23
+SB-015,"CSFirst Bank, Inc. -A Rural Bank",CSFirst Bank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|demand_regulatory_listings|57
+SB-042,"Summit Bank (Rural Bank of Tublay, Inc.)",Summit Bank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|demand_regulatory_listings|149
+SB-023,Metropolitan Bank and Trust Company,Metrobank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|transfer_fees|33
+SB-006,"BDO Network Bank, Inc.",BDO Network Bank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|transfer_fees|85
+SB-007,BANCO DE ORO,BDO Unibank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|credit_card_undated_reference|3
+SB-012,CHINABANK,China Banking Corp.,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|credit_card_undated_reference|5
+SB-016,EWB,EastWest Bank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|credit_card_undated_reference|7
+SB-020,LBP,Land Bank of the Philippines,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|credit_card_undated_reference|11
+SB-022,MPI,Maybank Philippines,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|credit_card_undated_reference|12
+SB-026,PNB ABC,Philippine National Bank,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|credit_card_undated_reference|14
+SB-031,RCBC BANKARD,RCBC,EXISTING_EXPLICIT_BANK_ID_MAPPING,P2|credit_card_undated_reference|15

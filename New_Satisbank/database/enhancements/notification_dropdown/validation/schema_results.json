@@ -1,0 +1,13 @@
+{
+  "passed": 7,
+  "failed": 0,
+  "checks": {
+    "schema owner matches signed user ID": true,
+    "schema zero historical backfill": true,
+    "schema primary unique and paging indexes": true,
+    "welcome unique per account": true,
+    "schema foreign key protects ownership": true,
+    "schema read state timestamp constraint": true,
+    "proposed rollback drops only disposable table": true
+  }
+}

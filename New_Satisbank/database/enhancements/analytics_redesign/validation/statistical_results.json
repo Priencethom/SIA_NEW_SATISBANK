@@ -1,0 +1,347 @@
+{
+  "passed": 75,
+  "failed": 0,
+  "checks": {
+    "N five": true,
+    "mean three": true,
+    "median three": true,
+    "sample SD square root of 2.5": true,
+    "minimum one and maximum five": true,
+    "even median uses two central observations": true,
+    "one observation SD unavailable": true,
+    "empty measurements unavailable": true,
+    "invalid finite boolean and missing numbers excluded": true,
+    "integer rating frequencies exact": true,
+    "integer histogram percentages total 100": true,
+    "decimal histogram boundaries exact without rounding": true,
+    "decimal histogram preserves all observations": true,
+    "all eligible respondent count nine": true,
+    "existing prospective unknown counts seven one one": true,
+    "unknown classification included in denominator": true,
+    "prospective and unknown excluded from actual ratings": true,
+    "missing and out of range actual values excluded": true,
+    "overall explicit instead of four dimension average": true,
+    "five satisfaction dimensions remain present": true,
+    "bank summary all represented eligible banks": true,
+    "bank samples calculated independently": true,
+    "prospective only has no actual satisfaction": true,
+    "mixed instrument suppresses pooled statistics": true,
+    "mixed scales suppress pooled statistics": true,
+    "missing rating object handled": true,
+    "unknown source count N A not zero": true,
+    "confirmed empty source count zero": true,
+    "missing source statistics N A": true,
+    "future genuine contract eligible only explicit approved research": true,
+    "eligibility rejects research_release": true,
+    "eligibility rejects consent_status": true,
+    "eligibility rejects evidence_status": true,
+    "eligibility rejects valid_until": true,
+    "eligibility rejects data_class": true,
+    "eligibility rejects source_url": true,
+    "eligibility rejects record_type": true,
+    "eligibility rejects data_label": true,
+    "eligibility rejects evidence_scope": true,
+    "genuine record never included by demo contract": true,
+    "explicit labelled demo allowed only demo mode": true,
+    "exact duplicates counted once": true,
+    "conflicting duplicate excluded entirely": true,
+    "missing source identity excluded": true,
+    "bank service respondent year combination": true,
+    "supported year filters observations": true,
+    "unsupported survey service withheld and explained": true,
+    "eligible reviews count includes missing rating": true,
+    "classified denominator six": true,
+    "sentiment three two one counts": true,
+    "sentiment independent from star rating": true,
+    "sentiment percent denominator classified only": true,
+    "unclassified not neutral": true,
+    "app rating mean and invalid exclusion": true,
+    "actual review collection period": true,
+    "undocumented sentiment remains unclassified": true,
+    "review respondent and unsupported service retain actual scope": true,
+    "service usage and preference counts independent": true,
+    "multi response denominator all eligible respondents": true,
+    "service experience only valid observations": true,
+    "incomparable service periods withheld": true,
+    "BSP values units geographic scope preserved": true,
+    "BSP two plus years create line": true,
+    "single BSP observation never creates trend": true,
+    "BSP incompatible units never merged": true,
+    "conflicting same year BSP values suppress trend": true,
+    "BSP official host required": true,
+    "BSP year spacing chronological not index spaced": true,
+    "populated controller distinct research banks two": true,
+    "populated controller deterministic strengths": true,
+    "populated controller no raw private observations rendered": true,
+    "source selection excludes survey": true,
+    "BSP unsupported filters retain official scope": true,
+    "unselected sources do not add irrelevant filter warnings": true,
+    "supported combination updates actual controller N and mean": true
+  },
+  "actual_fixture_results": {
+    "independent_fixture": {
+      "n": 5,
+      "mean": 3.0,
+      "median": 3.0,
+      "sd": 1.5811388300841898,
+      "minimum": 1.0,
+      "maximum": 5.0
+    },
+    "survey": {
+      "count": 9,
+      "statistics": [
+        {
+          "n": 5,
+          "mean": 3.0,
+          "median": 3.0,
+          "sd": 1.5811388300841898,
+          "minimum": 1.0,
+          "maximum": 5.0,
+          "key": "overall_satisfaction",
+          "label": "Overall Customer Satisfaction"
+        },
+        {
+          "n": 5,
+          "mean": 4.0,
+          "median": 4.0,
+          "sd": 0.0,
+          "minimum": 4.0,
+          "maximum": 4.0,
+          "key": "service_quality",
+          "label": "Service Quality"
+        },
+        {
+          "n": 5,
+          "mean": 5.0,
+          "median": 5.0,
+          "sd": 0.0,
+          "minimum": 5.0,
+          "maximum": 5.0,
+          "key": "trust_security",
+          "label": "Trust"
+        },
+        {
+          "n": 5,
+          "mean": 2.0,
+          "median": 2.0,
+          "sd": 0.0,
+          "minimum": 2.0,
+          "maximum": 2.0,
+          "key": "digital_banking",
+          "label": "Digital Banking"
+        },
+        {
+          "n": 5,
+          "mean": 3.0,
+          "median": 3.0,
+          "sd": 0.0,
+          "minimum": 3.0,
+          "maximum": 3.0,
+          "key": "loyalty",
+          "label": "Customer Loyalty"
+        }
+      ],
+      "respondents": [
+        {
+          "label": "Existing",
+          "count": 7,
+          "percent": 77.77777777777777,
+          "offset": 0
+        },
+        {
+          "label": "Prospective",
+          "count": 1,
+          "percent": 11.11111111111111,
+          "offset": 77.77777777777777
+        },
+        {
+          "label": "Unknown",
+          "count": 1,
+          "percent": 11.11111111111111,
+          "offset": 88.88888888888889
+        }
+      ],
+      "distribution": [
+        {
+          "label": "1",
+          "count": 1,
+          "percent": 20.0,
+          "height": 100.0
+        },
+        {
+          "label": "2",
+          "count": 1,
+          "percent": 20.0,
+          "height": 100.0
+        },
+        {
+          "label": "3",
+          "count": 1,
+          "percent": 20.0,
+          "height": 100.0
+        },
+        {
+          "label": "4",
+          "count": 1,
+          "percent": 20.0,
+          "height": 100.0
+        },
+        {
+          "label": "5",
+          "count": 1,
+          "percent": 20.0,
+          "height": 100.0
+        }
+      ]
+    },
+    "reviews": {
+      "count": 8,
+      "apps": [
+        {
+          "bank_id": "SB-001",
+          "name": "Fictional A",
+          "app": "Fictional App A",
+          "count": 4,
+          "rating": 2.5,
+          "low": "1",
+          "high": "5",
+          "valid_n": 4,
+          "distribution": [
+            {
+              "label": "1",
+              "count": 1,
+              "percent": 25.0,
+              "height": 100.0
+            },
+            {
+              "label": "2",
+              "count": 1,
+              "percent": 25.0,
+              "height": 100.0
+            },
+            {
+              "label": "3",
+              "count": 1,
+              "percent": 25.0,
+              "height": 100.0
+            },
+            {
+              "label": "4",
+              "count": 1,
+              "percent": 25.0,
+              "height": 100.0
+            },
+            {
+              "label": "5",
+              "count": 0,
+              "percent": 0.0,
+              "height": 0.0
+            }
+          ],
+          "period_start": "2025-06-01",
+          "period_end": "2025-06-04",
+          "sources": [
+            "https://example.invalid/fictional-research"
+          ]
+        },
+        {
+          "bank_id": "SB-002",
+          "name": "Fictional B",
+          "app": "Fictional App B",
+          "count": 4,
+          "rating": 5.0,
+          "low": "1",
+          "high": "5",
+          "valid_n": 2,
+          "distribution": [
+            {
+              "label": "1",
+              "count": 0,
+              "percent": 0.0,
+              "height": 0.0
+            },
+            {
+              "label": "2",
+              "count": 0,
+              "percent": 0.0,
+              "height": 0.0
+            },
+            {
+              "label": "3",
+              "count": 0,
+              "percent": 0.0,
+              "height": 0.0
+            },
+            {
+              "label": "4",
+              "count": 0,
+              "percent": 0.0,
+              "height": 0.0
+            },
+            {
+              "label": "5",
+              "count": 2,
+              "percent": 100.0,
+              "height": 100.0
+            }
+          ],
+          "period_start": "2025-06-05",
+          "period_end": "2025-06-08",
+          "sources": [
+            "https://example.invalid/fictional-research"
+          ]
+        }
+      ],
+      "sentiment": [
+        {
+          "label": "Positive",
+          "count": 3,
+          "percent": 50.0
+        },
+        {
+          "label": "Neutral",
+          "count": 2,
+          "percent": 33.333333333333336
+        },
+        {
+          "label": "Negative",
+          "count": 1,
+          "percent": 16.666666666666668
+        }
+      ],
+      "classified": 6,
+      "unclassified": 2,
+      "methods": [
+        "Fictional pre-approved test labels"
+      ],
+      "app_count": 2,
+      "period_start": "2025-06-01",
+      "period_end": "2025-06-08"
+    },
+    "services": [
+      {
+        "id": "SVC_SAVINGS",
+        "name": "Savings Accounts",
+        "used": 5,
+        "preferred": 5,
+        "usage_percent": 55.55555555555556,
+        "preference_percent": 55.55555555555556,
+        "rating": 3.0,
+        "n": 5,
+        "high": "5"
+      },
+      {
+        "id": "SVC_CHECKING",
+        "name": "Checking Accounts",
+        "used": 2,
+        "preferred": 1,
+        "usage_percent": 22.22222222222222,
+        "preference_percent": 11.11111111111111,
+        "rating": 4.0,
+        "n": 2,
+        "high": "5"
+      }
+    ]
+  },
+  "independent_expected": "Mean 3; median 3; sample SD sqrt(10/(5-1)) = sqrt(2.5); valid N 5; sentiment [3,2,1] / 6; unclassified 2."
+}

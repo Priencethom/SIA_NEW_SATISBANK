@@ -1,0 +1,261 @@
+{
+  "passed": 43,
+  "failed": 0,
+  "results": [
+    {
+      "check": "All364 record decisions preserved with genuine approvals blank",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Exact manifest contains206 supported scopes only",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Maximum release scopes match accepted candidates and separate Maya date",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Blank actual approvals produce zero connected release records",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Complete isolated decision fixture produces exact planned scopes",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Missing Maya date decision holds Maya rate while preserving other five rates",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Unapproved category blocks only dependent products/services",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Approved leaf without approved bank does not enter release graph",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Approval validation rejects Reviewer Identity=None",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Approval validation rejects Actual Verification Date=None",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Approval validation rejects Actual Verification Date=2026-11-30",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Approval validation rejects Approved Valid Until=None",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Approval validation rejects Approved Valid Until=2026-11-28",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Real approval parser rejects fictional reviewer identity",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Unsupported fee approval refused rather than zero-filled",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "No fee or unresolved mapping is in manifest",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Edited proposed values cannot be approved under original manifest",
+      "result": "PASS",
+      "detail": {
+        "error_type": "ValueError",
+        "code": null
+      }
+    },
+    {
+      "check": "Live-target mutation guard refuses apply before any write",
+      "result": "PASS",
+      "detail": {
+        "error_type": "PermissionError",
+        "code": null
+      }
+    },
+    {
+      "check": "Fresh protected current checkpoint restores all46 objects exactly",
+      "result": "PASS",
+      "detail": {
+        "objects": 46
+      }
+    },
+    {
+      "check": "Injected mid-release failure rolls back all operations",
+      "result": "PASS",
+      "detail": {
+        "error_type": "RuntimeError",
+        "code": null
+      }
+    },
+    {
+      "check": "Injected failure preserves all original records and schema",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native operational counts34/34/54/33/6 and zero fees",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Public views expose exact supported bank/product/service/rate counts",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All user/demo/raw/financial/history/audit tables unchanged",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No schema definition changed",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All49 bank identities and17 categories remain",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Only161 new scoped evidence rows become VERIFIED inside isolated test",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Every new evidence row is explicitly marked isolated rehearsal",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All40 product/version category proposals applied only to typed links",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Four classifications updated and other canonical columns preserved",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Maya operational date correction does not overwrite imported stored date",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Repeated exact package creates no duplicate rows",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All97 native foreign keys have zero orphan rows",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Real retrieval reads54products6rates and zero verified fees",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Savings and time deposits are not falsely normalized across banks",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Rollback refuses changed owned row",
+      "result": "PASS",
+      "detail": {
+        "error_type": "RuntimeError",
+        "code": null
+      }
+    },
+    {
+      "check": "Refused edited-row rollback is atomic",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Rollback refuses later dependent record",
+      "result": "PASS",
+      "detail": {
+        "error_type": "IntegrityError",
+        "code": 1451
+      }
+    },
+    {
+      "check": "Refused dependency rollback preserves all records",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Row before-images and decisions protected in DPAPI ledger",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Safe rollback restores all46 object fingerprints and prior histories exactly",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Live records/schema/views still match protected Stage1 baseline",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All97 live FK relationships remain orphan-free",
+      "result": "PASS",
+      "detail": null
+    }
+  ],
+  "manifest_sha256": "1de18b2707ae03fc7217ea6bca2bb3fd70cfa902f6eefaa6a69e6529fa7baf6e",
+  "scope": "Isolated native current-checkpoint restore and record-specific release/rollback; actual owner approvals remain blank; no live writes"
+}

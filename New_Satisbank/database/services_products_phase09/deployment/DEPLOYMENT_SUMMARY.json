@@ -1,0 +1,58 @@
+{
+  "phase": 9,
+  "status": "DEPLOYED_AND_VALIDATED",
+  "database": "satisbank_new",
+  "run_id": 1,
+  "started": "2026-11-29 17:56:29 Asia/Taipei",
+  "finished": "2026-11-29 17:58:03 Asia/Taipei",
+  "new_tables": [
+    "sb_sp_import_runs",
+    "sb_sp_import_objects",
+    "sb_sp_product_versions"
+  ],
+  "stage_records_added": 1943,
+  "new_products": 489,
+  "reused_product_identities": 28,
+  "publication_versions": 517,
+  "rate_records_added": 93,
+  "fee_balance_records_added": 462,
+  "owned_insertions": 5914,
+  "ownership_ledger_rows": 5914,
+  "predeployment_checks_passed": 26,
+  "predeployment_integration_tests_passed": 72,
+  "postdeployment_integration_tests_passed": 72,
+  "additional_postdeployment_checks_passed": 24,
+  "failed_checks": 0,
+  "foreign_key_relationships_checked": 97,
+  "foreign_key_orphans": 0,
+  "unresolved_category_mappings": 61,
+  "bank_classification_conflicts": 4,
+  "protected_counts": {
+    "users": 8,
+    "user_preferences": 2,
+    "sb_saved_banks": 2,
+    "sb_saved_comparisons": 1,
+    "sb_bank_identities": 49,
+    "sb_service_categories": 17
+  },
+  "pre_checkpoint": {
+    "role": "selected_pre_deployment",
+    "baseline_file": "database/services_products_phase09/validation/pre_deployment_20261129T095523Z_f198177a.json",
+    "baseline_sha256": "9ce277f2b8b90d7e597bcf96b44cf26b6e033b4b1f278b55a1f84f31831fe30e",
+    "backup": ".local-backups/services_products_phase09/pre_deployment_20261129T095523Z_f198177a.dpapi",
+    "backup_sha256": "9894b4eb754528e9cfd2bcef1f1b41e6ebb50343cf63ad246aa8c3afa71d4f44",
+    "captured_utc": "2026-11-29T09:55:23.987980+00:00"
+  },
+  "post_checkpoint": {
+    "role": "post_deployment",
+    "baseline_file": "database/services_products_phase09/validation/pre_deployment_20261129T095650Z_16e01f87.json",
+    "baseline_sha256": "f4aa72a24b8d4ecc21d08033b1fa8cf6dcb61ef600d306c54dfca5af8896b97e",
+    "backup": ".local-backups/services_products_phase09/pre_deployment_20261129T095650Z_16e01f87.dpapi",
+    "backup_sha256": "df4a34be58f9a838ba2f19309f681ec88049f29daeb1189249169df8f2590f24",
+    "captured_utc": "2026-11-29T09:56:51.183365+00:00"
+  },
+  "rollback_actual_copy_tested": true,
+  "application_files_changed": false,
+  "operational_tables_or_release_views_changed": false,
+  "phase10_started": false
+}

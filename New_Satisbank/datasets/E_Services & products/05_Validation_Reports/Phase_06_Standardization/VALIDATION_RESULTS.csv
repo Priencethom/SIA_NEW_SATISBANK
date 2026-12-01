@@ -1,0 +1,50 @@
+Test,Result,Detail
+Canonical49banks,PASS,Existing IDs only
+Unique product identifiers,PASS,"Catalog versions collapsed by existing ID, originals retained"
+Prior registry reservations unchanged,PASS,No previous product ID/key reassignment
+Seven identity additions above prior maximum,PASS,Evidence-backed AUB/RCBC/Security identities and two Metrobank child products
+All product bank references valid,PASS,No fabricated banks
+All claim bank/product references valid,PASS,No cross-bank product assignment
+Claim IDs unique,PASS,No ID collision across phases
+Source keys unique,PASS,Phase namespaces preserve repeated capture IDs
+All claims have source/raw references,PASS,Source and immutable input-row links
+Every raw-row checksum matches,PASS,Raw JSON values unchanged after capture
+Original335rate cohort reconciled,PASS,Original NotMapped count reproduced
+Original64fee cohort reconciled,PASS,Original NotMapped count reproduced
+Mapping arithmetic: Original Interest Rates,PASS,New mapped plus unresolved equals original cohort; withdrawn links reported separately
+Mapping arithmetic: Original Fees and Balances,PASS,New mapped plus unresolved equals original cohort; withdrawn links reported separately
+No mapping upgrades financial verification,PASS,Identity evidence does not verify amounts
+No category-only loan guessed to product,PASS,All69originalrowsarecategorydisclosures; named research loans retain IDs separately
+BSP issuer/rail scopes not forced to products,PASS,Named BDA links live in service evidence; generic issuer/rail fees remain bank-scoped
+Unspecified mappings remain unassigned,PASS,No match from classification or similarity
+Canonical names and classifications consistent,PASS,Master source used uniformly
+Not applicable never zeroed,PASS,Explicit N/A retained separately
+Simple percentage parsing precise,PASS,Published0.0625not rounded/converted
+Composite financial schedules retained,PASS,No first-number extraction from composite text
+No currency conversion,PASS,ISO codes only; unknown/multiple denominations remain blank
+ExplicitUSDamount overrides genericPHPcolumn,PASS,USD2000/10000denominations preserved; no currency conversion or amount selection
+Originalloan categories remain distinct,PASS,Different category disclosures not collapsed as duplicate missing values
+Monthly loan rate not annualized,PASS,Maya0.83monthlyaddon preserved
+UNOexpiredbonus historical,PASS,Oct31expiry excluded from source-verified view
+Maya goals marginalpromo remains scoped,PASS,No whole-balance8% conversion
+Securityundatedversions quarantined,PASS,"Identity linked, competing indicative rates not selected"
+All conflicting values have group,PASS,Visible conflict register linkage
+BPI different currency rates not conflated,PASS,Same official tables explicitly denominate the respective balance columns
+Metrobank distinct named product minima,PASS,"PHP25000vsPHP10000isproductscope,notoneconflictingminimum"
+LANDBANK minima remain tenor specific,PASS,No universal amount selected from different placement brackets
+Duplicates reference retained canonical rows,PASS,No deletion or chained duplicate references
+Duplicatefinancialcontexts identical,PASS,Different customer/channel/temporal scopes are not collapsed as duplicate values
+Status views exactly partition unique claims,PASS,No dropped/unclassified claims
+Sourceverified excludes conflicts/history/duplicates,PASS,"Research disclosure view, not offer guarantee"
+Sourceverified has no failed primarycapture,PASS,Partial browser captures explicitly identified
+Every claim finalized in transformation audit,PASS,"Includes final scope, status, duplicates and conflicts"
+Original values preserved: Interest Rates,PASS,Exact original scalar/text values retained
+Original values preserved: Fees and Balances,PASS,Exact original scalar/text values retained
+Archived source byte hashes,PASS,544 source entries checked; mismatches:[]
+All prior inputs preserved,PASS,2070 input files hashed
+Originalworkbookbackup verified,PASS,Byte-identical protected source copy
+UTF8CSVcomplete round-trip,PASS,32 CSVfiles; []
+WorkbookZIPCRC,PASS,All XLSXmembersreadable
+All workbook tables present,PASS,Every normalized/raw/audit view
+Every Excelcell matches normalized JSON,PASS,"No lost values, Unicode corruption or truncation; []"
+Workbook has no executable formulas,PASS,All source strings literal

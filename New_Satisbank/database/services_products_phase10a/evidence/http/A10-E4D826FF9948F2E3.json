@@ -1,0 +1,38 @@
+{
+  "URL": "https://www.bpi.com.ph/sme-banking/loans/sme-credit-line",
+  "Bank_IDs": [
+    "SB-009"
+  ],
+  "Source_Keys": [
+    "P4|S4-E4D826FF9948"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "c76aeb90949829b10f47678a382e9c7db1f7341514826521c3446b4e518afbc3"
+  ],
+  "Evidence_ID": "A10-E4D826FF9948F2E3",
+  "Access_UTC": "2026-11-29T10:28:27.183660+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bpi.com.ph/sme-banking/loans/sme-credit-line",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 03:18:18 GMT",
+  "HTTP_ETag": "\"3cb2f-66161beaad0f0\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-E4D826FF9948F2E3.html",
+  "Archive_SHA256": "c76aeb90949829b10f47678a382e9c7db1f7341514826521c3446b4e518afbc3",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-E4D826FF9948F2E3.txt",
+  "Text_SHA256": "21301badcb2ae42fb0d71cf21c0556d11424e4e327567186a96e63af565f3fb1",
+  "Bytes": 248623,
+  "Text_Characters": 8490,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-E4D826FF9948F2E3",
+  "Original Phase10 URL": "https://www.bpi.com.ph/sme-banking/loans/sme-credit-line"
+}

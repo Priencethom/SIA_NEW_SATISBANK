@@ -1,0 +1,20 @@
+{
+  "URL": "https://tonikbank.com/fees-and-charges/",
+  "Evidence_ID": "A10-C5920EE5EBBD166E",
+  "Access_UTC": "2026-11-29T11:49:50.492275+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://tonikbank.com/fees-and-charges",
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:30:37 GMT",
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-C5920EE5EBBD166E.html",
+  "Archive_SHA256": "89aff6788e8ba139d0fb41f3d5e21dba23ceec3c58646f1351bd0820e868a55f",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-C5920EE5EBBD166E.txt",
+  "Text_SHA256": "434b99bc897d8a2cbf9a3132e50475843775934b939de74adb204307841f11c4",
+  "Bytes": 51265,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 0
+}

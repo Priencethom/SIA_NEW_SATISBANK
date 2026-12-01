@@ -1,0 +1,109 @@
+[
+  {
+    "Source_ID": "S5-FAQ-1ACB3D94F0",
+    "Bank_ID": "SB-044",
+    "Requested_URL": "https://www.gotyme.com.ph/api/1/services/help-center.json",
+    "Public_Page_URL": "https://www.gotyme.com.ph/help/goalsave/how-to-start-saving-with-goalsave",
+    "Method": "POST_READ_ONLY_PUBLIC_HELP_LOOKUP",
+    "Request_Body": {
+      "topicUrl": "/help/goalsave/how-to-start-saving-with-goalsave",
+      "size": 20
+    },
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "File": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-FAQ-1ACB3D94F0.json",
+    "SHA256": "5656762170bf13cbedebfbe30d0c8af8196e67c9746cd530b3f9508f29e83f01",
+    "Bytes": 28102,
+    "Status": "ARCHIVED_PUBLIC_JSON"
+  },
+  {
+    "Source_ID": "S5-FAQ-C6A80B7652",
+    "Bank_ID": "SB-044",
+    "Requested_URL": "https://www.gotyme.com.ph/api/1/services/help-center.json",
+    "Public_Page_URL": "https://www.gotyme.com.ph/help/send-transfer/fees-free-transfers",
+    "Method": "POST_READ_ONLY_PUBLIC_HELP_LOOKUP",
+    "Request_Body": {
+      "topicUrl": "/help/send-transfer/fees-free-transfers",
+      "size": 20
+    },
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "File": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-FAQ-C6A80B7652.json",
+    "SHA256": "4a3165be200307927d76b77cdbb149ef7ca04ee2cddc8aacb6f5b615e3283083",
+    "Bytes": 27105,
+    "Status": "ARCHIVED_PUBLIC_JSON"
+  },
+  {
+    "Source_ID": "S5-FAQ-2DE5095F3A",
+    "Bank_ID": "SB-044",
+    "Requested_URL": "https://www.gotyme.com.ph/api/1/services/help-center.json",
+    "Public_Page_URL": "https://www.gotyme.com.ph/help/your-account/opening-a-gotyme-bank-account",
+    "Method": "POST_READ_ONLY_PUBLIC_HELP_LOOKUP",
+    "Request_Body": {
+      "topicUrl": "/help/your-account/opening-a-gotyme-bank-account",
+      "size": 20
+    },
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "File": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-FAQ-2DE5095F3A.json",
+    "SHA256": "9f3f595e74efe026b67516f67d89576c51b383b2b4e0e4e5d53b8f9ee8fd770d",
+    "Bytes": 42071,
+    "Status": "ARCHIVED_PUBLIC_JSON"
+  },
+  {
+    "Source_ID": "S5-FAQ-572A334D28",
+    "Bank_ID": "SB-044",
+    "Requested_URL": "https://www.gotyme.com.ph/api/1/services/help-center.json",
+    "Public_Page_URL": "https://www.gotyme.com.ph/help/your-account/opening-a-gotyme-bank-account-for-foreign-nationals",
+    "Method": "POST_READ_ONLY_PUBLIC_HELP_LOOKUP",
+    "Request_Body": {
+      "topicUrl": "/help/your-account/opening-a-gotyme-bank-account-for-foreign-nationals",
+      "size": 20
+    },
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "File": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-FAQ-572A334D28.json",
+    "SHA256": "249b6416684e16ea161611e0b3c566fd028a5593329cc3409d945bd2ed94b837",
+    "Bytes": 42071,
+    "Status": "ARCHIVED_PUBLIC_JSON"
+  },
+  {
+    "Source_ID": "S5-FAQ-926B368A11",
+    "Bank_ID": "SB-044",
+    "Requested_URL": "https://www.gotyme.com.ph/api/1/services/help-center.json",
+    "Public_Page_URL": "https://www.gotyme.com.ph/help/moretyme/how-moretyme-works",
+    "Method": "POST_READ_ONLY_PUBLIC_HELP_LOOKUP",
+    "Request_Body": {
+      "topicUrl": "/help/moretyme/how-moretyme-works",
+      "size": 20
+    },
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "File": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-FAQ-926B368A11.json",
+    "SHA256": "7be4e3b961067fe1e7fb6eadd11699af12b9f91f29c8eee27b9816042a208a8a",
+    "Bytes": 33876,
+    "Status": "ARCHIVED_PUBLIC_JSON"
+  },
+  {
+    "Source_ID": "S5-FAQ-F5D0970DE7",
+    "Bank_ID": "SB-044",
+    "Requested_URL": "https://www.gotyme.com.ph/api/1/services/help-center.json",
+    "Public_Page_URL": "https://www.gotyme.com.ph/help/multi-currency-time-deposit/understanding-multi-currency-time-deposit",
+    "Method": "POST_READ_ONLY_PUBLIC_HELP_LOOKUP",
+    "Request_Body": {
+      "topicUrl": "/help/multi-currency-time-deposit/understanding-multi-currency-time-deposit",
+      "size": 20
+    },
+    "Access_Date": "2026-11-29",
+    "HTTP_Status": 200,
+    "File": "datasets/01_Official_Sources/Phase_05_Digital_Banks/S5-FAQ-F5D0970DE7.json",
+    "SHA256": "63719557d3b9c0d96f601d62b09f386a9bc492f9743cfcb218b15278b5ad919e",
+    "Bytes": 26909,
+    "Status": "ARCHIVED_PUBLIC_JSON"
+  }
+]

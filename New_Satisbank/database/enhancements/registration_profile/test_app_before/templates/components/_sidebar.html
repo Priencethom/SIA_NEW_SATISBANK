@@ -1,0 +1,196 @@
+<div class="sidebar">
+
+    <!-- Logo -->
+    <div class="logo-container">
+        <img
+            src="{{ url_for('static', filename='images/logo2.png') }}"
+            alt="DeFaketive logo"
+            class="logo-image"
+        >
+    </div>
+
+    <nav class="nav-menu">
+
+        <!-- Dashboard -->
+        <a
+            href="{{ url_for('dashboard') }}"
+            class="nav-item {% if request.endpoint == 'dashboard' %}active{% endif %}"
+        >
+            <i class="ri-home-5-line"></i>
+            <span>Dashboard</span>
+        </a>
+
+
+        <!-- Comparison -->
+        <a
+            href="{{ url_for('comparison') }}"
+            class="nav-item {% if request.endpoint == 'comparison' %}active{% endif %}"
+        >
+            <i class="ri-scales-3-line"></i>
+            <span>Comparison</span>
+        </a>
+
+        
+        <!-- Analytics -->
+        <a
+            href="{{ url_for('analytics') }}"
+            class="nav-item {% if request.endpoint == 'analytics' %}active{% endif %}"
+        >
+            <i class="ri-bar-chart-line"></i>
+            <span>Analytics</span>
+        </a>
+
+
+        <!-- Recommendations -->
+        <a
+            href="{{ url_for('recommendations') }}"
+            class="nav-item {% if request.endpoint == 'recommendations' %}active{% endif %}"
+        >
+            <i class="ri-lightbulb-line"></i>
+            <span>Recommendations</span>
+        </a>
+
+
+        <!-- Bank Information -->
+        <div
+            class="nav-item menu-title dropdown-row {% if request.endpoint in ['bankProfile', 'nearbyBanks'] %}active-parent{% endif %}"
+        >
+            <a href="{{ url_for('bankProfile') }}" class="menu-link">
+                <i class="ri-bank-line"></i>
+                <span>Bank Information</span>
+            </a>
+
+            <button
+                type="button"
+                class="dropdown-toggle arrow-button {% if request.endpoint in ['bankProfile', 'nearbyBanks'] %}open{% endif %}"
+                data-target="bank-info-submenu"
+                aria-expanded="{% if request.endpoint in ['bankProfile', 'nearbyBanks'] %}true{% else %}false{% endif %}"
+                aria-label="Toggle Bank Information submenu"
+            >
+                <i class="ri-arrow-drop-down-line arrow"></i>
+            </button>
+        </div>
+
+        <div
+            id="bank-info-submenu"
+            class="submenu {% if request.endpoint not in ['bankProfile', 'nearbyBanks'] %}collapsed{% endif %}"
+        >
+            <a
+                href="{{ url_for('bankProfile') }}"
+                class="sub-item {% if request.endpoint == 'bankProfile' %}active-submenu{% endif %}"
+            >
+                <i class="ri-bank-line"></i>
+                <span>Bank Profile</span>
+            </a>
+
+            <a
+                href="{{ url_for('nearbyBanks') }}"
+                class="sub-item {% if request.endpoint == 'nearbyBanks' %}active-submenu{% endif %}"
+            >
+                <i class="ri-map-pin-line"></i>
+                <span>Nearby Banks</span>
+            </a>
+        </div>
+
+
+        <!-- General -->
+        <div
+            class="nav-item menu-title dropdown-row {% if request.endpoint in ['saveBanks', 'profile', 'howItWorks'] %}active-parent{% endif %}"
+        >
+            <a href="{{ url_for('saveBanks') }}" class="menu-link">
+                <i class="ri-file-text-line"></i>
+                <span>General</span>
+            </a>
+
+            <button
+                type="button"
+                class="dropdown-toggle arrow-button {% if request.endpoint in ['saveBanks', 'profile', 'howItWorks'] %}open{% endif %}"
+                data-target="general-submenu"
+                aria-expanded="{% if request.endpoint in ['saveBanks', 'profile', 'howItWorks'] %}true{% else %}false{% endif %}"
+                aria-label="Toggle General submenu"
+            >
+                <i class="ri-arrow-drop-down-line arrow"></i>
+            </button>
+        </div>
+
+        <div
+            id="general-submenu"
+            class="submenu {% if request.endpoint not in ['saveBanks', 'profile', 'howItWorks'] %}collapsed{% endif %}"
+        >
+            <a
+                href="{{ url_for('saveBanks') }}"
+                class="sub-item {% if request.endpoint == 'saveBanks' %}active-submenu{% endif %}"
+            >
+                <i class="ri-bookmark-fill"></i>
+                <span>Save Banks</span>
+            </a>
+
+            <a
+                href="{{ url_for('profile') }}"
+                class="sub-item {% if request.endpoint == 'profile' %}active-submenu{% endif %}"
+            >
+                <i class="ri-user-line"></i>
+                <span>Profile</span>
+            </a>
+
+            <a
+                href="{{ url_for('howItWorks') }}"
+                class="sub-item {% if request.endpoint == 'howItWorks' %}active-submenu{% endif %}"
+            >
+                <i class="ri-question-line"></i>
+                <span>How It Works</span>
+            </a>
+        </div>
+
+
+
+    </nav>
+
+
+    <!-- Help Center -->
+    <div class="help-card">
+        <div class="help-top">
+            <div class="help-icon">
+                <i class="ri-customer-service-line"></i>
+            </div>
+
+            <div class="help-content">
+                <h3>Need Help?</h3>
+                <p>Visit our Help Center or contact support.</p>
+            </div>
+        </div>
+
+        <a href="{{ url_for('helpSupport') }}" class="help-btn">
+            <span>Go to Help Center</span>
+        
+        </a>
+    </div>
+
+
+    <!-- Logout -->
+    <div class="logout-container">
+        <a href="{{ url_for('logout') }}" class="logout-btn">
+            <i class="ri-logout-circle-r-line"></i>
+            <span>Logout</span>
+        </a>
+    </div>
+
+</div>
+
+<script>
+    document.querySelectorAll(".dropdown-toggle").forEach((button) => {
+        button.addEventListener("click", () => {
+            const submenu = document.getElementById(button.dataset.target);
+
+            if (!submenu) return;
+
+            submenu.classList.toggle("collapsed");
+            button.classList.toggle("open");
+
+            button.setAttribute(
+                "aria-expanded",
+                !submenu.classList.contains("collapsed")
+            );
+        });
+    });
+</script>

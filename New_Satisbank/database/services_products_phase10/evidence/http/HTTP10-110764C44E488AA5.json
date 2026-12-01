@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.citystatesavings.com/our-business/deposit-products",
+  "Bank_IDs": [
+    "SB-014"
+  ],
+  "Source_Keys": [
+    "P4|S4-110764C44E48"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "517c719f94c829a83ae20605dbfde4af3219e202c6c1bf11a0a1ce64b4a166ea"
+  ],
+  "Evidence_ID": "HTTP10-110764C44E488AA5",
+  "Access_UTC": "2026-11-29T10:28:18.651173+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.citystatesavings.com/our-business/deposit-products",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-110764C44E488AA5.html",
+  "Archive_SHA256": "e30483d76bfb0f9f156cb4c3f705e1e9d1a9389b218a8b0a9c0428874be2368f",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-110764C44E488AA5.txt",
+  "Text_SHA256": "b812c4f185b7eaadf0feb5e0033e196a6cdb5046670d43b9019f6953f629d048",
+  "Bytes": 42123,
+  "Text_Characters": 6715,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

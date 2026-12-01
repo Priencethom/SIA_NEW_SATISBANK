@@ -1,0 +1,9 @@
+{
+  "path": "database/enhancements/registration_profile/validation/local_server.stderr.log",
+  "before_sha256": "d11d85fbc0834bcf7f768d9acc5c0a671b849f7a9b7635706cdf6747af0af792",
+  "after_sha256": "f16791b8b77d5b7279b89b86d97800fd3f206ab9572b1741b7043a4588c17d61",
+  "baseline_prefix_bytes": 8284,
+  "append_only": true,
+  "appended_bytes": 2064,
+  "explanation": "Previous running local server appended request/error activity. Original log retained; current server logs go to dashboard_redesign. No historical evidence rewritten."
+}

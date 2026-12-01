@@ -1,0 +1,3434 @@
+{
+  "Artifact_Count_Excluding_Two_Inventory_Files": 682,
+  "Total_Bytes": 41031029,
+  "Files": [
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SOURCE_MANIFEST.json",
+      "Bytes": 1434960,
+      "SHA256": "55df1de9c961d4e88f7665570dce533bcaaa5e2c3ceb73cb147028bdf3eacb35"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-0072AC89E332.html",
+      "Bytes": 40500,
+      "SHA256": "24307bc13d2e63b22dd4caebfc03e0934407a544b906b08bcfee5022c12f6731"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-00A7362D8BF7.html",
+      "Bytes": 32062,
+      "SHA256": "10a5817b6c109f5604c37286b770107bfc18476cdcc94a7fc7e39b78939e2a01"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-01EE62DE8D91.html",
+      "Bytes": 23917,
+      "SHA256": "83060ab7353d656f1287877ac91231453295fa439bbcb8569988a53135ba72d4"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-062F9048C665.html",
+      "Bytes": 12903,
+      "SHA256": "6cb19d8f328c0ed99f6c4a97f36997d7e566b245ae7f8f73e3aa515615e2fac1"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-0796023386C7.html",
+      "Bytes": 179419,
+      "SHA256": "1ca666e07f5a06f3c7ca4b221277deb92a1831634d733f4092fbd0fb7404c3ef"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-07A799DC159A.html",
+      "Bytes": 14239,
+      "SHA256": "84f93bdbe02f664a3ea36179aae5351b5f3d17bb856bda9160dce6e4ac09861f"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-0853D628E862.html",
+      "Bytes": 12921,
+      "SHA256": "7055ea2ee96eb7868fff9457b191adffe42a8750c276f218aea81defcdbddd74"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-0955DC47D181.html",
+      "Bytes": 175751,
+      "SHA256": "0c5d860f72f560c8e1785537696d8fdc0e6da97fec7886c6cb7faf073f1bd072"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-0C04ECA4ED3C.html",
+      "Bytes": 88382,
+      "SHA256": "6a771b5a2e06b129f6a7b820869893af167d7d740fd0807e6e712897ced001ff"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-0CC930A8B87E.html",
+      "Bytes": 12040,
+      "SHA256": "c75380dae59509bcfbf797f44f22893147fc329af95cb6f3e9d6a5a93d08375c"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-0E0AB1669AD4.html",
+      "Bytes": 14323,
+      "SHA256": "d4149cd1fd95ef69ab3342e0799ce4cb77764932beb2d8b116351207767cd427"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-0FA8659A0F72.html",
+      "Bytes": 1251,
+      "SHA256": "4c13d452dd5d49671bd93ca32f2b4f85c78e39b6ab0ad1f38d98ed267f8fd896"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-10D711DF2F14.html",
+      "Bytes": 585079,
+      "SHA256": "c4f2307dd4cfec1dafafce07ec8972bfaad39135d113eb9106caad367dfa06f2"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-111F483C1259.html",
+      "Bytes": 182460,
+      "SHA256": "0f89d4c86c97c4daeec4530d34ddb669a5b0754ece8d59d0f8daea6c204d2fc2"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-1144639E2DB2.html",
+      "Bytes": 145620,
+      "SHA256": "8c387da4f55b25296f8483633757719465534e32e053a184b9a81d32cfe3384e"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-138409ACC8FE.html",
+      "Bytes": 157694,
+      "SHA256": "546fa7ccceaaa26b4cdca0b836fba3db102422992e102b153b39f13debacf6c6"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-1438F212139E.html",
+      "Bytes": 146457,
+      "SHA256": "ca5294e8bcdc0a5f25dff353eb035f0240ead817e2932ce464bdf09b9308e76d"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-14853575BAF3.html",
+      "Bytes": 11579,
+      "SHA256": "bdee03886c373feeb0a0190318882dc3ae19320703cb3c8b300fefd3038ad1ef"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-152A778B0E9B.html",
+      "Bytes": 169094,
+      "SHA256": "4c5ceaaa317598984955701b6fc693211b124f21c5346de7ddd377824657fe27"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-180D46C01431.html",
+      "Bytes": 14891,
+      "SHA256": "91a8b182cc7db2b45b56a4393b3b6586a1cc7f54551cab33773981401cc5242e"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-1C276D4BAAC0.html",
+      "Bytes": 175470,
+      "SHA256": "3e1ffcf10f25abed67b6ca09c67380efc77258502cd16434b9955f64cfa2da30"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-1D0A60F0FCDB.html",
+      "Bytes": 89424,
+      "SHA256": "e0e3c72c88a4465952bca4686ed4fb9a21233acb208ed9742dcaf5dfe8d54ac5"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-1D7774D66C8E.html",
+      "Bytes": 1251,
+      "SHA256": "4c13d452dd5d49671bd93ca32f2b4f85c78e39b6ab0ad1f38d98ed267f8fd896"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-1D7EF0296541.html",
+      "Bytes": 132862,
+      "SHA256": "37171f9df7db36f1c63aff5d5992f8e1e6c66bbba9673fb249896b261adbdbb1"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-20986F5E89CE.html",
+      "Bytes": 93683,
+      "SHA256": "9cd0e5c1cb25fccb6f1fe63cce6ee361cd5bc4e42d8ae64b8b889d1059c42ea3"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-2164C491C951.html",
+      "Bytes": 69230,
+      "SHA256": "3038bb2064ee171229b781da9ac6bec076e3b3cd251b37300c8f99a45120429c"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-232CA1BCEF75.html",
+      "Bytes": 177994,
+      "SHA256": "e6e36b18cfc44b94fdf9393ec5e7dc982bf8dd086f5b3e9ee6c86b5222a940fd"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-28161E6BDA6E.html",
+      "Bytes": 93189,
+      "SHA256": "d8a5e6f6b748ffcae442023fb15b77662128ad5a91e10008f9164104cc267619"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-28C9BB2ED9BA.html",
+      "Bytes": 1251,
+      "SHA256": "4c13d452dd5d49671bd93ca32f2b4f85c78e39b6ab0ad1f38d98ed267f8fd896"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-2AD596A8141D.html",
+      "Bytes": 140097,
+      "SHA256": "a447fdc81487c0ab644c3a2a0d9837f2cdbbe4c95d89d884de10bbf1e896c7c7"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-2D3B852805D4.html",
+      "Bytes": 32613,
+      "SHA256": "0bf06233d32eccd5d5febb6b8c078bf831ff2e981d8a6640677de118d592c5ce"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-2F69AC393691.html",
+      "Bytes": 14277,
+      "SHA256": "5bb0740604a56070a9068b84f8a6840dd7038ca1a8e3de60b3ee7c210e227950"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-31345C336170.html",
+      "Bytes": 86725,
+      "SHA256": "663e6e6cd901fc9439909f6e2a5a7ab5fef8b719f41222b926f1279dc9a5160d"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-36271B7CBD6C.html",
+      "Bytes": 96190,
+      "SHA256": "8b14db0f6fba93ff88b563fb21972dc1da6a17197597f74602c598e0e103722c"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-3643117E7E07.html",
+      "Bytes": 139712,
+      "SHA256": "91cc6bb2a351223f8c81e3ab05a3f3f1b17bf2a407a4d835e3a6b82783758d57"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-3754B7743D8A.html",
+      "Bytes": 106755,
+      "SHA256": "22527516e6d771c7a369305d1b09b6399c2a72533a9cd08934c6aade6ec68577"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-3A666899C1F0.html",
+      "Bytes": 1251,
+      "SHA256": "4c13d452dd5d49671bd93ca32f2b4f85c78e39b6ab0ad1f38d98ed267f8fd896"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-3BE9AB3D0E5F.html",
+      "Bytes": 92972,
+      "SHA256": "e24ea6a21c9afe028263b46d10fa5fa98b62f0237c1499c118eb5e5a0575ba85"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-3E97FC42E72D.html",
+      "Bytes": 12943,
+      "SHA256": "bfb3b0e131f918878c4577cf793727f491f9534766c643aa751769dabe633e15"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-3F20525234FF.html",
+      "Bytes": 14198,
+      "SHA256": "731a5484355a5619b3cdc942ba0ae0d1537b599096e4a0fee49d65bef87ffb7f"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-3F3A7C2EF152.html",
+      "Bytes": 11397,
+      "SHA256": "ed7b68087dcce78bb4902ec1a5802790c5111bbcfb8b8dc1cf08763b00647dae"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-41E2F150F945.html",
+      "Bytes": 14950,
+      "SHA256": "ccb23684e4ab7daee2802cfd8a3cb71f1461542027b50dddccd4a8604f5437a3"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-4252CE079E00.html",
+      "Bytes": 105700,
+      "SHA256": "ba421ad16a2b683be237df94947c838e72a2c0e8f2a5f69a6e3a465b29ed2bc2"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-43366C9DA25D.html",
+      "Bytes": 91425,
+      "SHA256": "54af6c585f5bd35ae0cb2b40147d1166f4306a091f82e2f17dc57a2aeb4d1e28"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-46E122B4DB23.html",
+      "Bytes": 194395,
+      "SHA256": "c0dcd6a5e658b21e4db10b30f3372dc6bb8c86364c34b347468aee049d25869a"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-47266FBEA0D1.html",
+      "Bytes": 14478,
+      "SHA256": "08ad66968908734ffff84714522523d7da39ba1a1180ca6bfd3d1dd57906ee7e"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-48448C2267D6.bin",
+      "Bytes": 591235,
+      "SHA256": "a4f0773f5d8204a5635290fa9ce95359f52d4b43e976a7e47ba629eee1db8005"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-4AFF22B04F86.html",
+      "Bytes": 179419,
+      "SHA256": "1ca666e07f5a06f3c7ca4b221277deb92a1831634d733f4092fbd0fb7404c3ef"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-4D7E4890C361.html",
+      "Bytes": 11545,
+      "SHA256": "268b43377f43f120dd63ab29c96c1b3f8b94fe10db1ae33684607a619ac0c4b3"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-4DAC6815FA1B.html",
+      "Bytes": 14120,
+      "SHA256": "f0bfffc5650d3d4f156ff141c67020dd4850a13c5f06ec7203b8468ccc8122cd"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-4F6FF8B7BF18.html",
+      "Bytes": 66873,
+      "SHA256": "a658e41d50557212b8c45d5c1196facaf8f13d62d7fb1e067308f297e947b1f8"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-5046CD1787ED.html",
+      "Bytes": 57455,
+      "SHA256": "3e0cca6ecc35d159a89079d596e98b16158c0065aba7ba456bce9377414aab2d"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-516DC7719245.html",
+      "Bytes": 81542,
+      "SHA256": "61727e76a4423547412165bfb3cc26828873efd46eb334ccf89fac4e95b1ae31"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-557C65362C2F.html",
+      "Bytes": 173099,
+      "SHA256": "e2f3c08d7eb4f2d0941dc0a62e0d1964c825cf148ea0db4d76b9a0f0d1ac0158"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-5794FF258FF8.html",
+      "Bytes": 57209,
+      "SHA256": "fde521051666c2962c526ac4231c5962f0bb75677f1cfff011ab7e5cb015c52c"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-5A527561D1FC.html",
+      "Bytes": 14522,
+      "SHA256": "88cabd62ebeb264146e8e0861e64168dc3b6003dc67949c3d7f7c98ba602116f"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-5CF1755DCCD7.html",
+      "Bytes": 183374,
+      "SHA256": "5e174a5eb1b983bb5b9f8f8d5a2583beb5775a53984d262bbf6afde2c5fffa18"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-6035604C8399.html",
+      "Bytes": 243498,
+      "SHA256": "7e53a5bfe4e150112a8f5a631940432a0252405b4578b67bf7d1a74f8655fa78"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-609CDF191705.html",
+      "Bytes": 91486,
+      "SHA256": "85118969df8a83ffd7e8522e65d7c20819ea7eef53dfb4b3a4531230d23df809"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-61E0E403A624.html",
+      "Bytes": 36904,
+      "SHA256": "e66e4217125eeb476ad624c002215081c54af613231fa0623b047d6b38621a8d"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-6241ADA57D8D.html",
+      "Bytes": 15017,
+      "SHA256": "a8aded895017eaf2927ee43ad4e432c055344d3eeaec5717d60b0d75d87d665d"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-62AC80A4C90C.html",
+      "Bytes": 246166,
+      "SHA256": "41431a1adbc02bf45d3d0fc3db098fa544b5ddaff193951c33572d7271468871"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-64AE654AA352.html",
+      "Bytes": 13446,
+      "SHA256": "f5ef73232d384bb43b8e16b812f5e8f72f6f504ed21e909db660d4fd2609659b"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-666A00C80FCD.html",
+      "Bytes": 90816,
+      "SHA256": "1b6badc12a29e9a425bd2631b8ce0c35374395ad82a4166af425abac8a79bb8a"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-669D5173001D.html",
+      "Bytes": 95186,
+      "SHA256": "70d0a92ddf371f8872b986fc4138997fefead0bcb14b34bac78f6656cdf61311"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-66E0789028D5.html",
+      "Bytes": 182460,
+      "SHA256": "da00965b96b6d4c064501746848664ae91687de00449d47a95e81cb062c0fe2c"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-68364D14C221.html",
+      "Bytes": 1251,
+      "SHA256": "4c13d452dd5d49671bd93ca32f2b4f85c78e39b6ab0ad1f38d98ed267f8fd896"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-70357BDD1674.html",
+      "Bytes": 13415,
+      "SHA256": "8f73f1f95e9e59f45c0e9b774dba0c51ca6cfca268fc7adec313400434cb3cfa"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-70F5AE56BA73.html",
+      "Bytes": 12912,
+      "SHA256": "fa6b8910268f113952050c1e274a7ff731e25f3f0657eae5645cf34f93e52d46"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-731DB8373144.html",
+      "Bytes": 14714,
+      "SHA256": "af930a50e3a7ca11e5547596da3eff46d24e3ae4e491805e0214582543e37b93"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-745047106381.html",
+      "Bytes": 91165,
+      "SHA256": "e9d8a57011cf6cb24c1ca50f32e45e1a9cc72ec27120c9f0ed8234006672e6fe"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-74FE35357E5A.html",
+      "Bytes": 141626,
+      "SHA256": "dea98c9fa00ff60442042e113f32f831953a6eeaf510b4bb0ede3fe5fb8179cf"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-752D0A64B67F.pdf",
+      "Bytes": 4153569,
+      "SHA256": "0b0c7cdd8c2acc6d3d305845a9caf77529f1cdf080984f3603b5e89468601593"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-758A8CA5190E.html",
+      "Bytes": 12905,
+      "SHA256": "43f723491bda4ae84128437999c7b91fcbe7624cf678a90ba3bdb7520fbad0b4"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-75A841CCEEB2.html",
+      "Bytes": 125037,
+      "SHA256": "e81a747b17a0b78d62eb620fc86b3c0e155f1d6625c4319ca0d188a136ef3130"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-7672B2366E52.html",
+      "Bytes": 142215,
+      "SHA256": "5d87513b3c54d1d4a48537d26a6f7b2dd78b9cb2ad798afba90dcb6747d5b742"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-7D1AFE716EFE.html",
+      "Bytes": 13427,
+      "SHA256": "b15546d4e8ed3ab1582a63e72cae3b4d014503bf61c3c28ad9ffd41c45c4bc84"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-7DA16990B17E.html",
+      "Bytes": 66464,
+      "SHA256": "9b7ac40099da12e41d589ab4507f54fe07e51e2ce0b3ed93be873a50386f1b8b"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-7DAF44842223.html",
+      "Bytes": 13437,
+      "SHA256": "7c1212d86caefc3cf1081e996a46bdcd1c39d39e3f9662b8066df90141e9c51c"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-7ED15CF71133.html",
+      "Bytes": 76801,
+      "SHA256": "b7399ff72911d2d5c7ef08f47798d57e41e7f1bdf37f47180dd997e81ce484ac"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-7FDEB773CF86.html",
+      "Bytes": 222598,
+      "SHA256": "ebe1bcf481bd37c1e916ea1512a9650125ca081351e762423c20c2a5274cd028"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-80253785A30B.html",
+      "Bytes": 13410,
+      "SHA256": "4438f7e51a2adeeb6c3a2fce90322ff8a1c5f6b859c939e38cb7a7a99e1aeef3"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-8043ACE593FA.html",
+      "Bytes": 52729,
+      "SHA256": "09b0a20302bae0a880ad7b120d36fd4bf41f36f86036a25581a08fd300ea3318"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-817DE816262A.html",
+      "Bytes": 321902,
+      "SHA256": "19e499c3899db45d4b1ff237345b3295fa3bd731ff16f6ac55e3d7826996867b"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-8503B04E0B1B.html",
+      "Bytes": 14213,
+      "SHA256": "6600a8c3560eb96341fea5ae8b886f2ebd1d29add74fc796a731351b74632e52"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-878077BBFCE4.html",
+      "Bytes": 585079,
+      "SHA256": "c4f2307dd4cfec1dafafce07ec8972bfaad39135d113eb9106caad367dfa06f2"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-88E05EF5CB50.html",
+      "Bytes": 76242,
+      "SHA256": "55aaf68ebe20faeb393e43f27a8ca21a47f311023eff027b87e63fd5093b7442"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-8B9EFB3DC17C.html",
+      "Bytes": 12779,
+      "SHA256": "f18d2d4c11e1027a93c5b3310462817edcf7c9e3b3951a5b6e638c2178d94703"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-8C983F7C6B7A.html",
+      "Bytes": 10097,
+      "SHA256": "09847182a642d517a7e9cfc91811524fb0de65aeab8baace47dac9cec7b98813"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-931ABC1DA1B8.html",
+      "Bytes": 85216,
+      "SHA256": "a63536d45dd3843a45dad4c5604716cdb3543a0e25020c74df80872c2dc3e22d"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-937EAD73B51F.html",
+      "Bytes": 76274,
+      "SHA256": "16ebef86958f3674bfb9144e6282821b687e4214ba72ae7b8cd4d1dec0b9ed34"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-939D9CFE8533.html",
+      "Bytes": 1251,
+      "SHA256": "4c13d452dd5d49671bd93ca32f2b4f85c78e39b6ab0ad1f38d98ed267f8fd896"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-98D3CF755E38.html",
+      "Bytes": 180089,
+      "SHA256": "dc4146e5868e9dcee89bf291b95a628a1561e1ede4d978cfe750ae88b688db0a"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-99C17A7870FC.html",
+      "Bytes": 168188,
+      "SHA256": "9dc8de4149a67f18608ead7a209e9f042967d0ec5503d73324ff398b6bd7c6db"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-9A74FCAEFC2A.html",
+      "Bytes": 11433,
+      "SHA256": "0a3e89b9f3d01c6c5e39aaed2d884bd0be82cb94403a57be4c73e2d84d9a3cd3"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-9DFD7B9D0EF1.html",
+      "Bytes": 14157,
+      "SHA256": "ec7fce066ae89c98cc582e7419bdea82b7a03351271a83e889b3e9e3cf642760"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-A053DCD62BA2.html",
+      "Bytes": 169571,
+      "SHA256": "4b9dc14157de9ae33afeb700116713dbc36a0b04440d4600a88ca69dac574fda"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-A1DF6D813235.bin",
+      "Bytes": 1385027,
+      "SHA256": "21eec9d87e167eafd1b170b540460eda39cb4410a7991dd2a95c8104f3b7d1a4"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-A41B31B3D08E.html",
+      "Bytes": 14882,
+      "SHA256": "9aa3a0510bcd6c52c699e96fc6172d03c9c72a0eb2a5d2831d9e2266b0bbb2cb"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-A451736A140F.html",
+      "Bytes": 13874,
+      "SHA256": "39fbcd3bd584001d6350a901f219a0c52566bbce1b905cb869522198723f0a4d"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-A48B8847BD32.html",
+      "Bytes": 175751,
+      "SHA256": "5a4d6a650b7525467992688366802caee9d0fdd8406a32cb86f94af897a50e90"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-A9DDD0E82F35.html",
+      "Bytes": 194395,
+      "SHA256": "0905d10dd0ee1a6752c5faaabdd11d70e3f68d7e228f86bd52dd389fc46c04fb"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-A9EAEF97FD90.html",
+      "Bytes": 32608,
+      "SHA256": "b6644cdd7cb395460b19a89b23965aaf3dd81b6a2b5c8312c9da6572bff62d95"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-AA76B332899B.html",
+      "Bytes": 380226,
+      "SHA256": "b1274f4962f04aa9844856776f676c3a77c9172116a61f882150ee7c6bac7c55"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-AD4C94F46BBE.html",
+      "Bytes": 13730,
+      "SHA256": "8e2f931bcd43cf221bcafd70f383550bd2a541c9907c1ad422c6d449da6bb016"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-B1A70858BAFA.html",
+      "Bytes": 12928,
+      "SHA256": "ceb9589471cc7f8d27737f37e9572a82fd44ec7b457d273f76c145ed67abd3c7"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-B3E38130C24A.html",
+      "Bytes": 173132,
+      "SHA256": "60c29659fc068e1fa192f013f80ee00f0efe2916ad4092bb62a67f0e87c2e353"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-B5132636B7B5.html",
+      "Bytes": 71670,
+      "SHA256": "b134d36fa3bc47a16aa8074a6c32e1d7cb8eba26cb2e2bfcaa8b557e42700d76"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-B5ABF207DA2A.html",
+      "Bytes": 12909,
+      "SHA256": "15caadde3c928a11798c35a723b65961e39a2c5394eec7f89d6c5b7190b7ff07"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-B62A9F7473CF.html",
+      "Bytes": 157694,
+      "SHA256": "d875c9b644957bf260463b2b190bd816aa7017972d74abe827a1dd068d4ceb85"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-B82EE1199F64.html",
+      "Bytes": 134529,
+      "SHA256": "855c4143a36f3091de533224ac3573d202c85ca1c1a53511a57cd118f5631039"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-BC791DAA0C82.html",
+      "Bytes": 14664,
+      "SHA256": "104812b77b33cb73605c9bc8eb083e505699dcdc99df6ce8d289351cad7d140e"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-BD491A77A862.html",
+      "Bytes": 1251,
+      "SHA256": "4c13d452dd5d49671bd93ca32f2b4f85c78e39b6ab0ad1f38d98ed267f8fd896"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-BD65A66AB08D.html",
+      "Bytes": 68780,
+      "SHA256": "524a26ef051231f8ff38013e47526a8c957bb95b5e41498f9741d65c56bb9d40"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-BD9AB0E2772E.html",
+      "Bytes": 91508,
+      "SHA256": "662b69e781c4671fa8be536d7d6cd2713742d91cc327f8eb4b666ca46fa84c3b"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-BE49984F155E.html",
+      "Bytes": 89404,
+      "SHA256": "37e3e75fca763ea36a08929224c1a5bd620724c3161c180fb131f83d7bc06ed5"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-C01F61D76CC2.html",
+      "Bytes": 175470,
+      "SHA256": "3e1ffcf10f25abed67b6ca09c67380efc77258502cd16434b9955f64cfa2da30"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-C2576F973AC9.html",
+      "Bytes": 82392,
+      "SHA256": "267aac9c99e99f0866136001f8e23fd6e325dc957bac6bbbcd7224c14e191894"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-C54D77928CBE.html",
+      "Bytes": 83181,
+      "SHA256": "f177ec80ad544b9417315f0ed6a92ae43cf2a76c2df28512d97dfd8e4a527363"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-C5AC6A13B815.html",
+      "Bytes": 81542,
+      "SHA256": "d6c4194e7f43bf69b769044ff41408783865b2df029fd1298c26be46c791b680"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-C796287C3757.html",
+      "Bytes": 12937,
+      "SHA256": "0054786ac7b5b8597b3fd6633b683b6c0698be36138a682321dcd71a2f82c6c9"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-C7ECB4109AD8.html",
+      "Bytes": 180089,
+      "SHA256": "dc4146e5868e9dcee89bf291b95a628a1561e1ede4d978cfe750ae88b688db0a"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-C832CA17CDDD.html",
+      "Bytes": 85222,
+      "SHA256": "35f3927ee20bd483a6799fb4ff55bc0c23c62ee4a4cd10c9c540d6e8f3a93bfa"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-C8E7FD01E7CE.html",
+      "Bytes": 7849097,
+      "SHA256": "042b99ef6d1adc5ae0a67b55dd0270be66e870e4bfc8988474839625a98c2830"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-CA4E235E14A6.html",
+      "Bytes": 183402,
+      "SHA256": "057d9ae76a93505a69609cb292d2d7ed512caae87a8213dd4941e0204261d1bb"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-CC98D03E2384.html",
+      "Bytes": 173120,
+      "SHA256": "9e7d60a465445d6afb613218223d20c8ae90beff9d62959966234576cea2ea49"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-CD7C31C37679.html",
+      "Bytes": 14184,
+      "SHA256": "a3cdcad3beec090ee1fcf08adf37abe9387b48ab745f5f3292d83829f70be40c"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-CDB4150D1A64.html",
+      "Bytes": 89372,
+      "SHA256": "262f3f015f194b1e48c8c3359fe0532ab2dfae03ed0deb3e3670c41a30cf0d64"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-CE6602191A56.html",
+      "Bytes": 177995,
+      "SHA256": "735d0daa7a3bd92b3cc8a7db0d4017b0ee17d515b2652d7809fd2417a13081f5"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-CFB91A4EEC4E.html",
+      "Bytes": 178418,
+      "SHA256": "41d01704d14d6df57f1cda4ed42b7fccabb15fc0f5567b593cdd15d57ba3cbd1"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-D02433D6158D.html",
+      "Bytes": 89345,
+      "SHA256": "03eb01cc64c2b03c9954c75b69cc0654d6e179ba06615d79366fa4d4611eeedb"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-D0FD64345EEA.html",
+      "Bytes": 91527,
+      "SHA256": "f3aeb0c523167831936fc07416b0b349c15b0d2770bcab59c7ff8b2e34145d4a"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-D34A47A8D302.html",
+      "Bytes": 91559,
+      "SHA256": "71ed333b4bc3b096cf59811d432613317e05281b8204d0f6e2aa66c6f341bc8e"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-D41CE6A6AFFC.html",
+      "Bytes": 433691,
+      "SHA256": "4c8fa553ba1a4aae8f9664a0a256255f0fe1fe0126fc9fb07023c114949e25dd"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-D881D368847B.html",
+      "Bytes": 93108,
+      "SHA256": "1bd6d201924f500db4c961e65ea986a2e02d7321d33d3fae9816b0894e6243c0"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-D91D48965CF2.pdf",
+      "Bytes": 260504,
+      "SHA256": "4a620e407820d8da2e2e4badbe120ad07250ce79c9b26cc756ed89c3faebf9f7"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-D9D4CED90385.html",
+      "Bytes": 11411,
+      "SHA256": "3329d2c727eec3fee6c8c5d6660d29a5269f7b769755b87b88d7565897228c84"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-DA2D5111AF1A.html",
+      "Bytes": 13419,
+      "SHA256": "3de8d8c85b5a00a3f07837546c56c0b312fbe9b43374b69363740165c33acd5a"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-DB01902A0BEE.html",
+      "Bytes": 194395,
+      "SHA256": "c0dcd6a5e658b21e4db10b30f3372dc6bb8c86364c34b347468aee049d25869a"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-DB11FADC570D.html",
+      "Bytes": 76674,
+      "SHA256": "8f1cff017852d75e28a500d39ba22130479cd32dd6f544023dd97d6e3c9a45d2"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-DD48A62B5D60.html",
+      "Bytes": 92987,
+      "SHA256": "54fea3774694068e800787fea74faa47f8cd825e52b7b7ea95351b82d6a6a391"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-DD75E58F776C.html",
+      "Bytes": 14993,
+      "SHA256": "9dfdb1435e945bce30461888fb8173fc4cfc46fa5ebcb55a6afaa821c2e3e52c"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-DEAAC7AB87DD.html",
+      "Bytes": 11394,
+      "SHA256": "ddedb63acc840455358a4f693bfbec3198cf3b2a2222fd10fd6de5a7746d96d8"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-DEBFB8672545.html",
+      "Bytes": 14345,
+      "SHA256": "a8e6b3674ae81c6c21c23db538d589b1f89c0e92d3ad82084ff1785059d52847"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-E15C51A9D801.html",
+      "Bytes": 93404,
+      "SHA256": "ac5b698933d2150ad16dee7af5a07e654f3ed5e057fe458ee15f0352fdbafe91"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-E1C88F8C9AB6.html",
+      "Bytes": 11376,
+      "SHA256": "95c0d115f3f59884668b0a734cda92e673f072288ac6464bac3bd7c377eda125"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-E27220B520A4.bin",
+      "Bytes": 1325013,
+      "SHA256": "16fbfe1c2574643d8b6b6d8a8402c8ff4c0fafdd83d8314dab2776c0898e5049"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-E3F67AB1A238.html",
+      "Bytes": 1251,
+      "SHA256": "4c13d452dd5d49671bd93ca32f2b4f85c78e39b6ab0ad1f38d98ed267f8fd896"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-E48B6D79FD21.html",
+      "Bytes": 177984,
+      "SHA256": "166ec91a5846389fe90423b10f684da1532bbf6fd06b337377eaf89a06623394"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-E554065B1C4C.html",
+      "Bytes": 13418,
+      "SHA256": "7a7b945c805f2eaa4c6d5070f97e6db90dd8faf7dff0bfbe6e86c34a000de381"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-E6AFF9C2EFC1.html",
+      "Bytes": 89351,
+      "SHA256": "26957d93816a7696492549a41033f0b253b0d87c16e36c5f6fad25a08e62768a"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-E8AEF7B0239C.html",
+      "Bytes": 92832,
+      "SHA256": "62ee7fc5555f70cbe993a404b46af507f09625879911815490cb86b9d1de5ad8"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-E8F34D511028.html",
+      "Bytes": 13507,
+      "SHA256": "4110cf6486b9f23e6b3d16e38e43a97da255283f1732b9306b754f8cc53dc8ea"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-EAF0FC70F127.html",
+      "Bytes": 79828,
+      "SHA256": "13954111a907e4d51a21851a9cf76282890a6e5f396e1323ecff260b933eae4f"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-EB177F684B3F.html",
+      "Bytes": 178466,
+      "SHA256": "7d903656d886bc72249417cf8027fe04e292fca15a30c5626dad212188c19c37"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-EB5EEE6444DB.html",
+      "Bytes": 14457,
+      "SHA256": "ce3e0076c3b89badbc417d6fc69dd03d75403deb07c4779ec77ff02bc910125b"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-ECD54FD0ECA0.html",
+      "Bytes": 206930,
+      "SHA256": "cbbbb6cc59d7d73c1c3439af474c93ec736af7d41f9b8dda817b451f952e056c"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-ED9C0C24A308.html",
+      "Bytes": 151398,
+      "SHA256": "4fc11aca4c93e53fbeb4c8675eb77a3f573dfddbcdc51ffa1f04d824152a6fb2"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-EF2FE5EEF36F.html",
+      "Bytes": 56349,
+      "SHA256": "8a65b76c48f3da2e6d9477d0f20d771b4e8431880db2bbb26e9eeb2ee2bb8a62"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F1391B8A7C0B.html",
+      "Bytes": 14102,
+      "SHA256": "d3aff41905d4ae5d338e441c9fbe5bab07a72f783e9cec3942b1703b6ebb6249"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F340ECD0AA84.html",
+      "Bytes": 66429,
+      "SHA256": "a3a074f3cb4d22d899d111147e1c1c5557fecc48a990e7a84739e3209463ac72"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F42BA28F471E.html",
+      "Bytes": 11492,
+      "SHA256": "8f1ca2ebe665e914aa158d8b1222e497f7bf44b42f65e7419471934afc25c667"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F4A569A6853A.html",
+      "Bytes": 14458,
+      "SHA256": "b00358bad41e0515597b9585b282c203385071b9ac90c6b04b878a4bca7d7a34"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F579DAE88D81.html",
+      "Bytes": 92032,
+      "SHA256": "fd83407a16d534be46f894039657c6459f8fa9df6477d1ecf410b9e4451e6523"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F6A9B9AA3376.html",
+      "Bytes": 184951,
+      "SHA256": "a675be181c48d51022d46ad2ef875d6b91bb5b952aa996f76a85f4f24117f980"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F82FB3C309D4.html",
+      "Bytes": 11652,
+      "SHA256": "1a8bcd5770d3f97cd41d76b96702ab4de54463e608307903876d3d6cf0794cb8"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F904AB6CD56B.html",
+      "Bytes": 13415,
+      "SHA256": "6cef8536bb95c73f0cfebb7cb761da00ef37364f07ec3c0afe5fa8ad811ff202"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-F9204B1B1A5C.html",
+      "Bytes": 40500,
+      "SHA256": "3d80b35e3a165ae4602d4f69f9c9dd836a1eaaa73c3f1b82d16d50b758c8ac8e"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-FA8856A0A4BA.html",
+      "Bytes": 14273,
+      "SHA256": "a20a36c2d771ba2c4bf3729b4067627d79c191f2c41909c10d24581102578051"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_03_Rural_Cooperative/SRC-FF6C9B66E265.html",
+      "Bytes": 12638,
+      "SHA256": "b0ebf5e3611716299f2b5d7f4de80db8c13503e8ebe9e2d1d1c07b4f00954a40"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0072AC89E332.txt",
+      "Bytes": 2731,
+      "SHA256": "fe71617432b62d397d738b902bbfe0a30379c1930af699c51f44975d684992bd"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0072AC89E332_content.txt",
+      "Bytes": 1293,
+      "SHA256": "ddee76c9e5a44d2b2940b293be88c464eff8d9881cb7e7709a69d5d9048e3008"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0072AC89E332_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-01EE62DE8D91.txt",
+      "Bytes": 1501,
+      "SHA256": "a6ae2bffeabacecee10a9e9f55232506ba758efc29f9f3de23975eb2c0a56b73"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-01EE62DE8D91_content.txt",
+      "Bytes": 1505,
+      "SHA256": "39086d5cde9c16c2803ceef8e42c03bb2e6b22ff3889fef2a463fafa3188b915"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-01EE62DE8D91_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-062F9048C665.txt",
+      "Bytes": 1111,
+      "SHA256": "6df57df0ca83558df66bf577fdbdbf6cac040911ae93ea72b5c49981e22ede99"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-062F9048C665_content.txt",
+      "Bytes": 1080,
+      "SHA256": "c69314472f7d3f1932b1ef2481398b313a97bd1d0263a930ca68430381111a80"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-062F9048C665_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0796023386C7.txt",
+      "Bytes": 7510,
+      "SHA256": "84052fd5ccbeefb8b369fbb6a44a90a7d1c60442e4df40bb1177992e95945fa8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0796023386C7_content.txt",
+      "Bytes": 2012,
+      "SHA256": "1f8baabfab66f33e7a13dffd203b3bdf7f0dd4728e0aebb49c5cb8e709d0256c"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0796023386C7_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-07A799DC159A.txt",
+      "Bytes": 2298,
+      "SHA256": "f52fb870688f79309e58bde62c02ec7b475fc6abd16737684ebd81e06bcae414"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-07A799DC159A_content.txt",
+      "Bytes": 2298,
+      "SHA256": "84a0ebb2ac1aebc7007d1112071f3ac371cf7fc521ed0ade99c19599e4f734b4"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-07A799DC159A_tables.json",
+      "Bytes": 3285,
+      "SHA256": "2342a78957cdf3c38aa5b6703a9c8ff73ad6751a47ae091340d26309803fc6ea"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0853D628E862.txt",
+      "Bytes": 1092,
+      "SHA256": "694315c9e44ac2bb87729f031d877df8134ed15e26401ba628097137368a3649"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0853D628E862_content.txt",
+      "Bytes": 1054,
+      "SHA256": "5aab33dcab55ea7ffb1c20047e4f99218fd47ddf919ae188e8f61d4fd1f5736c"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0853D628E862_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0955DC47D181.txt",
+      "Bytes": 7160,
+      "SHA256": "8c5f3cfd0cfeee1cd61f9d084ed4d4eafe6d6844e3d5ef213b8c5affc00660f1"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0955DC47D181_content.txt",
+      "Bytes": 1651,
+      "SHA256": "3c95e5d038de3eecdbaf402c38600c74b70ce7f086eb756ef1c1ac6025c83b4b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0955DC47D181_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0C04ECA4ED3C.txt",
+      "Bytes": 5845,
+      "SHA256": "af66427f2611be01cabb6dda1d084052443211cbf45999cfe69cd0fea4d78e65"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0C04ECA4ED3C_content.txt",
+      "Bytes": 4312,
+      "SHA256": "1bb8a7858866b82294b4f913f6a5a64cd521b66a1be6d1f375af221b288e9560"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0C04ECA4ED3C_tables.json",
+      "Bytes": 3468,
+      "SHA256": "2d6503cd05a248467248bd88018b921beda24d4b8a07adbce89b18a70827c3dd"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0CC930A8B87E.txt",
+      "Bytes": 1081,
+      "SHA256": "906da1d0a858ddeef821de4bd720373bad771fabca84f8b33d075156e889b012"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0CC930A8B87E_content.txt",
+      "Bytes": 1081,
+      "SHA256": "5756f3b514d2aec0dabe7c069e6d51d89e1a90203a72a6eed1cb7a46af3c5afd"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0CC930A8B87E_tables.json",
+      "Bytes": 2401,
+      "SHA256": "c2dd5774cead8e83b8e3decf337d5344306d8dc8c3580152901ba36e794fb5ff"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0E0AB1669AD4.txt",
+      "Bytes": 2231,
+      "SHA256": "a7d1519957813534f730af2c7684c2919a28f98ab6da7b30c1d232cca6101f71"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0E0AB1669AD4_content.txt",
+      "Bytes": 2231,
+      "SHA256": "4b9f85b6a6c987542740660d6bac90445ae3f54b03aba722f8e9a7f409e3af8d"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-0E0AB1669AD4_tables.json",
+      "Bytes": 3875,
+      "SHA256": "b1fdc48822823909851ee4e7ca9194db73fd156ba5062cffc056275486f44f43"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-10D711DF2F14.txt",
+      "Bytes": 26650,
+      "SHA256": "fd4114fb95c439dcc4d698be7b66d8464b7dc86c46bbb9ea003231c7aa73035a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-10D711DF2F14_content.txt",
+      "Bytes": 24172,
+      "SHA256": "c5e034b1434c3b7680e50998b57692d19a034cc1c49ab75ec7a0d9da9efedff1"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-10D711DF2F14_tables.json",
+      "Bytes": 19529,
+      "SHA256": "2cbe5b9fecf57b0ab27fb515573de48ca1582744a090b4610c1d97842c3fc2b8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-111F483C1259.txt",
+      "Bytes": 7771,
+      "SHA256": "d258bb560c5d4c9a1879408152cebe4f7b7bb02996a765971c10e7af89e217e8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-111F483C1259_content.txt",
+      "Bytes": 2248,
+      "SHA256": "59b8731e6b9e0afd9bfbfb543115b2397c512bd5db2b2fe272d949b4d7c44c33"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-111F483C1259_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1144639E2DB2.txt",
+      "Bytes": 10301,
+      "SHA256": "f0cb29dda58cacbfde466ec559249c750c3ad9beddac49dde552def39045ea59"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1144639E2DB2_content.txt",
+      "Bytes": 8768,
+      "SHA256": "f0c486ad110deead40895ffd6374e24d928f7b66fa468a65e9806477140b5a2a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1144639E2DB2_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1438F212139E.txt",
+      "Bytes": 4049,
+      "SHA256": "f5d8a77ac8d85128443772877a3dece055a694519d64e07d632f02e5fe1ac4ba"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1438F212139E_content.txt",
+      "Bytes": 1956,
+      "SHA256": "03362568f1706f56824334cd30e0261913de966e596e015e209e237e2f604e4d"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1438F212139E_tables.json",
+      "Bytes": 2251,
+      "SHA256": "70dcde7e56d844c559ebac4e720cb92482fe45d83dd2bb33945e400133cf7fab"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-14853575BAF3.txt",
+      "Bytes": 1927,
+      "SHA256": "4ddbc1e6e4c5b25b2aaded85828e20946ff8d7ca96cd79eb63aa5b37ebdc034e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-14853575BAF3_content.txt",
+      "Bytes": 1927,
+      "SHA256": "d4173a104e9d8749884e308729ffd13e8fa2919a4ebaeecbd7cfe5b2e9251ec8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-14853575BAF3_tables.json",
+      "Bytes": 2909,
+      "SHA256": "dc982fddaff60c405f42cf0d604451cba95fb8574534479b4874e9fd7da721ab"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-152A778B0E9B.txt",
+      "Bytes": 5420,
+      "SHA256": "ab28f26af9f0d328b69be97f7d6410f317a272b4401762c08d4d4cb9c29a8d37"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-152A778B0E9B_content.txt",
+      "Bytes": 0,
+      "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-152A778B0E9B_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-180D46C01431.txt",
+      "Bytes": 2664,
+      "SHA256": "552f62c073cc5f3575839eb733b1e6b18ab7fd575c3efb51eb3f2313d4c2d8f5"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-180D46C01431_content.txt",
+      "Bytes": 2664,
+      "SHA256": "99d7f70af36d8f7b87fa4e6802bb80b4fbba299e8dc39b8f59b1837c6892a173"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-180D46C01431_tables.json",
+      "Bytes": 3617,
+      "SHA256": "f21c3cb473d8e4fa1b622cbeaf5aa0b676870fe5f0b86fb6e2f64fda4d65c690"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1C276D4BAAC0.txt",
+      "Bytes": 6825,
+      "SHA256": "83f6fd0d2e89bd33558c6ef79d9bc36f38c5467746d3a1541ba9dbd074f8fde4"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1C276D4BAAC0_content.txt",
+      "Bytes": 1332,
+      "SHA256": "59fa805644b1c74fda4419f90259aeb4c7cbcff593aee799292eb022083987ee"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1C276D4BAAC0_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1D0A60F0FCDB.txt",
+      "Bytes": 5865,
+      "SHA256": "a761f5bb9fbc2a27b33f20601d1cc9a4f1405f9ddbc9dda46b2d0cb77aa7d0f6"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1D0A60F0FCDB_content.txt",
+      "Bytes": 4332,
+      "SHA256": "9125ff29523ef41d797f1b782c55d972f14dbd487460001329b61341c72dd828"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1D0A60F0FCDB_tables.json",
+      "Bytes": 3468,
+      "SHA256": "2dd746d5166196d3613b7f6ff50b3abd02ee0a9d7aeb63cbc9c591edfd9c6e61"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1D7EF0296541.txt",
+      "Bytes": 13927,
+      "SHA256": "5467cd6653ca9c9c133a6f6c5cb72111057e362e5fcc61c7750b2f06ac965470"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1D7EF0296541_content.txt",
+      "Bytes": 0,
+      "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-1D7EF0296541_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-20986F5E89CE.txt",
+      "Bytes": 4066,
+      "SHA256": "94f21a137e04f930ebaf15ae0c1854dd08772f7521628ba83e2bae6bcedb5160"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-20986F5E89CE_content.txt",
+      "Bytes": 2483,
+      "SHA256": "086da160c5b850d66129d71dc36bfcb476ec46f131d928ee39f07bd4b2d2b55d"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-20986F5E89CE_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2164C491C951.txt",
+      "Bytes": 1989,
+      "SHA256": "6738b4d66ca1ddf355802866cb79058d77fb7f031cc17e82f11764547e624487"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2164C491C951_content.txt",
+      "Bytes": 1148,
+      "SHA256": "76457cfcb3097e7ca5ee7b0b84b119eb7e2f325569386583613f5f3c33182338"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2164C491C951_loanData.json",
+      "Bytes": 14543,
+      "SHA256": "5bcdb62650b9013acc023af25efb653e88e4a032ae358826c23d856e031a2cf0"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2164C491C951_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-232CA1BCEF75.txt",
+      "Bytes": 7263,
+      "SHA256": "8edb9166ba1456260a58cb9eceb4a695f54f72b05f195eed0b6b2b90a12e2e0c"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-232CA1BCEF75_content.txt",
+      "Bytes": 1774,
+      "SHA256": "587f3b058709b3e7d6037f438e0b0cbda9fe3c0795465c0db2b8a177b8918d13"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-232CA1BCEF75_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-28161E6BDA6E.txt",
+      "Bytes": 3831,
+      "SHA256": "7763c235721a435ae35b61458cc54cff08dc3c91800b90ea4d0aa4d39291d6c6"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-28161E6BDA6E_content.txt",
+      "Bytes": 2250,
+      "SHA256": "fecd8ce54d4c8414dc25c94bc2c25824d6920ae0fb944588e40f6308d446b12a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-28161E6BDA6E_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2AD596A8141D.txt",
+      "Bytes": 3882,
+      "SHA256": "0e26b0270e9f577aa9c3595b1ff906c9e3fe5ae4b365f28752866135da435636"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2AD596A8141D_content.txt",
+      "Bytes": 1841,
+      "SHA256": "2865da23b85921f96366252f8871039bbf86ec041ae6c64ebb4fecc770050503"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2AD596A8141D_tables.json",
+      "Bytes": 2140,
+      "SHA256": "049c72c7ad93194a978eecd4dc6df6a0888a424db6915ece1b208e4d8f98ee28"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2D3B852805D4.txt",
+      "Bytes": 2915,
+      "SHA256": "3f2dbc869879ce7ad3fa7cbddbc7e4a6fccdc19d402c4589ae6cc971ed3328a6"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2D3B852805D4_content.txt",
+      "Bytes": 1708,
+      "SHA256": "bb851db2c9dce9c2e69af5abe4e2e763512bdc44819e81ad3f859e13cc7b1211"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2D3B852805D4_tables.json",
+      "Bytes": 3557,
+      "SHA256": "c3a795d331bd002d3567a8a735a484436b70ffb254e0e663d3004e2a88e41816"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2F69AC393691.txt",
+      "Bytes": 2270,
+      "SHA256": "f9023f5839561d53565141bab45d5bd3ddfbdb8140700d20ba77f045a7bffd96"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2F69AC393691_content.txt",
+      "Bytes": 2270,
+      "SHA256": "1b808e89abd41e7d8c0d3223ea7c1cf08a2e8c09fadb5a3470c89881d4e4533f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-2F69AC393691_tables.json",
+      "Bytes": 3256,
+      "SHA256": "44e84f16ab72296d1e8f34a74cb345bf9cefbd19ea609b044d1cc2c212f52839"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-31345C336170.txt",
+      "Bytes": 7934,
+      "SHA256": "190c2685f1b5b4a5434285537efb50fde9b6764c88561d97943c702012be0992"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-31345C336170_content.txt",
+      "Bytes": 6448,
+      "SHA256": "1ab790e469c5a92cb4a20545e7ddf3910125265f4d9f5ec9f1cff0d9dd375cee"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-31345C336170_tables.json",
+      "Bytes": 2438,
+      "SHA256": "a305da55401eb1a2db9637e2e655d00fda3d367614ab9815a6fa7a747f349c6b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-36271B7CBD6C.txt",
+      "Bytes": 3404,
+      "SHA256": "d894677fc0dc5536673e9f7cd5430cfc0805813a00f67782a29e6827a9167ecd"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-36271B7CBD6C_content.txt",
+      "Bytes": 1840,
+      "SHA256": "478cc2d8fae3becc37c0e25561ea594d33bf6b5819169ca99da87d2f68d86aa1"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-36271B7CBD6C_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3643117E7E07.txt",
+      "Bytes": 16528,
+      "SHA256": "abe41db2281a2955b2a141aae3519990a30dd3712167a4e44afe68687585af57"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3643117E7E07_content.txt",
+      "Bytes": 2973,
+      "SHA256": "ee670477cd143e2a95d7607375601e0a895d83aaea1640f116341b94e018aa46"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3643117E7E07_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3754B7743D8A.txt",
+      "Bytes": 2196,
+      "SHA256": "f30068deb65833a4442217e4073d3848d96f4417456545089742ad052b755639"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3754B7743D8A_content.txt",
+      "Bytes": 640,
+      "SHA256": "5bd33ec18dcc03bb95b0fed23b4e821e28fd6ea8ba93a936a4b990187a240513"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3754B7743D8A_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3BE9AB3D0E5F.txt",
+      "Bytes": 3726,
+      "SHA256": "acbc1f7d22679c612233da284d19c3e3901f2b35b9d3315b151cd7352eec381f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3BE9AB3D0E5F_content.txt",
+      "Bytes": 2150,
+      "SHA256": "4b58c8a384fb6d6950f120168fd8059079288cae1e38a5c97a76959ac4d9fa66"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3BE9AB3D0E5F_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3E97FC42E72D.txt",
+      "Bytes": 1104,
+      "SHA256": "1abcc6a0a2acf305e944e175b5e3dfb06aece6d3a0cb955aa643f82e94735766"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3E97FC42E72D_content.txt",
+      "Bytes": 1064,
+      "SHA256": "dc94b4d3a5e43b308dba3c5da92a942b839acd966e0bc71e118600630f979750"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3E97FC42E72D_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3F20525234FF.txt",
+      "Bytes": 2571,
+      "SHA256": "bded46c791f9ff3718f1c550247ea8f7c6f414bc386c7443dd2e070e3661ed88"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3F20525234FF_content.txt",
+      "Bytes": 2571,
+      "SHA256": "79c5a83442171148dad19f78bc106c5473a62cfd8376d4848194182cc195dda1"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3F20525234FF_tables.json",
+      "Bytes": 5901,
+      "SHA256": "e261ca8164f14f26cc835fb6f8c0af6639ee2b3f0c57a0e0b93080295ddad629"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3F3A7C2EF152.txt",
+      "Bytes": 1756,
+      "SHA256": "572f5782f51b29ff48d9ff8d0f993dc21ec8debeae5c4dba942ce335326fb931"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3F3A7C2EF152_content.txt",
+      "Bytes": 1756,
+      "SHA256": "626bc971e2673abd16cb415f6f6ac8163b2c3bbadc454b2cc12dd2afd5da597d"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-3F3A7C2EF152_tables.json",
+      "Bytes": 2738,
+      "SHA256": "cac28f1374b96b43ec1723281a570148c2943ca40ed8214b4895291509337376"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-41E2F150F945.txt",
+      "Bytes": 2573,
+      "SHA256": "87cac8a26dc1a4f77ae46eac566742a42a762fe04fea65be71ea508b73b1bba7"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-41E2F150F945_content.txt",
+      "Bytes": 2573,
+      "SHA256": "586004986e78d5ccf4e4ebbd43d2377e21817d966371d4dd1b589143a77ac36b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-41E2F150F945_tables.json",
+      "Bytes": 3545,
+      "SHA256": "66f4c12117329e08e73c072b8958be48354b2ea18c42fe085373da8de2e33d4f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4252CE079E00.txt",
+      "Bytes": 2297,
+      "SHA256": "7b09f47ff81d77715bf7f81e967f030869594d5d4686c69438ac5e6271e6e204"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4252CE079E00_content.txt",
+      "Bytes": 741,
+      "SHA256": "13dad281cbbac4034e89fc6aa4cebc061c2fcdb1b87e4e98bef8192abd2ff133"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4252CE079E00_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-43366C9DA25D.txt",
+      "Bytes": 3192,
+      "SHA256": "13f9a747b6a13e477aa399e99374fec37f314b79e98150c8d7cb63fcab50a113"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-43366C9DA25D_content.txt",
+      "Bytes": 1635,
+      "SHA256": "f0f1da7d9f5c9aa530096c1335102e8b7c97733a776437c61f4d2fdb202ad516"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-43366C9DA25D_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-46E122B4DB23.txt",
+      "Bytes": 7700,
+      "SHA256": "15bc56ec51566bc6013f2b673976501854327e56fa4e4efdc98a8ca14094969b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-46E122B4DB23_content.txt",
+      "Bytes": 4762,
+      "SHA256": "e01685a4bb8e1f8fb501a875add458cd79602ee77fed024c8dea6d2b91c7486f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-46E122B4DB23_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-47266FBEA0D1.txt",
+      "Bytes": 2505,
+      "SHA256": "202900df5c3370ce91e90fbd551089e1bcbb6a43cf8929da11affaac44f7ba07"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-47266FBEA0D1_content.txt",
+      "Bytes": 2505,
+      "SHA256": "c54be96607fbe45d1fc93d04e233d8a3f612928b3c8b2e4d7d689e6676052d88"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-47266FBEA0D1_tables.json",
+      "Bytes": 3458,
+      "SHA256": "9e93ff26f87ba189f4983c19619e441d3fd0b1b2163610923fd1428e8ddd1d45"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4AFF22B04F86.txt",
+      "Bytes": 7510,
+      "SHA256": "84052fd5ccbeefb8b369fbb6a44a90a7d1c60442e4df40bb1177992e95945fa8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4AFF22B04F86_content.txt",
+      "Bytes": 2012,
+      "SHA256": "1f8baabfab66f33e7a13dffd203b3bdf7f0dd4728e0aebb49c5cb8e709d0256c"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4AFF22B04F86_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4D7E4890C361.txt",
+      "Bytes": 1900,
+      "SHA256": "6d73a676b9ac30d13ede12603dd2a709802a0801e75dfeab13fc6ea693300bb2"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4D7E4890C361_content.txt",
+      "Bytes": 1900,
+      "SHA256": "e035b86725c95b7b4222575cdb6641e57fea9d1451d3141912b6a88bf40c8d8c"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4D7E4890C361_tables.json",
+      "Bytes": 2867,
+      "SHA256": "27e53e325684159442968ba9717c6ee7b1146d1d512496b8b8d9adfa9312a1a7"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4DAC6815FA1B.txt",
+      "Bytes": 2497,
+      "SHA256": "ff185cfdcc548b13883c4b464d27a2dad2a2dac7eaee90527885b25e1500d234"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4DAC6815FA1B_content.txt",
+      "Bytes": 2497,
+      "SHA256": "516153403184a24ae5408eb472145a2780c83f8af9de89edd0836a2f75aa1e86"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4DAC6815FA1B_tables.json",
+      "Bytes": 4120,
+      "SHA256": "f39c3a1ad6b38004e55552ddcf22bef1ffa40c6a958e681de1849647b92bce70"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4F6FF8B7BF18.txt",
+      "Bytes": 3609,
+      "SHA256": "25dc7c03028bd757f950e7381d39ee8ae5862b3636e04bef1abff44b634913f7"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4F6FF8B7BF18_content.txt",
+      "Bytes": 2131,
+      "SHA256": "7ffd096796cf18d0997b7a62aef811e182c58cdfa0de4919c189cbff5bf9eeb0"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-4F6FF8B7BF18_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-5046CD1787ED.txt",
+      "Bytes": 2674,
+      "SHA256": "9c955f4c1aa82b0760b9d25c5afb9afcc3cfe29d034a9622f02fc8dd0becbee8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-5046CD1787ED_content.txt",
+      "Bytes": 1852,
+      "SHA256": "f18ff4e64555b703e0eec4c1d9aeb117c9dfeaa1178c388f1848c10880ea63f4"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-5046CD1787ED_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-516DC7719245.txt",
+      "Bytes": 5476,
+      "SHA256": "568c7ea2bef3494b224a087287d6d182e53f0d0ecb5238b2c6e332ce9ad61b9a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-516DC7719245_content.txt",
+      "Bytes": 4003,
+      "SHA256": "fc62a2da04e19b4eafad6fe34403940b677b17e15d2bc824f28b9571de5a2f2d"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-516DC7719245_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-557C65362C2F.txt",
+      "Bytes": 6680,
+      "SHA256": "77ff5c376edc2ee066039aed53978fb7b68be03a236536e107bebe380172a8e7"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-557C65362C2F_content.txt",
+      "Bytes": 3800,
+      "SHA256": "dadb01837b8b85b5339a0849f5e44206dd870316a8a0b4d94634fb4390b1d701"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-557C65362C2F_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-5794FF258FF8.txt",
+      "Bytes": 5344,
+      "SHA256": "4e029861405a5b4b1178769235d01c51f135c977cff59621b4f28b37e0d22c4b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-5794FF258FF8_content.txt",
+      "Bytes": 3859,
+      "SHA256": "e872a7cefda313930caf068891cf61b7d16643914e474278821e3790f83e08a5"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-5794FF258FF8_tables.json",
+      "Bytes": 978,
+      "SHA256": "6a2067509cff1525b93ef993977215f5d6d525ff91753a38593f74c58e5f3ec1"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-5A527561D1FC.txt",
+      "Bytes": 2498,
+      "SHA256": "8e513cbd0b1f2f7356fd8e1c2b972f0e2d7745c1a780c37f32832f4cb9206f07"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-5A527561D1FC_content.txt",
+      "Bytes": 2498,
+      "SHA256": "5502620048b6be06262a070eb47c1dc996d95537a24bfe93d8c50b23bbb057a7"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-5A527561D1FC_tables.json",
+      "Bytes": 3481,
+      "SHA256": "55a72df93023eac426593bc816d91ccb6bb58cecb73fb25aeda44f87f8a3f12a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-5CF1755DCCD7.txt",
+      "Bytes": 4122,
+      "SHA256": "413e0d287c4fd3c709ba9ac544052c0baacbacd90a0d99aecc006fe2daaac8e5"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-5CF1755DCCD7_content.txt",
+      "Bytes": 3407,
+      "SHA256": "1444d287250c4ffa3a627f6ff5f980bbd27977fc5699dcdd8485baefc23d26d3"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-5CF1755DCCD7_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-6035604C8399.txt",
+      "Bytes": 4714,
+      "SHA256": "16f57064ddc7f8b3dbf1614008aa39130ac52861594f33f263564740d025d25b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-6035604C8399_content.txt",
+      "Bytes": 3997,
+      "SHA256": "d6b0a8b0d309f55b2bc590ee9e8d7589e1b7de634648c34e895e69d5202e682e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-6035604C8399_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-609CDF191705.txt",
+      "Bytes": 3266,
+      "SHA256": "eb13ff882f387de10c4f93b43004def53b5215f205788e1ed4af0e2978c23c9b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-609CDF191705_content.txt",
+      "Bytes": 1709,
+      "SHA256": "2fbf30be10d71a9fba940f6a9d7fb4a9c8232709178e9c317e066c0e28b5238a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-609CDF191705_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-61E0E403A624.txt",
+      "Bytes": 5163,
+      "SHA256": "e34ec05232171862a11402f66bf9acf0868ee44e4cdede84051aae1a3b4dbac0"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-61E0E403A624_content.txt",
+      "Bytes": 4737,
+      "SHA256": "a2824f9d2abff03814b4c53278c38b8b654c594f055bf88c6d7f541cc00ef4ea"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-61E0E403A624_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-6241ADA57D8D.txt",
+      "Bytes": 2503,
+      "SHA256": "45b1819437a4a2307e2e79504f69ebae66effbebc965240e123c654d32d6dfad"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-6241ADA57D8D_content.txt",
+      "Bytes": 2503,
+      "SHA256": "b0d1a4418bd0553a522acf218c7b99b5a9150bc4bc01a20aac938b96663222c6"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-6241ADA57D8D_tables.json",
+      "Bytes": 3452,
+      "SHA256": "dd3471a93f83fd44e03335aadf293e6608782f31eb71022d0bcca10784e707ae"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-62AC80A4C90C.txt",
+      "Bytes": 17277,
+      "SHA256": "27645366bdbaf4fb4e5809611439f58db23709e5727dbabe10c51be51d24e6db"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-62AC80A4C90C_content.txt",
+      "Bytes": 14188,
+      "SHA256": "4bb2ad815db0e1ad3b2e64b5d85bf2b4e37de5542f7df024420ad919fdf2aa13"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-62AC80A4C90C_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-64AE654AA352.txt",
+      "Bytes": 1378,
+      "SHA256": "613c9eb36e12f6a4f0e08ee2c1a0c8e244eb756f7df0454795254594ecaeccd3"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-64AE654AA352_content.txt",
+      "Bytes": 1334,
+      "SHA256": "5f892aeae2954550711c7de9eddc7e8785db3030437f34d6a70e251add94dff2"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-64AE654AA352_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-666A00C80FCD.txt",
+      "Bytes": 5825,
+      "SHA256": "f4db1a570defdcfba695723994201da5a5becdca2529095ad82d6016cbc409b7"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-666A00C80FCD_content.txt",
+      "Bytes": 4292,
+      "SHA256": "65381d5afc25418883d85533414d6f81c0cada73def243c8a3eaf74b9f372d19"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-666A00C80FCD_tables.json",
+      "Bytes": 3468,
+      "SHA256": "0eea65b96bcf191558de70f03e5d2eefd78fc09fa991c1dbcedc1009de2bfa3b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-669D5173001D.txt",
+      "Bytes": 3108,
+      "SHA256": "088f4cf3271726baa6f0a780a8dd1333725860a9a1971843b2ac854de17d324c"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-669D5173001D_content.txt",
+      "Bytes": 1549,
+      "SHA256": "2ab9611631637c94350436969a461ab2e4561cdb99fc009d1930f06b0343bf49"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-669D5173001D_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-66E0789028D5.txt",
+      "Bytes": 7771,
+      "SHA256": "d258bb560c5d4c9a1879408152cebe4f7b7bb02996a765971c10e7af89e217e8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-66E0789028D5_content.txt",
+      "Bytes": 2248,
+      "SHA256": "59b8731e6b9e0afd9bfbfb543115b2397c512bd5db2b2fe272d949b4d7c44c33"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-66E0789028D5_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-70357BDD1674.txt",
+      "Bytes": 1347,
+      "SHA256": "8b4b5d92b0500ba34dfe97cfddfab150e6477fe293f5e4e20394b1b8dc18a43f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-70357BDD1674_content.txt",
+      "Bytes": 1317,
+      "SHA256": "d88627f81a956e56c0c87bd4a53e35d45842e193515f61506c1ebc809fce0f68"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-70357BDD1674_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-70F5AE56BA73.txt",
+      "Bytes": 1098,
+      "SHA256": "710e245855dbf93b9aeed87a94586df49d0d691defe8e8e8f13483abe44ab757"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-70F5AE56BA73_content.txt",
+      "Bytes": 1060,
+      "SHA256": "a5826a231faf086ddb3420cdddac717a18d273a12ebab9c5103df10babff6a97"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-70F5AE56BA73_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-731DB8373144.txt",
+      "Bytes": 2704,
+      "SHA256": "953702f8dbc06e3592380534dabab301153c0b6e303e50a99bf0a2901a203fb9"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-731DB8373144_content.txt",
+      "Bytes": 2704,
+      "SHA256": "170cfae7b91b3218d32c113489768736abc3ca5e9844b68ebefc6f9066c342e8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-731DB8373144_tables.json",
+      "Bytes": 3666,
+      "SHA256": "4f96e3e13eadb7d511525ffb846d2a244b6ac35c85b26b3c9dae0fb05c46c52f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-745047106381.txt",
+      "Bytes": 3087,
+      "SHA256": "7e27ec85e33892ff389eabc37ccce62c202f23dac83e1f71a523363236383347"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-745047106381_content.txt",
+      "Bytes": 1530,
+      "SHA256": "ff425abaaae6da6160476193c543cec6aa46eed2087709f0c3296d582f712daf"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-745047106381_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-74FE35357E5A.txt",
+      "Bytes": 3548,
+      "SHA256": "a50a3edac5d31ae362eb81793658bc3c366243d3998ec588dbbc92a2ff7b39b0"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-74FE35357E5A_content.txt",
+      "Bytes": 1469,
+      "SHA256": "3a6f397913b66f76f901d2a2a5ea0d0ff213fa29bc4e40f2db390bc497cee5d8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-74FE35357E5A_tables.json",
+      "Bytes": 1770,
+      "SHA256": "46a31575353a97457be24f312337cf246f7a0facc135c03b8432f5bb798bb206"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-752D0A64B67F_pdf.json",
+      "Bytes": 69721,
+      "SHA256": "96eb006c74f1faa9d39270421c2c4c701f77314fd8f1599c64f3385063882272"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-758A8CA5190E.txt",
+      "Bytes": 1105,
+      "SHA256": "76edc8f6456476ee9a087f1e1fdf661fcc9b35e7401728077d0e58fbbc771218"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-758A8CA5190E_content.txt",
+      "Bytes": 1067,
+      "SHA256": "9789ec1acbc211b92eae1f5ec0f7b57013465fb5245e553dc78713f67227c0ca"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-758A8CA5190E_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-75A841CCEEB2.txt",
+      "Bytes": 3941,
+      "SHA256": "14fc5d3efccae4459050d5d6d02d4154738437613d330377396e14e712caf996"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-75A841CCEEB2_content.txt",
+      "Bytes": 1958,
+      "SHA256": "a5f2f522e61f3fdd7b223294aef98a14926feeb02c89aa4a279f105edb79c414"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-75A841CCEEB2_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7672B2366E52.txt",
+      "Bytes": 18195,
+      "SHA256": "db6826f4d4a683c9fd9a0170c00e40264487fd8c725f0380ef3bc8ceb3909dac"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7672B2366E52_content.txt",
+      "Bytes": 4230,
+      "SHA256": "659427642f10dc571ee3e38f2d6650742a957f380c8f67203969f11712487138"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7672B2366E52_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7D1AFE716EFE.txt",
+      "Bytes": 1339,
+      "SHA256": "d4f9a6140840a43544cfbb4ea59ff1e5de0b249d522233e120c80409a00ac311"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7D1AFE716EFE_content.txt",
+      "Bytes": 1316,
+      "SHA256": "769099b9766933a8280386a7a7fd57356868c0449fd21935f95293870aaceb7e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7D1AFE716EFE_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7DA16990B17E.txt",
+      "Bytes": 3645,
+      "SHA256": "036890e429b0918c9138538325dbc7618263ad8d406c5431fe3cdd3e9da94304"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7DA16990B17E_content.txt",
+      "Bytes": 2169,
+      "SHA256": "a70fd3dee42e9d174ca11170d4b5f5770462d4a970922fedd599d61dc324aa9d"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7DA16990B17E_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7DAF44842223.txt",
+      "Bytes": 1354,
+      "SHA256": "615e94b34850a799723a80e2ab34ef159305e788a60fe0c7aeaa061dfdd71cb9"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7DAF44842223_content.txt",
+      "Bytes": 1326,
+      "SHA256": "31b45f54d3a3a0c7d2bd82df418c7b807f55902d02ffee7544e773b165d2a189"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7DAF44842223_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7ED15CF71133.txt",
+      "Bytes": 3228,
+      "SHA256": "934a659fbeb7041d2c7a9a4d9cb0bdaa6450430d71d3f5dc25d1e9c0a75fa3b5"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7ED15CF71133_content.txt",
+      "Bytes": 698,
+      "SHA256": "975ebad842ab57aab3daf37bbba5a3256096399d16b093fd1af8ea83a4f12273"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7ED15CF71133_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7FDEB773CF86.txt",
+      "Bytes": 6276,
+      "SHA256": "834d19f5bf5457fc1ba16f75a24c2da34ce16aa85f5b9b7c3e59dcd7af0e3816"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7FDEB773CF86_content.txt",
+      "Bytes": 4669,
+      "SHA256": "fd68a79849978c1f4762845948f2b0c66b8ff70035bf120c2f6bc2d2c149159c"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-7FDEB773CF86_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-80253785A30B.txt",
+      "Bytes": 1342,
+      "SHA256": "a73d7a23e2fcdb70d9ab1831d55079c898210b1c8629ac523dd9b8b18302cadc"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-80253785A30B_content.txt",
+      "Bytes": 1316,
+      "SHA256": "0da296533b5e315eae11286c272429744e6fa0982452c99e4e4fae2271b19381"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-80253785A30B_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8043ACE593FA.txt",
+      "Bytes": 1517,
+      "SHA256": "d2eea18d0dc18095356fb8c8f9680e5488d658ec6a2b8abceaadf72e9cd68623"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8043ACE593FA_content.txt",
+      "Bytes": 594,
+      "SHA256": "8b0d359947280f325056ae631cefb41c94839379d52f72a9a2334e8a59f15c4b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8043ACE593FA_savingsData.json",
+      "Bytes": 5077,
+      "SHA256": "438c2629211a6014320c7b34fc26c55891dade04e71c536893a3bd0f4aab96ad"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8043ACE593FA_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-817DE816262A.txt",
+      "Bytes": 20637,
+      "SHA256": "6952f780db696f9f1239a403edbffc8e1fcb997941fbe2448d09f6c107c040dd"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-817DE816262A_content.txt",
+      "Bytes": 17658,
+      "SHA256": "395c8c038985d1021f56292c6bacd75b420706bc251edcae82efd116d4b55f8b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-817DE816262A_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8503B04E0B1B.txt",
+      "Bytes": 2413,
+      "SHA256": "206cd0186da5bb9461695fefc6416a6bfb7abd112bc19e0efd7b426db814f2de"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8503B04E0B1B_content.txt",
+      "Bytes": 2413,
+      "SHA256": "572c1f39cd2ff3dc97e3b17b4729d1157d557a12e751a9ba83fa6f0162184533"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8503B04E0B1B_tables.json",
+      "Bytes": 7510,
+      "SHA256": "2a8c3354198e2f59b13ac438d0961d52a8167f2487405fc5ef66e471446f49e9"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-878077BBFCE4.txt",
+      "Bytes": 26650,
+      "SHA256": "fd4114fb95c439dcc4d698be7b66d8464b7dc86c46bbb9ea003231c7aa73035a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-878077BBFCE4_content.txt",
+      "Bytes": 24172,
+      "SHA256": "c5e034b1434c3b7680e50998b57692d19a034cc1c49ab75ec7a0d9da9efedff1"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-878077BBFCE4_tables.json",
+      "Bytes": 19529,
+      "SHA256": "2cbe5b9fecf57b0ab27fb515573de48ca1582744a090b4610c1d97842c3fc2b8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-88E05EF5CB50.txt",
+      "Bytes": 7562,
+      "SHA256": "6788da66c92dbad7c235cc2b7a3d0512132a0f513b920f3956460f25de4d1ad9"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-88E05EF5CB50_content.txt",
+      "Bytes": 6029,
+      "SHA256": "4cd1cc74dcd83867344ead41efe108b07b0a59abc36d2d925a976e8808d9e4b6"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-88E05EF5CB50_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8B9EFB3DC17C.txt",
+      "Bytes": 1002,
+      "SHA256": "3767441900509f6991c769a11a87e5fcad7bee8c76acd6106c2d0d4ba264ae6c"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8B9EFB3DC17C_content.txt",
+      "Bytes": 1002,
+      "SHA256": "3bedf9346d1ac6adb7efdb76e3b58a7dd298bff641a41dabe2b772ab6d3d4e3a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8B9EFB3DC17C_tables.json",
+      "Bytes": 1068,
+      "SHA256": "489fcbe841c1f06f833a0d715450035ed480b1e482f430781fc39b1b251f3f12"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8C983F7C6B7A.txt",
+      "Bytes": 1404,
+      "SHA256": "bd64fea97ad7939321008c8aba1a99e5e21b4ff1e58ca427fc47c0bc884d2e9a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8C983F7C6B7A_content.txt",
+      "Bytes": 1404,
+      "SHA256": "91b22c6162474400e500eeab0026e5859d0099c15cd1ea898c83d001ea741637"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-8C983F7C6B7A_tables.json",
+      "Bytes": 4552,
+      "SHA256": "4bdc95fb54aca35ba3857461c91883689737f4d1ad63d5ef52c4cf37c5d226e3"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-931ABC1DA1B8.txt",
+      "Bytes": 7893,
+      "SHA256": "278a781fa94a317e91a1415915f73fc01c6f78c33cac37672cf8c9b9c36d1d7e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-931ABC1DA1B8_content.txt",
+      "Bytes": 6360,
+      "SHA256": "1ef0f9d13d7973c354bde7877ebdf8d55f70d95e4a6b676db46b42323a3decac"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-931ABC1DA1B8_tables.json",
+      "Bytes": 608,
+      "SHA256": "04a751e5a03a978391fdac372c2291886a350676a0229a098efbc4d07c45c27d"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-937EAD73B51F.txt",
+      "Bytes": 2777,
+      "SHA256": "d758c6160471b77519efa7197b5c4ffb884e3dcb5a4f4884c3ee8f8ed7c20f23"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-937EAD73B51F_content.txt",
+      "Bytes": 261,
+      "SHA256": "e21a978a663f8b77cbf57ea6e075d4c0bc14d6071348f414f3cac05486bf5e25"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-937EAD73B51F_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-98D3CF755E38.txt",
+      "Bytes": 8130,
+      "SHA256": "9fe840cb711fe6cddb8a2baa750268f48790a41a8bb590a4c0d64afb92cb6979"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-98D3CF755E38_content.txt",
+      "Bytes": 2613,
+      "SHA256": "746ed4a57a57b63cfa69172688570b89f3248c36a524ede6c3025427054ef4b3"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-98D3CF755E38_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-99C17A7870FC.txt",
+      "Bytes": 8370,
+      "SHA256": "305f6c335c75f27b8dd7d8957452fd143e3a7d6cb4e376f193e7927fb91465eb"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-99C17A7870FC_content.txt",
+      "Bytes": 5432,
+      "SHA256": "3bb08abffd078409b5dbdbf8ddb5fa1c987a7a8bb364ab304f903b62cd809645"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-99C17A7870FC_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-9A74FCAEFC2A.txt",
+      "Bytes": 1847,
+      "SHA256": "3e63ceb23b568509400a3eeb6008f0d27f94fcb479a565f904b1e2ee403a9a80"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-9A74FCAEFC2A_content.txt",
+      "Bytes": 1847,
+      "SHA256": "ca40dda8b3201080d0a6f366ff1be52d12f2785594fdb3681d682e54690fac88"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-9A74FCAEFC2A_tables.json",
+      "Bytes": 2829,
+      "SHA256": "f65ceddecf6ca9efbf37acce5f251e8105c23a70f9a1df1e543a8d2a13e411f8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-9DFD7B9D0EF1.txt",
+      "Bytes": 2483,
+      "SHA256": "9d83f49bd236bf9addb9c8d738e6430f4faa9fda9be87437e31a90a4cb1b02d8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-9DFD7B9D0EF1_content.txt",
+      "Bytes": 2491,
+      "SHA256": "f7ee435923b4c67dc06f8fed334a5b45bd3a1388140799a8ac0083968826f68f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-9DFD7B9D0EF1_tables.json",
+      "Bytes": 7750,
+      "SHA256": "19a56ea7ccb9af6ad96bfe54c729024546fa3380e3bc74c7391536249ce40571"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A053DCD62BA2.txt",
+      "Bytes": 14943,
+      "SHA256": "15be82866fecb2f60ab5d8ccc45f37b9c0bb8fc6ce66566fe0429a64878cae7a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A053DCD62BA2_content.txt",
+      "Bytes": 1022,
+      "SHA256": "3a77764fd2a22d0e3739875c1ee743d3a87007572aedf5594d21e5864650466a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A053DCD62BA2_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A41B31B3D08E.txt",
+      "Bytes": 2433,
+      "SHA256": "2ecb3e8cd021b354b4b18150d5e648dcb0a4562fc4e0204b4d848990200b672b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A41B31B3D08E_content.txt",
+      "Bytes": 2433,
+      "SHA256": "4eab7d1cdcb01960d552f84eec017400ba051a2c377467d04f7cc2ec3316b616"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A41B31B3D08E_tables.json",
+      "Bytes": 4092,
+      "SHA256": "ff5d36dbf86da43a8f7a2e66364904c3ec55ee57ba956afadedcce3ead8df721"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A451736A140F.txt",
+      "Bytes": 2308,
+      "SHA256": "049f1c26cd67c4954e4a485a87e46c8ed387ab5af6941548b545f1501fef0414"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A451736A140F_content.txt",
+      "Bytes": 2316,
+      "SHA256": "c6345831e5eeb3242bddafa8d6e016d528d538a0cbccc3d4975ed235de2aa015"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A451736A140F_tables.json",
+      "Bytes": 3962,
+      "SHA256": "fe6ce022942ea4fa717483978e62148b8f78a8b8b895902b056be36a410bc719"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A48B8847BD32.txt",
+      "Bytes": 7160,
+      "SHA256": "8c5f3cfd0cfeee1cd61f9d084ed4d4eafe6d6844e3d5ef213b8c5affc00660f1"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A48B8847BD32_content.txt",
+      "Bytes": 1651,
+      "SHA256": "3c95e5d038de3eecdbaf402c38600c74b70ce7f086eb756ef1c1ac6025c83b4b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A48B8847BD32_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A9DDD0E82F35.txt",
+      "Bytes": 7700,
+      "SHA256": "15bc56ec51566bc6013f2b673976501854327e56fa4e4efdc98a8ca14094969b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A9DDD0E82F35_content.txt",
+      "Bytes": 4762,
+      "SHA256": "e01685a4bb8e1f8fb501a875add458cd79602ee77fed024c8dea6d2b91c7486f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A9DDD0E82F35_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A9EAEF97FD90.txt",
+      "Bytes": 2020,
+      "SHA256": "3eb36411d05e90a95a8a9bec94161b955c26bf9ccefab5df1ab76ba3712b062a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A9EAEF97FD90_content.txt",
+      "Bytes": 1494,
+      "SHA256": "677138e5ca8d8dc88fbaa924593911dc0a46b8c748b0641ae6c7ac0141419ef0"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-A9EAEF97FD90_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-AA76B332899B.txt",
+      "Bytes": 6060,
+      "SHA256": "f79786cb99c49ad10afdb7506ea41555fa6a40cd2df0d9b7d62340eda739da33"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-AA76B332899B_content.txt",
+      "Bytes": 3592,
+      "SHA256": "67cb07177e0eaa165056c966e91a91c10c4b8dfe3280642a7f94b0e51148b820"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-AA76B332899B_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-AD4C94F46BBE.txt",
+      "Bytes": 2212,
+      "SHA256": "4d573482302bdc84ae04045cb518d516115b4a7d69cd132cda4e4d8c164f0e1e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-AD4C94F46BBE_content.txt",
+      "Bytes": 2212,
+      "SHA256": "5c47a86855bca74991fe72e77a49bdd3c5d5b65d101c57937fd91643b0501976"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-AD4C94F46BBE_tables.json",
+      "Bytes": 6961,
+      "SHA256": "f94ea3414bc18b6173c4e05ff3ee6014fbfe567327e95d3c0aaec4a7641a749f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B1A70858BAFA.txt",
+      "Bytes": 1114,
+      "SHA256": "c4bdea195a9b6218f26b7289c760f84c820421e6e84c439693e9a21f0c2b6c61"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B1A70858BAFA_content.txt",
+      "Bytes": 1074,
+      "SHA256": "14b808895bbfcb1709f3bb50654926245266140afecdc2d12de9c52af0e470a9"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B1A70858BAFA_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B3E38130C24A.txt",
+      "Bytes": 15992,
+      "SHA256": "e6edffd60a8b9c8c5a5a28de0dd9cec389a4f53c52ff389eaf5e406e28c43e25"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B3E38130C24A_content.txt",
+      "Bytes": 2073,
+      "SHA256": "d51590bbf8c3cf0ef265cf42338c947bb06328b29e9c9601203dcf3034fbe3de"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B3E38130C24A_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B5132636B7B5.txt",
+      "Bytes": 10129,
+      "SHA256": "432a98773450b4181fb9049c039f6b689ec6bb41cccd3cad007224d546fea62e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B5132636B7B5_content.txt",
+      "Bytes": 8643,
+      "SHA256": "9a881f6859fc6a6ce5556d8a90e42d95d2685654edf6e96002147cd02ed05ab3"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B5132636B7B5_tables.json",
+      "Bytes": 8351,
+      "SHA256": "0be0b6d40e1650db2c69a2dac309c53c31e191592c73e59ba7d7ec9e9c9fbeb8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B5ABF207DA2A.txt",
+      "Bytes": 1105,
+      "SHA256": "008672a809f03854107f02934957cf442c5e27fb33e90a1459627a6ee41e5c9e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B5ABF207DA2A_content.txt",
+      "Bytes": 1065,
+      "SHA256": "dff30d737d6c94743319ab1e6947aff98b8fdbfda65ba4f0a3e70a5010decc06"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B5ABF207DA2A_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B82EE1199F64.txt",
+      "Bytes": 5982,
+      "SHA256": "df22fb1ce20053697ce9015e96cc97b83fb5ed304f2c753a81d4d74d57cf804e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B82EE1199F64_content.txt",
+      "Bytes": 3399,
+      "SHA256": "f623e683e5e22d98d52a2654062796029b6f2c3aad9cd154eab0a5c91b934668"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-B82EE1199F64_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-BC791DAA0C82.txt",
+      "Bytes": 2562,
+      "SHA256": "b0bebb0e135b552ec091af5ef10d4170081f50e19eb1555c74654fa9da0d5c92"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-BC791DAA0C82_content.txt",
+      "Bytes": 2562,
+      "SHA256": "d97be8a4d0cc8dc983f4595ddfd9beb2d040dd6af2e44c297ab345caaeaeaede"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-BC791DAA0C82_tables.json",
+      "Bytes": 3551,
+      "SHA256": "b4cc35aa0a446cf9f1759d082164a2f2931472f8bafa3290c10f5d79d52f9fb6"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-BD65A66AB08D.txt",
+      "Bytes": 5461,
+      "SHA256": "9b40b8da028f356b862264e52fd054eeea20969f22be515b676fff3aaf591c3f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-BD65A66AB08D_content.txt",
+      "Bytes": 3958,
+      "SHA256": "a143c9587de7eb0b1dfc9478a441a437d1872fa08fb90b44a2c656dd88c737a8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-BD65A66AB08D_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-BD9AB0E2772E.txt",
+      "Bytes": 6481,
+      "SHA256": "d2feeaaf4eb2f22f62479b9fe9bc42e00ffbedc88045dc1e9c5122563e664f5b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-BD9AB0E2772E_content.txt",
+      "Bytes": 4848,
+      "SHA256": "1758070651b0e5287cfb7540ac2cc763a722a4ec060f725895e8bcbf2caa0d1e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-BD9AB0E2772E_tables.json",
+      "Bytes": 3468,
+      "SHA256": "c7601af019a5a37c65b21bc7bfe4f73562b5826914d31b5f275726a257c248df"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-BE49984F155E.txt",
+      "Bytes": 5855,
+      "SHA256": "591bb34231366673e52040de9af2233a8bcb9c0fb086937710f3c4238bf808f8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-BE49984F155E_content.txt",
+      "Bytes": 4322,
+      "SHA256": "cb34f6c141851833dba326e05d44db3d0a1b75ac3decc50f30045254b50a4729"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-BE49984F155E_tables.json",
+      "Bytes": 3468,
+      "SHA256": "ecd926dac0aad46658009cc5f18008f6badf1ccd1023b113e0481384b3f2b58f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C01F61D76CC2.txt",
+      "Bytes": 6825,
+      "SHA256": "83f6fd0d2e89bd33558c6ef79d9bc36f38c5467746d3a1541ba9dbd074f8fde4"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C01F61D76CC2_content.txt",
+      "Bytes": 1332,
+      "SHA256": "59fa805644b1c74fda4419f90259aeb4c7cbcff593aee799292eb022083987ee"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C01F61D76CC2_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C2576F973AC9.txt",
+      "Bytes": 5036,
+      "SHA256": "042ac0760a70e492014b8b6d17e559b37c251e17e3c8cddd3d955aa5c89c421f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C2576F973AC9_content.txt",
+      "Bytes": 3556,
+      "SHA256": "e641faa62a28b87b3c7ada079e52368b6178e70a4c682f3bf4ccd773c96a47a7"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C2576F973AC9_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C54D77928CBE.txt",
+      "Bytes": 5212,
+      "SHA256": "daf4f514fb766f497bb77d1e180712fd49880ec718a55539d81e69d774308b01"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C54D77928CBE_content.txt",
+      "Bytes": 2675,
+      "SHA256": "32cdfbc502ecbb316818fb0170ac0de9d7f4bbb5b12321c6fb76d60dbc72e9bf"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C54D77928CBE_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C5AC6A13B815.txt",
+      "Bytes": 5476,
+      "SHA256": "568c7ea2bef3494b224a087287d6d182e53f0d0ecb5238b2c6e332ce9ad61b9a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C5AC6A13B815_content.txt",
+      "Bytes": 4003,
+      "SHA256": "fc62a2da04e19b4eafad6fe34403940b677b17e15d2bc824f28b9571de5a2f2d"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C5AC6A13B815_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C796287C3757.txt",
+      "Bytes": 1135,
+      "SHA256": "c7460cb8fd84b48dec8a86b4f1331fc369da663d9aff53ac30a984594fec1d43"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C796287C3757_content.txt",
+      "Bytes": 1089,
+      "SHA256": "36bd7f22d04760fc89b1a68571c296e67dd8d271bed7d4547479be620fe17e8a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C796287C3757_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C7ECB4109AD8.txt",
+      "Bytes": 8130,
+      "SHA256": "9fe840cb711fe6cddb8a2baa750268f48790a41a8bb590a4c0d64afb92cb6979"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C7ECB4109AD8_content.txt",
+      "Bytes": 2613,
+      "SHA256": "746ed4a57a57b63cfa69172688570b89f3248c36a524ede6c3025427054ef4b3"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C7ECB4109AD8_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C832CA17CDDD.txt",
+      "Bytes": 5651,
+      "SHA256": "b6dfde0e78bd0fbb26efbc619ddde6d5656137b5c131566ba845c9834efb8777"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C832CA17CDDD_content.txt",
+      "Bytes": 3085,
+      "SHA256": "751501625228e183983f4b30d09aed57e14f2bc6028c86ea9225a628e0380082"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C832CA17CDDD_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C8E7FD01E7CE.txt",
+      "Bytes": 3112,
+      "SHA256": "33ac3abde31bc74e4f3219316c054dd388e30db32964d5ee10b75f244060a669"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C8E7FD01E7CE_content.txt",
+      "Bytes": 589,
+      "SHA256": "9680b6d61ec3c41a17b29fde2e62715151c6e7661bf50a985a4372e8453ddf33"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-C8E7FD01E7CE_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CA4E235E14A6.txt",
+      "Bytes": 9057,
+      "SHA256": "c51c00f3d23190ab083272d3a4dce005595d115bc5745f3d661fb21a6166603e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CA4E235E14A6_content.txt",
+      "Bytes": 6119,
+      "SHA256": "23a99465f96f12f4fb0a396e659b0a489d02c2ebc541c3ff1def5e22b863b345"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CA4E235E14A6_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CC98D03E2384.txt",
+      "Bytes": 5990,
+      "SHA256": "3770ab62ea00aab2d35ed2041641a6234ef585b374d641a566296eecf09a9f2b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CC98D03E2384_content.txt",
+      "Bytes": 3105,
+      "SHA256": "edc37755e83bfff0c9e00be6ca584b896edb9e23095a4421ef1da46d0f798185"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CC98D03E2384_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CD7C31C37679.txt",
+      "Bytes": 2473,
+      "SHA256": "5782222ffbaef265857fa29222ce748d531be201d581074345ac86c69dcb1fde"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CD7C31C37679_content.txt",
+      "Bytes": 2473,
+      "SHA256": "5832df9c4276f14e0da0458a85133547f9b810ab0e47f3d3c7a09e92cdf412ab"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CD7C31C37679_tables.json",
+      "Bytes": 4096,
+      "SHA256": "15ba53914186c02e060aaf4a4c1f234de832d6b7b36f6d39ca65804d1ae70558"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CDB4150D1A64.txt",
+      "Bytes": 5826,
+      "SHA256": "fe8c24b17b115d960d82b7096392ba938aaeffb05a9dd95e1fdb363b2fd396d6"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CDB4150D1A64_content.txt",
+      "Bytes": 4293,
+      "SHA256": "a0d1c15a2bc001f947be81be490220862977d135e9ccda51be32ba7ec97aa52e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CDB4150D1A64_tables.json",
+      "Bytes": 3468,
+      "SHA256": "c1f08c6849f7abf4143b54db26347bcfdf390c0b72361d0015388573c766bf23"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CE6602191A56.txt",
+      "Bytes": 7475,
+      "SHA256": "f60ea2c418934b2cf08df55a89b312e5d67c34852e3a467d7b418f99fdf6e4af"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CE6602191A56_content.txt",
+      "Bytes": 1985,
+      "SHA256": "c2e8fb2b256abe92d61156d53a2a284233640dfb038975b3e37caa921d36c9da"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CE6602191A56_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CFB91A4EEC4E.txt",
+      "Bytes": 7603,
+      "SHA256": "710fc154754e6e97f612e6f2d1986cbd9d5544c7ece5ffd70fd01c91ea15cede"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CFB91A4EEC4E_content.txt",
+      "Bytes": 2109,
+      "SHA256": "8a7624a7f8bee861601bed3ccbcccd25ba4e9d1e0cf3b4325c7cacbe6442d063"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-CFB91A4EEC4E_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D02433D6158D.txt",
+      "Bytes": 5808,
+      "SHA256": "b5bac05b301eda40e7b0fc04a086de8312fd40f55956b3f13c626dd18982dc3a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D02433D6158D_content.txt",
+      "Bytes": 4275,
+      "SHA256": "ab72d8ad648b0e0f9aa28247883bfafc985e8099f73e065580e0a662fd4173a9"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D02433D6158D_tables.json",
+      "Bytes": 3468,
+      "SHA256": "b90eabaa2bbe3d6122e2e0d44017a4dcd9c2367096de262f072f1b498a867572"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D0FD64345EEA.txt",
+      "Bytes": 3293,
+      "SHA256": "e7a00ae3b2f52972ad659c00991420e90c4448160f9bb9198f44d479243e75d8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D0FD64345EEA_content.txt",
+      "Bytes": 1736,
+      "SHA256": "6804fc15e5c4a7b36a7051e812a97479e36e19122ed39b8a77273b0b7ae56f15"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D0FD64345EEA_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D34A47A8D302.txt",
+      "Bytes": 3301,
+      "SHA256": "8489e26221a18ba1e97df3bf729b2c8e029094a2a5f404bc516897544714482b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D34A47A8D302_content.txt",
+      "Bytes": 1744,
+      "SHA256": "acdc8d9ee5fb89d00726f238bdae70e8ed5b37dc9ad0f8f32c0ac693d36297fe"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D34A47A8D302_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D41CE6A6AFFC.txt",
+      "Bytes": 23628,
+      "SHA256": "3b72931d25ddb16a49a467fda522477992c6ced509a275aba6f725413351dd67"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D41CE6A6AFFC_content.txt",
+      "Bytes": 20059,
+      "SHA256": "61a64d3b46f4dfa716986359e9d0198bdcb1f561ec977153b87794dbe90ac9ef"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D41CE6A6AFFC_tables.json",
+      "Bytes": 9088,
+      "SHA256": "be046d511d04420e717e279e102e87ad019879680eff76b2eba9b6797be9f329"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D881D368847B.txt",
+      "Bytes": 3626,
+      "SHA256": "375174bfcf51a990d7bf53028fb28517600506a897f32e51269a2e92f06adcfe"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D881D368847B_content.txt",
+      "Bytes": 2052,
+      "SHA256": "a504c4fa3e0509a0256bfc37885d9e59f35a06ab2424d8a78ef0d9e6f1c073e9"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D881D368847B_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D91D48965CF2_pdf.json",
+      "Bytes": 55519,
+      "SHA256": "e519a5c90a665440e9e93548fc9fec12c820cb1c159a800dd529ee998f9d8a48"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D9D4CED90385.txt",
+      "Bytes": 1823,
+      "SHA256": "d7b6d03508097a7dc08a5efdd1455a19b700e53217797d5570b164f2942a025c"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D9D4CED90385_content.txt",
+      "Bytes": 1823,
+      "SHA256": "56a0154835afdf5dacd3939643412869443fc70c25ce02fda934441974406726"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-D9D4CED90385_tables.json",
+      "Bytes": 2796,
+      "SHA256": "f6b8a4a3a8cff95e6f9bafd0bc537d2f86b050470d4fab675604ad7ed58a5a13"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DA2D5111AF1A.txt",
+      "Bytes": 1351,
+      "SHA256": "392239b3fd923c7b04dc15de8244d6ab70c2703844aeb5c0b515613e7af16ebf"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DA2D5111AF1A_content.txt",
+      "Bytes": 1323,
+      "SHA256": "2befacbb3c9c4b5c52f9436f77af4f6f4d1b6a2ee2efb31ed0e924195f6eee4d"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DA2D5111AF1A_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DB01902A0BEE.txt",
+      "Bytes": 7700,
+      "SHA256": "15bc56ec51566bc6013f2b673976501854327e56fa4e4efdc98a8ca14094969b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DB01902A0BEE_content.txt",
+      "Bytes": 4762,
+      "SHA256": "e01685a4bb8e1f8fb501a875add458cd79602ee77fed024c8dea6d2b91c7486f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DB01902A0BEE_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DB11FADC570D.txt",
+      "Bytes": 7489,
+      "SHA256": "9b3fec10065e2a271d2ccf88572438478cf4159bca7279268a8942d2c0cdad5a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DB11FADC570D_content.txt",
+      "Bytes": 5956,
+      "SHA256": "c37da0439fc1fd8b80947302995615d6e522d436e896afc4ae0ddcdcb3c8daba"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DB11FADC570D_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DD48A62B5D60.txt",
+      "Bytes": 3656,
+      "SHA256": "cd65995ebde84407971264d203c04a8354a1242a06490f014568f8076fe42de8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DD48A62B5D60_content.txt",
+      "Bytes": 2078,
+      "SHA256": "bb70285c7f0113882caf4fffd1660fb58d54433da5dcbfe2afa18816c43dd221"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DD48A62B5D60_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DD75E58F776C.txt",
+      "Bytes": 2534,
+      "SHA256": "56b08ded039c6915b0803f1faa2b7b741ab2bb0f22708b88abc973120853f7c4"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DD75E58F776C_content.txt",
+      "Bytes": 2534,
+      "SHA256": "5d542df98672533c66cfa52d5e8c7a786c7f736743fc0a827813eef8f8280dd4"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DD75E58F776C_tables.json",
+      "Bytes": 3516,
+      "SHA256": "42e2276144053663c90a615cb767a079123c147ed0cc7bae738ed5a0e86a04f0"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DEAAC7AB87DD.txt",
+      "Bytes": 1802,
+      "SHA256": "6f69c9f377351359d37392317d517647bbd0228b327ec74baf47c2777ffbb052"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DEAAC7AB87DD_content.txt",
+      "Bytes": 1802,
+      "SHA256": "e33614ae773b0d986e20f21a07be09839cf5b8c60375381d15bb13abfcb3be41"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DEAAC7AB87DD_tables.json",
+      "Bytes": 2784,
+      "SHA256": "424cc48990799ba9e9372432f2ce404e38958903a76169f486fe615d04245cff"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DEBFB8672545.txt",
+      "Bytes": 2414,
+      "SHA256": "740acdf88d5a7eb20d6bbfc9f4f3e1a7e1a854525027f5ac2825361a2729d349"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DEBFB8672545_content.txt",
+      "Bytes": 2414,
+      "SHA256": "c4f4d98623ba0e4555cb0ff6728980c8097dbbcd2d6c06523f8b2b34ce0f94b3"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-DEBFB8672545_tables.json",
+      "Bytes": 3399,
+      "SHA256": "e02e617d0e90afdce041c6deb4ed566036519f62bd1b5b777ef549a32e49a9d8"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E15C51A9D801.txt",
+      "Bytes": 3946,
+      "SHA256": "5af6711ab1bafea10cabac9f410e31025db8f7503418041067f44a7c546cc361"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E15C51A9D801_content.txt",
+      "Bytes": 2366,
+      "SHA256": "67a099625cd22b74983bf7b5097ebde527088000826c77c085f6d72114e0e323"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E15C51A9D801_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E1C88F8C9AB6.txt",
+      "Bytes": 1814,
+      "SHA256": "bab457e3cb36cf454d8befbc0784712daed6dbd81511615cdd06a92df31f3cac"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E1C88F8C9AB6_content.txt",
+      "Bytes": 1814,
+      "SHA256": "ed3700a0ef68346c090d254d7f4fcaedd8f7d6ce78c087fe82b0bd457d5580a4"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E1C88F8C9AB6_tables.json",
+      "Bytes": 2787,
+      "SHA256": "3991ceea2f8f8f611bd8bbb671548d88a28e7299b0fbaa604ea8bc3f73d6e8b5"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E48B6D79FD21.txt",
+      "Bytes": 7475,
+      "SHA256": "f60ea2c418934b2cf08df55a89b312e5d67c34852e3a467d7b418f99fdf6e4af"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E48B6D79FD21_content.txt",
+      "Bytes": 1985,
+      "SHA256": "c2e8fb2b256abe92d61156d53a2a284233640dfb038975b3e37caa921d36c9da"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E48B6D79FD21_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E554065B1C4C.txt",
+      "Bytes": 1360,
+      "SHA256": "fd43741e7854fabac30bbd6948afbadda9d65513e47558bb0da5e0dd70722110"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E554065B1C4C_content.txt",
+      "Bytes": 1328,
+      "SHA256": "d82a8d17db2e43ea1a7feedc664cd5fdcb8edd339c94d181fe0ce95b150cae59"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E554065B1C4C_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E6AFF9C2EFC1.txt",
+      "Bytes": 5821,
+      "SHA256": "91ededcc5e42ffccd595f34df859b78264489499f53797996ad3f704cb6b8652"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E6AFF9C2EFC1_content.txt",
+      "Bytes": 4288,
+      "SHA256": "57917af98a6cd654d722accf7d553e855da99b917a6a4bc467463d2aa7296db2"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E6AFF9C2EFC1_tables.json",
+      "Bytes": 3468,
+      "SHA256": "69070545c9985a51265997491035ebaec8881fb53eb9b96be976b884fe4bbf46"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E8AEF7B0239C.txt",
+      "Bytes": 3549,
+      "SHA256": "7935966068c444a9ed0ee55d224230ba928c812148ea4f74bf63819cf9cdc3d7"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E8AEF7B0239C_content.txt",
+      "Bytes": 1975,
+      "SHA256": "c27132eae64e64a52548bb9be2385ac079a0528acef9a8b3e18046cd25d4eaf1"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E8AEF7B0239C_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E8F34D511028.txt",
+      "Bytes": 1454,
+      "SHA256": "b654ff20c6a3bdc38f371acb60bfb2a0c5f0cd71b91a6e300620bc6314b09d71"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E8F34D511028_content.txt",
+      "Bytes": 1428,
+      "SHA256": "28ed8665cf937d1152f515293e088fd2522a31c54c3d1f4f7cb5d3a58b05fa18"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-E8F34D511028_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-EAF0FC70F127.txt",
+      "Bytes": 3062,
+      "SHA256": "7f008d02f9407411c82d8ca0ef3aea04dc27d1b7c05852959f5fa07f59f5519b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-EAF0FC70F127_content.txt",
+      "Bytes": 507,
+      "SHA256": "969c41dafb54ba44c4c723f996db9a089979d5a0a930c33c4db33e527baee56c"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-EAF0FC70F127_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-EB177F684B3F.txt",
+      "Bytes": 7409,
+      "SHA256": "b1c271cb616a5e3d29c17e7baaefb6aa07fe399d177e06af036b2697df8b542b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-EB177F684B3F_content.txt",
+      "Bytes": 1913,
+      "SHA256": "36afd6a573c3ff0c66767a46ebe87f03b075938e736dc89fa335a44a199903f7"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-EB177F684B3F_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-EB5EEE6444DB.txt",
+      "Bytes": 2406,
+      "SHA256": "629e20bddac9a8536d60f1226bd637a0fa3962f2f04035527cde459176f37724"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-EB5EEE6444DB_content.txt",
+      "Bytes": 2406,
+      "SHA256": "75391a053d8c564c13b1d995c04f7b846628bb173bcf0dd13ba05ffd4d8603f2"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-EB5EEE6444DB_tables.json",
+      "Bytes": 4044,
+      "SHA256": "6b84ed4b90b213aaa930e7d957e96c6b0ee531224d403628d28718d50d77056f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-ECD54FD0ECA0.txt",
+      "Bytes": 8282,
+      "SHA256": "f141dd9afbcfdb61495de45dbb09d6aec8b7397f8b148de94af17635367983fb"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-ECD54FD0ECA0_content.txt",
+      "Bytes": 904,
+      "SHA256": "6d18ead1cc25c856f8f3afc88d95ea789d432738425bd839b7340ef481fb014b"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-ECD54FD0ECA0_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-ED9C0C24A308.txt",
+      "Bytes": 4743,
+      "SHA256": "e65d5d49ed748cfaed02d5d065f956189ad0892215a9505a7b2544a4a75087ed"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-ED9C0C24A308_content.txt",
+      "Bytes": 2622,
+      "SHA256": "65e1796c7e887f1de30938f72aff111ad81c7a12ed410966b5330f842144ca26"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-ED9C0C24A308_tables.json",
+      "Bytes": 3065,
+      "SHA256": "663e357fda1317dfa8720c692cac3cfcd954f49451a8a53358039f18b0215f6e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-EF2FE5EEF36F.txt",
+      "Bytes": 5006,
+      "SHA256": "6e48febec4f0a630a808cfce2121b284ccc72e5ba5d65f3b90cc26919c63652f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-EF2FE5EEF36F_content.txt",
+      "Bytes": 3520,
+      "SHA256": "1a20f7a2ba2867daf4613b9d413dfaf1cbb7506409b0321bd1b9050024084a9d"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-EF2FE5EEF36F_tables.json",
+      "Bytes": 3347,
+      "SHA256": "8d5920c1fec03084c27c975d0bc217e4a8d99de72cdc869b6347817f93855e55"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F1391B8A7C0B.txt",
+      "Bytes": 2424,
+      "SHA256": "bd99a21557b5636fe4208845aae14ae1ceab6bea9a4771ac6aebc4ca6fa7880f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F1391B8A7C0B_content.txt",
+      "Bytes": 2429,
+      "SHA256": "24975ac52cec62ed54f5f5d18c137d7e46989c7f5a3db8b7c3601aa94da0874f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F1391B8A7C0B_tables.json",
+      "Bytes": 4076,
+      "SHA256": "ce2af71b6e4e4789eb5ee49d9dbff54a23bd4ee1d3c9b7d9892a9248096eb031"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F340ECD0AA84.txt",
+      "Bytes": 3476,
+      "SHA256": "70c50223a472c0cfd566fdc3da5623760615b991db19210cbeecb438315106e5"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F340ECD0AA84_content.txt",
+      "Bytes": 2003,
+      "SHA256": "bd9cfd6c405215b1cb950756c0fe163cd1268407c1c76df28185e5550f26bef3"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F340ECD0AA84_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F42BA28F471E.txt",
+      "Bytes": 1847,
+      "SHA256": "39500b245dbbfbd59022d531110b2eb2b737bc0c1f6436c1826fa66cddcbb1fa"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F42BA28F471E_content.txt",
+      "Bytes": 1847,
+      "SHA256": "56932125a7c8a6c4b3c98cf2302fbbdc5b7ec84263a0cbb37484af6762650770"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F42BA28F471E_tables.json",
+      "Bytes": 2814,
+      "SHA256": "ccc4882ebf2f1e2309f92c0d8d017bcbe330d84eb8aa2b4df309aabdc00aa4ef"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F4A569A6853A.txt",
+      "Bytes": 2472,
+      "SHA256": "72ca2aa6fc46ff508537de721d299d0c5f6e23d988fe194045baa413c21123be"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F4A569A6853A_content.txt",
+      "Bytes": 2472,
+      "SHA256": "488c6d26bdd2af0af5d5651cc122490321457a24372e55882f9d7265fd71757f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F4A569A6853A_tables.json",
+      "Bytes": 3435,
+      "SHA256": "037c0d61b66607fff98125ecbde71d7ca403ab1d7f14d234793ecd13c26eed08"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F579DAE88D81.txt",
+      "Bytes": 11602,
+      "SHA256": "ccf4488c603a2ce53bb3671b6b9799027d9edab87ca484f49d099ff3641797cf"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F579DAE88D81_content.txt",
+      "Bytes": 9781,
+      "SHA256": "b0d5520e47a2dcec6e73a55903f45022a77af29b3eabf96c08dbdc05eb889ede"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F579DAE88D81_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F6A9B9AA3376.txt",
+      "Bytes": 8296,
+      "SHA256": "cad1cdcad9e217c9d8618c3b7a182be726cfbb0f736fb5505b36151e984110da"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F6A9B9AA3376_content.txt",
+      "Bytes": 2780,
+      "SHA256": "171bfd20492fb4a7ff2122d36902ad695ff3b95961b03437fdbaef5e6aed02c9"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F6A9B9AA3376_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F82FB3C309D4.txt",
+      "Bytes": 2084,
+      "SHA256": "6255b1c50db77269e09ad50ed1c970d5ddfbe597f4177d4b0cefb811c1ce6dd0"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F82FB3C309D4_content.txt",
+      "Bytes": 2084,
+      "SHA256": "6bef1fa65e68016f089f8fec07240c13220b6e70cb035b158ab863d223528476"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F82FB3C309D4_tables.json",
+      "Bytes": 3051,
+      "SHA256": "858b747ae04d34ef9ad855c05a05cc56d5fd894487862c5394d49d926bbc8ea9"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F904AB6CD56B.txt",
+      "Bytes": 1342,
+      "SHA256": "d72afcf4481b7af96582af5a59251db93c2837a37996b7bc78a61e7809b1b306"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F904AB6CD56B_content.txt",
+      "Bytes": 1313,
+      "SHA256": "38f46dfe73e95e33ac9b49612b503b31de75f47b0000bfd731614e6d029094c6"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F904AB6CD56B_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F9204B1B1A5C.txt",
+      "Bytes": 2731,
+      "SHA256": "439b03a972db5dec9e2e5c5f1e17076bea1799a9b43a477d14b4c35f2599953c"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F9204B1B1A5C_content.txt",
+      "Bytes": 1293,
+      "SHA256": "ad14ba6ac4c64f4078040ff366d14bcce78817f15415a2fe1043db3d14a09750"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-F9204B1B1A5C_tables.json",
+      "Bytes": 2,
+      "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-FA8856A0A4BA.txt",
+      "Bytes": 2593,
+      "SHA256": "baef85cacb1b9deb04224b4d1c2896cf2c364130746f1e6931d6fe487854bcbd"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-FA8856A0A4BA_content.txt",
+      "Bytes": 2593,
+      "SHA256": "adb43d7f5df2334dcb4ce0a4487fcfae5cc332a83eec3085c4ac4cb3252af242"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-FA8856A0A4BA_tables.json",
+      "Bytes": 4210,
+      "SHA256": "f0fd8cb903096fa340678aadf4dc1ddd84e43bd8d15289f787692d5c56253489"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-FF6C9B66E265.txt",
+      "Bytes": 2339,
+      "SHA256": "64400d839fa8f7be2424460d59e6e159cec4bf5811d1c97e2982eef9c43ef61e"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-FF6C9B66E265_content.txt",
+      "Bytes": 2339,
+      "SHA256": "01e9168fa09f82485a0f46b08714e673320e78d472d545cf59cb9f9fbf329fa4"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/SRC-FF6C9B66E265_tables.json",
+      "Bytes": 3315,
+      "SHA256": "8559da79c1c16b2c1aa1f8c124f5291f858e4636dc637541bd9466e547031b9a"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_001_initial.txt",
+      "Bytes": 26759,
+      "SHA256": "77ab5d3f1d8aa8e9ed891b430e7a14a9b29898e3f2c7b505c92460d3606b1bc4"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_002_discovery.txt",
+      "Bytes": 34407,
+      "SHA256": "fdd5addf2e15a3a05509547d96ecc0be05e9866ab73804eefd979f793cbb8240"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_003_discovery.txt",
+      "Bytes": 27922,
+      "SHA256": "4fa74ed75ae52c7a670535a019f2d69ae32d9d4366cb5319d8183107c39765cc"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_004_discovery.txt",
+      "Bytes": 24207,
+      "SHA256": "2124ca05d7bc24ee4eca36c18d962d710ed3a59fa0328d6b613cd6874c2b77ed"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_005_discovery.txt",
+      "Bytes": 24562,
+      "SHA256": "82866cc17108f333db69456e1a701fee923e3ca0049eec3d59bbc29312fc240c"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_006_discovery.txt",
+      "Bytes": 26432,
+      "SHA256": "4c0aa176b11fb7fc7ff62540bcfc132f504b53e3c849d550fb7fc5d93508bc6f"
+    },
+    {
+      "Path": "datasets/02_Raw_Extracted_Data/Phase_03_Rural_Cooperative/WEB_007_identity.txt",
+      "Bytes": 4073,
+      "SHA256": "f244158341a108c9640e0f0bfb1d858eb89cae4194cdecd22589c4f08298c948"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/bank_investigation_21.csv",
+      "Bytes": 9199,
+      "SHA256": "4d64abd3f194c7e8958582ad566906b3a652957e83c56ca19cf5385c12c7f828"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/bank_investigation_21.json",
+      "Bytes": 16411,
+      "SHA256": "1a5d601c4fdc5989032790fbfee90055b1a7b231c88e3983e901828fd2f64944"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/claim_evidence.csv",
+      "Bytes": 1240845,
+      "SHA256": "5da5e780ae59dcebbb18f7079d53ba1d42f75dee7dc78ff605d75da42102e827"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/claim_evidence.json",
+      "Bytes": 1819457,
+      "SHA256": "01c588b9e628d6bcc885fcbc062899bf32fb6c7b55de8bd7fe1c9d0e213ace87"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/field_completeness.csv",
+      "Bytes": 1914,
+      "SHA256": "b3a6b76e532f596d8b53c414009703475204fc76361e3a45ba2c9778944ffbe7"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/field_completeness.json",
+      "Bytes": 3139,
+      "SHA256": "fa14b000d50d84fb1ade9c8d17ee390a9fef529dee749759060a979278c593b2"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/product_catalog.csv",
+      "Bytes": 408944,
+      "SHA256": "f96327a9aec115a1541c74badefab120b9008b6bae3cce82bd287a09820db6cb"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/product_catalog.json",
+      "Bytes": 689171,
+      "SHA256": "178fd49e992e9c3d7e37861338227a9fdce2148f164f70244279d1137331742c"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/PRODUCT_ID_REGISTRY.json",
+      "Bytes": 9392,
+      "SHA256": "fad7df2ddf1ecaed84f3ef150e6b660b9b7f8f6c3a0dd053a08169c7d6aaf12e"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/product_terms_variants.csv",
+      "Bytes": 60274,
+      "SHA256": "b1480acf3c68b0e58ef886c8db3a1f56dd9941fe1c12fbf78096ad40743895bd"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/product_terms_variants.json",
+      "Bytes": 99910,
+      "SHA256": "f5e64f1f47db05fe6a44e75482ac1b94884c1d73283b3baeb229fbe2738d7b5d"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/regulatory_evidence.csv",
+      "Bytes": 23545,
+      "SHA256": "dd1e4a38a1c8854c3a221f51a6ff8b0b26a4839a1e5dca7395f4fa5999f72c49"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/regulatory_evidence.json",
+      "Bytes": 37416,
+      "SHA256": "3b3de3cedd9e94be152e5403b4186445fb3a5439b8f584c0c6ffdd137222dad8"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/requirements_matrix_441.csv",
+      "Bytes": 102364,
+      "SHA256": "d8d865478df07c5334165fe681c075d0bb8c242fda2730319f8879e89f42b052"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/requirements_matrix_441.json",
+      "Bytes": 161900,
+      "SHA256": "45e60863a902e4a4c52dffc3f565c38a8fc102ad9cff547a26f1f25d16cae04f"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/responsive_table_duplicates.csv",
+      "Bytes": 2788,
+      "SHA256": "743d1474cf35add4e351fa113aa2743c1f98e40e4343c6adce060129d19006ad"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/responsive_table_duplicates.json",
+      "Bytes": 5118,
+      "SHA256": "e330e39c48c97fa367df11c24da7a576b886905dccd10aa24e51d6b061e67069"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/source_register.json",
+      "Bytes": 1442721,
+      "SHA256": "9ac10713b92478fd415117818f89c1db2c919c4ed2dcdca96afc563451511ba4"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/unresolved_issues.csv",
+      "Bytes": 6301,
+      "SHA256": "774d9d29e380f8b92f0c0b9cb48ecafddc4bec691a455d1a8596847d1fe80f91"
+    },
+    {
+      "Path": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/unresolved_issues.json",
+      "Bytes": 8880,
+      "SHA256": "8810d168c1548871842f98dc08a17eafda1123763cc5e0bbd4670323cfd8ae68"
+    },
+    {
+      "Path": "datasets/04_Verified_Data/Phase_03_Rural_Cooperative/READ_ME.md",
+      "Bytes": 371,
+      "SHA256": "0ed36ccfc3c7285eb20d30923c1476523a1be71cdb40dea14067bf3eb58901b6"
+    },
+    {
+      "Path": "datasets/04_Verified_Data/Phase_03_Rural_Cooperative/SOURCE_SUPPORTED_CANDIDATES.csv",
+      "Bytes": 296225,
+      "SHA256": "04af2badb54cee663ea7606825191de92fa74f8410fde54a5ac45155ac2cbd56"
+    },
+    {
+      "Path": "datasets/04_Verified_Data/Phase_03_Rural_Cooperative/SOURCE_SUPPORTED_CANDIDATES.json",
+      "Bytes": 516757,
+      "SHA256": "8618b688181d769e05b9deb144940e704bf122545522606c3e444dc5c4b7661f"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/archive_sources.py",
+      "Bytes": 3659,
+      "SHA256": "5ab1cf7973213a842c63ffa81ec18a8a1c82ea0c01ae6d7f2d9c1a57b925f71c"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/curate_phase03.py",
+      "Bytes": 41179,
+      "SHA256": "6ecab3a59b6cd6bfad96a3c11d052b37e0de86dd04cfdc6f26d8c3b2d8c21681"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/FINAL_VALIDATION.json",
+      "Bytes": 3834,
+      "SHA256": "64a59d1b3b7179f0c24a278d379f848570bfb2c1ba00fff3b62e38f53353209c"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/finalize_phase03.py",
+      "Bytes": 24061,
+      "SHA256": "cc393a66f0708bf706269ebcfc305ac316d53a10f212118a1b1629da454ea46e"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/INPUT_BASELINE.json",
+      "Bytes": 727,
+      "SHA256": "bcae33bf54bde0543d5887aa7e5e7be2c962ae9a19d127e5e7818cf92b98e225"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/INTEGRITY_RESULTS.json",
+      "Bytes": 1189,
+      "SHA256": "0e93b025ad29f03ea01143e11d3f1e5c8ec82ece48fcb2beef77d0aca34acbff"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/NINE_FILE_CHECKPOINT_REVIEW.json",
+      "Bytes": 3082,
+      "SHA256": "9932e76619bcbaef3bf4e38d0369dd085c46a68f64711ca89575529ac42ea053"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/phase03_model.py",
+      "Bytes": 9509,
+      "SHA256": "809d0515b606427a8f1bbd15ea1def0de0545b0d89e7b2b40a6c5786a371754d"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/PHASE_03_REPORT.md",
+      "Bytes": 19225,
+      "SHA256": "28c36eb011ca54e53673e1c01ddbe935e6ed8d96a03b0d527ef4978e42826606"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/PHASE_03_RURAL_COOPERATIVE_BANKS.xlsx",
+      "Bytes": 438963,
+      "SHA256": "d465ec48210da30a9920e611ce64d68405ab5044cf7aa53a342c54cdb9a9a15b"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/RUN_SUMMARY.json",
+      "Bytes": 1097,
+      "SHA256": "5bfc5fe7f9b2a1c17b74b0cb1ebe959d0f618b2c98ac74aa4b7e5ed0ab4d135a"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/validate_phase03.py",
+      "Bytes": 6876,
+      "SHA256": "b166384491ebfc89ad3a9a4395a13fbd600af20437683e66d5c87545b36f8540"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/VALIDATION_RESULTS.csv",
+      "Bytes": 2889,
+      "SHA256": "198e9420ee25ab11d142c1bf7d3861cd9ad2151863dbfa226e60957dcfcdb6ec"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/VALIDATION_RESULTS.json",
+      "Bytes": 4759,
+      "SHA256": "6a480136f6fb26673fbbace5464464a21e0e8631accb415420a360b5c64ffa07"
+    },
+    {
+      "Path": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/write_phase03_report.py",
+      "Bytes": 14192,
+      "SHA256": "cbf2db4b354e31638a057e4097645848458a9eedeec9f2f52a8a5914e8f4f9f3"
+    }
+  ],
+  "External_Unchanged_Source_References": [
+    {
+      "Path": "datasets/01_Official_Sources/Phase_02_BSP/BSP_BDA.pdf",
+      "SHA256": "f2e2fef5731cb999cd6f127c45f29c3e6860257da65f2c9962cb37b430512f16",
+      "Role": "Unchanged Phase 2 source reused with original date"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_02_BSP/BSP_DEMAND.pdf",
+      "SHA256": "16a8796b95a5a31fe7e75546efc3ebca9c99e587faed62b0ead9a75394621fa7",
+      "Role": "Unchanged Phase 2 source reused with original date"
+    },
+    {
+      "Path": "datasets/01_Official_Sources/Phase_02_BSP/BSP_TRANSFER.pdf",
+      "SHA256": "63668e62102e336f1c11f0ac620181b6cd9c29fc5cebc4ea1d6e1220a70afc41",
+      "Role": "Unchanged Phase 2 source reused with original date"
+    }
+  ],
+  "Inventory_Self_Hashes": "Excluded to avoid recursion"
+}

@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.bsp.gov.ph/Regulations/Issuances/2012/cl063.pdf",
+  "Bank_IDs": [],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-69AE3EDD0735DCCA",
+  "Access_UTC": "2026-11-29T10:28:42.330419+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bsp.gov.ph/Regulations/Issuances/2012/cl063.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Tue, 16 Jun 2020 03:32:07 GMT",
+  "HTTP_ETag": "\"{13C14396-E5F6-4BF8-97D8-CDABA6ED6FD1},2\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-69AE3EDD0735DCCA.pdf",
+  "Archive_SHA256": "7fb417bff9285d3049fd06a355daa9419b0cc92b337497d43541c793be797c64",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-69AE3EDD0735DCCA.txt",
+  "Text_SHA256": "ad3708d5a9abe531bba720ce4c75de6cf73d36650a179934ae87eaa74ecc6057",
+  "Bytes": 22582,
+  "Text_Characters": 7,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "PDF_SCANNED_OR_UNEXTRACTABLE_REQUIRES_VISUAL_REVIEW",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

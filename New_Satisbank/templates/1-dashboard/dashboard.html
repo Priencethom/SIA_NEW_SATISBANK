@@ -1,0 +1,108 @@
+{% extends 'module_base.html' %}
+{% block page_css %}
+{{ super() }}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/1-dashboard/dashboard.css') }}">
+<script defer src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}
+
+{% macro logo(bank) -%}
+{% if dashboard.logos.get(bank.bank_id) %}
+<img class="dash-bank-logo" src="{{ url_for('static',filename=dashboard.logos[bank.bank_id]) }}" alt="{{ bank.get('official_name',bank.get('name','Bank')) }} logo" loading="lazy">
+{% else %}<span class="dash-bank-logo dash-bank-fallback" aria-label="Bank"><i class="ri-bank-line" aria-hidden="true"></i></span>{% endif %}
+{%- endmacro %}
+{% macro rating(value) -%}
+{% if value %}<span class="dash-small-rating">{{ '%.2f'|format(value.value) }} <small>/ {{ value.scale_max }} <span class="dash-sr">on a scale from {{ value.scale_min }} to {{ value.scale_max }}</span></small></span>
+{% else %}<span aria-label="No verified rating">—</span>{% endif %}
+{%- endmacro %}
+{% macro empty(icon,title,description) -%}
+<div class="dash-empty"><span class="dash-empty-icon"><i class="{{ icon }}" aria-hidden="true"></i></span><h3>{{ title }}</h3><p>{{ description }}</p></div>
+{%- endmacro %}
+
+{% block content %}
+<div class="dashboard-content" data-dashboard>
+
+
+    <section aria-labelledby="dash-overview-title">
+        <div class="dash-section-heading"><div><h2 id="dash-overview-title">Customer satisfaction overview</h2><p>Research ratings across banks. Your personal importance ratings are kept separate.</p></div><span class="dash-status">Verified research only</span></div>
+        <div class="dash-rating-grid">
+        {% for card in dashboard.cards %}
+            <article class="dash-surface dash-rating-card" data-rating="{{ card.key }}" data-section="{{ loop.index + 1 }}">
+                <span class="dash-icon"><i class="{{ card.icon }}" aria-hidden="true"></i></span>
+                <h3>{{ card.label }}</h3>
+                {% if card.value is not none %}
+                    <p class="dash-rating-value">{{ '%.2f'|format(card.value) }} <small>/ {{ card.high }}</small></p>
+                    <meter min="{{ card.low }}" max="{{ card.high }}" value="{{ card.value }}" aria-label="{{ card.label }} rating">{{ card.value }}</meter>
+                    <p class="dash-rating-note">Scale {{ card.low }}–{{ card.high }} · {{ card.count }} rating samples</p>
+                    <details class="dash-context"><summary>Research context</summary><p>{{ card.context }}</p>{% for source in card.sources %}<a class="dash-text-link" href="{{ source|safe_http }}" target="_blank" rel="noopener noreferrer">Research source {{ loop.index }}</a>{% endfor %}</details>
+                {% else %}
+                    <p class="dash-rating-value" aria-label="Rating unavailable">—</p>
+                    <span class="dash-unavailable-track" aria-hidden="true"></span>
+                    <p class="dash-rating-note">No verified ratings available.</p>
+                {% endif %}
+            </article>
+        {% endfor %}
+        </div>
+    </section>
+
+    <div class="dash-overview-grid">
+        <section class="dash-surface" aria-labelledby="dash-top-title" data-section="7">
+            <div class="dash-section-heading"><div><h2 id="dash-top-title">Top-Rated Banks</h2><p>Based on verified overall satisfaction.</p></div><a class="dash-text-link" href="{{ url_for('analytics') }}">View all <span aria-hidden="true">↗</span></a></div>
+            {% if dashboard.top_banks %}
+            <ol class="dash-top-banks">
+            {% for bank in dashboard.top_banks %}
+                <li><span class="dash-rank">#{{ bank.rank }}</span>{{ logo(bank) }}<div class="dash-bank-detail"><h3>{{ bank.official_name }}</h3>{{ rating(bank.metrics.overall_satisfaction) }}<meter aria-label="{{ bank.official_name }} overall satisfaction" min="{{ bank.metrics.overall_satisfaction.scale_min }}" max="{{ bank.metrics.overall_satisfaction.scale_max }}" value="{{ bank.overall }}">{{ bank.overall }}</meter><a class="dash-text-link" href="{{ url_for('bankProfile',bank=bank.bank_id) }}">View bank profile</a></div></li>
+            {% endfor %}
+            </ol>
+            {% else %}{{ empty('ri-bank-line','Bank rankings are not yet available.','Top-rated banks will appear when sufficient comparable, verified satisfaction evidence is available.') }}{% endif %}
+        </section>
+
+        <section class="dash-surface" aria-labelledby="dash-digital-title" data-section="10">
+            <div class="dash-section-heading"><div><h2 id="dash-digital-title">Digital Banking Performance</h2><p>Compare customer ratings of digital banking.</p></div></div>
+            {% if dashboard.digital %}
+            <figure class="dash-chart">
+                <figcaption>Verified digital banking ratings · scale {{ dashboard.digital[0].rating.scale_min }}–{{ dashboard.digital[0].rating.scale_max }}. Bar length starts at the scale minimum.</figcaption>
+                {% for bank in dashboard.digital %}
+                <div class="dash-chart-row"><a class="dash-text-link" href="{{ url_for('bankProfile',bank=bank.bank_id) }}">{{ bank.official_name }}</a>
+                    <meter min="{{ bank.rating.scale_min }}" max="{{ bank.rating.scale_max }}" value="{{ bank.rating.value }}" title="{{ bank.official_name }}: {{ '%.2f'|format(bank.rating.value) }}, {{ bank.rating.sample_count }} rating samples" aria-label="{{ bank.official_name }} digital banking rating">{{ bank.rating.value }}</meter>
+                    {{ rating(bank.rating) }}<small>{{ bank.rating.sample_count }} rating samples · {% if bank.rating.source_url|safe_http %}<a class="dash-text-link" href="{{ bank.rating.source_url|safe_http }}" target="_blank" rel="noopener noreferrer">Research source</a>{% else %}CS09 simulated data{% endif %}</small></div>
+                {% endfor %}
+            </figure>
+            {% else %}{{ empty('ri-bar-chart-horizontal-line','No verified digital banking ratings.','A comparison chart will appear here when eligible digital banking research is available.') }}{% endif %}
+        </section>
+    </div>
+
+    <section class="dash-surface" aria-labelledby="dash-recommended-title" data-section="8" data-readiness="{{ recommendations.state }}">
+        <div class="dash-section-heading"><div><h2 id="dash-recommended-title">Recommended for You</h2><p>Discover banks that match your banking preferences.</p></div><a class="dash-button dash-secondary" href="{{ url_for('recommendations') }}">View All Recommendations <span aria-hidden="true">↗</span></a></div>
+        {% if recommendations.state == 'available' and recommendations.results %}
+        <div class="dash-recommendation-grid">
+        {% for bank in recommendations.results[:3] %}
+        <article class="dash-recommendation"><div class="dash-bank-heading">{{ logo(bank) }}<div><h3>{{ bank.name }}</h3>{% set identity=dashboard.bank_details.get(bank.bank_id,{}) %}{% if identity.get('bank_classification') %}<p>{{ identity.bank_classification }}</p>{% endif %}</div></div>
+            <p class="dash-match">{{ '%.2f'|format(bank.score) }}% <span>preference match</span></p>
+            <p>Evidence coverage: <strong>{{ '%.2f'|format(bank.coverage) }}%</strong> · {{ bank.supported_count }} assessable criteria</p>
+            <ul>{% for criterion in (bank.criteria|selectattr('state','in',['matched','partially_matched'])|list)[:3] %}<li><strong>{{ criterion.label }}</strong> — {{ criterion.reason }}</li>{% endfor %}</ul>
+            <div class="dash-actions"><a class="dash-button" href="{{ url_for('bankProfile',bank=bank.bank_id) }}">View Bank Profile</a>
+            {% if session.get('user_id') %}{% if bank.bank_id in dashboard.saved_bank_ids %}<a class="dash-button dash-secondary" href="{{ url_for('saveBanks') }}" title="Remove from Bookmarks"><i class="ri-bookmark-fill" aria-hidden="true"></i>Bookmarked</a>{% else %}<form action="{{ url_for('saveBanks') }}" method="post" data-dash-bookmark><input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="bank" value="{{ bank.bank_id }}"><input type="hidden" name="action" value="save"><button class="dash-button dash-secondary" type="submit" title="Save Bank"><i class="ri-bookmark-line" aria-hidden="true"></i>Save Bank</button></form>{% endif %}{% endif %}</div>
+        </article>
+        {% endfor %}
+        </div><p class="dash-footnote">Preference match measures fit to your choices; it is separate from customer satisfaction.</p>
+        {% else %}
+        {{ empty('ri-lightbulb-line','Personalized recommendations are not yet available.','We need sufficient verified banking information to identify banks that match your preferences.') }}
+        <div class="dash-actions">{% if session.get('user_id') %}<a class="dash-text-link" href="{{ url_for('survey') }}">{{ 'Complete your questionnaire' if recommendations.state in ['missing_preferences','incomplete_onboarding'] else 'Update banking preferences' }}</a>{% else %}<a class="dash-text-link" href="{{ url_for('login') }}">Sign in for personalized recommendations</a>{% endif %}</div>
+        {% endif %}
+    </section>
+
+    <section class="dash-surface" aria-labelledby="dash-rankings-title" data-section="7-table">
+        <div class="dash-section-heading"><div><h2 id="dash-rankings-title">Bank Rankings and Ratings</h2><p>Top 10 banks with eligible overall satisfaction evidence. Equal scores share a rank.</p></div><a class="dash-text-link" href="{{ url_for('analytics') }}">Explore analytics <span aria-hidden="true">↗</span></a></div>
+        <div class="dash-table-scroll" role="region" aria-label="Bank rankings table, scroll horizontally if needed" tabindex="0">
+            <table class="dash-ranking-table"><caption class="dash-sr">{{ 'CS09 simulated bank satisfaction ratings.' if academic_demo else 'Verified bank satisfaction ratings.' }} Missing dimensions are marked with a dash.</caption><thead><tr><th scope="col">Rank</th><th scope="col">Bank</th><th scope="col">Overall Rating</th><th scope="col">Service Quality</th><th scope="col">Trust</th><th scope="col">Digital Banking</th><th scope="col">Customer Loyalty</th></tr></thead>
+            <tbody>{% for bank in dashboard.rankings %}<tr><td>#{{ bank.rank }}</td><th scope="row"><a class="dash-table-bank" href="{{ url_for('bankProfile',bank=bank.bank_id) }}">{{ logo(bank) }}<span>{{ bank.official_name }}</span></a></th>{% for key in ['overall_satisfaction','service_quality','trust_security','digital_banking','loyalty'] %}<td>{{ rating(bank.metrics.get(key)) }}</td>{% endfor %}</tr>{% else %}<tr><td colspan="7" class="dash-table-empty">No verified rankings available. Banks will be ranked when sufficient eligible satisfaction evidence is available.</td></tr>{% endfor %}</tbody></table>
+        </div>
+    </section>
+
+    <section class="dash-surface" aria-labelledby="dash-insights-title" data-section="11">
+        <div class="dash-section-heading"><div><h2 id="dash-insights-title">Customer Satisfaction Insights</h2><p>{{ 'Findings from comparable CS09 simulated responses.' if academic_demo else 'Findings grounded in comparable, verified research.' }}</p></div></div>
+        {% if dashboard.insights %}<div class="dash-insight-grid">{% for insight in dashboard.insights %}<article class="dash-insight"><span class="dash-icon"><i class="ri-bar-chart-line" aria-hidden="true"></i></span><h3>{{ insight.title }}</h3><p><strong>{{ insight.label }} · {{ '%.2f'|format(insight.value) }} / {{ insight.high }}</strong></p><p>Relative to the available dimensions in the same research cohort; this does not establish a cause or an individual bank's performance.</p><small>Scale {{ insight.low }}–{{ insight.high }} · {{ insight.context }}</small></article>{% endfor %}</div>
+        {% else %}{{ empty('ri-file-chart-line','Research insights are on the way.','Customer satisfaction insights will become available once sufficient verified research data has been collected.') }}{% endif %}
+    </section>
+</div>
+{% endblock %}

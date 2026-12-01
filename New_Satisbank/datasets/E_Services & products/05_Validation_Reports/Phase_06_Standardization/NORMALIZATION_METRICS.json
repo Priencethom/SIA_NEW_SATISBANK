@@ -1,0 +1,57 @@
+{
+  "Mapping": [
+    {
+      "Dataset": "Original Interest Rates",
+      "Original_Rows": 362,
+      "Previously_Unmapped": 335,
+      "New_Supported_Product_Links": 273,
+      "Still_Unmapped_From_Original_Cohort": 62,
+      "Existing_Links_Retained_Or_Corrected": 26,
+      "Existing_Aggregate_Links_Withdrawn": 1,
+      "Important": "Identity linkage does not validate an undisclosed or unsupported financial value"
+    },
+    {
+      "Dataset": "Original Fees and Balances",
+      "Original_Rows": 96,
+      "Previously_Unmapped": 64,
+      "New_Supported_Product_Links": 47,
+      "Still_Unmapped_From_Original_Cohort": 17,
+      "Existing_Links_Retained_Or_Corrected": 30,
+      "Existing_Aggregate_Links_Withdrawn": 2,
+      "Important": "Identity linkage does not validate an undisclosed or unsupported financial value"
+    },
+    {
+      "Dataset": "Original Loan Details",
+      "Original_Rows": 69,
+      "Previously_Unmapped": 69,
+      "New_Supported_Product_Links": 0,
+      "Still_Unmapped_From_Original_Cohort": 69,
+      "Existing_Links_Retained_Or_Corrected": 0,
+      "Existing_Aggregate_Links_Withdrawn": 0,
+      "Important": "Identity linkage does not validate an undisclosed or unsupported financial value"
+    },
+    {
+      "Dataset": "BSP BDA",
+      "Original_Rows": 20,
+      "Previously_Unmapped": 20,
+      "New_Supported_Product_Links": 11,
+      "Still_Unmapped_From_Original_Cohort": 9,
+      "Existing_Links_Retained_Or_Corrected": 0,
+      "Existing_Aggregate_Links_Withdrawn": 0,
+      "Important": "Identity linkage does not validate an undisclosed or unsupported financial value"
+    }
+  ],
+  "Status_Counts_Unique": {
+    "NOT_PUBLICLY_DISCLOSED": 1091,
+    "UNVERIFIED": 948,
+    "CONFLICTING": 136,
+    "NOT_APPLICABLE": 107,
+    "HISTORICAL": 24,
+    "VERIFIED": 3122
+  },
+  "Products": 716,
+  "All_Claims": 5458,
+  "Exact_Duplicate_Claims": 30,
+  "New_Products": 7,
+  "Source_Conflicts": 11
+}

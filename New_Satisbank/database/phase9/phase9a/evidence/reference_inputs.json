@@ -1,0 +1,192 @@
+[
+  {
+    "path": "database/phase3/DATABASE_SCHEMA_REPORT.md",
+    "sha256": "8bbe5d3d61946d3381ab82c931c7c257879516ae9a40530a415416ee6355706b",
+    "bytes": 34731
+  },
+  {
+    "path": "database/phase3/docs/data_dictionary.csv",
+    "sha256": "929eedce5558025ad06dbaf751df63ac955162aa692ddee402cc425532cfab0f",
+    "bytes": 26710
+  },
+  {
+    "path": "database/phase3/scripts/build_schema.py",
+    "sha256": "d8dabb5036d43d585826f0d443f20c7237ef920a356806ab915804bdbb9b06cb",
+    "bytes": 30978
+  },
+  {
+    "path": "database/phase4/DATASET_IMPORT_REPORT.md",
+    "sha256": "4aeb7c9da1a55770c56f6f23305ce91189bacba513b0427c10219b58d0de5f8f",
+    "bytes": 9702
+  },
+  {
+    "path": "database/phase5/ONBOARDING_INTEGRATION_REPORT.md",
+    "sha256": "de5cedbb3bef7a91495de3609d5f3b93ce3ffd563e077dcf177199ad43cc6fef",
+    "bytes": 9074
+  },
+  {
+    "path": "database/phase6/SYSTEM_MODULE_INTEGRATION_REPORT.md",
+    "sha256": "f37bffca995563ebbad6d1a14d403655721a5a74bc1c0370718fd674b35297f1",
+    "bytes": 10541
+  },
+  {
+    "path": "database/phase7/RECOMMENDATION_SYSTEM_REPORT.md",
+    "sha256": "b90262baa9a0c9f0298e6e07999acdd35b6276cecffcd6a16e25deeaaabd2d08",
+    "bytes": 12003
+  },
+  {
+    "path": "database/phase8/PHASE9_DATA_VERIFICATION_PLAN.md",
+    "sha256": "b59465735d797a234bc8f49ae09bb16a9c6f8c8b17ad338e26a08e219ceb95a1",
+    "bytes": 3299
+  },
+  {
+    "path": "database/phase8/SYSTEM_TESTING_AND_VALIDATION_REPORT.md",
+    "sha256": "95fb21867547b788d2117a6ec3eeff34fa01fe81a4f210ac5bf05d47c0b1ae41",
+    "bytes": 10218
+  },
+  {
+    "path": "datasets/DATASET_AUDIT_REPORT.md",
+    "sha256": "4a32d63d4f867285e5fd3207d2b21f91dcedd6763bf196f70122eb7289360c7c",
+    "bytes": 159964
+  },
+  {
+    "path": "datasets/DATASET_CLEANING_REPORT.md",
+    "sha256": "67e0c7a34058b7af5d4848deb424c0766a4f79115f1f1ee0bdfb871282032e7a",
+    "bytes": 45065
+  },
+  {
+    "path": "datasets/cleaned/bank_master_and_scope/bank_classification.csv",
+    "sha256": "bedb9509026f31e29c7e13705457156bd9769e2bd54dd294886dd3102f52579d",
+    "bytes": 23422
+  },
+  {
+    "path": "datasets/cleaned/bank_master_and_scope/bank_master.csv",
+    "sha256": "0a67f7e853c628970b4cea11b8ec72c538c68954d418ed78de32cf8813333b98",
+    "bytes": 46884
+  },
+  {
+    "path": "datasets/cleaned/bank_master_and_scope/bank_official_profiles.csv",
+    "sha256": "c8b95704f9919bf7ff16dde4f22e511331191f5e179109fd311443b0b6b46901",
+    "bytes": 34439
+  },
+  {
+    "path": "datasets/cleaned/bank_master_and_scope/branch_presence_matrix.csv",
+    "sha256": "98ee00a0a56994694f6bb5edf4c70a2c2be1269e5e1490f13d7a38bf915a724c",
+    "bytes": 87960
+  },
+  {
+    "path": "datasets/cleaned/bank_master_and_scope/digital_bank_coverage.csv",
+    "sha256": "b1b63d1eaf088bad71c1601dd37bb23c86fa154de90089e6a7dbb67f0c42df1c",
+    "bytes": 5130
+  },
+  {
+    "path": "datasets/cleaned/bank_master_and_scope/operating_license_verification.csv",
+    "sha256": "c149426b6a3923d82ed149c0ae13b99cbac15c59b64f31da1559fc14ad9c56ad",
+    "bytes": 37732
+  },
+  {
+    "path": "datasets/cleaned/bank_master_and_scope/pangasinan_geographic_coverage.csv",
+    "sha256": "82b6530033d336d94a2fa444fb651879f04d572a1476d5fc200fb69d6a2b32ca",
+    "bytes": 30853
+  },
+  {
+    "path": "datasets/cleaned/bank_master_and_scope/reference/d001_d006_completion.csv",
+    "sha256": "b32bbf858413b16fae4d053cd7013fd9d4f2ded1784a99ce837b24dbe5812000",
+    "bytes": 7088
+  },
+  {
+    "path": "datasets/cleaned/bank_master_and_scope/reference/data_quality_report.csv",
+    "sha256": "8ec9fd8f958be7cbd4303cd2a3332fd2b48eac3f8da1b6182b4c64fcf5cede46",
+    "bytes": 6057
+  },
+  {
+    "path": "datasets/cleaned/bank_master_and_scope/reference/sources_references.csv",
+    "sha256": "716ececb04bcafbc39b1b3cf24ea03fe6d9adc9f65486138b3e1d26854995e20",
+    "bytes": 7184
+  },
+  {
+    "path": "datasets/cleaned/onboarding_mappings/bank_id_crosswalk.csv",
+    "sha256": "b2169b7a49df74c719fd2ed687473352816e53b7752e90525b1f48504b0da869",
+    "bytes": 11223
+  },
+  {
+    "path": "datasets/metadata/data_dictionary.csv",
+    "sha256": "85d1633380444a6cefa7d2efdf8060600492729fa779a358863fb40303bb19fb",
+    "bytes": 89149
+  },
+  {
+    "path": "datasets/original/A_Final_Pangasinan_Banks.docx",
+    "sha256": "a9117459467346a8c393999074a01ed7994bb9671e84b3de4adb5e36d86d7e9a",
+    "bytes": 12013
+  },
+  {
+    "path": "datasets/original/B_Bank master & scope.xlsx",
+    "sha256": "6899827748d8ab56ffbada37be80b97e76b42ad785a9b0f5f805f95edac30fd4",
+    "bytes": 81957
+  },
+  {
+    "path": "datasets/original/C_Branches & maps.xlsx",
+    "sha256": "93074ec9bb9c34cbf4e4223c324240cd296e212a82a437c7f4733ede64a08217",
+    "bytes": 39220
+  },
+  {
+    "path": "datasets/original/D_Customer satisfaction.xlsx",
+    "sha256": "3d8d7fb0ed22b09b9d7806d860fe68c0e2621232dc112e17f74c9ce2ec163d71",
+    "bytes": 90997
+  },
+  {
+    "path": "datasets/original/E_Services & products.xlsx",
+    "sha256": "39cacc7d04060614b610583a3f5b5c569e7cf4c1d4afd231a8e15247a7cdf498",
+    "bytes": 298539
+  },
+  {
+    "path": "datasets/processed/bank_master_and_scope/bank_classification.csv",
+    "sha256": "863d4f536a8ef8476aaca7ebe0292aea8dcfc58fb31ae19dff9167a46dab8edf",
+    "bytes": 15432
+  },
+  {
+    "path": "datasets/processed/bank_master_and_scope/bank_master.csv",
+    "sha256": "3b31d252384e83750e786f9cb27cfef5afd761003f3c3eb76155fee6be1a37ab",
+    "bytes": 35191
+  },
+  {
+    "path": "datasets/processed/bank_master_and_scope/bank_official_profiles.csv",
+    "sha256": "9b3d1c7bc7fd949c079d7fa9324b7fbfbfa60f2044a3d2d15de4dfe0b95449a4",
+    "bytes": 26302
+  },
+  {
+    "path": "datasets/processed/bank_master_and_scope/branch_presence_matrix.csv",
+    "sha256": "cdb1ecc4f2e73f044fe3f32c1745b77d3b736d80edd4d48e3df33bf41570d093",
+    "bytes": 60957
+  },
+  {
+    "path": "datasets/processed/bank_master_and_scope/digital_bank_coverage.csv",
+    "sha256": "d862dd75dea3cb9e334db3c4a53b5fe36057783f5c05f0cad3adfe84a9ed80f9",
+    "bytes": 4050
+  },
+  {
+    "path": "datasets/processed/bank_master_and_scope/operating_license_verification.csv",
+    "sha256": "3d5ac9debee0f5f9f0b53598e1c68ea956e1c2a08f0ed5255baa1f07972ea035",
+    "bytes": 29203
+  },
+  {
+    "path": "datasets/processed/bank_master_and_scope/pangasinan_geographic_coverage.csv",
+    "sha256": "5717349cafc283f766dd9a79e55b3807a469abbbfebcb528b59dce9ba85d0adc",
+    "bytes": 23408
+  },
+  {
+    "path": "datasets/processed/bank_master_and_scope/reference/d001_d006_completion.csv",
+    "sha256": "073859814b85db5e6d6ad05f0a30978914d8507f390bc1694625ddcc0fb264c3",
+    "bytes": 4092
+  },
+  {
+    "path": "datasets/processed/bank_master_and_scope/reference/data_quality_report.csv",
+    "sha256": "1e4dd2d08f8129977432a1ea6d2c8c912fbf072dc5982247c5e7febba4adefb8",
+    "bytes": 4423
+  },
+  {
+    "path": "datasets/processed/bank_master_and_scope/reference/sources_references.csv",
+    "sha256": "073276892a1a2afdb35a55c94ecc1526634413f5253328f535a570a456c822d6",
+    "bytes": 5163
+  }
+]

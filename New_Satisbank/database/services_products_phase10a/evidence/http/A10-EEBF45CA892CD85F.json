@@ -1,0 +1,38 @@
+{
+  "URL": "https://www.uno.bank/time-deposit/",
+  "Bank_IDs": [
+    "SB-049"
+  ],
+  "Source_Keys": [
+    "P5|W5-UNO-TD"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "5731059a72e04a838490215f8920dd7afaf7795801cdcbd35a2978f560ad51bc"
+  ],
+  "Evidence_ID": "A10-EEBF45CA892CD85F",
+  "Access_UTC": "2026-11-29T10:27:50.987560+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.uno.bank/time-deposit/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-EEBF45CA892CD85F.html",
+  "Archive_SHA256": "1868338b30e087236d651aa7ffc5cb9d532bc5d66b30778194ea09cecad43775",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-EEBF45CA892CD85F.txt",
+  "Text_SHA256": "a9bc5f6faca12cadc146ecb407b0ae1e823670c500424bc530ba9b30aad310a1",
+  "Bytes": 239325,
+  "Text_Characters": 11687,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-EEBF45CA892CD85F",
+  "Original Phase10 URL": "https://www.uno.bank/time-deposit/"
+}

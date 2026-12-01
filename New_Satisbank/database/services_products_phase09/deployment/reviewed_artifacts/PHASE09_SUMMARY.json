@@ -1,0 +1,18 @@
+{
+  "status": "AWAITING_USER_APPROVAL_FOR_LIVE_STAGING",
+  "tests_passed": 72,
+  "tests_failed": 0,
+  "live_writes": false,
+  "new_tables_proposed": 3,
+  "stage_records": 1943,
+  "new_products": 489,
+  "reused_products": 28,
+  "publication_versions": 517,
+  "rates": 93,
+  "fee_balance_rows": 462,
+  "category_mapped": 456,
+  "category_unresolved": 61,
+  "backup_verified": true,
+  "live_integrity_unchanged": true,
+  "files_unchanged": true
+}

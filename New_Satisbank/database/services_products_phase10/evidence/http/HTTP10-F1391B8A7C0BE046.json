@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.ficobank.com/DepositProducts/pca.htm",
+  "Bank_IDs": [
+    "SB-017"
+  ],
+  "Source_Keys": [
+    "P3|SRC-F1391B8A7C0B"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "d3aff41905d4ae5d338e441c9fbe5bab07a72f783e9cec3942b1703b6ebb6249"
+  ],
+  "Evidence_ID": "HTTP10-F1391B8A7C0BE046",
+  "Access_UTC": "2026-11-29T10:28:05.345266+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ficobank.com/DepositProducts/pca.htm",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Wed, 07 Aug 2024 07:47:50 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-F1391B8A7C0BE046.html",
+  "Archive_SHA256": "d3aff41905d4ae5d338e441c9fbe5bab07a72f783e9cec3942b1703b6ebb6249",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-F1391B8A7C0BE046.txt",
+  "Text_SHA256": "bbf6ce13935604d7efa2f002835022149f5229ba354550df7bb53f2cd1f62095",
+  "Bytes": 14102,
+  "Text_Characters": 1940,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

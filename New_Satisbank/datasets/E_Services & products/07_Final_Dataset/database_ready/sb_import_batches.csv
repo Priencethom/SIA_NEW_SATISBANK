@@ -1,0 +1,2 @@
+batch_id,dataset_id,readiness_status,data_class,target_layer,batch_status,idempotency_key,records_accepted,records_rejected,started_at,finished_at
+1,SERVICES_PRODUCTS_PHASE08,STAGING ONLY,BANKING,STAGING,PENDING,PHASE08-04521ccf9eb52bd67254aca39af215da17449253,0,0,,

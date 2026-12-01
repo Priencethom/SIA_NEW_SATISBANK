@@ -1,0 +1,42 @@
+[
+  {
+    "File": "datasets/E_Services & products.xlsx",
+    "Before SHA256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347",
+    "After SHA256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347",
+    "Before Bytes": 289681,
+    "After Bytes": 289681,
+    "Unchanged": true
+  },
+  {
+    "File": "datasets/06_Backup/Phase_01_Audit/B_Bank master & scope_REFERENCE_BACKUP.xlsx",
+    "Before SHA256": "92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541",
+    "After SHA256": "92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541",
+    "Before Bytes": 85051,
+    "After Bytes": 85051,
+    "Unchanged": true
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/PHASE_03_REPORT.md",
+    "Before SHA256": "28c36eb011ca54e53673e1c01ddbe935e6ed8d96a03b0d527ef4978e42826606",
+    "After SHA256": "28c36eb011ca54e53673e1c01ddbe935e6ed8d96a03b0d527ef4978e42826606",
+    "Before Bytes": 19225,
+    "After Bytes": 19225,
+    "Unchanged": true
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_03_Rural_Cooperative/PHASE_03_RURAL_COOPERATIVE_BANKS.xlsx",
+    "Before SHA256": "d465ec48210da30a9920e611ce64d68405ab5044cf7aa53a342c54cdb9a9a15b",
+    "After SHA256": "d465ec48210da30a9920e611ce64d68405ab5044cf7aa53a342c54cdb9a9a15b",
+    "Before Bytes": 438963,
+    "After Bytes": 438963,
+    "Unchanged": true
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_03_Rural_Cooperative/PRODUCT_ID_REGISTRY.json",
+    "Before SHA256": "fad7df2ddf1ecaed84f3ef150e6b660b9b7f8f6c3a0dd053a08169c7d6aaf12e",
+    "After SHA256": "fad7df2ddf1ecaed84f3ef150e6b660b9b7f8f6c3a0dd053a08169c7d6aaf12e",
+    "Before Bytes": 9392,
+    "After Bytes": 9392,
+    "Unchanged": true
+  }
+]

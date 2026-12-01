@@ -1,0 +1,14 @@
+﻿{% extends 'module_base.html' %}{% from 'module_parts.html' import preference_summary %}{% from 'recommendation_parts.html' import availability,result_cards %}
+{% block content %}<div class="module-content">
+<section class="module-card"><h2>Bank matches for {{ username }}</h2>{{ availability(recommendations) }}
+<p>Preference match percentages describe the assessed criteria. Evidence coverage shows how much of your applicable preferences can be evaluated.</p>
+<p>Configuration {{ recommendations.configuration }} · Minimum evidence coverage {{ recommendations.threshold }}%</p>
+</section>
+{% if recommendations.preferences %}<section class="module-card"><h2>Your saved banking preferences</h2>{{ preference_summary(recommendations.preferences) }}</section>{% endif %}
+{{ result_cards(recommendations) }}
+{% if recommendations.notes %}<section class="module-card"><h2>Saved choices requiring review</h2><ul>{% for note in recommendations.notes %}<li>{{ note }}</li>{% endfor %}</ul></section>{% endif %}
+{% if recommendations.evaluated and not recommendations.results %}<section class="module-card"><h2>Evidence review</h2><p>The following candidates lack sufficient matching evidence for a recommendation.</p>
+{% for item in recommendations.evaluated %}<details><summary>{{ item.name }} · Evidence coverage {{ '%.2f'|format(item.coverage) }}%</summary><ul>{% for c in item.criteria %}<li>{{ c.label }} — {{ c.reason }}</li>{% endfor %}</ul></details>{% endfor %}</section>{% endif %}
+<section class="module-card"><p>Recommendations are informational. They do not guarantee suitability, account approval, financial returns or bank safety. Customer satisfaction measurements require their own verified research.</p></section>
+</div>{% endblock %}
+

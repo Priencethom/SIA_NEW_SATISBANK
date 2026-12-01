@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.gmbank.com.ph/deposit-details-time-deposit-account/",
+  "Bank_IDs": [
+    "SB-018"
+  ],
+  "Source_Keys": [
+    "P3|SRC-BD9AB0E2772E"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "662b69e781c4671fa8be536d7d6cd2713742d91cc327f8eb4b666ca46fa84c3b"
+  ],
+  "Evidence_ID": "HTTP10-BD9AB0E2772EE84C",
+  "Access_UTC": "2026-11-29T10:27:55.480900+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.gmbank.com.ph/deposit-details-time-deposit-account/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-BD9AB0E2772EE84C.html",
+  "Archive_SHA256": "44bf4478ac95cba7608fa178439c4212d9e9e496d3bc95bf81527989569d9dc4",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-BD9AB0E2772EE84C.txt",
+  "Text_SHA256": "00aa7ffad66c973a8924f18958132edaa475071131c550806cea0708bb104684",
+  "Bytes": 91058,
+  "Text_Characters": 5047,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,91 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Limits and Fees",
+    "Rows": [
+      [
+        "Transaction Type",
+        "Entity",
+        "Limit per Transaction",
+        "Daily Limit",
+        "Transaction Fee"
+      ],
+      [
+        "ATM Withdrawal",
+        "Bank of Commerce",
+        "Php10,000",
+        "Php20,000",
+        "FREE"
+      ],
+      [
+        "BancNet",
+        "Depends on Bank",
+        "Php20,000",
+        "Php13.00"
+      ],
+      [
+        "Mastercard (International)",
+        "Depends on Bank",
+        "Php20,000 equivalent",
+        "Php175.00 + acquirer bank’s fee at Mastercard forex rate"
+      ],
+      [
+        "ATM Balance Inquiry",
+        "Bank of Commerce",
+        "",
+        "",
+        "FREE"
+      ],
+      [
+        "BancNet",
+        "",
+        "",
+        "Php2.00"
+      ],
+      [
+        "Mastercard (International)",
+        "",
+        "",
+        "Php75.00 + acquirer bank’s fee at Mastercard forex rate"
+      ],
+      [
+        "ATM Bill Payment",
+        "Bank of Commerce",
+        "Available Balance",
+        "Available Balance",
+        "FREE"
+      ],
+      [
+        "BancNet",
+        "Available Balance",
+        "Available Balance",
+        "FREE"
+      ],
+      [
+        "Combined POS and Online Purchase",
+        "Mastercard (Domestic)",
+        "No limit; but should not exceed MAXIMUM CUMULATIVE PURCHASE LIMIT per day",
+        "• Junior Smart Savers (Php5,000) • Regular and Sikap Pinoy (Php20,000) • Priority Access (Php50,000)",
+        "FREE"
+      ],
+      [
+        "Mastercard (International)",
+        "No limit; but should not exceed MAXIMUM CUMULATIVE PURCHASE LIMIT per day",
+        "• Junior Smart Savers (Php5,000) • Regular and Sikap Pinoy (Php20,000) • Priority Access (Php50,000)",
+        "No fixed fee (Note: Transaction converted to Pesos at Mastercard forex rate)"
+      ],
+      [
+        "Mastercard Contactless (tap)",
+        "Php2,000 (or equivalent, if overseas)",
+        "Php2,000 (or equivalent, if overseas)",
+        "Same as for Domestic and International Mastercard transactions"
+      ],
+      [
+        "BancNet",
+        "Php20,000 (shared with ATM limit)",
+        "Php20,000 (shared with ATM limit)",
+        "FREE"
+      ]
+    ]
+  }
+]

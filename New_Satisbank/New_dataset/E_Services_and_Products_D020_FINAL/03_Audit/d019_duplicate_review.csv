@@ -1,0 +1,2 @@
+﻿dataset,record_ids,decision,reason
+All core tables,,NO_SAFE_DUPLICATES_REMOVED,Distinct product categories and disclosure variants retained; exact context-aware duplicate candidates not found.

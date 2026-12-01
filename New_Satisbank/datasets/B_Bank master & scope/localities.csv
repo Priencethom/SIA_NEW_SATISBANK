@@ -1,0 +1,49 @@
+﻿lgu_id,locality_name,locality_type,reported_bank_count,reported_branch_count,verified_branch_count,coverage_status,digital_access_scope
+LGU-01,Alaminos City,City,11,12,0,source_listing_only,available_in_scope_subject_to_access
+LGU-02,Dagupan City,City,23,34,0,source_listing_only,available_in_scope_subject_to_access
+LGU-03,San Carlos City,City,8,9,0,source_listing_only,available_in_scope_subject_to_access
+LGU-04,Urdaneta City,City,21,26,0,source_listing_only,available_in_scope_subject_to_access
+LGU-05,Agno,Municipality,0,0,0,no_source_listing,available_in_scope_subject_to_access
+LGU-06,Aguilar,Municipality,1,1,0,source_listing_only,available_in_scope_subject_to_access
+LGU-07,Alcala,Municipality,1,1,0,source_listing_only,available_in_scope_subject_to_access
+LGU-08,Anda,Municipality,1,1,0,source_listing_only,available_in_scope_subject_to_access
+LGU-09,Asingan,Municipality,4,4,0,source_listing_only,available_in_scope_subject_to_access
+LGU-10,Balungao,Municipality,0,0,0,no_source_listing,available_in_scope_subject_to_access
+LGU-11,Bani,Municipality,3,3,0,source_listing_only,available_in_scope_subject_to_access
+LGU-12,Basista,Municipality,1,1,0,source_listing_only,available_in_scope_subject_to_access
+LGU-13,Bautista,Municipality,1,1,0,source_listing_only,available_in_scope_subject_to_access
+LGU-14,Bayambang,Municipality,7,7,0,source_listing_only,available_in_scope_subject_to_access
+LGU-15,Binalonan,Municipality,5,5,0,source_listing_only,available_in_scope_subject_to_access
+LGU-16,Binmaley,Municipality,3,3,0,source_listing_only,available_in_scope_subject_to_access
+LGU-17,Bolinao,Municipality,4,4,0,source_listing_only,available_in_scope_subject_to_access
+LGU-18,Bugallon,Municipality,2,2,0,source_listing_only,available_in_scope_subject_to_access
+LGU-19,Burgos,Municipality,2,2,0,source_listing_only,available_in_scope_subject_to_access
+LGU-20,Calasiao,Municipality,7,7,0,source_listing_only,available_in_scope_subject_to_access
+LGU-21,Dasol,Municipality,1,1,0,source_listing_only,available_in_scope_subject_to_access
+LGU-22,Infanta,Municipality,1,1,0,source_listing_only,available_in_scope_subject_to_access
+LGU-23,Labrador,Municipality,1,1,0,source_listing_only,available_in_scope_subject_to_access
+LGU-24,Laoac,Municipality,1,1,0,source_listing_only,available_in_scope_subject_to_access
+LGU-25,Lingayen,Municipality,8,8,0,source_listing_only,available_in_scope_subject_to_access
+LGU-26,Mabini,Municipality,2,2,0,source_listing_only,available_in_scope_subject_to_access
+LGU-27,Malasiqui,Municipality,6,6,0,source_listing_only,available_in_scope_subject_to_access
+LGU-28,Manaoag,Municipality,2,2,0,source_listing_only,available_in_scope_subject_to_access
+LGU-29,Mangaldan,Municipality,6,6,0,source_listing_only,available_in_scope_subject_to_access
+LGU-30,Mangatarem,Municipality,6,6,0,source_listing_only,available_in_scope_subject_to_access
+LGU-31,Mapandan,Municipality,1,1,0,source_listing_only,available_in_scope_subject_to_access
+LGU-32,Natividad,Municipality,1,1,0,source_listing_only,available_in_scope_subject_to_access
+LGU-33,Pozorrubio,Municipality,5,5,0,source_listing_only,available_in_scope_subject_to_access
+LGU-34,Rosales,Municipality,10,10,0,source_listing_only,available_in_scope_subject_to_access
+LGU-35,San Fabian,Municipality,4,4,0,source_listing_only,available_in_scope_subject_to_access
+LGU-36,San Jacinto,Municipality,3,3,0,source_listing_only,available_in_scope_subject_to_access
+LGU-37,San Manuel,Municipality,2,2,0,source_listing_only,available_in_scope_subject_to_access
+LGU-38,San Nicolas,Municipality,0,0,0,no_source_listing,available_in_scope_subject_to_access
+LGU-39,San Quintin,Municipality,0,0,0,no_source_listing,available_in_scope_subject_to_access
+LGU-40,Santa Barbara,Municipality,0,0,0,no_source_listing,available_in_scope_subject_to_access
+LGU-41,Santa Maria,Municipality,2,2,0,source_listing_only,available_in_scope_subject_to_access
+LGU-42,Santo Tomas,Municipality,0,0,0,no_source_listing,available_in_scope_subject_to_access
+LGU-43,Sison,Municipality,1,1,0,source_listing_only,available_in_scope_subject_to_access
+LGU-44,Sual,Municipality,3,3,0,source_listing_only,available_in_scope_subject_to_access
+LGU-45,Tayug,Municipality,8,8,0,source_listing_only,available_in_scope_subject_to_access
+LGU-46,Umingan,Municipality,3,3,0,source_listing_only,available_in_scope_subject_to_access
+LGU-47,Urbiztondo,Municipality,0,0,0,no_source_listing,available_in_scope_subject_to_access
+LGU-48,Villasis,Municipality,2,2,0,source_listing_only,available_in_scope_subject_to_access

@@ -1,0 +1,32 @@
+{
+  "URL": "https://www.landbank.com/storage/uploads/files/library/03-lending-services/03-lending-services-2026-03-31-ce3b4834.pdf",
+  "Bank_IDs": [
+    "SB-020"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-CCF20416AED9E780",
+  "Access_UTC": "2026-11-29T10:27:38.983774+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.landbank.com/storage/uploads/files/library/03-lending-services/03-lending-services-2026-03-31-ce3b4834.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Tue, 31 Mar 2026 07:31:24 GMT",
+  "HTTP_ETag": "\"ff578-64e4cf4604890\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-CCF20416AED9E780.pdf",
+  "Archive_SHA256": "3a601b9f14a4dcfab8be73216e3abaf4bde7db74b52cb0a2f011c659cdf6ade4",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-CCF20416AED9E780.txt",
+  "Text_SHA256": "f6ac0ff9a05338b86c3696274e3d4fa8f1f11a6613fbfcb49e64f22d5e8f4836",
+  "Bytes": 1045880,
+  "Text_Characters": 140134,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "Issue_ID": "ISS5-001",
+    "Bank_ID": "SB-044",
+    "Field": "Product identity",
+    "Finding": "Original Go Save URL returns 404; current GoalSave name lacks explicit rename proof.",
+    "Treatment": "Do not overwrite PRD-0031; maintain legacy identity and new GoalSave ID.",
+    "Source_IDs": "S5-791F44A88E43; S5-FAQ-1ACB3D94F0",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-002",
+    "Bank_ID": "SB-044",
+    "Field": "Interest crediting",
+    "Finding": "GoalSave public FAQ says daily interest addition; account T&C says first day of month.",
+    "Treatment": "Rate 3% supported; crediting cadence unresolved.",
+    "Source_IDs": "S5-FAQ-1ACB3D94F0; S5-9E17BF140332",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-003",
+    "Bank_ID": "SB-045",
+    "Field": "TD boosted rates",
+    "Finding": "Hero: 5.5/6/5.75% at 3/6/12 months; body/FAQ: up to5.50%. Both claim Oct1,2026 applicability.",
+    "Treatment": "Keep all candidates; no boosted TD rate enters current regular view.",
+    "Source_IDs": "S5-1AADDAF59192",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-004",
+    "Bank_ID": "SB-045",
+    "Field": "Savings InstaPay fee",
+    "Finding": "Savings page PHP15 vs TD page shared transfer copy PHP10; linked help renders Loading/CSS error.",
+    "Treatment": "Keep PHP15 and alternative PHP10 with conflict flag; verify app fee before import.",
+    "Source_IDs": "S5-45FF198AF1E5; S5-1AADDAF59192; S5-1F0566FEB784",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-005",
+    "Bank_ID": "SB-045",
+    "Field": "Personal Goals rates/cap",
+    "Finding": "Generic page/Annex retain older4%/1M and Sep2025 wording; bank TieredPersonalGoals link resolves to Oct-Dec2026 dated promo, marginal tiers to100k.",
+    "Treatment": "Use dated campaign only as promotional, not permanent regular8%. Retain older terms in evidence, reconcile base/after-promo rules.",
+    "Source_IDs": "S5-371199A5958B; S5-FE1CDE7D0C09",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-006",
+    "Bank_ID": "SB-045",
+    "Field": "Savings base rate date",
+    "Finding": "Original dataset says May1,2026; current official highinterest page says April1,2026, while calculator retains3.5% copy.",
+    "Treatment": "Keep observed3% base and disclosedApril1 source date; retain legacy unchanged, calculator conflict noted.",
+    "Source_IDs": "S5-324BE2516455",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-007",
+    "Bank_ID": "SB-046",
+    "Field": "Own loan availability",
+    "Finding": "Multi-purpose-loan page says own loan will launch soon and refers customers to parent LANDBANK meanwhile.",
+    "Treatment": "No active OFBank digital loan product fabricated; preserve referral/planned status.",
+    "Source_IDs": "S5-7A7F4874DCDE; S5-47A5D5C49D27",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-008",
+    "Bank_ID": "SB-047",
+    "Field": "TD historical offer and early withdrawal",
+    "Finding": "February6% FAQ remains accessible; current dated Aug24schedule4%+conditional1% or3.5%+conditional1%. Marketing also says early withdrawal1% while account rate table0.1%.",
+    "Treatment": "Use dated new-booking table; retain historical6% separately and confirm early-withdrawal contract.",
+    "Source_IDs": "S5-5B3B17457691; S5-B1B9B8A0772B; S5-2966EF25AA53",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-009",
+    "Bank_ID": "SB-048",
+    "Field": "Integration status",
+    "Finding": "Official advisory describes board-approved UnionBank integration plan subject to BSP and other approvals; channels said to operate as usual.",
+    "Treatment": "Retain bank identity and pending integration advisory; do not mark closed/merged.",
+    "Source_IDs": "S5-67CD59A6401A",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-010",
+    "Bank_ID": "SB-048",
+    "Field": "Loan fees and waiver eligibility",
+    "Finding": "Cash-loan rates page maximum10% processing vs different FAQ tier schedule; BSP Aug2026 bulletin includes UD in zero-InstaPay list while bank table listsPHP10.",
+    "Treatment": "Preserve scoped channel/date evidence; do not apply loan-repayment UPAY fees to deposit transfers; confirm current waiver/contract.",
+    "Source_IDs": "S5-67CD59A6401A; S5-2ED3B4D4EC7F; S5-224725CF4FC1",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-011",
+    "Bank_ID": "SB-048",
+    "Field": "Savings naming",
+    "Finding": "Current savings page UD Save Account; TD footnote says UbehSave.",
+    "Treatment": "Reuse original UD Save ID with explicit alias/source inconsistency; no second savings identity inferred.",
+    "Source_IDs": "S5-38B4F5C4CC73; S5-67CD59A6401A",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-012",
+    "Bank_ID": "SB-049",
+    "Field": "TD placement ceiling",
+    "Finding": "Current product calculator/page references1M while FAQ states500k per deposit.",
+    "Treatment": "Retain both, no verified maximum imported until bank confirms.",
+    "Source_IDs": "W5-UNO-TD; W5-UNO-FAQ",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-013",
+    "Bank_ID": "SB-049",
+    "Field": "InstaPay fee",
+    "Finding": "Current undated FAQPHP5 vs official March3,2025 schedulePHP8; fees page times out.",
+    "Treatment": "Keep fee candidates flagged; PESONetfree supported by both.",
+    "Source_IDs": "W5-UNO-FAQ; S5-07AC88D3ABF7",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-014",
+    "Bank_ID": "SB-049",
+    "Field": "Loan illustrations",
+    "Finding": "Page monthly add-on example lists inconsistent repayment figures; APR/EIR table expressly illustrative.",
+    "Treatment": "Do not use examples as personalized amortization calculator; preserve published bases separately.",
+    "Source_IDs": "W5-UNO-LOAN",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-015",
+    "Bank_ID": "SB-049",
+    "Field": "Old promotion",
+    "Finding": "1percentage-point bonus applies Oct11–31,2026 only; posting deadlineNov15.",
+    "Treatment": "Expired, excluded from regular/current-rate candidates.",
+    "Source_IDs": "W5-UNO-BONUS",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-016",
+    "Bank_ID": "BSP",
+    "Field": "Digital-bank count",
+    "Finding": "Aug2026 bulletin says6authorized banks but enumerates7; Oct2026 RTGS table lists7 including MariBank with rural legal-name parenthetical.",
+    "Treatment": "Fixed canonical six investigated; no national-count/extra bank-master changes inferred.",
+    "Source_IDs": "S5-224725CF4FC1; S5-32E830DE96A4",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-017",
+    "Bank_ID": "SB-045",
+    "Field": "Loan-linked savings campaign",
+    "Finding": "Highinterest page link labels2months; Nov2026 campaign states3months but required notification quotesOct31deadline.",
+    "Treatment": "Preserve bonus and conflicting periods; not assumed currently available to all users.",
+    "Source_IDs": "S5-324BE2516455; S5-6781783DFB9B",
+    "Status": "REQUIRES_RECONCILIATION"
+  },
+  {
+    "Issue_ID": "ISS5-018",
+    "Bank_ID": "SB-046",
+    "Field": "InstaPay waiver scope",
+    "Finding": "OFBank product tables listPHP15 while BSPAug2026summary listsOFBank among zero-InstaPay institutions.",
+    "Treatment": "Preserve both as channel/eligibility/date-dependent candidates; request current fee/waiver confirmation.",
+    "Source_IDs": "S5-260253888C0A; S5-CDDBC16357FD; S5-224725CF4FC1",
+    "Status": "REQUIRES_RECONCILIATION"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "URL": "https://www.psbank.com.ph/deposits/time-deposit/time-deposit-product-lists/psbank-peso-time-deposit/",
+  "Bank_IDs": [
+    "SB-029"
+  ],
+  "Source_Keys": [
+    "P4|S4-D60B9A056966"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "ec5161cdb20d389edb62e7a7c945d896fc86f113be6573505cc555b1dbfb8aeb"
+  ],
+  "Evidence_ID": "HTTP10-D60B9A05696696BE",
+  "Access_UTC": "2026-11-29T10:27:45.140269+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.psbank.com.ph/deposits/time-deposit/time-deposit-product-lists/psbank-peso-time-deposit/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-D60B9A05696696BE.html",
+  "Archive_SHA256": "82feec6e154212336673dd3359e1ca7816f8a1dfcf85d3f823c8e1e010385bf6",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-D60B9A05696696BE.txt",
+  "Text_SHA256": "be3e05c742e6eefbd7e021fb3f63a33383e39bc7ab6cabd15c3969bc52054fa5",
+  "Bytes": 256061,
+  "Text_Characters": 13116,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

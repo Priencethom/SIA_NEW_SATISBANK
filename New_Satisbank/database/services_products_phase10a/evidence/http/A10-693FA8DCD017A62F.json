@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.pdic.gov.ph/files/BSDStats/Bank%20Directory_DB%20_website.pdf",
+  "Evidence_ID": "A10-693FA8DCD017A62F",
+  "Access_UTC": "2026-11-29T11:49:51.874291+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.pdic.gov.ph/files/BSDStats/Bank%20Directory_DB%20_website.pdf",
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Thu, 23 Apr 2026 02:22:07 GMT",
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-693FA8DCD017A62F.pdf",
+  "Archive_SHA256": "5a2f7f4d6cdf9c28c1d2687c731f5ef0fac3107d37c4d11ba7492d8b42bf3e35",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-693FA8DCD017A62F.txt",
+  "Text_SHA256": "59377f73f7e8791b0e4eeb14ad46b61d0b8518b9c15a2cd68a4280cf24ab50db",
+  "Bytes": 244676,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 1
+}

@@ -1,0 +1,540 @@
+﻿bank_id,bank_name,category,system_display,a_original_status,canonical_records,supported_records,canonical_ids,supported_ids,use_restriction,status_code,current_local_availability_certified,d018_original_display
+SB-001,ASENSO Rural Bank of Bautista,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-001,ASENSO Rural Bank of Bautista,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-001,ASENSO Rural Bank of Bautista,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-001,ASENSO Rural Bank of Bautista,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-001,ASENSO Rural Bank of Bautista,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-001,ASENSO Rural Bank of Bautista,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-001,ASENSO Rural Bank of Bautista,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-001,ASENSO Rural Bank of Bautista,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-001,ASENSO Rural Bank of Bautista,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-001,ASENSO Rural Bank of Bautista,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-001,ASENSO Rural Bank of Bautista,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-002,Asia United Bank,Minimum opening deposit,Requires Verification,,5,0,FEE-0031 | FEE-0032 | FEE-0033 | FEE-0034 | FEE-0035,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-002,Asia United Bank,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-002,Asia United Bank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-002,Asia United Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-002,Asia United Bank,Fund transfer,Published reference found,Published amount / requirement found,4,4,FEE-0448 | FEE-0449 | FEE-0450 | FEE-0451,FEE-0448 | FEE-0449 | FEE-0450 | FEE-0451,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-002,Asia United Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-002,Asia United Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-002,Asia United Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-002,Asia United Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-002,Asia United Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-002,Asia United Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-003,Banco Sual,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-003,Banco Sual,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-003,Banco Sual,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-003,Banco Sual,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-003,Banco Sual,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-003,Banco Sual,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-003,Banco Sual,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-003,Banco Sual,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-003,Banco Sual,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-003,Banco Sual,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-003,Banco Sual,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-004,Bank of Commerce,Minimum opening deposit,Published reference found,Published amount / requirement found,9,9,FEE-0149 | FEE-0152 | FEE-0155 | FEE-0158 | FEE-0161 | FEE-0164 | FEE-0167 | FEE-0169 | FEE-0401,FEE-0149 | FEE-0152 | FEE-0155 | FEE-0158 | FEE-0161 | FEE-0164 | FEE-0167 | FEE-0169 | FEE-0401,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-004,Bank of Commerce,Maintaining balance,Published reference found,Published amount / requirement found,8,8,FEE-0150 | FEE-0153 | FEE-0156 | FEE-0159 | FEE-0162 | FEE-0165 | FEE-0168 | FEE-0170,FEE-0150 | FEE-0153 | FEE-0156 | FEE-0159 | FEE-0162 | FEE-0165 | FEE-0168 | FEE-0170,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-004,Bank of Commerce,Minimum balance to earn interest,Published reference found,Published amount / requirement found,7,7,FEE-0151 | FEE-0154 | FEE-0157 | FEE-0160 | FEE-0163 | FEE-0166 | FEE-0171,FEE-0151 | FEE-0154 | FEE-0157 | FEE-0160 | FEE-0163 | FEE-0166 | FEE-0171,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-004,Bank of Commerce,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-004,Bank of Commerce,Fund transfer,Published reference found,Published amount / requirement found,4,4,FEE-0452 | FEE-0453 | FEE-0454 | FEE-0455,FEE-0452 | FEE-0453 | FEE-0454 | FEE-0455,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-004,Bank of Commerce,Account closure,Requires Verification,,2,0,FEE-0025 | FEE-0027,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-004,Bank of Commerce,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-004,Bank of Commerce,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-004,Bank of Commerce,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-004,Bank of Commerce,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-004,Bank of Commerce,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-005,Bayanihan Bank,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-005,Bayanihan Bank,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-005,Bayanihan Bank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-005,Bayanihan Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-005,Bayanihan Bank,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-005,Bayanihan Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-005,Bayanihan Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-005,Bayanihan Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-005,Bayanihan Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-005,Bayanihan Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-005,Bayanihan Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-006,BDO Network Bank,Minimum opening deposit,Published reference found,Published amount / requirement found,2,1,FEE-0095 | FEE-A-0112,FEE-A-0112,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-006,BDO Network Bank,Maintaining balance,Published reference found,Published amount / requirement found,1,1,FEE-A-0112,FEE-A-0112,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-006,BDO Network Bank,Minimum balance to earn interest,Published reference found,Published amount / requirement found,1,1,FEE-A-0112,FEE-A-0112,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-006,BDO Network Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-006,BDO Network Bank,Fund transfer,Published reference found,Published amount / requirement found,2,2,FEE-0500 | FEE-0501,FEE-0500 | FEE-0501,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-006,BDO Network Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-006,BDO Network Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-006,BDO Network Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-006,BDO Network Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-006,BDO Network Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-006,BDO Network Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-007,BDO Unibank,Minimum opening deposit,Published reference found,Published amount / requirement found,11,1,FEE-0036 | FEE-0037 | FEE-0038 | FEE-0039 | FEE-0040 | FEE-0041 | FEE-0042 | FEE-0043 | FEE-0044 | FEE-0096 | FEE-0314,FEE-0314,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-007,BDO Unibank,Maintaining balance,Published reference found,Published amount / requirement found,1,1,FEE-0315,FEE-0315,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-007,BDO Unibank,Minimum balance to earn interest,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-007,BDO Unibank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-007,BDO Unibank,Fund transfer,Published reference found,Published amount / requirement found,4,4,FEE-0459 | FEE-0460 | FEE-0461 | FEE-0462,FEE-0459 | FEE-0460 | FEE-0461 | FEE-0462,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-007,BDO Unibank,Account closure,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-007,BDO Unibank,Dormancy,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-007,BDO Unibank,Below maintaining balance,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-007,BDO Unibank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-007,BDO Unibank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-007,BDO Unibank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-008,BHF Rural Bank,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-008,BHF Rural Bank,Maintaining balance,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-008,BHF Rural Bank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-008,BHF Rural Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-008,BHF Rural Bank,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-008,BHF Rural Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-008,BHF Rural Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-008,BHF Rural Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-008,BHF Rural Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-008,BHF Rural Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-008,BHF Rural Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-009,BPI,Minimum opening deposit,Published reference found,Published amount / requirement found,27,20,FEE-0045 | FEE-0046 | FEE-0047 | FEE-0048 | FEE-0049 | FEE-0050 | FEE-0051 | FEE-0172 | FEE-0175 | FEE-0178 | FEE-0181 | FEE-0184 | FEE-0187 | FEE-0190 | FEE-0193 | FEE-0196 | FEE-0199 | FEE-0201 | FEE-0203 | FEE-0206 | FEE-0209 | FEE-0212 | FEE-0215 | FEE-0218 | FEE-0221 | FEE-0399 | FEE-0400,FEE-0172 | FEE-0175 | FEE-0178 | FEE-0181 | FEE-0184 | FEE-0187 | FEE-0190 | FEE-0193 | FEE-0196 | FEE-0199 | FEE-0201 | FEE-0203 | FEE-0206 | FEE-0209 | FEE-0212 | FEE-0215 | FEE-0218 | FEE-0221 | FEE-0399 | FEE-0400,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-009,BPI,Maintaining balance,Published reference found,Published amount / requirement found,18,18,FEE-0173 | FEE-0176 | FEE-0179 | FEE-0182 | FEE-0185 | FEE-0188 | FEE-0191 | FEE-0194 | FEE-0197 | FEE-0200 | FEE-0202 | FEE-0204 | FEE-0207 | FEE-0210 | FEE-0213 | FEE-0216 | FEE-0219 | FEE-0222,FEE-0173 | FEE-0176 | FEE-0179 | FEE-0182 | FEE-0185 | FEE-0188 | FEE-0191 | FEE-0194 | FEE-0197 | FEE-0200 | FEE-0202 | FEE-0204 | FEE-0207 | FEE-0210 | FEE-0213 | FEE-0216 | FEE-0219 | FEE-0222,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-009,BPI,Minimum balance to earn interest,Published reference found,Published amount / requirement found,15,15,FEE-0174 | FEE-0177 | FEE-0180 | FEE-0183 | FEE-0186 | FEE-0189 | FEE-0192 | FEE-0195 | FEE-0198 | FEE-0205 | FEE-0208 | FEE-0211 | FEE-0214 | FEE-0217 | FEE-0220,FEE-0174 | FEE-0177 | FEE-0180 | FEE-0183 | FEE-0186 | FEE-0189 | FEE-0192 | FEE-0195 | FEE-0198 | FEE-0205 | FEE-0208 | FEE-0211 | FEE-0214 | FEE-0217 | FEE-0220,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-009,BPI,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-009,BPI,Fund transfer,Published reference found,Published amount / requirement found,3,3,FEE-0456 | FEE-0457 | FEE-0458,FEE-0456 | FEE-0457 | FEE-0458,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-009,BPI,Account closure,Requires Verification,,3,0,FEE-0007 | FEE-0008 | FEE-0009,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-009,BPI,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-009,BPI,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-009,BPI,Credit card annual fee,Published reference found,,13,13,FEE-0224 | FEE-0225 | FEE-0226 | FEE-0227 | FEE-0228 | FEE-0229 | FEE-0230 | FEE-0231 | FEE-0232 | FEE-0233 | FEE-0234 | FEE-0235 | FEE-0236,FEE-0224 | FEE-0225 | FEE-0226 | FEE-0227 | FEE-0228 | FEE-0229 | FEE-0230 | FEE-0231 | FEE-0232 | FEE-0233 | FEE-0234 | FEE-0235 | FEE-0236,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-009,BPI,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-009,BPI,Other charges,Published reference found,Published amount / requirement found,1,1,FEE-0223,FEE-0223,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-010,Camiling Rural Bank,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-010,Camiling Rural Bank,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-010,Camiling Rural Bank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-010,Camiling Rural Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-010,Camiling Rural Bank,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-010,Camiling Rural Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-010,Camiling Rural Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-010,Camiling Rural Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-010,Camiling Rural Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-010,Camiling Rural Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-010,Camiling Rural Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-011,China Bank Savings,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-011,China Bank Savings,Maintaining balance,Published reference found,Requires Verification,1,1,FEE-0316,FEE-0316,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-011,China Bank Savings,Minimum balance to earn interest,Published reference found,,1,1,FEE-0317,FEE-0317,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-011,China Bank Savings,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-011,China Bank Savings,Fund transfer,Published reference found,Published amount / requirement found,4,4,FEE-0502 | FEE-0503 | FEE-0504 | FEE-0505,FEE-0502 | FEE-0503 | FEE-0504 | FEE-0505,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-011,China Bank Savings,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-011,China Bank Savings,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-011,China Bank Savings,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-011,China Bank Savings,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-011,China Bank Savings,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-011,China Bank Savings,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-012,China Banking Corp.,Minimum opening deposit,Requires Verification,,2,0,FEE-0052 | FEE-0053,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-012,China Banking Corp.,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-012,China Banking Corp.,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-012,China Banking Corp.,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-012,China Banking Corp.,Fund transfer,Published reference found,Published amount / requirement found,4,4,FEE-0463 | FEE-0464 | FEE-0465 | FEE-0466,FEE-0463 | FEE-0464 | FEE-0465 | FEE-0466,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-012,China Banking Corp.,Account closure,Requires Verification,Published amount / requirement found,1,0,FEE-0024,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-012,China Banking Corp.,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-012,China Banking Corp.,Below maintaining balance,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-012,China Banking Corp.,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-012,China Banking Corp.,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-012,China Banking Corp.,Other charges,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-013,City Savings Bank,Minimum opening deposit,Published reference found,,1,1,FEE-0298,FEE-0298,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-013,City Savings Bank,Maintaining balance,Published reference found,,1,1,FEE-0299,FEE-0299,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-013,City Savings Bank,Minimum balance to earn interest,Published reference found,,1,1,FEE-0300,FEE-0300,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-013,City Savings Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-013,City Savings Bank,Fund transfer,Published reference found,Published amount / requirement found,4,4,FEE-0506 | FEE-0507 | FEE-0508 | FEE-0509,FEE-0506 | FEE-0507 | FEE-0508 | FEE-0509,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-013,City Savings Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-013,City Savings Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-013,City Savings Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-013,City Savings Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-013,City Savings Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-013,City Savings Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-014,Citystate Savings Bank,Minimum opening deposit,Published reference found,Requires Verification,3,3,FEE-0301 | FEE-0303 | FEE-0304,FEE-0301 | FEE-0303 | FEE-0304,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-014,Citystate Savings Bank,Maintaining balance,Published reference found,,1,1,FEE-0302,FEE-0302,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-014,Citystate Savings Bank,Minimum balance to earn interest,Published reference found,,1,1,FEE-0305,FEE-0305,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-014,Citystate Savings Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-014,Citystate Savings Bank,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-014,Citystate Savings Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-014,Citystate Savings Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-014,Citystate Savings Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-014,Citystate Savings Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-014,Citystate Savings Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-014,Citystate Savings Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-015,CSFirst Bank,Minimum opening deposit,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-015,CSFirst Bank,Maintaining balance,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-015,CSFirst Bank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-015,CSFirst Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-015,CSFirst Bank,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-015,CSFirst Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-015,CSFirst Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-015,CSFirst Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-015,CSFirst Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-015,CSFirst Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-015,CSFirst Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-016,EastWest Bank,Minimum opening deposit,Published reference found,Published amount / requirement found,30,19,FEE-0054 | FEE-0055 | FEE-0056 | FEE-0057 | FEE-0058 | FEE-0059 | FEE-0060 | FEE-0061 | FEE-0062 | FEE-0063 | FEE-0064 | FEE-0237 | FEE-0240 | FEE-0243 | FEE-0246 | FEE-0249 | FEE-0251 | FEE-0254 | FEE-0257 | FEE-0260 | FEE-0263 | FEE-0266 | FEE-0269 | FEE-0272 | FEE-0275 | FEE-0278 | FEE-0281 | FEE-0284 | FEE-0287 | FEE-0290,FEE-0237 | FEE-0240 | FEE-0243 | FEE-0246 | FEE-0249 | FEE-0251 | FEE-0254 | FEE-0257 | FEE-0260 | FEE-0263 | FEE-0266 | FEE-0269 | FEE-0272 | FEE-0275 | FEE-0278 | FEE-0281 | FEE-0284 | FEE-0287 | FEE-0290,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-016,EastWest Bank,Maintaining balance,Published reference found,Published amount / requirement found,19,19,FEE-0238 | FEE-0241 | FEE-0244 | FEE-0247 | FEE-0250 | FEE-0252 | FEE-0255 | FEE-0258 | FEE-0261 | FEE-0264 | FEE-0267 | FEE-0270 | FEE-0273 | FEE-0276 | FEE-0279 | FEE-0282 | FEE-0285 | FEE-0288 | FEE-0291,FEE-0238 | FEE-0241 | FEE-0244 | FEE-0247 | FEE-0250 | FEE-0252 | FEE-0255 | FEE-0258 | FEE-0261 | FEE-0264 | FEE-0267 | FEE-0270 | FEE-0273 | FEE-0276 | FEE-0279 | FEE-0282 | FEE-0285 | FEE-0288 | FEE-0291,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-016,EastWest Bank,Minimum balance to earn interest,Published reference found,Published amount / requirement found,18,18,FEE-0239 | FEE-0242 | FEE-0245 | FEE-0248 | FEE-0253 | FEE-0256 | FEE-0259 | FEE-0262 | FEE-0265 | FEE-0268 | FEE-0271 | FEE-0274 | FEE-0277 | FEE-0280 | FEE-0283 | FEE-0286 | FEE-0289 | FEE-0292,FEE-0239 | FEE-0242 | FEE-0245 | FEE-0248 | FEE-0253 | FEE-0256 | FEE-0259 | FEE-0262 | FEE-0265 | FEE-0268 | FEE-0271 | FEE-0274 | FEE-0277 | FEE-0280 | FEE-0283 | FEE-0286 | FEE-0289 | FEE-0292,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-016,EastWest Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-016,EastWest Bank,Fund transfer,Published reference found,Published amount / requirement found,4,4,FEE-0467 | FEE-0468 | FEE-0469 | FEE-0470,FEE-0467 | FEE-0468 | FEE-0469 | FEE-0470,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-016,EastWest Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-016,EastWest Bank,Dormancy,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-016,EastWest Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-016,EastWest Bank,Credit card annual fee,Published reference found,,5,5,FEE-0293 | FEE-0294 | FEE-0295 | FEE-0296 | FEE-0297,FEE-0293 | FEE-0294 | FEE-0295 | FEE-0296 | FEE-0297,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-016,EastWest Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-016,EastWest Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-017,FICOBank,Minimum opening deposit,Published reference found,Requires Verification,11,11,FEE-0102 | FEE-0104 | FEE-0106 | FEE-0109 | FEE-0110 | FEE-0111 | FEE-0113 | FEE-0115 | FEE-0116 | FEE-0117 | FEE-0119,FEE-0102 | FEE-0104 | FEE-0106 | FEE-0109 | FEE-0110 | FEE-0111 | FEE-0113 | FEE-0115 | FEE-0116 | FEE-0117 | FEE-0119,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-017,FICOBank,Maintaining balance,Published reference found,Requires Verification,6,6,FEE-0103 | FEE-0105 | FEE-0107 | FEE-0112 | FEE-0114 | FEE-0118,FEE-0103 | FEE-0105 | FEE-0107 | FEE-0112 | FEE-0114 | FEE-0118,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-017,FICOBank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-017,FICOBank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-017,FICOBank,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-017,FICOBank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-017,FICOBank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-017,FICOBank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-017,FICOBank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-017,FICOBank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-017,FICOBank,Other charges,Published reference found,,4,4,FEE-0108 | FEE-0120 | FEE-0121 | FEE-0122,FEE-0108 | FEE-0120 | FEE-0121 | FEE-0122,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-018,GM Bank,Minimum opening deposit,Published reference found,Published amount / requirement found,4,4,FEE-0097 | FEE-0098 | FEE-0099 | FEE-0100,FEE-0097 | FEE-0098 | FEE-0099 | FEE-0100,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-018,GM Bank,Maintaining balance,Published reference found,Published amount / requirement found,1,1,FEE-0101,FEE-0101,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-018,GM Bank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-018,GM Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-018,GM Bank,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-018,GM Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-018,GM Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-018,GM Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-018,GM Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-018,GM Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-018,GM Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-019,Ilocos Consolidated Cooperative Bank,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-019,Ilocos Consolidated Cooperative Bank,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-019,Ilocos Consolidated Cooperative Bank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-019,Ilocos Consolidated Cooperative Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-019,Ilocos Consolidated Cooperative Bank,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-019,Ilocos Consolidated Cooperative Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-019,Ilocos Consolidated Cooperative Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-019,Ilocos Consolidated Cooperative Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-019,Ilocos Consolidated Cooperative Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-019,Ilocos Consolidated Cooperative Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-019,Ilocos Consolidated Cooperative Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-020,Land Bank of the Philippines,Minimum opening deposit,Published reference found,,24,12,FEE-0065 | FEE-0066 | FEE-0067 | FEE-0068 | FEE-0069 | FEE-0070 | FEE-0071 | FEE-0072 | FEE-0073 | FEE-0074 | FEE-0075 | FEE-0076 | FEE-0318 | FEE-0321 | FEE-0324 | FEE-0327 | FEE-0330 | FEE-0333 | FEE-0334 | FEE-0335 | FEE-0336 | FEE-0339 | FEE-0557 | FEE-0558,FEE-0318 | FEE-0321 | FEE-0324 | FEE-0327 | FEE-0330 | FEE-0333 | FEE-0334 | FEE-0335 | FEE-0336 | FEE-0339 | FEE-0557 | FEE-0558,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-020,Land Bank of the Philippines,Maintaining balance,Published reference found,,6,6,FEE-0319 | FEE-0322 | FEE-0325 | FEE-0328 | FEE-0337 | FEE-0340,FEE-0319 | FEE-0322 | FEE-0325 | FEE-0328 | FEE-0337 | FEE-0340,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-020,Land Bank of the Philippines,Minimum balance to earn interest,Published reference found,,6,6,FEE-0320 | FEE-0323 | FEE-0326 | FEE-0332 | FEE-0338 | FEE-0341,FEE-0320 | FEE-0323 | FEE-0326 | FEE-0332 | FEE-0338 | FEE-0341,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-020,Land Bank of the Philippines,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-020,Land Bank of the Philippines,Fund transfer,Published reference found,Published amount / requirement found,4,4,FEE-0471 | FEE-0472 | FEE-0473 | FEE-0474,FEE-0471 | FEE-0472 | FEE-0473 | FEE-0474,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-020,Land Bank of the Philippines,Account closure,Requires Verification,,2,0,FEE-0013 | FEE-0015,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-020,Land Bank of the Philippines,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-020,Land Bank of the Philippines,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-020,Land Bank of the Philippines,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-020,Land Bank of the Philippines,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-020,Land Bank of the Philippines,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-021,Malayan Bank,Minimum opening deposit,Published reference found,Published amount / requirement found,8,8,FEE-0306 | FEE-0308 | FEE-0310 | FEE-0311 | FEE-0312 | FEE-0313 | FEE-A-0167 | FEE-A-0168,FEE-0306 | FEE-0308 | FEE-0310 | FEE-0311 | FEE-0312 | FEE-0313 | FEE-A-0167 | FEE-A-0168,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-021,Malayan Bank,Maintaining balance,Published reference found,Published amount / requirement found,4,4,FEE-0307 | FEE-0309 | FEE-A-0167 | FEE-A-0168,FEE-0307 | FEE-0309 | FEE-A-0167 | FEE-A-0168,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-021,Malayan Bank,Minimum balance to earn interest,Published reference found,Published amount / requirement found,2,2,FEE-A-0167 | FEE-A-0168,FEE-A-0167 | FEE-A-0168,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-021,Malayan Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-021,Malayan Bank,Fund transfer,Published reference found,Published amount / requirement found,2,2,FEE-0510 | FEE-0511,FEE-0510 | FEE-0511,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-021,Malayan Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-021,Malayan Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-021,Malayan Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-021,Malayan Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-021,Malayan Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-021,Malayan Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-022,Maybank Philippines,Minimum opening deposit,Published reference found,Published amount / requirement found,2,1,FEE-0077 | FEE-A-0192,FEE-A-0192,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-022,Maybank Philippines,Maintaining balance,Published reference found,Published amount / requirement found,1,1,FEE-A-0192,FEE-A-0192,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-022,Maybank Philippines,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-022,Maybank Philippines,ATM withdrawal,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-022,Maybank Philippines,Fund transfer,Published reference found,Published amount / requirement found,8,8,FEE-0496 | FEE-0497 | FEE-0498 | FEE-0499 | FEE-0543 | FEE-0544 | FEE-0545 | FEE-0546,FEE-0496 | FEE-0497 | FEE-0498 | FEE-0499 | FEE-0543 | FEE-0544 | FEE-0545 | FEE-0546,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-022,Maybank Philippines,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-022,Maybank Philippines,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-022,Maybank Philippines,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-022,Maybank Philippines,Credit card annual fee,Published reference found,,3,3,FEE-0343 | FEE-0344 | FEE-0345,FEE-0343 | FEE-0344 | FEE-0345,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-022,Maybank Philippines,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-022,Maybank Philippines,Other charges,Published reference found,,1,1,FEE-0342,FEE-0342,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-023,Metrobank,Minimum opening deposit,Published reference found,Published amount / requirement found,12,9,FEE-0078 | FEE-0079 | FEE-0080 | FEE-0402 | FEE-0405 | FEE-0409 | FEE-0412 | FEE-0414 | FEE-0417 | FEE-0420 | FEE-0422 | FEE-0425,FEE-0402 | FEE-0405 | FEE-0409 | FEE-0412 | FEE-0414 | FEE-0417 | FEE-0420 | FEE-0422 | FEE-0425,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-023,Metrobank,Maintaining balance,Published reference found,Published amount / requirement found,10,10,FEE-0403 | FEE-0406 | FEE-0410 | FEE-0413 | FEE-0415 | FEE-0419 | FEE-0421 | FEE-0423 | FEE-0426 | FEE-A-0115,FEE-0403 | FEE-0406 | FEE-0410 | FEE-0413 | FEE-0415 | FEE-0419 | FEE-0421 | FEE-0423 | FEE-0426 | FEE-A-0115,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-023,Metrobank,Minimum balance to earn interest,Published reference found,Published amount / requirement found,7,7,FEE-0404 | FEE-0407 | FEE-0408 | FEE-0411 | FEE-0416 | FEE-0418 | FEE-0424,FEE-0404 | FEE-0407 | FEE-0408 | FEE-0411 | FEE-0416 | FEE-0418 | FEE-0424,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-023,Metrobank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-023,Metrobank,Fund transfer,Published reference found,Published amount / requirement found,3,3,FEE-0475 | FEE-0476 | FEE-0477,FEE-0475 | FEE-0476 | FEE-0477,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-023,Metrobank,Account closure,Requires Verification,,3,0,FEE-0004 | FEE-0005 | FEE-0006,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-023,Metrobank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-023,Metrobank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-023,Metrobank,Credit card annual fee,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-023,Metrobank,Loan fees,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-023,Metrobank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-024,Pangasinan Bank,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-024,Pangasinan Bank,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-024,Pangasinan Bank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-024,Pangasinan Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-024,Pangasinan Bank,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-024,Pangasinan Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-024,Pangasinan Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-024,Pangasinan Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-024,Pangasinan Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-024,Pangasinan Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-024,Pangasinan Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-025,Philippine Business Bank,Minimum opening deposit,Requires Verification,,2,0,FEE-0081 | FEE-0082,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-025,Philippine Business Bank,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-025,Philippine Business Bank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-025,Philippine Business Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-025,Philippine Business Bank,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-025,Philippine Business Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-025,Philippine Business Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-025,Philippine Business Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-025,Philippine Business Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-025,Philippine Business Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-025,Philippine Business Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-026,Philippine National Bank,Minimum opening deposit,Published reference found,,3,2,FEE-0083 | FEE-0346 | FEE-0349,FEE-0346 | FEE-0349,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-026,Philippine National Bank,Maintaining balance,Published reference found,,2,2,FEE-0347 | FEE-0350,FEE-0347 | FEE-0350,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-026,Philippine National Bank,Minimum balance to earn interest,Published reference found,,2,2,FEE-0348 | FEE-0351,FEE-0348 | FEE-0351,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-026,Philippine National Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-026,Philippine National Bank,Fund transfer,Published reference found,Published amount / requirement found,4,4,FEE-0478 | FEE-0479 | FEE-0480 | FEE-0481,FEE-0478 | FEE-0479 | FEE-0480 | FEE-0481,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-026,Philippine National Bank,Account closure,Requires Verification,,1,0,FEE-0012,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-026,Philippine National Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-026,Philippine National Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-026,Philippine National Bank,Credit card annual fee,Published reference found,,2,2,FEE-0352 | FEE-0353,FEE-0352 | FEE-0353,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-026,Philippine National Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-026,Philippine National Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-027,Philtrust Bank,Minimum opening deposit,Published reference found,Published amount / requirement found,4,4,FEE-0354 | FEE-0355 | FEE-0358 | FEE-0361,FEE-0354 | FEE-0355 | FEE-0358 | FEE-0361,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-027,Philtrust Bank,Maintaining balance,Published reference found,Published amount / requirement found,2,2,FEE-0356 | FEE-0359,FEE-0356 | FEE-0359,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-027,Philtrust Bank,Minimum balance to earn interest,Published reference found,Published amount / requirement found,2,2,FEE-0357 | FEE-0360,FEE-0357 | FEE-0360,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-027,Philtrust Bank,ATM withdrawal,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-027,Philtrust Bank,Fund transfer,Published reference found,Published amount / requirement found,2,2,FEE-0482 | FEE-0483,FEE-0482 | FEE-0483,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-027,Philtrust Bank,Account closure,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-027,Philtrust Bank,Dormancy,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-027,Philtrust Bank,Below maintaining balance,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-027,Philtrust Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-027,Philtrust Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-027,Philtrust Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-028,Producers Bank,Minimum opening deposit,Published reference found,Published amount / requirement found,4,4,FEE-0142 | FEE-0143 | FEE-A-0144 | FEE-A-0149,FEE-0142 | FEE-0143 | FEE-A-0144 | FEE-A-0149,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-028,Producers Bank,Maintaining balance,Published reference found,Published amount / requirement found,9,9,FEE-0134 | FEE-0135 | FEE-0136 | FEE-0137 | FEE-0138 | FEE-0139 | FEE-0140 | FEE-0141 | FEE-A-0144,FEE-0134 | FEE-0135 | FEE-0136 | FEE-0137 | FEE-0138 | FEE-0139 | FEE-0140 | FEE-0141 | FEE-A-0144,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-028,Producers Bank,Minimum balance to earn interest,Published reference found,Published amount / requirement found,1,1,FEE-A-0144,FEE-A-0144,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-028,Producers Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-028,Producers Bank,Fund transfer,Requires Verification,Requires Verification,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-028,Producers Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-028,Producers Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-028,Producers Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-028,Producers Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-028,Producers Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-028,Producers Bank,Other charges,Published reference found,,5,5,FEE-0144 | FEE-0145 | FEE-0146 | FEE-0147 | FEE-0148,FEE-0144 | FEE-0145 | FEE-0146 | FEE-0147 | FEE-0148,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-029,PSBank,Minimum opening deposit,Requires Verification,Published amount / requirement found,1,0,FEE-0084,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-029,PSBank,Maintaining balance,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-029,PSBank,Minimum balance to earn interest,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-029,PSBank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-029,PSBank,Fund transfer,Published reference found,Published amount / requirement found,3,3,FEE-0512 | FEE-0513 | FEE-0514,FEE-0512 | FEE-0513 | FEE-0514,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-029,PSBank,Account closure,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-029,PSBank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-029,PSBank,Below maintaining balance,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-029,PSBank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-029,PSBank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-029,PSBank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-030,Queen City Development Bank,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-030,Queen City Development Bank,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-030,Queen City Development Bank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-030,Queen City Development Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-030,Queen City Development Bank,Fund transfer,Published reference found,Published amount / requirement found,2,2,FEE-0515 | FEE-0516,FEE-0515 | FEE-0516,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-030,Queen City Development Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-030,Queen City Development Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-030,Queen City Development Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-030,Queen City Development Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-030,Queen City Development Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-030,Queen City Development Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-031,RCBC,Minimum opening deposit,Published reference found,Published amount / requirement found,3,1,FEE-0085 | FEE-0086 | FEE-A-0189,FEE-A-0189,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-031,RCBC,Maintaining balance,Published reference found,Published amount / requirement found,1,1,FEE-A-0189,FEE-A-0189,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-031,RCBC,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-031,RCBC,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-031,RCBC,Fund transfer,Published reference found,Published amount / requirement found,8,8,FEE-0484 | FEE-0485 | FEE-0486 | FEE-0487 | FEE-0535 | FEE-0536 | FEE-0537 | FEE-0538,FEE-0484 | FEE-0485 | FEE-0486 | FEE-0487 | FEE-0535 | FEE-0536 | FEE-0537 | FEE-0538,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-031,RCBC,Account closure,Requires Verification,,2,0,FEE-0016 | FEE-0017,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-031,RCBC,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-031,RCBC,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-031,RCBC,Credit card annual fee,Published reference found,,28,28,FEE-0362 | FEE-0363 | FEE-0364 | FEE-0365 | FEE-0366 | FEE-0367 | FEE-0368 | FEE-0369 | FEE-0370 | FEE-0371 | FEE-0372 | FEE-0373 | FEE-0374 | FEE-0375 | FEE-0376 | FEE-0377 | FEE-0378 | FEE-0379 | FEE-0380 | FEE-0381 | FEE-0382 | FEE-0383 | FEE-0384 | FEE-0385 | FEE-0386 | FEE-0387 | FEE-0388 | FEE-0389,FEE-0362 | FEE-0363 | FEE-0364 | FEE-0365 | FEE-0366 | FEE-0367 | FEE-0368 | FEE-0369 | FEE-0370 | FEE-0371 | FEE-0372 | FEE-0373 | FEE-0374 | FEE-0375 | FEE-0376 | FEE-0377 | FEE-0378 | FEE-0379 | FEE-0380 | FEE-0381 | FEE-0382 | FEE-0383 | FEE-0384 | FEE-0385 | FEE-0386 | FEE-0387 | FEE-0388 | FEE-0389,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-031,RCBC,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-031,RCBC,Other charges,Published reference found,,1,1,FEE-0390,FEE-0390,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-032,Rural Bank of Alaminos,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-032,Rural Bank of Alaminos,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-032,Rural Bank of Alaminos,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-032,Rural Bank of Alaminos,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-032,Rural Bank of Alaminos,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-032,Rural Bank of Alaminos,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-032,Rural Bank of Alaminos,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-032,Rural Bank of Alaminos,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-032,Rural Bank of Alaminos,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-032,Rural Bank of Alaminos,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-032,Rural Bank of Alaminos,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-033,Rural Bank of Anda,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-033,Rural Bank of Anda,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-033,Rural Bank of Anda,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-033,Rural Bank of Anda,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-033,Rural Bank of Anda,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-033,Rural Bank of Anda,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-033,Rural Bank of Anda,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-033,Rural Bank of Anda,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-033,Rural Bank of Anda,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-033,Rural Bank of Anda,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-033,Rural Bank of Anda,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-034,Rural Bank of Angeles,Minimum opening deposit,Published reference found,,2,2,FEE-0124 | FEE-0127,FEE-0124 | FEE-0127,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-034,Rural Bank of Angeles,Maintaining balance,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-034,Rural Bank of Angeles,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-034,Rural Bank of Angeles,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-034,Rural Bank of Angeles,Fund transfer,Published reference found,Published amount / requirement found,2,2,FEE-0517 | FEE-0518,FEE-0517 | FEE-0518,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-034,Rural Bank of Angeles,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-034,Rural Bank of Angeles,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-034,Rural Bank of Angeles,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-034,Rural Bank of Angeles,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-034,Rural Bank of Angeles,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-034,Rural Bank of Angeles,Other charges,Published reference found,,9,9,FEE-0123 | FEE-0125 | FEE-0126 | FEE-0128 | FEE-0129 | FEE-0130 | FEE-0131 | FEE-0132 | FEE-0133,FEE-0123 | FEE-0125 | FEE-0126 | FEE-0128 | FEE-0129 | FEE-0130 | FEE-0131 | FEE-0132 | FEE-0133,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-035,Rural Bank of Balungao,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-035,Rural Bank of Balungao,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-035,Rural Bank of Balungao,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-035,Rural Bank of Balungao,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-035,Rural Bank of Balungao,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-035,Rural Bank of Balungao,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-035,Rural Bank of Balungao,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-035,Rural Bank of Balungao,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-035,Rural Bank of Balungao,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-035,Rural Bank of Balungao,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-035,Rural Bank of Balungao,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-036,Rural Bank of Bayambang,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-036,Rural Bank of Bayambang,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-036,Rural Bank of Bayambang,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-036,Rural Bank of Bayambang,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-036,Rural Bank of Bayambang,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-036,Rural Bank of Bayambang,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-036,Rural Bank of Bayambang,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-036,Rural Bank of Bayambang,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-036,Rural Bank of Bayambang,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-036,Rural Bank of Bayambang,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-036,Rural Bank of Bayambang,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-037,Rural Bank of Bolinao,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-037,Rural Bank of Bolinao,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-037,Rural Bank of Bolinao,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-037,Rural Bank of Bolinao,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-037,Rural Bank of Bolinao,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-037,Rural Bank of Bolinao,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-037,Rural Bank of Bolinao,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-037,Rural Bank of Bolinao,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-037,Rural Bank of Bolinao,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-037,Rural Bank of Bolinao,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-037,Rural Bank of Bolinao,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-038,Rural Bank of Central Pangasinan,Minimum opening deposit,Published reference found,Published amount / requirement found,3,3,FEE-A-0159 | FEE-A-0160 | FEE-A-0161,FEE-A-0159 | FEE-A-0160 | FEE-A-0161,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-038,Rural Bank of Central Pangasinan,Maintaining balance,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-038,Rural Bank of Central Pangasinan,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-038,Rural Bank of Central Pangasinan,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-038,Rural Bank of Central Pangasinan,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-038,Rural Bank of Central Pangasinan,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-038,Rural Bank of Central Pangasinan,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-038,Rural Bank of Central Pangasinan,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-038,Rural Bank of Central Pangasinan,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-038,Rural Bank of Central Pangasinan,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-038,Rural Bank of Central Pangasinan,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-039,Rural Bank of Mangaldan,Minimum opening deposit,Published reference found,Published amount / requirement found,2,2,FEE-A-0165 | FEE-A-0166,FEE-A-0165 | FEE-A-0166,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-039,Rural Bank of Mangaldan,Maintaining balance,Published reference found,Published amount / requirement found,2,2,FEE-A-0165 | FEE-A-0166,FEE-A-0165 | FEE-A-0166,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-039,Rural Bank of Mangaldan,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-039,Rural Bank of Mangaldan,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-039,Rural Bank of Mangaldan,Fund transfer,Published reference found,Requires Verification,2,2,FEE-0553 | FEE-0554,FEE-0553 | FEE-0554,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-039,Rural Bank of Mangaldan,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-039,Rural Bank of Mangaldan,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-039,Rural Bank of Mangaldan,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-039,Rural Bank of Mangaldan,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-039,Rural Bank of Mangaldan,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-039,Rural Bank of Mangaldan,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-040,Rural Bank of Rosario,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-040,Rural Bank of Rosario,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-040,Rural Bank of Rosario,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-040,Rural Bank of Rosario,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-040,Rural Bank of Rosario,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-040,Rural Bank of Rosario,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-040,Rural Bank of Rosario,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-040,Rural Bank of Rosario,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-040,Rural Bank of Rosario,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-040,Rural Bank of Rosario,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-040,Rural Bank of Rosario,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-041,Security Bank,Minimum opening deposit,Published reference found,Published amount / requirement found,5,3,FEE-0087 | FEE-0088 | FEE-0391 | FEE-0394 | FEE-0397,FEE-0391 | FEE-0394 | FEE-0397,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-041,Security Bank,Maintaining balance,Published reference found,Published amount / requirement found,3,3,FEE-0392 | FEE-0395 | FEE-0398,FEE-0392 | FEE-0395 | FEE-0398,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-041,Security Bank,Minimum balance to earn interest,Published reference found,Published amount / requirement found,2,2,FEE-0393 | FEE-0396,FEE-0393 | FEE-0396,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-041,Security Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-041,Security Bank,Fund transfer,Published reference found,Published amount / requirement found,4,4,FEE-0488 | FEE-0489 | FEE-0490 | FEE-0491,FEE-0488 | FEE-0489 | FEE-0490 | FEE-0491,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-041,Security Bank,Account closure,Requires Verification,,2,0,FEE-0019 | FEE-0021,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-041,Security Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-041,Security Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-041,Security Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-041,Security Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-041,Security Bank,Other charges,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-042,Summit Bank,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-042,Summit Bank,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-042,Summit Bank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-042,Summit Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-042,Summit Bank,Fund transfer,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-042,Summit Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-042,Summit Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-042,Summit Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-042,Summit Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-042,Summit Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-042,Summit Bank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-043,UnionBank,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-043,UnionBank,Maintaining balance,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-043,UnionBank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-043,UnionBank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-043,UnionBank,Fund transfer,Published reference found,Published amount / requirement found,8,8,FEE-0492 | FEE-0493 | FEE-0494 | FEE-0495 | FEE-0539 | FEE-0540 | FEE-0541 | FEE-0542,FEE-0492 | FEE-0493 | FEE-0494 | FEE-0495 | FEE-0539 | FEE-0540 | FEE-0541 | FEE-0542,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-043,UnionBank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-043,UnionBank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-043,UnionBank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-043,UnionBank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-043,UnionBank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-043,UnionBank,Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-044,GoTyme Bank Corporation,Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-044,GoTyme Bank Corporation,Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-044,GoTyme Bank Corporation,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-044,GoTyme Bank Corporation,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-044,GoTyme Bank Corporation,Fund transfer,Published reference found,Published amount / requirement found,7,7,FEE-0431 | FEE-0527 | FEE-0528 | FEE-0547 | FEE-0548 | FEE-0549 | FEE-0550,FEE-0431 | FEE-0527 | FEE-0528 | FEE-0547 | FEE-0548 | FEE-0549 | FEE-0550,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-044,GoTyme Bank Corporation,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-044,GoTyme Bank Corporation,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-044,GoTyme Bank Corporation,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-044,GoTyme Bank Corporation,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-044,GoTyme Bank Corporation,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-044,GoTyme Bank Corporation,Other charges,Published reference found,,2,1,FEE-0090 | FEE-0432,FEE-0432,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-045,"Maya Bank, Inc.",Minimum opening deposit,Requires Verification,,1,0,FEE-0089,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-045,"Maya Bank, Inc.",Maintaining balance,Requires Verification,Requires Verification,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-045,"Maya Bank, Inc.",Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-045,"Maya Bank, Inc.",ATM withdrawal,Requires Verification,,1,0,FEE-0089,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-045,"Maya Bank, Inc.",Fund transfer,Published reference found,Requires Verification,4,4,FEE-0529 | FEE-0530 | FEE-0531 | FEE-0532,FEE-0529 | FEE-0530 | FEE-0531 | FEE-0532,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-045,"Maya Bank, Inc.",Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-045,"Maya Bank, Inc.",Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-045,"Maya Bank, Inc.",Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-045,"Maya Bank, Inc.",Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-045,"Maya Bank, Inc.",Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-045,"Maya Bank, Inc.",Other charges,Published reference found,Published amount / requirement found,3,3,FEE-0433 | FEE-0434 | FEE-0435,FEE-0433 | FEE-0434 | FEE-0435,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-046,"Overseas Filipino Bank, Inc.",Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-046,"Overseas Filipino Bank, Inc.",Maintaining balance,Published reference found,Published amount / requirement found,2,2,FEE-A-0195 | FEE-A-0196,FEE-A-0195 | FEE-A-0196,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-046,"Overseas Filipino Bank, Inc.",Minimum balance to earn interest,Requires Verification,,1,0,FEE-0093,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-046,"Overseas Filipino Bank, Inc.",ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-046,"Overseas Filipino Bank, Inc.",Fund transfer,Published reference found,,4,4,FEE-0533 | FEE-0534 | FEE-0551 | FEE-0552,FEE-0533 | FEE-0534 | FEE-0551 | FEE-0552,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-046,"Overseas Filipino Bank, Inc.",Account closure,Published reference found,,1,1,FEE-0437,FEE-0437,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-046,"Overseas Filipino Bank, Inc.",Dormancy,Published reference found,,1,1,FEE-0438,FEE-0438,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-046,"Overseas Filipino Bank, Inc.",Below maintaining balance,Published reference found,,1,1,FEE-0436,FEE-0436,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-046,"Overseas Filipino Bank, Inc.",Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-046,"Overseas Filipino Bank, Inc.",Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-046,"Overseas Filipino Bank, Inc.",Other charges,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-047,"Tonik Digital Bank, Inc.",Minimum opening deposit,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-047,"Tonik Digital Bank, Inc.",Maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-047,"Tonik Digital Bank, Inc.",Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-047,"Tonik Digital Bank, Inc.",ATM withdrawal,Requires Verification,Requires Verification,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-047,"Tonik Digital Bank, Inc.",Fund transfer,Published reference found,Published amount / requirement found,3,3,FEE-0555 | FEE-0556 | FEE-A-0203,FEE-0555 | FEE-0556 | FEE-A-0203,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-047,"Tonik Digital Bank, Inc.",Account closure,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-047,"Tonik Digital Bank, Inc.",Dormancy,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-047,"Tonik Digital Bank, Inc.",Below maintaining balance,Requires Verification,Published amount / requirement found,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-047,"Tonik Digital Bank, Inc.",Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-047,"Tonik Digital Bank, Inc.",Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-047,"Tonik Digital Bank, Inc.",Other charges,Requires Verification,Published amount / requirement found,1,0,FEE-0091,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-048,Union Digital Bank,Minimum opening deposit,Published reference found,,2,1,FEE-0094 | FEE-0427,FEE-0427,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-048,Union Digital Bank,Maintaining balance,Requires Verification,,1,0,FEE-0094,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-048,Union Digital Bank,Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-048,Union Digital Bank,ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-048,Union Digital Bank,Fund transfer,Published reference found,Requires Verification,5,5,FEE-0439 | FEE-0519 | FEE-0520 | FEE-0521 | FEE-0522,FEE-0439 | FEE-0519 | FEE-0520 | FEE-0521 | FEE-0522,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-048,Union Digital Bank,Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-048,Union Digital Bank,Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-048,Union Digital Bank,Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-048,Union Digital Bank,Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-048,Union Digital Bank,Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-048,Union Digital Bank,Other charges,Published reference found,,3,3,FEE-0440 | FEE-0441 | FEE-0442,FEE-0440 | FEE-0441 | FEE-0442,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-049,"UNObank, Inc.",Minimum opening deposit,Published reference found,Requires Verification,3,2,FEE-0092 | FEE-0429 | FEE-0430,FEE-0429 | FEE-0430,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-049,"UNObank, Inc.",Maintaining balance,Requires Verification,Requires Verification,0,0,,,Current/local availability and financial terms not certified,REQUIRES_VERIFICATION,0,Requires Verification
+SB-049,"UNObank, Inc.",Minimum balance to earn interest,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-049,"UNObank, Inc.",ATM withdrawal,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-049,"UNObank, Inc.",Fund transfer,Published reference found,Requires Verification,5,4,FEE-0523 | FEE-0524 | FEE-0525 | FEE-0526 | FEE-0559,FEE-0523 | FEE-0524 | FEE-0525 | FEE-0526,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found
+SB-049,"UNObank, Inc.",Account closure,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-049,"UNObank, Inc.",Dormancy,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-049,"UNObank, Inc.",Below maintaining balance,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-049,"UNObank, Inc.",Credit card annual fee,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-049,"UNObank, Inc.",Loan fees,No Records Found,,0,0,,,Current/local availability and financial terms not certified,NO_RECORDS_FOUND,0,No Records Found
+SB-049,"UNObank, Inc.",Other charges,Published reference found,,5,5,FEE-0443 | FEE-0444 | FEE-0445 | FEE-0446 | FEE-0447,FEE-0443 | FEE-0444 | FEE-0445 | FEE-0446 | FEE-0447,Current/local availability and financial terms not certified,PUBLISHED_REFERENCE,0,Published reference found

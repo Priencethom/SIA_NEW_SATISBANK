@@ -1,0 +1,132 @@
+[
+  {
+    "evidence_id": "EV-001",
+    "source_url": "https://www.bsp.gov.ph/SitePages/FinancialStability/DirBanksFIList.aspx",
+    "access_status": "ACCESSIBLE_DYNAMIC_NO_RECORDS",
+    "subject": "All banks",
+    "evidence_summary": "Directory page returned unresolved dynamic placeholders; no current bank-specific license records extracted.",
+    "verification_status": "NOT_VERIFIED",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  },
+  {
+    "evidence_id": "EV-002",
+    "source_url": "https://www.pdic.gov.ph/files/BSDStats/Bank%20Directory_RB%20_website.pdf",
+    "access_status": "HTTP_403",
+    "subject": "All rural banks",
+    "evidence_summary": "PDIC directory access denied.",
+    "verification_status": "NOT_VERIFIED",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  },
+  {
+    "evidence_id": "EV-003",
+    "source_url": "https://www.bsp.gov.ph/Lists/Factbook%20The%20Philippine%20Banking%20System/Attachments/21/FACTBOOK_2021V1.pdf",
+    "access_status": "ACCESSIBLE",
+    "subject": "SB-001",
+    "evidence_summary": "A 2021 BSP publication identifies the Bautista institution. This supports historical identity, not current operation or current address.",
+    "verification_status": "HISTORICAL_IDENTITY_ONLY",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  },
+  {
+    "evidence_id": "EV-004",
+    "source_url": "https://www.eastwestbanker.com/store-and-atm-locator?page=15",
+    "access_status": "ACCESSIBLE",
+    "subject": "SB-016 branch candidates",
+    "evidence_summary": "Official locator contains named Pangasinan sites and addresses. Coordinates and opening hours were not obtained. Presence on locator is not a guarantee of current day operation.",
+    "verification_status": "LOCATOR_LISTING_ONLY",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  },
+  {
+    "evidence_id": "EV-005",
+    "source_url": "https://www.bdo.com.ph/content/dam/bdounibank/en-ph/mcg-digital-marketing/bdo-network-bank/ListofClosedBranchesandStand-aloneLoanOfficesonNovember10-2025.pdf",
+    "access_status": "ACCESSIBLE",
+    "subject": "SB-006 branch candidates",
+    "evidence_summary": "Notice concerns closure on one date in 2025. It does not establish permanent closure, transfer, or present-day status.",
+    "verification_status": "DATED_CLOSURE_ONLY",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  },
+  {
+    "evidence_id": "EV-006",
+    "source_url": "https://www.landbank.com/images/inner_template/1711512118_09_List%20of%20Offices.pdf",
+    "access_status": "HTTP_404",
+    "subject": "BC-0188",
+    "evidence_summary": "Original list-of-offices URL unavailable; Agri-Hub classification remains source claimed.",
+    "verification_status": "NOT_VERIFIED",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  },
+  {
+    "evidence_id": "EV-007",
+    "source_url": "https://www.eastwestbanker.com/help-and-support-center/deposit/interest-rates",
+    "access_status": "ACCESSIBLE",
+    "subject": "SB-016 rates",
+    "evidence_summary": "Official page carries a deposit rate table with a November 24?December 1, 2026 validity window. No source row was refreshed without full product/tier/condition matching.",
+    "verification_status": "SCHEDULE_PRESENT_NOT_ROW_VERIFIED",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  },
+  {
+    "evidence_id": "EV-008",
+    "source_url": "https://www.bdo.com.ph/personal/accounts/savings",
+    "access_status": "ACCESSIBLE",
+    "subject": "SB-007 products",
+    "evidence_summary": "Savings landing page accessible. Broad category page does not establish exact product identity or verify all deposit/fee terms.",
+    "verification_status": "CATEGORY_ONLY",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  },
+  {
+    "evidence_id": "EV-009",
+    "source_url": "https://www.bdo.com.ph/mobile/personal/accounts/time-deposit/peso-time-deposit",
+    "access_status": "INACCESSIBLE",
+    "subject": "PRD-0047",
+    "evidence_summary": "Mobile product URL inaccessible through the browsing tool; published source values retained unverified.",
+    "verification_status": "NOT_VERIFIED",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  },
+  {
+    "evidence_id": "EV-010",
+    "source_url": "https://www.philhealth.gov.ph/partners/collecting/aca_PhilippineBusinessBank.pdf",
+    "access_status": "HTTP_404",
+    "subject": "BC-0206",
+    "evidence_summary": "Referenced institutional collecting-agent list unavailable.",
+    "verification_status": "NOT_VERIFIED",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  },
+  {
+    "evidence_id": "EV-011",
+    "source_url": "https://www.philhealth.gov.ph/partners/collecting/aca_BankofCommerce.pdf",
+    "access_status": "HTTP_404",
+    "subject": "BC-0207",
+    "evidence_summary": "Referenced institutional collecting-agent list unavailable.",
+    "verification_status": "NOT_VERIFIED",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  },
+  {
+    "evidence_id": "EV-012",
+    "source_url": "https://www.amlc.gov.ph/images/PDFs/Main/BSP073125.pdf",
+    "access_status": "HTTP_404",
+    "subject": "SB-001",
+    "evidence_summary": "Search index suggested a historical identity match, but direct source retrieval failed; search snippets were not accepted as current evidence.",
+    "verification_status": "NOT_VERIFIED",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  },
+  {
+    "evidence_id": "EV-013",
+    "source_url": "https://www.pdic.gov.ph/",
+    "access_status": "HTTP_403",
+    "subject": "SB-010",
+    "evidence_summary": "PDIC access denied; searches did not establish a distinct Camiling Rural Bank identity. Do not merge with Cooperative Bank of Tarlac.",
+    "verification_status": "NOT_VERIFIED",
+    "verification_date": "2026-11-26",
+    "method": "Manual official-source inspection via web tool"
+  }
+]

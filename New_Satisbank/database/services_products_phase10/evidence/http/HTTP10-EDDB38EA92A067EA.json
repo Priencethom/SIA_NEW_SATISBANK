@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.citysavings.com.ph/",
+  "Bank_IDs": [
+    "SB-013"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-EDDB38EA92A067EA",
+  "Access_UTC": "2026-11-29T10:28:34.464504+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.citysavings.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-EDDB38EA92A067EA.html",
+  "Archive_SHA256": "59e4ece8a8d3439ca86c93d791d6a4395c8abcb7c1bfa8d6a5b7dfc52980ade2",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-EDDB38EA92A067EA.txt",
+  "Text_SHA256": "c093d07e5d5987aee516107439041171abed6725dfa2630ddcd38ded2242dcca",
+  "Bytes": 44369,
+  "Text_Characters": 2831,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

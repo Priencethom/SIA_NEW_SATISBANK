@@ -1,0 +1,9 @@
+Requirement,Dataset,Records,Banks_Covered,Bank_Denominator,Bank_Coverage,Profile_Fields,Substantive_Cells,Profile_Cell_Denominator,Field_Completeness,Nonblank_Profile_Cells,Nonblank_Rate,Same_Bank_Valid_Product_Links,Mapping_Denominator,Mapping_Rate,Fully_Verified_Labels,Named_Content_Rows,Banks_With_Named_Content,Named_Bank_Coverage,Label_Denominator,Verified_Label_Rate,Independently_Verified_Financial_Records,Explicit_Provenance_Linked_Records
+D012,Service Availability,49,49,49,1,15,347,735,0.4721088435374149,735,1,,,,0,,,,49,0,0,0
+D013,Loan Types,49,49,49,1,20,133,980,0.1357142857142857,980,1,,,,0,,,,49,0,0,0
+D013,Loan Product Details,69,22,49,0.4489795918367347,15,138,1035,0.1333333333333333,1035,1,,,,0,0,0,0,69,0,0,0
+D014,Product Catalog,47,18,49,0.3673469387755102,18,449,846,0.5307328605200946,846,1,,,,0,40,18,0.3673469387755102,47,0,0,0
+D015,Interest Rates,362,49,49,1,12,3426,4344,0.7886740331491713,4344,1,27,362,0.07458563535911603,0,334,23,0.4693877551020408,362,0,0,27
+D016,Fees and Balances,96,22,49,0.4489795918367347,14,710,1344,0.5282738095238095,1344,1,32,96,0.3333333333333333,0,89,22,0.4489795918367347,96,0,0,8
+D017,Source Provenance,205,49,49,1,13,1862,2665,0.698686679174484,2665,1,44,205,0.2146341463414634,0,,,,205,0,0,
+D018,Validation,166,49,49,1,11,1391,1826,0.7617743702081051,1826,1,,,,3,,,,166,0.01807228915662651,0,

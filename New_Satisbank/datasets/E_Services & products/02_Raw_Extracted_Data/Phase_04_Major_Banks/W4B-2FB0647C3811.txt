@@ -1,0 +1,293 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_006_official_fallback.txt SHA256: 5e4e4d38e2dc0bb54956a42215d12fe77cf1ac4dd86477355fef3769cfef1d26
+
+Accounts | China Bank Philippines | Chinabank Website (https://www.chinabank.ph/accounts)
+citeturn87view4 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.chinabank.ph/accounts","lineno":null}); Total lines: 191
+L0: 【0†iframe†www.googletagmanager.com】
+L1: 
+L2:   * 【1†ABOUT US】
+L3:   * 【2†CONTACT US】
+L4:   *   * 【3†PERSONAL】
+L5:   * 【4†BUSINESS】
+L6: 
+L7: [Input: Search keyword] [Button: Search]
+L8: 
+L9: [Button: Close]
+L10: 
+L11:   * 【5†SAVE】
+L12:   * 【6†CARDS】
+L13:   * 【7†BORROW】
+L14:   * 【8†INVEST】
+L15:   * 【9†PROTECT】
+L16:   * 【10†CHANNELS】
+L17:   * 【11†LOG IN†digital.chinabank.ph】
+L18:   * 【1†ABOUT US】
+L19:   * 【2†CONTACT US】
+L20:   * 【3†PERSONAL】
+L21:     * 【5†SAVE】
+L22:     * 【6†CARDS】
+L23:     * 【7†BORROW】
+L24:     * 【8†INVEST】
+L25:     * 【9†PROTECT】
+L26:     * 【10†CHANNELS】
+L27:     * 【11†LOG IN†digital.chinabank.ph】
+L28:   * 【4†BUSINESS】
+L29: ## Choose an account that meets your needs.
+L30: 
+L31:   * 【12†Peso Savings Accounts】
+L32:   * 【13†Peso Checking Account】
+L33:   * 【14†Peso Term Deposits】
+L34:   * 【15†Remittance Accounts】
+L35:   * 【16†Foreign Currency Savings Accounts】
+L36:   * 【17†Foreign Currency Term Deposits】
+L37: 
+L38: [Select]
+L39: 
+L40: 【18†Image: DEPOSIT】
+L41: 
+L42: DEPOSIT
+L43: ### CBC ATM Savings
+L44: 
+L45: Initial Deposit Requirement: PhP2,000.00
+L46: Minimum Monthly Average Daily Balance Requirement: Php2,000.00
+L47: Minimum Balance to Earn Interest: PhP10,000.00
+L48: Comes with: Debit Card
+L49: Interest Rate: 0.125% p.a, subject to 20% withholding tax
+L50: 
+L51: 【19†Apply Online】
+L52: 
+L53: 【20†Image: DEPOSIT】
+L54: 
+L55: DEPOSIT
+L56: ### CBC Passbook Savings
+L57: 
+L58: Initial Deposit Requirement: PhP5,000.00
+L59: Minimum Monthly Average Daily Balance Requirement: PhP5,000.00
+L60: Minimum Balance to Earn Interest: PhP10,000.00
+L61: Comes with: Passbook
+L62: Interest Rate: 0.125% p.a, subject to 20% withholding tax
+L63: 
+L64: 【21†Check the Requirements】
+L65: 
+L66: 【22†Image: DEPOSIT】
+L67: 
+L68: DEPOSIT
+L69: ### CBC Young Savers
+L70: 
+L71: Initial Deposit Requirement: PhP100.00
+L72: Minimum Monthly Average Daily Balance Requirement: PhP100.00
+L73: Minimum Balance to Earn Interest: PhP2,000.00
+L74: Comes with: Passbook
+L75: Interest Rate: 0.125% p.a, subject to 20% withholding tax
+L76: 
+L77: 【21†Check the Requirements】
+L78: 
+L79: 【23†Image: DEPOSIT】
+L80: 
+L81: DEPOSIT
+L82: ### CBC MoneyPlus Savings
+L83: Initial Deposit Requirement: PhP20,000.00
+L84: Minimum Monthly Average Daily Balance Requirement: PhP20,000.00
+L85: Minimum Balance to Earn Interest: PhP50,000.00
+L86: Comes with: Passbook, Debit Card (optional)
+L87: Interest Rate: 0.125% p.a, subject to 20% withholding tax
+L88: Notes
+L89: - Interest rate may vary based on ADB tier and number of withdrawals made during the month, subject to certain conditions. Check the rates with your nearest Chinabank branch.
+L90: - The regular savings account rate of 0.125% shall be applied if with more than two (2) withdrawals in a month.
+L91: 【21†Check the Requirements】
+L92: 
+L93: 【24†Image: DEPOSIT】
+L94: 
+L95: DEPOSIT
+
+
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_014_official_fallback.txt SHA256: 85b8d8e0baed266c905b7e7e9a2a3d00a967239c4152d880ecc88231718dce4b
+
+Accounts | China Bank Philippines | Chinabank Website (https://www.chinabank.ph/accounts)
+citeturn95view5 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.chinabank.ph/accounts","lineno":null}); Total lines: 191
+L0: 【0†iframe†www.googletagmanager.com】
+L1: 
+L2:   * 【1†ABOUT US】
+L3:   * 【2†CONTACT US】
+L4:   *   * 【3†PERSONAL】
+L5:   * 【4†BUSINESS】
+L6: 
+L7: [Input: Search keyword] [Button: Search]
+L8: 
+L9: [Button: Close]
+L10: 
+L11:   * 【5†SAVE】
+L12:   * 【6†CARDS】
+L13:   * 【7†BORROW】
+L14:   * 【8†INVEST】
+L15:   * 【9†PROTECT】
+L16:   * 【10†CHANNELS】
+L17:   * 【11†LOG IN†digital.chinabank.ph】
+L18:   * 【1†ABOUT US】
+L19:   * 【2†CONTACT US】
+L20:   * 【3†PERSONAL】
+L21:     * 【5†SAVE】
+L22:     * 【6†CARDS】
+L23:     * 【7†BORROW】
+L24:     * 【8†INVEST】
+L25:     * 【9†PROTECT】
+L26:     * 【10†CHANNELS】
+L27:     * 【11†LOG IN†digital.chinabank.ph】
+L28:   * 【4†BUSINESS】
+L29: ## Choose an account that meets your needs.
+L30: 
+L31:   * 【12†Peso Savings Accounts】
+L32:   * 【13†Peso Checking Account】
+L33:   * 【14†Peso Term Deposits】
+L34:   * 【15†Remittance Accounts】
+L35:   * 【16†Foreign Currency Savings Accounts】
+L36:   * 【17†Foreign Currency Term Deposits】
+L37: 
+L38: [Select]
+L39: 
+L40: 【18†Image: DEPOSIT】
+L41: 
+L42: DEPOSIT
+L43: ### CBC ATM Savings
+L44: 
+L45: Initial Deposit Requirement: PhP2,000.00
+L46: Minimum Monthly Average Daily Balance Requirement: Php2,000.00
+L47: Minimum Balance to Earn Interest: PhP10,000.00
+L48: Comes with: Debit Card
+L49: Interest Rate: 0.125% p.a, subject to 20% withholding tax
+L50: 
+L51: 【19†Apply Online】
+L52: 
+L53: 【20†Image: DEPOSIT】
+L54: 
+L55: DEPOSIT
+L56: ### CBC Passbook Savings
+L57: 
+L58: Initial Deposit Requirement: PhP5,000.00
+L59: Minimum Monthly Average Daily Balance Requirement: PhP5,000.00
+L60: Minimum Balance to Earn Interest: PhP10,000.00
+L61: Comes with: Passbook
+L62: Interest Rate: 0.125% p.a, subject to 20% withholding tax
+L63: 
+L64: 【21†Check the Requirements】
+L65: 
+L66: 【22†Image: DEPOSIT】
+L67: 
+L68: DEPOSIT
+L69: ### CBC Young Savers
+L70: 
+L71: Initial Deposit Requirement: PhP100.00
+L72: Minimum Monthly Average Daily Balance Requirement: PhP100.00
+L73: Minimum Balance to Earn Interest: PhP2,000.00
+L74: Comes with: Passbook
+L75: Interest Rate: 0.125% p.a, subject to 20% withholding tax
+L76: 
+L77: 【21†Check the Requirements】
+L78: 
+L79: 【23†Image: DEPOSIT】
+L80: 
+L81: DEPOSIT
+L82: ### CBC MoneyPlus Savings
+L83: Initial Deposit Requirement: PhP20,000.00
+L84: Minimum Monthly Average Daily Balance Requirement: PhP20,000.00
+L85: Minimum Balance to Earn Interest: PhP50,000.00
+L86: Comes with: Passbook, Debit Card (optional)
+L87: Interest Rate: 0.125% p.a, subject to 20% withholding tax
+L88: Notes
+L89: - Interest rate may vary based on ADB tier and number of withdrawals made during the month, subject to certain conditions. Check the rates with your nearest Chinabank branch.
+L90: - The regular savings account rate of 0.125% shall be applied if with more than two (2) withdrawals in a month.
+L91: 【21†Check the Requirements】
+L92: 
+L93: 【24†Image: DEPOSIT】
+L94: 
+L95: DEPOSIT
+L96: ### CBC Premium Savings Account
+L97: Initial Deposit Requirement: ₱50,000.00
+L98: Minimum Monthly Average Daily Balance Requirement: Php 50,000.00
+L99: Minimum Balance to Earn Interest: ₱50,000.00
+L100: Comes with: Passbook, Debit Card (Optional)
+L101: Interest Rate: Based on applicable ADB tier and number of withdrawals (if any) made during the month. Relationship pricing may apply.
+L102: Notes:
+L103: - Rates may change without prior notice.
+L104: - Withdrawal frequency may affect eligibility for the premium rate.
+L105: - For current rates and full terms, please contact your Relationship Manager or any Chinabank branch.
+L106: 【21†Check the Requirements】
+L107: ### How can we help you today?
+L108: 
+L109: Get fast answers to your queries. Check out our Help Center.
+L110: 
+L111: 【25†Visit our FAQs Page】
+L112: 
+L113: 【26†Save】
+L114: 
+L115:   * 【12†Peso Savings Accounts】
+L116:   * 【13†Peso Checking Account】
+L117:   * 【14†Peso Term Deposits】
+L118:   * 【15†Remittance Accounts】
+L119:   * 【16†Foreign Currency Savings Accounts】
+L120:   * 【17†Foreign Currency Term Deposits】
+L121: 
+L122: 【27†Cards】
+L123:   * 【28†Chinabank World Mastercard】
+L124:   * 【29†Chinabank Cash Rewards Mastercard】
+L125:   * 【30†Chinabank Platinum Mastercard】
+L126:   * 【31†Chinabank Freedom Mastercard】
+L127:   * 【32†Chinabank Prime Mastercard】
+L128: 
+L129: 【33†Borrow】
+L130: 
+L131:   * 【34†Chinabank HomePlus】
+L132:   * 【35†Chinabank AutoPlus】
+L133:   * 【36†Chinabank SalaryPlus】
+L134: 
+L135: 【37†Invest】
+L136:   * 【38†Unit Investment Trust Fund】
+L137:   * 【39†Fixed Income Investments】
+L138:   * 【40†FX and Derivatives】
+L139:   * 【41†Investment Management】
+L140:   * 【42†Estate Planning】
+L141:   * 【43†Escrow Services】
+L142:   * 【44†Stock Investments†www.chinabankseconline.ph】
+L143: 
+L144: 【45†Protect】
+L145: 
+L146:   * 【46†Manulife China Bank Life Assurance Corporation†www.manulife-chinabank.com.ph】
+L147:   * 【47†Chinabank Insurance Brokers Inc. (CIBI)】
+L148: 
+L149: 【48†Channels】
+L150:   * 【19†My CBC App】
+L151:   * 【49†My CBC Online】
+L152:   * 【50†ATM & Cash Accept Machine】
+L153:   * 【51†OKS Remittance Service】
+L154:   * 【52†Branch-based Services】
+L155: 
+L156: 【53†About Us】
+L157: 
+L158:   * 【54†About Chinabank】
+L159:   * 【55†Investor Relations】
+L160:   * 【56†Corporate Governance】
+L161:   * 【57†Sustainability】
+L162:   * 【58†Awards】
+L163:   * 【59†Careers】
+L164:   * 【60†Data Privacy Policy】
+L165: 
+L166: 【61†Customer Surveys】
+L167:   * 【62†Branch Services Survey】
+L168:   * 【62†Credit Cards Survey】
+L169:   * 【62†Home Loans Survey】
+L170:   * 【62†Auto Loans Survey】
+L171:   * 【62†Remittance Services Survey】
+L172:   * 【62†Cash Management Services Survey】
+L173:   * 【62†Mobile and Internet Banking Survey】
+L174:   * 【62†Customer Contact Center Survey】
+L175: 
+L176: * * *
+L177: 
+L178: For concerns, call Chinabank's Customer Service Hotline at +632 888-55-888.
+L179: Chinabank is a proud member of Bancnet.
+L180: Chinabank is regulated by the Bangko Sentral ng Pilipinas
+L181: (consumeraffairs@bsp.gov.ph | https://www.bsp.gov.ph)
+L182: 
+L183: Chat with BSP Online Buddy at (BSP Webchat: http://www.bsp.gov.ph/
+L184: SMS: 021582277 | FB: Bangko Sentral ng Pilipinas)
+L185: 
+L186: 【63†Image: Privacy Seal】

@@ -1,0 +1,21 @@
+﻿item,before,after,notes
+Bank Master,49,49,Canonical records preserved; normalized types and identifiers
+Product Catalog,624,624,Canonical records preserved; normalized types and identifiers
+Loan Product Details,202,202,Canonical records preserved; normalized types and identifiers
+Interest Rates,478,478,Canonical records preserved; normalized types and identifiers
+Fees and Balances,575,575,Canonical records preserved; normalized types and identifiers
+Source Provenance,2626,2626,Canonical records preserved; normalized types and identifiers
+D012 Final Coverage,539,539,All statuses populated; published evidence does not certify local availability
+D013 Final Coverage,882,882,All statuses populated; published evidence does not certify local availability
+D014 Final Coverage,490,490,All statuses populated; published evidence does not certify local availability
+D015 Final Coverage,245,245,All statuses populated; published evidence does not certify local availability
+D016 Final Coverage,539,539,All statuses populated; published evidence does not certify local availability
+date_values_normalized,,5049,D019 cleaning metric
+non_url_placeholders_nulled,,152,D019 cleaning metric
+numeric_annual_rates,,384,D019 cleaning metric
+text_cells_trimmed_or_normalized,,8,D019 cleaning metric
+numeric_fee_balance_values,,376,D019 cleaning metric
+source_record_links_unresolved,,686,D019 cleaning metric
+Unmapped loan/rate/fee rows,260,260,No safe exact identity match; preserve null
+Context-aware duplicate groups,,0,No unsafe merge or deletion
+Validation checks passed,,28,28 total checks; D020 still pending

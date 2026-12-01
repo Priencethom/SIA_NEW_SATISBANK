@@ -1,0 +1,38 @@
+{
+  "URL": "https://www.mayabank.ph/savings/",
+  "Bank_IDs": [
+    "SB-045"
+  ],
+  "Source_Keys": [
+    "P5|S5-45FF198AF1E5"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "cdeb9bbb58395ca6624655acc77a064e144a212c6d168e8f58a772d57ec23cc8"
+  ],
+  "Evidence_ID": "A10-45FF198AF1E5C87A",
+  "Access_UTC": "2026-11-29T10:27:49.210300+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.mayabank.ph/savings/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:27:49 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-45FF198AF1E5C87A.html",
+  "Archive_SHA256": "ad490529d807183c434f9c38c2cc268768b8dbad2ac8b25881fdae7550aaecf5",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-45FF198AF1E5C87A.txt",
+  "Text_SHA256": "8ce34cb813dc929a342055bc2225aa75a034c29c35e6b7da55557bc1c688a6ba",
+  "Bytes": 370346,
+  "Text_Characters": 116339,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-45FF198AF1E5C87A",
+  "Original Phase10 URL": "https://www.mayabank.ph/savings/"
+}

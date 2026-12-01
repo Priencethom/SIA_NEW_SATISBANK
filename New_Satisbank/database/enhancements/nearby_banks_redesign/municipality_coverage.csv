@@ -1,0 +1,49 @@
+lgu_id,locality_name,locality_type,province
+LGU-01,Alaminos City,CITY,Pangasinan
+LGU-02,Dagupan City,CITY,Pangasinan
+LGU-03,San Carlos City,CITY,Pangasinan
+LGU-04,Urdaneta City,CITY,Pangasinan
+LGU-05,Agno,MUNICIPALITY,Pangasinan
+LGU-06,Aguilar,MUNICIPALITY,Pangasinan
+LGU-07,Alcala,MUNICIPALITY,Pangasinan
+LGU-08,Anda,MUNICIPALITY,Pangasinan
+LGU-09,Asingan,MUNICIPALITY,Pangasinan
+LGU-10,Balungao,MUNICIPALITY,Pangasinan
+LGU-11,Bani,MUNICIPALITY,Pangasinan
+LGU-12,Basista,MUNICIPALITY,Pangasinan
+LGU-13,Bautista,MUNICIPALITY,Pangasinan
+LGU-14,Bayambang,MUNICIPALITY,Pangasinan
+LGU-15,Binalonan,MUNICIPALITY,Pangasinan
+LGU-16,Binmaley,MUNICIPALITY,Pangasinan
+LGU-17,Bolinao,MUNICIPALITY,Pangasinan
+LGU-18,Bugallon,MUNICIPALITY,Pangasinan
+LGU-19,Burgos,MUNICIPALITY,Pangasinan
+LGU-20,Calasiao,MUNICIPALITY,Pangasinan
+LGU-21,Dasol,MUNICIPALITY,Pangasinan
+LGU-22,Infanta,MUNICIPALITY,Pangasinan
+LGU-23,Labrador,MUNICIPALITY,Pangasinan
+LGU-24,Laoac,MUNICIPALITY,Pangasinan
+LGU-25,Lingayen,MUNICIPALITY,Pangasinan
+LGU-26,Mabini,MUNICIPALITY,Pangasinan
+LGU-27,Malasiqui,MUNICIPALITY,Pangasinan
+LGU-28,Manaoag,MUNICIPALITY,Pangasinan
+LGU-29,Mangaldan,MUNICIPALITY,Pangasinan
+LGU-30,Mangatarem,MUNICIPALITY,Pangasinan
+LGU-31,Mapandan,MUNICIPALITY,Pangasinan
+LGU-32,Natividad,MUNICIPALITY,Pangasinan
+LGU-33,Pozorrubio,MUNICIPALITY,Pangasinan
+LGU-34,Rosales,MUNICIPALITY,Pangasinan
+LGU-35,San Fabian,MUNICIPALITY,Pangasinan
+LGU-36,San Jacinto,MUNICIPALITY,Pangasinan
+LGU-37,San Manuel,MUNICIPALITY,Pangasinan
+LGU-38,San Nicolas,MUNICIPALITY,Pangasinan
+LGU-39,San Quintin,MUNICIPALITY,Pangasinan
+LGU-40,Santa Barbara,MUNICIPALITY,Pangasinan
+LGU-41,Santa Maria,MUNICIPALITY,Pangasinan
+LGU-42,Santo Tomas,MUNICIPALITY,Pangasinan
+LGU-43,Sison,MUNICIPALITY,Pangasinan
+LGU-44,Sual,MUNICIPALITY,Pangasinan
+LGU-45,Tayug,MUNICIPALITY,Pangasinan
+LGU-46,Umingan,MUNICIPALITY,Pangasinan
+LGU-47,Urbiztondo,MUNICIPALITY,Pangasinan
+LGU-48,Villasis,MUNICIPALITY,Pangasinan

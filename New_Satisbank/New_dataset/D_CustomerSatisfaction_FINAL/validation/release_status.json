@@ -1,0 +1,32 @@
+{
+  "release_id": "SATISBANK-CS10-v1",
+  "date": "2026-11-30",
+  "status": "OFFLINE_PREPARATION_COMPLETE_LIVE_INTEGRATION_BLOCKED",
+  "database_import_authorized": false,
+  "operational_recommendation_eligible": false,
+  "verified_research_release_authorized": false,
+  "canonical_alignment_status": "PROVISIONAL_LOCAL_IDS_VALIDATED_CANONICAL_PENDING",
+  "data_checks": {
+    "pass": 1014,
+    "fail": 0,
+    "blocked": 6
+  },
+  "sqlite_staging_checks": {
+    "pass": 39,
+    "fail": 0
+  },
+  "mariadb_execution": "NOT_RUN",
+  "flask_execution": "NOT_RUN",
+  "simulated_surveys": 500,
+  "simulated_reviews": 392,
+  "official_secondary_records": 81,
+  "verified_human_responses": 0,
+  "verified_reviews": 0,
+  "provisional_banks": 49,
+  "demo_ranked_banks": 34,
+  "eligible_existing_responses": 345,
+  "normalized_service_links": 2591,
+  "active_dataset_csvs": 16,
+  "staging_tables": 19,
+  "staging_rows": 6736
+}

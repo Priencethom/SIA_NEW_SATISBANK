@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}DeFaketive{% endblock %}</title>
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+
+    <!-- Shared component CSS -->
+     <link rel="stylesheet"
+      href="{{ url_for('static', filename='css/base.css') }}">
+      
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/components/_sidebar.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/components/_header.css') }}">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css">
+
+
+
+    <!-- Unique CSS for each page -->
+    {% block page_css %}{% endblock %}
+</head>
+
+<body>
+
+    {% include "components/_sidebar.html" %}
+
+    <main class="main-content">
+
+        {% block page_header %}
+            {% set page_title = "DeFaketive" %}
+            {% set page_description = "Welcome to the system." %}
+            {% include "components/_header.html" %}
+        {% endblock %}
+
+        {% if session.get('guest') %}<p role="status">You are browsing as a guest. <a href="{{ url_for('login') }}">Sign in</a> or <a href="{{ url_for('register') }}">create an account</a> to save banks and manage personal preferences.</p>{% endif %}
+        {% for category,message in get_flashed_messages(with_categories=true) %}<p role="status">{{ message }}</p>{% endfor %}
+        {% block content %}{% endblock %}
+
+    </main>
+
+</body>
+</html>

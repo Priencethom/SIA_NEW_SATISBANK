@@ -1,0 +1,593 @@
+Internal Error ()
+citeturn99view0 [wordlim: 200] Source: open({"ref_id":"https://www.aub.com.ph/deposit/checking","lineno":null}); 
+URL https://www.aub.com.ph/deposit/checking is not accessible via this tool.--------------------------------------------------------------------------------
+Internal Error ()
+citeturn99view1 [wordlim: 200] Source: open({"ref_id":"https://www.aub.com.ph/deposit/time","lineno":null}); 
+URL https://www.aub.com.ph/deposit/time is not accessible via this tool.--------------------------------------------------------------------------------
+Deposits (https://www.bdo.com.ph/bdonetworkbank/deposits)
+citeturn99view2 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({"ref_id":"https://www.bdo.com.ph/bdonetworkbank/deposits","lineno":null}); Total lines: 981
+L0: *   * Personal
+L1:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L2:     * 【1†BDO Trust】
+L3:     * 【2†BDO Securities】
+L4:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L5:   * Business
+L6:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L7:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L8:     * 【6†Business Online Banking】
+L9:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L10: 
+L11: * 【8†Apply】
+L12:   * 【9†Apply for a Product】
+L13:   * 【10†Continue Accounts Application†www.applynow.bdo.com.ph】
+L14:   * 【11†Continue Credit Cards Application†www.apply.bdo.com.ph】
+L15:   * 【10†Continue Loans Application†www.applynow.bdo.com.ph】
+L16: * 【12†Image: login-icon】 【13†Image: login-icon】Login
+L17:   * Personal
+L18:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L19:     * 【1†BDO Trust】
+L20:     * 【2†BDO Securities】
+L21:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L22:   * Business
+L23:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L24:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L25:     * 【6†Business Online Banking】
+L26:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L27: 
+L28: 【14†Image】
+--------------------------------------------------------------------------------
+Loans (https://www.bdo.com.ph/bdonetworkbank/loans)
+citeturn99view3 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({"ref_id":"https://www.bdo.com.ph/bdonetworkbank/loans","lineno":null}); Total lines: 915
+L0: *   * Personal
+L1:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L2:     * 【1†BDO Trust】
+L3:     * 【2†BDO Securities】
+L4:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L5:   * Business
+L6:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L7:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L8:     * 【6†Business Online Banking】
+L9:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L10: 
+L11: * 【8†Apply】
+L12:   * 【9†Apply for a Product】
+L13:   * 【10†Continue Accounts Application†www.applynow.bdo.com.ph】
+L14:   * 【11†Continue Credit Cards Application†www.apply.bdo.com.ph】
+L15:   * 【10†Continue Loans Application†www.applynow.bdo.com.ph】
+L16: * 【12†Image: login-icon】 【13†Image: login-icon】Login
+L17:   * Personal
+L18:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L19:     * 【1†BDO Trust】
+L20:     * 【2†BDO Securities】
+--------------------------------------------------------------------------------
+Apply for BDO Personal Loan online | Low Rates, Flexible Payment Terms (https://www.bdo.com.ph/personal/loans/personal-loan)
+citeturn99view4 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn96view1","pattern":"Eligibility"}); Total lines: 1133
+L979: ##### Application Process
+L980: 
+L981: ✓
+L982: 
+L983: Check qualifying requirements
+L984: 
+L985: Age, citizenship, and
+L986: income eligibility
+L987: 
+L988: Prepare the required documents
+L989: 
+L990: Fill out the application form and prepare required IDs and proof of income.
+L991: 
+L992: Submit the application form
+L993: 
+L994: Ensure application form is fully accomplished and required documents are complete. Visit nearest BDO branch to submit application.
+L995: ## Interest Rate
+L996: 
+L997: 【395†Image: personal-loan】
+L998: 
+L999: Interest Rate
+L1000: 
+L1001: View the interest rates for BDO Personal Loan, BDO Kabayan Personal Loan Unsecured, and BDO Kabayan Personal Loan Secured.
+L1002: 
+L1003: 【396†Learn More】
+L1004: ## Personal Loan Calculator
+L1005: 
+L1006: 【397†Image: personal-loan】
+L1007: 
+L1008: Personal Loan
+L1009: 
+L1010: Check your monthly amortization.
+L1011: 
+L1012: 【398†Calculate Now】
+L1013: 
+L1014: 【399†Image: personal-loan】
+L1015: 
+L1016: BDO Kabayan Personal Loan Unsecured
+L1017: 
+L1018: Check your monthly amortization.
+L1019: 
+L1020: 【400†Calculate Now】
+L1021: 
+L1022: 【401†Image: personal-loan】
+L1023: 
+L1024: BDO Kabayan Personal Loan Secured
+L1025: 
+L1026: Check your monthly amortization.
+L1027: 
+L1028: 【402†Calculate Now】
+L1029: 
+L1030: #### Frequently Asked Questions
+--------------------------------------------------------------------------------
+Apply for BDO Personal Loan online | Low Rates, Flexible Payment Terms (https://www.bdo.com.ph/personal/loans/personal-loan)
+citeturn99view5 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn96view1","pattern":"Interest Rates"}); Total lines: 1133
+L777: Explore BDO Checkout
+L778:   * 【375†View BDO Checkout app】
+L779:   * 【290†View BDO Checkout Payment Request】
+L780:   * 【376†View BDO Checkout Website plug-in】
+L781: 
+L782:     * 【377†Overview】
+L783:   * 【65†Image: right-arrow-icon】
+L784:   * 【65†Image: right-arrow-icon】
+L785: 
+L786: Tools and Services
+L787:   * 【378†Overview】
+L788:   * 【379†Private Banking Centers】
+L789:   * 【380†Schedule an appointment】
+L790: 
+L791: Learn
+L792:   * 【381†BDO Private Banking Profile】
+L793:   * 【382†Our Clients】
+L794:   * 【383†Awards and Recognitions】
+L795: 
+L796: Corporate Governance
+L797:   * 【384†Overview】
+L798: Talk to Us
+L799:   * 【385†Overview】
+L800:   * 【380†Contact a Relationship Manager】
+L801:   * 【379†Visit a Private Banking Center】
+L802: 
+L803: 【386†Image: searchicon】 【387†Image: backicon】 [Input: How can we help you?] 【388†Image: closeicon】 【389†Image: closeicon】
+L804: 
+L805: * * *
+L806: ## Why choose BDO Personal Loan
+L807: 
+L808: 【390†Image】 【390†Image】 【390†Image】
+L809: 
+L810: ###### Bring your Plans to Life
+L811: 
+L812: Enjoy low interest rates and easy payment terms.
+L813: 
+L814: Read More
+L815: ##### Bring your Plans to Life
+L816: 
+L817: [Button: X]
+L818: 
+L819: BDO Personal Loan
+L820: Enjoy low interest rates and easy payment terms on your financing needs such as:
+L821: 
+L822:   * Home Improvements
+L823:   * Education/Tuition Fee
+L824:   * Appliances/Furniture/Electronic
+L825:   * Vacation/Travel
+L826:   * Balance Transfer/Debt Consolidation
+L827:   * Special Events
+L828:   * Health and Wellness
+L829:   * Medical Emergencies
+L830: Loan Availability
+L831: Loan proceeds can be credited to your BDO Savings/Current Account.
+L832: Payment Channels
+L833: Pay monthly installment via Automatic Debit Arrangement (ADA) to your BDO Savings/Current Account.
+L834: Monitoring
+L835: Monitor your outstanding balance via BDO Personal Online Banking.
+L836: 
+L837: 
+L838: BDO Kabayan Personal Loan Unsecured
+L839: A non-collateral Personal Loan for OFWs with fixed income.
+L840: 
+L841: Loan Availability
+L842: Loan proceeds can be credited to your BDO Savings/Current Account.
+L843: BDO Kabayan Personal Loan Secured
+L844: The Personal Loan for OFWs is offered against hold-out on Individual or Joint account deposits maintained in BDO as security.
+L845: 
+L846: The following are the type of deposits allowed for this facility:
+L847: 
+L848:   * Peso or Dollar Current or Savings Account
+L849:   * Peso or Dollar Time Deposit – at least co-terminus with the loan tenor
+L850: 
+L851: The minimum deposit requirement is ₱15,000 or its dollar equivalent though, the loan proceeds will be in Philippine Pesos.
+L852: Applicant should be the OFW. However, if the deposit collateral is a joint account, beneficiary may apply as a principal borrower of the loan
+L853: 
+L854: The following cannot be held as collateral
+L855: 
+L856:   * “In Trust For” accounts
+L857:   * Accounts with existing/ongoing hold-out arrangements
+L858: 
+L859: 【391†Image】 【391†Image】 【391†Image】
+L995: ## Interest Rate
+L996: 
+L997: 【395†Image: personal-loan】
+L998: 
+L999: Interest Rate
+L1000: 
+L1001: View the interest rates for BDO Personal Loan, BDO Kabayan Personal Loan Unsecured, and BDO Kabayan Personal Loan Secured.
+L1002: 
+L1003: 【396†Learn More】
+--------------------------------------------------------------------------------
+Apply for BDO Personal Loan online | Low Rates, Flexible Payment Terms (https://www.bdo.com.ph/personal/loans/personal-loan)
+citeturn99view6 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn96view1","pattern":"Processing"}); Total lines: 1133
+L1040:   * Processing Fee - ₱1,300 (Deducted from the loan proceeds)
+L1041:   * Documentary Stamp Tax Fee – ₱1.50 for every ₱200 approved loan amount or fraction thereof, whichever is higher. Applicable for approved loan amount greater than ₱250,000 or for business purpose (regardless of the amount).
+L1042:   * Penalty Fee – 5% per month of the unpaid amount due
+L1043:   * Late Payment Fee – A fee imposed on the unpaid principal using the contractual interest rate
+L1044:   * Installment Processing Fee – 5% of the outstanding principal balance, or ₱300, whichever is higher. For processing of full payment of outstanding balance before end of payment term.
+L1045:   * Certification Request Fee – ₱100 per request
+L1046: ### Where do I apply for a BDO Personal Loan?
+L1047: 
+L1048: Visit any BDO branch near you.
+L1049: 
+L1050: 
+L1051: ### How do I pay the monthly installment?
+L1052: 
+L1053: Conveniently pay your monthly amortization via Auto-Debit Arrangement (ADA) with your BDO Current or Savings Account.
+L1054: 
+L1055: 
+L1056: ### Can I pay the loan in advance?
+L1057: 
+L1058: Yes, subject to fees and charges. See table of fees and charges above.
+L1059: 
+L1060: 
+L1061: ### Can I re-avail?
+L1062: 
+L1063: Yes, as long as your existing Personal Loan has been paid for six (6) months and is in good credit handling.
+L1064: ## Contact us
+L1065: 
+L1066: 【403†Image: home-icon】
+L1067: 
+L1068: BDO Corporate Center:
+L1069: 
+L1070: 7899 Makati Avenue Makati City 0726, Philippines Trunkline: (+632) 8840-7000
+L1071: 
+L1072: 【404†Image: phone-icon】
+L1073: 
+L1074: BDO Contact Center:
+L1075: 
+L1076: Hotline: (+632) 8888-0000
+L1077: 
+L1078: Outside Metro Manila
+L1079: 
+L1080: (PLDT/Globelines): #8888-0000
+L1081: 
+L1082: (For landline only, press # followed by 8888-0000)
+L1083: 
+L1084: 
+L1085: International Toll-Free:
+L1086: 
+L1087: (IAC)+800-8-CALLBDO (2255-236)
+L1088: 
+L1089: 【405†(See list of IAC here)】
+L1090: 
+L1091: 【406†Image: email-icon】
+L1092: 
+L1093: callcenter@bdo.com.ph
+--------------------------------------------------------------------------------
+Apply for BDO Auto Loan online | Low Rates, Flexible Payment Terms (https://www.bdo.com.ph/personal/loans/auto-loan)
+citeturn99view7 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn96view2","pattern":"Eligibility"}); Total lines: 1291
+L957: ##### Application Process
+L958: 
+L959: ✓
+L960: 
+L961: Step 1: Check qualifying requirements
+L962: 
+L963: Age, citizenship,
+L964: income eligibility, and others.
+L965: 
+L966: Step 2: Prepare the required documents
+L967: 
+L968: Provide the required IDs
+L969: and fill out forms.
+L970: 
+L971: Step 3: Submit application form and documents.
+L972: 
+L973: Apply 【410†online】 or through any 【411†BDO Loans Center】.
+L974: 
+L975: #### Explore more
+L976: 
+L977: 【154†Explore Pre-Owned Vehicles】
+L978: 
+L979: 【233†Inquire about Auto Loan】
+L980: 
+L981: 【403†Request a Quote】
+L982: 
+L983: #### Frequently Asked Questions
+L984: ### What are the available car financing options?
+L985: 
+L986: BDO Auto Loan offers financing for:
+L987: 
+L988:   * Purchase of Brand-New Cars including Electric and Hybrid Electric models
+L989:   * Reimbursement of Brand-New Cars
+L990:     * Car should not be more than one (1) month old from delivery date of dealer to the owner and with a mileage of less than 2,500 kilometers
+L991:   * Purchase of Pre-owned Cars
+L992:     * Year model should not exceed six (6) years upon loan maturity
+--------------------------------------------------------------------------------
+Apply for BDO Home Loan online | Low Rates, Flexible Payment Terms (https://www.bdo.com.ph/personal/loans/home-loan)
+citeturn99view8 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn96view3","pattern":"Eligibility"}); Total lines: 1450
+L1010: Download and complete the form at your convenience.
+L1011: 
+L1012: 
+L1013: 
+L1014: 【409†Existing Client†www.aem.bdo.com.ph】 【410†New to BDO†www.aem.bdo.com.ph】
+L1015: ##### Application Process
+L1016: 
+L1017: ✓
+L1018: 
+L1019: Step 1: Check qualifying requirements
+L1020: 
+L1021: Age, citizenship, and
+L1022: income eligibility.
+L1023: 
+L1024: Step 2: Prepare the required documents
+L1025: 
+L1026: Provide required IDs
+L1027: and fill out forms.
+L1028: 
+L1029: Step 3: Submit the application form
+L1030: 
+L1031: Apply 【411†online】 or through
+L1032: any 【412†BDO Loans Center】.
+L1033: 
+L1034: #### Frequently Asked Questions
+L1035: ### What are the available financing options under Home Loan?
+L1036: 
+L1037:   * Purchase of real estate property: house and lot, townhouse, condominium or vacant lot
+L1038:   * Construction of a new house: covers cost for building your new home.
+L1039:   * Personal Expenses: access funds for purchase and installation of solar panels, home renovation, education, medical and other personal needs using your property as collateral.
+--------------------------------------------------------------------------------
+Business Express Loan - Up to ₱7.5M Unsecured | Security Bank Philippines (https://www.securitybank.com/business/loans/sme-business-express/)
+citeturn99view9 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn96view9","pattern":"Processing Fee"}); Total lines: 1246
+L234: #### Fees and charges
+L235: 
+L236: Processing fee  | PHP3,000
+L237: Notarial fee for Sole Proprietorships  | PHP400
+L238: Notarial fee for Partnerships and Corporations  | PHP800
+L239: DST  | Loan amount * 0.75%; or
+L240: Loan amount * 0.0075
+L241: Late Payment Fee  | 3% of unpaid amortization
+L242: 
+L243: ## Loan overview
+L244: 
+L245: 
+L246: 
+L247: #### Minimum loan amount
+L248: 
+L249: PHP1,000,000
+L250: 
+L251: 
+L252: 
+L253: #### Maximum loan amount
+L254: 
+L255: PHP7,500,000*
+L256: 
+L257: *conditions apply
+L258: 
+L259: 
+L260: 
+L261: #### Loan payment term
+L262: 
+L263: 12, 18, 24, or 36 months
+L264: 
+L265: *For loan amounts of at least PHP3M, terms can be extended up to 60 months.
+L266: ## Business Express Loan Calculator
+L267: 
+L268: 【96†Image】
+L269: 
+L270: ### Find a loan plan that fits your budget and business needs.
+L271: 
+L272: 【97†Start loan calculator】
+L273: 
+L274: ## Eligibility requirements
+L275: 
+L276: ##### The businesses to which the loan will be applied for must meet the following criteria:
+L277: 
+L278:   * Duly registered to operate as a business in the Philippines;
+L279:   * Must have been operating for at least 3 years, and profitable for the latest 1 year.
+L280:   * Must have no outstanding debt that exceeds 40% the company’s monthly income
+L376: ##### How can I repay my loan?
+L377: 
+L378: All Business Express Loan (BEL) monthly amortizations will be automatically collected through the Auto-Debit Arrangement (ADA) from the client’s nominated or identified Security Bank deposit account for hassle-free, on-time payments.
+L379: 
+L380: ##### Can the loan be pre-terminated?
+L381: 
+L382: Yes, the loan can be pre–terminated the loan but there will be a processing fee equivalent to 3% of remaining principal balance plus unpaid interest for the month that shall be applied to your account.
+L383: ##### Can I re-avail of a loan?
+L384: 
+L385: Loans can be re-availed as long as half of the balance of the original loan term has been paid, and there has been no record of missed payments. Example: Original loan term is for 12 months and amortizations have been paid for 6 months already, client can apply for re-availment. Upon booking, the previous loan balance will be deducted from the proceeds of the new loan.
+--------------------------------------------------------------------------------
+Fees and Charges | Security Bank Philippines (https://www.securitybank.com/personal/accounts/fees-charges/)
+citeturn99view10 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn95view6","pattern":"All Access Account"}); Total lines: 1267
+L3:     * 【3†Accounts】
+L4:       * 【3†Overview】
+L5:       * 【4†Apply Online】
+L6:       * 【5†All Access Account】
+L7:       * 【6†Money Builder Account】
+L8:       * 【7†USD Savings Account】
+L9:       * 【8†Easy Savings Account】
+L10:       * 【9†GoalSetter】
+L11:       * 【10†Account Promos】
+L12:     * 【11†Gold Circle Membership】
+L13:     * 【12†Loans】
+L14:       * 【12†Overview】
+L15:       * 【13†Auto Loan】
+L16:       * 【14†Home Loan】
+L17:       * 【15†Repossessed Assets】
+L18:     * 【16†Cards】
+L19:       * 【16†Overview】
+L20:       * 【17†Apply Online†creditcardsapplication.securitybank.com】
+L106:   * 【3†Accounts】
+L107:     * 【3†Overview】
+L108:     * 【4†Apply Online】
+L109:     * 【5†All Access Account】
+L110:     * 【6†Money Builder Account】
+L111:     * 【7†USD Savings Account】
+L112:     * 【8†Easy Savings Account】
+L113:     * 【9†GoalSetter】
+L114:     * 【10†Account Promos】
+L115:   * 【11†Gold Circle Membership】
+L116:   * 【12†Loans】
+L117:     * 【12†Overview】
+L118:     * 【13†Auto Loan】
+L119:     * 【14†Home Loan】
+L120:     * 【15†Repossessed Assets】
+L121:   * 【16†Cards】
+L122:     * 【16†Overview】
+L123:     * 【17†Apply Online†creditcardsapplication.securitybank.com】
+L124:     * 【18†Rebate Cards】
+L125:     * 【19†Rewards Cards】
+L126:     * 【20†Travel Cards】
+L127:     * 【21†Supplementary Card†creditcardsapplication.securitybank.com】
+L128:     * 【22†Promos】
+L129:     * 【23†BetterBanking Rewards】
+L130:     * 【24†Installments & Payments】
+L131:     * 【25†Payment Centers】
+L132:   * 【26†All-new Security Bank app】
+L133:   * 【27†Bank Advisories】
+L134:   * 【28†Investments】
+L135:     * 【28†Overview】
+L136:     * 【29†Trust Products】
+L137:     * 【30†Fixed Income Securities】
+L138:     * 【31†Time Deposit】
+L139:     * 【32†Bancassurance】
+L140:     * 【33†Security Bank Capital】
+L141:   * 【34†Online Services】
+L177:   * 【72†About Us】
+L178:     * 【73†Company Overview】
+L179:     * 【74†Corporate Governance】
+L180:     * 【75†Company Disclosures】
+L181:     * 【76†What Matters To Us / Whistleblower Program】
+L182:     * 【77†Subsidiaries】
+L183:     * 【78†Investor Relations】
+L184:     * 【79†75th Anniversary】
+L185:   * 【80†Sustainability】
+L186:     * 【81†Our Framework】
+L187:     * 【82†Security Bank Foundation Inc.】
+L188:     * 【83†Partnerships】
+L189:   * 【72†More Services】
+L190:     * 【84†Branches & ATMs】
+L191:     * 【85†Online Forms】
+L192:     * 【86†Online Banking】
+L193:     * 【87†eGiveCash】
+L194:   * 【88†Careers】
+L195:   * 【89†News】
+L197: By continuing to browse, you give consent for cookies to be used. For more details please read our 【92†Privacy Notice.】 You can simply opt out by setting your browser to not receive any cookies from this website.
+L198: ## Fees and charges
+L199: 
+L200: ## Personal
+L201: 
+L202: ##### Accounts Summary Details
+L203: ### Our Latest Account Summary Details
+L204: 
+L205: We are updating our account balance requirements and interest rates so you can get more out of banking with us. Effective 01 January 2024, the table below will apply.
+L206:  | Opening Balance  | Maintaining Balance  | Interest Rate
+L207: (% p.a)  | Debit Card  | Passbook  | Checkbook
+L208: --- | --- | --- | --- | --- | --- | ---
+L209: All Access  | No opening balance
+L210: (PHP5,000 before January 1, 2024)  | PHP10,000
+L211: (Starting July 31, 2026)  |  0.05%*  | ✓**  | ✓***  | ✓***
+L212: Easy Savings  | No opening balance
+L213: (PHP5,000 before January 1, 2024)  | PHP3,000
+L214: (Effective May 1, 2026)  |  0.05%*  | ✓**  | x  | x
+L215: GoalSetter  | PHP500  | PHP0 (Effective Sept 30, 2026)  | 0.5000% to 3.0000%****  | x  | x  | x
+L216: *earn this rate for an Average Daily Balance of PHP100,000 and above
+L217: ** get for FREE when you open an All Access or Easy Savings Account
+L218: ***get for FREE when you open an All Access Account and maintain PHP25,000
+L219: ****depends on maintaining balance. See the GoalSetter Interest Rate table.
+L220: ##### ATM and Debit Card Transactions
+L221: 
+L222: PROCESS/TRANSACTION  | FEES/CHARGES
+L223: --- | ---
+L224: Interbank ATM Withdrawal Fee  | PHP10 (PHP15; effectivity date April 07, 2021); PHP300 for Cirrus/Maestro
+L225: Interbank ATM Balance Inquiry Fee  | PHP1 (PHP2; effectivity date April 07, 2021)
+L226: Declined Transaction for Cirrus Maestro  | PHP60
+L227: Interbank Funds Transfer (IBFT):  |
+L228:   * One (1) to four (4) transactions per day: PHP25 per transaction
+L229:   * Five (5) or more IBFT per day: PHP80 per transaction
+L230: Foreign Currency Transactions  | 1.65% of the transaction amount
+L231: 
+L232: Note: Acquirer-based fee model will be implemented beginning April 7, 2021.
+L233: 
+L234: Effective January 11, 2026, ALL deposit products will be charged a transfer fee of PHP10.00 for each InstaPay transaction via the Security Bank Online app real time. Charges for Easy Account remain applicable.
+L235: No charges will be applied for Gold Circle and Wealth Management Clients.
+L236: ##### Checking and Savings Accounts
+L237: FEES AND CHARGES  | PESO SAVINGS ACCOUNT  | PESO CHECKING ACCOUNT   | DOLLAR SAVINGS ACCOUNT
+L238: --- | --- | --- | ---
+L239: Notarial Fee (notarization of affidavit of loss) for Lost Passbook  | PHP200
+L240: Replacement of Lost Passbook or Trackbook/Recordbook (for Peso Checking Account)  | PHP200                       PHP200                                                     USD5
+L241: Bank Certification  | PHP200 (including Bank Certification for the British Embassy)
+L242: InstaPay (No InstaPay charges to be applied for Gold Circle and Wealth clients) Starting January 11, 2026  | PHP10  | PHP10
+L243: PESONet (No PESONet charges to be applied for Gold Circle and Wealth clients)  | PHP50  | PHP50
+L244: Statement of Account (SOA)  | PHP100 per page (for Easy Account) PHP50 per page (for all other savings accounts)  | PHP50 per page  | PHP50 per page (SOA for previous year/s)
+L245: Electronic Statement of Account (eSOA)  | —  | Free-of-charge  | —
+L246: Dormancy Charges starting on the 61st month Reminders: 1.      You may visit your Depository Branch to reactivate your account and avoid dormancy charges.
+L247: 2.       Please bring the following: a.       For corporate accounts:
+L248:   * Two (2) valid IDs (2 primary IDs, or 1 primary ID and 1 secondary ID)
+L249:   * Passbook (as applicable)
+L250:   * Secretary Certificate and/or Board Resolution
+L251: b.       For Individual accounts:
+L252:   * Two (2) valid IDs (2 primary IDs, or 1 primary ID and 1 secondary ID)
+L253:   *   * Passbook (as applicable)
+L254:  | PHP30 per month  | PHP30 per month  | PHP30 per month (based on the prevailing exchange rate)
+L255: Minimum Balance Charges are to be collected only if the account falls below the minimum balance for two (2) consecutive months Note: 1.  Applicable to Active and Dormant accounts
+L256: 2. If your account remains dormant for ten (10) consecutive years, the remaining balance will be escheated in favor of the Treasury of the Philippines under the Unclaimed Balance Law (Republic Act No. 3936, as amended by Presidential Decree No. 679)  | PHP300 per month  |
+L257:   * For All-Access Account: Php500 per month
+L258:   * For BusinessPlus Account: Php1,000 per month after two (2) consecutive months of falling below the required minimum maintaining balance.
+L259:   * For other checking accounts: Php300 per month
+L260:  | USD10 per month
+L261: Early Closure Charges (within 30 days)  | PHP300 within 30 days (PHP500 starting September 15, 2021)  | USD5 within 30 days (USD 15 starting September 15, 2021)
+L262: Over-the-Counter (OTC) Deposit Fee, for GoalSetter Account only  | PHP100  | —  | —
+L263: Over-the-counter (OTC) Withdrawal Fee (up to PHP50,000.00)  | Effective April 1, 2025:
+L264: PHP 100: All products with ATM card
+L265: Free: Pensioner account
+L266: Waived for Gold Circle members, Wealth clients, persons with disabilities (PWD), and senior citizens
+L267: Over-the-counter (OTC) Fund Transfer (up to PHP500,000.00)  | Effective April 1, 2025:
+L268: PHP 100: All products with ATM card
+L269: Waived for Gold Circle members, Wealth clients, persons with disabilities (PWD), and senior citizens
+L270: Stop Payment Order (SPO) Request  | —  | PHP300 per check; For more than 5 checks, a maximum amount of PHP1,500 per SPO request  | —
+L271: Cost of Checkbook  | —  |
+L272:   * For All-Access, BusinessPlus, Regular Checking and All-In-One Checking Accounts: PHP250 (Personal)(PHP300 starting September 15, 2021)
+L273: ; PHP500 (Commercial); PHP750 (with voucher)
+L274: 
+L275:   * For CheckPower: PHP250 (Personal) (PHP300 starting September 15, 2021) ;
+L276: PHP500 (Commercial)
+L277: 
+L278:   * For CheckRight: PHP750 (with voucher); PHP500 (without voucher)
+L279:   * For CheckOne: PHP250 (Personal) (PHP300 starting September 15, 2021); PHP500 (Commercial)
+L280:  | —
+L281: Cost of Debit MasterCard Replacement  | PHP300 (for Easy Account)   PHP300 (for all other savings accounts)  | PHP300  | —
+L282: Cost of PIN Mailer Replacement  | PHP100  | PHP100  | —
+L283: Any Debit Card PIN-related request via branch (i.e. PIN reset or PIN replacement)  | PHP100 (for Easy Account)  | —  | —
+L491: ##### 【3†Accounts】
+L492: 
+L493:   * 【96†Open an Account】
+L494:   * 【97†All Access Checking Account】
+L495:   * 【8†Easy Savings Account】
+L496:   * 【98†GoalSetter】
+L497:   * 【7†USD Savings Account】
+L498:   * 【99†Third Currency Account】
+L499:   * 【100†Junior One Savings Account】
+L500:   * 【10†Promos】
+L501:   * 【31†Time Deposit】
+L502:   * 【101†Debit Card】
+L503:   * 【35†Bank Services】
+L504:   * 【26†All-new Security Bank app】
+L585: #### 【140†Accounts】
+L586: 
+L587:   * 【96†Open an Account】
+L588:   * 【97†All Access Checking Account】
+L589:   * 【8†Easy Savings Account】
+L590:   * 【98†GoalSetter】
+L591:   * 【7†USD Savings Account】
+L592:   * 【99†Third Currency Account】
+L593:   * 【100†Junior One Savings Account】
+L594:   * 【10†Promos】
+L595:   * 【31†Time Deposit】
+L596:   * 【101†Debit Card】
+L597:   * 【35†Bank Services】
+L598: 
+L599: #### 【26†All-new Security Bank app】
+

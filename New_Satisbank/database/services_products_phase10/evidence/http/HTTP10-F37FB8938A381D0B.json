@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.psbank.com.ph/deposits/savings/saving-products-lists/psbank-peso-passbook-savings/",
+  "Bank_IDs": [
+    "SB-029"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-F37FB8938A381D0B",
+  "Access_UTC": "2026-11-29T10:27:45.132920+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.psbank.com.ph/deposits/savings/saving-products-lists/psbank-peso-passbook-savings/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-F37FB8938A381D0B.html",
+  "Archive_SHA256": "8665c3427c88f6aabfe63cf3c34bdbdaf907a5a90bf9a7554dbdf7143c5929c4",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-F37FB8938A381D0B.txt",
+  "Text_SHA256": "9cd755149a87ff9b540685ea56d8017df32af1a93328b0550eaad9f55c676d30",
+  "Bytes": 252732,
+  "Text_Characters": 12806,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

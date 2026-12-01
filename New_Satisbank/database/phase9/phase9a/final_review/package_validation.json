@@ -1,0 +1,22 @@
+{
+  "status": "VALID_READABLE_SANITIZED",
+  "archive_name": "SatisBank_Phase9A_Review_Package.zip",
+  "archive_project_relative_path": "SatisBank_Phase9A_Review_Package.zip",
+  "total_files": 69,
+  "archive_bytes": 1556407,
+  "archive_sha256": "18363b835374d941b2982751ee27d0962f5b00d946fad62561658fcaba110249",
+  "crc_valid": true,
+  "all_member_checksums_valid": true,
+  "required_phase9a_files_present": 14,
+  "historical_phase9a_files_included": 36,
+  "historical_source_files_unchanged": true,
+  "sanitized_file_count": 1,
+  "sensitive_scan_passed": true,
+  "real_user_records_included": false,
+  "protected_backups_included": false,
+  "environment_files_included": false,
+  "database_dumps_included": false,
+  "original_relative_structure_preserved": true,
+  "phase9b_started": false,
+  "verified_at_utc": "2026-11-27T08:33:12.089401+00:00"
+}

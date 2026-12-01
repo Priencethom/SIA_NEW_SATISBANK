@@ -1,0 +1,10 @@
+{
+  "genuine_conditional_scope_approvals": 197,
+  "actual_reviewer": "Priencethom",
+  "actual_review_date": "2026-11-29",
+  "pending_or_held_scopes": 167,
+  "final_manifest_sha256": "7f17a9b8d0018b473e1aac1f59343019a0fbe708df2539a1738501c509df4381",
+  "final_deployment_permission": false,
+  "live_release_executed": false,
+  "current_report": "final_review/FINAL_RELEASE_APPROVAL_REQUEST.md"
+}

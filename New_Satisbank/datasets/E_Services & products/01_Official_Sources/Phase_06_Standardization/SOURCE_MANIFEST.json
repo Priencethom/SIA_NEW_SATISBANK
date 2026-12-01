@@ -1,0 +1,792 @@
+[
+  {
+    "Source_ID": "S6-8297892AA85B",
+    "Bank_ID": "SB-041",
+    "Requested_URL": "https://www.securitybank.com/personal/accounts/time-deposit/time-deposit-rates/",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 403,
+    "Resolved_URL": "https://www.securitybank.com/personal/accounts/time-deposit/time-deposit-rates/",
+    "Content_Type": "text/html; charset=UTF-8",
+    "File": "datasets/01_Official_Sources/Phase_06_Standardization/S6-8297892AA85B.html",
+    "Bytes": 5771,
+    "SHA256": "2c52dc98968636fdd08b5984f60ff3ff8e88f0b2a641028ecea1e89a2f9f45b6",
+    "HTTP_Last_Modified": null,
+    "Status": "HTTP_ERROR",
+    "Links": []
+  },
+  {
+    "Source_ID": "S6-DA709E68F4D1",
+    "Bank_ID": "SB-041",
+    "Requested_URL": "https://www.securitybank.com/personal/accounts/time-deposit/",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 403,
+    "Resolved_URL": "https://www.securitybank.com/personal/accounts/time-deposit/",
+    "Content_Type": "text/html; charset=UTF-8",
+    "File": "datasets/01_Official_Sources/Phase_06_Standardization/S6-DA709E68F4D1.html",
+    "Bytes": 5693,
+    "SHA256": "4b60f9d8fa2940766d230614f8726453cc14d2fd10e03652d58ce0256d90386e",
+    "HTTP_Last_Modified": null,
+    "Status": "HTTP_ERROR",
+    "Links": []
+  },
+  {
+    "Source_ID": "S6-E44804E33A6E",
+    "Bank_ID": "SB-031",
+    "Requested_URL": "https://www.rcbc.com/rcbc-time-deposit",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.rcbc.com/rcbc-time-deposit",
+    "Content_Type": "text/html; charset=UTF-8",
+    "File": "datasets/01_Official_Sources/Phase_06_Standardization/S6-E44804E33A6E.html",
+    "Bytes": 368578,
+    "SHA256": "6609e00e71249c77366be8b862eda8002f897699d2571727437b4d6470c6fcc7",
+    "HTTP_Last_Modified": null,
+    "Status": "ARCHIVED",
+    "Links": [
+      {
+        "text": "",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "logo-rcbc",
+        "url": "https://www.rcbc.com/"
+      },
+      {
+        "text": "Personal",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Bank with us",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "RCBC Pulz",
+        "url": "https://www.rcbc.com/online-banking"
+      },
+      {
+        "text": "Online Account Opening",
+        "url": "https://www.rcbc.com/open-account-online"
+      },
+      {
+        "text": "RCBC Assist Online",
+        "url": "https://www.rcbc.com/rcbc-assist-online"
+      },
+      {
+        "text": "ATMGo",
+        "url": "https://www.rcbc.com/atm-go-the-countrys-first-kapitbahay-atm"
+      },
+      {
+        "text": "Track Your Transfer",
+        "url": "https://www.rcbc.com/track-your-transfer"
+      },
+      {
+        "text": "Deposits",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Savings Accounts",
+        "url": "https://www.rcbc.com/savings-accounts"
+      },
+      {
+        "text": "Checking Accounts",
+        "url": "https://www.rcbc.com/checking-accounts"
+      },
+      {
+        "text": "Time Deposit",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Foreign Currency",
+        "url": "https://www.rcbc.com/foreign-currency"
+      },
+      {
+        "text": "Loans",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Home Loans",
+        "url": "https://www.rcbc.com/home-loans"
+      },
+      {
+        "text": "Auto Loans",
+        "url": "https://www.rcbc.com/auto-loans"
+      },
+      {
+        "text": "Personal Loans",
+        "url": "https://www.rcbc.com/personal-loans"
+      },
+      {
+        "text": "Investments",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "RCBC Trust Corporation Homepage",
+        "url": "https://www.rcbc.com/rcbc-trust-corporation"
+      },
+      {
+        "text": "UITF",
+        "url": "https://www.rcbc.com/uitf"
+      },
+      {
+        "text": "Corporate Trust",
+        "url": "https://www.rcbc.com/corporate-trust"
+      },
+      {
+        "text": "Estate Planning",
+        "url": "https://www.rcbc.com/estate-planning"
+      },
+      {
+        "text": "Fixed Income Securities",
+        "url": "https://www.rcbc.com/fixed-income-securities"
+      },
+      {
+        "text": "Cards",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "RCBC Credit Cards",
+        "url": "https://rcbccredit.com/"
+      },
+      {
+        "text": "MyDebit",
+        "url": "https://www.rcbc.com/mydebit"
+      },
+      {
+        "text": "YGC Rewards Plus",
+        "url": "https://www.rcbc.com/ygc-rewards-plus"
+      },
+      {
+        "text": "Insurance",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Sun Life GREPA",
+        "url": "https://www.rcbc.com/slgfi-main-page"
+      },
+      {
+        "text": "Malayan Insurance",
+        "url": "https://www.rcbc.com/slgfi-main-page/malayan-products"
+      },
+      {
+        "text": "Global Filipino Products",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Remit",
+        "url": "https://www.rcbc.com/remit"
+      },
+      {
+        "text": "Remittance Inquiry",
+        "url": "https://rcbctelemoney.rcbc.com.ph/Reminqry/"
+      },
+      {
+        "text": "International Network",
+        "url": "https://www.rcbc.com/international-network"
+      },
+      {
+        "text": "Acquired Assets",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "RCBC Properties For Sale",
+        "url": "https://www.rcbc.com/rcbc-properties-for-sale"
+      },
+      {
+        "text": "RCBC Cars for Sale",
+        "url": "https://www.rcbc.com/rcbc-cars-for-sale"
+      },
+      {
+        "text": "Corporate",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Accounts",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Savings",
+        "url": "https://www.rcbc.com/corporate-savings-account"
+      },
+      {
+        "text": "Checking",
+        "url": "https://www.rcbc.com/corporate-checking-account"
+      },
+      {
+        "text": "Loans",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Corporate Loans",
+        "url": "https://www.rcbc.com/corporate-loans"
+      },
+      {
+        "text": "Corporate Salary Loan",
+        "url": "https://www.rcbc.com/corporate-salary-loan"
+      },
+      {
+        "text": "Cash Management",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Receivables Services",
+        "url": "https://www.rcbc.com/receivables-services"
+      },
+      {
+        "text": "Disbursement Solutions",
+        "url": "https://www.rcbc.com/disbursement-solutions"
+      },
+      {
+        "text": "Investments",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "UITF",
+        "url": "https://www.rcbc.com/uitf"
+      },
+      {
+        "text": "Fixed Income Securities",
+        "url": "https://www.rcbc.com/fixed-income-securities"
+      },
+      {
+        "text": "Online Services",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "RCBC Online Corporate",
+        "url": "https://rcbconline-corporate.com/fo/login"
+      },
+      {
+        "text": "Other Services",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Other Corporate Services",
+        "url": "https://www.rcbc.com/other-corporate-services"
+      },
+      {
+        "text": "Premium Banking",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Hexagon Club",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Hexagon Club",
+        "url": "https://www.rcbc.com/hexagon-club"
+      },
+      {
+        "text": "Hexagon Club Privilege",
+        "url": "https://www.rcbc.com/hexagon-privilege"
+      },
+      {
+        "text": "Hexagon Club Priority",
+        "url": "https://www.rcbc.com/hexagon-priority"
+      },
+      {
+        "text": "Hexagon Club Family",
+        "url": "https://www.rcbc.com/hexagon-family"
+      },
+      {
+        "text": "Hexagon Club Prestige",
+        "url": "https://www.rcbc.com/hexagon-prestige"
+      },
+      {
+        "text": "Wealth Management",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "RCBC Wealth",
+        "url": "https://www.rcbc.com/wealth-management"
+      },
+      {
+        "text": "About Us",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "About RCBC",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Our Company",
+        "url": "https://www.rcbc.com/our-company"
+      },
+      {
+        "text": "Sustainability",
+        "url": "https://www.rcbc.com/sustainability"
+      },
+      {
+        "text": "Inclusive Finance",
+        "url": "https://www.rcbc.com/inclusive-finance"
+      },
+      {
+        "text": "Corporate Governance",
+        "url": "https://www.rcbc.com/corporate-governance"
+      },
+      {
+        "text": "Investor Relations",
+        "url": "https://www.rcbc.com/investor-relations"
+      },
+      {
+        "text": "Company Disclosures",
+        "url": "https://www.rcbc.com/company-disclosures"
+      },
+      {
+        "text": "Newsroom",
+        "url": "https://www.rcbc.com/newsroom"
+      },
+      {
+        "text": "Branch & ATM Finder",
+        "url": "https://www.rcbc.com/branch-finder"
+      },
+      {
+        "text": "Personal",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Bank with us",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "RCBC Pulz",
+        "url": "https://www.rcbc.com/online-banking"
+      },
+      {
+        "text": "Online Account Opening",
+        "url": "https://www.rcbc.com/open-account-online"
+      },
+      {
+        "text": "RCBC Assist Online",
+        "url": "https://www.rcbc.com/rcbc-assist-online"
+      },
+      {
+        "text": "ATMGo",
+        "url": "https://www.rcbc.com/atm-go-the-countrys-first-kapitbahay-atm"
+      },
+      {
+        "text": "Track Your Transfer",
+        "url": "https://www.rcbc.com/track-your-transfer"
+      },
+      {
+        "text": "Deposits",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Savings Accounts",
+        "url": "https://www.rcbc.com/savings-accounts"
+      },
+      {
+        "text": "Checking Accounts",
+        "url": "https://www.rcbc.com/checking-accounts"
+      },
+      {
+        "text": "Time Deposit",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Foreign Currency",
+        "url": "https://www.rcbc.com/foreign-currency"
+      },
+      {
+        "text": "Loans",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Home Loans",
+        "url": "https://www.rcbc.com/home-loans"
+      },
+      {
+        "text": "Auto Loans",
+        "url": "https://www.rcbc.com/auto-loans"
+      },
+      {
+        "text": "Personal Loans",
+        "url": "https://www.rcbc.com/personal-loans"
+      },
+      {
+        "text": "Investments",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "RCBC Trust Corporation Homepage",
+        "url": "https://www.rcbc.com/rcbc-trust-corporation"
+      },
+      {
+        "text": "UITF",
+        "url": "https://www.rcbc.com/uitf"
+      },
+      {
+        "text": "Corporate Trust",
+        "url": "https://www.rcbc.com/corporate-trust"
+      },
+      {
+        "text": "Estate Planning",
+        "url": "https://www.rcbc.com/estate-planning"
+      },
+      {
+        "text": "Fixed Income Securities",
+        "url": "https://www.rcbc.com/fixed-income-securities"
+      },
+      {
+        "text": "Cards",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "RCBC Credit Cards",
+        "url": "https://rcbccredit.com/"
+      },
+      {
+        "text": "MyDebit",
+        "url": "https://www.rcbc.com/mydebit"
+      },
+      {
+        "text": "YGC Rewards Plus",
+        "url": "https://www.rcbc.com/ygc-rewards-plus"
+      },
+      {
+        "text": "Insurance",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Sun Life GREPA",
+        "url": "https://www.rcbc.com/slgfi-main-page"
+      },
+      {
+        "text": "Malayan Insurance",
+        "url": "https://www.rcbc.com/slgfi-main-page/malayan-products"
+      },
+      {
+        "text": "Global Filipino Products",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Remit",
+        "url": "https://www.rcbc.com/remit"
+      },
+      {
+        "text": "Remittance Inquiry",
+        "url": "https://rcbctelemoney.rcbc.com.ph/Reminqry/"
+      },
+      {
+        "text": "International Network",
+        "url": "https://www.rcbc.com/international-network"
+      },
+      {
+        "text": "Acquired Assets",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "RCBC Properties For Sale",
+        "url": "https://www.rcbc.com/rcbc-properties-for-sale"
+      },
+      {
+        "text": "RCBC Cars for Sale",
+        "url": "https://www.rcbc.com/rcbc-cars-for-sale"
+      },
+      {
+        "text": "Corporate",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Accounts",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Savings",
+        "url": "https://www.rcbc.com/corporate-savings-account"
+      },
+      {
+        "text": "Checking",
+        "url": "https://www.rcbc.com/corporate-checking-account"
+      },
+      {
+        "text": "Loans",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Corporate Loans",
+        "url": "https://www.rcbc.com/corporate-loans"
+      },
+      {
+        "text": "Corporate Salary Loan",
+        "url": "https://www.rcbc.com/corporate-salary-loan"
+      },
+      {
+        "text": "Cash Management",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Receivables Services",
+        "url": "https://www.rcbc.com/receivables-services"
+      },
+      {
+        "text": "Disbursement Solutions",
+        "url": "https://www.rcbc.com/disbursement-solutions"
+      },
+      {
+        "text": "Investments",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "UITF",
+        "url": "https://www.rcbc.com/uitf"
+      },
+      {
+        "text": "Fixed Income Securities",
+        "url": "https://www.rcbc.com/fixed-income-securities"
+      },
+      {
+        "text": "Online Services",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "RCBC Online Corporate",
+        "url": "https://rcbconline-corporate.com/fo/login"
+      },
+      {
+        "text": "Other Services",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Other Corporate Services",
+        "url": "https://www.rcbc.com/other-corporate-services"
+      },
+      {
+        "text": "Premium Banking",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Hexagon Club",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Hexagon Club",
+        "url": "https://www.rcbc.com/hexagon-club"
+      },
+      {
+        "text": "Hexagon Club Privilege",
+        "url": "https://www.rcbc.com/hexagon-privilege"
+      },
+      {
+        "text": "Hexagon Club Priority",
+        "url": "https://www.rcbc.com/hexagon-priority"
+      },
+      {
+        "text": "Hexagon Club Family",
+        "url": "https://www.rcbc.com/hexagon-family"
+      },
+      {
+        "text": "Hexagon Club Prestige",
+        "url": "https://www.rcbc.com/hexagon-prestige"
+      },
+      {
+        "text": "Wealth Management",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "RCBC Wealth",
+        "url": "https://www.rcbc.com/wealth-management"
+      },
+      {
+        "text": "About Us",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "About RCBC",
+        "url": "https://www.rcbc.com/rcbc-time-deposit"
+      },
+      {
+        "text": "Our Company",
+        "url": "https://www.rcbc.com/our-company"
+      },
+      {
+        "text": "Sustainability",
+        "url": "https://www.rcbc.com/sustainability"
+      },
+      {
+        "text": "Inclusive Finance",
+        "url": "https://www.rcbc.com/inclusive-finance"
+      },
+      {
+        "text": "Corporate Governance",
+        "url": "https://www.rcbc.com/corporate-governance"
+      },
+      {
+        "text": "Investor Relations",
+        "url": "https://www.rcbc.com/investor-relations"
+      },
+      {
+        "text": "Company Disclosures",
+        "url": "https://www.rcbc.com/company-disclosures"
+      },
+      {
+        "text": "Newsroom",
+        "url": "https://www.rcbc.com/newsroom"
+      },
+      {
+        "text": "Branch & ATM Finder",
+        "url": "https://www.rcbc.com/branch-finder"
+      },
+      {
+        "text": "Personal Online Banking",
+        "url": "https://www.rcbconlinebanking.com/"
+      },
+      {
+        "text": "RCBC Assist Online",
+        "url": "https://assist.rcbc.com/"
+      },
+      {
+        "text": "Corporate Online Banking",
+        "url": "https://rcbconline-corporate.com/fo/login/"
+      },
+      {
+        "text": "Home",
+        "url": "https://www.rcbc.com/"
+      },
+      {
+        "text": "RCBC Sustainability Page",
+        "url": "https://www.rcbc.com/sustainability"
+      },
+      {
+        "text": "Banking Fees and Charges",
+        "url": "https://www.rcbc.com/fees-charges"
+      },
+      {
+        "text": "Banking Requirements",
+        "url": "https://www.rcbc.com/banking-requirements"
+      },
+      {
+        "text": "Terms & Conditions",
+        "url": "https://www.rcbc.com/uploads/media/Omnibus-General-T&Cs-as-of-Oct-28-2024.pdf"
+      },
+      {
+        "text": "+ 632 8877 7222",
+        "url": "tel:+ 632 8877 7222"
+      },
+      {
+        "text": "customercare@rcbc.com",
+        "url": "mailto:customercare@rcbc.com"
+      },
+      {
+        "text": "Contact Us",
+        "url": "https://www.rcbc.com/contact-us"
+      },
+      {
+        "text": "1—800-10000-7222",
+        "url": "tel:1—800-10000-7222"
+      },
+      {
+        "text": "+632 8888-1888",
+        "url": "tel:+632 8888-1888"
+      },
+      {
+        "text": "+632 8888-1895",
+        "url": "tel:+632 8888-1895"
+      },
+      {
+        "text": "loansservices@rcbcbankard.com",
+        "url": "mailto:loansservices@rcbcbankard.com"
+      },
+      {
+        "text": "Data Privacy Notice",
+        "url": "https://www.rcbc.com/data-privacy-notice"
+      },
+      {
+        "text": "General Terms and Conditions",
+        "url": "https://www.rcbc.com/uploads/media/Revised-Omnibus-General-T&Cs_April-2026.pdf"
+      },
+      {
+        "text": "Retail - Supplemental Terms and Conditions",
+        "url": "https://www.rcbc.com/uploads/media/Retail-Accounts-Supplemental-Terms-and-Conditions-as-of-7282025.pdf"
+      },
+      {
+        "text": "Secure Document Exchange",
+        "url": "https://www.rcbc.com/SecureDocExch"
+      },
+      {
+        "text": "Downloadable Forms",
+        "url": "https://www.rcbc.com/downloadable-forms"
+      },
+      {
+        "text": "Careers",
+        "url": "https://www.rcbc.com/rcbc-careers"
+      },
+      {
+        "text": "RCBC Facebook",
+        "url": "https://www.facebook.com/RCBCGroup"
+      },
+      {
+        "text": "RCBC Instagram",
+        "url": "https://www.instagram.com/rcbcofficial"
+      },
+      {
+        "text": "RCBC Linkedin",
+        "url": "https://za.linkedin.com/company/rcbc"
+      },
+      {
+        "text": "RCBC Twitter",
+        "url": "https://x.com/askRCBC"
+      },
+      {
+        "text": "google-play",
+        "url": "https://play.google.com/store/apps/details?id=com.rcbc.pulz&pcampaignid=web_share"
+      },
+      {
+        "text": "app-store",
+        "url": "https://apps.apple.com/ph/app/rcbcpulz/id1445403196"
+      },
+      {
+        "text": "8877-7222",
+        "url": "tel:8877-7222"
+      },
+      {
+        "text": "customercare@rcbc.com",
+        "url": "mailto:customercare@rcbc.com"
+      },
+      {
+        "text": "https://www.bsp.gov.ph",
+        "url": "https://www.bsp.gov.ph/"
+      }
+    ],
+    "Title": "Save More with a Time Deposit Account | RCBC",
+    "Publication_Date": null,
+    "Full_Text_File": "datasets/02_Raw_Extracted_Data/Phase_06_Standardization/S6-E44804E33A6E_full.txt",
+    "Content_File": "datasets/02_Raw_Extracted_Data/Phase_06_Standardization/S6-E44804E33A6E_content.txt",
+    "Tables_File": "datasets/02_Raw_Extracted_Data/Phase_06_Standardization/S6-E44804E33A6E_tables.json"
+  },
+  {
+    "Source_ID": "S6-22F5C3C2DB93",
+    "Bank_ID": "SB-002",
+    "Requested_URL": "https://www.aub.com.ph/deposit/timeDeposit",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 503,
+    "Resolved_URL": "https://www.aub.com.ph/deposit/timeDeposit",
+    "Content_Type": "text/html",
+    "File": "datasets/01_Official_Sources/Phase_06_Standardization/S6-22F5C3C2DB93.html",
+    "Bytes": 890,
+    "SHA256": "b8e8a0978e9c5b4eec0e79e0633f0ba194f9e2e469def0bdc4d043fb3caa9d6f",
+    "HTTP_Last_Modified": null,
+    "Status": "HTTP_ERROR",
+    "Links": []
+  },
+  {
+    "Source_ID": "S6-A14032D08395",
+    "Bank_ID": "SB-007",
+    "Requested_URL": "https://www.bdo.com.ph/content/dam/bdounibank/en-ph/bbg-marketing/product-catalog/SAVE.pdf",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 404,
+    "Resolved_URL": "https://www.bdo.com.ph/content/dam/bdounibank/en-ph/bbg-marketing/product-catalog/SAVE.pdf",
+    "Content_Type": "text/html;charset=utf-8",
+    "File": "datasets/01_Official_Sources/Phase_06_Standardization/S6-A14032D08395.html",
+    "Bytes": 525086,
+    "SHA256": "b4623d0ab4b799b9773514bdfc9f6bf2dad0bafa123a07b8419d6a82295f9471",
+    "HTTP_Last_Modified": "Fri, 27 Nov 2026 23:58:11 GMT",
+    "Status": "HTTP_ERROR",
+    "Links": []
+  }
+]

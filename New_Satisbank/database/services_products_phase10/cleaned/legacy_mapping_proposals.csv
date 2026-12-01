@@ -1,0 +1,459 @@
+Record ID,Dataset,Bank ID,Existing Product ID,Phase8 Cleaned Mapping,Proposed Product ID,Proposed Product Exists In Live Registry,Identity Evidence Supported,Existing Mapping Changed,Review Status,Reason,Financial Value Verified By Mapping
+RT-0001,Interest Rates,SB-001,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0002,Interest Rates,SB-002,,PRD-0470,PRD-0470,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0003,Interest Rates,SB-002,,PRD-0466,PRD-0466,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0004,Interest Rates,SB-002,,PRD-0467,PRD-0467,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0005,Interest Rates,SB-002,,PRD-0468,PRD-0468,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0006,Interest Rates,SB-002,,PRD-0716,PRD-0716,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0007,Interest Rates,SB-003,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0008,Interest Rates,SB-004,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0009,Interest Rates,SB-005,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0010,Interest Rates,SB-006,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0011,Interest Rates,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0012,Interest Rates,SB-007,,PRD-0491,PRD-0491,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0013,Interest Rates,SB-007,,PRD-0486,PRD-0486,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0014,Interest Rates,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0015,Interest Rates,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0016,Interest Rates,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0017,Interest Rates,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0018,Interest Rates,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0019,Interest Rates,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0020,Interest Rates,SB-007,PRD-0047,PRD-0047,PRD-0047,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+RT-0021,Interest Rates,SB-008,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0022,Interest Rates,SB-009,,PRD-0286,PRD-0286,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0023,Interest Rates,SB-009,,PRD-0286,PRD-0286,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0024,Interest Rates,SB-009,,PRD-0287,PRD-0287,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0025,Interest Rates,SB-009,,PRD-0282,PRD-0282,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0026,Interest Rates,SB-009,,PRD-0007,PRD-0007,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0027,Interest Rates,SB-009,,PRD-0284,PRD-0284,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0028,Interest Rates,SB-009,,PRD-0285,PRD-0285,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0029,Interest Rates,SB-009,,PRD-0290,PRD-0290,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0030,Interest Rates,SB-009,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0031,Interest Rates,SB-010,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0032,Interest Rates,SB-011,,PRD-0498,PRD-0498,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0033,Interest Rates,SB-011,,PRD-0497,PRD-0497,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0034,Interest Rates,SB-011,,PRD-0497,PRD-0497,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0035,Interest Rates,SB-011,,PRD-0500,PRD-0500,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0036,Interest Rates,SB-011,,PRD-0499,PRD-0499,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0037,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0038,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0039,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0040,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0041,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0042,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0043,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0044,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0045,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0046,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0047,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0048,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0049,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0050,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0051,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0052,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0053,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0054,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0055,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0056,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0057,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0058,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0059,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0060,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0061,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0062,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0063,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0064,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0065,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0066,Interest Rates,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0067,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0068,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0069,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0070,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0071,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0072,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0073,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0074,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0075,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0076,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0077,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0078,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0079,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0080,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0081,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0082,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0083,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0084,Interest Rates,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0085,Interest Rates,SB-013,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0086,Interest Rates,SB-014,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0087,Interest Rates,SB-015,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0088,Interest Rates,SB-016,,PRD-0313,PRD-0313,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0089,Interest Rates,SB-016,,PRD-0312,PRD-0312,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0090,Interest Rates,SB-016,,PRD-0311,PRD-0311,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0091,Interest Rates,SB-016,,PRD-0309,PRD-0309,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0092,Interest Rates,SB-016,,PRD-0310,PRD-0310,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0093,Interest Rates,SB-016,,PRD-0308,PRD-0308,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0094,Interest Rates,SB-016,,PRD-0316,PRD-0316,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0095,Interest Rates,SB-016,,PRD-0316,PRD-0316,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0096,Interest Rates,SB-016,,PRD-0316,PRD-0316,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0097,Interest Rates,SB-016,,PRD-0316,PRD-0316,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0098,Interest Rates,SB-016,,PRD-0318,PRD-0318,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0099,Interest Rates,SB-016,,PRD-0329,PRD-0329,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0100,Interest Rates,SB-016,,PRD-0329,PRD-0329,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0101,Interest Rates,SB-016,,PRD-0329,PRD-0329,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0102,Interest Rates,SB-016,,PRD-0329,PRD-0329,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0103,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0104,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0105,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0106,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0107,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0108,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0109,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0110,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0111,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0112,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0113,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0114,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0115,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0116,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0117,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0118,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0119,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0120,Interest Rates,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0121,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0122,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0123,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0124,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0125,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0126,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0127,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0128,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0129,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0130,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0131,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0132,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0133,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0134,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0135,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0136,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0137,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0138,Interest Rates,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0139,Interest Rates,SB-017,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0140,Interest Rates,SB-018,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0141,Interest Rates,SB-019,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0142,Interest Rates,SB-020,,PRD-0538,PRD-0538,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0143,Interest Rates,SB-020,,PRD-0536,PRD-0536,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0144,Interest Rates,SB-020,,PRD-0548,PRD-0548,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0145,Interest Rates,SB-020,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0146,Interest Rates,SB-020,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0147,Interest Rates,SB-020,,PRD-0543,PRD-0543,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0148,Interest Rates,SB-020,,PRD-0540,PRD-0540,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0149,Interest Rates,SB-020,PRD-0013,PRD-0013,PRD-0013,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+RT-0150,Interest Rates,SB-020,,PRD-0541,PRD-0541,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0151,Interest Rates,SB-020,,PRD-0546,PRD-0546,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0152,Interest Rates,SB-020,,PRD-0546,PRD-0546,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0153,Interest Rates,SB-020,,PRD-0547,PRD-0547,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0154,Interest Rates,SB-020,,PRD-0547,PRD-0547,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0155,Interest Rates,SB-020,,PRD-0547,PRD-0547,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0156,Interest Rates,SB-020,,PRD-0544,PRD-0544,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0157,Interest Rates,SB-021,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0158,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0159,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0160,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0161,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0162,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0163,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0164,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0165,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0166,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0167,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0168,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0169,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0170,Interest Rates,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0171,Interest Rates,SB-023,,PRD-0346,PRD-0346,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0172,Interest Rates,SB-023,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0173,Interest Rates,SB-023,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0174,Interest Rates,SB-023,,PRD-0354,PRD-0354,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0175,Interest Rates,SB-024,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0176,Interest Rates,SB-025,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0177,Interest Rates,SB-025,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0178,Interest Rates,SB-025,,PRD-0416,,False,False,False,Requires Additional Evidence / No Forced Link,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0179,Interest Rates,SB-025,,PRD-0416,,False,False,False,Requires Additional Evidence / No Forced Link,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0180,Interest Rates,SB-025,,PRD-0416,,False,False,False,Requires Additional Evidence / No Forced Link,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0181,Interest Rates,SB-025,,PRD-0414,PRD-0414,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0182,Interest Rates,SB-025,,PRD-0414,PRD-0414,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0183,Interest Rates,SB-025,,PRD-0414,PRD-0414,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0184,Interest Rates,SB-025,,PRD-0414,PRD-0414,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0185,Interest Rates,SB-025,,PRD-0414,PRD-0414,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0186,Interest Rates,SB-025,,PRD-0414,PRD-0414,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0187,Interest Rates,SB-026,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0188,Interest Rates,SB-026,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0189,Interest Rates,SB-026,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0190,Interest Rates,SB-026,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0191,Interest Rates,SB-026,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0192,Interest Rates,SB-026,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0193,Interest Rates,SB-026,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0194,Interest Rates,SB-027,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0195,Interest Rates,SB-028,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0196,Interest Rates,SB-029,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0197,Interest Rates,SB-029,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0198,Interest Rates,SB-029,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0199,Interest Rates,SB-029,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0200,Interest Rates,SB-029,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0201,Interest Rates,SB-029,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0202,Interest Rates,SB-029,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0203,Interest Rates,SB-029,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0204,Interest Rates,SB-029,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0205,Interest Rates,SB-029,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0206,Interest Rates,SB-029,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0207,Interest Rates,SB-029,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0208,Interest Rates,SB-029,,PRD-0608,PRD-0608,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0209,Interest Rates,SB-029,,PRD-0604,PRD-0604,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0210,Interest Rates,SB-030,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0211,Interest Rates,SB-031,,PRD-0715,PRD-0715,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0212,Interest Rates,SB-031,,PRD-0715,PRD-0715,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0213,Interest Rates,SB-031,,PRD-0715,PRD-0715,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0214,Interest Rates,SB-031,,PRD-0715,PRD-0715,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0215,Interest Rates,SB-031,,PRD-0715,PRD-0715,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0216,Interest Rates,SB-031,,PRD-0715,PRD-0715,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0217,Interest Rates,SB-031,,PRD-0715,PRD-0715,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0218,Interest Rates,SB-031,,PRD-0715,PRD-0715,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0219,Interest Rates,SB-031,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+RT-0220,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0221,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0222,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0223,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0224,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0225,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0226,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0227,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0228,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0229,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0230,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0231,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0232,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0233,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0234,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0235,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0236,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0237,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0238,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0239,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0240,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0241,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0242,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0243,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0244,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0245,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0246,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0247,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0248,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0249,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0250,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0251,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0252,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0253,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0254,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0255,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0256,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0257,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0258,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0259,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0260,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0261,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0262,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0263,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0264,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0265,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0266,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0267,Interest Rates,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0268,Interest Rates,SB-032,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0269,Interest Rates,SB-033,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0270,Interest Rates,SB-034,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0271,Interest Rates,SB-035,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0272,Interest Rates,SB-036,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0273,Interest Rates,SB-037,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0274,Interest Rates,SB-038,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0275,Interest Rates,SB-039,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0276,Interest Rates,SB-040,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0277,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0278,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0279,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0280,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0281,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0282,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0283,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0284,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0285,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0286,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0287,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0288,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0289,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0290,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0291,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0292,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0293,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0294,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0295,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0296,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0297,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0298,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0299,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0300,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0301,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0302,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0303,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0304,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0305,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0306,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0307,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0308,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0309,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0310,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0311,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0312,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0313,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0314,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0315,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0316,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0317,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0318,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0319,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0320,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0321,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0322,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0323,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0324,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0325,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0326,Interest Rates,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0327,Interest Rates,SB-041,,PRD-0713,PRD-0713,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0328,Interest Rates,SB-041,,PRD-0713,PRD-0713,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0329,Interest Rates,SB-041,,PRD-0713,PRD-0713,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0330,Interest Rates,SB-041,,PRD-0713,PRD-0713,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0331,Interest Rates,SB-041,,PRD-0713,PRD-0713,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0332,Interest Rates,SB-041,,PRD-0713,PRD-0713,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0333,Interest Rates,SB-041,,PRD-0713,PRD-0713,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0334,Interest Rates,SB-041,,PRD-0713,PRD-0713,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0335,Interest Rates,SB-042,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+RT-0336,Interest Rates,SB-043,,PRD-0659,PRD-0659,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0337,Interest Rates,SB-044,PRD-0031,PRD-0031,,True,False,False,Requires Additional Evidence / No Forced Link,EXACT_CANONICAL_NAME,False
+RT-0338,Interest Rates,SB-044,,PRD-0693,PRD-0693,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0339,Interest Rates,SB-045,PRD-0032,PRD-0032,PRD-0032,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+RT-0340,Interest Rates,SB-045,PRD-0033,PRD-0033,PRD-0033,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+RT-0341,Interest Rates,SB-045,PRD-0034,PRD-0034,PRD-0034,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+RT-0342,Interest Rates,SB-047,PRD-0035,PRD-0704,PRD-0704,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+RT-0343,Interest Rates,SB-047,PRD-0035,PRD-0705,PRD-0705,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0344,Interest Rates,SB-047,PRD-0035,PRD-0706,PRD-0706,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+RT-0345,Interest Rates,SB-047,PRD-0036,PRD-0036,PRD-0036,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+RT-0346,Interest Rates,SB-048,PRD-0039,PRD-0039,PRD-0039,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+RT-0347,Interest Rates,SB-048,PRD-0039,PRD-0039,PRD-0039,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+RT-0348,Interest Rates,SB-048,PRD-0040,PRD-0040,PRD-0040,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+RT-0349,Interest Rates,SB-046,PRD-0041,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_LEGACY_AGGREGATE,False
+RT-0350,Interest Rates,SB-049,PRD-0042,PRD-0042,PRD-0042,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+RT-0351,Interest Rates,SB-049,PRD-0042,PRD-0042,PRD-0042,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+RT-0352,Interest Rates,SB-049,PRD-0042,PRD-0042,PRD-0042,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+RT-0353,Interest Rates,SB-049,PRD-0043,PRD-0043,PRD-0043,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+RT-0354,Interest Rates,SB-049,PRD-0043,PRD-0043,PRD-0043,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+RT-0355,Interest Rates,SB-049,PRD-0043,PRD-0043,PRD-0043,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+RT-0356,Interest Rates,SB-049,PRD-0043,PRD-0043,PRD-0043,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+RT-0357,Interest Rates,SB-049,PRD-0044,PRD-0044,PRD-0044,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+RT-0358,Interest Rates,SB-049,PRD-0044,PRD-0044,PRD-0044,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+RT-0359,Interest Rates,SB-006,PRD-0045,PRD-0045,PRD-0045,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+RT-0360,Interest Rates,SB-013,PRD-0046,PRD-0046,PRD-0046,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+RT-0361,Interest Rates,SB-007,PRD-0047,PRD-0047,PRD-0047,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+RT-0362,Interest Rates,SB-007,PRD-0047,PRD-0047,PRD-0047,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+FEE-0001,Fees and Balances,SB-007,PRD-0001,PRD-0001,,True,False,False,Requires Additional Evidence / No Forced Link,EXACT_CANONICAL_NAME,False
+FEE-0002,Fees and Balances,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+FEE-0003,Fees and Balances,SB-007,PRD-0003,PRD-0003,,True,False,False,Requires Additional Evidence / No Forced Link,EXACT_CANONICAL_NAME,False
+FEE-0004,Fees and Balances,SB-023,PRD-0004,PRD-0004,PRD-0004,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0005,Fees and Balances,SB-023,PRD-0005,PRD-0005,PRD-0005,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0006,Fees and Balances,SB-023,PRD-0006,PRD-0006,PRD-0006,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+FEE-0007,Fees and Balances,SB-009,PRD-0007,PRD-0007,PRD-0007,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+FEE-0008,Fees and Balances,SB-009,PRD-0008,PRD-0008,PRD-0008,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+FEE-0009,Fees and Balances,SB-009,PRD-0009,PRD-0009,PRD-0009,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0010,Fees and Balances,SB-026,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+FEE-0011,Fees and Balances,SB-026,PRD-0011,PRD-0011,,True,False,False,Requires Additional Evidence / No Forced Link,EXACT_CANONICAL_NAME,False
+FEE-0012,Fees and Balances,SB-026,PRD-0012,PRD-0012,PRD-0012,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+FEE-0013,Fees and Balances,SB-020,PRD-0013,PRD-0013,PRD-0013,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0014,Fees and Balances,SB-020,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+FEE-0015,Fees and Balances,SB-020,PRD-0015,PRD-0015,,True,False,False,Requires Additional Evidence / No Forced Link,EXACT_CANONICAL_NAME,False
+FEE-0016,Fees and Balances,SB-031,PRD-0016,PRD-0016,,True,False,False,Requires Additional Evidence / No Forced Link,EXACT_CANONICAL_NAME,False
+FEE-0017,Fees and Balances,SB-031,PRD-0017,PRD-0017,PRD-0017,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0018,Fees and Balances,SB-031,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+FEE-0019,Fees and Balances,SB-041,PRD-0019,PRD-0019,PRD-0019,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0020,Fees and Balances,SB-041,PRD-0020,PRD-0020,,True,False,False,Requires Additional Evidence / No Forced Link,EXACT_CANONICAL_NAME,False
+FEE-0021,Fees and Balances,SB-041,PRD-0021,PRD-0021,PRD-0021,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+FEE-0022,Fees and Balances,SB-012,PRD-0022,PRD-0022,PRD-0022,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0023,Fees and Balances,SB-012,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+FEE-0024,Fees and Balances,SB-012,PRD-0024,PRD-0024,,True,False,False,Requires Additional Evidence / No Forced Link,EXACT_CANONICAL_NAME,False
+FEE-0025,Fees and Balances,SB-004,PRD-0025,PRD-0025,PRD-0025,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0026,Fees and Balances,SB-004,PRD-0026,PRD-0026,PRD-0026,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0027,Fees and Balances,SB-004,PRD-0027,PRD-0027,,True,False,False,Requires Additional Evidence / No Forced Link,EXACT_CANONICAL_NAME,False
+FEE-0028,Fees and Balances,SB-027,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+FEE-0029,Fees and Balances,SB-027,PRD-0029,PRD-0029,,True,False,False,Requires Additional Evidence / No Forced Link,EXACT_CANONICAL_NAME,False
+FEE-0030,Fees and Balances,SB-027,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,False
+FEE-0031,Fees and Balances,SB-002,,PRD-0470,PRD-0470,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0032,Fees and Balances,SB-002,,PRD-0466,PRD-0466,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0033,Fees and Balances,SB-002,,PRD-0467,PRD-0467,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0034,Fees and Balances,SB-002,,PRD-0468,PRD-0468,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0035,Fees and Balances,SB-002,,PRD-0716,PRD-0716,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0036,Fees and Balances,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+FEE-0037,Fees and Balances,SB-007,,PRD-0491,PRD-0491,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0038,Fees and Balances,SB-007,,PRD-0486,PRD-0486,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0039,Fees and Balances,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+FEE-0040,Fees and Balances,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+FEE-0041,Fees and Balances,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+FEE-0042,Fees and Balances,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+FEE-0043,Fees and Balances,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+FEE-0044,Fees and Balances,SB-007,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+FEE-0045,Fees and Balances,SB-009,,PRD-0286,PRD-0286,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0046,Fees and Balances,SB-009,,PRD-0287,PRD-0287,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0047,Fees and Balances,SB-009,,PRD-0282,PRD-0282,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0048,Fees and Balances,SB-009,,PRD-0007,PRD-0007,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0049,Fees and Balances,SB-009,,PRD-0284,PRD-0284,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0050,Fees and Balances,SB-009,,PRD-0285,PRD-0285,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0051,Fees and Balances,SB-009,,PRD-0290,PRD-0290,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0052,Fees and Balances,SB-012,,PRD-0525,PRD-0525,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0053,Fees and Balances,SB-012,,PRD-0524,PRD-0524,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0054,Fees and Balances,SB-016,,PRD-0313,PRD-0313,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0055,Fees and Balances,SB-016,,PRD-0312,PRD-0312,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0056,Fees and Balances,SB-016,,PRD-0311,PRD-0311,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0057,Fees and Balances,SB-016,,PRD-0309,PRD-0309,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0058,Fees and Balances,SB-016,,PRD-0310,PRD-0310,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0059,Fees and Balances,SB-016,,PRD-0308,PRD-0308,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0060,Fees and Balances,SB-016,,PRD-0316,PRD-0316,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0061,Fees and Balances,SB-016,,PRD-0318,PRD-0318,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0062,Fees and Balances,SB-016,,PRD-0329,PRD-0329,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0063,Fees and Balances,SB-016,,PRD-0328,PRD-0328,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0064,Fees and Balances,SB-016,,PRD-0327,PRD-0327,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0065,Fees and Balances,SB-020,,PRD-0538,PRD-0538,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0066,Fees and Balances,SB-020,,PRD-0536,PRD-0536,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0067,Fees and Balances,SB-020,,PRD-0548,PRD-0548,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0068,Fees and Balances,SB-020,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+FEE-0069,Fees and Balances,SB-020,,PRD-0543,PRD-0543,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0070,Fees and Balances,SB-020,,PRD-0540,PRD-0540,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0071,Fees and Balances,SB-020,PRD-0013,PRD-0013,PRD-0013,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0072,Fees and Balances,SB-020,,PRD-0541,PRD-0541,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0073,Fees and Balances,SB-020,,PRD-0546,PRD-0546,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0074,Fees and Balances,SB-020,,PRD-0546,PRD-0546,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0075,Fees and Balances,SB-020,,PRD-0547,PRD-0547,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0076,Fees and Balances,SB-020,,PRD-0544,PRD-0544,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0077,Fees and Balances,SB-022,,PRD-0555,PRD-0555,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0078,Fees and Balances,SB-023,,PRD-0346,PRD-0346,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0079,Fees and Balances,SB-023,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+FEE-0080,Fees and Balances,SB-023,,PRD-0354,PRD-0354,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0081,Fees and Balances,SB-025,,PRD-0416,,False,False,False,Requires Additional Evidence / No Forced Link,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0082,Fees and Balances,SB-025,,PRD-0414,PRD-0414,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0083,Fees and Balances,SB-026,,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,False
+FEE-0084,Fees and Balances,SB-029,,PRD-0604,PRD-0604,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0085,Fees and Balances,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0086,Fees and Balances,SB-031,,PRD-0714,PRD-0714,True,True,False,Proposed Mapping — Pending Approval,SUPPORTED_EXPLICIT_ALIAS,False
+FEE-0087,Fees and Balances,SB-041,,PRD-0712,PRD-0712,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0088,Fees and Balances,SB-041,,PRD-0713,PRD-0713,True,True,False,Proposed Mapping — Pending Approval,EXACT_CANONICAL_NAME,False
+FEE-0089,Fees and Balances,SB-045,PRD-0033,PRD-0033,PRD-0033,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0090,Fees and Balances,SB-044,PRD-0031,PRD-0031,,True,False,False,Requires Additional Evidence / No Forced Link,EXACT_CANONICAL_NAME,False
+FEE-0091,Fees and Balances,SB-047,PRD-0035,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_LEGACY_AGGREGATE,False
+FEE-0092,Fees and Balances,SB-049,PRD-0043,PRD-0043,PRD-0043,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0093,Fees and Balances,SB-046,PRD-0041,,,False,False,False,Requires Additional Evidence / No Forced Link,UNRESOLVED_LEGACY_AGGREGATE,False
+FEE-0094,Fees and Balances,SB-048,PRD-0039,PRD-0039,PRD-0039,True,True,False,Identity Mapping Retained; Financial Value Unverified,PRESERVED_PREEXISTING_SAME_BANK_LINK,False
+FEE-0095,Fees and Balances,SB-006,PRD-0045,PRD-0045,PRD-0045,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False
+FEE-0096,Fees and Balances,SB-007,PRD-0047,PRD-0047,PRD-0047,True,True,False,Identity Mapping Retained; Financial Value Unverified,EXACT_CANONICAL_NAME,False

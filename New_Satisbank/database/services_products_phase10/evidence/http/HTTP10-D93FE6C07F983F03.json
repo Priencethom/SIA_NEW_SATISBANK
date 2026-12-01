@@ -1,0 +1,26 @@
+{
+  "URL": "https://www.securitybank.com/personal/credit-cards/",
+  "Bank_IDs": [
+    "SB-041"
+  ],
+  "Source_Keys": [
+    "P4|W4B-F2724AA45D17"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "8c40c672f81e0f126b1a365b51c42586ff6c5b24e2f04ae0b9236e5e5e0647da"
+  ],
+  "Evidence_ID": "HTTP10-D93FE6C07F983F03",
+  "Access_UTC": "2026-11-29T10:27:39.425682+00:00",
+  "Completed": true,
+  "HTTP_Status": 403,
+  "Final_URL": "https://www.securitybank.com/personal/credit-cards/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Fetch_Result": "HTTP_403_UNAVAILABLE"
+}

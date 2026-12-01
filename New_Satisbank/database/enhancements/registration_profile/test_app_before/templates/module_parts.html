@@ -1,0 +1,59 @@
+{% macro preference_summary(view) %}
+{% if view and view.updated_at %}
+<dl class="preference-summary">
+{% for key,value in view.display.items() %}
+<dt>{{ key|replace('_',' ')|title }}</dt>
+<dd>{{ (value if value is string else value|join(', ')) or 'No current selection' }}</dd>
+{% endfor %}
+</dl>
+{% for key,values in view.legacy.items() %}{% if values %}
+<p>Saved history · {{ key|replace('_',' ')|title }} — {{ values|join(', ') }}</p>
+{% endif %}{% endfor %}
+{% else %}<p>Your banking preferences are ready to complete.</p>{% endif %}
+{% endmacro %}
+
+{% macro comparison_form(banks,selected=[]) %}
+<form action="{{ url_for('comparison') }}" method="get" class="comparison-picker">
+<label for="bank-search">Search bank identities</label>
+<input type="search" id="bank-search" data-filter-banks placeholder="Search by name">
+<fieldset><legend>Select two or three banks</legend><div class="bank-picker">
+{% for bank in banks %}
+<label data-bank-name="{{ bank.official_name|lower }}"><input type="checkbox" name="bank" value="{{ bank.bank_id }}" {% if bank.bank_id in selected %}checked{% endif %}> {{ bank.official_name }}</label>
+{% endfor %}
+</div></fieldset>
+<p>Catalog listings identify banks. Current operation may be unconfirmed.</p>
+<button class="module-button" type="submit">Compare banks</button>
+</form>
+{% endmacro %}
+
+{% macro financial(items,kind) %}
+{% if items %}
+<p>Verified eligible records · up to 200 results</p>
+{% for item in items %}
+<article class="fact">
+{% if kind=='services' %}<p>{{ item.service_id }} — {{ item.availability }}</p>
+{% elif kind=='products' %}<p>{{ item.product_name }}</p>
+{% elif kind=='rates' %}
+<p>{{ item.published_rate_raw or 'Rate unavailable' }} · {{ item.currency or 'Currency unknown' }} · {{ item.rate_period }} · {{ item.rate_unit }}</p>
+<p>Scope {{ item.scope_type }} · Product {{ item.product_id or 'Unspecified' }} · Service {{ item.service_id or 'Unspecified' }}</p>
+<p>Annual {{ item.annual_rate if item.annual_rate is not none else 'Unknown' }} · Monthly {{ item.monthly_rate if item.monthly_rate is not none else 'Unknown' }} · Range {{ item.minimum_rate if item.minimum_rate is not none else 'Unknown' }}–{{ item.maximum_rate if item.maximum_rate is not none else 'Unknown' }}</p>
+<p>{{ item.tier_raw or 'Tier unspecified' }} · {{ item.conditions_raw or 'Conditions unavailable' }}</p>
+{% else %}
+<p>{{ item.fee_schedule_raw or 'Fee unavailable' }} · {{ item.currency or 'Currency unknown' }}</p>
+<p>Scope {{ item.scope_type }} · Product {{ item.product_id or 'Unspecified' }} · Service {{ item.service_id or 'Unspecified' }}</p>
+<p>Fee {{ item.fee_amount if item.fee_amount is not none else 'Unknown' }} · Maintaining balance {{ item.maintaining_balance if item.maintaining_balance is not none else 'Unknown' }}</p>
+<p>Opening deposit {{ item.initial_deposit if item.initial_deposit is not none else 'Unknown' }} · Balance to earn interest {{ item.balance_to_earn_interest if item.balance_to_earn_interest is not none else 'Unknown' }}</p>
+<p>{{ item.frequency_raw or 'Frequency unspecified' }} · {{ item.conditions_raw or 'Conditions unavailable' }}</p>
+{% endif %}
+{% if kind in ['rates','fees'] %}<p>{{ item.disclosure_status }} · Effective {{ item.effective_date or 'Unknown' }} · Expiry {{ item.expiration_date or 'Unknown' }}</p>{% endif %}
+<p>Reviewed {{ item.verified_on }} · Valid through {{ item.valid_until }}</p>
+{% if item.source_url|safe_http %}<a href="{{ item.source_url|safe_http }}" rel="noopener noreferrer">Source</a>{% endif %}
+</article>
+{% endfor %}
+{% else %}<p class="empty-state">Information pending verification. Eligible {{ kind }} are unavailable.</p>{% endif %}
+{% endmacro %}
+
+{% macro research_empty() %}
+<p class="empty-state">Verified customer research is unavailable. Overall satisfaction, service quality, trust, digital banking, loyalty, top-rated banks and rankings await eligible research.</p>
+{% endmacro %}
+

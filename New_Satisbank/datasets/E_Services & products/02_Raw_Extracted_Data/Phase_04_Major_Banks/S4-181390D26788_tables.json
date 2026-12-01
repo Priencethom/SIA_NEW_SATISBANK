@@ -1,0 +1,336 @@
+[
+  {
+    "Table": 1,
+    "Heading": "",
+    "Rows": [
+      [
+        "Required Initial Deposit",
+        "Required Minimum Monthly ADB*",
+        "Required Daily Balance to Earn Interest**",
+        "Interest Rate per Annum***"
+      ],
+      [
+        "Debit Card"
+      ],
+      [
+        "Php 1",
+        "Php 0^",
+        "Php 5,000",
+        "0.0925%"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "",
+    "Rows": [
+      [
+        "Required Initial Deposit",
+        "Required Minimum Monthly ADB*",
+        "Required Daily Balance to Earn Interest**",
+        "Interest Rate per Annum***"
+      ],
+      [
+        "Debit Card"
+      ],
+      [
+        "Php 1",
+        "Php 0^",
+        "Php 5,000",
+        "0.0925%"
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": "",
+    "Rows": [
+      [
+        "Required Initial Deposit",
+        "Required Minimum Monthly ADB*",
+        "Required Daily Balance to Earn Interest**",
+        "Interest Rate per Annum***"
+      ],
+      [
+        "SOA via BPI app"
+      ],
+      [
+        "Php 3,000",
+        "Php 3,000",
+        "Php 10,000",
+        "0.0625%"
+      ]
+    ]
+  },
+  {
+    "Table": 4,
+    "Heading": "",
+    "Rows": [
+      [
+        "Required Initial Deposit",
+        "Required Minimum Monthly ADB*",
+        "Required Daily Balance to Earn Interest**",
+        "Interest Rate per Annum***"
+      ],
+      [
+        "Debit Card"
+      ],
+      [
+        "Php 100",
+        "Php 1,000",
+        "Php 2,000",
+        "0.0625%"
+      ]
+    ]
+  },
+  {
+    "Table": 5,
+    "Heading": "",
+    "Rows": [
+      [
+        "Required Initial Deposit",
+        "Required Minimum Monthly ADB*",
+        "Required Daily Balance to Earn Interest**",
+        "Interest Rate per Annum***"
+      ],
+      [
+        "Debit Card"
+      ],
+      [
+        "Php 2,000,000",
+        "Php 2,000,000",
+        "Php 2,000,000",
+        "0.125%"
+      ],
+      [
+        "With 0.125% bonus p.a. if no withdrawal within a month"
+      ],
+      [
+        "Passbook"
+      ],
+      [
+        "Php 2,000,000",
+        "Php 2,000,000",
+        "Php 2,000,000",
+        "0.125%"
+      ],
+      [
+        "With 0.125% bonus p.a. if no withdrawal within a month"
+      ]
+    ]
+  },
+  {
+    "Table": 6,
+    "Heading": "",
+    "Rows": [
+      [
+        "R equired Initial Deposit",
+        "Required Minimum Monthly ADB*",
+        "Required Daily Balance to Earn Interest**",
+        "Interest Rate per Annum***"
+      ],
+      [
+        "Statement only"
+      ],
+      [
+        "Php 25,000",
+        "Php 25,000",
+        "Php 25,000",
+        "Php 25,000 - 999,999",
+        "0.0625%"
+      ],
+      [
+        "1M and above",
+        "0.0925%"
+      ],
+      [
+        "Debit Card and Statement"
+      ],
+      [
+        "Php 25,000",
+        "Php 25,000",
+        "Php 25,000",
+        "Php 25,000 - 999,999",
+        "0.0625%"
+      ],
+      [
+        "1M and above",
+        "0.0925%"
+      ],
+      [
+        "Passbook"
+      ],
+      [
+        "Php 250,000",
+        "Php 500,000",
+        "Php 25,000",
+        "Php 25,000 - 999,999",
+        "0.0625%"
+      ],
+      [
+        "1M and above",
+        "0.0925%"
+      ]
+    ]
+  },
+  {
+    "Table": 7,
+    "Heading": "",
+    "Rows": [
+      [
+        "Required Initial Deposit",
+        "Required Minimum Monthly ADB*",
+        "Required Daily Balance to Earn Interest**",
+        "Interest Rate per Annum***"
+      ],
+      [
+        "Statement only"
+      ],
+      [
+        "Php 10,000",
+        "Php 10,000",
+        "N.A",
+        "N.A"
+      ],
+      [
+        "Debit Card and Statement"
+      ],
+      [
+        "Php 10,000",
+        "Php 10,000",
+        "N.A",
+        "N.A"
+      ]
+    ]
+  },
+  {
+    "Table": 8,
+    "Heading": "",
+    "Rows": [
+      [
+        "Required Initial Deposit",
+        "Required Minimum Monthly ADB*",
+        "Required Daily Balance to Earn Interest**",
+        "Interest Rate per Annum***"
+      ],
+      [
+        "Passbook"
+      ],
+      [
+        "USD 2,500",
+        "USD 2,500",
+        "USD 2,500",
+        "0.100%"
+      ],
+      [
+        "With 0.100% bonus p.a. if no withdrawal within a month"
+      ]
+    ]
+  },
+  {
+    "Table": 9,
+    "Heading": "",
+    "Rows": [
+      [
+        "Required Initial Deposit",
+        "Required Minimum Monthly ADB*",
+        "Required Daily Balance to Earn Interest**",
+        "Interest Rate per Annum***"
+      ],
+      [
+        "USD 500",
+        "Waived for as long as there are four (4) remittances in a year",
+        "USD 500",
+        "0.050%"
+      ]
+    ]
+  },
+  {
+    "Table": 10,
+    "Heading": "",
+    "Rows": [
+      [
+        "Required Initial Deposit",
+        "Required Minimum Monthly ADB*",
+        "Required Daily Balance to Earn Interest**",
+        "Interest Rate per Annum***"
+      ],
+      [
+        "Passbook"
+      ],
+      [
+        "USD 1,000",
+        "USD 1,000",
+        "USD 1,000",
+        "0.050%"
+      ]
+    ]
+  },
+  {
+    "Table": 11,
+    "Heading": "",
+    "Rows": [
+      [
+        "Required Initial Deposit",
+        "Required Minimum Monthly ADB*",
+        "Required Daily Balance to Earn Interest**",
+        "Interest Rate per Annum***"
+      ],
+      [
+        "Debit Card"
+      ],
+      [
+        "USD 500",
+        "USD 500",
+        "USD 500",
+        "0.050%"
+      ],
+      [
+        "Passbook"
+      ],
+      [
+        "USD 500",
+        "USD 500",
+        "USD 500",
+        "0.050%"
+      ]
+    ]
+  },
+  {
+    "Table": 12,
+    "Heading": "",
+    "Rows": [
+      [
+        "Required Initial Deposit",
+        "Required Minimum Monthly ADB*",
+        "Required Daily Balance to Earn Interest**",
+        "Interest Rate per Annum***"
+      ],
+      [
+        "Passbook"
+      ],
+      [
+        "USD 100",
+        "USD 100",
+        "USD 500",
+        "0.050%"
+      ]
+    ]
+  },
+  {
+    "Table": 13,
+    "Heading": "",
+    "Rows": [
+      [
+        "ADB =",
+        "(Day 1 ending balance + Day 2 ending balance …+ Day 30/31 ending balance)"
+      ],
+      [
+        "-----------------------------------------------"
+      ],
+      [
+        "Number of days in the month (i.e. 30/31 days)"
+      ]
+    ]
+  }
+]

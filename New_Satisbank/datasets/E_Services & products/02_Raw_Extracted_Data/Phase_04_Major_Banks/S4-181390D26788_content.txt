@@ -1,0 +1,221 @@
+C1: Deposit rates for your savings and checking accounts
+C2: Peso Savings account
+C3: Know the required initial deposit, minimum monthly ADB, and the daily balance required to earn interest for every Peso Savings account.
+C4: #SaveUp
+C5: Required Initial Deposit
+C6: Required Minimum Monthly ADB*
+C7: Required Daily Balance to Earn Interest**
+C8: Interest Rate per Annum***
+C9: Debit Card
+C10: Php 1
+C11: Php 0^
+C12: Php 5,000
+C13: 0.0925%
+C14: ^Maintaining balance requirement is waived starting July 2023.
+C15: Learn more about
+C16: #SaveUp
+C17: .
+C18: #MySaveUp
+C19: Required Initial Deposit
+C20: Required Minimum Monthly ADB*
+C21: Required Daily Balance to Earn Interest**
+C22: Interest Rate per Annum***
+C23: Debit Card
+C24: Php 1
+C25: Php 0^
+C26: Php 5,000
+C27: 0.0925%
+C28: ^Maintaining balance requirement is waived starting June 2023.
+C29: Learn more about
+C30: #MySaveUp
+C31: .
+C32: Jumpstart
+C33: Required Initial Deposit
+C34: Required Minimum Monthly ADB*
+C35: Required Daily Balance to Earn Interest**
+C36: Interest Rate per Annum***
+C37: SOA via BPI app
+C38: Php 3,000
+C39: Php 3,000
+C40: Php 10,000
+C41: 0.0625%
+C42: Learn more about
+C43: Jumpstart
+C44: .
+C45: Jumpstart Savings
+C46: Required Initial Deposit
+C47: Required Minimum Monthly ADB*
+C48: Required Daily Balance to Earn Interest**
+C49: Interest Rate per Annum***
+C50: Debit Card
+C51: Php 100
+C52: Php 1,000
+C53: Php 2,000
+C54: 0.0625%
+C55: For Jumpstart Savings, Php 1,000 maintaining balance is waived for one (1) year for accounts opened starting March 16, 2012.
+C56: Learn more about
+C57: Jumpstart Savings
+C58: .
+C59: Maxi-Saver
+C60: Required Initial Deposit
+C61: Required Minimum Monthly ADB*
+C62: Required Daily Balance to Earn Interest**
+C63: Interest Rate per Annum***
+C64: Debit Card
+C65: Php 2,000,000
+C66: Php 2,000,000
+C67: Php 2,000,000
+C68: 0.125%
+C69: With 0.125% bonus p.a. if no withdrawal within a month
+C70: Passbook
+C71: Php 2,000,000
+C72: Php 2,000,000
+C73: Php 2,000,000
+C74: 0.125%
+C75: With 0.125% bonus p.a. if no withdrawal within a month
+C76: Learn more about
+C77: Maxi-Saver
+C78: .
+C79: LOAD MORE
+C80: Peso Checking account
+C81: Better take charge of your Peso Checking account by knowing its required deposit rates.
+C82: Maxi One
+C83: R
+C84: equired Initial Deposit
+C85: Required Minimum Monthly ADB*
+C86: Required Daily Balance to Earn Interest**
+C87: Interest Rate per Annum***
+C88: Statement only
+C89: Php 25,000
+C90: Php 25,000
+C91: Php 25,000
+C92: Php 25,000 - 999,999
+C93: 0.0625%
+C94: 1M and above
+C95: 0.0925%
+C96: Debit Card and Statement
+C97: Php 25,000
+C98: Php 25,000
+C99: Php 25,000
+C100: Php 25,000 - 999,999
+C101: 0.0625%
+C102: 1M and above
+C103: 0.0925%
+C104: Passbook
+C105: Php 250,000
+C106: Php 500,000
+C107: Php 25,000
+C108: Php 25,000 - 999,999
+C109: 0.0625%
+C110: 1M and above
+C111: 0.0925%
+C112: Learn more about
+C113: Maxi One
+C114: .
+C115: Regular Checking
+C116: Required Initial Deposit
+C117: Required Minimum Monthly ADB*
+C118: Required Daily Balance to Earn Interest**
+C119: Interest Rate per Annum***
+C120: Statement only
+C121: Php 10,000
+C122: Php 10,000
+C123: N.A
+C124: N.A
+C125: Debit Card and Statement
+C126: Php 10,000
+C127: Php 10,000
+C128: N.A
+C129: N.A
+C130: Learn more about
+C131: Regular Checking
+C132: .
+C133: Foreign Currency Savings account
+C134: For Foreign Currency Savings account, here are the required deposit rates to guide you and help you manage your account better.
+C135: Check our list of
+C136: BPI branches offering Foreign Currencies
+C137: (Initial Deposits, Monthly ADB, and Balance to Earn Interest below are stated in terms of the corresponding currency).
+C138: Maxi Saver
+C139: Required Initial Deposit
+C140: Required Minimum Monthly ADB*
+C141: Required Daily Balance to Earn Interest**
+C142: Interest Rate per Annum***
+C143: Passbook
+C144: USD 2,500
+C145: USD 2,500
+C146: USD 2,500
+C147: 0.100%
+C148: With 0.100% bonus p.a. if no withdrawal within a month
+C149: Learn more about
+C150: Maxi Saver
+C151: .
+C152: Pamana Padala
+C153: Required Initial Deposit
+C154: Required Minimum Monthly ADB*
+C155: Required Daily Balance to Earn Interest**
+C156: Interest Rate per Annum***
+C157: USD 500
+C158: Waived for as long as there are four (4) remittances in a year
+C159: USD 500
+C160: 0.050%
+C161: Learn more about
+C162: Pamana Padala
+C163: .
+C164: Pamana Savings
+C165: Required Initial Deposit
+C166: Required Minimum Monthly ADB*
+C167: Required Daily Balance to Earn Interest**
+C168: Interest Rate per Annum***
+C169: Passbook
+C170: USD 1,000
+C171: USD 1,000
+C172: USD 1,000
+C173: 0.050%
+C174: Learn more about
+C175: Pamana Savings
+C176: .
+C177: US Dollar Savings (USD)
+C178: Required Initial Deposit
+C179: Required Minimum Monthly ADB*
+C180: Required Daily Balance to Earn Interest**
+C181: Interest Rate per Annum***
+C182: Debit Card
+C183: USD 500
+C184: USD 500
+C185: USD 500
+C186: 0.050%
+C187: Passbook
+C188: USD 500
+C189: USD 500
+C190: USD 500
+C191: 0.050%
+C192: Learn more about
+C193: US Dollar Savings
+C194: .
+C195: Direct Deposit US Pension with Passbook
+C196: Required Initial Deposit
+C197: Required Minimum Monthly ADB*
+C198: Required Daily Balance to Earn Interest**
+C199: Interest Rate per Annum***
+C200: Passbook
+C201: USD 100
+C202: USD 100
+C203: USD 500
+C204: 0.050%
+C205: LOAD MORE
+C206: *ADB refers to Average Daily Balance, which is defined as the sum of the daily end-of-day balances in the account for a month divided by the number of days in that month. The formula for computing ADB is as follows:
+C207: ADB
+C208: =
+C209: (Day 1 ending balance + Day 2 ending balance …+ Day 30/31 ending balance)
+C210: -----------------------------------------------
+C211: Number of days in the month (i.e. 30/31 days)
+C212: **Daily Balance is equivalent to end-of-day balance.
+C213: ***Interest earned shall be credited quarterly to your savings (except for Maxi-Saver where interest earned is credited monthly and BPI Advance) and/or current account(s) provided that the account has not been closed prior to schedule of interest crediting. Interest earnings will be subject to the applicable final withholding tax rate as prescribed by law.
+C214: Corporate deposit rates
+C215: Know the rates of our Corporate Deposit products.
+C216: LEARN MORE
+C217: Customer Support
+C218: BPI
+C219: For inquiries and comments, please
+C220: send us a message
+C221: or call our 24-hour BPI Contact Center at (+632) 889-10000.

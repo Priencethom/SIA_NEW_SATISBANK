@@ -1,0 +1,11 @@
+{
+  "action": "apply",
+  "status": "ALREADY_APPLIED",
+  "date": "2026-11-27",
+  "version": "V003_001",
+  "migration_sha256": "a6fa12a9385cd5cbb3430e155187099af4b875c5f850fd882048ea6b589e6737",
+  "backup_sha256": "f7327be519e5f3e645e201067b25c1330bdb743f086b80c16494fd90d0237d81",
+  "manifest_sha256": "e92f052550d554d419b449cb3b12e0717d8b0730b9cfa0d0b40e4c6b77a8915e",
+  "dataset_rows_imported": 0,
+  "existing_records_unchanged": true
+}

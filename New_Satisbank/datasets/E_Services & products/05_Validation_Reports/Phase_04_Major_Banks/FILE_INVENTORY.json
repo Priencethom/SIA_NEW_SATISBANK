@@ -1,0 +1,4377 @@
+[
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/EXTRA_SOURCE_MANIFEST.json",
+    "Bytes": 52199,
+    "SHA256": "8cc43a940f6cc6b9464a4db9309813c250e3466eb974b9940188e928bdb792d4"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-000BD343E393.bin",
+    "Bytes": 33657,
+    "SHA256": "5121972c819d755ed129d79faeae73d551ab612307a8d2fd8b2fbe822baaf839"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-00A566ACE3E2.pdf",
+    "Bytes": 408825,
+    "SHA256": "e3aa95857fb91167d94c59395ec5357d9ae2d15ec519bda89c22055dc21869af"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-00A93D29016C.html",
+    "Bytes": 306707,
+    "SHA256": "5afc1a86f649dbc96d5aeb5e5f4339193362888ea97d8e6f8f22d926c271a388"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-00E52DAC6BE4.html",
+    "Bytes": 45929,
+    "SHA256": "7d356ed66bf11211f1cb72e87c8ce2c4869720aee97e20b8df035e1b2be551e6"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-00F58F64FC20.pdf",
+    "Bytes": 1168943,
+    "SHA256": "b57ec8bdf45738c4ac082f27af2015150b8f361f291ac7054cbd94c6811c8770"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-01D341B18E92.html",
+    "Bytes": 39088,
+    "SHA256": "18624a3e643aaef581f55f54547e75b04c9a67020426dc90838d6edd3982d1cd"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-037B27234CBC.html",
+    "Bytes": 121824,
+    "SHA256": "fa3157d97bafeed712966be4231bf620c197f16b93fe5bf204c30249580a421f"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-0C7B077BF956.html",
+    "Bytes": 29493,
+    "SHA256": "7a9efa7c3fad3ca2ffae85dfded777d256a6fa1763cdbe3cc100d6a0774172b9"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-0CE7C94ED0C8.html",
+    "Bytes": 76857,
+    "SHA256": "0da1516a19a0b699219cd0bfc8509f5c220fa4b0fd027b143606f75e668be53b"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-0FFF2D9B47EC.html",
+    "Bytes": 246637,
+    "SHA256": "8cbb63216b1d1f92a5778c69d1299c8d8aed2895b5676ade5465aca50e6b4f0e"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-110764C44E48.html",
+    "Bytes": 42123,
+    "SHA256": "517c719f94c829a83ae20605dbfde4af3219e202c6c1bf11a0a1ce64b4a166ea"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-11470AB77B3E.html",
+    "Bytes": 48944,
+    "SHA256": "55ebe926fb8284054bee7be7977ed57c4c53fbf8d9753f0c655c47f0263752e0"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-11FA2251AFB2.html",
+    "Bytes": 1239,
+    "SHA256": "b0f132076c9c483d30641876040bdf6e285d02f705bdf034138b7472a4d79748"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-134EB50811CC.html",
+    "Bytes": 84721,
+    "SHA256": "ba52f489268babe793db6a6d6d2447a0dce73264e03e44cc1cef0e2b168c4d78"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-13D5FDE9B559.html",
+    "Bytes": 285275,
+    "SHA256": "af26063d0528c2a98db9c47505fe493d81c6d9d7a0f6617cedd7390e9a94b2c5"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1552355F729F.html",
+    "Bytes": 36519,
+    "SHA256": "0a0c07253560c8f44e58a39d983bfefd428583842d667d1fdbb802702e4fb840"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-15F84933F887.html",
+    "Bytes": 394,
+    "SHA256": "83872f1a5997bdb46b516f25c2a7092e03efbd0d0af20fda9846252ce6ae365c"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-16A839CC3ECD.html",
+    "Bytes": 10522,
+    "SHA256": "9932b71ebb9781e543fb99cbc8bf39fbd8f3703ef08a0d57f8d0ad560bc97473"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-181390D26788.html",
+    "Bytes": 289820,
+    "SHA256": "e356622d56f69285aa5a0213193f60b7538cb548793764e8aff79ca3f0e5be17"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-199E019DB200.html",
+    "Bytes": 372,
+    "SHA256": "3394ffeb6d0d3ee1bbd2f50f9c19b300c588c4546a729ca59a9767a9f144f949"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1A39E62982FF.html",
+    "Bytes": 5557,
+    "SHA256": "f79d92d191c107411a1c5d1605cdc721a1852645097f6c22a0f6aec57130a503"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1AA1B87502A1.html",
+    "Bytes": 57860,
+    "SHA256": "4790468bc121837385c81892b29c48e9bc92cc58f1d37e055f415e862e9b1eb6"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1B4E8577DFD8.html",
+    "Bytes": 266039,
+    "SHA256": "5de391f0798e6fdca29f846d12bd8b44a97461b5692f976ffce08fa7268a6ee3"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1C092DA1FFF1.html",
+    "Bytes": 287564,
+    "SHA256": "65b86e60a9aab60facf31a48c2bfa42b5511b34c4c70f1ed7f381cab95cc7730"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-1C4A84059418.html",
+    "Bytes": 214114,
+    "SHA256": "aa8d98038ce1345372832b0638f1f43fe0e64872b9e35bb43d65a2ffec985d48"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-235E18C125F7.html",
+    "Bytes": 219105,
+    "SHA256": "09a81f081784edbc7cfa34a2cd7f3c2c0fb934e42fcad481462cdaa39f63a3ae"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2503F66BC617.html",
+    "Bytes": 207366,
+    "SHA256": "b81f0a1083b9459d5b79256962f1c1b082006b89e89434aabe746beced318e23"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-25DDEE637FDF.html",
+    "Bytes": 207491,
+    "SHA256": "1d6366178c6502fb9f22af0d1faf0f4a82a6243eaf06a3cde150f5402d293399"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2ADDD9F8CE2D.pdf",
+    "Bytes": 691815,
+    "SHA256": "f94d2e7d258a9c70d11bf0c9562d529904097cc1544c9c820b25560e235d42b0"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2D561062BE95.html",
+    "Bytes": 454898,
+    "SHA256": "7f89852b2b01fce89726727eb27d62addb5b35e6bc9a9afeec80917b3b7ddb1a"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2DD09275EACF.html",
+    "Bytes": 114240,
+    "SHA256": "a3dce5b8df5c65c226e551ee924883eef411b6ad2dceee45c36fc0d31d343207"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2E2BFD3072B6.html",
+    "Bytes": 53082,
+    "SHA256": "d26d3a2244b0125e94f2bd1956744e9b88526a6251775830bf99b93911fee42f"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2F564E0AB447.html",
+    "Bytes": 29252,
+    "SHA256": "f47f06e8ddfae6b81e65afc19762937cbfab8a8c17bb17c1fe5453d6353edd75"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-2FF6EFB4A4F8.html",
+    "Bytes": 313272,
+    "SHA256": "937ee5eb2d3b62c81767717158a73cf095bfbc979c08e16e43756248382478a4"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-30A7D32364BF.html",
+    "Bytes": 53860,
+    "SHA256": "8c3d081a89f66b89e51d6a8347b908bd6d6d01b91eb24249acab0c5dcab4a2c9"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-31C60C8AE093.html",
+    "Bytes": 147448,
+    "SHA256": "c95f85a64dbdfcf81cd1004d3380c348678f8ee4eb7942a59734ac05aa865eae"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3282151688A1.html",
+    "Bytes": 143542,
+    "SHA256": "d11abf1cc68704c19a45e6ed5e4a7e31f8a97120ad369c427a8384ba17520bb8"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-35D709CA0A26.bin",
+    "Bytes": 37450,
+    "SHA256": "5600b93ac3431e803ffab587f11406c6d0a0f73731544b792ac41ac2b2d8f555"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-35DD84F0F423.html",
+    "Bytes": 72538,
+    "SHA256": "28fec24c4d98928f7f9cd786936e5a8ecdc84b7e92e2a6beb1bbdf4ae2060e91"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3998FEBA6363.html",
+    "Bytes": 16546,
+    "SHA256": "5d5e2c2a56c684fd84bd8afc7e4519569c734972c83831d3bb19c405af518545"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3A06D7E739F4.html",
+    "Bytes": 315753,
+    "SHA256": "e315573a03e8d9300beebc5d78b2110c6f29e3ec48b0819bec8df31600edd39f"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3A5830025DCE.html",
+    "Bytes": 227216,
+    "SHA256": "150f37a3c3087c7d4ae90451ebff84d57d8c5b3bd84d9f6eee7becb32df21906"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3A8EA80AE093.html",
+    "Bytes": 202646,
+    "SHA256": "63ded4be19709a8d4f4cb19ee5709f883891bc6f5ec3ede4ef9421c1331bdbe1"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3AAD4AFEC5F2.html",
+    "Bytes": 55134,
+    "SHA256": "e96ea45fd06d94174efe67f14a39bf938b7c661a0563c84fd57a195bafb08c34"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3BDAD5D755A8.html",
+    "Bytes": 98860,
+    "SHA256": "485359d3914467925b2a21a652a8ec96cdc4c1b73c06a6eb257afc22697026fc"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3CC614FEF5EF.html",
+    "Bytes": 293966,
+    "SHA256": "dfd3aa66a99ce834b1a0dcc9d60c911a8455882015d86db0481012509c1653ba"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-42C1E9CA796A.html",
+    "Bytes": 222534,
+    "SHA256": "fe49e731cac7be01bccb24fa959d6dfd75d8559ba3a9deec7b0492f7c7d46dd9"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-43456E6EB4B4.html",
+    "Bytes": 336844,
+    "SHA256": "dc05a4acb41c73ddfb2f884ec5f6db675b0247cb18651ddf67d9dda0a6d0afbf"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-4620817ADA0F.html",
+    "Bytes": 89816,
+    "SHA256": "88ed5659b762edf01806fb21cbe450ca589c3ad914051db5a666fdc2f5ae0457"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-46C80C48D6D4.html",
+    "Bytes": 186165,
+    "SHA256": "06d74ae6b597b139811308dd32bfe8e8095ca0898e4186df9bea6a08205f7196"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-4A58F72E1E59.html",
+    "Bytes": 890,
+    "SHA256": "868e2512e767e1b03e35d87433d265229e2acd675c75823427e5000311dd56be"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-4C2C5EBCC2A9.html",
+    "Bytes": 157054,
+    "SHA256": "aeb466467a0703bafaa5eb79159754cc9141b4783bce7f3cb1c72280f80f1998"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-4C477D5E5C45.html",
+    "Bytes": 242850,
+    "SHA256": "334ea08a881e2647749ea082c19146d9eebf5673b0bdd93cfff6caaff63d9418"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-4E9B91733285.html",
+    "Bytes": 136505,
+    "SHA256": "ef6abd6e23595b5eb5dfa7169455b913b565326af11630d68ccce6bb752a88a6"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-50688628E7A4.html",
+    "Bytes": 125151,
+    "SHA256": "7954aaa3f2099a23df85a7927de876e0cf94308beb1d790c6e03c2c8fdde1022"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-516CC2DAECA9.html",
+    "Bytes": 329138,
+    "SHA256": "46d03c1c2bdb4665072b0b336dde0787cec776fe41f4443e776eb40c4cec678a"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-517F71FB0916.html",
+    "Bytes": 276879,
+    "SHA256": "198eca4b30c2703d7439cf848e776ab458f07cd9352f4d8a940474b8ee411fdd"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-521D5FD75835.html",
+    "Bytes": 238783,
+    "SHA256": "272f6ca2d7bd71d9cd8cd6b71d33c4cb117c6cd972297f2d3f455624bd43d75b"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-530274A718DC.html",
+    "Bytes": 349197,
+    "SHA256": "56a9cd88992ae4bb47e9709c57ac80b77961de34990c47a7d10101cb298e76b8"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-53C34D15083A.html",
+    "Bytes": 1742,
+    "SHA256": "d07286ab54d5d79f16851f404d89263c9622faf44bd3e7928895baca4d29402a"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-55B58B85F936.html",
+    "Bytes": 296616,
+    "SHA256": "a6a36aa34296e3fd82a8c7406d42dea0dd4c1e56de23f4be7e2dbaf933a859f9"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-56EFF6F53616.html",
+    "Bytes": 149500,
+    "SHA256": "9d4644461e8fc2464572fa873c5dfc2dc45362d4a3ece3769bf6186806a0ecd8"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-595D9275F675.html",
+    "Bytes": 291520,
+    "SHA256": "b7da54d669d3e20d1f213a31d170d17d87ef29312deaa5200c8fee01ca95f775"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-5A66C51FBE11.html",
+    "Bytes": 110400,
+    "SHA256": "8e5d8cda1736d9abe23f8893e81b0ee040654f91bcce8443ccc6a848b67bdf27"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-5ADA19875201.html",
+    "Bytes": 230871,
+    "SHA256": "60013006184c85f2845bcfb8ecf5ae2de02d7d6ff85a240ff22ee417f51362e3"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-5D066048142D.html",
+    "Bytes": 308153,
+    "SHA256": "702caa0b3fa50b6e05922a593fbf7452eed8a8ef5376222261499c92bae30f76"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-5E7E673EC884.html",
+    "Bytes": 276452,
+    "SHA256": "79cc7d7bf1e095c7c56472981ea0db67945f6a439811c2df0d30c48cf4c0af8d"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-5F243EF46C50.html",
+    "Bytes": 5546,
+    "SHA256": "79e0411ded05e96eace659055b8d15c0df142238e8c4a73f21f3d2dea14d3adc"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-60A302455CC0.html",
+    "Bytes": 29606,
+    "SHA256": "11b375c7320df9009565b5dff6916396a97c9c85a66473a2a1c5ff3932540e34"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6228FB00702B.html",
+    "Bytes": 30106,
+    "SHA256": "a6188f9e1711032180cb49af632d7d001c2cde3efeba3690b545ae3e22224da9"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-625A4C5C7D04.html",
+    "Bytes": 116235,
+    "SHA256": "c71e298de2fd6425befb13bb9dd1b0cc22e3badb4da765d9998d58e4a28b2f64"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-625B774E162A.html",
+    "Bytes": 19856,
+    "SHA256": "a26f4381e8805b094733fcb76485cadcbbe079cad7f1b646fc0d62eebfb3a9ec"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-62A6D19A5F3C.bin",
+    "Bytes": 153098,
+    "SHA256": "bfe74e74bccb8d3db1ab34f9d2c6e00213a48169288cb5a616138e20392aadd0"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-62F84A1EFA47.html",
+    "Bytes": 29560,
+    "SHA256": "af37df2c2f1b3d5fa70b5ed9faf0c5404809fda98eb4c37bb6e279d505ac164e"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-647551E88213.html",
+    "Bytes": 190097,
+    "SHA256": "a83dec6d05beee5022dcc2a27d6e3ec13ab6aceb2189ed7e7783c2b0d1718acb"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-64B2BC752B4A.html",
+    "Bytes": 154403,
+    "SHA256": "406c7dc5fd10ecd7df2d7d978c5016f419db253acb78f68581320278609e62c2"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6B92330CF217.html",
+    "Bytes": 231093,
+    "SHA256": "839289a2bc87fdf2b3cdbe73bee988af08d766fbe7fef7359d1a8bba0ae2ac27"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6CC1B45C63DA.html",
+    "Bytes": 325300,
+    "SHA256": "d8fa53c45c4f273d32fdeef87628c2ae0487ad7af5b9a36b7782459945b6bd6f"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6DFC68A0F8E2.html",
+    "Bytes": 36591,
+    "SHA256": "c6ddab79a60aa092f20cd226df7547ff60855d80888d677b7e0e0f96a0d63618"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6FB55E81A794.pdf",
+    "Bytes": 100970,
+    "SHA256": "2435c29514191cb456ae1cd70ef39288a768d522590c969f47237d547eca8acb"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-6FCE0301CA01.html",
+    "Bytes": 454293,
+    "SHA256": "ead11767c0de0a3444fb87243c64478b0c16832adabb48685bb7fd339a75e4ae"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-71A63F218F92.html",
+    "Bytes": 164652,
+    "SHA256": "6d45e840c1fd13455268eba6a986e039bf491b320c8e44c60975645a09bed09a"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-731BDCF35317.html",
+    "Bytes": 890,
+    "SHA256": "801da9711fa84098c5a02112d12360123f721d77ed5acfaf1889abe51a9be7d2"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-73C6AFD0D91A.html",
+    "Bytes": 74067,
+    "SHA256": "e9e0d749a4298ec1908541bb661de1fd1b24a734fc5de71c79607a3ebfede9df"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-75AD03DE8512.html",
+    "Bytes": 310582,
+    "SHA256": "7ba384240e171058fbc099d2eb85983bbd68c038712b569acda54d9ce8a1e432"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-78E09DAC401A.html",
+    "Bytes": 87728,
+    "SHA256": "58d7907e301adf5fe8b422061998bb48885fa5637bf763a41a0322cd514427f9"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-79FC475F7C8C.bin",
+    "Bytes": 89042,
+    "SHA256": "83d301e922dc07433ef068d2af24a48f0c1b0f1bca313534af5f360ac91c59dc"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7AD3E4F5FE8E.html",
+    "Bytes": 121410,
+    "SHA256": "c34e0599fd22d1db023ed5b032087e6f4c6d7c20d22a411ec95bfe864c31e612"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7B604ACFD024.html",
+    "Bytes": 453494,
+    "SHA256": "bbe4b732fe978813e99ef899d90e4de356e4139a68e9c55a11910eea30e00f06"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7DDA7EA71805.html",
+    "Bytes": 123566,
+    "SHA256": "48de7937c6fb40a92e6c11b66bcb5374a98d443a1ab1418feca99f8f4ec5ee66"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7E5DC49EDA4A.html",
+    "Bytes": 289162,
+    "SHA256": "aa1424e1678f8214e1a923640a83ec2a553a5084c22d2bc73ee13a6e21eb2f75"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7EC937297470.html",
+    "Bytes": 5770,
+    "SHA256": "398ede9a3808ed446e77f51df17cde0af0d60a60c71a9d6b3dbdb64e0dd044d1"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-7F142437F2A5.html",
+    "Bytes": 43731,
+    "SHA256": "2dd9b923fc5a8d877091d948ef25674d41e5621ba0868c1505ac9eada5311733"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-801961555480.html",
+    "Bytes": 245210,
+    "SHA256": "ee580db33a5a13a0d39a910000a4c6fbb4949cb69a93891b3c07db8acb4ae177"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-81EBEAEE2091.html",
+    "Bytes": 231817,
+    "SHA256": "f5cfdc7fe580a6537baa46cf7d3ec617b923fce8e5ce9653e38c036fa7c54fb2"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-82541C23F933.html",
+    "Bytes": 60183,
+    "SHA256": "41098257a158244f6fea46aec75c05aa6b07b86301114f8cd3c16368c817c016"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-82987B5CA841.html",
+    "Bytes": 278932,
+    "SHA256": "d27d4aaba6e28984b126923a75602ed1fa9d65c070122747262d93859b91eadd"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-82AD3F1E5225.html",
+    "Bytes": 309675,
+    "SHA256": "54a1872db8f1fc9c241e1550688f7110bf1110af5ceec70c6121e89bcb5169f4"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-843F44F3185E.html",
+    "Bytes": 373,
+    "SHA256": "0ee5786f8727ed6f2d067b68e03fe20a10757416f09b2aecbcfda2634547029e"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-84B7E65C1F12.html",
+    "Bytes": 13725,
+    "SHA256": "5978071d15f17665caf98472e05da02e9c51eda83b358cbc0e86b8c488504035"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8787795A1536.html",
+    "Bytes": 101240,
+    "SHA256": "2a3b5e3413b363b083d839c500bf817b62d18efc465cfdb9758ab143a8aedfe9"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-88C258D6EC37.html",
+    "Bytes": 390,
+    "SHA256": "695ab75906d0b4ee543bf33afc48f960e1e2bc6ca3bc36a032bb7d85a972a5a2"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8997336E9DD7.html",
+    "Bytes": 218902,
+    "SHA256": "f9f418d6c9f526b1557cb071dc648e7216395ef734e995cdc5ba54f99b18cc11"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8BE88D591A28.html",
+    "Bytes": 26964,
+    "SHA256": "81bbee73344c07661ca0b77a671ab338dfd4f68714d697def54a1d0b4a16e9c8"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8C59773B54C4.html",
+    "Bytes": 320692,
+    "SHA256": "4357825a0b03f00bfc67618048a256f2b8ff07699129421ccf96a42b509f02ec"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8DE4024F2693.html",
+    "Bytes": 5765,
+    "SHA256": "04a285c6370b86ce1b9b146bbf6063606adde1abea287aef91b9a01f3b1e56e0"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-8E7EBDD5B7CF.html",
+    "Bytes": 45690,
+    "SHA256": "276d793713cc6fb2ca6b3a30091d67bb94ff79b4e0bfc138c3a3f68b35b4ac86"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-900E7EEBA4E8.html",
+    "Bytes": 28580,
+    "SHA256": "3ddcf6b59227a25e2ebb57dd29efca710a9a529442eed057a9a18b4b3ac5fb41"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-906015F94F58.pdf",
+    "Bytes": 2117268,
+    "SHA256": "d00b9ac935fc3eb66720d041a0d61a4059ac7853005a4644db17e3a3cc712f61"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-90BD1E48C898.html",
+    "Bytes": 158161,
+    "SHA256": "0fbc4e7717752832ccdba97530bd533049536e0a10cb6c7ba471e559977320b7"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-93210C9E0BC8.html",
+    "Bytes": 29437,
+    "SHA256": "196e9553ad30511d80f49f139f212003d7c738b68e1f5880e83eb8afb4a626fd"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-933726C33B8C.html",
+    "Bytes": 21249,
+    "SHA256": "ae0f3b00e81547fb0ad9f59336f3967f6ef45d3d538a60b0ea4595f5679d6af5"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-93E29020C72A.html",
+    "Bytes": 36218,
+    "SHA256": "4d598cf34c172f3a2d2d7c100f82c0127537abc4c03fb616cd7f80b2cf957157"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-955C69E7CF26.html",
+    "Bytes": 5755,
+    "SHA256": "8ce504d903f7c7dbea1bc7d53c1eda0d5babf36a19b45aece2477a6bdce01890"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-96064CB2653F.html",
+    "Bytes": 278949,
+    "SHA256": "4bba40a9bf9f8f846871e5f0d964ab85cf4d11b524e4db38dc5199f7ba95a1d0"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9742DA4F53F4.bin",
+    "Bytes": 100500,
+    "SHA256": "61397e9df7c9d2f9118ad62ee22362e2afccf2da43cf895fddb12d41487cd35f"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-97CFF2B3DCF4.html",
+    "Bytes": 249529,
+    "SHA256": "9fcd0612acfc3e6d1d2416b093b2d4587c5f02565dc3163000db9ae1b4bb2377"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-97F258284CB8.html",
+    "Bytes": 322501,
+    "SHA256": "e04f84aae8a6865326e90252ef918ad8ab41e504f8e73ae031091388647f6eac"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9A35F9E84BE7.html",
+    "Bytes": 288916,
+    "SHA256": "2e8ff2d8a78ed25897eaf4187eb5cbf506127f71576f87bba66f520d47241753"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9A3D7436D399.html",
+    "Bytes": 53203,
+    "SHA256": "e1726fb8daf9332a39b2a372e0c8cb6b01e46a0d8bcad87aa0d9a2d59516751e"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9BB7D2B30C71.html",
+    "Bytes": 285884,
+    "SHA256": "a811be43045f1d9add753c676c0962e6ef0bd72dc9690c368b57edfd9a7f6b1e"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9DE4AF9E544D.html",
+    "Bytes": 5693,
+    "SHA256": "3a809120f777b04589271f32e67b21598da20d9eacace9e8fb205618d5e60112"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9DFA8FF3BC9C.html",
+    "Bytes": 29529,
+    "SHA256": "b8050b2038ba1b4b1220f573da284abf2e3678795a3a58c897e317dc2a48eb00"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9F9651638FDF.html",
+    "Bytes": 388296,
+    "SHA256": "4ce3153f143c607335178bf44d602b26da9beb6035186b51137db76692983c3a"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9FF886CDAE40.html",
+    "Bytes": 79563,
+    "SHA256": "be1566da867b5ba58445bcebd039cf5b3df636044a78850744912bc296f31c66"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A01E4CB86CBF.html",
+    "Bytes": 281273,
+    "SHA256": "1d5182e304a79724e9b6b2e3fb75fd139a75d727280ac126aee316b7e27561fd"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A2BCC0D9EAB7.html",
+    "Bytes": 276160,
+    "SHA256": "420a12f0f7f6ede68749a8ea27d09b989ba361585e9d6fb17d4f61b5aab10b9e"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A477BBA33B80.html",
+    "Bytes": 21512,
+    "SHA256": "106c043c35214c01e750db4430cafac331987dd7b882d00f37a4fd78aecb8d9d"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A5977D764193.pdf",
+    "Bytes": 292001,
+    "SHA256": "674b7416152405c396f06bee8502180ba0f53e430ce0fc30ae0fe3082ab19d33"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A78C3790002A.html",
+    "Bytes": 190054,
+    "SHA256": "9b9ea934074fc9055a86a4b51b4412cd1431958aa896cca919ee812d1862ab01"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A96FA2F86C30.html",
+    "Bytes": 96889,
+    "SHA256": "d1c85e44f25ec5d80f999de3f7fabcc8ed030cdbe5413f9fe03a38679c558163"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A99B1A196B87.html",
+    "Bytes": 21308,
+    "SHA256": "f9bd9b467a38f44391b06ebfa1c4399ddf350e8114fe0234715de7099641b261"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-A9A0E549949E.html",
+    "Bytes": 253251,
+    "SHA256": "46dec79ed8738b7533fd7ebfcc6e317cfb9e4d4b26c03110394f7f29604a2fd2"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-AC01A87D3F2A.html",
+    "Bytes": 134825,
+    "SHA256": "c13a40043a503ee2c0f0dc4bc30df3427b3b10dc888847f8348cf3e1b70d4833"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-ACA62E4FC1CC.html",
+    "Bytes": 274701,
+    "SHA256": "7e77a44f79bf92919d2d8abd02924c446550c574d67fd86feba277ae0b2c0253"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-ACE2040465E5.html",
+    "Bytes": 299552,
+    "SHA256": "1afdad35fe751c4419d956a7b3f581706f171bb36d4d83374f867aefd07ff56c"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-AEB12C220067.html",
+    "Bytes": 308204,
+    "SHA256": "e611dd20677d769d1690a1bfe1cd21e1aeca6fa142e27948bf2f48159f1a8e02"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B009D3F3397D.html",
+    "Bytes": 312385,
+    "SHA256": "f66ec7d2a3ac25d8d67b761028b268dc6894362dc49838a39f03c045f2d1c1dc"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B1ED2386293F.html",
+    "Bytes": 277758,
+    "SHA256": "f9ad7d937a76b0d20877ba8e2eb9bb8dcf7068d5ae7a74535af4da9bddfa340d"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B35D755D34F4.html",
+    "Bytes": 890,
+    "SHA256": "26dfa0ba0c9610d0d0d40b260710810857303b04e66ad8a2cdd1e5fc021df4fd"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B3F2F946A035.html",
+    "Bytes": 210761,
+    "SHA256": "05dda509690feae419d6ba7f67d38db0385e21a568ec11d9fe214358f840fecf"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B42675B37C81.pdf",
+    "Bytes": 9098859,
+    "SHA256": "121eb92f944137c6b56d8534939024d77fbb40322dba3a823bc6e8da848cd45b"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B49F95D9FA51.html",
+    "Bytes": 316082,
+    "SHA256": "a2db7cca374b3bee899acce679b672f09888a907dbaed8f2225bb868cde2ff97"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B4A83D4FD517.html",
+    "Bytes": 5550,
+    "SHA256": "a82df158323c76abb6e6f560c2b5737e241dccf36f6e9206542ade32cdebc195"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B4FBC51BC495.html",
+    "Bytes": 49931,
+    "SHA256": "def7ba80a9835a6a57ebee33bcd036658b7238fdd74c732b3255b0f7c23a3b65"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B5A1C7987ADD.html",
+    "Bytes": 212292,
+    "SHA256": "1dc78c1f22bb2e07b4995352acacb7d05e58515f7af10675a1b1c9baec7a721d"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B695AB238AE5.html",
+    "Bytes": 121677,
+    "SHA256": "75ff8c37ed42ce09c0c56d96259277afa7bcfdfbb2dbfb7cd193299ea6a5aeeb"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B83B6517FE6E.html",
+    "Bytes": 184968,
+    "SHA256": "3cd5caaee247f253c76676dffa45ebf8c2a2ff903c226f25804f56ca5d69c0ed"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B85E99327659.html",
+    "Bytes": 366120,
+    "SHA256": "d6d22e9433044cd7f7160cda400444b624809e2c03557f8aa6fe8487d615570e"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B8EF4BDFE431.html",
+    "Bytes": 292786,
+    "SHA256": "7164f19e383f4cc2ffd8f9f9f32cf24679d730241e11b4246a15b0923edfc2ce"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-B94C6A3EE180.html",
+    "Bytes": 350374,
+    "SHA256": "de89405fb15f4f790aeb8a34b45968682f192771102ba418d3fd70432ae3fa21"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BA8F024B2341.html",
+    "Bytes": 387,
+    "SHA256": "d2c73ff77a9cd14e7ca7f6949c3a516a6717075a2830ee95699ee5141f8c53d1"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BAC6D489E0A9.html",
+    "Bytes": 294543,
+    "SHA256": "405975f89eeb8727da4de82bfe5c7d992d00975d38cf379051c0d862f704ae2e"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BAC8BB8217B9.html",
+    "Bytes": 29165,
+    "SHA256": "025be9f305e578aaa3007db17d2b9bf6120e9ebd4b1981e14a02fd99b4b3800b"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BC926CC3B19E.html",
+    "Bytes": 215455,
+    "SHA256": "da9242a2f3cb9aa5a12ed1ce1ee80e8c10930d35321c277ecec20f89109c3abe"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-BDCD05DC94D5.html",
+    "Bytes": 163039,
+    "SHA256": "d0ed0c429fa3e48cab41130a9d8bd5cb9ebd2db1d1781e8f7557a41ee660272d"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C06B9B93A4E0.html",
+    "Bytes": 82731,
+    "SHA256": "1f2989f3bce2fbc6ccec76cab37f75d1acb6f3963b2ea65f51fc01c83a142d55"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C0E96C9B1F34.html",
+    "Bytes": 296099,
+    "SHA256": "f41ee6428799fd3eb10e347d9fead9faa1f3588d594b207207f7b78a284bb3b4"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C1C3924060A9.html",
+    "Bytes": 54153,
+    "SHA256": "b41d92c30e70785b54cf07e8da1cce976578c8a103883d6e73b766272f2587bc"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C25C8A9007B8.html",
+    "Bytes": 21944,
+    "SHA256": "54bc6e46570f70c685fdca773fb8b7f496e8e0e25cfd856e7ff9e9694aa09c98"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C263998E401D.html",
+    "Bytes": 193124,
+    "SHA256": "7bd7879bbd304fb1109b7f3d9ea32ace49db3d3fb570d6da2015b926bf2c2104"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C507E3CD09F1.pdf",
+    "Bytes": 202860,
+    "SHA256": "baf85ef8f7c092458f9ee220a1dddd6f6d20bd96ed7d456e19fc15da44bd0174"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C63B27A9F085.html",
+    "Bytes": 83380,
+    "SHA256": "8b879b541e11b1d6921b7a6811aab362e7d3d1fb9567e302d5914ef17776667d"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C66C9B9B753A.html",
+    "Bytes": 29672,
+    "SHA256": "b527abb6e5245dbc449ddce6911c3ae394fbab24be32e86a17253d81fe9fc7cc"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C83325988949.html",
+    "Bytes": 236941,
+    "SHA256": "5b4a8c2929deefd169b1061d5745e3456e7987d2825f38df5028b679b5da432a"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CAE9243ED8EA.html",
+    "Bytes": 52686,
+    "SHA256": "fc28aeaded3a81f692505645b13667f031155a67a562742762a7344ee9abbbfe"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CB1646652BD4.html",
+    "Bytes": 57745,
+    "SHA256": "d329e101fa0e037c3a566991b51aac51e257c1a6ce7e20186d3fed558a67be50"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CBDB1EEFCFAC.html",
+    "Bytes": 177017,
+    "SHA256": "bb79a83e2c41107fb2ac1e41550fb38baf280d0913fccea841412385d5da38f8"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CBFBEF3BDC46.html",
+    "Bytes": 217440,
+    "SHA256": "5b63562b5239505082cebc19b18aa353e34cea3480fb97bdb1373972d646581f"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CCDEF6CCE63B.html",
+    "Bytes": 122518,
+    "SHA256": "2dc1497d2ba4829e26d0755653278206bfa53c200daf0e4df289da39f223f1b8"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CD6AF6209E26.html",
+    "Bytes": 48599,
+    "SHA256": "c336b71c14a66fdcb80cd2528409d398da37a7b5f13f321c0e8e40fc1367c46e"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CF8F633886F8.html",
+    "Bytes": 61166,
+    "SHA256": "c3ad394a17735e496f41d1fc80587191c104900c2c92ef12b750da20ef5306ee"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-D10DD2AA699F.html",
+    "Bytes": 36590,
+    "SHA256": "83aa8afa58ab056fca08453705b41b737db33da727366e381f1a965bb2f354cf"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-D268DEA64C83.html",
+    "Bytes": 276387,
+    "SHA256": "3202957ef27e218a3ab567ddc170ef2c332fa839c03873f249736d03185e6c0d"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-D60B9A056966.html",
+    "Bytes": 256061,
+    "SHA256": "ec5161cdb20d389edb62e7a7c945d896fc86f113be6573505cc555b1dbfb8aeb"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-D8D2B009BC4C.html",
+    "Bytes": 190929,
+    "SHA256": "d1bdd084ff306df65be65399d88af0c04804b45f48bc9c79cdf3ea0c02575b19"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DAE1D2248CDE.html",
+    "Bytes": 190183,
+    "SHA256": "4615e2a0fb44a80445f15f1f0c590dbcda49a865e09b719e566ed6753ac59037"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DBC78D997525.html",
+    "Bytes": 35461,
+    "SHA256": "166b8154733053d9bb1e067326063a0ecd3fc5c1dca171911110e2f9d7bf4f9c"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DC2017BE1A7A.html",
+    "Bytes": 303230,
+    "SHA256": "58d5994822668456eb96e32f330392db9d4d07254cef3c56020dba362122d861"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DC261FE012C5.html",
+    "Bytes": 227325,
+    "SHA256": "dbdcf4846eba9ec4966fad4bdba11cac3d04f7ab18c867caece01e41821ab0ea"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DD319810F8AA.html",
+    "Bytes": 781,
+    "SHA256": "7f8c5d1315e27abe329f9b19815d8164202c0e7f1f518db5e6280e453c5d7fa3"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-DF9FD44E0562.html",
+    "Bytes": 295558,
+    "SHA256": "84949e66428487e45df492252b02716adc7001b7123f8643a53dc2183c55c84a"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E0AD89D51E2D.bin",
+    "Bytes": 131047,
+    "SHA256": "2926b79ce0a4b5c5beef756be01b053f31b24c5fb3492ecb3ade118f01d525f7"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E248D1D59CC1.pdf",
+    "Bytes": 11728057,
+    "SHA256": "9faecb30ffa0da27297969c5097719b9424d73a6c9567ab02bfaa1a12ee7faaf"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E26CF5534076.html",
+    "Bytes": 80256,
+    "SHA256": "b8a21d775444e51d47ca679efd1007516cf5f490d1689fde2e9f3b805e6f3d18"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E27CE28A80C1.html",
+    "Bytes": 385,
+    "SHA256": "02cc0241fa8622693089ca15ddd310378882474c42c08a238ee07f849e08c102"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E41EABD6650A.html",
+    "Bytes": 381,
+    "SHA256": "0386b894a58874d7ba7581225b8a3dc1ecb2420baf74433d2affa4bce9c3ab99"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E4D826FF9948.html",
+    "Bytes": 248623,
+    "SHA256": "c76aeb90949829b10f47678a382e9c7db1f7341514826521c3446b4e518afbc3"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E63196859810.html",
+    "Bytes": 285251,
+    "SHA256": "d81f2ac6c1dd5fb9cf3e01c91b29e297d29f57f6ce87263c5c72fd2ebd78d6ec"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E6836BF58442.html",
+    "Bytes": 61020,
+    "SHA256": "e1890fd5ecf7bc3bf4fef59274aa6d559e8e7ea40eeabcad6923a5bc036a5de0"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E6919CE70D4F.html",
+    "Bytes": 247059,
+    "SHA256": "c94c5857015a2b305fe772d842577ec8a2be67c058135ccda99f9741e99cd312"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E9104A5FDC0C.html",
+    "Bytes": 148061,
+    "SHA256": "9bbaec226bfc904f5d3259eec2542a35ef834ff5ea4c9cbbb235690c6d4070f3"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-EDDB38EA92A0.html",
+    "Bytes": 44369,
+    "SHA256": "59e4ece8a8d3439ca86c93d791d6a4395c8abcb7c1bfa8d6a5b7dfc52980ade2"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-EF8FFA752E6C.html",
+    "Bytes": 101008,
+    "SHA256": "884cac9bda6c3b9e98701dad86cc58141f970a2d0eea2274bf6a6bfaa53c19b1"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F0858AE01F86.html",
+    "Bytes": 136085,
+    "SHA256": "183b55eb9f4e0b816f28d3cc02214706138a13f179d25a36bcf4a6e2c20ef4a5"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F290E33CB2E5.html",
+    "Bytes": 194918,
+    "SHA256": "aca3cff79cf030c2c0ecc0a83e2f2d90df108a58307478c8b48c8512f85ba934"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F39B6DA6F157.html",
+    "Bytes": 37459,
+    "SHA256": "e6c8ce3cd27edb828f9357b64ad37df42ef5b2c1a33d340838beedfebc474a5d"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F3BD553FB0FB.html",
+    "Bytes": 190144,
+    "SHA256": "2ecd55125bee84d805d27ce8920221cff2048b7d9f1513c63c85fda3e2414999"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F3E83B33EF9C.html",
+    "Bytes": 36037,
+    "SHA256": "671081c646630a16237dd9b34f71430daa0abaafa78cf135e32394a5489f614d"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F3FB0C65D490.html",
+    "Bytes": 213254,
+    "SHA256": "b46b93d47bb21ee65731f561c10791afaf166af64f710fb29be2f540931a6272"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F3FD462D15B3.html",
+    "Bytes": 270747,
+    "SHA256": "d698acec06b8d0a306ec7c68b453f83f162cd02628de8888b5c7d2f5c1154f10"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F5515866863E.html",
+    "Bytes": 331247,
+    "SHA256": "1b042252b97593bcdffab37adbff6e1ee2bd45b274918a7f0f23b3b7fdbd9077"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F552C73F3C95.bin",
+    "Bytes": 105507,
+    "SHA256": "2bfe7c978e7b0fb36a9e412d47f059d9d5fc916ff7944fdab205d7a0e9a7856c"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F563EDADC782.html",
+    "Bytes": 85255,
+    "SHA256": "b4d485805f51d8e9ac8467b3f9054ee5aef77c1fd615e5a68bd265f2c125873b"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F5A0BA68646A.html",
+    "Bytes": 224765,
+    "SHA256": "c5504bb5de9b1e746b4441f63094d6b6faeafa6d02a4c37149870a25148e6d19"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F5A7B73443F2.html",
+    "Bytes": 159413,
+    "SHA256": "33762518a696119a8e5d08c9e78bad7f8b6a631b7b7860060ede053ba73746d4"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F661AF3C95E4.html",
+    "Bytes": 38310,
+    "SHA256": "3569ae4e8803e90c42baabd2fd7340f5cd99f1189302f925bb92903b7d2273ea"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F6B7D86CE93E.html",
+    "Bytes": 20924,
+    "SHA256": "0cd392c6f0d7266f18156edf9e9cc594c8ce3004e5da044425d8211f82da2ce1"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F7C687D75BE7.html",
+    "Bytes": 39879,
+    "SHA256": "b44f9689ad3f73bd1ddb68a34f41646a7d942ce2decff0e313add6bc69505eb1"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F8516129E82B.html",
+    "Bytes": 267537,
+    "SHA256": "40d0c7c09e616bdf7cad129a5ee22e3417ad1cc46dcf418d1e1ef0a9c0a26b66"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F8F6B2B3CFBB.html",
+    "Bytes": 319924,
+    "SHA256": "4c44c784d7e1502b7b94f39203ef026c9340c27bb9b252eb53793ecaabfbe454"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-FA01632F3EC8.html",
+    "Bytes": 223592,
+    "SHA256": "3741d43c6ce3a08ba5c0f825e824dd267cfc663e49aae7ebdbe96f31d62f5e2e"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-FB7E90989A24.html",
+    "Bytes": 281805,
+    "SHA256": "1e8b2f4c25b3f35d0cbca0ca59d2f1666d89d0d7143f3e7bfbe6185970c9fa5e"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-FF4B8AE7FE22.html",
+    "Bytes": 313989,
+    "SHA256": "9ee27c848efec3ad586402b171d6deb3ca58c762bd9131fc04fcac25ac34dcae"
+  },
+  {
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/SOURCE_MANIFEST.json",
+    "Bytes": 3747889,
+    "SHA256": "bf73d5babcc1faf373aa03bed73852acad3f7d31013e0ae8e38e31b1c6a38cc8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/PNB_deposit_page_2.png",
+    "Bytes": 23564,
+    "SHA256": "3733c532f0fd08bdc02f2b5d1d361306ef6263ecfd22908b80b11bf348b431ae"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/PNB_deposit_page_3.png",
+    "Bytes": 22237,
+    "SHA256": "8221ce3ebd9336a9546d185cada08e5fb1a4f0005c6fadc378c444ab60595868"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/PNB_deposit_page_4.png",
+    "Bytes": 24550,
+    "SHA256": "8789f2d4966ab2f7ff62d64cfa6899a7bc435b47cd4fc797ee50c6ecf14e3778"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/PNB_deposit_page_5.png",
+    "Bytes": 24243,
+    "SHA256": "e3f69dc272c0fac146914a6c45f6ebc9471772de025dbe724532a480d38ceb13"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/PNB_deposit_page_6.png",
+    "Bytes": 24666,
+    "SHA256": "e7a5b937af60feb25ff74a5efbb6a4e3b7bcf5ac10b970a6998f7aa1df8749e5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/PNB_deposit_page_7.png",
+    "Bytes": 22982,
+    "SHA256": "b0f6b5c49e6068898c315526a51c5b85bb10ea22f1d0660aa83f33705031305b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/raw_table_rows.json",
+    "Bytes": 527854,
+    "SHA256": "8828c1b75e15a5e388c7c1e20b28bb09d5fabbc9208f3804ebe7e81bfe9e635a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-00A566ACE3E2_pages.json",
+    "Bytes": 248,
+    "SHA256": "2e152bea5d48a6471415547db7e021f3a4810a128c85cbbad70b894e85081f21"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-00A566ACE3E2_pdf.txt",
+    "Bytes": 8,
+    "SHA256": "9e5bcb0d3ef00a1892a5dda0a95391f8935aa95cdb333bf54e9ff86d7a2be3a0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-00A93D29016C_content.txt",
+    "Bytes": 2177,
+    "SHA256": "51b9333f4675730f01dadd1dd682a5cc52ebad3ba27db28cc89bf45e9bcc190b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-00A93D29016C_full.txt",
+    "Bytes": 9274,
+    "SHA256": "2ede3a9d1b78f01ae0d1d62304e5f2d5c5a6fe29726ad91fa9eb4dfac99c4107"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-00A93D29016C_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-00E52DAC6BE4_content.txt",
+    "Bytes": 6220,
+    "SHA256": "617747f65c79dd50f1a94f51df7287cffd2560ad30556879cf70af378ed63028"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-00E52DAC6BE4_full.txt",
+    "Bytes": 6220,
+    "SHA256": "766f1e718b7d23ade7212a4da7bf0bc673c56f0ae660eaeb9c2bc1865fd6c281"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-00E52DAC6BE4_tables.json",
+    "Bytes": 876,
+    "SHA256": "270afd55e263a14a95996ce79d86df97f1126221415f217608a8d6377df626f7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-00F58F64FC20_pages.json",
+    "Bytes": 16767,
+    "SHA256": "90fd4c248565f29c46265d955327d240d26024803912633f94b31e928f52bb76"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-00F58F64FC20_pdf.txt",
+    "Bytes": 8961,
+    "SHA256": "d065c4d7f298c3052bec9c02472e8f272aa38d04f35c45e45ff8788af435f970"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-01D341B18E92_content.txt",
+    "Bytes": 4378,
+    "SHA256": "ef3fa5f91403cad5ba3633f19d518c24f9a3b9aa45740684259303c94b0757c4"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-01D341B18E92_full.txt",
+    "Bytes": 4378,
+    "SHA256": "9b74abd1703466b750492a56afcaa55aa4c9be2cb5b5f3acde71564d0db7b135"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-01D341B18E92_tables.json",
+    "Bytes": 1749,
+    "SHA256": "b628060d84691be268d43ab39ee73087eb4c358e243a3a61e933358138d79095"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-037B27234CBC_content.txt",
+    "Bytes": 3051,
+    "SHA256": "32b073a85c969668adea661cdc4917ff08d683c48bb2578180c987f3a0a334d3"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-037B27234CBC_full.txt",
+    "Bytes": 3132,
+    "SHA256": "0f39e83c4d45d46e1ba727a80957b9bde479c814ca89525c841d929a01424829"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-037B27234CBC_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-0C7B077BF956_content.txt",
+    "Bytes": 1934,
+    "SHA256": "8222d5efcbc6b2f8a16c7b98023414f848ca15776bd799027e4ab2576a1bf874"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-0C7B077BF956_full.txt",
+    "Bytes": 3499,
+    "SHA256": "2ede8579e02c1c406b2ffc11800c841c55b8d2c5f0bea4b42fb9374bb5e2d0d7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-0C7B077BF956_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-0CE7C94ED0C8_content.txt",
+    "Bytes": 630,
+    "SHA256": "9295ec9af4edc43bbaa7a1e7715f9e0eac70c6d852ac30a883efa4799bd18903"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-0CE7C94ED0C8_full.txt",
+    "Bytes": 3644,
+    "SHA256": "1875c62507c8eeaa16ab97784770276fe20b7d8482f718ca0902a248d1f03057"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-0CE7C94ED0C8_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-0FFF2D9B47EC_content.txt",
+    "Bytes": 3682,
+    "SHA256": "3a8422f36f73a00cdbc1801b4581d6914d8f638a6d268de25a1a5d17de9b43da"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-0FFF2D9B47EC_full.txt",
+    "Bytes": 9074,
+    "SHA256": "7da87c044fd58da1453e606ec0afccb21d81bf006fc6b4082db9cca095b724b9"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-0FFF2D9B47EC_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-110764C44E48_content.txt",
+    "Bytes": 3593,
+    "SHA256": "88b54f9eb7fe2d76f87ade5c30d71bfb2e047808a57dc439a8b15466ae436f87"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-110764C44E48_full.txt",
+    "Bytes": 6920,
+    "SHA256": "8b7416b17ee8632439ee4e9871870565c921a50cab305300b125498ef365f50a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-110764C44E48_tables.json",
+    "Bytes": 1662,
+    "SHA256": "3ebe25ce07a4f8bea98628c4542b77a44888f1d7be8ce9d65fac6070ccf5f1e1"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-11470AB77B3E_content.txt",
+    "Bytes": 8617,
+    "SHA256": "ecc8858e4259cc7fb8cbfaa6a385987bc591dc84f2b9ba69bcfa60d320838576"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-11470AB77B3E_full.txt",
+    "Bytes": 9671,
+    "SHA256": "40c2a8316a5395a228dde49fbe06e39a0cb43ad337b3084703800af6c90170c6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-11470AB77B3E_tables.json",
+    "Bytes": 363,
+    "SHA256": "ec7842ea0cec3747a8d7d06ce304fa2deba20016d986d7f459fc8fce28908b8f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-11FA2251AFB2_content.txt",
+    "Bytes": 34,
+    "SHA256": "6e915957d88c345027bde16fd9458541db4b93ae756fadb8040d415e7f2195cb"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-11FA2251AFB2_full.txt",
+    "Bytes": 34,
+    "SHA256": "278f5cb0378b7a665f71f7ea6bbba0e3b6f32e93ecbd70d04eafa6ec8edd1661"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-11FA2251AFB2_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-134EB50811CC_content.txt",
+    "Bytes": 2182,
+    "SHA256": "00e61081f80a6b6d71f628aea424cf82f56c31955cda02945db02c1df2f04d78"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-134EB50811CC_full.txt",
+    "Bytes": 6573,
+    "SHA256": "825b3ac1e4bafb0c5782cee8e0af76d2bc66361d168efda9fdec28108bb26295"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-134EB50811CC_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-13D5FDE9B559_content.txt",
+    "Bytes": 27597,
+    "SHA256": "445aaabd64d3d163c4a420c59907e9541e1d3d8a4f933224a38b30c64c85a6e6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-13D5FDE9B559_full.txt",
+    "Bytes": 39257,
+    "SHA256": "87973ca5a5bb8c93a8add097245e9ca419bb9391174a2977b772518e13da0990"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-13D5FDE9B559_tables.json",
+    "Bytes": 1160,
+    "SHA256": "c2f5e8d724ed7ae53ce8fec0fc2de93a7508e0c333bbfd65dc2e4a1d1cb9421e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1552355F729F_content.txt",
+    "Bytes": 3305,
+    "SHA256": "9a64aa563d09c00a15ffd33c45b68d099f3ef210fe0261c15bc61d3ab82d58a7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1552355F729F_full.txt",
+    "Bytes": 4359,
+    "SHA256": "3fdb78ba111eed57877f7338019d129745ed9d42ed785dbcb561c05ef74219fa"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1552355F729F_tables.json",
+    "Bytes": 501,
+    "SHA256": "6bd4ec4779c9477a07a84e3296eed9e4c282f445be2ed20a669c03df649836c5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-16A839CC3ECD_content.txt",
+    "Bytes": 2714,
+    "SHA256": "35198d34098991f9ea98b1d3a9b6c24ebb19ad0623c80c2e733af6c0db610891"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-16A839CC3ECD_full.txt",
+    "Bytes": 3377,
+    "SHA256": "70b56c5bb0ef4bdd5154d08fe3404431371a77293d25f5ad670daadd1d4cc199"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-16A839CC3ECD_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-181390D26788_content.txt",
+    "Bytes": 6587,
+    "SHA256": "fbfdaa9e58ab94769a6520b441b7a3d6628db945609afe7d60f08f8224cc61a8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-181390D26788_full.txt",
+    "Bytes": 13794,
+    "SHA256": "8fdd0f9e972f46eb83da43c505e206c9261e434e1a973352d7366a7653e367f8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-181390D26788_tables.json",
+    "Bytes": 6486,
+    "SHA256": "78525157b5a09e5751a8219a989c567a2de9df17f6f3c71f9cea5de7babb897f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1AA1B87502A1_content.txt",
+    "Bytes": 6540,
+    "SHA256": "ef6d09d2503aa4d6e4566bce27ac37e7758ca8096ccdb8543bbc2c620a4b92b6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1AA1B87502A1_full.txt",
+    "Bytes": 6540,
+    "SHA256": "44d621a9dd92c891634f5f56919d171b61e77a35e0f28345a799064a8b08e5f2"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1AA1B87502A1_tables.json",
+    "Bytes": 2622,
+    "SHA256": "b742ac9d109dc1aa944cdec7b773971bb98208406b4e03c81a4a2ef048a51669"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1B4E8577DFD8_content.txt",
+    "Bytes": 23347,
+    "SHA256": "016e7774c73bc0bfa5e61af14aef4d4554446bd26aab1ac0f71f3341d3a2944c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1B4E8577DFD8_full.txt",
+    "Bytes": 34967,
+    "SHA256": "808a5cec9b68a23c8438a65d0820d78fcbd658799ab7f3b6f313557ea2fd4e5f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1B4E8577DFD8_tables.json",
+    "Bytes": 1628,
+    "SHA256": "cdcea09b25ef30e26c05de933bc8a959b8b214dc557698807c56164782595734"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1C092DA1FFF1_content.txt",
+    "Bytes": 28207,
+    "SHA256": "e926fc5340a22bbe7b57a0e62fb04c49eada0983448eb969b1696387827ee01c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1C092DA1FFF1_full.txt",
+    "Bytes": 39864,
+    "SHA256": "fa6d7bc24f1c28c95be163293c8ce153955659729633c2d70d1c4adc02f0ba16"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1C092DA1FFF1_tables.json",
+    "Bytes": 1195,
+    "SHA256": "81da93beb0ee9ba46167713b46ab3fa652f0dbcf631cb06d9d22cc71b1b80414"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1C4A84059418_content.txt",
+    "Bytes": 5271,
+    "SHA256": "80f9512b83ed9d965b6bd6b9c2e0f758895e633d99f6db45450a883f3e0cecef"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1C4A84059418_full.txt",
+    "Bytes": 16876,
+    "SHA256": "fcc8dd5eeb60d70aaa254247af8a559de5eb603ec8539567237c81421b16b0c1"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-1C4A84059418_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-235E18C125F7_content.txt",
+    "Bytes": 7238,
+    "SHA256": "f06f96d305c144a9edcd50014e7b08f046ee314d798e1f6a84aa11250e688e59"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-235E18C125F7_full.txt",
+    "Bytes": 18882,
+    "SHA256": "6c297ab2250fb099ebd3d19f543606b00434e8a22bda51e2c67b3fab89b68890"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-235E18C125F7_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2503F66BC617_content.txt",
+    "Bytes": 4902,
+    "SHA256": "cd08033981acd57274721dbcd621e971afa2508b34810a60169e22d39a816018"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2503F66BC617_full.txt",
+    "Bytes": 16518,
+    "SHA256": "b3c8f2d9e67a67af7ea768e6ff8b49ab01ce042c45b506b8d2a807fde0dfee29"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2503F66BC617_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-25DDEE637FDF_content.txt",
+    "Bytes": 11236,
+    "SHA256": "899a10da1565dfe71e116e066165910948fed4c0c44b23ed4d867b80374b81d5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-25DDEE637FDF_full.txt",
+    "Bytes": 22883,
+    "SHA256": "465ba4047eba2c03f5d6f0e21219125f5983c8ca320d9cef8d7ac9788df042d8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-25DDEE637FDF_tables.json",
+    "Bytes": 14204,
+    "SHA256": "472a6420355d6c77b2c020403869ec963e7637a7391af1292afe24a906f0ea19"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2ADDD9F8CE2D_pages.json",
+    "Bytes": 245774,
+    "SHA256": "cb729bdbc456f3516fc30df4be67072f79afe962a3be2a13d40c1d6ef7706afa"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2ADDD9F8CE2D_pdf.txt",
+    "Bytes": 127985,
+    "SHA256": "b5684dc17909f6706dacd2ca5c3b4c152d5d51ed3648c7d7a4486a812a7dd47b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2D561062BE95_content.txt",
+    "Bytes": 7636,
+    "SHA256": "9b45f0a649be281b18413797d36d0efc5b1d67fbc92f63dd728a89f3434a8aaf"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2D561062BE95_full.txt",
+    "Bytes": 14713,
+    "SHA256": "8e7dc2ad3e85ae35b06df8e2154723ac9b7973fdc7aa48dec0b72b3d533e0614"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2D561062BE95_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2DD09275EACF_content.txt",
+    "Bytes": 2385,
+    "SHA256": "2462e3f35682beb54d5ce4d6bb494f827921fd5ae52d995afa183f0ca31d5cb6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2DD09275EACF_full.txt",
+    "Bytes": 2479,
+    "SHA256": "3bcb9c5c454989b57ec18cf7bc8ea3a4f133c9d5db3e4fd5e49a9fe782530c22"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2DD09275EACF_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2E2BFD3072B6_content.txt",
+    "Bytes": 7913,
+    "SHA256": "936d9b96e184b589db127288916f798ff87f98dbc5e97eb3c8acd6fbb060c178"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2E2BFD3072B6_full.txt",
+    "Bytes": 8967,
+    "SHA256": "724228fda46d4d2a9ea67ebc71def9d85ad58676f6c40c90730057d3ecacceb9"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2E2BFD3072B6_tables.json",
+    "Bytes": 8775,
+    "SHA256": "b0cf9d8be13d8056dc99e620e77894ddc42bb598df13fccc11ed343b59320deb"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2F564E0AB447_content.txt",
+    "Bytes": 1610,
+    "SHA256": "aa2468b75fe418aa6b4538383f43ae0ac2b9d135f2a44e023d53bdb1d79884fc"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2F564E0AB447_full.txt",
+    "Bytes": 3170,
+    "SHA256": "c49765c0bcf2d13e945530ff4ebbc4ca4bb5d8074915add85cf1c594490cc8ca"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2F564E0AB447_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2FF6EFB4A4F8_content.txt",
+    "Bytes": 5115,
+    "SHA256": "8eceae5fd7b5547318621175d9a67bc82c302ed981288d4a785ee225baca05d5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2FF6EFB4A4F8_full.txt",
+    "Bytes": 12284,
+    "SHA256": "271fb794abea62f825d7cbedde29ceb07d1df2663f4ddf710a23b6aa12595d76"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-2FF6EFB4A4F8_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-30A7D32364BF_content.txt",
+    "Bytes": 7257,
+    "SHA256": "b8475621045d41c0a10f7117560f24ec7fff25d35e9de817796b5284bfe6fcd5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-30A7D32364BF_full.txt",
+    "Bytes": 10526,
+    "SHA256": "538ed6ae98557216b7f79a5ad35a8abb65f790c82e7ee4551d01752901d6267c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-30A7D32364BF_tables.json",
+    "Bytes": 978,
+    "SHA256": "15a415024ac4d8e903b79b8a1dd904f3f487c400b619c4edb1a5e827ab0ea76e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-31C60C8AE093_content.txt",
+    "Bytes": 4790,
+    "SHA256": "f2d1b45c255721b9cbecb4c076e880569317bd83ebba2bb854fbc12dbf81afab"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-31C60C8AE093_full.txt",
+    "Bytes": 4850,
+    "SHA256": "b310c3057c274065080251dc684d4cc74f3af2dd2c415db5e27e88a376bf6f13"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-31C60C8AE093_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3282151688A1_content.txt",
+    "Bytes": 32747,
+    "SHA256": "1f59db7d730b1c22ba05c7aa4976d8cf48c377de71763c6dd929135971147baa"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3282151688A1_full.txt",
+    "Bytes": 34739,
+    "SHA256": "f6c8defacda41928a7889d0145894ee51e3d4abdd972e334c9c29e98ed020294"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3282151688A1_tables.json",
+    "Bytes": 2269,
+    "SHA256": "3b18561e38be2af137df1aa2d76cc9ae8869cd6f9787248e9548bc7a2c6ec422"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-35DD84F0F423_content.txt",
+    "Bytes": 185,
+    "SHA256": "ddd9f718b0aeae7d4fb200c7b7aa59581a50c97a99f83c7efe82cbe1e66226d3"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-35DD84F0F423_full.txt",
+    "Bytes": 2939,
+    "SHA256": "513e4ff70f78adf0fd0581f38ffc8dc8c09d5737b7b6905981b2101c40bfda1e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-35DD84F0F423_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3998FEBA6363_content.txt",
+    "Bytes": 3718,
+    "SHA256": "2dc3471e992e6e6acfdefb918289b3dc7a26a98aa2e3170ddf652ac17288a614"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3998FEBA6363_full.txt",
+    "Bytes": 3718,
+    "SHA256": "b2f4c9953d286e9b48fb500a11158d497d752fda69a4eb62e8a7ce70045e7281"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3998FEBA6363_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3A06D7E739F4_content.txt",
+    "Bytes": 4322,
+    "SHA256": "2631ce98918a605bec743b47b8d9c892d75050338d2661375fd4fb1e497b005c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3A06D7E739F4_full.txt",
+    "Bytes": 11502,
+    "SHA256": "762ae655d95756c4fc9f807516d0dea4a918d58c85f725f2ec05c4b062045d5c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3A06D7E739F4_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3A5830025DCE_content.txt",
+    "Bytes": 4216,
+    "SHA256": "51bee343ba53aacaa1e2fcbb0933043eed653db28dfb0171ba1be190b5b79399"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3A5830025DCE_full.txt",
+    "Bytes": 9475,
+    "SHA256": "1843b4ac924973d51e688afaca6ffe100b5d6ffc51c085d6d4345573b953d84b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3A5830025DCE_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3A8EA80AE093_content.txt",
+    "Bytes": 3172,
+    "SHA256": "58279ad39f706f98bc565362b74fb9569f6f2cc2dd80c8d852d0a6aa6fbcc470"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3A8EA80AE093_full.txt",
+    "Bytes": 6088,
+    "SHA256": "b07134435fe3f2bd5989697f62ed0b06b56b02747ae3b74d37d3cb08dbc4363c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3A8EA80AE093_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3AAD4AFEC5F2_content.txt",
+    "Bytes": 14426,
+    "SHA256": "0771c4527559baa6149e4cf17b23da91bf05fb04ea3e1660534971a73669d823"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3AAD4AFEC5F2_full.txt",
+    "Bytes": 16425,
+    "SHA256": "ad9662eb910e054cf40ba8307c5a177bd5f4cc39028202780c134321ae92d55a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3AAD4AFEC5F2_tables.json",
+    "Bytes": 1233,
+    "SHA256": "c03942444fd95f63e7ca238c940ab2776188eded9b099b25f7a1e50d4efce0da"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3BDAD5D755A8_content.txt",
+    "Bytes": 1784,
+    "SHA256": "a85012620a56f281b86962c76ef54290b83baafc24ecd3c110cd8a4e59b50126"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3BDAD5D755A8_full.txt",
+    "Bytes": 6435,
+    "SHA256": "ef0a0aaf8620c67da5ebf848c3576022cc8a2e56236f121a18fa29b192818d05"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3BDAD5D755A8_tables.json",
+    "Bytes": 1353,
+    "SHA256": "0e29aea6e4992d8c5ee539d83874fdd5c0a9802f8eb2e25a5ff210eefa97bbbc"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3CC614FEF5EF_content.txt",
+    "Bytes": 31296,
+    "SHA256": "28bf991a5bdf94c6309f0f0199c2d30b3f01ba71b5e5077d7995eae38e56937f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3CC614FEF5EF_full.txt",
+    "Bytes": 42931,
+    "SHA256": "5106f2833d3697fab8539952efcdecd48be19ac32320451c033278f96ca52f91"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3CC614FEF5EF_tables.json",
+    "Bytes": 1032,
+    "SHA256": "9dd71f898726e0c78d047078ff40e5d479cfcc055ee239a2d5638c3fd77c12e9"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-42C1E9CA796A_content.txt",
+    "Bytes": 9056,
+    "SHA256": "f9ebeb4ed4535c72bd53f3085712ec6593c645d4f0f242dadd26367cec1304dc"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-42C1E9CA796A_full.txt",
+    "Bytes": 20671,
+    "SHA256": "b0e1fde7bed65fe51d25aaf94562b4e91bee3ec3682df5a194ac9d26a64bae58"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-42C1E9CA796A_tables.json",
+    "Bytes": 484,
+    "SHA256": "737292f06c05feab334b171d30cb5b3652007ade30d0e622ad8d29d26e9d78be"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-43456E6EB4B4_content.txt",
+    "Bytes": 2769,
+    "SHA256": "878c3b1578bd694875b8e4bb2c5c713145505eccceee77b0e4bd3c1cf15013db"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-43456E6EB4B4_full.txt",
+    "Bytes": 8524,
+    "SHA256": "03c5dcc7563b451b0180660f0823686fca77e121feffe020c07d69e5fc63611b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-43456E6EB4B4_tables.json",
+    "Bytes": 1274,
+    "SHA256": "65d462d8983ad261e087373e94c60edf62f90d71675f1743576c61e6b7ac8138"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-4620817ADA0F_content.txt",
+    "Bytes": 0,
+    "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-4620817ADA0F_full.txt",
+    "Bytes": 0,
+    "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-4620817ADA0F_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-46C80C48D6D4_content.txt",
+    "Bytes": 1648,
+    "SHA256": "8e90872e1964e98e7a1c5d47adf0f0b5ace6d1caf4cd291dce7c0e92d88b13d5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-46C80C48D6D4_full.txt",
+    "Bytes": 13175,
+    "SHA256": "9692a29886668a19c79e579fcf3f0f6dbc361644d836595aea69620fa936840f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-46C80C48D6D4_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-4C2C5EBCC2A9_content.txt",
+    "Bytes": 742,
+    "SHA256": "9d367b2fbd656e29262c7e3768d791c0878a8e0e8b684a377416730ece9485aa"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-4C2C5EBCC2A9_full.txt",
+    "Bytes": 25886,
+    "SHA256": "9e6c83d9dd1eb93eb7b39f295aa504ef6ec21f4bf510bebfe7044187ca229187"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-4C2C5EBCC2A9_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-4C477D5E5C45_content.txt",
+    "Bytes": 3722,
+    "SHA256": "b306bba85253ccac1bf90ab4948a8ee2ddb82c4fe57d08dd2e979e87b17af11d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-4C477D5E5C45_full.txt",
+    "Bytes": 9115,
+    "SHA256": "df9bd996ee8c86780e74ae5bd497939dd2e76a06cceef4a2747e57d513b014e1"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-4C477D5E5C45_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-4E9B91733285_content.txt",
+    "Bytes": 4099,
+    "SHA256": "b33359b0c7e3900629897864153685465afe82715d2941ae0245b8959722a70d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-4E9B91733285_full.txt",
+    "Bytes": 4140,
+    "SHA256": "c5e041883ec1b9422d19073b3c55e7a27b343ee9ad1811f3c83efd1bb37924e0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-4E9B91733285_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-50688628E7A4_content.txt",
+    "Bytes": 4826,
+    "SHA256": "d822e482e09592ed6e5112339c4955551d5fcbd70aac7aee5d8ff7626649b382"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-50688628E7A4_full.txt",
+    "Bytes": 4917,
+    "SHA256": "64f0e657ea007ca715be39f2d6d319c366ad24917daa04176bb9f7af9bb82ea7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-50688628E7A4_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-516CC2DAECA9_content.txt",
+    "Bytes": 5465,
+    "SHA256": "cf39c54c3553157cd68735f4f594096cc4653783775f76236bf8beaacf871d94"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-516CC2DAECA9_full.txt",
+    "Bytes": 12631,
+    "SHA256": "42118fa43b2c8d621aabbe029d22dc1a8f61969f7a236f74209ba872803805eb"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-516CC2DAECA9_tables.json",
+    "Bytes": 427,
+    "SHA256": "04429fe012008ef685c8e0794fea1a02c486f717d36370ceb648d9d77e91c41a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-517F71FB0916_content.txt",
+    "Bytes": 16914,
+    "SHA256": "6aafc4e22046b49004eb2b9b4753a1a41f619850e9e5ec737478e79d8adfb102"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-517F71FB0916_full.txt",
+    "Bytes": 22209,
+    "SHA256": "d146e6e7a780b98964e3dc1f3333bc5d110a9702d31baea90cd46fbb8df92eee"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-517F71FB0916_tables.json",
+    "Bytes": 6263,
+    "SHA256": "6a8e970e7740a97d24ce76518e4bbc012dba445c49b772b7c2054aab80b7f7d7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-521D5FD75835_content.txt",
+    "Bytes": 1124,
+    "SHA256": "e305531937489a4f431f62c7ad6fbbdf274e450812ca140a11ce3c2f8712a97b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-521D5FD75835_full.txt",
+    "Bytes": 6428,
+    "SHA256": "36ba8db738cf5799b905e748b638fe97e0757650df9fbd89515fb62cbcaaa069"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-521D5FD75835_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-530274A718DC_content.txt",
+    "Bytes": 6259,
+    "SHA256": "add8f488deb64259cd0c5094f0f9a097cf987c06b1dbbec03ff5effd0baaa001"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-530274A718DC_full.txt",
+    "Bytes": 13424,
+    "SHA256": "4d510f894e42ba355f57b732eba33d8f7b5858e3aacc176d4ec3d224f8c7d073"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-530274A718DC_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-55B58B85F936_content.txt",
+    "Bytes": 5150,
+    "SHA256": "366b780ecf0d0f8c64b34beac09ed3a6e408f042a6c31b74a31edbedf066c8b5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-55B58B85F936_full.txt",
+    "Bytes": 12271,
+    "SHA256": "e0da4a421971b44a780804d667feb5c4a16765b7633d55d51029f69a23d8f6e9"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-55B58B85F936_tables.json",
+    "Bytes": 5497,
+    "SHA256": "3fc4879becfa5b44fdcc565cdf16ecc5160626490886cfe61af3f1680e6e667d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-56EFF6F53616_content.txt",
+    "Bytes": 5881,
+    "SHA256": "4e158905b04a11b9a1c5d9ae23cc95a6311bffc7deaeb2f3b376dbcb07a60df1"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-56EFF6F53616_full.txt",
+    "Bytes": 5944,
+    "SHA256": "4e98317e2333efd1916c7159335b4103979ccf40099a87e53ba1f68ffe025411"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-56EFF6F53616_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-595D9275F675_content.txt",
+    "Bytes": 1162,
+    "SHA256": "63776f152d8d69d1b06112b49db4d4e91374ec156a01ffae11f3de522bb8d206"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-595D9275F675_full.txt",
+    "Bytes": 8154,
+    "SHA256": "91faa2bd7cd3ab3dc03fedd8c336c7682ca5142b902d8607760a6712fc2100b5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-595D9275F675_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-5A66C51FBE11_content.txt",
+    "Bytes": 2200,
+    "SHA256": "0d0acdc7cce173240c11a575d2c8db72c0f07014d3f6ae544bc79bfb0ee2c5c0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-5A66C51FBE11_full.txt",
+    "Bytes": 2277,
+    "SHA256": "6128a1162139ec53334340bfa682fd21ab344d9d4ed0ab3032e299606431123a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-5A66C51FBE11_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-5ADA19875201_content.txt",
+    "Bytes": 4556,
+    "SHA256": "1d258faa11d9eb10fab21b5d7df98c20d35a792764ef1c66a4e1a5f8594d9486"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-5ADA19875201_full.txt",
+    "Bytes": 9814,
+    "SHA256": "0c3cc1df2fe0d1be5e10fe57714c79e190b08275de66e0994c4856b6571ef2b7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-5ADA19875201_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-5D066048142D_content.txt",
+    "Bytes": 5129,
+    "SHA256": "b2e47665a8636ca9d39f4152ee95830820fef39091b4d648a9e5e6f8610ade29"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-5D066048142D_full.txt",
+    "Bytes": 12210,
+    "SHA256": "b1b69b4ab2b40cb55bb14b766a9792b9a2a54d607b937d2c28efd596d749a875"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-5D066048142D_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-5E7E673EC884_content.txt",
+    "Bytes": 3639,
+    "SHA256": "5ac78fd3f3d6f82b0d9153ba687285c2dcf35ae1cb0600c00df00b4620bfb0e5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-5E7E673EC884_full.txt",
+    "Bytes": 10720,
+    "SHA256": "8e2fcdf8d011bc3f0d5a4613bb01dc09756ad3e429abf6cefbe6565dfcb84bea"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-5E7E673EC884_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-60A302455CC0_content.txt",
+    "Bytes": 2041,
+    "SHA256": "5e9d8863f950070920cb241d35378d722092236651725520427b985337cd5446"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-60A302455CC0_full.txt",
+    "Bytes": 3606,
+    "SHA256": "09c7db9d376b90c5aa4c58c74361d73290d596860459b3c68c51977a8c4120b0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-60A302455CC0_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6228FB00702B_content.txt",
+    "Bytes": 2012,
+    "SHA256": "255c8d202c50ad3f4f1ec8ff63a3935d096510fc9c85724a2d728f702a9bd0bf"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6228FB00702B_full.txt",
+    "Bytes": 3584,
+    "SHA256": "6e1f23acf5de690b381d7d5aa0ba7dfd1ce896703be5f72ad575dc893d0267e0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6228FB00702B_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-625A4C5C7D04_content.txt",
+    "Bytes": 2612,
+    "SHA256": "f0f42fae0c2c92c14f92d8627a3a3aa564515283f006118fb9a9f585c14a1f61"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-625A4C5C7D04_full.txt",
+    "Bytes": 2706,
+    "SHA256": "b17871c7491244529082bdf29c12ce16e76b4938029a99e0d04aac4ce288023e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-625A4C5C7D04_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-62F84A1EFA47_content.txt",
+    "Bytes": 1528,
+    "SHA256": "b82fae07ff0ae966c30bcc3eb1ebbbdbfae256a7a43e5de369c02f29fc1ea450"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-62F84A1EFA47_full.txt",
+    "Bytes": 3092,
+    "SHA256": "2f7d522dbdb6169c8233281bb5390d186560e16ebdfe8dd039e3fbce4f45c93f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-62F84A1EFA47_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-647551E88213_content.txt",
+    "Bytes": 3557,
+    "SHA256": "68938363a825e2263ac77b3f26615cb4e5f1b158dd1d32ca4956a1c46edce462"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-647551E88213_full.txt",
+    "Bytes": 15130,
+    "SHA256": "a49d4ce24ce9345789b191df3da08156321412a657d98acddce2a7d0f2f56d3c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-647551E88213_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-64B2BC752B4A_content.txt",
+    "Bytes": 2342,
+    "SHA256": "a6c74fd494781b3902d6d2c15be43558c573b6f574b0ef2d582ca5027b92648b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-64B2BC752B4A_embedded.json",
+    "Bytes": 132996,
+    "SHA256": "e2359d989ade6b9336d5a2a52539e62965049f6a1f48e4ef20303b58e7e3f8d3"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-64B2BC752B4A_full.txt",
+    "Bytes": 2424,
+    "SHA256": "c56040a9cf1811d7d9268d929ecd0bcdb0db0298141a6a4082639115b7ae0290"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-64B2BC752B4A_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6B92330CF217_content.txt",
+    "Bytes": 8357,
+    "SHA256": "c9c45f5d4c0093f053fe825c85d051f56751fe89a6991ee6c0f03dea3759ca44"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6B92330CF217_full.txt",
+    "Bytes": 19964,
+    "SHA256": "b3e22a956897c6a5d910f3d97eb5e95728f31991c327b1159e49fbffa96d46d7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6B92330CF217_tables.json",
+    "Bytes": 931,
+    "SHA256": "f089856801443a2fc0713b05e476ea4480253a554f6d7895f49d6edbe0519db0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6CC1B45C63DA_content.txt",
+    "Bytes": 80583,
+    "SHA256": "92e66e4e3a51cc24b648cf38d6bfb27665f5d9c403e693113e380e2bd72d754a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6CC1B45C63DA_full.txt",
+    "Bytes": 85989,
+    "SHA256": "b85a8056b6d8afcd7e33aaf2af2915d59013b3b2c8191ffe3cd6f6e221249a96"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6CC1B45C63DA_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6DFC68A0F8E2_content.txt",
+    "Bytes": 954,
+    "SHA256": "63a282bdf13256b527a246879ec47e390d7aa150328b5649c5c244e6c7f9c92a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6DFC68A0F8E2_full.txt",
+    "Bytes": 2875,
+    "SHA256": "0114fe968982d57c3b0eb9a30a2f6b448edac1d38c7a9b571b60f1cf741fbc90"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6DFC68A0F8E2_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6FB55E81A794_pages.json",
+    "Bytes": 11793,
+    "SHA256": "72c7f13dc87b7a546b2a1be351c95ea23d8dd8af6249516ae1a4cade8aa2acd7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6FB55E81A794_pdf.txt",
+    "Bytes": 5564,
+    "SHA256": "40bdf63792332e31ba49eb8e23f53d88af9707312179ddaf37c88523d712714c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6FCE0301CA01_content.txt",
+    "Bytes": 15034,
+    "SHA256": "54e5fa860baadcb798b4b45e21e06354b42f4aec9e0cb76ec9b51d537e612dd2"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6FCE0301CA01_full.txt",
+    "Bytes": 15659,
+    "SHA256": "079c976d25c532d0c9aa53c9880f5008a64275b38a4502729a2c068a17fe453b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-6FCE0301CA01_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-71A63F218F92_content.txt",
+    "Bytes": 574,
+    "SHA256": "6e87e103d45065478464bde57900f7304753cb2879dcbed3463fa4b36e25ca92"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-71A63F218F92_full.txt",
+    "Bytes": 574,
+    "SHA256": "6820656c1e09d9973c3b6ad12d0ae126a9a0b856d4a399e715c191fb0f787171"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-71A63F218F92_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-73C6AFD0D91A_content.txt",
+    "Bytes": 7321,
+    "SHA256": "2bc9a7a2fd7ab2e05d5a235eded6f33a8e165ef94cd09a158b6bc6deaba18d80"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-73C6AFD0D91A_full.txt",
+    "Bytes": 9341,
+    "SHA256": "3d095d72df98eb55c536edbc96e0feaf2593b68fbefa1de66c50a247a489ea78"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-73C6AFD0D91A_tables.json",
+    "Bytes": 8079,
+    "SHA256": "64d9b5d2b1685fc9b21d90b6628422ad180c93a01e2f4fe4f5446f666b6c8ca6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-75AD03DE8512_content.txt",
+    "Bytes": 6466,
+    "SHA256": "56d0d41a96777f995effd71872952ff8c2bc1312072a1ca5ea18a015ec3bc0f9"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-75AD03DE8512_full.txt",
+    "Bytes": 13628,
+    "SHA256": "1a01f2ab1980a4a91b453e78d823811be8acd6532c10e8149173b920debb4381"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-75AD03DE8512_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-78E09DAC401A_content.txt",
+    "Bytes": 15576,
+    "SHA256": "da2be921cea5a4c4c658bbe97da4f358b9bda99165cea6acb86ac903a0d10442"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-78E09DAC401A_full.txt",
+    "Bytes": 18186,
+    "SHA256": "cd20d6b1a02fab448a9b4a0c4b60667534ed8b414733636fb1e78977d2c66675"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-78E09DAC401A_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7AD3E4F5FE8E_content.txt",
+    "Bytes": 2525,
+    "SHA256": "dff2e16025f3fdff1f0246b82deb3bbaadacce9f56495377b04303a6fc15aac4"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7AD3E4F5FE8E_full.txt",
+    "Bytes": 2619,
+    "SHA256": "413b7d2c9786c71ffb622bb4bb6d9d06b15034e473534b26c1508ffb90a195b5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7AD3E4F5FE8E_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7B604ACFD024_content.txt",
+    "Bytes": 7249,
+    "SHA256": "cb1863f310df2922f8aa28ab8511ec5d0238285622aee1e3f6f0db6df0c582a0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7B604ACFD024_full.txt",
+    "Bytes": 7873,
+    "SHA256": "deb28281cbd39a5ecdf6ca4e73905b8ec44f6e30617adaf797acad5a857cee32"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7B604ACFD024_tables.json",
+    "Bytes": 1062,
+    "SHA256": "605604f4cdd6fbcec618629e4e228dbd1fc7984fe8e572f81723466f44600128"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7DDA7EA71805_content.txt",
+    "Bytes": 2831,
+    "SHA256": "5bb40572f10f4d1f86ba71916fff1430507827e5f1c44cb6697ad72e647c8241"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7DDA7EA71805_full.txt",
+    "Bytes": 2921,
+    "SHA256": "305eae34fa93d4b8b036194ccc78919e22067dc06c1d64f000a901f1dc1fe8a0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7DDA7EA71805_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7E5DC49EDA4A_content.txt",
+    "Bytes": 1716,
+    "SHA256": "532b0048472ff8305f737d64a498a6f38bcc979a9504d93d25b406d566b8dee0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7E5DC49EDA4A_full.txt",
+    "Bytes": 8806,
+    "SHA256": "125c84be9f9cf34d5113b33b0f10829340904b1b54fbf2df892caba35b8af3e6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7E5DC49EDA4A_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7F142437F2A5_content.txt",
+    "Bytes": 2172,
+    "SHA256": "0cfac4f6ce5cde7d2b94cfd13ee1e64a4373542b3fa275b96e0e3d8b57dfb262"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7F142437F2A5_full.txt",
+    "Bytes": 2172,
+    "SHA256": "6c2100e636251cf1e4e36921602cab18ce5166d11f150a72b958139837007286"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-7F142437F2A5_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-81EBEAEE2091_content.txt",
+    "Bytes": 10061,
+    "SHA256": "7627e3f5fd5848fec29908ae9121e2820ffe21a1b77c70972370a0a69d4e19ee"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-81EBEAEE2091_full.txt",
+    "Bytes": 21699,
+    "SHA256": "e9390f4c7f926e3e4b82bbeda057bddf52a9f0d4c24823decdc60946472e246a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-81EBEAEE2091_tables.json",
+    "Bytes": 5728,
+    "SHA256": "d7025581658fa6aa3ed530e4ba37c3c2352e82895bca3a25d182f4e4c3228d6c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-82541C23F933_content.txt",
+    "Bytes": 4254,
+    "SHA256": "86b07b42808f2b8a73e5357f887978c4a57aff6906514875ac63ef472493e9af"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-82541C23F933_full.txt",
+    "Bytes": 6864,
+    "SHA256": "8c2a1bbf65ab070f2c58c2a99677f9eb2b87f90ff39b699e062c699904f30d02"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-82541C23F933_tables.json",
+    "Bytes": 486,
+    "SHA256": "76998074759bcaa1df69654c1777bbf002a60d56da4fb87ae5e2fb108a6267e3"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-82987B5CA841_content.txt",
+    "Bytes": 3954,
+    "SHA256": "637e1a1461aab924bab7726c2974ede85b2eaee6c0eb26833b95dca5ff553834"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-82987B5CA841_full.txt",
+    "Bytes": 11089,
+    "SHA256": "a58d5b3c66d2e1c394814a5c76779736bae4ac5e610b19033430db2212de90c8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-82987B5CA841_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-82AD3F1E5225_content.txt",
+    "Bytes": 3779,
+    "SHA256": "538040e3db09134b398e63ee572d932d9a6697217b2b85b139e61f064f4afaad"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-82AD3F1E5225_full.txt",
+    "Bytes": 10949,
+    "SHA256": "8954040dd89d49308d5b51f474b910192dc3979402c818bc0f3085e61e00ccfc"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-82AD3F1E5225_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-84B7E65C1F12_content.txt",
+    "Bytes": 2306,
+    "SHA256": "effb90784c197b3c748d3c9b31d093115d413fef9da64280a901b48063f3d04e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-84B7E65C1F12_full.txt",
+    "Bytes": 2306,
+    "SHA256": "8e1da1f10d535d037fb32d4302e591836fd0b97456b6c44122cd7a0b13532907"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-84B7E65C1F12_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8787795A1536_content.txt",
+    "Bytes": 18845,
+    "SHA256": "6c592066205de0290db7151a91943fd14391d4a76379c1c372e1b8669d227eb1"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8787795A1536_full.txt",
+    "Bytes": 21824,
+    "SHA256": "af815940ab6ee1675a5b245ee924120a4dd02f87c4c085257a2d50fd52a8c7a7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8787795A1536_tables.json",
+    "Bytes": 2350,
+    "SHA256": "e622559c1d15f36dfe12c5f867f09a3abddfe2123cf1bbb9bb3de54238d9477e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8997336E9DD7_content.txt",
+    "Bytes": 6135,
+    "SHA256": "461d11f99fcac6fce94cc15279775f7814270f9a3c55841acd3638306c33087b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8997336E9DD7_full.txt",
+    "Bytes": 17749,
+    "SHA256": "330ae312addef11122856946b2bf4114298cb1a128f48323c48d8a578cdb6fc7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8997336E9DD7_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8BE88D591A28_content.txt",
+    "Bytes": 2288,
+    "SHA256": "9f39273e78fb2041710cdcce641389675428d0fb3f64b8f965ac191ecefacf77"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8BE88D591A28_full.txt",
+    "Bytes": 3301,
+    "SHA256": "b872ef76e9b58949f978ee2fd8cfcacdd0ae34e066845374aa3aab87ae1ed61c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8BE88D591A28_tables.json",
+    "Bytes": 1239,
+    "SHA256": "ce2a049c0d497a8ede66e566d9199766d74fb13acdef81bcae30599081bcc43e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8C59773B54C4_content.txt",
+    "Bytes": 7442,
+    "SHA256": "afea96b3ad2f1a85dfa90491be7bfdf232501e2f3353873339baf31591610b62"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8C59773B54C4_full.txt",
+    "Bytes": 14605,
+    "SHA256": "f31777b9759ab24b5426b6d74fac9e3addcee0cd896ef23f4be5873430911d17"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8C59773B54C4_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8E7EBDD5B7CF_content.txt",
+    "Bytes": 4421,
+    "SHA256": "86ea5a7cd17fd2d621fdf85fe594fc2eed9195a6e88a7c98d74ce3b297b27c9c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8E7EBDD5B7CF_full.txt",
+    "Bytes": 4421,
+    "SHA256": "fa8c0c09f0663084f3d89f29f2c7cd1f81877c5d3652f9abc8b5ce7fe82317f6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-8E7EBDD5B7CF_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-900E7EEBA4E8_content.txt",
+    "Bytes": 5024,
+    "SHA256": "60f02442204c58e0b4b719174e0ce100cc41735144e960c4f177a125d6566700"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-900E7EEBA4E8_full.txt",
+    "Bytes": 6003,
+    "SHA256": "815bbdfdf7b8108825e26284357f34aa6fba3b307c116122bbe9d8d253a2ae37"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-900E7EEBA4E8_tables.json",
+    "Bytes": 4485,
+    "SHA256": "93415f8fce7383b6d4064f9a9687dc7b4df42199fa61cdec991a25d042d45329"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-906015F94F58_pages.json",
+    "Bytes": 21991,
+    "SHA256": "795987aedfefd5b1701eaaf4672e14e10adede4524e7b24922be7a093aa378f8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-906015F94F58_pdf.txt",
+    "Bytes": 8992,
+    "SHA256": "c9bb5ce994e140076e1b67b2268b3b0eb49643aa3252c1acecc0982b76af4eb3"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-90BD1E48C898_content.txt",
+    "Bytes": 7116,
+    "SHA256": "7003dc7d6d6133991fd46c20b442b5563bf9ac2e82f009684f5d8dca2431c14f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-90BD1E48C898_full.txt",
+    "Bytes": 7174,
+    "SHA256": "6ab627ecd110bcc4275ef2c892342b5978b0fb204c4ffcb0f4552e87fd9b4d39"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-90BD1E48C898_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-93210C9E0BC8_content.txt",
+    "Bytes": 1876,
+    "SHA256": "63452deedb1746a076b54d31fafe8b40e6f2bd8bd101bdd5de4d0326cbba8b99"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-93210C9E0BC8_full.txt",
+    "Bytes": 3441,
+    "SHA256": "464b77eb71df2fcc03153329311e2fc5155345e6981709b12aed4402077c585f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-93210C9E0BC8_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-933726C33B8C_content.txt",
+    "Bytes": 1784,
+    "SHA256": "f5d996b19be44a26fcecc14f38b7dc9ec0537592bf04c830f03af2543c677532"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-933726C33B8C_full.txt",
+    "Bytes": 1784,
+    "SHA256": "db4d125b8f580126b6907309bdb99c7324a796dde420b52eafd27f322dff6293"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-933726C33B8C_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-93E29020C72A_content.txt",
+    "Bytes": 3351,
+    "SHA256": "3ce42713c27c8ace44f5e1ac10fbddb138fab25e8e49ce5a98c5947c0efebce7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-93E29020C72A_full.txt",
+    "Bytes": 4405,
+    "SHA256": "fac0114fbb1c6016f76d322ef0e731bef5aec9f849365dbe4a6dc15e4249cb06"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-93E29020C72A_tables.json",
+    "Bytes": 547,
+    "SHA256": "af2a9302de2bf83180be03a3e62e7baff51794b314f58be75959ef19233dd17c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-96064CB2653F_content.txt",
+    "Bytes": 26427,
+    "SHA256": "eb5092e0e746c1da08f0253b5eb468efec988ace1436e21d1f627b72557be04f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-96064CB2653F_full.txt",
+    "Bytes": 38038,
+    "SHA256": "89b26ee69b426b75d00fa20d8d4ec60f2d968e7cde4a54a6981ee96473c9393d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-96064CB2653F_tables.json",
+    "Bytes": 1084,
+    "SHA256": "81a007da636c0d9c4f49fa7eec9311fc19f9e5e47358e84060e5d40e3c16df56"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-97CFF2B3DCF4_content.txt",
+    "Bytes": 4531,
+    "SHA256": "0badacbbe2bbb3dab9a88e07a25f9aebc7a562864506ea9ac8c79af130ec7b6d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-97CFF2B3DCF4_full.txt",
+    "Bytes": 9771,
+    "SHA256": "01de062d3fb4fc5c9b71697511df3b5c985bb4c09a4576f266cf2bc9f153bd95"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-97CFF2B3DCF4_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-97F258284CB8_content.txt",
+    "Bytes": 2649,
+    "SHA256": "49c0fee7a252e6374dd0d265b4d5e098a0095ebee3fb832b608dd5f69c66dc2d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-97F258284CB8_full.txt",
+    "Bytes": 9690,
+    "SHA256": "825fd81aabc26ee043683610ffee256cfa062c1f1d85acbf3100eed27c026485"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-97F258284CB8_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9A35F9E84BE7_content.txt",
+    "Bytes": 4126,
+    "SHA256": "76d96ce0bccb84889cc3e62b431d8f024ece36f6aa762f2e6ab5f88b4b60a79d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9A35F9E84BE7_full.txt",
+    "Bytes": 11204,
+    "SHA256": "9ae70f31e6e3bed0c9eab3c442e4dde146306ac4aa5186d1e72f5055d68e72f4"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9A35F9E84BE7_tables.json",
+    "Bytes": 1194,
+    "SHA256": "df09b6e82690b24d228268818483c8771a92761a78c112cfec88408cb6b26e73"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9A3D7436D399_content.txt",
+    "Bytes": 5425,
+    "SHA256": "14d48a755f6fb3572210788c81840fa5769a80d8f0ca27f3f60be34cc12b3498"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9A3D7436D399_full.txt",
+    "Bytes": 5425,
+    "SHA256": "323fa9f9739507685584ce0e10d6bf1a43420e61e62a4a76e4f8772255de5be0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9A3D7436D399_tables.json",
+    "Bytes": 1749,
+    "SHA256": "b628060d84691be268d43ab39ee73087eb4c358e243a3a61e933358138d79095"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9BB7D2B30C71_content.txt",
+    "Bytes": 1523,
+    "SHA256": "e1479433afe9864ac7dfb64ffe92a4ef03f0a87e1db1ee6ee38693778b122141"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9BB7D2B30C71_full.txt",
+    "Bytes": 8614,
+    "SHA256": "acea2791521c3459b481fde15198973617b91aa2bb168332417801bf9c131b3e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9BB7D2B30C71_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9DFA8FF3BC9C_content.txt",
+    "Bytes": 1745,
+    "SHA256": "877adb4fa1d2612901720b5ce715889e5d54970a3986f0b223f50232bf492f17"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9DFA8FF3BC9C_full.txt",
+    "Bytes": 3312,
+    "SHA256": "63455937061d457e5ed5254fff2f17adf8646a05cb68273e51ce0aa69d1cffec"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9DFA8FF3BC9C_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9F9651638FDF_content.txt",
+    "Bytes": 834,
+    "SHA256": "0b2e10d4c6bccc472c240b940efe7b9cab1dd8eac16ff85ba62c1e3ed2cadcee"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9F9651638FDF_full.txt",
+    "Bytes": 1438,
+    "SHA256": "4c7b8612561e21d0caca620ef55f2c8d376401cb4814198c53695ece9cad9409"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9F9651638FDF_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9FF886CDAE40_content.txt",
+    "Bytes": 2416,
+    "SHA256": "d052a1b68dfdcc3c847486733b6aa7d11c7d9937bebc41beae65b3c941623251"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9FF886CDAE40_full.txt",
+    "Bytes": 5467,
+    "SHA256": "1d886b250f35b7cbc159cd804e64b966426638e082134dc1b81f9183f78ba1a8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-9FF886CDAE40_tables.json",
+    "Bytes": 1107,
+    "SHA256": "98b7e99dc9befabefdce60c41a91cc0f0005b09a28ada482864b4fb419debfd4"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A01E4CB86CBF_content.txt",
+    "Bytes": 12470,
+    "SHA256": "4df7b3bc9f8767aeb548f037aad9284a07c148bc72966729025bb955c400000d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A01E4CB86CBF_full.txt",
+    "Bytes": 19584,
+    "SHA256": "115bb991eb3c95f89092d06425fce6a239444361cf6c7d15f0f88ac9406e7561"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A01E4CB86CBF_tables.json",
+    "Bytes": 11294,
+    "SHA256": "0e05b9bf681f3e43d8cc4d9973d5c99ce62e11719e6ca67eb324a0a211704624"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A2BCC0D9EAB7_content.txt",
+    "Bytes": 2395,
+    "SHA256": "7cc0f12c90bc9f8948c3301c32adfb9f20cb43469cda3b525d747cecb262d3ba"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A2BCC0D9EAB7_full.txt",
+    "Bytes": 9557,
+    "SHA256": "e64194e1a015d12bf27e6f81fb0eee05f9f9dae76b18011af86d6af5aeb76542"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A2BCC0D9EAB7_tables.json",
+    "Bytes": 885,
+    "SHA256": "962905d341fba631d05be71720409371d34978c64c1df15c0222cf2cb10af27b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A477BBA33B80_content.txt",
+    "Bytes": 6876,
+    "SHA256": "e5db0055d843fffb9c800ba5b10fd8500ae5be1c938eadded05169cf31c137d8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A477BBA33B80_full.txt",
+    "Bytes": 6876,
+    "SHA256": "c894e27d9c708a100011cc89b92761a706b7c78e11f424b29d7734135c819b8e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A477BBA33B80_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A5977D764193_pages.json",
+    "Bytes": 21101,
+    "SHA256": "5912c340b6e5176d5b2e307edddbac62fc891a5d2d70fa8d93f51107dfcfd30f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A5977D764193_pdf.txt",
+    "Bytes": 7307,
+    "SHA256": "e83788e3cc1bf91e241da2aca816f57d8c49c1fe068fcb90d45647f85a31e3f9"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A78C3790002A_content.txt",
+    "Bytes": 3532,
+    "SHA256": "2b15ecba8a0adc52ff0671138f4d874271c9e9b3f03f2cf70f28b303f06b2336"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A78C3790002A_full.txt",
+    "Bytes": 15146,
+    "SHA256": "e822f183f4bd85fab7ce9d93d58ab4f14c1216566779324c6f3b16a01a5bbef3"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A78C3790002A_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A96FA2F86C30_content.txt",
+    "Bytes": 9633,
+    "SHA256": "5d881d021bd563cc0d3c66a7bff7584e9efd3b377b2773e301ff24972adc570b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A96FA2F86C30_full.txt",
+    "Bytes": 12243,
+    "SHA256": "a474d69906e0255b5b8100e04b1c3d5e129387a36727a23403ba953ef93b5d69"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A96FA2F86C30_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A99B1A196B87_content.txt",
+    "Bytes": 37,
+    "SHA256": "143d5135de8911397b8f8a1ba611cede025c1824436ccbacc6d7cd8415f915d7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A99B1A196B87_full.txt",
+    "Bytes": 1041,
+    "SHA256": "d9c81903551f88af23e684a5f21878d85b183cbe78b584e537479b061ddf9713"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A99B1A196B87_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A9A0E549949E_content.txt",
+    "Bytes": 13560,
+    "SHA256": "2717c4602211ed9ab0251e2a1f5d4fcb9cc8e7ceca40f6670e4fdbafe216e8a5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A9A0E549949E_full.txt",
+    "Bytes": 25172,
+    "SHA256": "fe2ccae84d09f7f7be9a46474d8f03cd529776a57754c3f260887a10eccda7d3"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-A9A0E549949E_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-AC01A87D3F2A_content.txt",
+    "Bytes": 6218,
+    "SHA256": "23c8f8ddd2bf29f684eea3cac9c5b460646d39fda37025e7ce58a4244436d719"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-AC01A87D3F2A_full.txt",
+    "Bytes": 6275,
+    "SHA256": "e5d8f6bfe5b13d88fb79d2f49fb8f5a7ca560709f72ce9f48c5725e432d3cecb"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-AC01A87D3F2A_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-ACA62E4FC1CC_content.txt",
+    "Bytes": 873,
+    "SHA256": "21c9b6ca52718ee802e3d0332695ed8b014dba6668418c46970841799a272c0d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-ACA62E4FC1CC_full.txt",
+    "Bytes": 7891,
+    "SHA256": "36122c64e09e343a1cff0eaec999dea7cebab56639f999ae53a8c0c81a51949d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-ACA62E4FC1CC_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-ACE2040465E5_content.txt",
+    "Bytes": 6907,
+    "SHA256": "e406fb4d1c4a4961ee37e9114fd6abcfc4f907f5b956bffd0017d0b03efc9cbe"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-ACE2040465E5_full.txt",
+    "Bytes": 14004,
+    "SHA256": "f2157ddbb167c3fcc823d595f9db17c05b54a799a35a39631b639fc6b21a088c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-ACE2040465E5_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-AEB12C220067_content.txt",
+    "Bytes": 6274,
+    "SHA256": "cae1d38e6c382dcc0d77da5c9977c55726e6d33554bc69bbfe4db924f77097c3"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-AEB12C220067_full.txt",
+    "Bytes": 13468,
+    "SHA256": "b1d34f2d7f024f78c741b36671a250ab27d9fb231a396a147bc29bc7b9e80278"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-AEB12C220067_tables.json",
+    "Bytes": 4615,
+    "SHA256": "862c853e5a6e8e4fce555ff641c980b5f7b5f8029253bb84a1a23f32f23c2c87"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B009D3F3397D_content.txt",
+    "Bytes": 4863,
+    "SHA256": "23fecec9537e52bb36ed209a0299c462634a19a7adf01f4a8450a405df1a0149"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B009D3F3397D_full.txt",
+    "Bytes": 11939,
+    "SHA256": "017ef1b789641842c2332e021efcaf45ccaa988b6534606713b616c91149fc8d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B009D3F3397D_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B1ED2386293F_content.txt",
+    "Bytes": 1546,
+    "SHA256": "9768577f040fe6665e4e7b90d65447b5cdace1b021658aa12316f1947eb22fa8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B1ED2386293F_full.txt",
+    "Bytes": 8661,
+    "SHA256": "a5b2bcac32f7fbc43f12790224dd503ba2941df3350c3f59d9e5b95d813eb3c0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B1ED2386293F_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B3F2F946A035_content.txt",
+    "Bytes": 5173,
+    "SHA256": "c28c1629b77c6eb5e93bf0560b71e00a2d2ee3840eb2b9c970b78d0b7059e838"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B3F2F946A035_full.txt",
+    "Bytes": 16716,
+    "SHA256": "e44f76b269b1a849454ac69d2dc8d3f5aa9d5cdbabd8c6fdbd7e225041e02a7f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B3F2F946A035_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B42675B37C81_pages.json",
+    "Bytes": 2232304,
+    "SHA256": "a7508f0e67da9651391a53280d25f8b945ff9be718f78ad78c2065fa9587a134"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B42675B37C81_pdf.txt",
+    "Bytes": 619683,
+    "SHA256": "e1cd10b00a5a7ee529879a6bb60a6955afd506423e03b66907ec18a4ef77bf21"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B49F95D9FA51_content.txt",
+    "Bytes": 6159,
+    "SHA256": "07ee99d32951db80ec8aa0cc063d60f3ce1665208bed3da0531c6b852b934ec7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B49F95D9FA51_full.txt",
+    "Bytes": 13324,
+    "SHA256": "091497a862f962556cfc3c0d1040b2df042cb37a5864be4c605a002aafff7df8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B49F95D9FA51_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B4FBC51BC495_content.txt",
+    "Bytes": 4747,
+    "SHA256": "6915d2bb989e44f21ec99bd4d9030041b49dd2fd3cd1d1bfdc5f22c513e3d3cf"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B4FBC51BC495_full.txt",
+    "Bytes": 4747,
+    "SHA256": "42345605a53b0dffe7e2be8ecabb48908301da9333f1b3d7464c770b97b84541"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B4FBC51BC495_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B5A1C7987ADD_content.txt",
+    "Bytes": 6626,
+    "SHA256": "301ff8430d5aa685cfb3efb30371b4f3429d8fe9835ca2ce1d13f5c859617b20"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B5A1C7987ADD_full.txt",
+    "Bytes": 18298,
+    "SHA256": "948a87fafbcc4fd2972386941cdbbe99412201211b4e840bb0e3d39bb2c3718d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B5A1C7987ADD_tables.json",
+    "Bytes": 3903,
+    "SHA256": "57d036a02dc1fd21f4fdec7b207a574cad0eef124829b9b668b984875f9c65bc"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B695AB238AE5_content.txt",
+    "Bytes": 4842,
+    "SHA256": "21b069ad3bc6bf754dbc941e109f2d4219d4db2acc35c7395855c2945aab085a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B695AB238AE5_full.txt",
+    "Bytes": 4925,
+    "SHA256": "0fd8eac6c184660d0a567c24a01b1aee724fbf9d970485378645b752cdebb070"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B695AB238AE5_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B83B6517FE6E_content.txt",
+    "Bytes": 6836,
+    "SHA256": "5cf0c96007e6798a9acf384df5d04f1e81019f82b348bd3c61cfc64cec537c6d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B83B6517FE6E_full.txt",
+    "Bytes": 6895,
+    "SHA256": "8618bac5e42c49a61595024495ae2beb598ec2fb3e6aee84f3bffba95cac475c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B83B6517FE6E_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B85E99327659_content.txt",
+    "Bytes": 10580,
+    "SHA256": "1844345f3b7a798fde6ca9217b41d2947e0963e8cd173bad00f19ed4f762b0ee"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B85E99327659_full.txt",
+    "Bytes": 16024,
+    "SHA256": "a69296c42cd1f53934ea366dc2d3b7f1381a81392eb25a6deb3715f0154ef57a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B85E99327659_tables.json",
+    "Bytes": 13955,
+    "SHA256": "847129a546fd486a3cd678e0d807c31810098d7b00f97014695ab0f98ace54c9"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B8EF4BDFE431_content.txt",
+    "Bytes": 32729,
+    "SHA256": "496c9c67116e1b55007ddd08c1a0a5d65adcb598777619602c52e2eccb1d53bf"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B8EF4BDFE431_full.txt",
+    "Bytes": 44352,
+    "SHA256": "7cbbe06e189376e3cee080448581d86faf3d12f59558bde4a53acf150084bbab"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B8EF4BDFE431_tables.json",
+    "Bytes": 2467,
+    "SHA256": "e8b8590af4b27f7b7c119b4819fccc51a93993da868b3825d06d318dd9b40370"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B94C6A3EE180_content.txt",
+    "Bytes": 13762,
+    "SHA256": "9c0d04a43b9e2fc367d81f83d9898c9ef2752fe274f3cca112f32f9e6e7e8b4b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B94C6A3EE180_full.txt",
+    "Bytes": 25327,
+    "SHA256": "623afc23c13304651c790c49c14c6c7827f8a1c8f2b1d3d6d9e34ff0167cd57e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-B94C6A3EE180_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-BAC6D489E0A9_content.txt",
+    "Bytes": 2488,
+    "SHA256": "f9cb9caaa0ddb723fb42329cd50044aeb4ec3ce873c524a89b592aaf58969041"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-BAC6D489E0A9_full.txt",
+    "Bytes": 9520,
+    "SHA256": "a4dfb6eed3bd63fe082bad72806c2de173609bc102fcd7992ec3638b88a2acc6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-BAC6D489E0A9_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-BAC8BB8217B9_content.txt",
+    "Bytes": 1862,
+    "SHA256": "6c736040a4ac5fae5b888b1d7657cba732cee79b015b6f9e727f3287f655c2c9"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-BAC8BB8217B9_full.txt",
+    "Bytes": 2874,
+    "SHA256": "bee1d84ad3b0374f53a7ae87c4790bd2d9f80c6220a590791982bd0e46d40568"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-BAC8BB8217B9_tables.json",
+    "Bytes": 657,
+    "SHA256": "1b905d8271d554dcba4a3ceb1b417835237387f182df12e53b08caf353282be0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-BC926CC3B19E_content.txt",
+    "Bytes": 6111,
+    "SHA256": "3c33fa49a564c0a085ed73d157cfc9d991ecddfb7ed7e2899113a8863a80f36b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-BC926CC3B19E_full.txt",
+    "Bytes": 17718,
+    "SHA256": "a6cd41d158fc86fdd50cc4770b819f4677c488e467304f16a74169ef345ebb21"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-BC926CC3B19E_tables.json",
+    "Bytes": 295,
+    "SHA256": "6e889b009e63bbecc9c30638987213bb1ffa2ffadcc98f678bc58e6ef70620d6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-BDCD05DC94D5_content.txt",
+    "Bytes": 4456,
+    "SHA256": "4b0f71cd16e753733eb4f719f66f815eb946bd3df5c94b6c3601c966868214bf"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-BDCD05DC94D5_full.txt",
+    "Bytes": 4515,
+    "SHA256": "5c28e4f4ff794981bb2b1b4b1541a80c36a8a245c400c005358187e1663b40e9"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-BDCD05DC94D5_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C06B9B93A4E0_content.txt",
+    "Bytes": 2225,
+    "SHA256": "4749a1db35838fd8cc8090f98e7e5da30558b35b452a7abdd570872e0da0b8b2"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C06B9B93A4E0_full.txt",
+    "Bytes": 6131,
+    "SHA256": "a59f1c19a3bfe253cee0de0b2ecf3ab4c2284fb1d3965db1bd5c2f46faa695bb"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C06B9B93A4E0_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C0E96C9B1F34_content.txt",
+    "Bytes": 5107,
+    "SHA256": "5b64f0d333d3eee8f778b73b335f8615fd41be135c5f4b27e08da4c33b840149"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C0E96C9B1F34_full.txt",
+    "Bytes": 12217,
+    "SHA256": "303cc62e40bec78aa4885767aadc9a88987965980f0d24032951e336c58abb0d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C0E96C9B1F34_tables.json",
+    "Bytes": 5480,
+    "SHA256": "3f6cccac817610b58fcec29c0e3841e6d39f36cdd50ab684a15761c31e5cb5f2"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C1C3924060A9_content.txt",
+    "Bytes": 5728,
+    "SHA256": "790f8536fc277f87f49e520d8b7205a8ba3b5471b9f292cda676c5ceefc230b6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C1C3924060A9_full.txt",
+    "Bytes": 5728,
+    "SHA256": "ca0d77eed02a47f5cd41705b521e88d93166eb3f05cd5fd9bcae13b6b1f31b04"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C1C3924060A9_tables.json",
+    "Bytes": 876,
+    "SHA256": "270afd55e263a14a95996ce79d86df97f1126221415f217608a8d6377df626f7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C263998E401D_content.txt",
+    "Bytes": 3461,
+    "SHA256": "869211f81334d54234741769ed688c88c1f62ca8aada02f2e3d274bcee902614"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C263998E401D_full.txt",
+    "Bytes": 15083,
+    "SHA256": "caaa7a2f2b01c04cefb9863b8931180bcd91cc545542b6f03c2dedbf2e45fb50"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C263998E401D_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C507E3CD09F1_pages.json",
+    "Bytes": 120253,
+    "SHA256": "3018ba27161c851c66c2f18a828c3df11598165bd33268331b0c377f18700b72"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C507E3CD09F1_pdf.txt",
+    "Bytes": 39389,
+    "SHA256": "29ebf5c67e1dac449ee1ef10e717dd79ee2d542db47ef86c2f1080ea7a6bacef"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C63B27A9F085_content.txt",
+    "Bytes": 2792,
+    "SHA256": "ae4bbf3e0259f98da82dde5f6f64b5849e0a028d8b0c217f97167d21ca027847"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C63B27A9F085_full.txt",
+    "Bytes": 5104,
+    "SHA256": "d925d60298919d69732c1910310a9b123798f97b88fec0d90c92f07731361398"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C63B27A9F085_tables.json",
+    "Bytes": 4020,
+    "SHA256": "badfe7b31b18c13af25118764355638b2d132a5c3168ed0aa4cc891943099b9a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C66C9B9B753A_content.txt",
+    "Bytes": 333,
+    "SHA256": "efbe23c37b8aa1f8031d54d2aa028a7b6eba0527f1d8cbafe9d620deebd022e0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C66C9B9B753A_full.txt",
+    "Bytes": 1344,
+    "SHA256": "b2b7865cde2a903501a4de9be7ddea8ca6f13de5b9d0f03ac6ae09b2247ccdc8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C66C9B9B753A_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C83325988949_content.txt",
+    "Bytes": 8975,
+    "SHA256": "d482f9bb45c9514fa85c23268902281fc5c0270a217112006f1df81db2269f18"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C83325988949_full.txt",
+    "Bytes": 20585,
+    "SHA256": "d84e5d8ef7a2dda493e53f9c5e03d24c4c5553708f1419a6719d3db79f847d95"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C83325988949_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CAE9243ED8EA_content.txt",
+    "Bytes": 4963,
+    "SHA256": "eb59e6e0791ea82f88345f89d395bdbec76ff01ab1c7589e11148ea77b73878f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CAE9243ED8EA_full.txt",
+    "Bytes": 6983,
+    "SHA256": "5ef23af5cc144f9e63bf330099ddc69987802e895aa4b07a588b77268e6a1dd9"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CAE9243ED8EA_tables.json",
+    "Bytes": 6861,
+    "SHA256": "9d772f734e6d649537d0c0a14f40afd3305616e2f6e4aee2172cd8e5ffce36f5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CB1646652BD4_content.txt",
+    "Bytes": 0,
+    "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CB1646652BD4_full.txt",
+    "Bytes": 0,
+    "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CB1646652BD4_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CBDB1EEFCFAC_content.txt",
+    "Bytes": 2899,
+    "SHA256": "73af862ff49de2eb7ca5cfe0912e7b061ad54fb4ee4086874be30fc713107523"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CBDB1EEFCFAC_full.txt",
+    "Bytes": 2899,
+    "SHA256": "384b29447a1165704b986ec41fd3eefc89830ebad856d0e2b9558b83b183548a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CBDB1EEFCFAC_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CBFBEF3BDC46_content.txt",
+    "Bytes": 5961,
+    "SHA256": "a06e8882edd251ad735d276415437bd7a126ab87e8c0bf62f9db2c1d81ce5f97"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CBFBEF3BDC46_full.txt",
+    "Bytes": 17514,
+    "SHA256": "c43e36ab9858656cf852381bc8824c872620898b1a59ab411a1262d698faa58a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CBFBEF3BDC46_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CCDEF6CCE63B_content.txt",
+    "Bytes": 2898,
+    "SHA256": "41029b56e22bacef550a8f7836610d48296754313d495f31af1a81bd1cf0a2f4"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CCDEF6CCE63B_full.txt",
+    "Bytes": 2985,
+    "SHA256": "64f1b5c4cb89b7fa0c0d748edcb6ddbe43d74741e3b9aed7a41d2bff9a1f21bf"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CCDEF6CCE63B_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CD6AF6209E26_content.txt",
+    "Bytes": 2468,
+    "SHA256": "7704d57febdea871f0d04b29dd26b799be369d63cd651df49ad87f0f079c5f2c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CD6AF6209E26_full.txt",
+    "Bytes": 4609,
+    "SHA256": "0f54baaf10e8963210ca608f2c459ddb5e013b7f516806dd6c6fc6a495a81f75"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CD6AF6209E26_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CF8F633886F8_content.txt",
+    "Bytes": 0,
+    "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CF8F633886F8_full.txt",
+    "Bytes": 0,
+    "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CF8F633886F8_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-D10DD2AA699F_content.txt",
+    "Bytes": 957,
+    "SHA256": "b6de1d45c182eefc48fa47cbfcd41bbdaa22534385e5e33b2333a2d01125b8be"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-D10DD2AA699F_full.txt",
+    "Bytes": 2871,
+    "SHA256": "18a842cd8ec967efd13008c758809c8ff8d42d25f3e039d93f6f17e5405707b4"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-D10DD2AA699F_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-D268DEA64C83_content.txt",
+    "Bytes": 1928,
+    "SHA256": "5db543640d0a630cda2223d892dad0771c5e8d4a02ba2af14348a9a3ef297554"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-D268DEA64C83_full.txt",
+    "Bytes": 9054,
+    "SHA256": "9f6e0691c1b815e185a0153267174b8241191217072623eb7195ce99d7b7caaf"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-D268DEA64C83_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-D60B9A056966_content.txt",
+    "Bytes": 10549,
+    "SHA256": "86ffc0d3e130038e99e2431c2cb6191bcdfd46cc9adf25e95bd6ad31b37129f7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-D60B9A056966_full.txt",
+    "Bytes": 15769,
+    "SHA256": "897300e8dfd985fbc41c6fe0d5741270672aae1c05996bf3934c926815deeb25"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-D60B9A056966_tables.json",
+    "Bytes": 746,
+    "SHA256": "803a8632bb4686dcb9f7cbf8b7e066037e7a4a7b3dd499e12ee55d6784a6e60e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-D8D2B009BC4C_content.txt",
+    "Bytes": 3838,
+    "SHA256": "91a060cf881cdc37355e76694f6c61da80c9d8ae4b250e6fd3e7df572c7f71e6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-D8D2B009BC4C_full.txt",
+    "Bytes": 15466,
+    "SHA256": "979d75dadc8b55bf861ac6cf3c9d0aff651352b784cb582e77729633826b2290"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-D8D2B009BC4C_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DAE1D2248CDE_content.txt",
+    "Bytes": 3640,
+    "SHA256": "3777c516ccca7e91161713dd18405fc420263f9222872ec529f1771521215787"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DAE1D2248CDE_full.txt",
+    "Bytes": 15267,
+    "SHA256": "5daf8f28ad9a8197e047e2eb5a6f67582316b9cf57cc167f64ff195330c52c3a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DAE1D2248CDE_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DBC78D997525_content.txt",
+    "Bytes": 3360,
+    "SHA256": "92d12d9bbc36d14934f3a7059431e018b8012872e7a4fd519c2e9b1862f1bd83"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DBC78D997525_full.txt",
+    "Bytes": 4375,
+    "SHA256": "55c1daec0ea6eaab4209217441bf95d4f9792f1d10d1a2eeafd8dfcfee130e64"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DBC78D997525_tables.json",
+    "Bytes": 486,
+    "SHA256": "1f78476065691523c248f3c9eb43590494619c6641f762f0efbbe168273a9ec4"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DC2017BE1A7A_content.txt",
+    "Bytes": 4726,
+    "SHA256": "7a40618a18442537c66a4bd71c63f3f6587e4b90b4eb58caabf40af739f3313f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DC2017BE1A7A_full.txt",
+    "Bytes": 11850,
+    "SHA256": "b9f6c1ab3e9113568ec9d07746aadc813e1ecd7af6624082ba2a5e48a709329c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DC2017BE1A7A_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DC261FE012C5_content.txt",
+    "Bytes": 9599,
+    "SHA256": "30315e0abb21b6dce49c4e66f396165005b8731df0ef5f250c3c3ca20b67075b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DC261FE012C5_full.txt",
+    "Bytes": 21137,
+    "SHA256": "6ccd1947933336bb50dd675454faa92c46850550a0a7335853e4f7477c4fc0ae"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DC261FE012C5_tables.json",
+    "Bytes": 8845,
+    "SHA256": "b477d48e609116e58e9d305282a07ab0517873f2beb9a15de41ab507260a711c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DF9FD44E0562_content.txt",
+    "Bytes": 29801,
+    "SHA256": "6f1b300cd4b4651686d6d216449b4266ae76c84bde8a741bf814b0de2ae34c5b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DF9FD44E0562_full.txt",
+    "Bytes": 41414,
+    "SHA256": "36c4ea18bb6334b907ca0e4d15d52cd811b993a1edef64ed189058e7b828e650"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-DF9FD44E0562_tables.json",
+    "Bytes": 1067,
+    "SHA256": "5173a90c6d4b85b11ae4403f5a7ca3ee2dfc7932f4b8385a5910c3259eb75a91"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E248D1D59CC1_pages.json",
+    "Bytes": 754040,
+    "SHA256": "d66901c1ac11e2f37063c973247d1886f01f9f4b3ff189c85a9698d6f3c3932c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E248D1D59CC1_pdf.txt",
+    "Bytes": 735219,
+    "SHA256": "12b03eb51107440b64dda7192aa630c669a435cc780bc1b6c2ae3af87d211cd8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E26CF5534076_content.txt",
+    "Bytes": 3106,
+    "SHA256": "9dbba26f503c31762d1b9affb56c24118aa39d2066c13e79e65f6dd2c988d46c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E26CF5534076_embedded.json",
+    "Bytes": 92215,
+    "SHA256": "6e6ac3a2ef3b336b5271b9d18d9e4bb3ea8eff0252bea84bfee087783128bb4d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E26CF5534076_full.txt",
+    "Bytes": 3167,
+    "SHA256": "83c925047644d2c156d989e6b17be5fd7a83be00b812bfb657d47ae24175b86c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E26CF5534076_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E4D826FF9948_content.txt",
+    "Bytes": 4375,
+    "SHA256": "74d8a0bf89ebadab3a1b5c69979e0dc8d6feda8a2b989e852dbca1f5c97d8445"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E4D826FF9948_full.txt",
+    "Bytes": 9776,
+    "SHA256": "d72676bd8f340afe825019619ee9aa9f906da3ae686b2c19e496f32c7b296cf4"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E4D826FF9948_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E63196859810_content.txt",
+    "Bytes": 28055,
+    "SHA256": "0a826627731e506ada17e2e383b641881d2b62d89b4714c65a4016c5a99d9594"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E63196859810_full.txt",
+    "Bytes": 39696,
+    "SHA256": "914306ec7d7ca44609bb112b5c68a958a0f325bfcef03675290aebb7f6fe2125"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E63196859810_tables.json",
+    "Bytes": 1035,
+    "SHA256": "aa439d1a96d9d3fdcf2545aba9ed897005fcfe9ab1dc7c5fb6b8fcdb3c6a5e97"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E6836BF58442_content.txt",
+    "Bytes": 2127,
+    "SHA256": "1ce7af787b22eec17e9b52ef1b8abaed93b38e585bca4a5f44071c8b5ace4ddb"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E6836BF58442_full.txt",
+    "Bytes": 5442,
+    "SHA256": "d8b9daefd958a64084fb73dde5351741841b3e358d3d9b2c4d3415e7e7fffa7b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E6836BF58442_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E6919CE70D4F_content.txt",
+    "Bytes": 3834,
+    "SHA256": "3b0ecf1738bebb3cdf6144c60a8305cd708cba6413383fc7a8f4b51448b17099"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E6919CE70D4F_full.txt",
+    "Bytes": 9251,
+    "SHA256": "a614d827c75ef2b6faf43dee79f8975be09c492ae786d31b7e4ba6d32d920aca"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E6919CE70D4F_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E9104A5FDC0C_content.txt",
+    "Bytes": 8082,
+    "SHA256": "b034a4ba5a1c75b22d4106ab3aae12b8dbb8b033079be89e5b8fc3887fa896be"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E9104A5FDC0C_full.txt",
+    "Bytes": 8165,
+    "SHA256": "57a29f7e748394c7eb65fb8eea4b598e6c2551061939bdd643ed4d20ec25cbe3"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-E9104A5FDC0C_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-EDDB38EA92A0_content.txt",
+    "Bytes": 1987,
+    "SHA256": "9086f9a7efa61b3fe64b51fe3877364e8d0305c9cb99ee011476e4492827e34a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-EDDB38EA92A0_full.txt",
+    "Bytes": 2999,
+    "SHA256": "313de7c05dd6528fb79309b6c94a5f47fc3973038d284be2763462e46212a144"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-EDDB38EA92A0_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-EF8FFA752E6C_content.txt",
+    "Bytes": 13023,
+    "SHA256": "bee95188aaccea57cd926fca743a4f75b5d30b81324d95b74a18f7737738e7e8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-EF8FFA752E6C_full.txt",
+    "Bytes": 15633,
+    "SHA256": "6297ac87401c0ee268ebbfd6032adff75e1e93f09f7a34448a8de3cc69591620"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-EF8FFA752E6C_tables.json",
+    "Bytes": 9634,
+    "SHA256": "188ed62ff80ccd7bcea3be7f5e9ca4f4dc76f9ebcf7704ee898fed7636c02441"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F0858AE01F86_content.txt",
+    "Bytes": 3637,
+    "SHA256": "fad69c1d5777f08d7e4f3fd895023a41294b409cca6c4d01d6d4c3d23ecfd968"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F0858AE01F86_full.txt",
+    "Bytes": 3697,
+    "SHA256": "efb2ade2e01759714d98ce281648535fd5c2c41ea15ee527316cc8e41f05ef2f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F0858AE01F86_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F290E33CB2E5_content.txt",
+    "Bytes": 46453,
+    "SHA256": "cbc0a1c0e6b9e57366002a37f434e5eb7af6e3946922364c71bde393d897f278"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F290E33CB2E5_full.txt",
+    "Bytes": 49802,
+    "SHA256": "e9ccc71444bc1188a5ddc9336ede2fcc2d79ca01550ce40cc3093a4d202283de"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F290E33CB2E5_tables.json",
+    "Bytes": 15056,
+    "SHA256": "ea3f923ae599669ef67926c2c361ea343df300bbeac823b497a978d3af6d3f53"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F39B6DA6F157_content.txt",
+    "Bytes": 2863,
+    "SHA256": "4cdb1e80ac96f1e85b6a3deb29894c40cd4b190dffe4011ba72ae75493a64936"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F39B6DA6F157_full.txt",
+    "Bytes": 6084,
+    "SHA256": "fbbc839e6635d9d84368d99a3a988abd18ce4d892a8a6421ccc6f4bd2ac7d023"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F39B6DA6F157_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F3BD553FB0FB_content.txt",
+    "Bytes": 3988,
+    "SHA256": "005dc42e1b1f2b6451120daf07c610bb34bd5225b6507c08d9e517e99e3c9308"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F3BD553FB0FB_full.txt",
+    "Bytes": 15613,
+    "SHA256": "6afcebc734cd397d38dbca11c30c8c639efd1430dc21993289a4cd6387419b0a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F3BD553FB0FB_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F3E83B33EF9C_content.txt",
+    "Bytes": 4123,
+    "SHA256": "fe55ed58301a885766226b025a546dda4aca04747b2141b133311815cbbb9fa8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F3E83B33EF9C_full.txt",
+    "Bytes": 4123,
+    "SHA256": "20d8410ea8c58cd7ba6f7af7fff4d75022a9eb1dbc90c074a298e8b2e2074486"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F3E83B33EF9C_tables.json",
+    "Bytes": 876,
+    "SHA256": "270afd55e263a14a95996ce79d86df97f1126221415f217608a8d6377df626f7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F3FB0C65D490_content.txt",
+    "Bytes": 5659,
+    "SHA256": "4e44fe2749ff966a5bb4f04801c75d8a9212a68f3413b0b15b40dff7317e079e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F3FB0C65D490_full.txt",
+    "Bytes": 17201,
+    "SHA256": "69a18b464719577023d0d29e484beedbe00e0a9f5bc696430e1b6ba8618c96a8"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F3FB0C65D490_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F3FD462D15B3_content.txt",
+    "Bytes": 1962,
+    "SHA256": "d2a51c318284d7c23958c242284690f37e74724ae7468a344cdd0afff63e85c6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F3FD462D15B3_full.txt",
+    "Bytes": 9088,
+    "SHA256": "ff1ae46c6db9944412196cb3b01f8110a8ef2233d3dfe845dbe080bb53bb10b0"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F3FD462D15B3_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F5515866863E_content.txt",
+    "Bytes": 2807,
+    "SHA256": "9f1973908f063ca87915013b21b2ce9e64feb80bde198a5494bee37c9010cab5"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F5515866863E_full.txt",
+    "Bytes": 8344,
+    "SHA256": "08c87ff31d1e75027e1303c9ffb803727603628f8789c57b256c3465b6de3028"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F5515866863E_tables.json",
+    "Bytes": 1705,
+    "SHA256": "31ecb39b7d5e68dda9bc03bb68a835ec601277639b83c2d412b705cc27e49ad1"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F563EDADC782_content.txt",
+    "Bytes": 5016,
+    "SHA256": "c262ce4eba5db91315887a3de7af7e9a21834070f079b5e7b0e68604d93e8965"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F563EDADC782_full.txt",
+    "Bytes": 8143,
+    "SHA256": "029fda7ce87221b8dbebf2033698f4e1787f12fb55430c0678b9e9166d622226"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F563EDADC782_tables.json",
+    "Bytes": 3013,
+    "SHA256": "8a8149eef83733b1a2a0d5dd98b9e1605d51e2dd7ffc875ba703e8afdb8dad56"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F5A0BA68646A_content.txt",
+    "Bytes": 7958,
+    "SHA256": "24808fe964874940160edf9f6492e444ef9d72f24a9d9670c4738b2bac2b9c92"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F5A0BA68646A_full.txt",
+    "Bytes": 19642,
+    "SHA256": "fb1d91265e5bb17582ab0d7589db155d46e19dfb010bf84f01a359cb70fec441"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F5A0BA68646A_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F5A7B73443F2_content.txt",
+    "Bytes": 13361,
+    "SHA256": "c3cdc4a80a35ee5ab593b8d97c9146d74d4bbdeb26e7ff126f7a6412cda82307"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F5A7B73443F2_full.txt",
+    "Bytes": 15971,
+    "SHA256": "e8133e6ae307fd74ebc7708bea2c05f872725754273ebdd709eaa3348f311cda"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F5A7B73443F2_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F661AF3C95E4_content.txt",
+    "Bytes": 4209,
+    "SHA256": "3e67adc670781992bc7637a779173aba24747d3076e24cac2c8601ea82257540"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F661AF3C95E4_full.txt",
+    "Bytes": 4209,
+    "SHA256": "a0d786c6bea11c6c44c0449f78f61da1dfdb9d57999d0072bb90dca7248a3b5e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F661AF3C95E4_tables.json",
+    "Bytes": 876,
+    "SHA256": "270afd55e263a14a95996ce79d86df97f1126221415f217608a8d6377df626f7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F6B7D86CE93E_content.txt",
+    "Bytes": 604,
+    "SHA256": "385ff606f71cf3cee15d1e7b85331b766750a82277ca72020b2da055c52f7b47"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F6B7D86CE93E_full.txt",
+    "Bytes": 1613,
+    "SHA256": "23f29ccb60fdf2bad718a8ef99151e311673807325f6467930096f294357f97d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F6B7D86CE93E_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F7C687D75BE7_content.txt",
+    "Bytes": 4526,
+    "SHA256": "484ba831d36633411fee69ddd6ee642e4d875ac36dcbf3a37cc5806a63f13d44"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F7C687D75BE7_full.txt",
+    "Bytes": 4526,
+    "SHA256": "72ad9bfa93fbee6343a6f1628c5af6804877bc9aa5eded76671e9391048c771b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F7C687D75BE7_tables.json",
+    "Bytes": 876,
+    "SHA256": "270afd55e263a14a95996ce79d86df97f1126221415f217608a8d6377df626f7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F8516129E82B_content.txt",
+    "Bytes": 465,
+    "SHA256": "dcc6269d7e2c6c6f72d1efb27a3d23406539e66e8e712a78717e788c1c683b47"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F8516129E82B_full.txt",
+    "Bytes": 7497,
+    "SHA256": "97753e532912a1d1df88dce6cf66427af4689561deac8a76336063ae2072e8fb"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F8516129E82B_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F8F6B2B3CFBB_content.txt",
+    "Bytes": 2787,
+    "SHA256": "cbc39905cf05efaa6bfeca428b16b3f8b6323fb372ab3353d97e4a383a0a05da"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F8F6B2B3CFBB_full.txt",
+    "Bytes": 9902,
+    "SHA256": "84d0cedafc590e5210421e1b6cd889ba05a47078324c2791e0b9c351e453973a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-F8F6B2B3CFBB_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-FA01632F3EC8_content.txt",
+    "Bytes": 9340,
+    "SHA256": "fcfa99b4cc62f4180674d1863aaa372aefe8bed0e1c681b5c6b80f6c7b494490"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-FA01632F3EC8_full.txt",
+    "Bytes": 20966,
+    "SHA256": "c1c41fd04a7de86bff3bf0689e340c852e7d65ed351a38f79cbcc1c7d25b5f9a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-FA01632F3EC8_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-FB7E90989A24_content.txt",
+    "Bytes": 2937,
+    "SHA256": "9a2f4c65486d67fa54890d8376f1bacf80f93d39e7a270d1a5dd63bde207b78a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-FB7E90989A24_full.txt",
+    "Bytes": 10079,
+    "SHA256": "c5a322bc0a1519723054f3f5b0acc0b540b271995849fca62fccc6e5fdf3e94c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-FB7E90989A24_tables.json",
+    "Bytes": 345,
+    "SHA256": "facf73ff4dacda5baff8eda892fd4cfeab36d955351828150803013987d4898e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-FF4B8AE7FE22_content.txt",
+    "Bytes": 2306,
+    "SHA256": "cc3f89b7bfa5b149a230caa3bb205bd65ee547c650a8be922f6306f5731d86eb"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-FF4B8AE7FE22_full.txt",
+    "Bytes": 9335,
+    "SHA256": "a855e3d23632748f941a6f46ccb1b0816a37948fb0498a3c46d540cf5656e63c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-FF4B8AE7FE22_tables.json",
+    "Bytes": 2,
+    "SHA256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-0B5A56319E76.txt",
+    "Bytes": 2832,
+    "SHA256": "06389f81e3f3c8d963df054c42c540cfc169e4d3cc4888a7fd2df724b591aa77"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-0BFC91F117ED.txt",
+    "Bytes": 2611,
+    "SHA256": "539f82a0edf2cad33f56137f3fcb90e5bbd89afbc0da7ca7af833899d67a89fb"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-0E3B37C03702.txt",
+    "Bytes": 2580,
+    "SHA256": "c39c872675279b2efd54455aad24881586db9a780e0a99e6e024588b8807d18f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-0F3D0A8CE51E.txt",
+    "Bytes": 7621,
+    "SHA256": "e99911d44d55f8b3c88752137cf7e22466f94d644ebed689892f315283d11957"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-17C0A0AF1036.txt",
+    "Bytes": 1747,
+    "SHA256": "70d8298b7d0602adadff3ada48a9c082f97c5300b42ad93d75f78371f8f9dcb9"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-18ACAAF725D9.txt",
+    "Bytes": 2297,
+    "SHA256": "c4f942e0490d4260b4f21420c4e1855dfaf582692936b5b7db9f9f9bfb814e27"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-2FB0647C3811.txt",
+    "Bytes": 10811,
+    "SHA256": "c8378a30723ca0b9366537758c9d66493dab9a2065522d8e8dd3c8126a16c887"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-32439078D9C4.txt",
+    "Bytes": 14819,
+    "SHA256": "96ad867626a781923c63435c32d708f1e171ae226712191c234b8ed7074c4c2a"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-3CFEDFBD6E60.txt",
+    "Bytes": 3427,
+    "SHA256": "84dd5cd68a4b366f43d57c502b34fa2b33556fc967eb1e22194bc492aa62babc"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-3E01B7DD265A.txt",
+    "Bytes": 5731,
+    "SHA256": "9e8a2e181f4bcc6aa1ccafc28572a099f737ab713121b50d5e51fe736f59ef67"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-54A576F959A0.txt",
+    "Bytes": 9078,
+    "SHA256": "5c9d270edbfe061276e6f0ba8dd0ac147c6123f3c5617b3d78cfe6735747827f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-5635D17A6BA8.txt",
+    "Bytes": 19883,
+    "SHA256": "428871f4790b70afcebdeed22bd1aa0ee81136b4330a3768b01bcf51f89c0622"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-58955758FEC8.txt",
+    "Bytes": 12762,
+    "SHA256": "25d1b357c3e2aeae1fd86f903b7d7ae6f884c971bc0e66876a6e5e248afb5c1d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-5EE109100F17.txt",
+    "Bytes": 4333,
+    "SHA256": "08637413ed8a9e441705b2fd849b2dff9a253b630482ab7a1ac48171d6a0756e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-634966763757.txt",
+    "Bytes": 2866,
+    "SHA256": "988eb400bafc994817eee698e621fb11a79d1aafce4a874fce87554f7af99a13"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-65BD4E059575.txt",
+    "Bytes": 13836,
+    "SHA256": "9e0109b5a492b7bd087bf1d43f86076fd96be040f9a91b4411c1e47e86d354c6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-66839CBFC8AE.txt",
+    "Bytes": 8787,
+    "SHA256": "bd2cd2f99dc31de9512dadca43982479ae3ad4c386d8161978873bcc622ec704"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-81177AFA6028.txt",
+    "Bytes": 772,
+    "SHA256": "4e283ad05c07da33e53c10d258df57feebfc0fb444453aa2c858d826f721d48b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-8F912076092F.txt",
+    "Bytes": 12584,
+    "SHA256": "2a3c19b6fae202a9f70479912346f5141361cfeb9179fe4e648344d0f2cfefad"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-90425235D8CD.txt",
+    "Bytes": 3827,
+    "SHA256": "24e62185987b65c74c2fa630f1770e81ef6b51ecf04cfbb67477ad59e049788c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-94B11FC2B487.txt",
+    "Bytes": 3073,
+    "SHA256": "75d9d9521759cc7e1a065f9d2fdff023d951b22a5e293deb4cca7c4caf7a2efd"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-95CEF5395102.txt",
+    "Bytes": 2477,
+    "SHA256": "1e299ee930b3333bfa4adf322ec9517fb41f3096ac10f3657c5b4c95d6685b8e"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-9948FAB7D6C6.txt",
+    "Bytes": 16615,
+    "SHA256": "a1e10164ca95fc793e96e3ca895f214fb3aa3e396512e246026516e092cc7200"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-A9318256182E.txt",
+    "Bytes": 2247,
+    "SHA256": "24aa0b4e944d4487df0d6bf9a25345906d2d22cf4c997c9e528c37dd01c97a03"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-ABEE2461BCE3.txt",
+    "Bytes": 8918,
+    "SHA256": "60f24299e831a12340470b02a8d3ba5049f47eaa98cd40b3dda9428b5db14eb4"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-B2068247F982.txt",
+    "Bytes": 2224,
+    "SHA256": "02a64f0f686a5a10f9cb15fc6198940ecf39bf34ad6c94bc5dfbf774462bc7ab"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-B59F83A0E653.txt",
+    "Bytes": 13677,
+    "SHA256": "9d92bbc1badb7c288ee78fb5ab8832ca3c746ebb3eb6bbf840dcefc93de8e607"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-BEB2F5F676F6.txt",
+    "Bytes": 25823,
+    "SHA256": "ed6109f101956fa9912c61c7f345e1661376bbeccaca9f119201714973688cc7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-C9BE71A92FC1.txt",
+    "Bytes": 6483,
+    "SHA256": "39efd0472bd07b566cc49384d92da722252637e69103ecedb5a02f98afb7c77f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-CBDB502AD7E0.txt",
+    "Bytes": 4112,
+    "SHA256": "5b7ddf39ff6f6f74849eae2adac893c8064253f43701fd135be4459b4d12114f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-D20DCB563EB5.txt",
+    "Bytes": 5050,
+    "SHA256": "7f676f712e44ce28c615522e6490f9cb0e595a9eb9d0ebc44bc1e4c016dd8b90"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-D9EDF53D6E5C.txt",
+    "Bytes": 4112,
+    "SHA256": "b4464c0fda9261c5eb7f926631b79f3893245c6b5099da7b6ef1a23a109543ad"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-DEBFA446C2E3.txt",
+    "Bytes": 7232,
+    "SHA256": "81fa4a892803ca795ee9c71bc6c16d8a2323c9d180de50a11e1bc8b33d0f6f32"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-E779C29A78D6.txt",
+    "Bytes": 2982,
+    "SHA256": "b07b8202b328ea955b70088beef6c5f741972dfaf88fe2ea88f6e99f67d28345"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-EAFDFF9064DE.txt",
+    "Bytes": 12812,
+    "SHA256": "497631ad4cbfad9f72a71d34f3f02261aa4ea83e3e6e6a06ffebcfb044bbee1c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/W4B-F2724AA45D17.txt",
+    "Bytes": 29768,
+    "SHA256": "8c40c672f81e0f126b1a365b51c42586ff6c5b24e2f04ae0b9236e5e5e0647da"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_001_discovery.txt",
+    "Bytes": 33195,
+    "SHA256": "6d07d2f6000369266d409913dcc38a3b5f79999c80350821b15407405e0f8438"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_002_discovery.txt",
+    "Bytes": 33759,
+    "SHA256": "6d08960c0658e433fe0b8de7d64f72932a37bc364763828ac5d3d12f5b4f7ee4"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_003_discovery.txt",
+    "Bytes": 32385,
+    "SHA256": "43ae5f1b30f541fe8de2fdf343f01e44dd666214e5e8e3a87b0bf4d750cf59da"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_004_discovery.txt",
+    "Bytes": 30545,
+    "SHA256": "28d1dac760011b2a66d6503d602e81e0524e7d7e5fd5226495e9a94e1ebe36bc"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_005_discovery.txt",
+    "Bytes": 34522,
+    "SHA256": "5c679de97c44d92b4a3db56eefd3c7ff17ee805fe3115f6f051d9aead12f51b7"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_006_official_fallback.txt",
+    "Bytes": 26721,
+    "SHA256": "5e4e4d38e2dc0bb54956a42215d12fe77cf1ac4dd86477355fef3769cfef1d26"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_007_official_sections.txt",
+    "Bytes": 26886,
+    "SHA256": "930fd2713413a34d5b38ffc442bff4eb7c0ef4407de969303d938bf4785fec6f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_008_card_sources.txt",
+    "Bytes": 33805,
+    "SHA256": "5de06ec1ee706cdf12416f402b3eeb5163d85a34ed8b2594090514fc01a7579f"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_009_official_homes.txt",
+    "Bytes": 16226,
+    "SHA256": "649a12a9dab7fd8a29ad66144a760fd686949e4d8a7d4492e8d8bfe2aa4a9db6"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_010_product_targets.txt",
+    "Bytes": 13710,
+    "SHA256": "2bc21b65231864356b29e8148a818bca6b713dabd918047178443b4ff2c2f231"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_011_official_fallback.txt",
+    "Bytes": 30145,
+    "SHA256": "758fd9f9544ebc8a7cf4772f1d1060286b647cadb3d7bafd63279b34d65c3c05"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_012_targeted_discovery.txt",
+    "Bytes": 35387,
+    "SHA256": "a5c1bf2c9cf3d8b83fc9f703c527558fd259ed3662eacab44df3d36e06f7bc0c"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_013_targeted_discovery.txt",
+    "Bytes": 33211,
+    "SHA256": "b6d8e8b8f1fc126f9dfdc987727acd86a73731d6934506bc71fd6ca0e6fcd4f4"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_014_official_fallback.txt",
+    "Bytes": 27784,
+    "SHA256": "85b8d8e0baed266c905b7e7e9a2a3d00a967239c4152d880ecc88231718dce4b"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_015_details.txt",
+    "Bytes": 27627,
+    "SHA256": "31429a2c6e287bc61a3360255ec72509c13bf9e56df84a38cc69e20cd12376e2"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_016_detail_sections.txt",
+    "Bytes": 27091,
+    "SHA256": "c44176dee10832d64f939bdf9dc40cbb768830db1b2314bc85cf92913119c00d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_017_gap_discovery.txt",
+    "Bytes": 33894,
+    "SHA256": "ef72892123e73330123dc2b5acf473f1c0ec59e5937409583ea2db03cb0c43ff"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_018_financial_sections.txt",
+    "Bytes": 28049,
+    "SHA256": "76ceb4aeee5d8a681da105c73d8e732e5b3b8324cdabb487e33a3fb7e19fe4aa"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_019_gap_sources.txt",
+    "Bytes": 35909,
+    "SHA256": "c9bb2dad23ca78be1675a2b7dd31999987ffe968583348ef8a0c234750a98428"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_020_gap_sources.txt",
+    "Bytes": 32873,
+    "SHA256": "dcc44222cb8031e8f103308f2e587b8bfddb76dc7e72eb05cb46168e3d62c5c1"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_021_official_details.txt",
+    "Bytes": 27816,
+    "SHA256": "11fab23450385650fd3b3685f674c53636bfdf8e474257536b8cf530ebcc21aa"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_022_rcbc_network.txt",
+    "Bytes": 27496,
+    "SHA256": "97c0c63e28da403e67e055570476537a238084d207eb691696a7d8b9d696f2b4"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_023_final_details.txt",
+    "Bytes": 26446,
+    "SHA256": "be3be1067788f78452cfaba9b6e6a7b5d82f3f7526d7a3779658dede1b93818d"
+  },
+  {
+    "File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_024_security_loan_details.txt",
+    "Bytes": 27502,
+    "SHA256": "3022c06263baab5626c109e40797438c9979e7a671ebb746fbd10a7b0c5aed98"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/bank_requirement_matrix_460.csv",
+    "Bytes": 158229,
+    "SHA256": "5e83d1229b298cabb4ea9d7cec95e4515f56f2442c701be5b8f00ddc73220e9b"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/bank_requirement_matrix_460.json",
+    "Bytes": 325905,
+    "SHA256": "2fe8bbe4bb88fae357611571f99d39478b700295780125eff1829a9c58e27b0a"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/bank_summary.csv",
+    "Bytes": 2717,
+    "SHA256": "abe111947a693aef84fcd192ccc5e194167dafc743235b9e72dd9c64d6e266e3"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/bank_summary.json",
+    "Bytes": 9396,
+    "SHA256": "e6b3be1b06426942883d9a465b56ac3e8ed64ee899a3361d107f8029635b743f"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/claim_evidence.csv",
+    "Bytes": 940001,
+    "SHA256": "39c24a45e472d2cfd2b6f5ba2b21bf247340d14e5c66b020e5745ff281708b97"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/claim_evidence.json",
+    "Bytes": 1834333,
+    "SHA256": "6f44ac0523c0f0cfca5f1a90e9e6c79dcd65faf1f181daf7d6cc8c0265195569"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/field_completeness.csv",
+    "Bytes": 53729,
+    "SHA256": "c25e94e09d5f6b4347b5fb3bf7131eb86f21f2ac563b9c535bee74bebe71f4d0"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/field_completeness.json",
+    "Bytes": 135568,
+    "SHA256": "d9d95f5b71aeaa22f2d547fd59a75c0debce60dd6bf75b9777247c8f9c7ce174"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/identity_review.csv",
+    "Bytes": 3449,
+    "SHA256": "30c7996e2e5c36fd7774551290b23e901316df0627677dbb56399305bee015bb"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/identity_review.json",
+    "Bytes": 5724,
+    "SHA256": "5ba175e0de1556a825b99c8045e316a72fe641d2f8cb2deabc25d7b48de4e142"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/missing_fields.csv",
+    "Bytes": 549162,
+    "SHA256": "c3c596d072e1f0b9f21b16a69b7b11efed02f69e1e5f0316bc05cafba201296d"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/missing_fields.json",
+    "Bytes": 928413,
+    "SHA256": "48eebfb9ac555f3dc2c119b292a1efaab7aff3fb8254e81c1e21c7dee9f94aec"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/original_product_references.csv",
+    "Bytes": 38614,
+    "SHA256": "92fcf6634b948b14f4e5b524288e4df4dbe569e7c8a2e8de48db25e390563481"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/original_product_references.json",
+    "Bytes": 74420,
+    "SHA256": "7239e72598ae16c75ccfa63414db2592aa8b20122556e3e3c649152234481f4e"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/product_catalog.csv",
+    "Bytes": 713474,
+    "SHA256": "04fe6eb787ca479fb199e08db03b09341f9d4b8e8c0493d204ab753a33bf7894"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/product_catalog.json",
+    "Bytes": 1456687,
+    "SHA256": "b340fb65bdd8da6cc1da6013a7926dee1555f89c9e55d0d64bd6d2c3f1a9f4ea"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/product_id_mapping.csv",
+    "Bytes": 83186,
+    "SHA256": "cb45e78daac08938606c5676b02be4fe1448bb2c91578b97e7aaf0e2e2ae076f"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/product_id_mapping.json",
+    "Bytes": 160153,
+    "SHA256": "372a1afc9009df6d7442595839eb30e497b0749187aeaf72446660e198e2b5ce"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/PRODUCT_ID_REGISTRY.json",
+    "Bytes": 29097,
+    "SHA256": "7bbb39b16e549a3de0d18319b119b648426a4f7e10c9bcd1db918678ab7a5e18"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/rate_balance_variants.csv",
+    "Bytes": 125571,
+    "SHA256": "ded7a78a81f604a4a6685fa1f39ef13693554b7366d0a4b65785b09166caa784"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/rate_balance_variants.json",
+    "Bytes": 227238,
+    "SHA256": "f8e1a57c65139b17e7a83db5aed7816de260f67a05cb3e0f902274ee79810f3e"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/source_register.csv",
+    "Bytes": 202466,
+    "SHA256": "464414296be67755a818bec5332a37ad4127849e0f70b629826d745694e4bfa6"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/source_register.json",
+    "Bytes": 323218,
+    "SHA256": "0ae38ab5c0be543c455171eeefce38df0031a13897cc43978697473f569dd474"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/summary_metrics.csv",
+    "Bytes": 1234,
+    "SHA256": "ce5db5b2fc2c27aa3a4b16f877c206ee65c8df2223556fcfb009abea42fce040"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/summary_metrics.json",
+    "Bytes": 2052,
+    "SHA256": "09e755b0fdc797d03473a6b235b9a4ef5ed82641ac6729469a13631bda78ed03"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/unresolved_issues.csv",
+    "Bytes": 4969,
+    "SHA256": "c3d5642f0cdaa076576b7b01b1cf3dff0d0e5ab420676e2c10398c04539bdac0"
+  },
+  {
+    "File": "datasets/03_Cleaned_Data/Phase_04_Major_Banks/unresolved_issues.json",
+    "Bytes": 7959,
+    "SHA256": "be84bba77db7f40d7ec97802cfce5469cdcb26cfd437eae46f348ce010cbed41"
+  },
+  {
+    "File": "datasets/04_Verified_Data/Phase_04_Major_Banks/SOURCE_SUPPORTED_CLAIMS.json",
+    "Bytes": 1996651,
+    "SHA256": "77183794ce011b6f2e28752264eea7c27ec148fabde4b83fc75e904824ab6b4c"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/archive_phase04.py",
+    "Bytes": 5409,
+    "SHA256": "62144321bf2b527209aa0a108d4b5396ddb171993f2f7c50a1d4f31e641a2cd1"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/BUILD_SUMMARY.json",
+    "Bytes": 2596,
+    "SHA256": "718e90471a3df8c2049b3f8a30b885d7855306882a1e1670d0135c58a06817d9"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/DISCOVERED_FETCH_PLAN.json",
+    "Bytes": 11536,
+    "SHA256": "3e3cf3b20431b3e18296085905b75c097cbe569de60b6c3021f02bedef98eb21"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/FINAL_REBUILD_BASELINE.json",
+    "Bytes": 499,
+    "SHA256": "e6d0bf88f687ff8331ebeb1c41dedb497cca1da332877e10d91e904f158bc632"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/IDEMPOTENCY_RESULTS.json",
+    "Bytes": 1274,
+    "SHA256": "a5749267eb99579a7c83e60d0a19d12b28bbab7d09cbc2fd17126868fe885942"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/INPUT_BASELINE.json",
+    "Bytes": 953,
+    "SHA256": "60863eaabaa665348a016b51e3a99c2aa2dd84f4321190a2ec4358d6bd8d8aad"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/INPUT_INTEGRITY_RESULTS.json",
+    "Bytes": 1789,
+    "SHA256": "4498bd7983d06a038748d2c157de09bdd288853c207df2c8a61956ed34475d28"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/phase04_build.py",
+    "Bytes": 43545,
+    "SHA256": "9884b9ee1233a698138e61db18a5dabf8270a98c51ee3c26bdec98705e9b385a"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/phase04_curate.py",
+    "Bytes": 36243,
+    "SHA256": "a6c34b0a05893f28e55ea09506ffbfa4319e07c534c21dcbcf9f2a57a6875385"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/phase04_model.py",
+    "Bytes": 11646,
+    "SHA256": "36977a7140ce392e0d938fc912246d2b617b573369d31400e8e7e082bdc4c89f"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/phase04_more.py",
+    "Bytes": 56179,
+    "SHA256": "ac923db3374940b8182312684e00ba9ed4733069598f89851a429374d71816d7"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/phase04_refine.py",
+    "Bytes": 3434,
+    "SHA256": "f52bd3d77c6fae5e0f4169ae9d0952fbae06462c02a234f2f26d7300c96c0c87"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/PHASE_04_MAJOR_BANKS.xlsx",
+    "Bytes": 848841,
+    "SHA256": "39139f1195b7bc313f5e6b162dae52288f7b557f3664824eb862b70f5c290355"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/PHASE_04_REPORT.md",
+    "Bytes": 14320,
+    "SHA256": "e65e02560c04c6e82e1d00446ddd6b5860311a49d4601265ffe3db6ead1391d6"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/SOURCE_HASH_VALIDATION.json",
+    "Bytes": 45949,
+    "SHA256": "94b9f92eaba797436d2d67755290303cf217e35977207863bb1dc8f24f974604"
+  },
+  {
+    "File": "datasets/05_Validation_Reports/Phase_04_Major_Banks/VALIDATION_RESULTS.json",
+    "Bytes": 5136,
+    "SHA256": "0126e95a1f9b5a81cd88060673f7213bb219eeac76fa36240b6cf946a1e010a9"
+  }
+]

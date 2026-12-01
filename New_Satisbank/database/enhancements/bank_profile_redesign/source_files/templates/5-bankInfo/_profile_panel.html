@@ -1,0 +1,102 @@
+{% from 'module_parts.html' import financial %}
+{% if bank_profile.unresolved %}
+<section class="bp-card bp-initial" data-bp-card data-unresolved-bank>
+    <span class="bp-empty-icon"><i class="ri-bank-line" aria-hidden="true"></i></span><h2>{{ bank_profile.unresolved.official_name }}</h2>
+    <p>Canonical identity verification is pending. Financial information and bank actions are unavailable until this inventory entry has a supported identity mapping.</p>
+</section>
+{% elif not bank_profile.selected %}
+<section class="bp-card bp-initial" data-bp-card data-no-bank>
+    <span class="bp-empty-icon"><i class="ri-bank-line" aria-hidden="true"></i></span><h2>No Bank Selected</h2>
+    <p>Select a bank from the list to view its profile, customer satisfaction ratings, banking services, and branch locations.</p>
+</section>
+{% else %}
+{% set bank=bank_profile.selected %}
+<div class="bp-selected-profile" data-selected-bank="{{ bank.bank_id }}">
+    <a class="bp-return-link" href="#bp-directory-title">Return to Bank List ↑</a>
+    <section class="bp-card bp-identity" data-bp-card data-requirement="2 3 5 15 16">
+        <div class="bp-identity-head"><div class="bp-identity-name">{{ bank_logo(bank,true) }}<div><p class="bp-eyebrow">Bank Profile · {{ bank.bank_id }}</p><h2 id="bp-selected-name" tabindex="-1">{{ bank.official_name }}</h2><p class="bp-subtitle">{{ bank.bank_classification or 'Classification pending verification' }} · Catalog classification</p></div></div>
+        <div class="bp-actions">
+            {% if session.get('user_id') %}
+            <form action="{{ url_for('bankProfile',bank=bank.bank_id,q=search_query,classification=classification_filter) }}" method="post" data-bookmark-form>
+                <input type="hidden" name="csrf_token" value="{{ csrf_token() }}"><input type="hidden" name="bank" value="{{ bank.bank_id }}"><input type="hidden" name="action" value="{{ 'remove' if bank.bookmarked else 'save' }}">
+                <button class="bp-button bp-secondary" type="submit" data-bookmark-button aria-pressed="{{ 'true' if bank.bookmarked else 'false' }}"><i class="{{ 'ri-bookmark-fill' if bank.bookmarked else 'ri-bookmark-line' }}" aria-hidden="true"></i>{{ 'Bookmarked' if bank.bookmarked else 'Bookmark Bank' }}</button>
+            </form>
+            {% else %}<a class="bp-button bp-secondary" href="{{ url_for('login') }}">Sign In to Bookmark</a>{% endif %}
+            <a class="bp-button" href="{{ url_for('comparison',candidate=bank.bank_id) }}" data-bp-compare><i class="ri-scales-3-line" aria-hidden="true"></i>Add to Comparison</a>
+        </div></div>
+        {% if not bank.in_inventory %}<p class="bp-notice">This canonical bank identity is outside the original 43-entry directory. It remains accessible through this direct link.</p>{% endif %}
+        <div class="bp-overview-description"><h3>Bank Overview</h3><p>{{ bank.profile.details.description or 'Verified bank overview is not yet available.' }}</p></div>
+        <div class="bp-identity-footer"><p class="bp-ranking">{% if bank.research.rank %}Rank #{{ bank.research.rank }} of {{ bank.research.rated_count }} Rated Banks{% else %}Ranking: N/A{% endif %}</p>
+            {% if bank.profile.details.website|safe_http %}<a class="bp-text-link" href="{{ bank.profile.details.website|safe_http }}" target="_blank" rel="noopener noreferrer">Official Website ↗</a>{% endif %}
+            {% if bank.profile.details.source|safe_http %}<a class="bp-text-link" href="{{ bank.profile.details.source|safe_http }}" target="_blank" rel="noopener noreferrer">Overview Source ↗</a>{% endif %}
+        </div>
+    </section>
+
+    <section aria-labelledby="bp-ratings-title" data-requirement="4 6 7 8 9">
+        <div class="bp-section-heading"><h2 id="bp-ratings-title">Customer Satisfaction Ratings</h2><p>Verified research ratings; separate from your personal importance ratings.</p></div>
+        <div class="bp-rating-grid">
+        {% for card in bank.research.cards %}
+            <article class="bp-card bp-rating-card" data-bp-card data-bp-rating="{{ card.key }}"><span class="bp-icon"><i class="{{ card.icon }}" aria-hidden="true"></i></span><h3>{{ 'Overall Satisfaction' if card.key=='overall_satisfaction' else card.label }}</h3>
+            {% if card.value is not none %}
+                <p class="bp-rating-number">{{ '%.2f'|format(card.value) }} <small>/ {{ card.high }}</small></p><meter min="{{ card.low }}" max="{{ card.high }}" value="{{ card.value }}" aria-label="{{ card.label }}">{{ card.value }}</meter>
+                <p class="bp-rating-note">Scale {{ card.low }}–{{ card.high }} · {{ card.count }} rating samples</p>
+                <details class="bp-research-context"><summary>Research Context</summary><p>{{ card.context }}</p>{% for source in card.sources %}<a class="bp-text-link" href="{{ source|safe_http }}" target="_blank" rel="noopener noreferrer">Research Source {{ loop.index }}</a>{% endfor %}</details>
+            {% else %}<p class="bp-rating-number bp-unavailable">N/A</p><span class="bp-empty-track" aria-hidden="true"></span><p class="bp-rating-note">No verified ratings available.</p>{% endif %}
+            </article>
+        {% endfor %}
+        </div>
+    </section>
+
+    <div class="bp-chart-grid">
+        <section class="bp-card" data-bp-card aria-labelledby="bp-bar-title"><h2 id="bp-bar-title">Customer Satisfaction Ratings</h2>
+            {% set available=bank.research.cards|rejectattr('value','none')|list %}
+            {% if available %}<figure class="bp-bars"><figcaption>Verified values on their declared scales. Missing dimensions are labelled N/A.</figcaption>{% for card in bank.research.cards %}<div class="bp-bar-row"><span>{{ card.label }}</span>{% if card.value is not none %}<meter min="{{ card.low }}" max="{{ card.high }}" value="{{ card.value }}" aria-label="{{ card.label }} chart value">{{ card.value }}</meter><strong>{{ '%.2f'|format(card.value) }} / {{ card.high }}</strong>{% else %}<span class="bp-empty-track"></span><span>N/A</span>{% endif %}</div>{% endfor %}</figure>
+            {% else %}<p class="bp-empty" data-chart-empty>No verified customer satisfaction data available.</p>{% endif %}
+        </section>
+        <section class="bp-card" data-bp-card aria-labelledby="bp-radar-title"><h2 id="bp-radar-title">Satisfaction Dimension Breakdown</h2>
+            {% if bank.research.radar %}
+            <figure class="bp-radar"><svg viewBox="0 0 300 260" role="img" aria-labelledby="bp-radar-description"><title id="bp-radar-description">Verified service quality, trust, digital banking and customer loyalty on the same research scale.</title>
+                <g class="bp-radar-grid"><polygon points="150,48 232,130 150,212 68,130"></polygon><polygon points="150,68.5 211.5,130 150,191.5 88.5,130"></polygon><polygon points="150,89 191,130 150,171 109,130"></polygon><polygon points="150,109.5 170.5,130 150,150.5 129.5,130"></polygon><path d="M150 48V212 M68 130H232"></path></g>
+                <polygon class="bp-radar-value" points="{{ bank.research.radar.points }}"></polygon>
+                <g class="bp-radar-labels"><text x="150" y="24" text-anchor="middle">Service Quality</text><text x="265" y="134" text-anchor="middle">Trust</text><text x="150" y="242" text-anchor="middle">Digital Banking</text><text x="31" y="134" text-anchor="middle">Loyalty</text></g>
+            </svg><figcaption>Scale {{ bank.research.radar.low }}–{{ bank.research.radar.high }}. Overall satisfaction is shown separately in the rating cards.</figcaption></figure>
+            {% elif available %}<p class="bp-empty">Some dimensions are missing or are not comparable. Available values appear in the ratings chart; a radar shape requires all four dimensions on a shared scale and research context.</p>
+            {% else %}<p class="bp-empty" data-chart-empty>No verified customer satisfaction data available.</p>{% endif %}
+        </section>
+    </div>
+
+    <section class="bp-card" data-bp-card data-requirement="11" aria-labelledby="bp-products-title">
+        <div class="bp-section-heading"><h2 id="bp-products-title">Banking Services and Products</h2><p>Released evidence only. Product scope, rate basis and conditions remain separate.</p></div>
+        {% if bank.services or bank.products or bank.rates or bank.fees %}
+        <details class="bp-disclosure" open><summary>Available Services <span>{{ bank.services|length }}</span></summary><div class="bp-service-grid">{% for item in bank.services %}<article class="bp-service"><i class="ri-bank-card-line" aria-hidden="true"></i><h3>{{ item.service_name or item.service_id }}</h3><p>{{ item.availability }}</p>{% if item.source_url|safe_http %}<a class="bp-text-link" href="{{ item.source_url|safe_http }}" target="_blank" rel="noopener noreferrer">View Details ↗</a>{% endif %}</article>{% else %}<p class="bp-empty">No verified service availability is currently published.</p>{% endfor %}</div></details>
+        <details class="bp-disclosure" open><summary>Financial Products <span>{{ bank.products|length }}</span></summary>{% for item in bank.products %}<article class="bp-product"><h3>{{ item.product_name }}</h3><p>{{ item.service_name or 'Product category pending verification' }}</p>
+            {% for key,label in [('description','Description'),('currency','Currency'),('initial_deposit','Minimum Opening Deposit'),('maintaining_balance','Maintaining Balance'),('eligibility_requirements','Eligibility Requirements'),('loan_term','Loan Term'),('loan_amount','Loan Amount'),('conditions_raw','Conditions')] %}{% if item.get(key) is not none and item.get(key)!='' %}<p><strong>{{ label }}:</strong> {{ item.get(key) }}</p>{% endif %}{% endfor %}
+            <p>Reviewed {{ item.verified_on }} · Valid through {{ item.valid_until }}</p>{% if item.source_url|safe_http %}<a class="bp-text-link" href="{{ item.source_url|safe_http }}" target="_blank" rel="noopener noreferrer">Official Source ↗</a>{% endif %}
+            {% set product_rates=bank.rates|selectattr('product_id','equalto',item.product_id)|list %}{% if product_rates %}<h4>Published Interest Rates</h4>{{ financial(product_rates,'rates') }}{% endif %}
+            {% set product_fees=bank.fees|selectattr('product_id','equalto',item.product_id)|list %}{% if product_fees %}<h4>Published Fees and Balances</h4>{{ financial(product_fees,'fees') }}{% endif %}
+        </article>{% else %}<p class="bp-empty">No verified financial products are currently published.</p>{% endfor %}</details>
+        <details class="bp-disclosure"><summary>Interest Rates <span>{{ bank.rates|length }}</span></summary>{{ financial(bank.rates,'rates') }}</details>
+        <details class="bp-disclosure"><summary>Fees and Maintaining Balances <span>{{ bank.fees|length }}</span></summary>{{ financial(bank.fees,'fees') }}</details>
+        {% else %}<p class="bp-empty">Verified banking services and product information are not yet available.</p>{% endif %}
+    </section>
+
+    <section class="bp-card" data-bp-card data-requirement="10" aria-labelledby="bp-feedback-title"><h2 id="bp-feedback-title">Customer Feedback Summary</h2>
+        {% if bank.feedback %}<p>{{ bank.feedback.summary }}</p><div class="bp-feedback-grid"><div><h3>Common Positive Experiences</h3><ul>{% for item in bank.feedback.positive %}<li>{{ item }}</li>{% else %}<li>No separately verified themes available.</li>{% endfor %}</ul></div><div><h3>Common Concerns and Areas for Improvement</h3><ul>{% for item in bank.feedback.concerns %}<li>{{ item }}</li>{% else %}<li>No separately verified themes available.</li>{% endfor %}</ul></div></div><p>{{ bank.feedback.count }} eligible rating samples · {{ bank.feedback.context }}</p><a class="bp-text-link" href="{{ bank.feedback.source_url|safe_http }}" target="_blank" rel="noopener noreferrer">Research Source ↗</a>
+        {% else %}<p class="bp-empty">No verified customer feedback is currently available for this bank.</p>{% endif %}
+    </section>
+
+    <section class="bp-card" data-bp-card data-requirement="12" aria-labelledby="bp-safety-title"><div class="bp-section-title"><span class="bp-icon"><i class="ri-shield-check-line" aria-hidden="true"></i></span><h2 id="bp-safety-title">Bank Safety Insights</h2></div>
+        {% if bank.operation %}<dl class="bp-safety-facts"><dt>Supported Operating Status</dt><dd>Verified eligible current operation</dd><dt>Released Bank Classification</dt><dd>{{ bank.operation.bank_classification or 'Not available' }}</dd><dt>Evidence Validity</dt><dd>{{ bank.operation.verified_on }}–{{ bank.operation.valid_until }}</dd></dl>{% if bank.operation.source_url|safe_http %}<a class="bp-text-link" href="{{ bank.operation.source_url|safe_http }}" target="_blank" rel="noopener noreferrer">Operation Evidence ↗</a>{% endif %}<p class="bp-subtitle">Deposit insurance applicability and regulatory advisories require their own verified evidence. Current operation alone does not establish banking safety.</p>
+        {% else %}<p class="bp-empty">Verified bank safety information is currently limited.<br>Consult the relevant official regulatory sources for current information.</p>{% endif %}
+        <p class="bp-footnote">Customer trust reflects perceived confidence. It is separate from regulatory status, deposit insurance and objective safety evidence.</p>
+    </section>
+
+    <section class="bp-card" data-bp-card data-requirement="13 14" aria-labelledby="bp-branches-title">
+        <div class="bp-section-heading bp-branches-heading"><div><h2 id="bp-branches-title">Branch Locations</h2><p>{{ bank.branches|length }} Confirmed Branch{{ '' if bank.branches|length==1 else 'es' }}</p></div>
+            {% if bank.branches %}<a class="bp-button bp-secondary" href="{{ url_for('nearbyBanks',bank=bank.bank_id) }}" data-bp-map><i class="ri-map-pin-line" aria-hidden="true"></i>View on Map</a>{% else %}<span class="bp-button bp-disabled" aria-disabled="true" data-map-unavailable>View on Map</span>{% endif %}
+        </div>
+        {% for branch in bank.branches %}<article class="bp-branch"><h3>{{ branch.branch_name }}</h3><p>{{ branch.street_address }} · {{ branch.locality_name }}</p>{% if branch.get('operating_hours') %}<p>Hours: {{ branch.operating_hours }}</p>{% endif %}{% if branch.get('contact_number') %}<p>Contact: {{ branch.contact_number }}</p>{% endif %}<p class="bp-subtitle">Confirmed location · Reviewed {{ branch.verified_on }} · Valid through {{ branch.valid_until }}</p><a class="bp-text-link" href="{{ url_for('nearbyBanks',bank=bank.bank_id) }}">View on Map ↗</a></article>
+        {% else %}<p class="bp-empty">No confirmed branch locations are currently available.</p>{% endfor %}
+    </section>
+</div>
+{% endif %}

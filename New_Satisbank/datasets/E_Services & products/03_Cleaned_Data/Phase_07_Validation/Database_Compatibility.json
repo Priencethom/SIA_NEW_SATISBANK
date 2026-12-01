@@ -1,0 +1,79 @@
+[
+  {
+    "Aspect": "Product_ID",
+    "Target_Limit": 40,
+    "Maximum_Observed": 8,
+    "Result": "PASS_WIDTH",
+    "Action": "Schema-only inspection; not a live import"
+  },
+  {
+    "Aspect": "Official_Product_Name",
+    "Target_Limit": 512,
+    "Maximum_Observed": 76,
+    "Result": "PASS_WIDTH",
+    "Action": "Schema-only inspection; not a live import"
+  },
+  {
+    "Aspect": "Bank_ID",
+    "Target_Limit": 16,
+    "Maximum_Observed": 6,
+    "Result": "PASS_WIDTH",
+    "Action": "Schema-only inspection; not a live import"
+  },
+  {
+    "Aspect": "Record_ID",
+    "Target_Limit": 120,
+    "Maximum_Observed": 21,
+    "Result": "PASS_WIDTH",
+    "Action": "Schema-only inspection; not a live import"
+  },
+  {
+    "Aspect": "Rate period enums",
+    "Target_Limit": null,
+    "Maximum_Observed": null,
+    "Result": "ADAPTER_REQUIRED",
+    "Action": "PER_ANNUM→ANNUAL; PER_MONTH→MONTHLY; other/multiple periods→UNKNOWN with raw basis retained; never annualize."
+  },
+  {
+    "Aspect": "Verification/status enums",
+    "Target_Limit": null,
+    "Maximum_Observed": null,
+    "Result": "ADAPTER_REQUIRED",
+    "Action": "Historical/conflicting/unresolved/disclosure states do not map directly to VERIFIED. Preserve raw/status in staging payload."
+  },
+  {
+    "Aspect": "Controlled VERIFIED evidence",
+    "Target_Limit": null,
+    "Maximum_Observed": null,
+    "Result": "NOT_OPERATIONALLY_IMPORT_READY",
+    "Action": "Schema requires reviewed_by, verified_on and valid_until; do not invent a reviewer or source validity date."
+  },
+  {
+    "Aspect": "Classification discrepancies",
+    "Target_Limit": null,
+    "Maximum_Observed": null,
+    "Result": "APPROVAL_REQUIRED_BEFORE_MASTER_CHANGE",
+    "Action": "Four canonical vs BSP classification conflicts retained; no master reclassification."
+  },
+  {
+    "Aspect": "Date precision",
+    "Target_Limit": null,
+    "Maximum_Observed": null,
+    "Result": "ADAPTER_REQUIRED",
+    "Action": "Non-day dates cannot be inserted as invented SQLDATEs; keep NULL plus original precision/payload."
+  },
+  {
+    "Aspect": "Import/source keys",
+    "Target_Limit": null,
+    "Maximum_Observed": null,
+    "Result": "ADAPTER_REQUIRED",
+    "Action": "String evidence/source IDs need explicit BIGINT crosswalk and source-file/batch registration; generated CSV row numbering must meet source_row>=2."
+  },
+  {
+    "Aspect": "Live MySQL execution",
+    "Target_Limit": null,
+    "Maximum_Observed": null,
+    "Result": "NOT_EXECUTED",
+    "Action": "No live SQL/credentials/database writes; static schema and SQLite logical tests only."
+  }
+]

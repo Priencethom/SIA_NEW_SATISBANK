@@ -1,0 +1,51 @@
+[
+  {
+    "Requirement": "D012",
+    "Banks With Targeted Records": 18,
+    "Canonical Bank Denominator": 49,
+    "Coverage Percentage": 0.3673469387755102,
+    "Meaning": "Record/evidence presence only; not verified financial operation or branch availability."
+  },
+  {
+    "Requirement": "D013",
+    "Banks With Targeted Records": 13,
+    "Canonical Bank Denominator": 49,
+    "Coverage Percentage": 0.2653061224489796,
+    "Meaning": "Record/evidence presence only; not verified financial operation or branch availability."
+  },
+  {
+    "Requirement": "D014",
+    "Banks With Targeted Records": 18,
+    "Canonical Bank Denominator": 49,
+    "Coverage Percentage": 0.3673469387755102,
+    "Meaning": "Record/evidence presence only; not verified financial operation or branch availability."
+  },
+  {
+    "Requirement": "D015",
+    "Banks With Targeted Records": 6,
+    "Canonical Bank Denominator": 49,
+    "Coverage Percentage": 0.12244897959183673,
+    "Meaning": "Record/evidence presence only; not verified financial operation or branch availability."
+  },
+  {
+    "Requirement": "D016",
+    "Banks With Targeted Records": 17,
+    "Canonical Bank Denominator": 49,
+    "Coverage Percentage": 0.3469387755102041,
+    "Meaning": "Record/evidence presence only; not verified financial operation or branch availability."
+  },
+  {
+    "Requirement": "D017",
+    "Banks With Targeted Records": 49,
+    "Canonical Bank Denominator": 49,
+    "Coverage Percentage": 1.0,
+    "Meaning": "Record/evidence presence only; not verified financial operation or branch availability."
+  },
+  {
+    "Requirement": "D018",
+    "Banks With Targeted Records": 49,
+    "Canonical Bank Denominator": 49,
+    "Coverage Percentage": 1.0,
+    "Meaning": "Record/evidence presence only; not verified financial operation or branch availability."
+  }
+]

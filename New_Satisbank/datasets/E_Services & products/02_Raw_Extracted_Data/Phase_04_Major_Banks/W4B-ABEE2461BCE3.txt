@@ -1,0 +1,146 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_014_official_fallback.txt SHA256: 85b8d8e0baed266c905b7e7e9a2a3d00a967239c4152d880ecc88231718dce4b
+
+Savings & Deposits | Philtrust Bank Corporate Website (https://www.philtrustbank.com/services/savings-and-deposits?qt-requirements=0)
+citeturn95view1 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({"ref_id":"https://www.philtrustbank.com/services/savings-and-deposits?qt-requirements=0","lineno":null}); Total lines: 227
+L0: 【0†Skip to main content】
+L1: 
+L2: [Input]Menu Toggle menu visibility
+L3:   * 【1†Personal】
+L4:     * 【2†Philtrust Online】
+L5:       * 【3†Billls Payment】
+L6:       * 【4†Instapay】
+L7:       * 【5†PESONet】
+L8:     * 【6†Loans】
+L9:     * 【7†Savings & Deposits】
+L10:     * 【8†Personal Trust Services】
+L11:     * 【9†Other Services】
+L12:       * 【10†Safety Deposit Box】
+L13:   * 【1†Business】
+L14:     * 【6†Corporate Loans】
+L15:     * 【11†International Services】
+L16:     * 【12†Institutional Trust Services】
+L17:   * 【1†Our Bank】
+L18:     * 【13†Corporate Profile】
+L19:     * 【14†History】
+L20:     * 【15†Mission, Vision and Values】
+L21:     * 【16†The Management】
+L22:     * 【17†Organizational Chart】
+L23:     * 【18†Shareholding Structure】
+L24:     * 【19†Article of Incorporation, By-Laws and Amendments】
+L25:   * 【1†For Investors】
+L26:     * 【20†Corporate Governance】
+L27:     * 【21†Company Policies】
+L28:     * 【22†Company Disclosures】
+L29:   * 【23†  Branch Locator】
+L30:   * 【24†  Properties】
+L31:   * 【25†  Careers】
+L32:   * 【26†  LOGIN†www.philtrustbankonline.com】
+L33: # Savings & Deposits
+L34: ## Fees and Charges
+L35: PESO CHECKING ACCOUNTS
+L36: 1. Minimum - Initial Deposit
+L37:      a. Individual, Partnership, and Sole Proprietorship Accounts Php 10,000.00
+L38:      b. Corporate Accounts Php 15,000.00
+L39: 2. Monthly Maintenance Charges for Checking Accounts
+L40:      a. Individual, Partnership, and Sole Proprietorship Accounts Php300.00 per month if balance falls below the minimum
+L41: monthly average daily balance of Php10,000.00
+L42:      b. For Corporate Accounts  Php300.00 per month if balance falls below the minimum
+L43: monthly average daily balance of Php15,000.00
+L44:      c. For Dormant Accounts  Php30.00 per month on dormant deposit accounts if
+L45: balance falls below the minimum monthly average daily
+L46: balance if inactive for five (5) years and upon prior notice.
+L47: 3. Rejected Checks Issued
+L48:      a. Rejected due to uncollected or insufficient funds (CICSRR Sec.24.1 & 24.5) Php2,000.00 service charge plus penalty charge of
+L49: Php200.00 per day for every Php40,000.00 or a fraction
+L50: thereof based on amount of check, to be charged on
+L51: both working and non-working days.
+L52:      b. Rejected due to exceeds authority limit
+L53:          (CICSRR Sec.24.1 & 24.5) Service charge of Php2,000.00
+L54:      c. Returned checks for reason "Payment Stopped"
+L55:         (Funded or Unfunded) (CICSRR Sec.24.1 & 24.5) Php2,000.00 service charge plus penalty charge of Php200.00 per day for every Php40,000.00 or a fraction
+L56: thereof based on amount of check, to be charged on both working and non-working days.
+L57: 4. Checkbook requisition At prevailing rate set by the Printing Company Presently.
+L58: Php250.00 - Personal Checks
+L59: Php500.00 - Commercial Checks
+L60: 
+L61: PESO SAVINGS ACCOUNTS
+L62: 1. Minimum - Initial Deposit Php 2,000.00
+L63: 2. Monthly Maintenance Charge
+L64:         Active Accounts No interest shall be paid if balance falls below the minimum
+L65: monthly average daily balance of Php5,000.00 Php300.00 per month if balance falls below the minimum
+L66: monthly average daily balance of Php2,000.00 for two (2)
+L67: consecutive months.
+L68:         Dormant Accounts Php30.00 per month on dormant deposit accounts if balance
+L69: falls below the minimum monthly average daily balance if
+L70: inactive for five (5) years and upon prior notice. Php300.00 per month if balance falls below the minimum
+L71: monthly average daily balance of Php2,000.00
+L72: 3. Closing of Accounts Php200.00 if account is closed within 30 days from the date
+L73: of account opening.
+L74: 4. Accounts with Automatic Transfer Arrangement Php300.00 per month on regular Peso Savings Account with
+L75: Automatic Transfer Arrangement (ATA) if balance falls below
+L76: the minimum monthly average daily balance of Php10,000 for
+L77: individual account and Php20,000 for corporate account.
+L78: 5. Lost Passbook Php200.00 charge for the replacement of lost passbook.
+L79: PESO SAVINGS ATM ACCOUNTS
+L80: 1. Minimum - Initial Deposit Php 500.00
+L81: 2. Monthly Maintenance Charge
+L82:      a.  Active Accounts No interest shall be paid if balance falls below the
+L83: minimum monthly average daily balance of Php5,000.00 Php300.00 per month if balance falls below the minimum
+L84: monthly average daily balance of Php500.00 for two (2)
+L85: consecutive months.
+L86:      b.  Dormant Accounts Php30.00 per month on dormant deposit accounts if
+L87: balance falls below the minimum monthly average daily
+L88: balance if inactive for five (5) years and upon prior notice. Php300.00 per month if balance falls below the minimum
+L89: monthly average daily balance of Php500.00
+L90: 3. Closing of Accounts Php200.00 if account is closed within 30 days from the date
+L91: of account opening.
+L92: 4. Replacement of Damaged/Lost/Stolen ATM Card Php150.00
+L93: 5. Change of PIN(forgotten) Php150.00
+L94: 6. Replacement of a misprinted card
+L95: (If already received by the cardholder) Php150.00
+L96: 7. Replacement of a misprinted card
+L97: (Due to erroneous data/info input by branch personnel)
+L98: Branch expense or charge to new accounts. Php150.00
+L99: 8. Other Charges
+L100:      a. Inter-Bank Fund Transfer Fee (IBFT) Php25.00
+L101:      b. Acquirer Balance Inquiry Fee Php2.00
+L102:      c. Acquirer Withdrawal Fee Php15.00
+
+
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_016_detail_sections.txt SHA256: c44176dee10832d64f939bdf9dc40cbb768830db1b2314bc85cf92913119c00d
+
+Savings & Deposits | Philtrust Bank Corporate Website (https://www.philtrustbank.com/services/savings-and-deposits?qt-requirements=0)
+citeturn97view5 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({"ref_id":"turn95view1","lineno":101}); Total lines: 227
+L90: 3. Closing of Accounts Php200.00 if account is closed within 30 days from the date
+L91: of account opening.
+L92: 4. Replacement of Damaged/Lost/Stolen ATM Card Php150.00
+L93: 5. Change of PIN(forgotten) Php150.00
+L94: 6. Replacement of a misprinted card
+L95: (If already received by the cardholder) Php150.00
+L96: 7. Replacement of a misprinted card
+L97: (Due to erroneous data/info input by branch personnel)
+L98: Branch expense or charge to new accounts. Php150.00
+L99: 8. Other Charges
+L100:      a. Inter-Bank Fund Transfer Fee (IBFT) Php25.00
+L101:      b. Acquirer Balance Inquiry Fee Php2.00
+L102:      c. Acquirer Withdrawal Fee Php15.00
+L103:      d. Maximum withdrawal amount per day Php20,000.00
+L104:      e. Maximum withdrawal frequency per day none
+L105:      f. Maximum withdrawal amount per transaction (PTC's ATM) Php10,000.00
+L106:      g. Minimum withdrawal amount per transaction (PTC's ATM) Php100.00
+L107:      h. ATM card jacket Php10.00
+L108:      i. ATM Account Over the Counter withdrawal (less than the standard withdrawal limit) Php100.00
+L109:      j. CCTV Viewing - For Metro Manila Branches Php1,000.00
+L110:      k. CCTV Viewing - For Provincial Branches Php1,500.00
+L111: PESO TIME DEPOSIT
+L112: 1. Minimum - Initial Deposit Php5,000.00
+L113: 2. Doc. Stamps Tax Php 1.50 for every Php 200.00 of fraction thereof
+L114: 3. Pretermination - TCD
+L115:      a. Within the first half of the agreed term 25% of agreed interest rate No interest will be paid if preterminated within 7 days from
+L116: the date of deposit/renewal (Memo dated April 21, 1993)
+L117:      b. Within the second half of the agreed term 50% of agreed interest rate Cost of documentary stamps php1.50 for every Php200.00
+L118: or fraction thereof Time deposit with term of less than 1 year the Doc. Stamp
+L119: shall be of a proportional amount in accordance with the ratio
+L120: of its term in number of days to 365 days (R.A 9243 Sec.179) If preterminated will be charged to the proceeds
+L121: of the placement. No interest will be paid if preterminated within
+L122: 7 days (Memo dated April 21, 1993)

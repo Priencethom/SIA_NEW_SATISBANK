@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.maybank.com.ph/",
+  "Bank_IDs": [
+    "SB-022"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-11FA2251AFB2F36C",
+  "Access_UTC": "2026-11-29T10:28:36.103249+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.maybank.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-11FA2251AFB2F36C.html",
+  "Archive_SHA256": "870472db201f6f77d29db05b0d340a1f346ea561b5dbfa5fdf4aeed50bb718ea",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-11FA2251AFB2F36C.txt",
+  "Text_SHA256": "80cd16b34dab20fe19bf3b900a37615d851456d54f47d2e431b970b7c58e0c97",
+  "Bytes": 1696,
+  "Text_Characters": 31,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT"
+}

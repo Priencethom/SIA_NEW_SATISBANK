@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.queenbank.com.ph/",
+  "Bank_IDs": [
+    "SB-030"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-A477BBA33B807237",
+  "Access_UTC": "2026-11-29T10:28:37.420413+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.queenbank.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Thu, 10 Sep 2026 09:47:36 GMT",
+  "HTTP_ETag": "\"5408-6aa27cb8-c4c0796f0cbadec2;;;\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-A477BBA33B807237.html",
+  "Archive_SHA256": "106c043c35214c01e750db4430cafac331987dd7b882d00f37a4fd78aecb8d9d",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-A477BBA33B807237.txt",
+  "Text_SHA256": "674f79ce554847c91adb6ac19bab95a0e8f6f822a8f2adbd04f8709e5b70c744",
+  "Bytes": 21512,
+  "Text_Characters": 6242,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

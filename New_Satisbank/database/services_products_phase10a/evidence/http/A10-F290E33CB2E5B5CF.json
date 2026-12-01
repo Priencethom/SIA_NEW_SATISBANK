@@ -1,0 +1,39 @@
+{
+  "URL": "https://www.bankcom.com.ph/personal/credit-cards/",
+  "Bank_IDs": [
+    "SB-004"
+  ],
+  "Source_Keys": [
+    "P4|S4-F290E33CB2E5"
+  ],
+  "Purposes": [
+    "LEGACY_STAGED_URL",
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "aca3cff79cf030c2c0ecc0a83e2f2d90df108a58307478c8b48c8512f85ba934"
+  ],
+  "Evidence_ID": "A10-F290E33CB2E5B5CF",
+  "Access_UTC": "2026-11-29T10:27:39.963193+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bankcom.com.ph/personal/credit-cards/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-F290E33CB2E5B5CF.html",
+  "Archive_SHA256": "27a70221f988e5f1a7303b7a53a917222f8bbbdb0e433d8ce430355d624311ac",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-F290E33CB2E5B5CF.txt",
+  "Text_SHA256": "08f0282396f8630a68d57077be9df983421e93f4b4dbb94894068635260bae81",
+  "Bytes": 194918,
+  "Text_Characters": 46036,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-F290E33CB2E5B5CF",
+  "Original Phase10 URL": "https://www.bankcom.com.ph/personal/credit-cards/"
+}

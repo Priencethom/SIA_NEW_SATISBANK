@@ -1,0 +1,5 @@
+{
+  "raw_train_test_exact_pair_overlap": 4,
+  "cleaned_train_test_exact_pair_overlap": 0,
+  "method": "Exact text plus label only; no near-duplicate, model, licensing or banking-domain validation."
+}

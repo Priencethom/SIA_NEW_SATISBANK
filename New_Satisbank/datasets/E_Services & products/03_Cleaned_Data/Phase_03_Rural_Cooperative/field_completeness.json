@@ -1,0 +1,72 @@
+[
+  {
+    "Field": "Minimum Opening Deposit",
+    "Applicable Products": 84,
+    "Source Wording Present": 53,
+    "Presence Rate": 0.6309523809523809,
+    "Definition": "Content presence, not verified current completeness. Qualitative rates count as text; numerical rate disclosure is separately reported."
+  },
+  {
+    "Field": "Maintaining Balance",
+    "Applicable Products": 84,
+    "Source Wording Present": 40,
+    "Presence Rate": 0.47619047619047616,
+    "Definition": "Content presence, not verified current completeness. Qualitative rates count as text; numerical rate disclosure is separately reported."
+  },
+  {
+    "Field": "Interest Rate",
+    "Applicable Products": 196,
+    "Source Wording Present": 95,
+    "Presence Rate": 0.4846938775510204,
+    "Definition": "Content presence, not verified current completeness. Qualitative rates count as text; numerical rate disclosure is separately reported."
+  },
+  {
+    "Field": "Loan Amount",
+    "Applicable Products": 112,
+    "Source Wording Present": 23,
+    "Presence Rate": 0.20535714285714285,
+    "Definition": "Content presence, not verified current completeness. Qualitative rates count as text; numerical rate disclosure is separately reported."
+  },
+  {
+    "Field": "Loan Term",
+    "Applicable Products": 112,
+    "Source Wording Present": 38,
+    "Presence Rate": 0.3392857142857143,
+    "Definition": "Content presence, not verified current completeness. Qualitative rates count as text; numerical rate disclosure is separately reported."
+  },
+  {
+    "Field": "Eligibility Requirements",
+    "Applicable Products": 219,
+    "Source Wording Present": 56,
+    "Presence Rate": 0.2557077625570776,
+    "Definition": "Content presence, not verified current completeness. Qualitative rates count as text; numerical rate disclosure is separately reported."
+  },
+  {
+    "Field": "Documentary Requirements",
+    "Applicable Products": 219,
+    "Source Wording Present": 70,
+    "Presence Rate": 0.319634703196347,
+    "Definition": "Content presence, not verified current completeness. Qualitative rates count as text; numerical rate disclosure is separately reported."
+  },
+  {
+    "Field": "Transaction Fees",
+    "Applicable Products": 219,
+    "Source Wording Present": 34,
+    "Presence Rate": 0.1552511415525114,
+    "Definition": "Content presence, not verified current completeness. Qualitative rates count as text; numerical rate disclosure is separately reported."
+  },
+  {
+    "Field": "Processing Fees",
+    "Applicable Products": 219,
+    "Source Wording Present": 9,
+    "Presence Rate": 0.0410958904109589,
+    "Definition": "Content presence, not verified current completeness. Qualitative rates count as text; numerical rate disclosure is separately reported."
+  },
+  {
+    "Field": "Collateral Requirements",
+    "Applicable Products": 112,
+    "Source Wording Present": 24,
+    "Presence Rate": 0.21428571428571427,
+    "Definition": "Content presence, not verified current completeness. Qualitative rates count as text; numerical rate disclosure is separately reported."
+  }
+]

@@ -1,0 +1,27 @@
+Dataset,Status,Rows,Meaning
+Service Availability,LEGACY_REFERENCE_UNRESOLVED,17,Status applies to the stated row scope; identity or publication support never verifies all product details
+Service Availability,PARTIALLY_VERIFIED_PUBLISHED_OFFERINGS,32,Status applies to the stated row scope; identity or publication support never verifies all product details
+Loan Types,LEGACY_REFERENCE_UNRESOLVED,29,Status applies to the stated row scope; identity or publication support never verifies all product details
+Loan Types,PARTIALLY_VERIFIED_PUBLISHED_OFFERINGS,20,Status applies to the stated row scope; identity or publication support never verifies all product details
+Loan Product Details,LEGACY_REFERENCE_UNRESOLVED,69,Status applies to the stated row scope; identity or publication support never verifies all product details
+Loan Product Details,PARTIALLY_VERIFIED_PUBLISHED_IDENTITY,126,Status applies to the stated row scope; identity or publication support never verifies all product details
+Product Catalog,LEGACY_REFERENCE_UNRESOLVED,28,Status applies to the stated row scope; identity or publication support never verifies all product details
+Product Catalog,PARTIALLY_VERIFIED_PUBLISHED_IDENTITY,517,Status applies to the stated row scope; identity or publication support never verifies all product details
+Interest Rates,LEGACY_NOT_PUBLICLY_DISCLOSED,38,Status applies to the stated row scope; identity or publication support never verifies all product details
+Interest Rates,LEGACY_UNRESOLVED,266,Status applies to the stated row scope; identity or publication support never verifies all product details
+Interest Rates,LEGACY_CONFLICTING,58,Status applies to the stated row scope; identity or publication support never verifies all product details
+Interest Rates,VERIFIED_PUBLISHED_CLAIM,93,Status applies to the stated row scope; identity or publication support never verifies all product details
+Interest Rates,HISTORICAL_NOT_CURRENT,11,Status applies to the stated row scope; identity or publication support never verifies all product details
+Fees and Balances,LEGACY_UNRESOLVED,96,Status applies to the stated row scope; identity or publication support never verifies all product details
+Fees and Balances,VERIFIED_PUBLISHED_CLAIM,462,Status applies to the stated row scope; identity or publication support never verifies all product details
+Fees and Balances,HISTORICAL_NOT_CURRENT,1,Status applies to the stated row scope; identity or publication support never verifies all product details
+Source Provenance,LEGACY_REFERENCE_UNRESOLVED,205,Status applies to the stated row scope; identity or publication support never verifies all product details
+Source Provenance,VERIFIED,1183,Status applies to the stated row scope; identity or publication support never verifies all product details
+Source Provenance,HISTORICAL,12,Status applies to the stated row scope; identity or publication support never verifies all product details
+Source Provenance,IDENTITY_SUPPORTED,517,Status applies to the stated row scope; identity or publication support never verifies all product details
+Validation,LEGACY_REFERENCE_UNRESOLVED,166,Status applies to the stated row scope; identity or publication support never verifies all product details
+Validation,AUDIT_HOLD,7,Status applies to the stated row scope; identity or publication support never verifies all product details
+Validation,CONFLICTING,4,Status applies to the stated row scope; identity or publication support never verifies all product details
+Validation,PRIOR_REGISTER_REFERENCE,1,Status applies to the stated row scope; identity or publication support never verifies all product details
+Bank Master,REGULATORY_IDENTITY_REFERENCE,45,Status applies to the stated row scope; identity or publication support never verifies all product details
+Bank Master,CONFLICTING_CLASSIFICATION,4,Status applies to the stated row scope; identity or publication support never verifies all product details

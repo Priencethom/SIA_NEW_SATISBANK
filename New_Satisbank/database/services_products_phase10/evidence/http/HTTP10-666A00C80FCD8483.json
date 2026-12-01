@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.gmbank.com.ph/deposit-details-easy-savings/",
+  "Bank_IDs": [
+    "SB-018"
+  ],
+  "Source_Keys": [
+    "P3|SRC-666A00C80FCD"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "1b6badc12a29e9a425bd2631b8ce0c35374395ad82a4166af425abac8a79bb8a"
+  ],
+  "Evidence_ID": "HTTP10-666A00C80FCD8483",
+  "Access_UTC": "2026-11-29T10:27:52.451235+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.gmbank.com.ph/deposit-details-easy-savings/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-666A00C80FCD8483.html",
+  "Archive_SHA256": "5482aa74af36530c10e88ff09cc219dc2bc7519ed5797cd188114e989ed6b6fa",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-666A00C80FCD8483.txt",
+  "Text_SHA256": "5af8d465c979f3ae557ca2fda7f38c02c8bf9f5100c4ea87be6cb6202eb07884",
+  "Bytes": 90366,
+  "Text_Characters": 4510,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.metrobank.com.ph/personal/accounts/savings/spark-savings-account",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [
+    "P4|S4-B695AB238AE5"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "75ff8c37ed42ce09c0c56d96259277afa7bcfdfbb2dbfb7cd193299ea6a5aeeb"
+  ],
+  "Evidence_ID": "HTTP10-B695AB238AE505C8",
+  "Access_UTC": "2026-11-29T10:28:14.987904+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/personal/accounts/savings/spark-savings-account",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"16ihwarf3rm2lv1\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-B695AB238AE505C8.html",
+  "Archive_SHA256": "e0a5ba1c857f23d748276fd5e33f95787acab678e81a82bf7e077bd51c121f93",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-B695AB238AE505C8.txt",
+  "Text_SHA256": "1e9c7636f46c2f63ec917a3356cf2ad1c5012602babfca1b856ead2d6f8bfec6",
+  "Bytes": 121677,
+  "Text_Characters": 46211,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

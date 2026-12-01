@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.metrobank.com.ph/articles/online-time-deposit-up-to-5-percent-per-annum",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-290EE78DE79AA079",
+  "Access_UTC": "2026-11-29T10:27:43.919913+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/articles/online-time-deposit-up-to-5-percent-per-annum",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"x097kue8yy1mtl\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-290EE78DE79AA079.html",
+  "Archive_SHA256": "ec76f20d040f1018213540e18932ad6d3fe4848b8fca182e08f5f8154ad1acaf",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-290EE78DE79AA079.txt",
+  "Text_SHA256": "5efd77c3d429c008bc3e2ccfb9b2fc33bee1aa66801a1658ca80fa3088cad942",
+  "Bytes": 76240,
+  "Text_Characters": 26678,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

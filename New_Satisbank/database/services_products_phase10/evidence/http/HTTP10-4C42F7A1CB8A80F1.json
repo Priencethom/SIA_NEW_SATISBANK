@@ -1,0 +1,28 @@
+{
+  "URL": "https://www.bsp.gov.ph/_api/web/lists/getbytitle('Financial%20Institution')/items?%24select=Title%2CCode&%24top=5000",
+  "Bank_IDs": [],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-4C42F7A1CB8A80F1",
+  "Access_UTC": "2026-11-29T10:32:42.266698+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bsp.gov.ph/_api/web/lists/getbytitle('Financial%20Institution')/items?%24select=Title%2CCode&%24top=5000",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/json;odata=minimalmetadata;streaming=true;charset=utf-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:32:42 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-4C42F7A1CB8A80F1.jsonbody",
+  "Archive_SHA256": "dd11b67240f835dd831b950ea88a0a1fbc30d5dda993731d5375f5ac4a11347b",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-4C42F7A1CB8A80F1.txt",
+  "Text_SHA256": "cc35f822ce7527c9ff7622159e0e0393b7f2be54ce342d4596f08e0021eb6a77",
+  "Bytes": 8932,
+  "Text_Characters": 5957,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

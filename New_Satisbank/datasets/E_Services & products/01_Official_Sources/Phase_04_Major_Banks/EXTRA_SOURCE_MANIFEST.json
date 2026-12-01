@@ -1,0 +1,1525 @@
+[
+  {
+    "Source_ID": "S4-E0AD89D51E2D",
+    "Bank_ID": "SB-030",
+    "Requested_URL": "https://www.queenbank.com.ph/images/QCDB/2025/psd.jpg",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.queenbank.com.ph/images/QCDB/2025/psd.jpg",
+    "Content_Type": "image/jpeg",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E0AD89D51E2D.bin",
+    "Bytes": 131047,
+    "SHA256": "2926b79ce0a4b5c5beef756be01b053f31b24c5fb3492ecb3ade118f01d525f7",
+    "HTTP_Last_Modified": "Thu, 25 Jun 2026 08:08:20 GMT",
+    "Status": "ARCHIVED",
+    "Links": []
+  },
+  {
+    "Source_ID": "S4-62A6D19A5F3C",
+    "Bank_ID": "SB-030",
+    "Requested_URL": "https://www.queenbank.com.ph/images/QCDB/2025/cap.jpg",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.queenbank.com.ph/images/QCDB/2025/cap.jpg",
+    "Content_Type": "image/jpeg",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-62A6D19A5F3C.bin",
+    "Bytes": 153098,
+    "SHA256": "bfe74e74bccb8d3db1ab34f9d2c6e00213a48169288cb5a616138e20392aadd0",
+    "HTTP_Last_Modified": "Thu, 25 Jun 2026 08:08:16 GMT",
+    "Status": "ARCHIVED",
+    "Links": []
+  },
+  {
+    "Source_ID": "S4-9742DA4F53F4",
+    "Bank_ID": "SB-030",
+    "Requested_URL": "https://www.queenbank.com.ph/images/QCDB/2023/fd.jpg",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.queenbank.com.ph/images/QCDB/2023/fd.jpg",
+    "Content_Type": "image/jpeg",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-9742DA4F53F4.bin",
+    "Bytes": 100500,
+    "SHA256": "61397e9df7c9d2f9118ad62ee22362e2afccf2da43cf895fddb12d41487cd35f",
+    "HTTP_Last_Modified": "Thu, 25 Jun 2026 08:08:43 GMT",
+    "Status": "ARCHIVED",
+    "Links": []
+  },
+  {
+    "Source_ID": "S4-79FC475F7C8C",
+    "Bank_ID": "SB-030",
+    "Requested_URL": "https://www.queenbank.com.ph/images/QCDB/2021/ptd.jpg",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.queenbank.com.ph/images/QCDB/2021/ptd.jpg",
+    "Content_Type": "image/jpeg",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-79FC475F7C8C.bin",
+    "Bytes": 89042,
+    "SHA256": "83d301e922dc07433ef068d2af24a48f0c1b0f1bca313534af5f360ac91c59dc",
+    "HTTP_Last_Modified": "Thu, 25 Jun 2026 08:08:59 GMT",
+    "Status": "ARCHIVED",
+    "Links": []
+  },
+  {
+    "Source_ID": "S4-F552C73F3C95",
+    "Bank_ID": "SB-030",
+    "Requested_URL": "https://www.queenbank.com.ph/images/QCDB/2024/prod.jpg",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.queenbank.com.ph/images/QCDB/2024/prod.jpg",
+    "Content_Type": "image/jpeg",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-F552C73F3C95.bin",
+    "Bytes": 105507,
+    "SHA256": "2bfe7c978e7b0fb36a9e412d47f059d9d5fc916ff7944fdab205d7a0e9a7856c",
+    "HTTP_Last_Modified": "Thu, 25 Jun 2026 08:08:35 GMT",
+    "Status": "ARCHIVED",
+    "Links": []
+  },
+  {
+    "Source_ID": "S4-35D709CA0A26",
+    "Bank_ID": "SB-030",
+    "Requested_URL": "https://www.queenbank.com.ph/images/QCDB/2025/prod1.jpg",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.queenbank.com.ph/images/QCDB/2025/prod1.jpg",
+    "Content_Type": "image/jpeg",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-35D709CA0A26.bin",
+    "Bytes": 37450,
+    "SHA256": "5600b93ac3431e803ffab587f11406c6d0a0f73731544b792ac41ac2b2d8f555",
+    "HTTP_Last_Modified": "Thu, 25 Jun 2026 08:08:19 GMT",
+    "Status": "ARCHIVED",
+    "Links": []
+  },
+  {
+    "Source_ID": "S4-000BD343E393",
+    "Bank_ID": "SB-030",
+    "Requested_URL": "https://www.queenbank.com.ph/images/QCDB/2025/prod2.jpg",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.queenbank.com.ph/images/QCDB/2025/prod2.jpg",
+    "Content_Type": "image/jpeg",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-000BD343E393.bin",
+    "Bytes": 33657,
+    "SHA256": "5121972c819d755ed129d79faeae73d551ab612307a8d2fd8b2fbe822baaf839",
+    "HTTP_Last_Modified": "Thu, 25 Jun 2026 08:08:19 GMT",
+    "Status": "ARCHIVED",
+    "Links": []
+  },
+  {
+    "Source_ID": "S4-00A566ACE3E2",
+    "Bank_ID": "SB-030",
+    "Requested_URL": "https://www.queenbank.com.ph/images/Documents/sblaf_req.pdf",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.queenbank.com.ph/images/Documents/sblaf_req.pdf",
+    "Content_Type": "application/pdf",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-00A566ACE3E2.pdf",
+    "Bytes": 408825,
+    "SHA256": "e3aa95857fb91167d94c59395ec5357d9ae2d15ec519bda89c22055dc21869af",
+    "HTTP_Last_Modified": "Thu, 25 Jun 2026 08:11:13 GMT",
+    "Status": "ARCHIVED",
+    "Links": []
+  },
+  {
+    "Source_ID": "S4-3AAD4AFEC5F2",
+    "Bank_ID": "SB-022",
+    "Requested_URL": "https://www.maybank.com.ph/en/personal/loans/personal-loan.page",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.maybank.com.ph/en/personal/loans/personal-loan.page",
+    "Content_Type": "text/html; charset=UTF-8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3AAD4AFEC5F2.html",
+    "Bytes": 55134,
+    "SHA256": "e96ea45fd06d94174efe67f14a39bf938b7c661a0563c84fd57a195bafb08c34",
+    "HTTP_Last_Modified": null,
+    "Status": "ARCHIVED",
+    "Links": [
+      {
+        "text": "iSave >",
+        "url": "https://www.maybank.com.ph/en/personal/move/isave.html"
+      },
+      {
+        "text": "Corporate Banking >",
+        "url": "https://www.maybank.com.ph/en/corporate-banking/index.html"
+      },
+      {
+        "text": "Islamic Banking >",
+        "url": "https://www.maybank.com.ph/en/islamic-banking/index.html"
+      },
+      {
+        "text": "Promotions >",
+        "url": "https://www.maybank.com.ph/en/promotions/promos.page"
+      },
+      {
+        "text": "About Us >",
+        "url": "https://www.maybank.com.ph/en/about-us/index.page"
+      },
+      {
+        "text": "Deposits >",
+        "url": "https://www.maybank.com.ph/en/personal/deposits.page"
+      },
+      {
+        "text": "Savings >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/savings.page"
+      },
+      {
+        "text": "Current >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/current.page"
+      },
+      {
+        "text": "Time Deposit >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/time-deposit.page"
+      },
+      {
+        "text": "ATM >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/debit-cards.page?"
+      },
+      {
+        "text": "U.S. Dollar >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/us-dollar.page?"
+      },
+      {
+        "text": "Investments >",
+        "url": "https://www.maybank.com.ph/en/personal/investment.page"
+      },
+      {
+        "text": "Trust >",
+        "url": "https://www.maybank.com.ph/en/personal/investment/trust.page"
+      },
+      {
+        "text": "Treasury >",
+        "url": "https://www.maybank.com.ph/en/personal/investment/treasury.page"
+      },
+      {
+        "text": "List of Brokers and Salesman >",
+        "url": "https://www.maybank.com.ph/en/personal/investment/brokers.page"
+      },
+      {
+        "text": "Other Sites +",
+        "url": "https://www.maybank.com.ph/en/personal/loans/personal-loan.page"
+      },
+      {
+        "text": "Premier Wealth >",
+        "url": "http://www.maybankpremierwealth.com/ph/en/aboutus.html"
+      },
+      {
+        "text": "Maybank Worldwide >",
+        "url": "http://www.maybank.com/en/worldwide.page?"
+      },
+      {
+        "text": "View all countries >",
+        "url": "http://www.maybank.com/en/worldwide/all-countries.page"
+      },
+      {
+        "text": "Customer Service >",
+        "url": "https://www.maybank.com.ph/en/customer-service/contact-us.page"
+      },
+      {
+        "text": "(+632)8588-3888",
+        "url": "tel:+63285883888"
+      },
+      {
+        "text": "1800-10-588-3888",
+        "url": "tel:+1800105883888"
+      },
+      {
+        "text": "mpi.customerservice@maybank.com",
+        "url": "mailto:mpi.customerservice@maybank.com"
+      },
+      {
+        "text": "Maybank",
+        "url": "https://www.maybank.com.ph/en/personal/index.page"
+      },
+      {
+        "text": "",
+        "url": "https://www.maybank2u.com.ph/RIBNOW/common/Login.do"
+      },
+      {
+        "text": "Expand Menu",
+        "url": "javascript:void(0);"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/personal/loans.page"
+      },
+      {
+        "text": "Personal Banking",
+        "url": "https://www.maybank.com.ph/en/personal/index.page"
+      },
+      {
+        "text": "Loans",
+        "url": "https://www.maybank.com.ph/en/personal/loans.page"
+      },
+      {
+        "text": "Get it Now!",
+        "url": "https://www.maybank.com.ph/en/personal/loans/personal-loan.page"
+      },
+      {
+        "text": "maybank.com.ph",
+        "url": "http://www.maybank.com.ph"
+      },
+      {
+        "text": "Is There Someone I Can Speak To? Contact us via:\n\nEmail: mpi.customerservice@maybank.com\n\nCall: (02) 8588-3888 or PLDT Toll-free number 1800 10 588 3888",
+        "url": "tel:+63277391620"
+      },
+      {
+        "text": "How Do I Find You? Locate us at any of our branches nationwide",
+        "url": "https://www.maybank.com.ph/en/customer-service/find-a-maybank-near-you.page"
+      },
+      {
+        "text": "Auto Loan",
+        "url": "https://www.maybank.com.ph/en/personal/loans/auto.page"
+      },
+      {
+        "text": "MaxiHome Loan",
+        "url": "https://www.maybank.com.ph/en/personal/loans/maxihome-loan.page"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/personal/loans.page"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/personal/loans.page"
+      },
+      {
+        "text": "Maybank Mastercard Standard",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards/mastercard-standard.page"
+      },
+      {
+        "text": "Internet Banking Terms & Conditions |",
+        "url": "https://www.maybank.com.ph/en/personal/maybank2u/terms-conditions.page"
+      },
+      {
+        "text": "Security, Privacy & Client Charter |",
+        "url": "https://www.maybank.com.ph/en/personal/Security/privacy-policy.page"
+      },
+      {
+        "text": "About Us |",
+        "url": "https://www.maybank.com.ph/en/about-us/index.page"
+      },
+      {
+        "text": "Careers",
+        "url": "https://www.maybank.com.ph/en/personal/careers/opportunities.page"
+      },
+      {
+        "text": "mpi.customerservice@maybank.com.",
+        "url": "mailto:mpi.customerservice@maybank.com"
+      },
+      {
+        "text": "https://www.bsp.gov.ph",
+        "url": "https://www.bsp.gov.ph"
+      },
+      {
+        "text": "Close",
+        "url": "https://www.maybank.com.ph/en/personal/loans/personal-loan.page"
+      },
+      {
+        "text": "Proceed",
+        "url": "https://www.maybank.com.ph/en/personal/loans/personal-loan.page"
+      },
+      {
+        "text": "Cancel",
+        "url": "https://www.maybank.com.ph/en/personal/loans/personal-loan.page"
+      },
+      {
+        "text": "Previous Page",
+        "url": "https://www.maybank.com.ph/en/personal/loans/personal-loan.page"
+      },
+      {
+        "text": "Next Page",
+        "url": "https://www.maybank.com.ph/en/personal/loans/personal-loan.page"
+      }
+    ],
+    "Title": "Personal Loan | Maybank Philippines",
+    "Publication_Date": null,
+    "Full_Text_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3AAD4AFEC5F2_full.txt",
+    "Content_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3AAD4AFEC5F2_content.txt",
+    "Tables_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3AAD4AFEC5F2_tables.json"
+  },
+  {
+    "Source_ID": "S4-CAE9243ED8EA",
+    "Bank_ID": "SB-022",
+    "Requested_URL": "https://www.maybank.com.ph/en/personal/loans/bank-charges.page",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.maybank.com.ph/en/personal/loans/bank-charges.page",
+    "Content_Type": "text/html; charset=UTF-8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CAE9243ED8EA.html",
+    "Bytes": 52686,
+    "SHA256": "fc28aeaded3a81f692505645b13667f031155a67a562742762a7344ee9abbbfe",
+    "HTTP_Last_Modified": null,
+    "Status": "ARCHIVED",
+    "Links": [
+      {
+        "text": "iSave >",
+        "url": "https://www.maybank.com.ph/en/personal/move/isave.html"
+      },
+      {
+        "text": "Corporate Banking >",
+        "url": "https://www.maybank.com.ph/en/corporate-banking/index.html"
+      },
+      {
+        "text": "Islamic Banking >",
+        "url": "https://www.maybank.com.ph/en/islamic-banking/index.html"
+      },
+      {
+        "text": "Promotions >",
+        "url": "https://www.maybank.com.ph/en/promotions/promos.page"
+      },
+      {
+        "text": "About Us >",
+        "url": "https://www.maybank.com.ph/en/about-us/index.page"
+      },
+      {
+        "text": "Deposits >",
+        "url": "https://www.maybank.com.ph/en/personal/deposits.page"
+      },
+      {
+        "text": "Savings >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/savings.page"
+      },
+      {
+        "text": "Current >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/current.page"
+      },
+      {
+        "text": "Time Deposit >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/time-deposit.page"
+      },
+      {
+        "text": "ATM >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/debit-cards.page?"
+      },
+      {
+        "text": "U.S. Dollar >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/us-dollar.page?"
+      },
+      {
+        "text": "Investments >",
+        "url": "https://www.maybank.com.ph/en/personal/investment.page"
+      },
+      {
+        "text": "Trust >",
+        "url": "https://www.maybank.com.ph/en/personal/investment/trust.page"
+      },
+      {
+        "text": "Treasury >",
+        "url": "https://www.maybank.com.ph/en/personal/investment/treasury.page"
+      },
+      {
+        "text": "List of Brokers and Salesman >",
+        "url": "https://www.maybank.com.ph/en/personal/investment/brokers.page"
+      },
+      {
+        "text": "Other Sites +",
+        "url": "https://www.maybank.com.ph/en/personal/loans/bank-charges.page"
+      },
+      {
+        "text": "Premier Wealth >",
+        "url": "http://www.maybankpremierwealth.com/ph/en/aboutus.html"
+      },
+      {
+        "text": "Maybank Worldwide >",
+        "url": "http://www.maybank.com/en/worldwide.page?"
+      },
+      {
+        "text": "View all countries >",
+        "url": "http://www.maybank.com/en/worldwide/all-countries.page"
+      },
+      {
+        "text": "Customer Service >",
+        "url": "https://www.maybank.com.ph/en/customer-service/contact-us.page"
+      },
+      {
+        "text": "(+632)8588-3888",
+        "url": "tel:+63285883888"
+      },
+      {
+        "text": "1800-10-588-3888",
+        "url": "tel:+1800105883888"
+      },
+      {
+        "text": "mpi.customerservice@maybank.com",
+        "url": "mailto:mpi.customerservice@maybank.com"
+      },
+      {
+        "text": "Maybank",
+        "url": "https://www.maybank.com.ph/en/personal/index.page"
+      },
+      {
+        "text": "",
+        "url": "https://www.maybank2u.com.ph/RIBNOW/common/Login.do"
+      },
+      {
+        "text": "Expand Menu",
+        "url": "javascript:void(0);"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/personal/loans/maxihome-loan.page"
+      },
+      {
+        "text": "Personal Banking",
+        "url": "https://www.maybank.com.ph/en/personal/index.page"
+      },
+      {
+        "text": "Loans",
+        "url": "https://www.maybank.com.ph/en/personal/loans.page"
+      },
+      {
+        "text": "MaxiHome Loan",
+        "url": "https://www.maybank.com.ph/en/personal/loans/maxihome-loan.page"
+      },
+      {
+        "text": "I'd Like To Know More Email us at \nmpi.customerservice@maybank.com and we’ll get in touch with you as soon as possible.",
+        "url": "mailto:mpi.customerservice@maybank.com"
+      },
+      {
+        "text": "Is There Someone I Can Speak to? Contact us at (02)8588-3888",
+        "url": "tel:+63285883888"
+      },
+      {
+        "text": "How Do I Find You? Locate us at any of our branches nationwide",
+        "url": "https://www.maybank.com.ph/en/customer-service/find-a-maybank-near-you.page"
+      },
+      {
+        "text": "Save n’ Protect Savings Account",
+        "url": "https://www.maybank.com.ph/en/personal/deposits/savings/save-protect-savings-account.html"
+      },
+      {
+        "text": "Premier 1 Checking Account",
+        "url": "https://www.maybank.com.ph/en/personal/deposits/current/premier-1-current-account.html"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/personal/loans/maxihome-loan.page"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/personal/loans/maxihome-loan.page"
+      },
+      {
+        "text": "Internet Banking Terms & Conditions |",
+        "url": "https://www.maybank.com.ph/en/personal/maybank2u/terms-conditions.page"
+      },
+      {
+        "text": "Security, Privacy & Client Charter |",
+        "url": "https://www.maybank.com.ph/en/personal/Security/privacy-policy.page"
+      },
+      {
+        "text": "About Us |",
+        "url": "https://www.maybank.com.ph/en/about-us/index.page"
+      },
+      {
+        "text": "Careers",
+        "url": "https://www.maybank.com.ph/en/personal/careers/opportunities.page"
+      },
+      {
+        "text": "mpi.customerservice@maybank.com.",
+        "url": "mailto:mpi.customerservice@maybank.com"
+      },
+      {
+        "text": "https://www.bsp.gov.ph",
+        "url": "https://www.bsp.gov.ph"
+      },
+      {
+        "text": "Close",
+        "url": "https://www.maybank.com.ph/en/personal/loans/bank-charges.page"
+      },
+      {
+        "text": "Proceed",
+        "url": "https://www.maybank.com.ph/en/personal/loans/bank-charges.page"
+      },
+      {
+        "text": "Cancel",
+        "url": "https://www.maybank.com.ph/en/personal/loans/bank-charges.page"
+      },
+      {
+        "text": "Previous Page",
+        "url": "https://www.maybank.com.ph/en/personal/loans/bank-charges.page"
+      },
+      {
+        "text": "Next Page",
+        "url": "https://www.maybank.com.ph/en/personal/loans/bank-charges.page"
+      }
+    ],
+    "Title": "Loan Rates | Maybank Philippines",
+    "Publication_Date": null,
+    "Full_Text_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CAE9243ED8EA_full.txt",
+    "Content_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CAE9243ED8EA_content.txt",
+    "Tables_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CAE9243ED8EA_tables.json"
+  },
+  {
+    "Source_ID": "S4-C63B27A9F085",
+    "Bank_ID": "SB-022",
+    "Requested_URL": "https://www.maybank.com.ph/en/personal/cards/credit-cards/fees-charges.html",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.maybank.com.ph/en/personal/cards/credit-cards/fees-charges.html",
+    "Content_Type": "text/html",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-C63B27A9F085.html",
+    "Bytes": 83380,
+    "SHA256": "8b879b541e11b1d6921b7a6811aab362e7d3d1fb9567e302d5914ef17776667d",
+    "HTTP_Last_Modified": "Wed, 07 Oct 2026 03:00:14 GMT",
+    "Status": "ARCHIVED",
+    "Links": [
+      {
+        "text": "iSave >",
+        "url": "https://www.maybank.com.ph/en/personal/move/isave.html"
+      },
+      {
+        "text": "Promotions >",
+        "url": "http://www.maybank.com.ph/en/promotions/promos.page"
+      },
+      {
+        "text": "About Us >",
+        "url": "https://www.maybank.com.ph/en/about-us/index.page"
+      },
+      {
+        "text": "Deposits >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits.page?"
+      },
+      {
+        "text": "Savings >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/savings.page"
+      },
+      {
+        "text": "Current >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/current.page"
+      },
+      {
+        "text": "Time Deposit >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/time-deposit.page"
+      },
+      {
+        "text": "ATM >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/debit-cards.page?"
+      },
+      {
+        "text": "U.S. Dollar >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/us-dollar.page?"
+      },
+      {
+        "text": "Banking Rates >",
+        "url": "https://www.maybank.com.ph/iwov-resources/maybank-ph/document/ph/en/depositrates.pdf"
+      },
+      {
+        "text": "Loans >",
+        "url": "https://www.maybank.com.ph/en/personal/loans.page"
+      },
+      {
+        "text": "All Loans >",
+        "url": "http://www.maybank.com.ph/en/personal/loans/all-loans.page"
+      },
+      {
+        "text": "Auto Loan >",
+        "url": "http://www.maybank.com.ph/en/personal/loans/auto.page"
+      },
+      {
+        "text": "Personal Loan >",
+        "url": "http://www.maybank.com.ph/en/personal/loans/personal-loan.page?"
+      },
+      {
+        "text": "Maxihome Loan >",
+        "url": "http://www.maybank.com.ph/en/personal/loans/maxihome-loan.page"
+      },
+      {
+        "text": "Promotions >",
+        "url": "https://www.maybank.com.ph/en/personal/loans/promotions.page"
+      },
+      {
+        "text": "M2U >",
+        "url": "http://www.maybank.com.ph/en/personal/maybank2u.page?"
+      },
+      {
+        "text": "Why M2U >",
+        "url": "http://www.maybank.com.ph/en/personal/maybank2u/why-maybank2u.page?"
+      },
+      {
+        "text": "Online Safety Tips >",
+        "url": "http://www.maybank.com.ph/en/personal/maybank2u/security-alert.page?"
+      },
+      {
+        "text": "Investments >",
+        "url": "https://www.maybank.com.ph/en/personal/investment.page"
+      },
+      {
+        "text": "Trust >",
+        "url": "https://www.maybank.com.ph/en/personal/investment/trust.page"
+      },
+      {
+        "text": "Treasury >",
+        "url": "https://www.maybank.com.ph/en/personal/investment/treasury.page"
+      },
+      {
+        "text": "List of Brokers and Salesman >",
+        "url": "https://www.maybank.com.ph/en/personal/investment/brokers.page"
+      },
+      {
+        "text": "Other Sites +",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards/fees-charges.html"
+      },
+      {
+        "text": "Premier Wealth >",
+        "url": "http://www.maybankpremierwealth.com/ph/en/aboutus.page"
+      },
+      {
+        "text": "Maybank Worldwide >",
+        "url": "http://www.maybank.com/en/worldwide.page?"
+      },
+      {
+        "text": "View all countries >",
+        "url": "http://www.maybank.com/en/worldwide/all-countries.page"
+      },
+      {
+        "text": "Customer Service >",
+        "url": "https://www.maybank.com.ph/en/customer-service/contact-us.page"
+      },
+      {
+        "text": "(+632)8588-3888",
+        "url": "tel:+63285883888"
+      },
+      {
+        "text": "1800-10-588-3888",
+        "url": "tel:+1800105883888"
+      },
+      {
+        "text": "mpi.customerservice@maybank.com",
+        "url": "mailto:mpi.customerservice@maybank.com"
+      },
+      {
+        "text": "Maybank",
+        "url": "https://www.maybank.com.ph/en/personal/index.page"
+      },
+      {
+        "text": "",
+        "url": "https://www.maybank2u.com.ph/RIBNOW/common/Login.do"
+      },
+      {
+        "text": "Expand Menu",
+        "url": "javascript:void(0);"
+      },
+      {
+        "text": "Search",
+        "url": "javascript:void(0);"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards.page"
+      },
+      {
+        "text": "Personal Banking",
+        "url": "https://www.maybank.com.ph/en/personal/index.page"
+      },
+      {
+        "text": "Cards",
+        "url": "https://www.maybank.com.ph/en/personal/cards.page"
+      },
+      {
+        "text": "Credit Cards",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards.page"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/personal/cards.page"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards.page"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards.page"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/personal/cards.page"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/personal/cards.page"
+      },
+      {
+        "text": "Internet Banking Terms & Conditions |",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards/$PAGE_LINK[ph/en/personal/maybank2u/terms-conditions]"
+      },
+      {
+        "text": "Security, Privacy & Client Charter |",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards/$PAGE_LINK[ph/en/personal/Security/privacy-policy]"
+      },
+      {
+        "text": "About Us |",
+        "url": "https://www.maybank.com.ph/en/about-us/index.page"
+      },
+      {
+        "text": "Careers",
+        "url": "https://www.maybank.com.ph/en/personal/careers/opportunities.page"
+      },
+      {
+        "text": "mpi.customerservice@maybank.com.",
+        "url": "mailto:mpi.customerservice@maybank.com"
+      },
+      {
+        "text": "https://www.bsp.gov.ph",
+        "url": "https://www.bsp.gov.ph"
+      },
+      {
+        "text": "Close",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards/fees-charges.html"
+      },
+      {
+        "text": "Proceed",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards/fees-charges.html"
+      },
+      {
+        "text": "Cancel",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards/fees-charges.html"
+      },
+      {
+        "text": "Previous Page",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards/fees-charges.html"
+      },
+      {
+        "text": "Next Page",
+        "url": "https://www.maybank.com.ph/en/personal/cards/credit-cards/fees-charges.html"
+      }
+    ],
+    "Title": "Credit Cards Fees & Charges | Maybank Philippines",
+    "Publication_Date": null,
+    "Full_Text_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C63B27A9F085_full.txt",
+    "Content_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C63B27A9F085_content.txt",
+    "Tables_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-C63B27A9F085_tables.json"
+  },
+  {
+    "Source_ID": "S4-3282151688A1",
+    "Bank_ID": "SB-022",
+    "Requested_URL": "https://www.maybank.com.ph/en/customer-service/faq.page",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.maybank.com.ph/en/customer-service/faq.page",
+    "Content_Type": "text/html; charset=UTF-8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-3282151688A1.html",
+    "Bytes": 143542,
+    "SHA256": "d11abf1cc68704c19a45e6ed5e4a7e31f8a97120ad369c427a8384ba17520bb8",
+    "HTTP_Last_Modified": null,
+    "Status": "ARCHIVED",
+    "Links": [
+      {
+        "text": "iSave >",
+        "url": "https://www.maybank.com.ph/en/personal/move/isave.html"
+      },
+      {
+        "text": "Corporate Banking >",
+        "url": "https://www.maybank.com.ph/en/corporate-banking/index.html"
+      },
+      {
+        "text": "Islamic Banking >",
+        "url": "https://www.maybank.com.ph/en/islamic-banking/index.html"
+      },
+      {
+        "text": "Promotions >",
+        "url": "https://www.maybank.com.ph/en/promotions/promos.page"
+      },
+      {
+        "text": "About Us >",
+        "url": "https://www.maybank.com.ph/en/about-us/index.page"
+      },
+      {
+        "text": "Deposits >",
+        "url": "https://www.maybank.com.ph/en/personal/deposits.page"
+      },
+      {
+        "text": "Savings >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/savings.page"
+      },
+      {
+        "text": "Current >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/current.page"
+      },
+      {
+        "text": "Time Deposit >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/time-deposit.page"
+      },
+      {
+        "text": "ATM >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/debit-cards.page?"
+      },
+      {
+        "text": "U.S. Dollar >",
+        "url": "http://www.maybank.com.ph/en/personal/deposits/us-dollar.page?"
+      },
+      {
+        "text": "Investments >",
+        "url": "https://www.maybank.com.ph/en/personal/investment.page"
+      },
+      {
+        "text": "Trust >",
+        "url": "https://www.maybank.com.ph/en/personal/investment/trust.page"
+      },
+      {
+        "text": "Treasury >",
+        "url": "https://www.maybank.com.ph/en/personal/investment/treasury.page"
+      },
+      {
+        "text": "List of Brokers and Salesman >",
+        "url": "https://www.maybank.com.ph/en/personal/investment/brokers.page"
+      },
+      {
+        "text": "Other Sites +",
+        "url": "https://www.maybank.com.ph/en/customer-service/faq.page"
+      },
+      {
+        "text": "Premier Wealth >",
+        "url": "http://www.maybankpremierwealth.com/ph/en/aboutus.html"
+      },
+      {
+        "text": "Maybank Worldwide >",
+        "url": "http://www.maybank.com/en/worldwide.page?"
+      },
+      {
+        "text": "View all countries >",
+        "url": "http://www.maybank.com/en/worldwide/all-countries.page"
+      },
+      {
+        "text": "Customer Service >",
+        "url": "https://www.maybank.com.ph/en/customer-service/contact-us.page"
+      },
+      {
+        "text": "(+632)8588-3888",
+        "url": "tel:+63285883888"
+      },
+      {
+        "text": "1800-10-588-3888",
+        "url": "tel:+1800105883888"
+      },
+      {
+        "text": "mpi.customerservice@maybank.com",
+        "url": "mailto:mpi.customerservice@maybank.com"
+      },
+      {
+        "text": "Maybank",
+        "url": "https://www.maybank.com.ph/en/personal/index.page"
+      },
+      {
+        "text": "",
+        "url": "https://www.maybank2u.com.ph/RIBNOW/common/Login.do"
+      },
+      {
+        "text": "Expand Menu",
+        "url": "javascript:void(0);"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/customer-service/customer-service.page"
+      },
+      {
+        "text": "Personal Banking",
+        "url": "https://www.maybank.com.ph/en/personal/index.page"
+      },
+      {
+        "text": "Customer Service",
+        "url": "https://www.maybank.com.ph/en/customer-service/customer-service.page"
+      },
+      {
+        "text": "https://www.maybank.com.ph/en/personal/loans/auto.page?",
+        "url": "https://www.maybank.com.ph/en/personal/loans/auto.page"
+      },
+      {
+        "text": "Click Here",
+        "url": "https://www.maybank.com.ph/iwov-resources/maybank-ph/html/calculator/PL-Calculator.html"
+      },
+      {
+        "text": "https://www.maybank.com.ph/iwov-resources/maybank-ph/html/onetouch-personal-loan/1.html",
+        "url": "https://www.maybank.com.ph/iwov-resources/maybank-ph/html/onetouch-personal-loan/1.html"
+      },
+      {
+        "text": "here",
+        "url": "https://www.maybank.com.ph/en/personal/cards/referral/application.html"
+      },
+      {
+        "text": "link",
+        "url": "https://www.maybank.com.ph/en/personal/investment/Forex.page"
+      },
+      {
+        "text": "link",
+        "url": "https://www.maybank.com.ph/en/customer-service/find-a-maybank-near-you.page"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/customer-service/customer-service.page"
+      },
+      {
+        "text": "Back",
+        "url": "https://www.maybank.com.ph/en/customer-service/customer-service.page"
+      },
+      {
+        "text": "Internet Banking Terms & Conditions |",
+        "url": "https://www.maybank.com.ph/en/personal/maybank2u/terms-conditions.page"
+      },
+      {
+        "text": "Security, Privacy & Client Charter |",
+        "url": "https://www.maybank.com.ph/en/personal/Security/privacy-policy.page"
+      },
+      {
+        "text": "About Us |",
+        "url": "https://www.maybank.com.ph/en/about-us/index.page"
+      },
+      {
+        "text": "Careers",
+        "url": "https://www.maybank.com.ph/en/personal/careers/opportunities.page"
+      },
+      {
+        "text": "mpi.customerservice@maybank.com.",
+        "url": "mailto:mpi.customerservice@maybank.com"
+      },
+      {
+        "text": "https://www.bsp.gov.ph",
+        "url": "https://www.bsp.gov.ph"
+      },
+      {
+        "text": "Close",
+        "url": "https://www.maybank.com.ph/en/customer-service/faq.page"
+      },
+      {
+        "text": "Proceed",
+        "url": "https://www.maybank.com.ph/en/customer-service/faq.page"
+      },
+      {
+        "text": "Cancel",
+        "url": "https://www.maybank.com.ph/en/customer-service/faq.page"
+      },
+      {
+        "text": "Previous Page",
+        "url": "https://www.maybank.com.ph/en/customer-service/faq.page"
+      },
+      {
+        "text": "Next Page",
+        "url": "https://www.maybank.com.ph/en/customer-service/faq.page"
+      }
+    ],
+    "Title": "Accounts & Banking FAQs | Maybank Philippines",
+    "Publication_Date": null,
+    "Full_Text_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3282151688A1_full.txt",
+    "Content_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3282151688A1_content.txt",
+    "Tables_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-3282151688A1_tables.json"
+  },
+  {
+    "Source_ID": "S4-EF67BC42CD00",
+    "Bank_ID": "SB-006",
+    "Requested_URL": "https://www.bdo.com.ph/bdonetworkbank/loans",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "Status": "REQUEST_FAILED",
+    "Error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+  },
+  {
+    "Source_ID": "S4-2F33C53BDFE9",
+    "Bank_ID": "SB-006",
+    "Requested_URL": "https://www.bdo.com.ph/bdonetworkbank/deposits",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "Status": "REQUEST_FAILED",
+    "Error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+  },
+  {
+    "Source_ID": "S4-F7105E9A2C2E",
+    "Bank_ID": "SB-007",
+    "Requested_URL": "https://www.bdo.com.ph/personal/loans/personal-loan",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "Status": "REQUEST_FAILED",
+    "Error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+  },
+  {
+    "Source_ID": "S4-07A6659D7AC3",
+    "Bank_ID": "SB-007",
+    "Requested_URL": "https://www.bdo.com.ph/personal/loans/home-loan",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "Status": "REQUEST_FAILED",
+    "Error": "HTTPSConnectionPool(host='www.bdo.com.ph', port=443): Read timed out. (read timeout=28)"
+  },
+  {
+    "Source_ID": "S4-2910108EC6C9",
+    "Bank_ID": "SB-007",
+    "Requested_URL": "https://www.bdo.com.ph/personal/loans/auto-loan",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "Status": "REQUEST_FAILED",
+    "Error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+  },
+  {
+    "Source_ID": "S4-88C258D6EC37",
+    "Bank_ID": "SB-043",
+    "Requested_URL": "https://www.unionbankph.com/personal-loan",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 403,
+    "Resolved_URL": "https://www.unionbankph.com/personal-loan",
+    "Content_Type": "text/html",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-88C258D6EC37.html",
+    "Bytes": 390,
+    "SHA256": "695ab75906d0b4ee543bf33afc48f960e1e2bc6ca3bc36a032bb7d85a972a5a2",
+    "HTTP_Last_Modified": null,
+    "Status": "HTTP_ERROR",
+    "Links": []
+  },
+  {
+    "Source_ID": "S4-E41EABD6650A",
+    "Bank_ID": "SB-043",
+    "Requested_URL": "https://www.unionbankph.com/homeloan",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 403,
+    "Resolved_URL": "https://www.unionbankph.com/homeloan",
+    "Content_Type": "text/html",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-E41EABD6650A.html",
+    "Bytes": 381,
+    "SHA256": "0386b894a58874d7ba7581225b8a3dc1ecb2420baf74433d2affa4bce9c3ab99",
+    "HTTP_Last_Modified": null,
+    "Status": "HTTP_ERROR",
+    "Links": []
+  },
+  {
+    "Source_ID": "S4-123B2C496397",
+    "Bank_ID": "SB-012",
+    "Requested_URL": "https://www.chinabank.ph/accounts-peso-checking",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "Status": "REQUEST_FAILED",
+    "Error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+  },
+  {
+    "Source_ID": "S4-352080016267",
+    "Bank_ID": "SB-012",
+    "Requested_URL": "https://www.chinabank.ph/accounts-peso-term",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "Status": "REQUEST_FAILED",
+    "Error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+  },
+  {
+    "Source_ID": "S4-CD6AF6209E26",
+    "Bank_ID": "SB-012",
+    "Requested_URL": "https://www.chinabank.ph/loans-homeplus",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "HTTP_Status": 200,
+    "Resolved_URL": "https://www.chinabank.ph/loans-homeplus",
+    "Content_Type": "text/html; charset=UTF-8",
+    "File": "datasets/01_Official_Sources/Phase_04_Major_Banks/S4-CD6AF6209E26.html",
+    "Bytes": 48599,
+    "SHA256": "c336b71c14a66fdcb80cd2528409d398da37a7b5f13f321c0e8e40fc1367c46e",
+    "HTTP_Last_Modified": null,
+    "Status": "ARCHIVED",
+    "Links": [
+      {
+        "text": "ABOUT US",
+        "url": "https://www.chinabank.ph/chinabank-about-us"
+      },
+      {
+        "text": "CONTACT US",
+        "url": "https://www.chinabank.ph/contact-us"
+      },
+      {
+        "text": "PERSONAL",
+        "url": "https://www.chinabank.ph"
+      },
+      {
+        "text": "BUSINESS",
+        "url": "https://www.chinabank.ph/business-homepage"
+      },
+      {
+        "text": "Chinabank",
+        "url": "https://www.chinabank.ph"
+      },
+      {
+        "text": "SAVE",
+        "url": "https://www.chinabank.ph/accounts-personal"
+      },
+      {
+        "text": "CARDS",
+        "url": "https://www.chinabank.ph/cbc-cards"
+      },
+      {
+        "text": "BORROW",
+        "url": "https://www.chinabank.ph/loans"
+      },
+      {
+        "text": "INVEST",
+        "url": "https://www.chinabank.ph/investments"
+      },
+      {
+        "text": "PROTECT",
+        "url": "https://www.chinabank.ph/chinabank-insurance-solutions"
+      },
+      {
+        "text": "CHANNELS",
+        "url": "https://www.chinabank.ph/bank-through-your-preferred-channel"
+      },
+      {
+        "text": "LOG IN",
+        "url": "https://digital.chinabank.ph/web"
+      },
+      {
+        "text": "ABOUT US",
+        "url": "https://www.chinabank.ph/chinabank-about-us"
+      },
+      {
+        "text": "CONTACT US",
+        "url": "https://www.chinabank.ph/contact-us"
+      },
+      {
+        "text": "PERSONAL",
+        "url": "https://www.chinabank.ph"
+      },
+      {
+        "text": "SAVE",
+        "url": "https://www.chinabank.ph/accounts-personal"
+      },
+      {
+        "text": "CARDS",
+        "url": "https://www.chinabank.ph/cbc-cards"
+      },
+      {
+        "text": "BORROW",
+        "url": "https://www.chinabank.ph/loans"
+      },
+      {
+        "text": "INVEST",
+        "url": "https://www.chinabank.ph/investments"
+      },
+      {
+        "text": "PROTECT",
+        "url": "https://www.chinabank.ph/chinabank-insurance-solutions"
+      },
+      {
+        "text": "CHANNELS",
+        "url": "https://www.chinabank.ph/bank-through-your-preferred-channel"
+      },
+      {
+        "text": "LOG IN",
+        "url": "https://digital.chinabank.ph/web"
+      },
+      {
+        "text": "BUSINESS",
+        "url": "https://www.chinabank.ph/business-homepage"
+      },
+      {
+        "text": "Talk to Us",
+        "url": "https://www.chinabank.ph/contact-us"
+      },
+      {
+        "text": "Eligibilities and Requirements",
+        "url": "https://www.chinabank.ph/loans-homeplus-eligibility-requirements"
+      },
+      {
+        "text": "Promos",
+        "url": "https://www.chinabank.ph/chinabank-homeplus-bundle-promo"
+      },
+      {
+        "text": "Calculator",
+        "url": "https://www.chinabank.ph/loan-calculator-coming-soon"
+      },
+      {
+        "text": "Locate Us",
+        "url": "https://www.chinabank.ph/locator"
+      },
+      {
+        "text": "Consumer Loans Centers",
+        "url": "https://www.chinabank.ph/loans-consumer-banking-centers"
+      },
+      {
+        "text": "Fees and Charges",
+        "url": "https://www.chinabank.ph/homeplus-fees-and-charges"
+      },
+      {
+        "text": "Downloadable Forms",
+        "url": "https://www.chinabank.ph/loans-homeplus-downloadable-forms"
+      },
+      {
+        "text": "Branch Locator",
+        "url": "https://www.chinabank.ph/locator"
+      },
+      {
+        "text": "Read More",
+        "url": "https://www.chinabank.ph/loans-homeplus-first-time-homebuyers"
+      },
+      {
+        "text": "Visit our FAQs Page",
+        "url": "https://www.chinabank.ph/loans-faqs"
+      },
+      {
+        "text": "Save",
+        "url": "https://www.chinabank.ph/loans-homeplus"
+      },
+      {
+        "text": "Peso Savings Accounts",
+        "url": "https://www.chinabank.ph/accounts"
+      },
+      {
+        "text": "Peso Checking Account",
+        "url": "https://www.chinabank.ph/accounts-peso-checking"
+      },
+      {
+        "text": "Peso Term Deposits",
+        "url": "https://www.chinabank.ph/accounts-peso-term"
+      },
+      {
+        "text": "Remittance Accounts",
+        "url": "https://www.chinabank.ph/accounts-remittance"
+      },
+      {
+        "text": "Foreign Currency Savings Accounts",
+        "url": "https://www.chinabank.ph/accounts-foreign-currency-savings"
+      },
+      {
+        "text": "Foreign Currency Term Deposits",
+        "url": "https://www.chinabank.ph/accounts-foreign-currency-term-deposits"
+      },
+      {
+        "text": "Cards",
+        "url": "https://www.chinabank.ph/loans-homeplus"
+      },
+      {
+        "text": "Chinabank World Mastercard",
+        "url": "https://www.chinabank.ph/credit-cards-world"
+      },
+      {
+        "text": "Chinabank Cash Rewards Mastercard",
+        "url": "https://www.chinabank.ph/credit-cards-cash-rewards"
+      },
+      {
+        "text": "Chinabank Platinum Mastercard",
+        "url": "https://www.chinabank.ph/credit-cards-platinum"
+      },
+      {
+        "text": "Chinabank Freedom Mastercard",
+        "url": "https://www.chinabank.ph/credit-cards-freedom"
+      },
+      {
+        "text": "Chinabank Prime Mastercard",
+        "url": "https://www.chinabank.ph/credit-cards-prime"
+      },
+      {
+        "text": "Borrow",
+        "url": "https://www.chinabank.ph/loans-homeplus"
+      },
+      {
+        "text": "Chinabank HomePlus",
+        "url": "https://www.chinabank.ph/loans-homeplus"
+      },
+      {
+        "text": "Chinabank AutoPlus",
+        "url": "https://www.chinabank.ph/loans-autoplus"
+      },
+      {
+        "text": "Chinabank SalaryPlus",
+        "url": "https://www.chinabank.ph/loans-salaryplus"
+      },
+      {
+        "text": "Invest",
+        "url": "https://www.chinabank.ph/loans-homeplus"
+      },
+      {
+        "text": "Unit Investment Trust Fund",
+        "url": "https://www.chinabank.ph/investments-unit-investment-trust-fund"
+      },
+      {
+        "text": "Fixed Income Investments",
+        "url": "https://www.chinabank.ph/investments-fixed-income"
+      },
+      {
+        "text": "FX and Derivatives",
+        "url": "https://www.chinabank.ph/investments-fx-and-derivatives"
+      },
+      {
+        "text": "Investment Management",
+        "url": "https://www.chinabank.ph/investments-management-with-trust"
+      },
+      {
+        "text": "Estate Planning",
+        "url": "https://www.chinabank.ph/investments-estate-planning-with-trust"
+      },
+      {
+        "text": "Escrow Services",
+        "url": "https://www.chinabank.ph/investments-other-trust-services"
+      },
+      {
+        "text": "Stock Investments",
+        "url": "https://www.chinabankseconline.ph/"
+      },
+      {
+        "text": "Protect",
+        "url": "https://www.chinabank.ph/loans-homeplus"
+      },
+      {
+        "text": "Manulife China Bank Life Assurance Corporation",
+        "url": "https://www.manulife-chinabank.com.ph/"
+      },
+      {
+        "text": "Chinabank Insurance Brokers Inc. (CIBI)",
+        "url": "https://www.chinabank.ph/china-bank-insurance-solutions-contacts"
+      },
+      {
+        "text": "Channels",
+        "url": "https://www.chinabank.ph/loans-homeplus"
+      },
+      {
+        "text": "My CBC App",
+        "url": "https://www.chinabank.ph/mycbc"
+      },
+      {
+        "text": "My CBC Online",
+        "url": "https://www.chinabank.ph/my-cbc-online"
+      },
+      {
+        "text": "ATM & Cash Accept Machine",
+        "url": "https://www.chinabank.ph/chinabank-atm-and-cam"
+      },
+      {
+        "text": "OKS Remittance Service",
+        "url": "https://www.chinabank.ph/remittance"
+      },
+      {
+        "text": "Branch-based Services",
+        "url": "https://www.chinabank.ph/china-bank-branch-services"
+      },
+      {
+        "text": "About Us",
+        "url": "https://www.chinabank.ph/loans-homeplus"
+      },
+      {
+        "text": "About Chinabank",
+        "url": "https://www.chinabank.ph/about-chinabank"
+      },
+      {
+        "text": "Investor Relations",
+        "url": "https://www.chinabank.ph/investor-relations"
+      },
+      {
+        "text": "Corporate Governance",
+        "url": "https://www.chinabank.ph/corporate-governance"
+      },
+      {
+        "text": "Sustainability",
+        "url": "https://www.chinabank.ph/china-bank-sustainability"
+      },
+      {
+        "text": "Awards",
+        "url": "https://www.chinabank.ph/chinabank-awards"
+      },
+      {
+        "text": "Careers",
+        "url": "https://www.chinabank.ph/careers"
+      },
+      {
+        "text": "Data Privacy Policy",
+        "url": "https://www.chinabank.ph/china-bank-privacy-policy"
+      },
+      {
+        "text": "Customer Surveys",
+        "url": "https://www.chinabank.ph/loans-homeplus"
+      },
+      {
+        "text": "Branch Services Survey",
+        "url": "https://www.chinabank.ph/survey"
+      },
+      {
+        "text": "Credit Cards Survey",
+        "url": "https://www.chinabank.ph/survey"
+      },
+      {
+        "text": "Home Loans Survey",
+        "url": "https://www.chinabank.ph/survey"
+      },
+      {
+        "text": "Auto Loans Survey",
+        "url": "https://www.chinabank.ph/survey"
+      },
+      {
+        "text": "Remittance Services Survey",
+        "url": "https://www.chinabank.ph/survey"
+      },
+      {
+        "text": "Cash Management Services Survey",
+        "url": "https://www.chinabank.ph/survey"
+      },
+      {
+        "text": "Mobile and Internet Banking Survey",
+        "url": "https://www.chinabank.ph/survey"
+      },
+      {
+        "text": "Customer Contact Center Survey",
+        "url": "https://www.chinabank.ph/survey"
+      },
+      {
+        "text": "",
+        "url": "https://apps.apple.com/ph/app/chinabank-my-cbc/id6465135914"
+      },
+      {
+        "text": "",
+        "url": "https://play.google.com/store/apps/details?id=ph.chinabank.digital"
+      },
+      {
+        "text": "",
+        "url": "https://www.facebook.com/chinabank.ph/"
+      },
+      {
+        "text": "",
+        "url": "https://twitter.com/chinabankph"
+      },
+      {
+        "text": "",
+        "url": "https://www.instagram.com/chinabank.ph/?hl=en"
+      },
+      {
+        "text": "",
+        "url": "https://www.linkedin.com/company/china-bank-ph/"
+      },
+      {
+        "text": "",
+        "url": "https://www.youtube.com/c/TheOfficialChinaBankPH/featured"
+      },
+      {
+        "text": "Privacy Policy",
+        "url": "https://www.chinabank.ph/china-bank-privacy-policy"
+      }
+    ],
+    "Title": "Loans | HomePlus | Chinabank Philippines | Chinabank Website",
+    "Publication_Date": null,
+    "Full_Text_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CD6AF6209E26_full.txt",
+    "Content_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CD6AF6209E26_content.txt",
+    "Tables_File": "datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/S4-CD6AF6209E26_tables.json"
+  },
+  {
+    "Source_ID": "S4-A9DCDDB22900",
+    "Bank_ID": "SB-012",
+    "Requested_URL": "https://www.chinabank.ph/loans-autoplus",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "Status": "REQUEST_FAILED",
+    "Error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+  },
+  {
+    "Source_ID": "S4-1B8A78363C16",
+    "Bank_ID": "SB-012",
+    "Requested_URL": "https://www.chinabank.ph/loans-salaryplus",
+    "Access_Date": "2026-11-29",
+    "Access_Timezone": "Asia/Taipei",
+    "Status": "REQUEST_FAILED",
+    "Error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+  }
+]

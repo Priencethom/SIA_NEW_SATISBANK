@@ -1,0 +1,35 @@
+{
+  "URL": "https://rba.com.ph/products-loans/",
+  "Bank_IDs": [
+    "SB-034"
+  ],
+  "Source_Keys": [
+    "P3|SRC-D41CE6A6AFFC"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "4c8fa553ba1a4aae8f9664a0a256255f0fe1fe0126fc9fb07023c114949e25dd"
+  ],
+  "Evidence_ID": "HTTP10-D41CE6A6AFFC2E36",
+  "Access_UTC": "2026-11-29T10:28:09.188774+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://rba.com.ph/products-loans/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-D41CE6A6AFFC2E36.html",
+  "Archive_SHA256": "a5285df5b688d4685f0a62f2006ae7fa066e0516dee5c6cfee148e7568e99a4f",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-D41CE6A6AFFC2E36.txt",
+  "Text_SHA256": "fc41b35887f4af7944f174c29730e7b5636531ab8706621b473c471f844628a0",
+  "Bytes": 434040,
+  "Text_Characters": 20951,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

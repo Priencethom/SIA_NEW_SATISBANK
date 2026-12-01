@@ -1,0 +1,75 @@
+{% extends 'module_base.html' %}
+{% block page_css %}
+{{ super() }}
+<link rel="stylesheet" href="{{ url_for('static',filename='vendor/leaflet-1.9.4/leaflet.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/5-bankInfo/nearby-grid.scoped.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/5-bankInfo/nearbyBanks.css') }}">
+<script defer src="{{ url_for('static',filename='vendor/leaflet-1.9.4/leaflet.js') }}"></script>
+<script defer src="{{ url_for('static',filename='js/nearby_core.js') }}"></script>
+<script defer src="{{ url_for('static',filename='js/nearby_banks.js') }}"></script>
+{% endblock %}
+{% macro branch_card(branch) %}
+<article class="nb-branch-card" data-nb-card data-nb-branch="{{ branch.branch_id }}" id="nb-branch-{{ branch.branch_id }}">
+    <div class="nb-bank-heading">{% if branch.logo %}<img src="{{ branch.logo }}" alt="{{ branch.bank_name }} logo" class="nb-bank-logo" width="42" height="42">{% else %}<span class="nb-bank-logo nb-logo-fallback" role="img" aria-label="Bank logo unavailable"><i class="ri-bank-line" aria-hidden="true"></i></span>{% endif %}<div><h3>{{ branch.bank_name }}</h3><p>{{ branch.branch_name }}</p></div></div>
+    <p class="nb-address">{{ branch.address }}</p><p class="nb-locality">{{ branch.locality }}</p>
+    <p class="nb-distance" data-nb-distance>{{ 'Distance not applicable in manual mode' if nearby.filters.mode=='manual' else 'Detect your location to calculate distance' }}</p>
+    <p class="nb-rating">Bank Satisfaction: {% if branch.rating.value is not none %}<strong>{{ '%.2f'|format(branch.rating.value) }} / {{ branch.rating.high }}</strong><small>Scale {{ branch.rating.low }}–{{ branch.rating.high }} · {{ branch.rating.n }} valid observations · Bank-level research</small>{% else %}<strong>N/A</strong><small>No verified customer satisfaction rating is currently available.</small>{% endif %}</p>
+    <button type="button" class="nb-map-select" data-nb-select="{{ branch.branch_id }}">Show on Map</button>
+    <div class="nb-branch-actions"><a class="nb-button" href="{{ branch.directions_url }}" target="_blank" rel="noopener noreferrer">Get Directions</a><a class="nb-button nb-secondary" href="{{ branch.profile_url }}">View Bank Profile</a></div>
+</article>
+{% endmacro %}
+{% block content %}
+<div class="nearby-banks-content" data-nearby-banks>
+    <section class="nb-card" data-nb-card data-nb-requirement="2 3 4" aria-labelledby="nb-location-title">
+        <div class="nb-heading"><div><h2 id="nb-location-title">Find Banks Near You</h2><p>Choose a location to discover bank branches in Pangasinan.</p></div><span class="nb-scope-label">Pangasinan Branches Only</span></div>
+        <form action="{{ url_for('nearbyBanks') }}" method="get" data-nb-location-form>
+            <fieldset class="nb-location-options"><legend class="nb-sr">Choose one of two location methods</legend>
+                <label class="nb-location-option"><input type="radio" name="mode" value="current" {% if nearby.filters.mode=='current' %}checked{% endif %}><span><strong><i class="ri-crosshair-2-line" aria-hidden="true"></i> Use My Current Location</strong><small>Find bank branches near your current position.</small></span></label>
+                <label class="nb-location-option"><input type="radio" name="mode" value="manual" {% if nearby.filters.mode=='manual' %}checked{% endif %}><span><strong><i class="ri-map-pin-line" aria-hidden="true"></i> Select City or Municipality</strong><small>Explore bank branches in a selected area of Pangasinan.</small></span></label>
+            </fieldset>
+            <div class="nb-location-footer"><div class="nb-manual-controls" data-nb-manual {% if nearby.filters.mode!='manual' %}hidden{% endif %}><label for="nb-locality-search">Search Cities and Municipalities</label><input type="search" id="nb-locality-search" placeholder="Search a locality..." data-nb-locality-search autocomplete="off"><label for="nb-location-locality">City or Municipality</label><select id="nb-location-locality" name="locality" {% if nearby.filters.mode=='current' %}disabled{% else %}required{% endif %}><option value="">Select a city or municipality</option>{% for locality in nearby.localities %}<option value="{{ locality.lgu_id }}" {% if nearby.filters.locality==locality.lgu_id %}selected{% endif %}>{{ locality.locality_name }}</option>{% endfor %}</select></div>
+                <button class="nb-button" id="nb-detect" type="{{ 'submit' if nearby.filters.mode=='manual' else 'button' }}" data-nb-detect {% if not nearby.ready %}disabled{% endif %}>{{ 'Find Banks' if nearby.filters.mode=='manual' else 'Detect My Location' }}</button>
+            </div>
+        </form>
+        <div class="nb-location-info" data-nb-location-info hidden><div><h3>Your Current Location</h3><p data-nb-detected-message>Current location detected.</p><small data-nb-accuracy></small></div><div class="nb-actions"><button class="nb-button nb-secondary" type="button" data-nb-refresh>Refresh Location</button><button class="nb-text-button" type="button" data-nb-change-method>Change Location Method</button></div></div>
+        <div class="nb-location-status" data-nb-location-status role="status" aria-live="polite"><strong data-nb-location-status-title>{{ 'Select a city or municipality' if nearby.filters.mode=='manual' else 'Find Banks Near You' }}</strong><p data-nb-location-status-message>Use your current location or select a city or municipality to discover bank branches.</p><button class="nb-text-button" type="button" data-nb-location-retry hidden>Try Again</button><button class="nb-text-button" type="button" data-nb-manual-switch hidden>Select City or Municipality</button></div>
+        <details class="nb-privacy"><summary>Location Privacy and Map Access</summary><p>Location is requested only when you choose detection or refresh. Precise coordinates stay temporarily in this page's memory; they are not saved to your account, browser storage, application URLs or logs. Your profile address is not used. The online map provider receives normal tile requests for the displayed map area. Directions open only when you choose them, with the branch destination and no automatically supplied user origin.</p><p>Internet access is required for geographic map tiles and external directions. Location accuracy is supplied by your browser and may vary.</p></details>
+        <noscript><p class="nb-note">JavaScript is needed for the interactive map, geolocation and distances. <a href="{{ url_for('nearbyBanks',mode='manual') }}">Select a city or municipality</a> to browse branches without geolocation.</p></noscript>
+    </section>
+
+    <section class="nb-card" data-nb-card data-nb-requirement="6 7 8 9 10" aria-labelledby="nb-filters-title">
+        <div class="nb-heading"><h2 id="nb-filters-title">Search and Filters</h2></div>
+        <form action="{{ url_for('nearbyBanks') }}" method="get" data-nb-filters>
+            <input type="hidden" name="mode" value="{{ nearby.filters.mode }}">
+            <div class="row nb-filter-fields">
+                <div class="col-12 nb-search-field"><label for="nb-search">Search Bank Branches</label><div class="nb-search-wrap"><input type="search" id="nb-search" name="q" maxlength="100" value="{{ nearby.filters.q }}" placeholder="Search bank name, branch or address..." {% if not nearby.ready %}disabled{% endif %}><button class="nb-clear" type="button" data-nb-clear>Clear</button></div></div>
+                <div class="col-12 col-md-6 col-lg-3"><label for="nb-bank">Bank</label><select id="nb-bank" name="bank" {% if not nearby.ready %}disabled{% endif %}><option value="">All Banks</option>{% for bank in nearby.entries %}<option value="{{ bank.bank_id or '' }}" {% if not bank.resolved %}disabled{% endif %} {% if bank.bank_id and nearby.filters.bank==bank.bank_id %}selected{% endif %}>{{ bank.official_name }}</option>{% endfor %}{% if nearby.linked %}<optgroup label="Linked identity outside original inventory"><option value="{{ nearby.linked.bank_id }}" selected>{{ nearby.linked.official_name }}</option></optgroup>{% endif %}</select></div>
+                <div class="col-12 col-md-6 col-lg-3"><label for="nb-filter-locality">City or Municipality</label><select id="nb-filter-locality" name="locality" {% if not nearby.ready %}disabled{% endif %}><option value="" {% if nearby.filters.mode=='manual' %}disabled{% endif %}>All Cities and Municipalities</option>{% for locality in nearby.localities %}<option value="{{ locality.lgu_id }}" {% if nearby.filters.locality==locality.lgu_id %}selected{% endif %}>{{ locality.locality_name }}</option>{% endfor %}</select></div>
+                <div class="col-12 col-md-6 col-lg-3"><label for="nb-radius">Distance</label><select id="nb-radius" name="radius" disabled><option value="">All Distances</option>{% for radius in nearby.radius_options %}<option value="{{ radius }}">Within {{ radius }} km</option>{% endfor %}</select></div>
+                <div class="col-12 col-md-6 col-lg-3"><label for="nb-sort">Sort By</label><select id="nb-sort" name="sort" {% if not nearby.ready %}disabled{% endif %}>{% for key,label in nearby.sort_options %}<option value="{{ key }}" {% if nearby.filters.sort==key %}selected{% endif %} {% if key in ['nearest','farthest'] %}disabled{% endif %}>{{ label }}</option>{% endfor %}</select></div>
+            </div>
+            <div class="nb-filter-footer"><p>Distance is calculated as a straight-line estimate. Actual travel distance may vary.</p><div class="nb-actions"><a class="nb-button nb-secondary" href="{{ url_for('nearbyBanks',mode=nearby.filters.mode,locality=nearby.filters.locality if nearby.filters.mode=='manual' else None) }}" data-nb-reset>Reset Filters</a><button class="nb-button" type="submit" {% if not nearby.ready %}disabled{% endif %}>Apply Filters</button></div></div>
+        </form>
+        {% if nearby.notices %}<ul class="nb-note">{% for notice in nearby.notices %}<li>{{ notice }}</li>{% endfor %}</ul>{% endif %}
+    </section>
+
+    <div class="nb-results-grid">
+        <section class="nb-card nb-directory" data-nb-card data-nb-requirement="5 11 12 13 14 15 16 17" aria-labelledby="nb-directory-title">
+            <div class="nb-heading"><div><h2 id="nb-directory-title">{{ 'Bank Branches in '+(nearby.localities|selectattr('lgu_id','equalto',nearby.filters.locality)|map(attribute='locality_name')|first or 'Selected Area') if nearby.filters.mode=='manual' and nearby.filters.locality else 'Nearest Bank Branches' }}</h2><p data-nb-directory-description>{{ 'Explore available bank branches in this area.' if nearby.filters.mode=='manual' else 'Detect your current location to sort by distance.' }}</p></div></div>
+            <p class="nb-result-count" data-nb-result-count role="status" aria-live="polite">{{ nearby.count if nearby.count is not none else 'N/A' }} matching branches</p><p class="nb-sort-label" data-nb-sort-label>Bank Name {{ 'Z–A' if nearby.filters.sort=='za' else 'A–Z' }}</p>
+            <div class="nb-branch-list" data-nb-branch-list tabindex="0" role="region" aria-label="Matching bank branches">{% for branch in nearby.visible %}{{ branch_card(branch) }}{% endfor %}</div>
+            <div class="nb-empty" data-nb-empty {% if nearby.visible %}hidden{% endif %}><i class="ri-map-pin-line" aria-hidden="true"></i><h3 data-nb-empty-title>{{ nearby.heading }}</h3><p data-nb-empty-message>{{ nearby.message }}</p>{% if not nearby.ready %}<a class="nb-button" href="{{ url_for('nearbyBanks') }}">Retry</a>{% endif %}</div>
+        </section>
+        <section class="nb-card nb-map-card" data-nb-card data-nb-requirement="1" aria-labelledby="nb-map-title">
+            <div class="nb-heading"><div><h2 id="nb-map-title">Bank Branch Map</h2><p>Explore verified branch locations in Pangasinan.</p></div></div>
+            <div class="nb-map-controls"><button class="nb-button nb-secondary" type="button" data-nb-recenter disabled>Recenter Location</button><button class="nb-button nb-secondary" type="button" data-nb-fit {% if not nearby.visible %}disabled{% endif %}>Fit Branches</button><button class="nb-button nb-secondary" type="button" data-nb-expand aria-pressed="false">Expand Map</button><button class="nb-button nb-secondary nb-mobile-only" type="button" data-nb-drag aria-pressed="false">Enable Map Dragging</button></div>
+            <div id="nb-map" class="nb-map" role="region" aria-label="Interactive geographic bank branch map" tabindex="0"></div>
+            <div class="nb-map-error" data-nb-map-error role="status" hidden><h3>Map Temporarily Unavailable</h3><p>Check your internet connection to load the geographic map.</p><button class="nb-text-button" type="button" data-nb-tile-retry>Retry Map Tiles</button></div>
+            <ul class="nb-map-legend" aria-label="Map legend"><li data-nb-user-legend hidden><span class="nb-legend-user"></span> Your Location</li><li><span class="nb-legend-bank"></span> Bank Branch</li><li><span class="nb-legend-selected"></span> Selected Branch</li></ul>
+            <p class="nb-map-hint">Use the zoom buttons, keyboard or drag to explore. On mobile, enable map dragging to pan, or leave it off to scroll this page.</p>
+        </section>
+    </div>
+    <p class="nb-note" data-nb-coverage>Nearby Banks currently covers bank branches in Pangasinan. Directory listings do not prove verified branch locations. No user locality or province-boundary status is inferred from coordinates.</p>
+    <script type="application/json" id="nb-data">{{ dict(ready=nearby.ready,branches=nearby.branches,localities=nearby.localities,filters=nearby.filters,selected=nearby.selected,tile=nearby.tile,overview=nearby.overview,total=nearby.total,bank_branch_count=nearby.bank_branch_count)|tojson }}</script>
+</div>
+{% endblock %}

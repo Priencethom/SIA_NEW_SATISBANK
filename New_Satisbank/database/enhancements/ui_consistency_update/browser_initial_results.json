@@ -1,0 +1,1487 @@
+{
+  "environment": "Headless Microsoft Edge, temporary profile, disposable database, external HTTPS blocked",
+  "checks": [
+    {
+      "test": "Combobox initial enhancement",
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "test": "Combobox no results message",
+      "expected": "No results found",
+      "actual": "No results found",
+      "passed": true
+    },
+    {
+      "test": "Escape closes combobox",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "test": "Case-insensitive keyboard selection",
+      "expected": "SB-001",
+      "actual": "SB-001",
+      "passed": true
+    },
+    {
+      "test": "Mouse option selection",
+      "expected": "SB-002",
+      "actual": "SB-002",
+      "passed": true
+    },
+    {
+      "test": "Distinct bank rule disables duplicates",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Compare enabled after two choices",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "AJAX compare produces two cards",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Comboboxes reinitialize after AJAX",
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "test": "No saved comparisons card remains",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Aligned bank identity and badge",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Dropdown height at most 250px",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Dropdown scrolls",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Outside click closes dropdown",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "test": "Native outside pointer closes dropdown",
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "test": "Save Comparison toast",
+      "expected": true,
+      "actual": false,
+      "passed": false
+    },
+    {
+      "test": "Browser save reflected in Bookmarks",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Analytics single selected bank",
+      "expected": "SB-001",
+      "actual": "SB-001",
+      "passed": true
+    },
+    {
+      "test": "Analytics AJAX bank filter preserved",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Analytics combobox survives refresh",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Saved importance stars initially correct",
+      "expected": [
+        4,
+        5,
+        3
+      ],
+      "actual": [
+        4,
+        5,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "test": "Recommendation questionnaire opens",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Questionnaire current answer prepopulated",
+      "expected": "4",
+      "actual": "4",
+      "passed": true
+    },
+    {
+      "test": "Questionnaire modal stays in Recommendations",
+      "expected": "/recommendations",
+      "actual": "/recommendations",
+      "passed": true
+    },
+    {
+      "test": "Cancel closes without a save",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Modal questionnaire uses Save Changes",
+      "expected": "Save Changes",
+      "actual": "Save Changes",
+      "passed": true
+    },
+    {
+      "test": "Preference save closes modal",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Saved recommendation stars refreshed",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "test": "Recommendation results refreshed without navigation",
+      "expected": "same-page",
+      "actual": "same-page",
+      "passed": true
+    },
+    {
+      "test": "Preference success toast",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Profile synchronizes saved rating",
+      "expected": "2",
+      "actual": "2",
+      "passed": true
+    },
+    {
+      "test": "Profile questionnaire opens",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Profile preference save closes modal",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Profile preference card refreshes",
+      "expected": "3",
+      "actual": "3",
+      "passed": true
+    },
+    {
+      "test": "Profile preference update stays on page",
+      "expected": "profile-same-page",
+      "actual": "profile-same-page",
+      "passed": true
+    },
+    {
+      "test": "Edit Profile still opens",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Existing profile save works",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Profile save uses toast",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Classification directory filters",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Manual locality selection synchronizes both fields",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Manual mode maintains map",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "No separate Nearby search controls",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Explicit geolocation still works",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "GPS coordinates absent from URL and storage",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "No uncaught interaction JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "Four toast types stack",
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "test": "Toasts do not overlap",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Toast close button",
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "test": "Toasts auto-dismiss near five seconds",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /dashboard no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /dashboard no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 /dashboard readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /dashboard header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /dashboard sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 white dashboard cards",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 header leaves viewport on scroll",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /comparison no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /comparison no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 /comparison readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /comparison header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /comparison sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /analytics no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /analytics no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 /analytics readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /analytics header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /analytics sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /recommendations no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /recommendations no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 /recommendations readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /recommendations header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /recommendations sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /bank-profile no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /bank-profile no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 /bank-profile readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /bank-profile header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /bank-profile sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /nearby-banks no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /nearby-banks no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 /nearby-banks readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /nearby-banks header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /nearby-banks sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /save-banks no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /save-banks no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 /save-banks readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /save-banks header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /save-banks sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /profile no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /profile no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 /profile readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /profile header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /profile sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /how-it-works no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /how-it-works no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 /how-it-works readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /how-it-works header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /how-it-works sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /help-support no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /help-support no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 /help-support readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /help-support header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /help-support sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /dashboard no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /dashboard no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 /dashboard readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /dashboard header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /dashboard sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 white dashboard cards",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 header leaves viewport on scroll",
+      "expected": true,
+      "actual": false,
+      "passed": false
+    },
+    {
+      "test": "768 /comparison no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /comparison no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 /comparison readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /comparison header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /comparison sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /analytics no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /analytics no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 /analytics readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /analytics header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /analytics sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /recommendations no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /recommendations no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 /recommendations readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /recommendations header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /recommendations sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /bank-profile no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /bank-profile no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 /bank-profile readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /bank-profile header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /bank-profile sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /nearby-banks no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /nearby-banks no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 /nearby-banks readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /nearby-banks header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /nearby-banks sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /save-banks no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /save-banks no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 /save-banks readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /save-banks header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /save-banks sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /profile no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /profile no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 /profile readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /profile header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /profile sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /how-it-works no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /how-it-works no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 /how-it-works readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /how-it-works header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /how-it-works sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /help-support no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /help-support no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 /help-support readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /help-support header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /help-support sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /dashboard no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /dashboard no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 /dashboard readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /dashboard header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /dashboard sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 white dashboard cards",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 header leaves viewport on scroll",
+      "expected": true,
+      "actual": false,
+      "passed": false
+    },
+    {
+      "test": "390 /comparison no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /comparison no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 /comparison readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /comparison header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /comparison sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /analytics no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /analytics no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 /analytics readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /analytics header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /analytics sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /recommendations no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /recommendations no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 /recommendations readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /recommendations header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /recommendations sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /bank-profile no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /bank-profile no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 /bank-profile readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /bank-profile header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /bank-profile sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /nearby-banks no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /nearby-banks no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 /nearby-banks readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /nearby-banks header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /nearby-banks sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /save-banks no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /save-banks no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 /save-banks readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /save-banks header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /save-banks sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /profile no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /profile no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 /profile readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /profile header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /profile sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /how-it-works no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /how-it-works no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 /how-it-works readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /how-it-works header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /how-it-works sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /help-support no horizontal page overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /help-support no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 /help-support readable body text",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /help-support header scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /help-support sidebar scrolls naturally",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /login no horizontal overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /login no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 /register no horizontal overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /register no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 /forgot-password no horizontal overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 /forgot-password no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "1366 guest Quick Tour opens",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 tour starts at step one",
+      "expected": "Step 1 of 9",
+      "actual": "Step 1 of 9",
+      "passed": true
+    },
+    {
+      "test": "1366 Previous control works",
+      "expected": "Step 1 of 9",
+      "actual": "Step 1 of 9",
+      "passed": true
+    },
+    {
+      "test": "1366 tour reaches ninth step",
+      "expected": "How It Works",
+      "actual": "How It Works",
+      "passed": true
+    },
+    {
+      "test": "1366 tour keeps Login URL",
+      "expected": "/login",
+      "actual": "/login",
+      "passed": true
+    },
+    {
+      "test": "1366 Finish closes tour",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "1366 Skip/exit closes tour",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /login no horizontal overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /login no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 /register no horizontal overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /register no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 /forgot-password no horizontal overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 /forgot-password no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "768 guest Quick Tour opens",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 tour starts at step one",
+      "expected": "Step 1 of 9",
+      "actual": "Step 1 of 9",
+      "passed": true
+    },
+    {
+      "test": "768 Previous control works",
+      "expected": "Step 1 of 9",
+      "actual": "Step 1 of 9",
+      "passed": true
+    },
+    {
+      "test": "768 tour reaches ninth step",
+      "expected": "How It Works",
+      "actual": "How It Works",
+      "passed": true
+    },
+    {
+      "test": "768 tour keeps Login URL",
+      "expected": "/login",
+      "actual": "/login",
+      "passed": true
+    },
+    {
+      "test": "768 Finish closes tour",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "768 Skip/exit closes tour",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /login no horizontal overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /login no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 /register no horizontal overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /register no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 /forgot-password no horizontal overflow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 /forgot-password no JavaScript errors",
+      "expected": [],
+      "actual": null,
+      "passed": false
+    },
+    {
+      "test": "390 guest Quick Tour opens",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 tour starts at step one",
+      "expected": "Step 1 of 9",
+      "actual": "Step 1 of 9",
+      "passed": true
+    },
+    {
+      "test": "390 Previous control works",
+      "expected": "Step 1 of 9",
+      "actual": "Step 1 of 9",
+      "passed": true
+    },
+    {
+      "test": "390 tour reaches ninth step",
+      "expected": "How It Works",
+      "actual": "How It Works",
+      "passed": true
+    },
+    {
+      "test": "390 tour keeps Login URL",
+      "expected": "/login",
+      "actual": "/login",
+      "passed": true
+    },
+    {
+      "test": "390 Finish closes tour",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "390 Skip/exit closes tour",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "screenshots/1366_dashboard.png",
+    "screenshots/1366_recommendations.png",
+    "screenshots/768_nearby-banks.png",
+    "screenshots/390_comparison.png",
+    "screenshots/390_profile.png",
+    "screenshots/390_login_quick_tour.png"
+  ],
+  "passed": 201,
+  "failed": 43
+}

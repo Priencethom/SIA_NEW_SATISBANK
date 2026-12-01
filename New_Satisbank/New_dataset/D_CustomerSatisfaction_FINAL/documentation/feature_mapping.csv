@@ -1,0 +1,8 @@
+module,staging_source,display_or_use,restriction
+Dashboard,cs10_demo_bank_profile;cs10_demo_rankings;cs10_demo_existing_satisfaction,Customer satisfaction overview and simulated rankings,Academic demo mode only; do not average bank means for respondent-wide score
+Bank Profile,cs10_demo_bank_profile;cs10_demo_reviews,Five satisfaction metrics and simulated feedback,Map canonical bank ID first; show simulated label and missing data
+Comparison,cs10_demo_bank_profile;cs10_bank_sentiment_summary,Compare selected banks on satisfaction and sentiment,Canonical mapping required; no claims of verified superiority
+Analytics,cs10_demo_existing_satisfaction;cs10_demo_reviews;cs10_demo_preferences;cs10_respondent_service_links;cs10_service_satisfaction_summary,Survey cohort filters and designed sentiment summaries,Use existing eligible respondents for ratings; prospective preferences separate; review categories are not canonical banking services
+Analytics,cs10_official_context,Official secondary statistics,Context only; respect geography and reference period; no bank scoring
+Recommendations,cs10_demo_preferences;cs10_demo_bank_profile,Illustrative preference matches only,No operational recommendation eligibility; existing engine needs actual local integration and testing
+Nearby Banks,Not in CS10,No changes,Use separate branch dataset

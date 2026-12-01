@@ -1,0 +1,199 @@
+{
+  "passed": true,
+  "test_database_removed": true,
+  "fixture_database": "sb_phase3_test_d6a534154982",
+  "migration_sha256": "a6fa12a9385cd5cbb3430e155187099af4b875c5f850fd882048ea6b589e6737",
+  "checks": 38,
+  "results": [
+    {
+      "check": "Full protected backup restores original schema and all records",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Additive migration applies",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Migration is idempotent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Original tables preserved by isolated migration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Unresolved legacy relationship remains NULL",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Unresolved legacy mapping cannot fabricate canonical relationship",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 4025"
+    },
+    {
+      "check": "Invalid bank FK rejected",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 1452"
+    },
+    {
+      "check": "Quarantined dataset import is rejected",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 4025"
+    },
+    {
+      "check": "Readiness cannot be forged against dataset registry",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 1452"
+    },
+    {
+      "check": "Raw lineage hash mismatch rejected",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 1452"
+    },
+    {
+      "check": "Invalid service alias FK rejected",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 1452"
+    },
+    {
+      "check": "Product-to-bank mismatch in staged rate rejected",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 1452"
+    },
+    {
+      "check": "Undisclosed fee and balance stay NULL",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Undisclosed fee cannot be silently zero",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 4025"
+    },
+    {
+      "check": "Wrong staging subtype rejected",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 1452"
+    },
+    {
+      "check": "Unverified branch supports missing coordinates and unknown operation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Out-of-range staging coordinates rejected",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 4025"
+    },
+    {
+      "check": "Unknown bank cannot become operational",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 1452"
+    },
+    {
+      "check": "Locator evidence cannot verify bank operation",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 1452"
+    },
+    {
+      "check": "Current-operation proof cannot be reused for another bank",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 1452"
+    },
+    {
+      "check": "Historical closure cannot verify current branch operation",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 1452"
+    },
+    {
+      "check": "Locator listing cannot verify current branch operation",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 1452"
+    },
+    {
+      "check": "Map release without verified coordinates rejected",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 4025"
+    },
+    {
+      "check": "Missing-coordinate fixture never appears on confirmed map",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Fully qualified isolated fixture appears on release view",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Expired coordinate evidence removes map eligibility",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Duplicate user/bank save rejected",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 1062"
+    },
+    {
+      "check": "Unsupported option cannot acquire forced service mapping",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 4025"
+    },
+    {
+      "check": "Importance weight outside 1\u20135 rejected",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 4025"
+    },
+    {
+      "check": "Synthetic cannot use operational banking staging",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 4025"
+    },
+    {
+      "check": "Demo label cannot become genuine research",
+      "passed": true,
+      "detail": "Rejected with MariaDB error 4025"
+    },
+    {
+      "check": "Synthetic response does not create verified products/analytics",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Rollback refuses populated Phase 3 tables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Existing records unchanged after all fixture tests",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Rollback drops only empty Phase 3 objects",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Rollback restores original database object/data fingerprints",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Migration reapplies after tested rollback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Reapply still preserves authentication tables",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

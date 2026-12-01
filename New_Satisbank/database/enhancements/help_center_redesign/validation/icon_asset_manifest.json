@@ -1,0 +1,23 @@
+[
+  {
+    "file": "remixicon.css",
+    "url": "https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css",
+    "bytes": 149234,
+    "sha256": "4fad706028ee67e662157dec183e6a16e7b3feb59b4a9b06b032b61b34c4e655",
+    "scope": "Existing pinned 4.6.0 assets cached for tests only, not live source changes"
+  },
+  {
+    "file": "remixicon.woff2",
+    "url": "https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.woff2",
+    "bytes": 176812,
+    "sha256": "7ea90bbc7c505b98dd7d3a089a6fa32067e353150192951cedb05e26820936cf",
+    "scope": "Existing pinned 4.6.0 assets cached for tests only, not live source changes"
+  },
+  {
+    "file": "LICENSE-2.0.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "scope": "Existing pinned 4.6.0 assets cached for tests only, not live source changes"
+  }
+]

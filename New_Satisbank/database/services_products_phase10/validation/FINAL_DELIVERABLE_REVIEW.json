@@ -1,0 +1,15 @@
+{
+  "required_files": 11,
+  "all_present": true,
+  "native_excel_readonly_opens": 6,
+  "changed_original_files": [],
+  "files_pinned": 4972,
+  "new_outside_phase10_transient_excel_owner_files": [
+    "~$0_Dataset_Completion_Tracker.xlsx"
+  ],
+  "transient_files_preserved": true,
+  "prohibited_artifacts": [],
+  "raw_private_account_columns": [],
+  "phase11_started": false,
+  "live_writes": false
+}

@@ -1,0 +1,38 @@
+{
+  "props": {
+    "pageProps": {
+      "generalValuesResponse": {
+        "showMoreButtonText": "Show more",
+        "showMoreButtonText_taglish": null,
+        "noResultText": "No results found",
+        "noResultText_taglish": null,
+        "isLanguageTransitionEnabled": true,
+        "submitATicket": {
+          "name": "SubmitTicket",
+          "text": "<p>Have more questions? Please reach out to us at <a href=\"mailto:help@uniondigitalbank.io\" target=\"_blank\" rel=\"noopener noreferrer\">help@uniondigitalbank.io</a> and we’ll be glad to assist you right away.</p>",
+          "text_taglish": "",
+          "__typename": "ComponentFaqComponentsSubmitATicket"
+        },
+        "navigationLinkButton": null,
+        "loadingIcon": {
+          "data": {
+            "attributes": {
+              "url": "https://d15gk6c8m27j2.cloudfront.net/UD_Logo_d1d7c74fc8.json",
+              "__typename": "UploadFile"
+            },
+            "__typename": "UploadFileEntity"
+          },
+          "__typename": "UploadFileEntityResponse"
+        },
+        "__typename": "General"
+      }
+    },
+    "__N_SSG": true
+  },
+  "page": "/",
+  "query": {},
+  "buildId": "qo_YLJ4v85GgPdTbfJljs",
+  "isFallback": false,
+  "gsp": true,
+  "scriptLoader": []
+}

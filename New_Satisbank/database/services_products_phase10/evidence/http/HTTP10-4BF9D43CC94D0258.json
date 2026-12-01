@@ -1,0 +1,28 @@
+{
+  "URL": "https://www.bsp.gov.ph/SitePages/FinancialStability/DirBanksFIList.aspx",
+  "Bank_IDs": [],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-4BF9D43CC94D0258",
+  "Access_UTC": "2026-11-29T10:28:41.947908+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bsp.gov.ph/SitePages/FinancialStability/DirBanksFIList.aspx",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-4BF9D43CC94D0258.html",
+  "Archive_SHA256": "3b66e45f8b735b90395a120645056db161997b4340500bc8721d7a62105adb74",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-4BF9D43CC94D0258.txt",
+  "Text_SHA256": "a7dd75333ff8e2d9bcbb6c43186c0a5a69911bbe3b18549d8dd7ab40fd012792",
+  "Bytes": 132170,
+  "Text_Characters": 2174,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

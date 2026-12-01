@@ -1,0 +1,145 @@
+{
+  "leaflet": "1.9.4",
+  "tiles": [
+    {
+      "source": "https://tile.openstreetmap.org/9/426/233.png",
+      "loaded": true
+    },
+    {
+      "source": "https://tile.openstreetmap.org/9/427/233.png",
+      "loaded": true
+    },
+    {
+      "source": "https://tile.openstreetmap.org/9/426/232.png",
+      "loaded": true
+    },
+    {
+      "source": "https://tile.openstreetmap.org/9/427/232.png",
+      "loaded": true
+    },
+    {
+      "source": "https://tile.openstreetmap.org/9/426/234.png",
+      "loaded": true
+    },
+    {
+      "source": "https://tile.openstreetmap.org/9/427/234.png",
+      "loaded": true
+    },
+    {
+      "source": "https://tile.openstreetmap.org/9/425/233.png",
+      "loaded": true
+    },
+    {
+      "source": "https://tile.openstreetmap.org/9/428/233.png",
+      "loaded": true
+    },
+    {
+      "source": "https://tile.openstreetmap.org/9/425/232.png",
+      "loaded": true
+    },
+    {
+      "source": "https://tile.openstreetmap.org/9/428/232.png",
+      "loaded": true
+    },
+    {
+      "source": "https://tile.openstreetmap.org/9/425/234.png",
+      "loaded": true
+    },
+    {
+      "source": "https://tile.openstreetmap.org/9/428/234.png",
+      "loaded": true
+    }
+  ],
+  "tileGeometry": [
+    {
+      "x": 686.328125,
+      "y": 1164.4375,
+      "width": 256,
+      "height": 256,
+      "visibility": "visible"
+    },
+    {
+      "x": 942.328125,
+      "y": 1164.4375,
+      "width": 256,
+      "height": 256,
+      "visibility": "visible"
+    },
+    {
+      "x": 686.328125,
+      "y": 908.4375,
+      "width": 256,
+      "height": 256,
+      "visibility": "visible"
+    },
+    {
+      "x": 942.328125,
+      "y": 908.4375,
+      "width": 256,
+      "height": 256,
+      "visibility": "visible"
+    },
+    {
+      "x": 686.328125,
+      "y": 1420.4375,
+      "width": 256,
+      "height": 256,
+      "visibility": "visible"
+    },
+    {
+      "x": 942.328125,
+      "y": 1420.4375,
+      "width": 256,
+      "height": 256,
+      "visibility": "visible"
+    },
+    {
+      "x": 430.328125,
+      "y": 1164.4375,
+      "width": 256,
+      "height": 256,
+      "visibility": "visible"
+    },
+    {
+      "x": 1198.328125,
+      "y": 1164.4375,
+      "width": 256,
+      "height": 256,
+      "visibility": "visible"
+    },
+    {
+      "x": 430.328125,
+      "y": 908.4375,
+      "width": 256,
+      "height": 256,
+      "visibility": "visible"
+    },
+    {
+      "x": 1198.328125,
+      "y": 908.4375,
+      "width": 256,
+      "height": 256,
+      "visibility": "visible"
+    },
+    {
+      "x": 430.328125,
+      "y": 1420.4375,
+      "width": 256,
+      "height": 256,
+      "visibility": "visible"
+    },
+    {
+      "x": 1198.328125,
+      "y": 1420.4375,
+      "width": 256,
+      "height": 256,
+      "visibility": "visible"
+    }
+  ],
+  "attribution": " Leaflet | \u00a9 OpenStreetMap contributors",
+  "branches": 0,
+  "secureContext": true,
+  "scope": "One initial fixed viewport, read-only live guest page, live OSM geographic tiles; no GPS, pan, zoom or tile sweep. Rechecked same initial view with paint wait to inspect offscreen full-page capture.",
+  "passed": 1,
+  "failed": 0
+}

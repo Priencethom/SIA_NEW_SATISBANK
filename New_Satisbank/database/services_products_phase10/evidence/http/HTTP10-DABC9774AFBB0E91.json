@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.metrobank.com.ph/articles/personal-loan-terms-and-conditions",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-DABC9774AFBB0E91",
+  "Access_UTC": "2026-11-29T10:27:37.707890+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/articles/personal-loan-terms-and-conditions",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"3rpyyh5vi72xoa\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-DABC9774AFBB0E91.html",
+  "Archive_SHA256": "62227363acdc30c72574d782e1bd01ab0c6b29c5633d0ddcb88ebf179b39f053",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-DABC9774AFBB0E91.txt",
+  "Text_SHA256": "a79814446e7a1e47097ddd54ae054acfca9063cca3ebf1022397b5076c56cd02",
+  "Bytes": 137056,
+  "Text_Characters": 82043,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

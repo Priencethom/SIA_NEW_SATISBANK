@@ -1,0 +1,13 @@
+{
+  "actual_reviewer": "Priencethom",
+  "actual_review_date": "2026-11-29",
+  "conditional_scope_approved": 197,
+  "held_or_pending": 167,
+  "source_snapshot_sha256": "fc11ee554c982974e0ac21275e6cf9f79205e9325e170bc5662302a121032e16",
+  "updated_workbook_sha256": "c5668aaa7c6626b499e337edc40378158d27823dfb50bf1660c844611d0defeb",
+  "final_manifest_sha256": "7f17a9b8d0018b473e1aac1f59343019a0fbe708df2539a1738501c509df4381",
+  "material_corrections_requiring_final_approval": 49,
+  "workbook_readable": true,
+  "original_proposal_fields_retained": true,
+  "deployment_permission": false
+}

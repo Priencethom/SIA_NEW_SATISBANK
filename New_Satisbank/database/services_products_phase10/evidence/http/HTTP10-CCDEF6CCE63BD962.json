@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.metrobank.com.ph/personal/accounts/savings/dollar-savings-account",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [
+    "P4|S4-CCDEF6CCE63B"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "2dc1497d2ba4829e26d0755653278206bfa53c200daf0e4df289da39f223f1b8"
+  ],
+  "Evidence_ID": "HTTP10-CCDEF6CCE63BD962",
+  "Access_UTC": "2026-11-29T10:28:16.525148+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/personal/accounts/savings/dollar-savings-account",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"62k4kp4im02mj1\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-CCDEF6CCE63BD962.html",
+  "Archive_SHA256": "0be2fa74a090296e1a49a253563766414d5e84cb73e5b8d75fea1a1427e8f761",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-CCDEF6CCE63BD962.txt",
+  "Text_SHA256": "b7ee7385f0fe3132a350e473d23ee8d74b30644a10acb702c49bd2612356cece",
+  "Bytes": 122518,
+  "Text_Characters": 43790,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

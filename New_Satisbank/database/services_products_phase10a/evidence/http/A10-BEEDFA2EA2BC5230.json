@@ -1,0 +1,31 @@
+{
+  "URL": "https://www.bsp.gov.ph/_api/web/lists/getbytitle('Institutions')/items?$select=Id,Title,InstitutionTypeID,InstitutionTypeID2,InstitutionTypeID3,Address,Website,Modified&$top=5000",
+  "Bank_IDs": [],
+  "Source_Keys": [],
+  "Purposes": [
+    "CLASSIFICATION_OR_REGULATORY_REVIEW"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "A10-BEEDFA2EA2BC5230",
+  "Access_UTC": "2026-11-29T10:28:42.078480+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bsp.gov.ph/_api/web/lists/getbytitle('Institutions')/items?$select=Id,Title,InstitutionTypeID,InstitutionTypeID2,InstitutionTypeID3,Address,Website,Modified&$top=5000",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/json;odata=minimalmetadata;streaming=true;charset=utf-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:28:42 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-BEEDFA2EA2BC5230.jsonbody",
+  "Archive_SHA256": "37422fd131864c8ead7e9a718ba6277b252e132ae6b027b8027b2429a3afc6e8",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-BEEDFA2EA2BC5230.txt",
+  "Text_SHA256": "55000974b13f124d937fbcf430ca126139a2cb725dd5fb7e06568b6f474d970c",
+  "Bytes": 278989,
+  "Text_Characters": 158410,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-BEEDFA2EA2BC5230",
+  "Original Phase10 URL": "https://www.bsp.gov.ph/_api/web/lists/getbytitle('Institutions')/items?$select=Id,Title,InstitutionTypeID,InstitutionTypeID2,InstitutionTypeID3,Address,Website,Modified&$top=5000"
+}

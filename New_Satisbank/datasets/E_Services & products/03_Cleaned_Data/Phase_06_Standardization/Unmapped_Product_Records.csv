@@ -1,0 +1,161 @@
+Mapping_ID,Dataset,Original_Record_ID,Bank_ID,Original_Product_Name,Original_Product_ID,Was_Previously_Unmapped,Product_ID,Mapping_Status,Candidate_Product_IDs_REVIEW_ONLY,Evidence_Or_Reason,Financial_Verification_Changed_By_Mapping,Raw_Ref
+MAP6-2B0794750C88D521,Original Interest Rates,RT-0001,SB-001,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|2
+MAP6-2F8A5C56D55FBF96,Original Interest Rates,RT-0007,SB-003,Not yet collected,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|8
+MAP6-D5D59F5325FE6C14,Original Interest Rates,RT-0008,SB-004,Not yet collected,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|9
+MAP6-DF2BAF1F604A8F3C,Original Interest Rates,RT-0009,SB-005,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|10
+MAP6-68FDFD8DF6D9E7AA,Original Interest Rates,RT-0010,SB-006,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|11
+MAP6-9A2D087C334307D9,Original Interest Rates,RT-0011,SB-007,Regular Checking,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|12
+MAP6-B23972AA27D44A0C,Original Interest Rates,RT-0014,SB-007,Dollar Savings,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|15
+MAP6-83092C685E59CF1B,Original Interest Rates,RT-0015,SB-007,Junior Savers,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|16
+MAP6-416BE192A8EABDA4,Original Interest Rates,RT-0016,SB-007,Kabayan Savings,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|17
+MAP6-3551F0C642232D7C,Original Interest Rates,RT-0017,SB-007,Optimum Savings,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|18
+MAP6-A18A72C5141302B4,Original Interest Rates,RT-0018,SB-007,Passbook Savings,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|19
+MAP6-8C4C2936BE1DF4C7,Original Interest Rates,RT-0019,SB-007,Prime Savers,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|20
+MAP6-6A38C8B1D7FF0F3D,Original Interest Rates,RT-0021,SB-008,Not yet collected,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|22
+MAP6-A498047B46A0379F,Original Interest Rates,RT-0030,SB-009,Auto Renew Time Deposit / Plan Ahead Time Deposit (5 yrs),Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,PRD-0678; PRD-0679,,False,BASE|Interest Rates|31
+MAP6-0E9BD976C54D0170,Original Interest Rates,RT-0031,SB-010,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|32
+MAP6-BA9E925786D7A836,Original Interest Rates,RT-0085,SB-013,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|86
+MAP6-EAA52139C39F9CF4,Original Interest Rates,RT-0086,SB-014,Not yet collected,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|87
+MAP6-14BBCE2DCBCF5981,Original Interest Rates,RT-0087,SB-015,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|88
+MAP6-46B419BE66C134AC,Original Interest Rates,RT-0139,SB-017,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|140
+MAP6-D788A89FE860FEBA,Original Interest Rates,RT-0140,SB-018,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|141
+MAP6-F52394C3000543EE,Original Interest Rates,RT-0141,SB-019,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|142
+MAP6-AB25C0B292791840,Original Interest Rates,RT-0145,SB-020,LANDBANK OptiSaver Plus,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,PRD-0549,,False,BASE|Interest Rates|146
+MAP6-F46AF0065908FB31,Original Interest Rates,RT-0146,SB-020,LANDBANK OptiSaver Plus,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,PRD-0549,,False,BASE|Interest Rates|147
+MAP6-3FB952153D11FA5F,Original Interest Rates,RT-0157,SB-021,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|158
+MAP6-84CFB0095DEC7BE1,Original Interest Rates,RT-0172,SB-023,Online Time Deposit,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|173
+MAP6-7A31A7B1E9ACD52E,Original Interest Rates,RT-0173,SB-023,Online Time Deposit (revised rates),Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|174
+MAP6-766D9C6F6A868664,Original Interest Rates,RT-0175,SB-024,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|176
+MAP6-3F89486E6D603576,Original Interest Rates,RT-0176,SB-025,FCDU Deposit,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|177
+MAP6-BBDC627920713406,Original Interest Rates,RT-0177,SB-025,FCDU Deposit,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|178
+MAP6-088351C3D4F08F93,Original Interest Rates,RT-0187,SB-026,Priority Checking,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,PRD-0576; PRD-0577,,False,BASE|Interest Rates|188
+MAP6-9DD63D3D8D78408C,Original Interest Rates,RT-0188,SB-026,Regular Checking,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,PRD-0574; PRD-0575,,False,BASE|Interest Rates|189
+MAP6-A838A69DA2A640E3,Original Interest Rates,RT-0189,SB-026,Debit Savings / OFW Peso Savings,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|190
+MAP6-8C1BD05D489684EA,Original Interest Rates,RT-0190,SB-026,OFW USD Savings / USD Savings,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|191
+MAP6-6CAEB23330356913,Original Interest Rates,RT-0191,SB-026,Passbook Savings Account,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|192
+MAP6-6814746F2416BCEE,Original Interest Rates,RT-0192,SB-026,Payroll Debit Savings / SSS Pensioner Savings,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|193
+MAP6-D9CBD3FD7CD07202,Original Interest Rates,RT-0193,SB-026,Top Saver,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,PRD-0582; PRD-0583,,False,BASE|Interest Rates|194
+MAP6-418299000F5B1698,Original Interest Rates,RT-0194,SB-027,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|195
+MAP6-7B162D6623458E51,Original Interest Rates,RT-0195,SB-028,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|196
+MAP6-D842046D1E258728,Original Interest Rates,RT-0196,SB-029,Auto Loan (Add-on) - Standard,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|197
+MAP6-BCACA3632E6F79A7,Original Interest Rates,RT-0197,SB-029,Auto Loan (Add-on) - Standard,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|198
+MAP6-2D44C136E09852E3,Original Interest Rates,RT-0198,SB-029,Auto Loan (Add-on) - Standard,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|199
+MAP6-601E151A217F5ACB,Original Interest Rates,RT-0199,SB-029,Auto Loan (Add-on) - Standard,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|200
+MAP6-CCC5627E67FD8F67,Original Interest Rates,RT-0200,SB-029,Auto Loan (Add-on) - Standard,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|201
+MAP6-A9A9F8FCB7B6FEA9,Original Interest Rates,RT-0201,SB-029,Auto Loan (Add-on) - Standard,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|202
+MAP6-F82BD5C7CD11EECB,Original Interest Rates,RT-0202,SB-029,Auto Loan (Add-on) - with One Month Advance,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|203
+MAP6-1D1F991A3322803F,Original Interest Rates,RT-0203,SB-029,Auto Loan (Add-on) - with One Month Advance,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|204
+MAP6-DD72578D50D0C384,Original Interest Rates,RT-0204,SB-029,Auto Loan (Add-on) - with One Month Advance,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|205
+MAP6-0382ACA647FF0E12,Original Interest Rates,RT-0205,SB-029,Auto Loan (Add-on) - with One Month Advance,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|206
+MAP6-7A4BA2A7E332E4A4,Original Interest Rates,RT-0206,SB-029,Auto Loan (Add-on) - with One Month Advance,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|207
+MAP6-0DFFE036729DBC3E,Original Interest Rates,RT-0207,SB-029,Auto Loan (Add-on) - with One Month Advance,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Interest Rates|208
+MAP6-64EBC78FAFAC7023,Original Interest Rates,RT-0210,SB-030,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|211
+MAP6-1A6E1DB2E23B3A0D,Original Interest Rates,RT-0219,SB-031,Regular Savings / Digital Savings / GoSavers / eWoman / Remittance / SSS Pensioner,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,PRD-0613; PRD-0614; PRD-0617; PRD-0618,,False,BASE|Interest Rates|220
+MAP6-8680EECEE30B1568,Original Interest Rates,RT-0268,SB-032,Not yet collected,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|269
+MAP6-31EA9D414C3EB743,Original Interest Rates,RT-0269,SB-033,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|270
+MAP6-3594F2504F25FE7B,Original Interest Rates,RT-0270,SB-034,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|271
+MAP6-82AA986CEDAC7615,Original Interest Rates,RT-0271,SB-035,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|272
+MAP6-3FDBE87FC528ECE8,Original Interest Rates,RT-0272,SB-036,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|273
+MAP6-D927934935F92D05,Original Interest Rates,RT-0273,SB-037,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|274
+MAP6-B850875F69902467,Original Interest Rates,RT-0274,SB-038,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|275
+MAP6-E8F36F15895FF166,Original Interest Rates,RT-0275,SB-039,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|276
+MAP6-9FF44DF6822E8671,Original Interest Rates,RT-0276,SB-040,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|277
+MAP6-5EBF1AE11922398D,Original Interest Rates,RT-0335,SB-042,No published rates found,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Interest Rates|336
+MAP6-E3109B6062DDBD06,Original Interest Rates,RT-0349,SB-046,OFBank Debit Card Savings,PRD-0041,False,,UNRESOLVED_LEGACY_AGGREGATE,PRD-0041,,False,BASE|Interest Rates|350
+MAP6-1CE2A5D462C66852,Original Fees and Balances,FEE-0002,SB-007,Unspecified Product,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Fees and Balances|3
+MAP6-12FD12091DAA7544,Original Fees and Balances,FEE-0010,SB-026,Unspecified Product,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Fees and Balances|11
+MAP6-1C9548F97FE3AE26,Original Fees and Balances,FEE-0014,SB-020,Unspecified Product,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Fees and Balances|15
+MAP6-F255F4C91233D106,Original Fees and Balances,FEE-0018,SB-031,Unspecified Product,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Fees and Balances|19
+MAP6-5719BED7560D778B,Original Fees and Balances,FEE-0023,SB-012,Unspecified Product,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Fees and Balances|24
+MAP6-0888E1889E991FE5,Original Fees and Balances,FEE-0028,SB-027,Unspecified Product,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Fees and Balances|29
+MAP6-FE6D1F1CE0C265B5,Original Fees and Balances,FEE-0030,SB-027,Unspecified Product,Not Mapped,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Fees and Balances|31
+MAP6-BE42E992F76B6621,Original Fees and Balances,FEE-0036,SB-007,Regular Checking,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Fees and Balances|37
+MAP6-5B5255A5CF445FA6,Original Fees and Balances,FEE-0039,SB-007,Dollar Savings,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Fees and Balances|40
+MAP6-72B180ECF24C2D9F,Original Fees and Balances,FEE-0040,SB-007,Junior Savers,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Fees and Balances|41
+MAP6-B09E776DB1FFA8A0,Original Fees and Balances,FEE-0041,SB-007,Kabayan Savings,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Fees and Balances|42
+MAP6-865CDD71EC68C329,Original Fees and Balances,FEE-0042,SB-007,Optimum Savings,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Fees and Balances|43
+MAP6-E6C5EC75313EA231,Original Fees and Balances,FEE-0043,SB-007,Passbook Savings,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Fees and Balances|44
+MAP6-08078032DE0533FB,Original Fees and Balances,FEE-0044,SB-007,Prime Savers,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Fees and Balances|45
+MAP6-A449365BBAF5C304,Original Fees and Balances,FEE-0068,SB-020,LANDBANK OptiSaver Plus,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,PRD-0549,,False,BASE|Fees and Balances|69
+MAP6-984236F30B10B67E,Original Fees and Balances,FEE-0079,SB-023,Online Time Deposit,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Fees and Balances|80
+MAP6-77C5D6C85CA35D21,Original Fees and Balances,FEE-0083,SB-026,Passbook Savings Account,Not Mapped,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,BASE|Fees and Balances|84
+MAP6-56EABFD02274E661,Original Fees and Balances,FEE-0091,SB-047,Tonik Account and Stashes,PRD-0035,False,,UNRESOLVED_LEGACY_AGGREGATE,PRD-0035,,False,BASE|Fees and Balances|92
+MAP6-B4F9CD892754EEB8,Original Fees and Balances,FEE-0093,SB-046,OFBank Debit Card Savings,PRD-0041,False,,UNRESOLVED_LEGACY_AGGREGATE,PRD-0041,,False,BASE|Fees and Balances|94
+MAP6-56ABEE9A3C242601,Original Loan Details,LN-0001,SB-002,Asia United Bank — Salary Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|2
+MAP6-DB4CFA22B8F55A8D,Original Loan Details,LN-0002,SB-002,Asia United Bank — Auto Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|3
+MAP6-058E11F2AEEB6317,Original Loan Details,LN-0003,SB-002,Asia United Bank — Housing or Home Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|4
+MAP6-AD5C596D638D8B59,Original Loan Details,LN-0004,SB-002,Asia United Bank — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|5
+MAP6-8C67876C3EA02BBE,Original Loan Details,LN-0005,SB-002,Asia United Bank — Trade Finance (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|6
+MAP6-EDA477EA5D696108,Original Loan Details,LN-0006,SB-004,Bank of Commerce — Salary Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|7
+MAP6-096A1757636B037C,Original Loan Details,LN-0007,SB-004,Bank of Commerce — Auto Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|8
+MAP6-C34F8343B6A90937,Original Loan Details,LN-0008,SB-004,Bank of Commerce — Housing or Home Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|9
+MAP6-E5164A1D8EC474F2,Original Loan Details,LN-0009,SB-004,Bank of Commerce — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|10
+MAP6-6BBACBC38F951ED6,Original Loan Details,LN-0010,SB-004,Bank of Commerce — Credit Card Cash Installment (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|11
+MAP6-5AF46C6341E91E95,Original Loan Details,LN-0011,SB-006,BDO Network Bank — Personal Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|12
+MAP6-7F1CE86008256DD5,Original Loan Details,LN-0012,SB-006,BDO Network Bank — Auto Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|13
+MAP6-3B36F1C6FDB90512,Original Loan Details,LN-0013,SB-006,BDO Network Bank — Housing or Home Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|14
+MAP6-FF0BDD30751FB627,Original Loan Details,LN-0014,SB-006,BDO Network Bank — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|15
+MAP6-F3552C7F6D551304,Original Loan Details,LN-0015,SB-006,BDO Network Bank — OFW Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|16
+MAP6-D8DA0C73C9E85C04,Original Loan Details,LN-0016,SB-007,BDO Unibank — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|17
+MAP6-C033A340C970B65D,Original Loan Details,LN-0017,SB-009,BPI — Personal Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|18
+MAP6-4ACE763BD0837626,Original Loan Details,LN-0018,SB-009,BPI — Housing or Home Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|19
+MAP6-7472C3176A9A510D,Original Loan Details,LN-0019,SB-009,BPI — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|20
+MAP6-E8FC2FF10EE10417,Original Loan Details,LN-0020,SB-009,BPI — Microfinance Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|21
+MAP6-6A0B6693EA9FBCAC,Original Loan Details,LN-0021,SB-009,BPI — Credit Card Cash Installment (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|22
+MAP6-4C9F08F80E65369C,Original Loan Details,LN-0022,SB-011,China Bank Savings — Personal Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|23
+MAP6-060CD73A18C4DF18,Original Loan Details,LN-0023,SB-011,China Bank Savings — Salary Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|24
+MAP6-A5C4E17C68FCAF7C,Original Loan Details,LN-0024,SB-011,China Bank Savings — Pension Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|25
+MAP6-310C51CDA91B45B5,Original Loan Details,LN-0025,SB-011,China Bank Savings — Teacher's Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|26
+MAP6-7C0432D9D39D6DFF,Original Loan Details,LN-0026,SB-011,China Bank Savings — Auto Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|27
+MAP6-1D02A6D02CB0DA3D,Original Loan Details,LN-0027,SB-011,China Bank Savings — Housing or Home Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|28
+MAP6-1103B5EB14F95D57,Original Loan Details,LN-0028,SB-011,China Bank Savings — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|29
+MAP6-BF7056804D7CBC89,Original Loan Details,LN-0029,SB-012,China Banking Corp. — Auto Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|30
+MAP6-EBD48CC19E6CDCAF,Original Loan Details,LN-0030,SB-012,China Banking Corp. — Housing or Home Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|31
+MAP6-16909FF028ABC588,Original Loan Details,LN-0031,SB-012,China Banking Corp. — Credit Card Cash Installment (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|32
+MAP6-954BE6FBFE4D36C1,Original Loan Details,LN-0032,SB-013,City Savings Bank — Salary Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|33
+MAP6-D358642ECF85A1E1,Original Loan Details,LN-0033,SB-013,City Savings Bank — Pension Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|34
+MAP6-65F94B58D30B03D6,Original Loan Details,LN-0034,SB-013,City Savings Bank — Teacher's Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|35
+MAP6-DE5FCB43FA222CA6,Original Loan Details,LN-0035,SB-013,City Savings Bank — Motorcycle Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|36
+MAP6-78A0E291F8B02E70,Original Loan Details,LN-0036,SB-016,EastWest Bank — Personal Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|37
+MAP6-CA63C77878E54E15,Original Loan Details,LN-0037,SB-016,EastWest Bank — Auto Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|38
+MAP6-72552655CC161DE0,Original Loan Details,LN-0038,SB-016,EastWest Bank — Housing or Home Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|39
+MAP6-D1DA15CBAE15FE78,Original Loan Details,LN-0039,SB-016,EastWest Bank — Microfinance Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|40
+MAP6-C347855208C5F670,Original Loan Details,LN-0040,SB-017,FICOBank — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|41
+MAP6-E0DB1ABA60F16FEE,Original Loan Details,LN-0041,SB-017,FICOBank — Agricultural Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|42
+MAP6-F4D06AA9C7F87378,Original Loan Details,LN-0042,SB-017,FICOBank — Microfinance Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|43
+MAP6-8469B5A5F1DAA887,Original Loan Details,LN-0043,SB-020,Land Bank of the Philippines — Housing or Home Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|44
+MAP6-3297ADEAE7A16DFD,Original Loan Details,LN-0044,SB-020,Land Bank of the Philippines — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|45
+MAP6-004737B49C50E468,Original Loan Details,LN-0045,SB-020,Land Bank of the Philippines — Agricultural Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|46
+MAP6-8CD66AA654CCF3B6,Original Loan Details,LN-0046,SB-021,Malayan Bank — Personal Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|47
+MAP6-2DAE5281BFE5CDA8,Original Loan Details,LN-0047,SB-021,Malayan Bank — Secured Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|48
+MAP6-451F2585CD0262B4,Original Loan Details,LN-0048,SB-021,Malayan Bank — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|49
+MAP6-5BB54C324D3BED2A,Original Loan Details,LN-0049,SB-022,Maybank Philippines — Personal Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|50
+MAP6-7C5ECDD68CBBCDBC,Original Loan Details,LN-0050,SB-022,Maybank Philippines — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|51
+MAP6-407A171896364A48,Original Loan Details,LN-0051,SB-023,Metrobank — Personal Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|52
+MAP6-68F75DCB2CB9C3BE,Original Loan Details,LN-0052,SB-023,Metrobank — Auto Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|53
+MAP6-9D04505E6C39783C,Original Loan Details,LN-0053,SB-023,Metrobank — Housing or Home Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|54
+MAP6-92239912BB4EDB33,Original Loan Details,LN-0054,SB-026,Philippine National Bank — Trade Finance (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|55
+MAP6-E2AB4A2DF3987337,Original Loan Details,LN-0055,SB-027,Philtrust Bank — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|56
+MAP6-5625451916A78319,Original Loan Details,LN-0056,SB-028,Producers Bank — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|57
+MAP6-4CB9B0AC7AEAE9AD,Original Loan Details,LN-0057,SB-029,PSBank — Auto Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|58
+MAP6-DDD34A5E632E43C9,Original Loan Details,LN-0058,SB-029,PSBank — Housing or Home Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|59
+MAP6-72ED8B6EC23C3CA1,Original Loan Details,LN-0059,SB-029,PSBank — Secured Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|60
+MAP6-DF620E6CE529EFC7,Original Loan Details,LN-0060,SB-029,PSBank — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|61
+MAP6-E80E82CA0C53257F,Original Loan Details,LN-0061,SB-030,Queen City Development Bank — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|62
+MAP6-741476775A72AB4B,Original Loan Details,LN-0062,SB-031,RCBC — Personal Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|63
+MAP6-5C194F13D9286E3E,Original Loan Details,LN-0063,SB-031,RCBC — Auto Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|64
+MAP6-FBE3380804BE7D14,Original Loan Details,LN-0064,SB-031,RCBC — Microfinance Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|65
+MAP6-802967BF89307623,Original Loan Details,LN-0065,SB-039,Rural Bank of Mangaldan — Business Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|66
+MAP6-4CC5901DA9719CBE,Original Loan Details,LN-0066,SB-039,Rural Bank of Mangaldan — Agricultural Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|67
+MAP6-42B47CB9B7C60C38,Original Loan Details,LN-0067,SB-039,Rural Bank of Mangaldan — Microfinance Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|68
+MAP6-E65C6DE6FA58F481,Original Loan Details,LN-0068,SB-041,Security Bank — Personal Loan (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|69
+MAP6-DDEFD71EB604681E,Original Loan Details,LN-0069,SB-041,Security Bank — Credit Card Cash Installment (Category Disclosure),,True,,UNRESOLVED_UNSPECIFIED_OR_CATEGORY_ONLY,,,False,BASE|Loan Product Details|70
+MAP6-91F9E51FD42601AC,BSP BDA,BDA-P1-N2,SB-009,Simple Savings,,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,P2|bda_products|2
+MAP6-D2531F81E8D38BF0,BSP BDA,BDA-P1-N3,SB-020,LANDBANK PISO (Perang Inimpok Savings Option),,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,P2|bda_products|3
+MAP6-885B0F175936FEBF,BSP BDA,BDA-P1-N4,SB-026,Debit Account Lite and Digital Savings Account,,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,P2|bda_products|4
+MAP6-6B77B90B692E2CCD,BSP BDA,BDA-P1-N5,SB-031,Basic Savings,,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,PRD-0016,,False,P2|bda_products|5
+MAP6-12D2DBF94E5EC071,BSP BDA,BDA-P1-N13,SB-011,Easi-Save,,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,PRD-0497; PRD-0498; PRD-0500,,False,P2|bda_products|13
+MAP6-732860F7255384C4,BSP BDA,BDA-P2-N42,SB-005,Capital Build Up,,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,P2|bda_products|42
+MAP6-F41A7729EE1BFCFE,BSP BDA,BDA-P2-N44,SB-008,BHF Savers/BHF Junior Savers,,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,PRD-0100; PRD-0101,,False,P2|bda_products|44
+MAP6-F5B04459E16E6EF4,BSP BDA,BDA-P5-N138,SB-034,Basic Deposit Account,,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,PRD-0203,,False,P2|bda_products|138
+MAP6-78E83242691E59D1,BSP BDA,BDA-P6-N167,SB-019,Basic Deposit Account,,True,,UNRESOLVED_REQUIRES_PRODUCT_EVIDENCE,,,False,P2|bda_products|167

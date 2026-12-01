@@ -1,0 +1,394 @@
+[
+  {
+    "Bank_ID": "SB-001",
+    "Canonical_Bank_Name": "ASENSO Rural Bank of Bautista",
+    "Legal_Bank_Name": "Asenso Rural Bank of Bautista, Inc. (formerly Rural Bank of Bautista, Inc.)",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-002",
+    "Canonical_Bank_Name": "Asia United Bank",
+    "Legal_Bank_Name": "Asia United Bank Corporation",
+    "Classification": "Commercial Bank",
+    "Official_Website": "https://www.aub.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-003",
+    "Canonical_Bank_Name": "Banco Sual",
+    "Legal_Bank_Name": "Banco Sual (A Rural Bank), Inc.",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-004",
+    "Canonical_Bank_Name": "Bank of Commerce",
+    "Legal_Bank_Name": "Bank of Commerce",
+    "Classification": "Commercial Bank",
+    "Official_Website": "https://www.bankcom.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-005",
+    "Canonical_Bank_Name": "Bayanihan Bank",
+    "Legal_Bank_Name": "Bayanihan Bank, Inc. (Bayanihan Bank, A Rural Bank)",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-006",
+    "Canonical_Bank_Name": "BDO Network Bank",
+    "Legal_Bank_Name": "BDO Network Bank, Inc. (A Rural Bank) — Classified by BSP as Thrift Bank",
+    "Classification": "Thrift Bank",
+    "Official_Website": "https://www.bdonetworkbank.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-007",
+    "Canonical_Bank_Name": "BDO Unibank",
+    "Legal_Bank_Name": "BDO Unibank, Inc.",
+    "Classification": "Universal Bank",
+    "Official_Website": "https://www.bdo.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-008",
+    "Canonical_Bank_Name": "BHF Rural Bank",
+    "Legal_Bank_Name": "BHF Rural Bank, Inc. (BHF Bank)",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-009",
+    "Canonical_Bank_Name": "BPI",
+    "Legal_Bank_Name": "Bank of the Philippine Islands",
+    "Classification": "Universal Bank",
+    "Official_Website": "https://www.bpi.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-010",
+    "Canonical_Bank_Name": "Camiling Rural Bank",
+    "Legal_Bank_Name": "Camiling Rural Bank, Inc.",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-011",
+    "Canonical_Bank_Name": "China Bank Savings",
+    "Legal_Bank_Name": "China Bank Savings, Inc.",
+    "Classification": "Thrift Bank",
+    "Official_Website": "https://www.cbs.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-012",
+    "Canonical_Bank_Name": "China Banking Corp.",
+    "Legal_Bank_Name": "China Banking Corporation",
+    "Classification": "Universal Bank",
+    "Official_Website": "https://www.chinabank.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-013",
+    "Canonical_Bank_Name": "City Savings Bank",
+    "Legal_Bank_Name": "City Savings Bank, Inc.",
+    "Classification": "Thrift Bank",
+    "Official_Website": "https://www.citysavings.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-014",
+    "Canonical_Bank_Name": "Citystate Savings Bank",
+    "Legal_Bank_Name": "Citystate Savings Bank, Inc.",
+    "Classification": "Thrift Bank",
+    "Official_Website": "https://www.citystatesavings.com/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-015",
+    "Canonical_Bank_Name": "CSFirst Bank",
+    "Legal_Bank_Name": "CSFirst Bank, Inc. - A Rural Bank (formerly CSF Rural Bank of Bayambang, Inc.)",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-016",
+    "Canonical_Bank_Name": "EastWest Bank",
+    "Legal_Bank_Name": "East West Banking Corporation",
+    "Classification": "Commercial Bank",
+    "Official_Website": "https://www.eastwestbanker.com/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-017",
+    "Canonical_Bank_Name": "FICOBank",
+    "Legal_Bank_Name": "First Isabela Cooperative Bank, Inc. (FICOBank)",
+    "Classification": "Cooperative Bank",
+    "Official_Website": "https://www.ficobank.com/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-018",
+    "Canonical_Bank_Name": "GM Bank",
+    "Legal_Bank_Name": "GM Bank of Luzon, Inc. (A Rural Bank)",
+    "Classification": "Rural Bank",
+    "Official_Website": "https://www.gmbank.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-019",
+    "Canonical_Bank_Name": "Ilocos Consolidated Cooperative Bank",
+    "Legal_Bank_Name": "Ilocos Consolidated Cooperative Bank (ICCB)",
+    "Classification": "Cooperative Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-020",
+    "Canonical_Bank_Name": "Land Bank of the Philippines",
+    "Legal_Bank_Name": "Land Bank of the Philippines",
+    "Classification": "Universal Bank",
+    "Official_Website": "https://www.landbank.com/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-021",
+    "Canonical_Bank_Name": "Malayan Bank",
+    "Legal_Bank_Name": "Malayan Bank Savings and Mortgage Bank, Inc.",
+    "Classification": "Thrift Bank",
+    "Official_Website": "https://www.malayanbank.com/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-022",
+    "Canonical_Bank_Name": "Maybank Philippines",
+    "Legal_Bank_Name": "Maybank Philippines, Incorporated",
+    "Classification": "Commercial Bank",
+    "Official_Website": "https://www.maybank.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-023",
+    "Canonical_Bank_Name": "Metrobank",
+    "Legal_Bank_Name": "Metropolitan Bank & Trust Company",
+    "Classification": "Universal Bank",
+    "Official_Website": "https://www.metrobank.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-024",
+    "Canonical_Bank_Name": "Pangasinan Bank",
+    "Legal_Bank_Name": "Pangasinan Bank (A Rural Bank), Inc.",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-025",
+    "Canonical_Bank_Name": "Philippine Business Bank",
+    "Legal_Bank_Name": "Philippine Business Bank, Inc. (A Savings Bank)",
+    "Classification": "Thrift Bank",
+    "Official_Website": "https://www.pbb.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-026",
+    "Canonical_Bank_Name": "Philippine National Bank",
+    "Legal_Bank_Name": "Philippine National Bank",
+    "Classification": "Universal Bank",
+    "Official_Website": "https://www.pnb.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-027",
+    "Canonical_Bank_Name": "Philtrust Bank",
+    "Legal_Bank_Name": "Philippine Trust Company",
+    "Classification": "Commercial Bank",
+    "Official_Website": "https://www.philtrustbank.com/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-028",
+    "Canonical_Bank_Name": "Producers Bank",
+    "Legal_Bank_Name": "Producers Savings Bank Corporation",
+    "Classification": "Thrift Bank",
+    "Official_Website": "https://www.producersbank.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-029",
+    "Canonical_Bank_Name": "PSBank",
+    "Legal_Bank_Name": "Philippine Savings Bank",
+    "Classification": "Thrift Bank",
+    "Official_Website": "https://www.psbank.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-030",
+    "Canonical_Bank_Name": "Queen City Development Bank",
+    "Legal_Bank_Name": "Queen City Development Bank, Inc. (Queenbank)",
+    "Classification": "Thrift Bank",
+    "Official_Website": "https://www.queenbank.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-031",
+    "Canonical_Bank_Name": "RCBC",
+    "Legal_Bank_Name": "Rizal Commercial Banking Corporation",
+    "Classification": "Universal Bank",
+    "Official_Website": "https://www.rcbc.com/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-032",
+    "Canonical_Bank_Name": "Rural Bank of Alaminos",
+    "Legal_Bank_Name": "Rural Bank of Alaminos (Pangasinan), Inc.",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-033",
+    "Canonical_Bank_Name": "Rural Bank of Anda",
+    "Legal_Bank_Name": "Rural Bank of Anda (Pangasinan), Inc.",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-034",
+    "Canonical_Bank_Name": "Rural Bank of Angeles",
+    "Legal_Bank_Name": "Rural Bank of Angeles, Inc.",
+    "Classification": "Rural Bank",
+    "Official_Website": "https://www.rba.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-035",
+    "Canonical_Bank_Name": "Rural Bank of Balungao",
+    "Legal_Bank_Name": "Rural Bank of Balungao (Pangasinan), Inc.",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-036",
+    "Canonical_Bank_Name": "Rural Bank of Bayambang",
+    "Legal_Bank_Name": "Rural Bank of Bayambang (Pangasinan), Inc.",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-037",
+    "Canonical_Bank_Name": "Rural Bank of Bolinao",
+    "Legal_Bank_Name": "Rural Bank of Bolinao (Pangasinan), Inc.",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-038",
+    "Canonical_Bank_Name": "Rural Bank of Central Pangasinan",
+    "Legal_Bank_Name": "Rural Bank of Central Pangasinan (Bayambang), Inc.",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-039",
+    "Canonical_Bank_Name": "Rural Bank of Mangaldan",
+    "Legal_Bank_Name": "Rural Bank of Mangaldan, Inc. (Bangko Rural ng Mangaldan, Ink.)",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-040",
+    "Canonical_Bank_Name": "Rural Bank of Rosario",
+    "Legal_Bank_Name": "Rural Bank of Rosario (La Union), Inc.",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-041",
+    "Canonical_Bank_Name": "Security Bank",
+    "Legal_Bank_Name": "Security Bank Corporation",
+    "Classification": "Universal Bank",
+    "Official_Website": "https://www.securitybank.com/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-042",
+    "Canonical_Bank_Name": "Summit Bank",
+    "Legal_Bank_Name": "Summit Bank (Rural Bank of Tublay [Benguet], Inc.)",
+    "Classification": "Rural Bank",
+    "Official_Website": "Not Verified",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-043",
+    "Canonical_Bank_Name": "UnionBank",
+    "Legal_Bank_Name": "Union Bank of the Philippines",
+    "Classification": "Universal Bank",
+    "Official_Website": "https://www.unionbankph.com/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-044",
+    "Canonical_Bank_Name": "GoTyme Bank Corporation",
+    "Legal_Bank_Name": "GoTyme Bank Corporation",
+    "Classification": "Digital Bank",
+    "Official_Website": "https://www.gotyme.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-045",
+    "Canonical_Bank_Name": "Maya Bank, Inc.",
+    "Legal_Bank_Name": "Maya Bank, Inc.",
+    "Classification": "Digital Bank",
+    "Official_Website": "https://www.mayabank.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-046",
+    "Canonical_Bank_Name": "Overseas Filipino Bank, Inc.",
+    "Legal_Bank_Name": "Overseas Filipino Bank, Inc., A Digital Bank of LANDBANK",
+    "Classification": "Digital Bank",
+    "Official_Website": "https://www.ofbank.com.ph/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-047",
+    "Canonical_Bank_Name": "Tonik Digital Bank, Inc.",
+    "Legal_Bank_Name": "Tonik Digital Bank, Inc.",
+    "Classification": "Digital Bank",
+    "Official_Website": "https://tonikbank.com/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-048",
+    "Canonical_Bank_Name": "Union Digital Bank",
+    "Legal_Bank_Name": "UnionDigital Bank Inc.",
+    "Classification": "Digital Bank",
+    "Official_Website": "https://uniondigitalbank.io/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  },
+  {
+    "Bank_ID": "SB-049",
+    "Canonical_Bank_Name": "UNObank, Inc.",
+    "Legal_Bank_Name": "UNObank, Inc.",
+    "Classification": "Digital Bank",
+    "Official_Website": "https://uno.bank/",
+    "Authority": "Existing canonical bank master; not reclassified in Phase6"
+  }
+]

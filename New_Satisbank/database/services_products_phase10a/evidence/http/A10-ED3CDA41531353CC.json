@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.maybank.com.ph/iwov-resources/maybank-ph/img/ph/en/announcements/2026_MAYBANK_Online%20Time%20Deposit%20Account%20via%20Maybank2u%20PH_v3.pdf",
+  "Evidence_ID": "A10-ED3CDA41531353CC",
+  "Access_UTC": "2026-11-29T11:49:51.852948+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.maybank.com.ph/iwov-resources/maybank-ph/img/ph/en/announcements/2026_MAYBANK_Online%20Time%20Deposit%20Account%20via%20Maybank2u%20PH_v3.pdf",
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Mon, 23 Feb 2026 01:48:25 GMT",
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-ED3CDA41531353CC.pdf",
+  "Archive_SHA256": "115ca08b5f33435672a1b9c0d51140559ab9858795b9b653c54dc290bdd15d38",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-ED3CDA41531353CC.txt",
+  "Text_SHA256": "182f813b8be99cd0a9a888020e9d4915bbfcef07cdfe8ee3281f141709199fc0",
+  "Bytes": 438892,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 6
+}

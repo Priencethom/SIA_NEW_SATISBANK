@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.malayanbank.com/Term_Deposit.html",
+  "Bank_IDs": [
+    "SB-021"
+  ],
+  "Source_Keys": [
+    "P4|S4-8E7EBDD5B7CF"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "276d793713cc6fb2ca6b3a30091d67bb94ff79b4e0bfc138c3a3f68b35b4ac86"
+  ],
+  "Evidence_ID": "HTTP10-8E7EBDD5B7CFD500",
+  "Access_UTC": "2026-11-29T10:28:18.980921+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.malayanbank.com/Term_Deposit.html",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Thu, 22 Oct 2026 06:50:38 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-8E7EBDD5B7CFD500.html",
+  "Archive_SHA256": "c08f30d3ef071c148e481cb3734ed65698bb839cd4185bff7d53067ceb196c8d",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-8E7EBDD5B7CFD500.txt",
+  "Text_SHA256": "a71d5a0a1a185370a571362d9e59b53414a3ecd735e48506d5c64d5acea43433",
+  "Bytes": 46057,
+  "Text_Characters": 3368,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

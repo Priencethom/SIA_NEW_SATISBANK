@@ -1,0 +1,152 @@
+[
+  {
+    "Table": 1,
+    "Heading": null,
+    "Rows": [
+      [
+        "Term",
+        "Regular Add-on Rate"
+      ],
+      [
+        "12 months",
+        "5.43%"
+      ],
+      [
+        "18 months",
+        "7.73%"
+      ],
+      [
+        "24 months",
+        "10.19%"
+      ],
+      [
+        "36 months",
+        "15.21%"
+      ],
+      [
+        "48 months",
+        "20.66%"
+      ],
+      [
+        "60 months",
+        "27.30%"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": null,
+    "Rows": [
+      [
+        "Term",
+        "When can I Re-avail/ Re-apply"
+      ],
+      [
+        "36",
+        "Upon payment of 24th amortization"
+      ],
+      [
+        "24",
+        "Upon payment of 16th amortization"
+      ],
+      [
+        "18",
+        "Upon payment of 12th amortization"
+      ],
+      [
+        "12",
+        "Upon payment of 8th amortization"
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": null,
+    "Rows": [
+      [
+        "Area",
+        "Processing Fee"
+      ],
+      [
+        "LUZON:"
+      ],
+      [
+        "Metro Manila",
+        "Php2,000"
+      ],
+      [
+        "Other Areas",
+        "Php3,000"
+      ],
+      [
+        ""
+      ],
+      [
+        "VISAYAS:"
+      ],
+      [
+        "Metro Cebu",
+        "Php2,000"
+      ],
+      [
+        "Minglanilla to Compostela",
+        "Php2,000"
+      ],
+      [
+        "Other Areas",
+        "Php3,000"
+      ],
+      [
+        "",
+        ""
+      ],
+      [
+        "Iloilo City",
+        "Php2,000"
+      ],
+      [
+        "Bacolod City",
+        "Php2,000"
+      ],
+      [
+        "Roxas City",
+        "Php2,000"
+      ],
+      [
+        "Bago City",
+        "Php2,000"
+      ],
+      [
+        "Other Areas",
+        "Php3,000"
+      ],
+      [
+        "",
+        ""
+      ],
+      [
+        "MINDANAO:"
+      ],
+      [
+        "Cagayan De Oro City",
+        "Php2,000"
+      ],
+      [
+        "Other Areas",
+        "Php3,000"
+      ],
+      [
+        "",
+        ""
+      ],
+      [
+        "Davao City",
+        "Php2,000"
+      ],
+      [
+        "Other Areas",
+        "Php3,000"
+      ]
+    ]
+  }
+]

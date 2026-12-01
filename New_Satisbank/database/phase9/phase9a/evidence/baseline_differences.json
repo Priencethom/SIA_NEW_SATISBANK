@@ -1,0 +1,30 @@
+{
+  "row_count_changes": [
+    {
+      "table": "sb_saved_banks",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "table": "user_preferences",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "users",
+      "before": 5,
+      "after": 6
+    }
+  ],
+  "new_files_other_than_authorized_backup": [
+    "static/images/BankLogo/12_ChinaBankingCorp.jpg",
+    "static/images/BankLogo/1_ASENSO.png",
+    "static/images/BankLogo/2_AsiaUnitedBank.png",
+    "static/images/BankLogo/4_BankofCommerce.jpg",
+    "static/images/BankLogo/7_BDOUnibank.png",
+    "static/images/BankLogo/9_BPI.jpg",
+    "static/images/BankLogo/eastwest.jpg"
+  ],
+  "user_confirmation": "REQUESTED_PENDING",
+  "phase9a_scripts_wrote_these_changes": false
+}

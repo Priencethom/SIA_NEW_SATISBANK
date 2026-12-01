@@ -1,0 +1,644 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Fees and Charges",
+    "Rows": [
+      [
+        "FEES AND CHARGES"
+      ],
+      [
+        "FEES / CHARGES",
+        "CLASSIC",
+        "GOLD",
+        "PLATINUM",
+        "WORLD",
+        "CASH INSTALLMENT CARD"
+      ],
+      [
+        "Annual Membership Fee",
+        "",
+        "",
+        "",
+        "",
+        "Php2,400 billed on installment for 12 months. Php200.00 billed every month."
+      ],
+      [
+        "Principal Card",
+        "Php1,500",
+        "Php3,000",
+        "Php4,000 *Php5,000",
+        "Php5,000 *Php6,000"
+      ],
+      [
+        "Supplementary Card",
+        "Php750",
+        "Php1,500",
+        "Php2,000 *Php2,500",
+        "Php2,500 *Php3,000",
+        "NA"
+      ],
+      [
+        "Finance Charge / Interest Rate Per Month",
+        "3%",
+        "3%",
+        "3%",
+        "3%",
+        "3%"
+      ],
+      [
+        "Finance Charge/ Interest Rate Computation",
+        "The finance charge will arise from the non-payment in full of the outstanding balance on a given statement cut-off date and shall continue to be imposed until the outstanding balance and applicable interest are fully paid. Interest will be computed based on the previous outstanding balance as reflected in the current Statement of Account computed from start of the cycle date to a day before the payment transaction date plus previous outstanding balance less payment made and any credit adjustment computed from the payment date to next cycle date. Interest on cash advances are computed from transaction date to the next statement date."
+      ],
+      [
+        "Minimum Amount Due",
+        "5% of the Total Outstanding Balance or Php500 whichever is higher (Peso billing); or 3% of the Total Outstanding Balance or USD50 whichever is higher (Dollar billing). The minimum amount due consists of the following: (a) a % of the Total Outstanding Balance inclusive of all fees and charges, (b) past due amount, (c) monthly installment amount and (d) any amount in excess of the credit limit. The minimum amount due is the sum of (a), (b), (c) & (d) or Php500/USD50, whichever is higher."
+      ],
+      [
+        "Late Payment Fee",
+        "Php 1,200 or the unpaid minimum amount due, whichever is lower.",
+        "Php 1,200 or the unpaid minimum amount due, whichever is lower (Peso billing); or USD22 or the unpaid minimum amount due, whichever is lower (Dollar billing).",
+        "Php 1,200 or the unpaid minimum amount due, whichever is lower."
+      ],
+      [
+        "Cash Advance Fee & Interest",
+        "Php200 per transaction plus prevailing finance charge",
+        "Php200 per transaction (Peso Billing) or USD4 per transaction (Dollar Billing) plus prevailing finance charge",
+        "NA"
+      ],
+      [
+        "Cash Advance Service Charge (Over-the-Counter)",
+        "Php100",
+        "NA"
+      ],
+      [
+        "Cash Loan Availment Fee",
+        "NA",
+        "NA",
+        "NA",
+        "NA",
+        "Php200 per transaction"
+      ],
+      [
+        "Foreign Currency Conversion Fee",
+        "Purchases in foreign currencies will be converted automatically to Philippine Peso at Mastercard’s currency conversion rate plus foreign currency conversion fee of 2.5% (consists of Mastercard’s assessment fee and Bank of Commerce Service Fee)",
+        "Purchases in foreign currencies will be converted automatically to Philippine Peso at Mastercard’s currency conversion rate plus foreign currency conversion fee of 1.5% (consists of Mastercard’s assessment fee and Bank of Commerce Service Fee) *Purchases in third currencies (non-dollar) will be converted automatically to US dollar at Mastercard’s currency conversion rate plus foreign currency conversion fee of 1.5% (consists of Mastercard’s assessment fee and Bank of Commerce Service Fee)",
+        "Purchases in foreign currencies will be converted automatically to Philippine Peso at Mastercard’s currency conversion rate plus foreign currency conversion fee of 2.5% (consists of Mastercard’s assessment fee and Bank of Commerce Service Fee)"
+      ],
+      [
+        "Charge Slip Retrieval Fee",
+        "Php300 for local and USD6 for international purchases"
+      ],
+      [
+        "Card Replacement Fee",
+        "Php 500 for lost card and Php500 for damaged card"
+      ],
+      [
+        "Returned Check Fee",
+        "Php1,000"
+      ],
+      [
+        "Installment Pre-termination Fee",
+        "Php1,000"
+      ],
+      [
+        "Closed Account Maintenance Fee",
+        "Php200"
+      ],
+      [
+        "Gaming Transaction Service Fee",
+        "5% of the transaction amount"
+      ],
+      [
+        "Overlimit Fee",
+        "Php 750 when outstanding balance exceeds credit limit (transactions plus interest and fees)",
+        "Php 750 or USD 14 when outstanding balance exceeds credit limit (transactions plus interest and fees)",
+        "Php 750 when outstanding balance exceeds credit limit (transactions plus interest and fees)"
+      ],
+      [
+        "Quasi Cash Fee",
+        "5% of the transaction amount/ quasi cash transaction"
+      ],
+      [
+        "SOA Re-Print Fee",
+        "Php100 per re-print request of SOA"
+      ],
+      [
+        "Refund Fee",
+        "Php500 per request (refund for over payment only)"
+      ],
+      [
+        "Multiple Payment Fee",
+        "Php50 for each payment in excess of 3 payments within the same cycle from non-BankCom payment channel.",
+        "Php50 or USD1 for each payment in excess of 3 payments within the same cycle from non-BankCom payment channel.",
+        "Php50 for each payment in excess of 3 payments within the same cycle from non-BankCom payment channel."
+      ],
+      [
+        "ADA (Auto Debit Arrangement) Fee",
+        "Php200 for every unsuccessful ADA processing due to insufficient funds",
+        "Php200 or USD4 for every unsuccessful ADA processing due to insufficient funds",
+        "Php200 for every unsuccessful ADA processing due to insufficient funds"
+      ],
+      [
+        "Certification Fee (Certification of Full Payment)",
+        "Php 300 per issuance of Certificate of Full Payment"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "Fees and Charges",
+    "Rows": [
+      [
+        "INSTALLMENT PROGRAM PROCESSING FEES"
+      ],
+      [
+        "GET CASH",
+        "Php500"
+      ],
+      [
+        "CONVERT TO INSTALLMENT",
+        "Php250"
+      ],
+      [
+        "BALANCE CONVERT",
+        "Php250"
+      ],
+      [
+        "BALANCE TRANSFER",
+        "Php500"
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": "Sample Interest Computation",
+    "Rows": [
+      [
+        "Outstanding Balance:",
+        "Php50,000"
+      ],
+      [
+        "Payment Amount:",
+        "5% of the outstanding balance"
+      ],
+      [
+        "Payment Timing:",
+        "20 days after statement date"
+      ],
+      [
+        "Monthly Interest Rate:",
+        "3%"
+      ],
+      [
+        "Assumptions:",
+        ""
+      ],
+      [
+        "",
+        "a. Retail purchases made on the statement cycle date"
+      ],
+      [
+        "",
+        "b. No other purchases/cash advance/installment transactions made for 12 months"
+      ],
+      [
+        "",
+        "c. No other charges/fees incurred during the 12 months period"
+      ]
+    ]
+  },
+  {
+    "Table": 4,
+    "Heading": "Sample Interest Computation",
+    "Rows": [
+      [
+        "Month",
+        "Retail Transaction",
+        "Payment",
+        "Interest",
+        "Outstanding Principal Balance",
+        "Total Outstanding Balance",
+        "Minimum Amount Due"
+      ],
+      [
+        "1",
+        "50,000.00",
+        "",
+        "",
+        "50,000.00",
+        "50,000.00",
+        "2,500.00"
+      ],
+      [
+        "2",
+        "",
+        "2,500.00",
+        "1,475.01",
+        "47,500.00",
+        "48,975.01",
+        "2,448.75"
+      ],
+      [
+        "3",
+        "",
+        "2,448.75",
+        "1,444.77",
+        "46,526.26",
+        "47,971.03",
+        "2,398.55"
+      ],
+      [
+        "4",
+        "",
+        "2,398.55",
+        "1,415.16",
+        "45,572.48",
+        "46,987.64",
+        "2,349.38"
+      ],
+      [
+        "5",
+        "",
+        "2,349.38",
+        "1,386.15",
+        "44,638.26",
+        "46,024.41",
+        "2,301.22"
+      ],
+      [
+        "6",
+        "",
+        "2,301.22",
+        "1,357.73",
+        "43,723.19",
+        "45,080.92",
+        "2,254.05"
+      ],
+      [
+        "7",
+        "",
+        "2,254.05",
+        "1,329.90",
+        "42,826.87",
+        "44,156.77",
+        "2,207.84"
+      ],
+      [
+        "8",
+        "",
+        "2,207.84",
+        "1,302.64",
+        "41,948.93",
+        "43,251.57",
+        "2,162.58"
+      ],
+      [
+        "9",
+        "",
+        "2,162.58",
+        "1,275.93",
+        "41,088.99",
+        "42,364.92",
+        "2,118.25"
+      ],
+      [
+        "10",
+        "",
+        "2,118.25",
+        "1,249.78",
+        "40,246.67",
+        "41,496.45",
+        "2,074.82"
+      ],
+      [
+        "11",
+        "",
+        "2,074.82",
+        "1,224.16",
+        "39,421.63",
+        "40,645.79",
+        "2,032.29"
+      ],
+      [
+        "12",
+        "",
+        "2,032.29",
+        "1,199.06",
+        "38,613.50",
+        "39,812.56",
+        "1,990.63"
+      ]
+    ]
+  },
+  {
+    "Table": 5,
+    "Heading": "Sample Interest Computation",
+    "Rows": [
+      [
+        "Cash Advance Transaction:",
+        "Php20,000"
+      ],
+      [
+        "Payment Amount:",
+        "Initial payment is sufficient to pay off the Cash Advance Fee or/Minimum Amount Due"
+      ],
+      [
+        "Payment Timing:",
+        "1 day after statement date"
+      ],
+      [
+        "Monthly Interest Rate:",
+        "3%"
+      ],
+      [
+        "Assumptions:",
+        ""
+      ],
+      [
+        "",
+        "a. Cash advance made on the statement cycle date"
+      ],
+      [
+        "",
+        "b. No other purchases/cash advance/installment transactions made for 12 months"
+      ],
+      [
+        "",
+        "c. No other charges/fees incurred during the 12 months period"
+      ],
+      [
+        "",
+        "d. Cash Advance Fee is fixed to Php200 or USD4"
+      ]
+    ]
+  },
+  {
+    "Table": 6,
+    "Heading": "Sample Interest Computation",
+    "Rows": [
+      [
+        "Month",
+        "Cash Advance Transaction",
+        "Payment",
+        "Interest",
+        "Outstanding Principal Balance",
+        "Total Outstanding Balance",
+        "Cash Advance Fee",
+        "Minimum Amount Due"
+      ],
+      [
+        "1",
+        "20,000.00",
+        "",
+        "",
+        "20,000.00",
+        "20,200.00",
+        "200.00",
+        "1,010.00"
+      ],
+      [
+        "2",
+        "",
+        "1,010.00",
+        "606.00",
+        "19,190.00",
+        "19,796.00",
+        "",
+        "989.80"
+      ],
+      [
+        "3",
+        "",
+        "989.80",
+        "593.88",
+        "18,806.20",
+        "19,400.08",
+        "",
+        "970.00"
+      ],
+      [
+        "4",
+        "",
+        "970.00",
+        "582.01",
+        "18,430.08",
+        "19,012.09",
+        "",
+        "950.60"
+      ],
+      [
+        "5",
+        "",
+        "950.60",
+        "570.37",
+        "18,061.49",
+        "18,631.86",
+        "",
+        "931.59"
+      ],
+      [
+        "6",
+        "",
+        "931.59",
+        "558.96",
+        "17,700.27",
+        "18,259.23",
+        "",
+        "912.96"
+      ],
+      [
+        "7",
+        "",
+        "912.96",
+        "547.78",
+        "17,346.27",
+        "17,894.05",
+        "",
+        "894.70"
+      ],
+      [
+        "8",
+        "",
+        "894.70",
+        "536.83",
+        "16,999.35",
+        "17,536.18",
+        "",
+        "876.81"
+      ],
+      [
+        "9",
+        "",
+        "876.81",
+        "526.09",
+        "16,659.37",
+        "17,185.46",
+        "",
+        "859.27"
+      ],
+      [
+        "10",
+        "",
+        "859.27",
+        "515.57",
+        "16,326.19",
+        "16,841.76",
+        "",
+        "842.09"
+      ],
+      [
+        "11",
+        "",
+        "842.09",
+        "505.26",
+        "15,999.67",
+        "16,504.93",
+        "",
+        "825.25"
+      ],
+      [
+        "12",
+        "",
+        "825.25",
+        "495.15",
+        "15,679.68",
+        "16,174.83",
+        "",
+        "808.74"
+      ]
+    ]
+  },
+  {
+    "Table": 7,
+    "Heading": "Sample Interest Computation",
+    "Rows": [
+      [
+        "Principal Amount",
+        "Php10,000.00"
+      ],
+      [
+        "Installment Term",
+        "12 months"
+      ],
+      [
+        "Monthly Add On Rate",
+        "1.00%"
+      ],
+      [
+        "Effective Interest Rate:",
+        "Annual – 21.46% Monthly – 1.79%"
+      ]
+    ]
+  },
+  {
+    "Table": 8,
+    "Heading": "Sample Interest Computation",
+    "Rows": [
+      [
+        "Month",
+        "Monthly Installment Due",
+        "Interest Component",
+        "Principal Component",
+        "Outstanding Principal Balance"
+      ],
+      [
+        "0",
+        "",
+        "",
+        "",
+        "10,000.00"
+      ],
+      [
+        "1",
+        "933.33",
+        "178.81",
+        "754.52",
+        "9,245.48"
+      ],
+      [
+        "2",
+        "933.33",
+        "165.31",
+        "768.02",
+        "8,477.46"
+      ],
+      [
+        "3",
+        "933.33",
+        "151.58",
+        "781.75",
+        "7,695.71"
+      ],
+      [
+        "4",
+        "933.33",
+        "137.60",
+        "795.73",
+        "6,899.98"
+      ],
+      [
+        "5",
+        "933.33",
+        "123.38",
+        "809.95",
+        "6,090.03"
+      ],
+      [
+        "6",
+        "933.33",
+        "108.89",
+        "824.44",
+        "5,265.59"
+      ],
+      [
+        "7",
+        "933.33",
+        "94.15",
+        "839.18",
+        "4,426.41"
+      ],
+      [
+        "8",
+        "933.33",
+        "79.15",
+        "854.18",
+        "3,572.23"
+      ],
+      [
+        "9",
+        "933.33",
+        "63.87",
+        "869.46",
+        "2,702.77"
+      ],
+      [
+        "10",
+        "933.33",
+        "48.32",
+        "885.01",
+        "1,817.76"
+      ],
+      [
+        "11",
+        "933.33",
+        "32.50",
+        "900.83",
+        "916.93"
+      ],
+      [
+        "12",
+        "933.37",
+        "16.44",
+        "916.93",
+        "0"
+      ],
+      [
+        "TOTAL",
+        "11,200.00",
+        "1,200.00",
+        "10,000.00",
+        ""
+      ]
+    ]
+  }
+]

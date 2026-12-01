@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.metrobank.com.ph/",
+  "Bank_IDs": [
+    "SB-023"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-CBDB1EEFCFACEAB4",
+  "Access_UTC": "2026-11-29T10:28:36.334773+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.metrobank.com.ph/home",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": "\"10zbld49uqr3skp\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-CBDB1EEFCFACEAB4.html",
+  "Archive_SHA256": "8d396e4f123b84af731b7b6c87bde1e048490f4ea954962f639e0bb8c1850ccb",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-CBDB1EEFCFACEAB4.txt",
+  "Text_SHA256": "fb332b1405715bc3ce79f6dfdee35c471a74882fd2c1e5f32705a3df0c8672d1",
+  "Bytes": 177017,
+  "Text_Characters": 45939,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

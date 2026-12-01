@@ -1,0 +1,57 @@
+[
+  {
+    "Entity Type": "BANK",
+    "Candidate Status": "Requires Additional Evidence",
+    "Rows": 45
+  },
+  {
+    "Entity Type": "BANK",
+    "Candidate Status": "Conflicting Information",
+    "Rows": 4
+  },
+  {
+    "Entity Type": "PROFILE",
+    "Candidate Status": "Requires Additional Evidence",
+    "Rows": 49
+  },
+  {
+    "Entity Type": "PRODUCT",
+    "Candidate Status": "Requires Additional Evidence",
+    "Rows": 482
+  },
+  {
+    "Entity Type": "PRODUCT",
+    "Candidate Status": "Ready for Review",
+    "Rows": 54
+  },
+  {
+    "Entity Type": "PRODUCT",
+    "Candidate Status": "Rejected",
+    "Rows": 69
+  },
+  {
+    "Entity Type": "SERVICE",
+    "Candidate Status": "Requires Additional Evidence",
+    "Rows": 1615
+  },
+  {
+    "Entity Type": "RATE",
+    "Candidate Status": "Requires Additional Evidence",
+    "Rows": 392
+  },
+  {
+    "Entity Type": "RATE",
+    "Candidate Status": "Conflicting Information",
+    "Rows": 58
+  },
+  {
+    "Entity Type": "RATE",
+    "Candidate Status": "Ready for Review",
+    "Rows": 5
+  },
+  {
+    "Entity Type": "FEE",
+    "Candidate Status": "Requires Additional Evidence",
+    "Rows": 558
+  }
+]

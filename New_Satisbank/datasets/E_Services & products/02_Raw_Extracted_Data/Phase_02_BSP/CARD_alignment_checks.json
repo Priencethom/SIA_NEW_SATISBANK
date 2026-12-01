@@ -1,0 +1,184 @@
+[
+  {
+    "Start": 2,
+    "End": 6,
+    "Metric": "Revolving Interest Rate /Financial Charge",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 7,
+    "End": 19,
+    "Metric": "Late Payment Charges",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 20,
+    "End": 23,
+    "Metric": "Over-limit Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 24,
+    "End": 26,
+    "Metric": "Card Replacement Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 27,
+    "End": 37,
+    "Metric": "Foreign Exchange Conversion Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 38,
+    "End": 60,
+    "Metric": "Annual Membership Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 61,
+    "End": 61,
+    "Metric": "Joining Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 62,
+    "End": 67,
+    "Metric": "Cash Advance Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 68,
+    "End": 77,
+    "Metric": "Balance Transfer Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 78,
+    "End": 81,
+    "Metric": "Charge Slip Retrieval Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 82,
+    "End": 85,
+    "Metric": "Return Check Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 86,
+    "End": 87,
+    "Metric": "Billing Statement Reprint",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 88,
+    "End": 90,
+    "Metric": "Cash Advance Over-the-Counter Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 91,
+    "End": 94,
+    "Metric": "Gambling and Gaming Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 95,
+    "End": 99,
+    "Metric": "Multiple Payment Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 100,
+    "End": 109,
+    "Metric": "Installment Pre-Termination Processing Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 110,
+    "End": 117,
+    "Metric": "Closed Card Account Service Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 118,
+    "End": 131,
+    "Metric": "Refund Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 132,
+    "End": 147,
+    "Metric": "Bank Certification Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 148,
+    "End": 162,
+    "Metric": "Overseas Card Delivery Fee",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 199,
+    "End": 209,
+    "Metric": "Card Product/s",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 210,
+    "End": 246,
+    "Metric": "Brief Description of Card Product/s",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 247,
+    "End": 268,
+    "Metric": "Portfolio Action Product/s",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 269,
+    "End": 282,
+    "Metric": "Interest Rate/s",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 283,
+    "End": 294,
+    "Metric": "Rewrite Programs",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  },
+  {
+    "Start": 295,
+    "End": 305,
+    "Metric": "Interest Rate/s",
+    "Issuer_Columns": 18,
+    "Status": "PASS"
+  }
+]

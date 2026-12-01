@@ -1,0 +1,43 @@
+{
+  "recommendation_engine": {
+    "tests": 18,
+    "passed": true,
+    "failures": 0,
+    "errors": 0
+  },
+  "nearby_core": {
+    "passed": 29,
+    "failed": 0,
+    "checks": {
+      "zero distance": true,
+      "equatorial degree R*pi/180": true,
+      "antipodal R*pi": true,
+      "north south half degree": true,
+      "symmetric": true,
+      "invalid latitude": true,
+      "invalid longitude": true,
+      "nonfinite": true,
+      "string rejected": true,
+      "boolean rejected": true,
+      "valid endpoints": true,
+      "meter format": true,
+      "kilometer format": true,
+      "zero meters": true,
+      "missing not zero": true,
+      "directions branch destination no origin or API key": true,
+      "invalid destination": true,
+      "nearest numeric": true,
+      "farthest numeric": true,
+      "raw radius": true,
+      "multiple branches per bank": true,
+      "locality and radius combined": true,
+      "case partial address": true,
+      "approved alias": true,
+      "manual no origin distance": true,
+      "manual requires locality": true,
+      "alphabetical descending": true,
+      "source never stores distances": true,
+      "refresh changes order": true
+    }
+  }
+}

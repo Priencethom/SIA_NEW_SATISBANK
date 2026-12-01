@@ -1,0 +1,609 @@
+Internal Error ()
+citeturn95view0 [wordlim: 200] Source: open({"ref_id":"https://www.aub.com.ph/deposit/savings","lineno":null}); 
+Failed to fetch https://www.aub.com.ph/deposit/savings: (400) Timeout fetching--------------------------------------------------------------------------------
+Savings & Deposits | Philtrust Bank Corporate Website (https://www.philtrustbank.com/services/savings-and-deposits?qt-requirements=0)
+citeturn95view1 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({"ref_id":"https://www.philtrustbank.com/services/savings-and-deposits?qt-requirements=0","lineno":null}); Total lines: 227
+L0: 【0†Skip to main content】
+L1: 
+L2: [Input]Menu Toggle menu visibility
+L3:   * 【1†Personal】
+L4:     * 【2†Philtrust Online】
+L5:       * 【3†Billls Payment】
+L6:       * 【4†Instapay】
+L7:       * 【5†PESONet】
+L8:     * 【6†Loans】
+L9:     * 【7†Savings & Deposits】
+L10:     * 【8†Personal Trust Services】
+L11:     * 【9†Other Services】
+L12:       * 【10†Safety Deposit Box】
+L13:   * 【1†Business】
+L14:     * 【6†Corporate Loans】
+L15:     * 【11†International Services】
+L16:     * 【12†Institutional Trust Services】
+L17:   * 【1†Our Bank】
+L18:     * 【13†Corporate Profile】
+L19:     * 【14†History】
+L20:     * 【15†Mission, Vision and Values】
+L21:     * 【16†The Management】
+L22:     * 【17†Organizational Chart】
+L23:     * 【18†Shareholding Structure】
+L24:     * 【19†Article of Incorporation, By-Laws and Amendments】
+L25:   * 【1†For Investors】
+L26:     * 【20†Corporate Governance】
+L27:     * 【21†Company Policies】
+L28:     * 【22†Company Disclosures】
+L29:   * 【23†  Branch Locator】
+L30:   * 【24†  Properties】
+L31:   * 【25†  Careers】
+L32:   * 【26†  LOGIN†www.philtrustbankonline.com】
+L33: # Savings & Deposits
+L34: ## Fees and Charges
+L35: PESO CHECKING ACCOUNTS
+L36: 1. Minimum - Initial Deposit
+L37:      a. Individual, Partnership, and Sole Proprietorship Accounts Php 10,000.00
+L38:      b. Corporate Accounts Php 15,000.00
+L39: 2. Monthly Maintenance Charges for Checking Accounts
+L40:      a. Individual, Partnership, and Sole Proprietorship Accounts Php300.00 per month if balance falls below the minimum
+L41: monthly average daily balance of Php10,000.00
+L42:      b. For Corporate Accounts  Php300.00 per month if balance falls below the minimum
+L43: monthly average daily balance of Php15,000.00
+L44:      c. For Dormant Accounts  Php30.00 per month on dormant deposit accounts if
+L45: balance falls below the minimum monthly average daily
+L46: balance if inactive for five (5) years and upon prior notice.
+L47: 3. Rejected Checks Issued
+L48:      a. Rejected due to uncollected or insufficient funds (CICSRR Sec.24.1 & 24.5) Php2,000.00 service charge plus penalty charge of
+L49: Php200.00 per day for every Php40,000.00 or a fraction
+L50: thereof based on amount of check, to be charged on
+L51: both working and non-working days.
+L52:      b. Rejected due to exceeds authority limit
+L53:          (CICSRR Sec.24.1 & 24.5) Service charge of Php2,000.00
+L54:      c. Returned checks for reason "Payment Stopped"
+L55:         (Funded or Unfunded) (CICSRR Sec.24.1 & 24.5) Php2,000.00 service charge plus penalty charge of Php200.00 per day for every Php40,000.00 or a fraction
+L56: thereof based on amount of check, to be charged on both working and non-working days.
+L57: 4. Checkbook requisition At prevailing rate set by the Printing Company Presently.
+L58: Php250.00 - Personal Checks
+L59: Php500.00 - Commercial Checks
+L60: 
+L61: PESO SAVINGS ACCOUNTS
+L62: 1. Minimum - Initial Deposit Php 2,000.00
+L63: 2. Monthly Maintenance Charge
+L64:         Active Accounts No interest shall be paid if balance falls below the minimum
+L65: monthly average daily balance of Php5,000.00 Php300.00 per month if balance falls below the minimum
+L66: monthly average daily balance of Php2,000.00 for two (2)
+L67: consecutive months.
+L68:         Dormant Accounts Php30.00 per month on dormant deposit accounts if balance
+L69: falls below the minimum monthly average daily balance if
+L70: inactive for five (5) years and upon prior notice. Php300.00 per month if balance falls below the minimum
+L71: monthly average daily balance of Php2,000.00
+L72: 3. Closing of Accounts Php200.00 if account is closed within 30 days from the date
+L73: of account opening.
+L74: 4. Accounts with Automatic Transfer Arrangement Php300.00 per month on regular Peso Savings Account with
+L75: Automatic Transfer Arrangement (ATA) if balance falls below
+L76: the minimum monthly average daily balance of Php10,000 for
+L77: individual account and Php20,000 for corporate account.
+L78: 5. Lost Passbook Php200.00 charge for the replacement of lost passbook.
+L79: PESO SAVINGS ATM ACCOUNTS
+L80: 1. Minimum - Initial Deposit Php 500.00
+L81: 2. Monthly Maintenance Charge
+L82:      a.  Active Accounts No interest shall be paid if balance falls below the
+L83: minimum monthly average daily balance of Php5,000.00 Php300.00 per month if balance falls below the minimum
+L84: monthly average daily balance of Php500.00 for two (2)
+L85: consecutive months.
+L86:      b.  Dormant Accounts Php30.00 per month on dormant deposit accounts if
+L87: balance falls below the minimum monthly average daily
+L88: balance if inactive for five (5) years and upon prior notice. Php300.00 per month if balance falls below the minimum
+L89: monthly average daily balance of Php500.00
+L90: 3. Closing of Accounts Php200.00 if account is closed within 30 days from the date
+L91: of account opening.
+L92: 4. Replacement of Damaged/Lost/Stolen ATM Card Php150.00
+L93: 5. Change of PIN(forgotten) Php150.00
+L94: 6. Replacement of a misprinted card
+L95: (If already received by the cardholder) Php150.00
+L96: 7. Replacement of a misprinted card
+L97: (Due to erroneous data/info input by branch personnel)
+L98: Branch expense or charge to new accounts. Php150.00
+L99: 8. Other Charges
+L100:      a. Inter-Bank Fund Transfer Fee (IBFT) Php25.00
+L101:      b. Acquirer Balance Inquiry Fee Php2.00
+L102:      c. Acquirer Withdrawal Fee Php15.00
+--------------------------------------------------------------------------------
+LOANS | Philtrust Bank Corporate Website (https://www.philtrustbank.com/services/loans?qt-requirements_for_loans=1)
+citeturn95view2 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({"ref_id":"https://www.philtrustbank.com/services/loans?qt-requirements_for_loans=1","lineno":null}); Total lines: 177
+L0: 【0†Skip to main content】
+L1: 
+L2: [Input]Menu Toggle menu visibility
+L3:   * 【1†Personal】
+L4:     * 【2†Philtrust Online】
+L5:       * 【3†Billls Payment】
+L6:       * 【4†Instapay】
+L7:       * 【5†PESONet】
+L8:     * 【6†Loans】
+L9:     * 【7†Savings & Deposits】
+L10:     * 【8†Personal Trust Services】
+L11:     * 【9†Other Services】
+L12:       * 【10†Safety Deposit Box】
+L13:   * 【1†Business】
+L14:     * 【6†Corporate Loans】
+L15:     * 【11†International Services】
+L16:     * 【12†Institutional Trust Services】
+L17:   * 【1†Our Bank】
+L18:     * 【13†Corporate Profile】
+L19:     * 【14†History】
+L20:     * 【15†Mission, Vision and Values】
+L21:     * 【16†The Management】
+L22:     * 【17†Organizational Chart】
+L23:     * 【18†Shareholding Structure】
+L24:     * 【19†Article of Incorporation, By-Laws and Amendments】
+L25:   * 【1†For Investors】
+L26:     * 【20†Corporate Governance】
+L27:     * 【21†Company Policies】
+L28:     * 【22†Company Disclosures】
+L29:   * 【23†  Branch Locator】
+L30:   * 【24†  Properties】
+L31:   * 【25†  Careers】
+L32:   * 【26†  LOGIN†www.philtrustbankonline.com】
+L33: # LOANS
+L34: 
+L35: For your financial requirements, we can help you with the following:
+L36: 
+L37:   * Working capital
+L38:   * Business expansion
+L39:   * Purchase , construction or renovation of real estate property
+L40:   * Export and Import financing
+L41:   * Investment
+L42: 
+L43: Among our credit facilities include:
+L44: 
+L45: We offer and package various types of business loans for your specific financing requirements.
+L46: 
+L47: Acceptable collaterals are:
+L48:   1. Real estate mortgage
+L49:   2. Hold-out on peso or dollar deposits maintained with our Bank
+L50:   3. Assignment of acceptable listed shares of stocks
+L51:   4. Assignment of acceptable country club shares, or
+L52:   5. Assignment of government securities.
+L53: ## Fees and Charges
+L54: Loans
+L55: 1. Appraisal Fee
+L56:     1.1 Real Estate
+L57:           a. Areas within Metro Manila Php2,500.00 Additional Php500.00 for each title submitted for appraisal. Additional Php1,000.00 for each collateral located within
+L58: the same subdivision or location. Additional Php2,000.00 for each collateral located far from
+L59: the first location and within the same city/province.
+L60:          b. Areas outside Metro Manila
+L61:              (with one day/office hours fieldwork) Php5,000.00 Additional Php500.00 for each collateral submitted for
+L62: appraisal. Additional Php1,000.00 for each collateral located within
+L63: the same subdivision or location. Additional Php2,000.00 for each collateral located far from
+L64: the first location and within the same city/province.
+L65:          c. Areas Outside Metro Manila (with overnight or more than one day fieldwork) Php5,000.00 Additional Php500.00 for each title submitted for appraisal. Additional Php1,500.00 for each collateral located within
+L66: the same subdivision or location. Additional Php2,500.00 for each collateral located far
+L67: from the first location and within the same city/province. Note: Plus airfare, hotel accommodation, gasoline
+L68: expenses and actual receipted incidental expenses.
+L69: Collecta
+L70:        d. Large parcels of land (several subdivision lots) Apply the above basic rates and additional charges
+L71: (on case-to-case basis)
+L72:             1.2 Chattel Mortgage
+L73:                     A. Machinery and Equipment
+L74:                           a.1 Areas within Metro Manila Php1,500.00 - Php3,000.00
+L75:                           a.2 Areas outside Metro Manila Php2,000 - Php4,000.00+Actual receipted expenses
+L76:                     B. Used car
+L77:                           b.1 Areas within Metro Manila Php1,500.00 - Php3,000.00
+L78:                           b.2 Areas outside Metro Manila
+L79:   Php2,000 - Php4,000.00+Actual receipted expenses
+L80: 2. Documentary Stamp
+L81:         a. On mortgage document When the amount secured does not exceed Php5,000.00 - Php40.00. On each Php5,000.00 or fractional
+L82: part thereof in excess of Php5,000.00 an additional tax
+L83: of Php20.00
+L84:         b. On debt instrument or promissory note Php1.50 on each Php200.00, or fraction part thereof on every
+L85: original issue of debt instruments of 1 year. For less than
+L86: 1 year, a proportional amount in accordance with the ratio of
+L87: its term in number of days to 365 days. (R.A.10963)
+L88: 3. Registration Fee Based on amount of mortgage per schedule of fees.
+L89: 4. Service Fee 2% per annum on principal outstanding in addition to
+L90: contracted loan interest rate.
+L91: 5. Penalty Charge In case any note/amortization and/or interest becomes past
+L92: due, a penalty charge of 2% per month shall be collected on
+L93: the outstanding principal from date of default until full payment
+L94: of the obligation.
+L95: 6. Certification Fee Php500.00 per Certification of Loan Credit Line and
+L96: Certification of payment
+L97: 7. Commitment Fee 1/4 of 1% of the Committed amount or Php2,500.00
+L98: whichever is higher.
+L99: 8. Cancellation of Mortgage Php500.00 for reissuance of Cancellation of Mortgage.
+L100: ## Requirements for Loans
+L101: 
+L102:   * 【27†Individual】
+L103:   * 【28†Corporation】
+L104: 
+L105: ### For Appraisal
+L106: 
+L107:   1. Application of Credit
+L108:   2. Customer Information Sheet
+L109:   3. 2"x2" Photos of Applicant
+L110:   4. Two Valid Photo-bearing Identification Cards issued and signed by Philippine Authority
+L111:   5. Certificate of Employment with Compensation
+L112:   6. Latest Income Tax Return
+L113:   7. DTI Registration for Single Properietorship
+L114:   8. Statement of Assets and Liabilities
+L115:   9. Latest Audited Financial Statement
+L116: 
+L117: 
+L118: 
+L119: ### Real Estate Collateral:
+--------------------------------------------------------------------------------
+Table of Fees | UnionBank (https://www.unionbankph.com/cards-fees)
+citeturn95view3 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.unionbankph.com/cards-fees","lineno":null}); Total lines: 5
+L0: 【0†Image: UnionBank】
+L1: 
+L2: ## Please enable JavaScript for better experience! Thank you!
+L3: 
+L4: 【1†iframe†metrics.unionbankph.com】
+--------------------------------------------------------------------------------
+Accounts FAQ | UnionBank (https://www.unionbankph.com/accounts/faq?report=1)
+citeturn95view4 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.unionbankph.com/accounts/faq?report=1","lineno":null}); Total lines: 5
+L0: 【0†Image: UnionBank】
+L1: 
+L2: ## Please enable JavaScript for better experience! Thank you!
+L3: 
+L4: 【1†iframe†metrics.unionbankph.com】
+--------------------------------------------------------------------------------
+Accounts | China Bank Philippines | Chinabank Website (https://www.chinabank.ph/accounts)
+citeturn95view5 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.chinabank.ph/accounts","lineno":null}); Total lines: 191
+L0: 【0†iframe†www.googletagmanager.com】
+L1: 
+L2:   * 【1†ABOUT US】
+L3:   * 【2†CONTACT US】
+L4:   *   * 【3†PERSONAL】
+L5:   * 【4†BUSINESS】
+L6: 
+L7: [Input: Search keyword] [Button: Search]
+L8: 
+L9: [Button: Close]
+L10: 
+L11:   * 【5†SAVE】
+L12:   * 【6†CARDS】
+L13:   * 【7†BORROW】
+L14:   * 【8†INVEST】
+L15:   * 【9†PROTECT】
+L16:   * 【10†CHANNELS】
+L17:   * 【11†LOG IN†digital.chinabank.ph】
+L18:   * 【1†ABOUT US】
+L19:   * 【2†CONTACT US】
+L20:   * 【3†PERSONAL】
+L21:     * 【5†SAVE】
+L22:     * 【6†CARDS】
+L23:     * 【7†BORROW】
+L24:     * 【8†INVEST】
+L25:     * 【9†PROTECT】
+L26:     * 【10†CHANNELS】
+L27:     * 【11†LOG IN†digital.chinabank.ph】
+L28:   * 【4†BUSINESS】
+L29: ## Choose an account that meets your needs.
+L30: 
+L31:   * 【12†Peso Savings Accounts】
+L32:   * 【13†Peso Checking Account】
+L33:   * 【14†Peso Term Deposits】
+L34:   * 【15†Remittance Accounts】
+L35:   * 【16†Foreign Currency Savings Accounts】
+L36:   * 【17†Foreign Currency Term Deposits】
+L37: 
+L38: [Select]
+L39: 
+L40: 【18†Image: DEPOSIT】
+L41: 
+L42: DEPOSIT
+L43: ### CBC ATM Savings
+L44: 
+L45: Initial Deposit Requirement: PhP2,000.00
+L46: Minimum Monthly Average Daily Balance Requirement: Php2,000.00
+L47: Minimum Balance to Earn Interest: PhP10,000.00
+L48: Comes with: Debit Card
+L49: Interest Rate: 0.125% p.a, subject to 20% withholding tax
+L50: 
+L51: 【19†Apply Online】
+L52: 
+L53: 【20†Image: DEPOSIT】
+L54: 
+L55: DEPOSIT
+L56: ### CBC Passbook Savings
+L57: 
+L58: Initial Deposit Requirement: PhP5,000.00
+L59: Minimum Monthly Average Daily Balance Requirement: PhP5,000.00
+L60: Minimum Balance to Earn Interest: PhP10,000.00
+L61: Comes with: Passbook
+L62: Interest Rate: 0.125% p.a, subject to 20% withholding tax
+L63: 
+L64: 【21†Check the Requirements】
+L65: 
+L66: 【22†Image: DEPOSIT】
+L67: 
+L68: DEPOSIT
+L69: ### CBC Young Savers
+L70: 
+L71: Initial Deposit Requirement: PhP100.00
+L72: Minimum Monthly Average Daily Balance Requirement: PhP100.00
+L73: Minimum Balance to Earn Interest: PhP2,000.00
+L74: Comes with: Passbook
+L75: Interest Rate: 0.125% p.a, subject to 20% withholding tax
+L76: 
+L77: 【21†Check the Requirements】
+L78: 
+L79: 【23†Image: DEPOSIT】
+L80: 
+L81: DEPOSIT
+L82: ### CBC MoneyPlus Savings
+L83: Initial Deposit Requirement: PhP20,000.00
+L84: Minimum Monthly Average Daily Balance Requirement: PhP20,000.00
+L85: Minimum Balance to Earn Interest: PhP50,000.00
+L86: Comes with: Passbook, Debit Card (optional)
+L87: Interest Rate: 0.125% p.a, subject to 20% withholding tax
+L88: Notes
+L89: - Interest rate may vary based on ADB tier and number of withdrawals made during the month, subject to certain conditions. Check the rates with your nearest Chinabank branch.
+L90: - The regular savings account rate of 0.125% shall be applied if with more than two (2) withdrawals in a month.
+L91: 【21†Check the Requirements】
+L92: 
+L93: 【24†Image: DEPOSIT】
+L94: 
+L95: DEPOSIT
+L96: ### CBC Premium Savings Account
+L97: Initial Deposit Requirement: ₱50,000.00
+L98: Minimum Monthly Average Daily Balance Requirement: Php 50,000.00
+L99: Minimum Balance to Earn Interest: ₱50,000.00
+L100: Comes with: Passbook, Debit Card (Optional)
+L101: Interest Rate: Based on applicable ADB tier and number of withdrawals (if any) made during the month. Relationship pricing may apply.
+L102: Notes:
+L103: - Rates may change without prior notice.
+L104: - Withdrawal frequency may affect eligibility for the premium rate.
+L105: - For current rates and full terms, please contact your Relationship Manager or any Chinabank branch.
+L106: 【21†Check the Requirements】
+L107: ### How can we help you today?
+L108: 
+L109: Get fast answers to your queries. Check out our Help Center.
+L110: 
+L111: 【25†Visit our FAQs Page】
+L112: 
+L113: 【26†Save】
+L114: 
+L115:   * 【12†Peso Savings Accounts】
+L116:   * 【13†Peso Checking Account】
+L117:   * 【14†Peso Term Deposits】
+L118:   * 【15†Remittance Accounts】
+L119:   * 【16†Foreign Currency Savings Accounts】
+L120:   * 【17†Foreign Currency Term Deposits】
+L121: 
+L122: 【27†Cards】
+L123:   * 【28†Chinabank World Mastercard】
+L124:   * 【29†Chinabank Cash Rewards Mastercard】
+L125:   * 【30†Chinabank Platinum Mastercard】
+L126:   * 【31†Chinabank Freedom Mastercard】
+L127:   * 【32†Chinabank Prime Mastercard】
+L128: 
+L129: 【33†Borrow】
+L130: 
+L131:   * 【34†Chinabank HomePlus】
+L132:   * 【35†Chinabank AutoPlus】
+L133:   * 【36†Chinabank SalaryPlus】
+L134: 
+L135: 【37†Invest】
+L136:   * 【38†Unit Investment Trust Fund】
+L137:   * 【39†Fixed Income Investments】
+L138:   * 【40†FX and Derivatives】
+L139:   * 【41†Investment Management】
+L140:   * 【42†Estate Planning】
+L141:   * 【43†Escrow Services】
+L142:   * 【44†Stock Investments†www.chinabankseconline.ph】
+L143: 
+L144: 【45†Protect】
+L145: 
+L146:   * 【46†Manulife China Bank Life Assurance Corporation†www.manulife-chinabank.com.ph】
+L147:   * 【47†Chinabank Insurance Brokers Inc. (CIBI)】
+L148: 
+L149: 【48†Channels】
+L150:   * 【19†My CBC App】
+L151:   * 【49†My CBC Online】
+L152:   * 【50†ATM & Cash Accept Machine】
+L153:   * 【51†OKS Remittance Service】
+L154:   * 【52†Branch-based Services】
+L155: 
+L156: 【53†About Us】
+L157: 
+L158:   * 【54†About Chinabank】
+L159:   * 【55†Investor Relations】
+L160:   * 【56†Corporate Governance】
+L161:   * 【57†Sustainability】
+L162:   * 【58†Awards】
+L163:   * 【59†Careers】
+L164:   * 【60†Data Privacy Policy】
+L165: 
+L166: 【61†Customer Surveys】
+L167:   * 【62†Branch Services Survey】
+L168:   * 【62†Credit Cards Survey】
+L169:   * 【62†Home Loans Survey】
+L170:   * 【62†Auto Loans Survey】
+L171:   * 【62†Remittance Services Survey】
+L172:   * 【62†Cash Management Services Survey】
+L173:   * 【62†Mobile and Internet Banking Survey】
+L174:   * 【62†Customer Contact Center Survey】
+L175: 
+L176: * * *
+L177: 
+L178: For concerns, call Chinabank's Customer Service Hotline at +632 888-55-888.
+L179: Chinabank is a proud member of Bancnet.
+L180: Chinabank is regulated by the Bangko Sentral ng Pilipinas
+L181: (consumeraffairs@bsp.gov.ph | https://www.bsp.gov.ph)
+L182: 
+L183: Chat with BSP Online Buddy at (BSP Webchat: http://www.bsp.gov.ph/
+L184: SMS: 021582277 | FB: Bangko Sentral ng Pilipinas)
+L185: 
+L186: 【63†Image: Privacy Seal】
+--------------------------------------------------------------------------------
+Fees and Charges | Security Bank Philippines (https://www.securitybank.com/personal/accounts/fees-charges/)
+citeturn95view6 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.securitybank.com/personal/accounts/fees-charges/","lineno":null}); Total lines: 1267
+L0: 【0†Image: fbpx†www.facebook.com】 【1†iframe†www.googletagmanager.com】
+L1: 
+L2:   * 【2†Personal】
+L3:     * 【3†Accounts】
+L4:       * 【3†Overview】
+L5:       * 【4†Apply Online】
+L6:       * 【5†All Access Account】
+L7:       * 【6†Money Builder Account】
+L8:       * 【7†USD Savings Account】
+L9:       * 【8†Easy Savings Account】
+L10:       * 【9†GoalSetter】
+L11:       * 【10†Account Promos】
+L12:     * 【11†Gold Circle Membership】
+L13:     * 【12†Loans】
+L14:       * 【12†Overview】
+L15:       * 【13†Auto Loan】
+L16:       * 【14†Home Loan】
+L17:       * 【15†Repossessed Assets】
+L18:     * 【16†Cards】
+L19:       * 【16†Overview】
+L20:       * 【17†Apply Online†creditcardsapplication.securitybank.com】
+L21:       * 【18†Rebate Cards】
+L22:       * 【19†Rewards Cards】
+L23:       * 【20†Travel Cards】
+L24:       * 【21†Supplementary Card†creditcardsapplication.securitybank.com】
+L25:       * 【22†Promos】
+L26:       * 【23†BetterBanking Rewards】
+L27:       * 【24†Installments & Payments】
+L28:       * 【25†Payment Centers】
+L29:     * 【26†All-new Security Bank app】
+L30:     * 【27†Bank Advisories】
+L31:     * 【28†Investments】
+L32:       * 【28†Overview】
+L33:       * 【29†Trust Products】
+L34:       * 【30†Fixed Income Securities】
+L35:       * 【31†Time Deposit】
+L36:       * 【32†Bancassurance】
+L37:       * 【33†Security Bank Capital】
+L38:     * 【34†Online Services】
+L39:       * 【35†Bank Services】
+L40:       * 【36†Card Services】
+L41:       * 【37†Loans Services】
+L42:       * 【38†Card Application Status†creditcardsapplication.securitybank.com】
+L43:       * 【39†Auto Loan Application Status】
+L44:       * 【40†Case Status Inquiry】
+L45:       * 【41†Customer Info Update】
+L46:       * 【42†Online Booking Appointment†onlineappointment.securitybank.ph】
+L47:       * 【43†eSignature】
+L48:   * 【44†Business】
+L49:     * 【45†BusinessPlus Account】
+L50:     * 【46†Business Elite】
+L51:     * 【47†Corporate Card】
+L52:     * 【48†Loans】
+L53:       * 【49†Business Express Loan】
+L54:       * 【50†Business Mortgage Loan】
+L55:       * 【51†Business Working Capital】
+L56:       * 【52†Business Auto Financing】
+L57:     * 【53†Apps and Platforms】
+L58:       * 【54†DigiBanker Pro】
+L59:       * 【55†DigiBanker】
+L60:       * 【56†DigiBanker Application Form】
+L61:       * 【57†Case Status Inquiry】
+L62:     * 【58†Service Request Form】
+L63:     * 【59†Trade】
+L64:       * 【60†Trade and International Services】
+L65:       * 【61†Remittances and Foreign Transfers】
+L66:     * 【62†Market】
+L67:       * 【63†Trust Products】
+L68:       * 【64†Treasury Services】
+L69:       * 【65†Investment Banking】
+L70:     * 【66†Business Insurance】
+L71:     * 【67†Leasing】
+L72:     * 【68†Partners】
+L73:     * 【69†Book a Call】
+L74:     * 【70†Promos】
+L75:   * 【71†Wealth】
+L76:   * About us
+L77:     * 【72†About Us】
+L78:       * 【73†Company Overview】
+L79:       * 【74†Corporate Governance】
+L80:       * 【75†Company Disclosures】
+L81:       * 【76†What Matters To Us / Whistleblower Program】
+L82:       * 【77†Subsidiaries】
+L83:       * 【78†Investor Relations】
+L84:       * 【79†75th Anniversary】
+L85:     * 【80†Sustainability】
+L86:       * 【81†Our Framework】
+L87:       * 【82†Security Bank Foundation Inc.】
+L88:       * 【83†Partnerships】
+L89:     * 【72†More Services】
+L90:       * 【84†Branches & ATMs】
+L91:       * 【85†Online Forms】
+L92:       * 【86†Online Banking】
+L93:       * 【87†eGiveCash】
+L94:     * 【88†Careers】
+L95:     * 【89†News】
+L96:     * 【90†Blog】
+L97: Login
+L98: 
+L99:   * 【91†Personal†retail.securitybank.com】
+L100:   * 【53†Business】
+L101: 
+L102:   * 【2†Personal】
+L103:   * 【44†Business】
+L104:   * 【71†Wealth】
+L105:   * About us
+L106:   * 【3†Accounts】
+L107:     * 【3†Overview】
+L108:     * 【4†Apply Online】
+L109:     * 【5†All Access Account】
+L110:     * 【6†Money Builder Account】
+L111:     * 【7†USD Savings Account】
+L112:     * 【8†Easy Savings Account】
+L113:     * 【9†GoalSetter】
+L114:     * 【10†Account Promos】
+L115:   * 【11†Gold Circle Membership】
+L116:   * 【12†Loans】
+L117:     * 【12†Overview】
+L118:     * 【13†Auto Loan】
+L119:     * 【14†Home Loan】
+L120:     * 【15†Repossessed Assets】
+L121:   * 【16†Cards】
+L122:     * 【16†Overview】
+L123:     * 【17†Apply Online†creditcardsapplication.securitybank.com】
+L124:     * 【18†Rebate Cards】
+L125:     * 【19†Rewards Cards】
+L126:     * 【20†Travel Cards】
+L127:     * 【21†Supplementary Card†creditcardsapplication.securitybank.com】
+L128:     * 【22†Promos】
+L129:     * 【23†BetterBanking Rewards】
+L130:     * 【24†Installments & Payments】
+L131:     * 【25†Payment Centers】
+L132:   * 【26†All-new Security Bank app】
+L133:   * 【27†Bank Advisories】
+L134:   * 【28†Investments】
+L135:     * 【28†Overview】
+L136:     * 【29†Trust Products】
+L137:     * 【30†Fixed Income Securities】
+L138:     * 【31†Time Deposit】
+L139:     * 【32†Bancassurance】
+L140:     * 【33†Security Bank Capital】
+L141:   * 【34†Online Services】
+L142:     * 【35†Bank Services】
+L143:     * 【36†Card Services】
+L144:     * 【37†Loans Services】
+L145:     * 【38†Card Application Status†creditcardsapplication.securitybank.com】
+L146:     * 【39†Auto Loan Application Status】
+L147:     * 【40†Case Status Inquiry】
+L148:     * 【41†Customer Info Update】
+L149:     * 【42†Online Booking Appointment†onlineappointment.securitybank.ph】
+L150:     * 【43†eSignature】
+L151:   * 【45†BusinessPlus Account】
+L152:   * 【46†Business Elite】
+L153:   * 【47†Corporate Card】
+L154:   * 【48†Loans】
+L155:     * 【49†Business Express Loan】
+L156:     * 【50†Business Mortgage Loan】
+L157:     * 【51†Business Working Capital】
+L158:     * 【52†Business Auto Financing】
+L159:   * 【53†Apps and Platforms】
+L160:     * 【54†DigiBanker Pro】
+L161:     * 【55†DigiBanker】
+L162:     * 【56†DigiBanker Application Form】
+L163:     * 【57†Case Status Inquiry】
+L164:   * 【58†Service Request Form】
+L165:   * 【59†Trade】
+L166:     * 【60†Trade and International Services】
+L167:     * 【61†Remittances and Foreign Transfers】
+

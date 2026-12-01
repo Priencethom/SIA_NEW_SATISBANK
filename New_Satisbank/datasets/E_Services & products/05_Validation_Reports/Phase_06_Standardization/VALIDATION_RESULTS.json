@@ -1,0 +1,247 @@
+[
+  {
+    "Test": "Canonical49banks",
+    "Result": "PASS",
+    "Detail": "Existing IDs only"
+  },
+  {
+    "Test": "Unique product identifiers",
+    "Result": "PASS",
+    "Detail": "Catalog versions collapsed by existing ID, originals retained"
+  },
+  {
+    "Test": "Prior registry reservations unchanged",
+    "Result": "PASS",
+    "Detail": "No previous product ID/key reassignment"
+  },
+  {
+    "Test": "Seven identity additions above prior maximum",
+    "Result": "PASS",
+    "Detail": "Evidence-backed AUB/RCBC/Security identities and two Metrobank child products"
+  },
+  {
+    "Test": "All product bank references valid",
+    "Result": "PASS",
+    "Detail": "No fabricated banks"
+  },
+  {
+    "Test": "All claim bank/product references valid",
+    "Result": "PASS",
+    "Detail": "No cross-bank product assignment"
+  },
+  {
+    "Test": "Claim IDs unique",
+    "Result": "PASS",
+    "Detail": "No ID collision across phases"
+  },
+  {
+    "Test": "Source keys unique",
+    "Result": "PASS",
+    "Detail": "Phase namespaces preserve repeated capture IDs"
+  },
+  {
+    "Test": "All claims have source/raw references",
+    "Result": "PASS",
+    "Detail": "Source and immutable input-row links"
+  },
+  {
+    "Test": "Every raw-row checksum matches",
+    "Result": "PASS",
+    "Detail": "Raw JSON values unchanged after capture"
+  },
+  {
+    "Test": "Original335rate cohort reconciled",
+    "Result": "PASS",
+    "Detail": "Original NotMapped count reproduced"
+  },
+  {
+    "Test": "Original64fee cohort reconciled",
+    "Result": "PASS",
+    "Detail": "Original NotMapped count reproduced"
+  },
+  {
+    "Test": "Mapping arithmetic: Original Interest Rates",
+    "Result": "PASS",
+    "Detail": "New mapped plus unresolved equals original cohort; withdrawn links reported separately"
+  },
+  {
+    "Test": "Mapping arithmetic: Original Fees and Balances",
+    "Result": "PASS",
+    "Detail": "New mapped plus unresolved equals original cohort; withdrawn links reported separately"
+  },
+  {
+    "Test": "No mapping upgrades financial verification",
+    "Result": "PASS",
+    "Detail": "Identity evidence does not verify amounts"
+  },
+  {
+    "Test": "No category-only loan guessed to product",
+    "Result": "PASS",
+    "Detail": "All69originalrowsarecategorydisclosures; named research loans retain IDs separately"
+  },
+  {
+    "Test": "BSP issuer/rail scopes not forced to products",
+    "Result": "PASS",
+    "Detail": "Named BDA links live in service evidence; generic issuer/rail fees remain bank-scoped"
+  },
+  {
+    "Test": "Unspecified mappings remain unassigned",
+    "Result": "PASS",
+    "Detail": "No match from classification or similarity"
+  },
+  {
+    "Test": "Canonical names and classifications consistent",
+    "Result": "PASS",
+    "Detail": "Master source used uniformly"
+  },
+  {
+    "Test": "Not applicable never zeroed",
+    "Result": "PASS",
+    "Detail": "Explicit N/A retained separately"
+  },
+  {
+    "Test": "Simple percentage parsing precise",
+    "Result": "PASS",
+    "Detail": "Published0.0625not rounded/converted"
+  },
+  {
+    "Test": "Composite financial schedules retained",
+    "Result": "PASS",
+    "Detail": "No first-number extraction from composite text"
+  },
+  {
+    "Test": "No currency conversion",
+    "Result": "PASS",
+    "Detail": "ISO codes only; unknown/multiple denominations remain blank"
+  },
+  {
+    "Test": "ExplicitUSDamount overrides genericPHPcolumn",
+    "Result": "PASS",
+    "Detail": "USD2000/10000denominations preserved; no currency conversion or amount selection"
+  },
+  {
+    "Test": "Originalloan categories remain distinct",
+    "Result": "PASS",
+    "Detail": "Different category disclosures not collapsed as duplicate missing values"
+  },
+  {
+    "Test": "Monthly loan rate not annualized",
+    "Result": "PASS",
+    "Detail": "Maya0.83monthlyaddon preserved"
+  },
+  {
+    "Test": "UNOexpiredbonus historical",
+    "Result": "PASS",
+    "Detail": "Oct31expiry excluded from source-verified view"
+  },
+  {
+    "Test": "Maya goals marginalpromo remains scoped",
+    "Result": "PASS",
+    "Detail": "No whole-balance8% conversion"
+  },
+  {
+    "Test": "Securityundatedversions quarantined",
+    "Result": "PASS",
+    "Detail": "Identity linked, competing indicative rates not selected"
+  },
+  {
+    "Test": "All conflicting values have group",
+    "Result": "PASS",
+    "Detail": "Visible conflict register linkage"
+  },
+  {
+    "Test": "BPI different currency rates not conflated",
+    "Result": "PASS",
+    "Detail": "Same official tables explicitly denominate the respective balance columns"
+  },
+  {
+    "Test": "Metrobank distinct named product minima",
+    "Result": "PASS",
+    "Detail": "PHP25000vsPHP10000isproductscope,notoneconflictingminimum"
+  },
+  {
+    "Test": "LANDBANK minima remain tenor specific",
+    "Result": "PASS",
+    "Detail": "No universal amount selected from different placement brackets"
+  },
+  {
+    "Test": "Duplicates reference retained canonical rows",
+    "Result": "PASS",
+    "Detail": "No deletion or chained duplicate references"
+  },
+  {
+    "Test": "Duplicatefinancialcontexts identical",
+    "Result": "PASS",
+    "Detail": "Different customer/channel/temporal scopes are not collapsed as duplicate values"
+  },
+  {
+    "Test": "Status views exactly partition unique claims",
+    "Result": "PASS",
+    "Detail": "No dropped/unclassified claims"
+  },
+  {
+    "Test": "Sourceverified excludes conflicts/history/duplicates",
+    "Result": "PASS",
+    "Detail": "Research disclosure view, not offer guarantee"
+  },
+  {
+    "Test": "Sourceverified has no failed primarycapture",
+    "Result": "PASS",
+    "Detail": "Partial browser captures explicitly identified"
+  },
+  {
+    "Test": "Every claim finalized in transformation audit",
+    "Result": "PASS",
+    "Detail": "Includes final scope, status, duplicates and conflicts"
+  },
+  {
+    "Test": "Original values preserved: Interest Rates",
+    "Result": "PASS",
+    "Detail": "Exact original scalar/text values retained"
+  },
+  {
+    "Test": "Original values preserved: Fees and Balances",
+    "Result": "PASS",
+    "Detail": "Exact original scalar/text values retained"
+  },
+  {
+    "Test": "Archived source byte hashes",
+    "Result": "PASS",
+    "Detail": "544 source entries checked; mismatches:[]"
+  },
+  {
+    "Test": "All prior inputs preserved",
+    "Result": "PASS",
+    "Detail": "2070 input files hashed"
+  },
+  {
+    "Test": "Originalworkbookbackup verified",
+    "Result": "PASS",
+    "Detail": "Byte-identical protected source copy"
+  },
+  {
+    "Test": "UTF8CSVcomplete round-trip",
+    "Result": "PASS",
+    "Detail": "32 CSVfiles; []"
+  },
+  {
+    "Test": "WorkbookZIPCRC",
+    "Result": "PASS",
+    "Detail": "All XLSXmembersreadable"
+  },
+  {
+    "Test": "All workbook tables present",
+    "Result": "PASS",
+    "Detail": "Every normalized/raw/audit view"
+  },
+  {
+    "Test": "Every Excelcell matches normalized JSON",
+    "Result": "PASS",
+    "Detail": "No lost values, Unicode corruption or truncation; []"
+  },
+  {
+    "Test": "Workbook has no executable formulas",
+    "Result": "PASS",
+    "Detail": "All source strings literal"
+  }
+]

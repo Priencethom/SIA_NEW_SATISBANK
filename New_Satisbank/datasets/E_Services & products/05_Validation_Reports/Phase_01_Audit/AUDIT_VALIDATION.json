@@ -1,0 +1,538 @@
+{
+  "asof": "2026-11-28",
+  "source_sheets": {
+    "Completion": 7,
+    "Service Availability": 49,
+    "Loan Types": 49,
+    "Loan Product Details": 69,
+    "Product Catalog": 47,
+    "Interest Rates": 362,
+    "Fees and Balances": 96,
+    "Source Provenance": 205,
+    "Validation": 166,
+    "Bank Coverage": 49,
+    "Pangasinan LGU Matrix": 184,
+    "Pangasinan LGU Summary": 48,
+    "Newly Collected Raw Data": 16,
+    "Historical Offers": 5,
+    "Data Dictionary": 9,
+    "Data Quality Summary": 16,
+    "Change Log": 23,
+    "Raw Earlier Rates": 337,
+    "Raw Earlier Services": 44,
+    "Raw Updated Rates": 336,
+    "Raw Updated Services": 43
+  },
+  "total_records": 2160,
+  "canonical_banks": 49,
+  "bank_requirement_rows": 343,
+  "metrics": [
+    {
+      "Requirement": "D012",
+      "Dataset": "Service Availability",
+      "Records": 49,
+      "Banks_Covered": 49,
+      "Bank_Denominator": 49,
+      "Bank_Coverage": 1.0,
+      "Profile_Fields": 15,
+      "Substantive_Cells": 347,
+      "Profile_Cell_Denominator": 735,
+      "Field_Completeness": 0.47210884353741495,
+      "Nonblank_Profile_Cells": 735,
+      "Nonblank_Rate": 1.0,
+      "Same_Bank_Valid_Product_Links": null,
+      "Mapping_Denominator": null,
+      "Mapping_Rate": null,
+      "Fully_Verified_Labels": 0,
+      "Named_Content_Rows": null,
+      "Banks_With_Named_Content": null,
+      "Named_Bank_Coverage": null,
+      "Label_Denominator": 49,
+      "Verified_Label_Rate": 0.0,
+      "Independently_Verified_Financial_Records": 0,
+      "Explicit_Provenance_Linked_Records": 0
+    },
+    {
+      "Requirement": "D013",
+      "Dataset": "Loan Types",
+      "Records": 49,
+      "Banks_Covered": 49,
+      "Bank_Denominator": 49,
+      "Bank_Coverage": 1.0,
+      "Profile_Fields": 20,
+      "Substantive_Cells": 133,
+      "Profile_Cell_Denominator": 980,
+      "Field_Completeness": 0.1357142857142857,
+      "Nonblank_Profile_Cells": 980,
+      "Nonblank_Rate": 1.0,
+      "Same_Bank_Valid_Product_Links": null,
+      "Mapping_Denominator": null,
+      "Mapping_Rate": null,
+      "Fully_Verified_Labels": 0,
+      "Named_Content_Rows": null,
+      "Banks_With_Named_Content": null,
+      "Named_Bank_Coverage": null,
+      "Label_Denominator": 49,
+      "Verified_Label_Rate": 0.0,
+      "Independently_Verified_Financial_Records": 0,
+      "Explicit_Provenance_Linked_Records": 0
+    },
+    {
+      "Requirement": "D013",
+      "Dataset": "Loan Product Details",
+      "Records": 69,
+      "Banks_Covered": 22,
+      "Bank_Denominator": 49,
+      "Bank_Coverage": 0.4489795918367347,
+      "Profile_Fields": 15,
+      "Substantive_Cells": 138,
+      "Profile_Cell_Denominator": 1035,
+      "Field_Completeness": 0.13333333333333333,
+      "Nonblank_Profile_Cells": 1035,
+      "Nonblank_Rate": 1.0,
+      "Same_Bank_Valid_Product_Links": null,
+      "Mapping_Denominator": null,
+      "Mapping_Rate": null,
+      "Fully_Verified_Labels": 0,
+      "Named_Content_Rows": 0,
+      "Banks_With_Named_Content": 0,
+      "Named_Bank_Coverage": 0.0,
+      "Label_Denominator": 69,
+      "Verified_Label_Rate": 0.0,
+      "Independently_Verified_Financial_Records": 0,
+      "Explicit_Provenance_Linked_Records": 0
+    },
+    {
+      "Requirement": "D014",
+      "Dataset": "Product Catalog",
+      "Records": 47,
+      "Banks_Covered": 18,
+      "Bank_Denominator": 49,
+      "Bank_Coverage": 0.3673469387755102,
+      "Profile_Fields": 18,
+      "Substantive_Cells": 449,
+      "Profile_Cell_Denominator": 846,
+      "Field_Completeness": 0.5307328605200946,
+      "Nonblank_Profile_Cells": 846,
+      "Nonblank_Rate": 1.0,
+      "Same_Bank_Valid_Product_Links": null,
+      "Mapping_Denominator": null,
+      "Mapping_Rate": null,
+      "Fully_Verified_Labels": 0,
+      "Named_Content_Rows": 40,
+      "Banks_With_Named_Content": 18,
+      "Named_Bank_Coverage": 0.3673469387755102,
+      "Label_Denominator": 47,
+      "Verified_Label_Rate": 0.0,
+      "Independently_Verified_Financial_Records": 0,
+      "Explicit_Provenance_Linked_Records": 0
+    },
+    {
+      "Requirement": "D015",
+      "Dataset": "Interest Rates",
+      "Records": 362,
+      "Banks_Covered": 49,
+      "Bank_Denominator": 49,
+      "Bank_Coverage": 1.0,
+      "Profile_Fields": 12,
+      "Substantive_Cells": 3426,
+      "Profile_Cell_Denominator": 4344,
+      "Field_Completeness": 0.7886740331491713,
+      "Nonblank_Profile_Cells": 4344,
+      "Nonblank_Rate": 1.0,
+      "Same_Bank_Valid_Product_Links": 27,
+      "Mapping_Denominator": 362,
+      "Mapping_Rate": 0.07458563535911603,
+      "Fully_Verified_Labels": 0,
+      "Named_Content_Rows": 334,
+      "Banks_With_Named_Content": 23,
+      "Named_Bank_Coverage": 0.46938775510204084,
+      "Label_Denominator": 362,
+      "Verified_Label_Rate": 0.0,
+      "Independently_Verified_Financial_Records": 0,
+      "Explicit_Provenance_Linked_Records": 27
+    },
+    {
+      "Requirement": "D016",
+      "Dataset": "Fees and Balances",
+      "Records": 96,
+      "Banks_Covered": 22,
+      "Bank_Denominator": 49,
+      "Bank_Coverage": 0.4489795918367347,
+      "Profile_Fields": 14,
+      "Substantive_Cells": 710,
+      "Profile_Cell_Denominator": 1344,
+      "Field_Completeness": 0.5282738095238095,
+      "Nonblank_Profile_Cells": 1344,
+      "Nonblank_Rate": 1.0,
+      "Same_Bank_Valid_Product_Links": 32,
+      "Mapping_Denominator": 96,
+      "Mapping_Rate": 0.3333333333333333,
+      "Fully_Verified_Labels": 0,
+      "Named_Content_Rows": 89,
+      "Banks_With_Named_Content": 22,
+      "Named_Bank_Coverage": 0.4489795918367347,
+      "Label_Denominator": 96,
+      "Verified_Label_Rate": 0.0,
+      "Independently_Verified_Financial_Records": 0,
+      "Explicit_Provenance_Linked_Records": 8
+    },
+    {
+      "Requirement": "D017",
+      "Dataset": "Source Provenance",
+      "Records": 205,
+      "Banks_Covered": 49,
+      "Bank_Denominator": 49,
+      "Bank_Coverage": 1.0,
+      "Profile_Fields": 13,
+      "Substantive_Cells": 1862,
+      "Profile_Cell_Denominator": 2665,
+      "Field_Completeness": 0.698686679174484,
+      "Nonblank_Profile_Cells": 2665,
+      "Nonblank_Rate": 1.0,
+      "Same_Bank_Valid_Product_Links": 44,
+      "Mapping_Denominator": 205,
+      "Mapping_Rate": 0.2146341463414634,
+      "Fully_Verified_Labels": 0,
+      "Named_Content_Rows": null,
+      "Banks_With_Named_Content": null,
+      "Named_Bank_Coverage": null,
+      "Label_Denominator": 205,
+      "Verified_Label_Rate": 0.0,
+      "Independently_Verified_Financial_Records": 0,
+      "Explicit_Provenance_Linked_Records": null
+    },
+    {
+      "Requirement": "D018",
+      "Dataset": "Validation",
+      "Records": 166,
+      "Banks_Covered": 49,
+      "Bank_Denominator": 49,
+      "Bank_Coverage": 1.0,
+      "Profile_Fields": 11,
+      "Substantive_Cells": 1391,
+      "Profile_Cell_Denominator": 1826,
+      "Field_Completeness": 0.7617743702081051,
+      "Nonblank_Profile_Cells": 1826,
+      "Nonblank_Rate": 1.0,
+      "Same_Bank_Valid_Product_Links": null,
+      "Mapping_Denominator": null,
+      "Mapping_Rate": null,
+      "Fully_Verified_Labels": 3,
+      "Named_Content_Rows": null,
+      "Banks_With_Named_Content": null,
+      "Named_Bank_Coverage": null,
+      "Label_Denominator": 166,
+      "Verified_Label_Rate": 0.018072289156626505,
+      "Independently_Verified_Financial_Records": 0,
+      "Explicit_Provenance_Linked_Records": null
+    }
+  ],
+  "decision_metrics": [
+    {
+      "Dataset": "Service Availability",
+      "Banks": 49,
+      "Decision_Fields": 11,
+      "Known_Decision_Claims": 223,
+      "Denominator": 539,
+      "Percentage": 0.4137291280148423,
+      "Verified_By_This_Audit": false
+    },
+    {
+      "Dataset": "Loan Types",
+      "Banks": 49,
+      "Decision_Fields": 18,
+      "Known_Decision_Claims": 84,
+      "Denominator": 882,
+      "Percentage": 0.09523809523809523,
+      "Verified_By_This_Audit": false
+    }
+  ],
+  "findings": 13410,
+  "findings_by_priority": {
+    "P3": 5543,
+    "P1": 7768,
+    "P2": 83,
+    "P0": 16
+  },
+  "duplicate_groups": 0,
+  "potential_rate_conflict_groups": 4,
+  "validation": [
+    {
+      "Check": "All source worksheets inspected",
+      "Expected": "21",
+      "Actual": "21",
+      "Result": "PASS"
+    },
+    {
+      "Check": "All source records inspected",
+      "Expected": "2160",
+      "Actual": "2160",
+      "Result": "PASS"
+    },
+    {
+      "Check": "Canonical banks",
+      "Expected": "49",
+      "Actual": "49",
+      "Result": "PASS"
+    },
+    {
+      "Check": "Every bank-requirement pair exactly once",
+      "Expected": "343",
+      "Actual": "343",
+      "Result": "PASS"
+    },
+    {
+      "Check": "Every required bank-requirement row present",
+      "Expected": "343",
+      "Actual": "343",
+      "Result": "PASS"
+    },
+    {
+      "Check": "All original sources/backups unchanged",
+      "Expected": "True",
+      "Actual": "True",
+      "Result": "PASS"
+    },
+    {
+      "Check": "All E copies have the same data rows",
+      "Expected": "True",
+      "Actual": "True",
+      "Result": "PASS"
+    },
+    {
+      "Check": "All master copies match canonical master",
+      "Expected": "True",
+      "Actual": "True",
+      "Result": "PASS"
+    },
+    {
+      "Check": "Unique audit finding IDs",
+      "Expected": "13410",
+      "Actual": "13410",
+      "Result": "PASS"
+    },
+    {
+      "Check": "Mapping census",
+      "Expected": "663",
+      "Actual": "663",
+      "Result": "PASS"
+    },
+    {
+      "Check": "Numerical rate census",
+      "Expected": "362",
+      "Actual": "362",
+      "Result": "PASS"
+    },
+    {
+      "Check": "Every bank and loan category reconciled",
+      "Expected": "882",
+      "Actual": "882",
+      "Result": "PASS"
+    },
+    {
+      "Check": "All existing validation rows retained",
+      "Expected": "166",
+      "Actual": "166",
+      "Result": "PASS"
+    },
+    {
+      "Check": "Explicit Not Mapped rate references",
+      "Expected": "335",
+      "Actual": "335",
+      "Result": "PASS"
+    },
+    {
+      "Check": "Explicit Not Mapped fee references",
+      "Expected": "64",
+      "Actual": "64",
+      "Result": "PASS"
+    },
+    {
+      "Check": "Source label rates/counts bounded",
+      "Expected": "True",
+      "Actual": "True",
+      "Result": "PASS"
+    },
+    {
+      "Check": "Explicit zero annual rates retained",
+      "Expected": "8",
+      "Actual": "8",
+      "Result": "PASS"
+    },
+    {
+      "Check": "No database/app integration imported",
+      "Expected": "True",
+      "Actual": "True",
+      "Result": "PASS"
+    },
+    {
+      "Check": "No generated Excel formula cells",
+      "Expected": "0",
+      "Actual": "0",
+      "Result": "PASS"
+    },
+    {
+      "Check": "Generated workbook is readable",
+      "Expected": "27",
+      "Actual": "27",
+      "Result": "PASS"
+    },
+    {
+      "Check": "All missing requirements exported",
+      "Expected": "343",
+      "Actual": "343",
+      "Result": "PASS"
+    },
+    {
+      "Check": "All source records exported",
+      "Expected": "2160",
+      "Actual": "2160",
+      "Result": "PASS"
+    },
+    {
+      "Check": "All detailed findings exported",
+      "Expected": "13410",
+      "Actual": "13410",
+      "Result": "PASS"
+    },
+    {
+      "Check": "All field metrics exported",
+      "Expected": "362",
+      "Actual": "362",
+      "Result": "PASS"
+    },
+    {
+      "Check": "No accidental executable formulas after reopen",
+      "Expected": "0",
+      "Actual": "0",
+      "Result": "PASS"
+    }
+  ],
+  "source_integrity": [
+    {
+      "Source": "datasets/E_Services & products.xlsx",
+      "Before_SHA256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347",
+      "After_SHA256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347",
+      "Unchanged": true
+    },
+    {
+      "Source": "datasets_updated_2/original/E_Services & products.xlsx",
+      "Before_SHA256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347",
+      "After_SHA256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347",
+      "Unchanged": true
+    },
+    {
+      "Source": "datasets_updated_1/original/E_Services & products.xlsx",
+      "Before_SHA256": "39cacc7d04060614b610583a3f5b5c569e7cf4c1d4afd231a8e15247a7cdf498",
+      "After_SHA256": "39cacc7d04060614b610583a3f5b5c569e7cf4c1d4afd231a8e15247a7cdf498",
+      "Unchanged": true
+    },
+    {
+      "Source": "1datasets/datasets/original/E_Services & products.xlsx",
+      "Before_SHA256": "39cacc7d04060614b610583a3f5b5c569e7cf4c1d4afd231a8e15247a7cdf498",
+      "After_SHA256": "39cacc7d04060614b610583a3f5b5c569e7cf4c1d4afd231a8e15247a7cdf498",
+      "Unchanged": true
+    },
+    {
+      "Source": "datasets_updated_2/original/B_Bank master & scope.xlsx",
+      "Before_SHA256": "92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541",
+      "After_SHA256": "92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541",
+      "Unchanged": true
+    },
+    {
+      "Source": "datasets_updated_1/original/B_Bank master & scope.xlsx",
+      "Before_SHA256": "6899827748d8ab56ffbada37be80b97e76b42ad785a9b0f5f805f95edac30fd4",
+      "After_SHA256": "6899827748d8ab56ffbada37be80b97e76b42ad785a9b0f5f805f95edac30fd4",
+      "Unchanged": true
+    },
+    {
+      "Source": "1datasets/datasets/original/B_Bank master & scope.xlsx",
+      "Before_SHA256": "6899827748d8ab56ffbada37be80b97e76b42ad785a9b0f5f805f95edac30fd4",
+      "After_SHA256": "6899827748d8ab56ffbada37be80b97e76b42ad785a9b0f5f805f95edac30fd4",
+      "Unchanged": true
+    },
+    {
+      "Source": "datasets\\06_Backup\\Phase_01_Audit\\E_Services & products_ORIGINAL_BACKUP.xlsx",
+      "Before_SHA256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347",
+      "After_SHA256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347",
+      "Unchanged": true
+    },
+    {
+      "Source": "datasets\\06_Backup\\Phase_01_Audit\\B_Bank master & scope_REFERENCE_BACKUP.xlsx",
+      "Before_SHA256": "92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541",
+      "After_SHA256": "92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541",
+      "Unchanged": true
+    }
+  ],
+  "audit_sha256": "f2566f8a68e9a6dc8d67a0371f5fb1017a0289b5c5b76a0a029288a27ce8cebe",
+  "report_sha256": "509820196569d39d111df4b366c0c19aae26ee3338994b5a9db67d7d4c0cd9b5",
+  "database_access": "None",
+  "primary_key_checks": [
+    {
+      "worksheet": "Service Availability",
+      "field": "Bank ID",
+      "records": 49,
+      "blank": 0,
+      "duplicate_keys": 0,
+      "bad_format": 0
+    },
+    {
+      "worksheet": "Loan Types",
+      "field": "Bank ID",
+      "records": 49,
+      "blank": 0,
+      "duplicate_keys": 0,
+      "bad_format": 0
+    },
+    {
+      "worksheet": "Loan Product Details",
+      "field": "Loan ID",
+      "records": 69,
+      "blank": 0,
+      "duplicate_keys": 0,
+      "bad_format": 0
+    },
+    {
+      "worksheet": "Product Catalog",
+      "field": "Unique Product ID",
+      "records": 47,
+      "blank": 0,
+      "duplicate_keys": 0,
+      "bad_format": 0
+    },
+    {
+      "worksheet": "Interest Rates",
+      "field": "Unique Rate ID",
+      "records": 362,
+      "blank": 0,
+      "duplicate_keys": 0,
+      "bad_format": 0
+    },
+    {
+      "worksheet": "Fees and Balances",
+      "field": "Unique Fee ID",
+      "records": 96,
+      "blank": 0,
+      "duplicate_keys": 0,
+      "bad_format": 0
+    },
+    {
+      "worksheet": "Source Provenance",
+      "field": "Unique Source ID",
+      "records": 205,
+      "blank": 0,
+      "duplicate_keys": 0,
+      "bad_format": 0
+    },
+    {
+      "worksheet": "Validation",
+      "field": "Validation ID",
+      "records": 166,
+      "blank": 0,
+      "duplicate_keys": 0,
+      "bad_format": 0
+    }
+  ],
+  "independent_classification_checks_passed": 13
+}

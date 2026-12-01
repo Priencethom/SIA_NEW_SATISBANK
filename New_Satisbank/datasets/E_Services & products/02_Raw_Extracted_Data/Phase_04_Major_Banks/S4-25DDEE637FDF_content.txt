@@ -1,0 +1,499 @@
+C1: HELP AND SUPPORT CENTER - DEPOSIT
+C2: Interest Rates
+C3: Deposit Interest Rates
+C4: PESO Savings
+C5: Deposit Product
+C6: Initial Deposit
+C7: Minimum Maintaining Balance
+C8: Balance to Earn Interest
+C9: Interest Rate per Annum
+C10: Regular Savings
+C11: 5,000
+C12: 5,000
+C13: 10,000
+C14: 0.100%
+C15: Passbook Savings
+C16: Individual: 10,000
+C17: Corporate: 20,000
+C18: Individual: 10,000
+C19: Corporate: 20,000
+C20: Individual: 10,000
+C21: Corporate: 20,000
+C22: 0.100%
+C23: Passbook Savings with Debit Card
+C24: 10,000
+C25: 10,000
+C26: 25,000
+C27: 0.100%
+C28: Kiddie Savings
+C29: 2,000
+C30: 2,000
+C31: 2,000
+C32: 0.100%
+C33: PESO Checking
+C34: Deposit Product
+C35: Initial Deposit
+C36: Minimum Maintaining Balance
+C37: Balance to Earn Interest
+C38: Interest Rate per Annum
+C39: Regular Checking
+C40: Individual: 10,000
+C41: Corporate: 20,000
+C42: Individual: 10,000
+C43: Corporate: 20,000
+C44: N/A
+C45: N/A
+C46: Cheque Max
+C47: Individual: 20,000
+C48: Corporate: 50,000
+C49: Individual: 20,000
+C50: Corporate: 50,000
+C51: Individual: 20,000
+C52: Corporate: 50,000
+C53: 0.100%
+C54: ChequeMax Rewards
+C55: Individual/
+C56: Corporate: 100,000
+C57: Individual/
+C58: Corporate: 100,000
+C59: Individual/
+C60: Corporate: 100,000
+C61: N/A
+C62: Super Checking
+C63: Individual: 500,000
+C64: Corporate: 1,000,000
+C65: Individual: 500,000
+C66: Corporate: 1,000,000
+C67: Individual: 500,000
+C68: Corporate: 1,000,000
+C69: 500k to less than 1M: 0.100% (Individual only) | 1M to less than 5M: 0.175% | 5M to less than 10M: 0.200% | 10M and up: 0.250% |   Bonus Interest Rate: 2.750% if not greater than 2 withdrawals during the month
+C70: Tiered Deposit
+C71: Deposit Product
+C72: Initial Deposit
+C73: Minimum Maintaining Balance
+C74: Balance to Earn Interest
+C75: Interest Rate per Annum
+C76: Super Saver
+C77: Individual/
+C78: Corporate: 500,000
+C79: Individual/
+C80: Corporate: 500,000
+C81: Individual: 500,000 Corporate: 1,000,000
+C82: 500k to less than 1M: 0.100% (Individual only) | 1M to less than 5M: 0.175% | 5M to less than 10M: 0.200% | 10M and up: 0.250% | Bonus Interest Rate: 3.000% if no withdrawals during the month
+C83: Super Checking
+C84: Individual: 500,000 Corporate: 1,000,000
+C85: Individual: 500,000 Corporate: 1,000,000
+C86: Individual: 500,000 Corporate: 1,000,000
+C87: 500k to less than 1M: 0.100% (Individual only) | 1M to less than 5M: 0.175% | 5M to less than 10M: 0.200% | 10M and up: 0.250% | Bonus Interest Rate: 2.750% if not greater than 2 withdrawals during the month
+C88: US Dollar SuperSaver
+C89: USD 5,000
+C90: USD 5,000
+C91: USD 5,000
+C92: USD 5,000 to less than USD 10,000 – 0.125% | USD 10,000 to less than USD 100,000 – 0.200% | USD 100,000 and up – 0.250% | Bonus Interest Rate: 2.500% if no withdrawals during the month
+C93: Foreign Currency Savings
+C94: Deposit Product
+C95: Initial Deposit
+C96: Minimum Maintaining Balance
+C97: Balance to Earn Interest
+C98: Interest Rate per Annum
+C99: US Dollar Savings
+C100: USD 500
+C101: USD 500
+C102: USD 500
+C103: 0.100%
+C104: Chinese Yuan Savings
+C105: CNY 500
+C106: CNY 500
+C107: CNY 500
+C108: 0.125%
+C109: Euro Savings**
+C110: EUR 250
+C111: EUR 250
+C112: EUR 250
+C113: 0.000%
+C114: Japanese Yen Savings**
+C115: JPY 25,000
+C116: JPY 25,000
+C117: JPY 25,000
+C118: 0.005%
+C119: Singaporean Dollar Savings**
+C120: SGD 100
+C121: SGD 100
+C122: SGD 100
+C123: 0.100%
+C124: British Pound Savings Account
+C125: GBP 100
+C126: GBP 100
+C127: GBP 100
+C128: 0.25%
+C129: Australian Dollar Savings Account
+C130: AUD 250
+C131: AUD 250
+C132: AUD 250
+C133: 1.00%
+C134: Hongkong Dollar Savings Account
+C135: HKD 250
+C136: HKD 250
+C137: HKD 250
+C138: 0.150%
+C139: New Zealand Dollar Savings Account
+C140: NZD 250
+C141: NZD 250
+C142: NZD 250
+C143: 0.500%
+C144: US Dollar SuperSaver
+C145: USD 5,000
+C146: USD 5,000
+C147: USD 5,000
+C148: USD 5,000 to less than USD 10,000 – 0.125% | USD 10,000 to less than USD 100,000 – 0.200% | USD 100,000 and up – 0.250% | Bonus Interest Rate: 2.500% if no withdrawals during the month
+C149: *Minimum Balance to Earn Rewards Points
+C150: **Offered only in select stores
+C151: Want to know more about our Deposit Products? Contact us now.
+C152: Visit any EastWest Store.
+C153: Call 24-Hour Customer Service at (+632) 8888-1700
+C154: Email us at service@eastwestbanker.com.
+C155: Time Deposit
+C156: Peso Time Deposit
+C157: November 24 to December 1, 2026
+C158: Amount Range
+C159: 30 Days
+C160: 60 Days
+C161: 90 Days
+C162: 180 Days
+C163: 270 Days
+C164: 360 Days
+C165: PhP 10,000 to < 100,000
+C166: 0.625%
+C167: 0.675%
+C168: 0.725%
+C169: 0.825%
+C170: 1.125%
+C171: 1.125%
+C172: PhP 100,000 to < 500,000
+C173: 3.050%
+C174: 3.170%
+C175: 3.280%
+C176: 3.520%
+C177: 3.520%
+C178: 3.570%
+C179: PhP 500,000 to < 1 million
+C180: 3.050%
+C181: 3.170%
+C182: 3.280%
+C183: 3.520%
+C184: 3.520%
+C185: 3.570%
+C186: PhP 1 million to < 3 million
+C187: 3.050%
+C188: 3.170%
+C189: 3.280%
+C190: 3.520%
+C191: 3.520%
+C192: 3.570%
+C193: PhP 3 million to < 5 million
+C194: 3.050%
+C195: 3.170%
+C196: 3.280%
+C197: 3.520%
+C198: 3.520%
+C199: 3.570%
+C200: PhP 5 million to < 10 million
+C201: 3.050%
+C202: 3.170%
+C203: 3.280%
+C204: 3.520%
+C205: 3.520%
+C206: 3.570%
+C207: > PhP10,000,000 to 100,000,000
+C208: 3.270%
+C209: 3.390%
+C210: 3.500%
+C211: 3.700%
+C212: 3.700%
+C213: 3.750%
+C214: Online Peso Time Deposit (inclusive of 0.25% bonus rate)
+C215: ONLINE TIME DEPOSIT - INCLUSIVE OF 0.25% BONUS RATE
+C216: PhP TIME DEPOSIT
+C217: 30 Days
+C218: 60 Days
+C219: 90 Days
+C220: 180 Days
+C221: 270 Days
+C222: 360 Days
+C223: PhP 10,000 to < 100,000
+C224: 0.875%
+C225: 0.925%
+C226: 1.225%
+C227: 1.075%
+C228: 1.375%
+C229: 1.375%
+C230: PhP 100,000 to < 500,000
+C231: 3.300%
+C232: 3.420%
+C233: 3.780%
+C234: 3.770%
+C235: 3.770%
+C236: 3.820%
+C237: PhP 500,000 to < 1,000,000
+C238: 3.300%
+C239: 3.420%
+C240: 3.780%
+C241: 3.770%
+C242: 3.770%
+C243: 3.820%
+C244: PhP 1,000,000 to < 3,000,000
+C245: 3.300%
+C246: 3.420%
+C247: 3.780%
+C248: 3.770%
+C249: 3.770%
+C250: 3.820%
+C251: PhP 3,000,000 to < 5,000,000
+C252: 3.300%
+C253: 3.420%
+C254: 3.780%
+C255: 3.770%
+C256: 3.770%
+C257: 3.820%
+C258: PhP 5,000,000 to < 10,000,000
+C259: 3.300%
+C260: 3.420%
+C261: 3.780%
+C262: 3.770%
+C263: 3.770%
+C264: 3.820%
+C265: > PhP 10,000,000 to 100,000,000
+C266: 3.520%
+C267: 3.640%
+C268: 4.000%
+C269: 3.950%
+C270: 3.950%
+C271: 4.000%
+C272: PhP Gross Interest Rates are subject to 20.00% p.a. withholding tax
+C273: Long Term PhP Time Deposit
+C274: Deposit Product
+C275: 2 years
+C276: 3 Years
+C277: 4 Years
+C278: 5 Years + 1 Day
+C279: PhP 10,000 and above
+C280: 4.400%
+C281: 4.400%
+C282: 4.400%
+C283: 4.40%
+C284: PhP Gross Interest Rates are subject to 20.00% p.a. withholding tax
+C285: USD Time Deposit
+C286: Amount Range
+C287: 30 Days
+C288: 60 Days
+C289: 90 Days
+C290: 180 Days
+C291: 270 Days
+C292: 360 Days
+C293: USD 1,000 to < 2,000
+C294: 0.135%
+C295: 0.135%
+C296: 0.135%
+C297: 0.135%
+C298: 0.160%
+C299: 0.170%
+C300: USD 2,000 to < 5,000
+C301: 2.40%
+C302: 2.550%
+C303: 2.750%
+C304: 2.800%
+C305: 2.800%
+C306: 2.800%
+C307: USD 5,000 to < 10,000
+C308: 2.40%
+C309: 2.550%
+C310: 2.750%
+C311: 2.800%
+C312: 2.800%
+C313: 2.800%
+C314: USD 10,000 < 20,000
+C315: 2.40%
+C316: 2.550%
+C317: 2.750%
+C318: 2.800%
+C319: 2.800%
+C320: 2.800%
+C321: USD 20,000 < 50,000
+C322: 2.40%
+C323: 2.550%
+C324: 2.750%
+C325: 2.800%
+C326: 2.800%
+C327: 2.800%
+C328: USD 50,000 < 100,000
+C329: 2.40%
+C330: 2.550%
+C331: 2.750%
+C332: 2.800%
+C333: 2.800%
+C334: 2.800%
+C335: USD 100,000 < 200,000
+C336: 2.40%
+C337: 2.550%
+C338: 2.750%
+C339: 2.800%
+C340: 2.800%
+C341: 2.800%
+C342: Gross Interest Rates for USD and 3rd currency deposits are subject to the following withholding tax p.a.:
+C343: > 20% for Domestic Corporation/Individual Citizen or Resident Alien
+C344: > 7.5% for Resident Foreign Corporation
+C345: Online USD Time Deposit (inclusive of 0.25% bonus rate)
+C346: ONLINE USD TIME DEPOSIT – INCLUSIVE OF 0.25% BONUS RATE
+C347: USD TIME DEPOSIT
+C348: 30 Days
+C349: 60 Days
+C350: 90 Days
+C351: 180 Days
+C352: 270 Days
+C353: 360 Days
+C354: USD 1,000 to < 2,000
+C355: 0.385%
+C356: 0.385%
+C357: 0.385%
+C358: 0.385%
+C359: 0.385%
+C360: 0.385%
+C361: USD 2,000 to < 5,000
+C362: 2.650%
+C363: 2.800%
+C364: 3.000%
+C365: 3.050%
+C366: 3.050%
+C367: 3.050%
+C368: USD 5,000 to < 10,000
+C369: 2.650%
+C370: 2.800%
+C371: 3.000%
+C372: 3.050%
+C373: 3.050%
+C374: 3.050%
+C375: USD 10,000 to < 20,000
+C376: 2.650%
+C377: 2.800%
+C378: 3.000%
+C379: 3.050%
+C380: 3.050%
+C381: 3.050%
+C382: USD 20,000 to < 50,000
+C383: 2.650%
+C384: 2.800%
+C385: 3.000%
+C386: 3.050%
+C387: 3.050%
+C388: 3.050%
+C389: USD 50,000 to < 100,000
+C390: 2.650%
+C391: 2.800%
+C392: 3.000%
+C393: 3.050%
+C394: 3.050%
+C395: 3.050%
+C396: USD 100,000 to < 200,000
+C397: 2.650%
+C398: 2.800%
+C399: 3.000%
+C400: 3.050%
+C401: 3.050%
+C402: 3.050%
+C403: Long Term USD Time Deposit
+C404: Amount Range
+C405: 2 Years
+C406: 3 Years
+C407: 4 Years
+C408: 5 Years + 1 Day
+C409: USD 1,000 and above
+C410: 3.300%
+C411: 3.300%
+C412: 3.300%
+C413: 3.300%
+C414: USD Gross Interest Rates are subject to 20% p.a. withholding tax
+C415: *Also available for terms of 360 days, up to 5 years
+C416: RMB Time Deposit
+C417: Amount Range
+C418: 30 Days
+C419: 60 Days
+C420: 90 Days
+C421: 180 Days
+C422: RMB 5,000 and above
+C423: 1.000%
+C424: 1.000%
+C425: 1.250%
+C426: 1.250%
+C427: RMB Gross Interest Rates are subject to 20% p.a. withholding tax
+C428: EURO Time Deposit
+C429: Amount Range
+C430: 30 Days
+C431: 60 Days
+C432: 90 Days
+C433: 180 Days
+C434: EUR 500 and above
+C435: 0.105%
+C436: 0.105%
+C437: 0.120%
+C438: 0.150%
+C439: EUR Gross Interest Rates are subject to 20% p.a. withholding tax
+C440: JPY Time Deposit
+C441: Amount Range
+C442: 30 Days
+C443: 60 Days
+C444: 90 Days
+C445: 180 Days
+C446: JPY 50,000 and above
+C447: 0.000%
+C448: 0.000%
+C449: 0.000%
+C450: 0.000%
+C451: JPY Gross Interest Rates are subject to 20% p.a. withholding tax
+C452: SGD Time Deposit
+C453: Amount Range
+C454: 30 Days
+C455: 60 Days
+C456: 90 Days
+C457: 180 Days
+C458: SGD 1,000 and above
+C459: 0.200%
+C460: 0.200%
+C461: 0.200%
+C462: 0.200%
+C463: SGD Gross Interest Rates are subject to 20% p.a. withholding tax
+C464: AUD Time Deposit
+C465: Amount Range
+C466: 30 Days
+C467: 60 Days
+C468: 90 Days
+C469: 180 Days
+C470: 360 Days
+C471: AUD 1,000 < 20,000
+C472: 0.500%
+C473: 0.500%
+C474: 0.75%
+C475: 1.000%
+C476: 1.000%
+C477: AUD 20,000 < 50,000
+C478: 0.500%
+C479: 0.500%
+C480: 0.75%
+C481: 1.000%
+C482: 1.000%
+C483: AUD 50,000 < 100,000
+C484: 0.500%
+C485: 0.500%
+C486: 0.75%
+C487: 1.000%
+C488: 1.000%
+C489: AUD 100,000 and above
+C490: 0.500%
+C491: 0.500%
+C492: 0.75%
+C493: 1.000%
+C494: 1.000%
+C495: AUD Gross Interest Rates are subject to 20% p.a. withholding tax
+C496: Want to know more about our Time Deposit? Contact us now.
+C497: Visit any EastWest Store.
+C498: Call 24-Hour Customer Service at (+632) 8888-1700
+C499: Email us at service@eastwestbanker.com.

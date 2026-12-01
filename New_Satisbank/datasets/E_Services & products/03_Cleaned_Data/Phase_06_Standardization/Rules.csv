@@ -1,0 +1,9 @@
+Rule_ID,Policy
+CANONICAL_BANK,Use existing BankID; names/legal names and classifications from immutable49-bank master. No master/schema changes.
+PRODUCT_ID_PRESERVED,Retain all existing product IDs/reservations. Evidence-supported additions use copied Phase5registry above its maximum. No ID renumbering.
+NO_FUZZY_ASSIGNMENT,Exact identity/explicit documented alias only. Family scopes labelled; ambiguous variants/bundles remain unmapped.
+NULL_VS_ZERO,N/A is not zero. Not disclosed and unverified are distinct. Zero only explicit numeric/no-fee/no-minimum wording in the correct field.
+NO_PERIOD_CONVERSION,Never multiply monthly rates by12 or compare loanAPR/EIR to depositp.a. Conditional totals/increments remain separate.
+DATE_PRECISION,"Normalize only explicit unambiguous dates; never invent an effective date from access, upload, cover or publication metadata."
+DUPLICATE_DISPOSITION,Exclude only exact semantic+evidence duplicates from analytical views; retain all original records and lineage.
+CONFLICT_DISPOSITION,Prefer authoritative dated evidence where applicability matches. Otherwise quarantine and retain competing originals; collection recency alone is insufficient.

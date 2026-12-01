@@ -1,0 +1,13 @@
+{
+  "status": "READY_FOR_CONTROLLED_DEPLOYMENT",
+  "checks_passed": 26,
+  "checkpoint": "database/services_products_phase09/validation/pre_deployment_20261129T095523Z_f198177a.json",
+  "approval_sha256": "594839aeee600bf86d98c6c9b3b62c0e60057e8dd8dc00c76493618f51fabbad",
+  "pins": {
+    "package_sha256": "b0ee5339af242755db9e8221a147b04b638f206499a3b92d271f2e8d4c3f430d",
+    "migration_sha256": "1ad55d3880e35e4134aa827baff36f4a681a9ce694000b2ad0b4b4cb688f2136",
+    "importer_sha256": "e7815a745b3f447cdcb21b769901bed9f9ebb06c37949245698660ed8dadc17f",
+    "helper_sha256": "4d0f10d88b0389831b7e34cfe00063d5ab3f7057a1113e4784081c3d9666e040",
+    "phase8_files_checked": 57
+  }
+}

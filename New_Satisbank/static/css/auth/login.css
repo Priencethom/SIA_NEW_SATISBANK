@@ -1,0 +1,28 @@
+/* Login-only layout: remember-me row and the OR divider. */
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 26px;
+    font-size: 12px;
+    flex-wrap: wrap;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--muted);
+    margin: 24px 0 -4px;
+}
+
+.divider:before,.divider:after {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: var(--border);
+}

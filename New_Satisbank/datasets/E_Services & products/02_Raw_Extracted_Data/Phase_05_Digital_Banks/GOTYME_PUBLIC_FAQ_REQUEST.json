@@ -1,0 +1,13 @@
+{
+  "URL": "https://www.gotyme.com.ph/api/1/services/help-center.json",
+  "Method": "POST",
+  "Purpose": "Public read-only help lookup used by bank web client",
+  "Body": {
+    "topicUrl": "/help/goalsave",
+    "size": 20
+  },
+  "Status": 200,
+  "SHA256": "7b9d7e28b70d65222607af17997d2825ecbb946dab6476d9ee60d1f361e77e63",
+  "File": "datasets/01_Official_Sources/Phase_05_Digital_Banks/GOTYME_PUBLIC_FAQ_goalsave.json",
+  "Access_Date": "2026-11-29"
+}

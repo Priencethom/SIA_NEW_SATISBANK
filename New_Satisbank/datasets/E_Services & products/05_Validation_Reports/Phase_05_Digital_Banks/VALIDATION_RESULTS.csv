@@ -1,0 +1,30 @@
+Test,Result,Detail
+Exactly canonical six,PASS,"SB-044–SB-049, no extra bank added"
+BSP identity matches,PASS,All six literal legal names in archivedBSPPDF7
+PDIC independent matches,PASS,Directory asof15April2026
+No duplicate product IDs,PASS,Aggregates retained only as legacy
+No duplicate bank/product names,PASS,Distinct family/variants
+Prior ID registry preserved,PASS,Phase4 reservations unchanged in copied registry
+New IDs above prior maximum,PASS,Original IDs reused; new allocation>=691
+Canonical product FKs,PASS,No orphan bank
+Product record FKs,PASS,All facts/rates/fees/services join catalog
+All sources and locators,PASS,Evidence references required
+Unique facts IDs,PASS,Fact_ID
+Unique rates IDs,PASS,Rate_ID
+Unique fees IDs,PASS,Fee_ID
+Unique services IDs,PASS,Service_ID
+Source archive SHA256,PASS,Full direct archives and partial browser bundles verified
+No expired promo in regular view,PASS,UNOOct31expiry excluded
+No unresolved rates in regular view,PASS,Conflicted boostedMaya/illustrations/conditional bonus excluded
+No annual/monthly conflation,PASS,Maya0.83monthlyadd-on and1.4monthlyEIR
+UNO whole balance tiers,PASS,3/3.5/1% tier selection applies entire balance
+Maya Goals marginal dated promo,PASS,"4/4.5/5/6.5/8% per portion, not8% whole account"
+Tonik supersession and bonus separation,PASS,Aug24base schedule only; conditional1pp not unconditional5%
+OFBank planned loan preserved,PASS,No OFBank own-loan product invented
+UNO temporary suspensions preserved,PASS,Cash-in and GetCash
+UnionDigital pending integration,PASS,No completed merger/closure assertion
+Wallet and bank distinction,PASS,MayaBank vs MayaPhilippines; GCash not new bank
+Protected input baseline,PASS,"Original workbook, canonical backup, Phase4registry/workbook/report"
+Workbook ZIP CRC,PASS,All XLSX members readable
+Workbook row counts,PASS,Every output table read back
+Workbook contains no formulas,PASS,"Literal source text only, no macros/external links"

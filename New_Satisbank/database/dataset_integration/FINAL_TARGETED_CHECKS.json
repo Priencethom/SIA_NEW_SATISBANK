@@ -1,0 +1,7 @@
+{
+  "dry_run_rollback": true,
+  "source_observation_dates_actual": true,
+  "idempotence": true,
+  "all34_source_ranks_reconciled_after_mapping": true,
+  "schema_changes": false
+}

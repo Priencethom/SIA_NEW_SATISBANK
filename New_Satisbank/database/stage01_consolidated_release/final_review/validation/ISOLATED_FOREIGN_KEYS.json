@@ -1,0 +1,584 @@
+[
+  {
+    "table": "sb_bank_aliases",
+    "constraint": "sb_bank_aliases_ibfk_1",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_bank_aliases",
+    "constraint": "sb_bank_aliases_ibfk_2",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_bank_identities",
+    "constraint": "sb_bank_identities_ibfk_1",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_demo_metrics",
+    "constraint": "sb_demo_metrics_ibfk_1",
+    "parent": "sb_import_batches",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_demo_metrics",
+    "constraint": "sb_demo_metrics_ibfk_2",
+    "parent": "sb_source_files",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_demo_metrics",
+    "constraint": "sb_demo_metrics_ibfk_3",
+    "parent": "sb_demo_responses",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_demo_responses",
+    "constraint": "sb_demo_responses_ibfk_1",
+    "parent": "sb_import_batches",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_demo_responses",
+    "constraint": "sb_demo_responses_ibfk_2",
+    "parent": "sb_source_files",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_demo_responses",
+    "constraint": "sb_demo_responses_ibfk_3",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_demo_reviews",
+    "constraint": "sb_demo_reviews_ibfk_1",
+    "parent": "sb_import_batches",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_demo_reviews",
+    "constraint": "sb_demo_reviews_ibfk_2",
+    "parent": "sb_source_files",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_demo_reviews",
+    "constraint": "sb_demo_reviews_ibfk_3",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_import_batches",
+    "constraint": "sb_import_batches_ibfk_1",
+    "parent": "sb_dataset_registry",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_import_errors",
+    "constraint": "sb_import_errors_ibfk_1",
+    "parent": "sb_import_batches",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_legacy_bank_crosswalk",
+    "constraint": "sb_legacy_bank_crosswalk_ibfk_1",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_legacy_bank_crosswalk",
+    "constraint": "sb_legacy_bank_crosswalk_ibfk_2",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_onboarding_option_mappings",
+    "constraint": "sb_onboarding_option_mappings_ibfk_1",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_onboarding_option_mappings",
+    "constraint": "sb_onboarding_option_mappings_ibfk_2",
+    "parent": "sb_service_categories",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_onboarding_option_mappings",
+    "constraint": "sb_onboarding_option_mappings_ibfk_3",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_banks",
+    "constraint": "sb_operational_banks_ibfk_1",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_banks",
+    "constraint": "sb_operational_banks_ibfk_2",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_branches",
+    "constraint": "sb_operational_branches_ibfk_1",
+    "parent": "sb_operational_banks",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_branches",
+    "constraint": "sb_operational_branches_ibfk_2",
+    "parent": "sb_stage_branch_candidates",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_branches",
+    "constraint": "sb_operational_branches_ibfk_3",
+    "parent": "sb_localities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_branches",
+    "constraint": "sb_operational_branches_ibfk_4",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_branches",
+    "constraint": "sb_operational_branches_ibfk_5",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_fees",
+    "constraint": "sb_operational_fees_ibfk_1",
+    "parent": "sb_operational_banks",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_fees",
+    "constraint": "sb_operational_fees_ibfk_2",
+    "parent": "sb_operational_products",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_fees",
+    "constraint": "sb_operational_fees_ibfk_3",
+    "parent": "sb_service_categories",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_fees",
+    "constraint": "sb_operational_fees_ibfk_4",
+    "parent": "sb_stage_fees",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_fees",
+    "constraint": "sb_operational_fees_ibfk_5",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_products",
+    "constraint": "sb_operational_products_ibfk_1",
+    "parent": "sb_operational_banks",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_products",
+    "constraint": "sb_operational_products_ibfk_2",
+    "parent": "sb_stage_products",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_products",
+    "constraint": "sb_operational_products_ibfk_3",
+    "parent": "sb_stage_products",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_products",
+    "constraint": "sb_operational_products_ibfk_4",
+    "parent": "sb_service_categories",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_products",
+    "constraint": "sb_operational_products_ibfk_5",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_profiles",
+    "constraint": "sb_operational_profiles_ibfk_1",
+    "parent": "sb_operational_banks",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_profiles",
+    "constraint": "sb_operational_profiles_ibfk_2",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_profiles",
+    "constraint": "sb_operational_profiles_ibfk_3",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_rates",
+    "constraint": "sb_operational_rates_ibfk_1",
+    "parent": "sb_operational_banks",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_rates",
+    "constraint": "sb_operational_rates_ibfk_2",
+    "parent": "sb_operational_products",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_rates",
+    "constraint": "sb_operational_rates_ibfk_3",
+    "parent": "sb_service_categories",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_rates",
+    "constraint": "sb_operational_rates_ibfk_4",
+    "parent": "sb_stage_rates",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_rates",
+    "constraint": "sb_operational_rates_ibfk_5",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_services",
+    "constraint": "sb_operational_services_ibfk_1",
+    "parent": "sb_operational_banks",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_services",
+    "constraint": "sb_operational_services_ibfk_2",
+    "parent": "sb_service_categories",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_services",
+    "constraint": "sb_operational_services_ibfk_3",
+    "parent": "sb_stage_service_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_operational_services",
+    "constraint": "sb_operational_services_ibfk_4",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_product_mapping_decisions",
+    "constraint": "sb_product_mapping_decisions_ibfk_1",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_product_mapping_decisions",
+    "constraint": "sb_product_mapping_decisions_ibfk_2",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_product_mapping_decisions",
+    "constraint": "sb_product_mapping_decisions_ibfk_3",
+    "parent": "sb_stage_products",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_saved_banks",
+    "constraint": "sb_saved_banks_ibfk_1",
+    "parent": "users",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_saved_banks",
+    "constraint": "sb_saved_banks_ibfk_2",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_saved_comparisons",
+    "constraint": "fk_saved_comparison_bank1",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_saved_comparisons",
+    "constraint": "fk_saved_comparison_bank2",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_saved_comparisons",
+    "constraint": "fk_saved_comparison_bank3",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_saved_comparisons",
+    "constraint": "fk_saved_comparison_service",
+    "parent": "sb_service_categories",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_saved_comparisons",
+    "constraint": "fk_saved_comparison_user",
+    "parent": "users",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_secondary_indicators",
+    "constraint": "sb_secondary_indicators_ibfk_1",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_secondary_indicators",
+    "constraint": "sb_secondary_indicators_ibfk_2",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_service_aliases",
+    "constraint": "sb_service_aliases_ibfk_1",
+    "parent": "sb_service_categories",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_source_evidence",
+    "constraint": "sb_source_evidence_ibfk_1",
+    "parent": "sb_source_files",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_sp_import_objects",
+    "constraint": "sb_sp_import_objects_ibfk_1",
+    "parent": "sb_sp_import_runs",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_sp_product_versions",
+    "constraint": "sb_sp_product_versions_ibfk_1",
+    "parent": "sb_sp_import_runs",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_sp_product_versions",
+    "constraint": "sb_sp_product_versions_ibfk_2",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_sp_product_versions",
+    "constraint": "sb_sp_product_versions_ibfk_3",
+    "parent": "sb_stage_products",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_sp_product_versions",
+    "constraint": "sb_sp_product_versions_ibfk_4",
+    "parent": "sb_service_categories",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_bank_evidence",
+    "constraint": "sb_stage_bank_evidence_ibfk_1",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_bank_evidence",
+    "constraint": "sb_stage_bank_evidence_ibfk_2",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_branch_candidates",
+    "constraint": "sb_stage_branch_candidates_ibfk_1",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_branch_candidates",
+    "constraint": "sb_stage_branch_candidates_ibfk_2",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_branch_candidates",
+    "constraint": "sb_stage_branch_candidates_ibfk_3",
+    "parent": "sb_localities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_branch_candidates",
+    "constraint": "sb_stage_branch_candidates_ibfk_4",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_branch_candidates",
+    "constraint": "sb_stage_branch_candidates_ibfk_5",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_branch_candidates",
+    "constraint": "sb_stage_branch_candidates_ibfk_6",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_branch_candidates",
+    "constraint": "sb_stage_branch_candidates_ibfk_7",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_fees",
+    "constraint": "sb_stage_fees_ibfk_1",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_fees",
+    "constraint": "sb_stage_fees_ibfk_2",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_fees",
+    "constraint": "sb_stage_fees_ibfk_3",
+    "parent": "sb_service_categories",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_fees",
+    "constraint": "sb_stage_fees_ibfk_4",
+    "parent": "sb_stage_products",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_presence",
+    "constraint": "sb_stage_presence_ibfk_1",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_presence",
+    "constraint": "sb_stage_presence_ibfk_2",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_presence",
+    "constraint": "sb_stage_presence_ibfk_3",
+    "parent": "sb_localities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_products",
+    "constraint": "sb_stage_products_ibfk_1",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_products",
+    "constraint": "sb_stage_products_ibfk_2",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_products",
+    "constraint": "sb_stage_products_ibfk_3",
+    "parent": "sb_service_categories",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_rates",
+    "constraint": "sb_stage_rates_ibfk_1",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_rates",
+    "constraint": "sb_stage_rates_ibfk_2",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_rates",
+    "constraint": "sb_stage_rates_ibfk_3",
+    "parent": "sb_service_categories",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_rates",
+    "constraint": "sb_stage_rates_ibfk_4",
+    "parent": "sb_stage_products",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_records",
+    "constraint": "sb_stage_records_ibfk_1",
+    "parent": "sb_import_batches",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_records",
+    "constraint": "sb_stage_records_ibfk_2",
+    "parent": "sb_source_files",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_records",
+    "constraint": "sb_stage_records_ibfk_3",
+    "parent": "sb_source_evidence",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_service_evidence",
+    "constraint": "sb_stage_service_evidence_ibfk_1",
+    "parent": "sb_stage_records",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_service_evidence",
+    "constraint": "sb_stage_service_evidence_ibfk_2",
+    "parent": "sb_bank_identities",
+    "orphan_rows": 0
+  },
+  {
+    "table": "sb_stage_service_evidence",
+    "constraint": "sb_stage_service_evidence_ibfk_3",
+    "parent": "sb_service_categories",
+    "orphan_rows": 0
+  },
+  {
+    "table": "user_preferences",
+    "constraint": "user_preferences_ibfk_1",
+    "parent": "users",
+    "orphan_rows": 0
+  }
+]

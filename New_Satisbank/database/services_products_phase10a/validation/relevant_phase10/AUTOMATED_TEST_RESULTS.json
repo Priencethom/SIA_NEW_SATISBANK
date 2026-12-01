@@ -1,0 +1,926 @@
+{
+  "passed": 179,
+  "failed": 0,
+  "results": [
+    {
+      "check": "All requested products records audited",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "products audit primary keys unique and retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "products legacy/import provenance explicit",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "products staging foreign keys retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "products bank/category references valid",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All requested publication_versions records audited",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "publication_versions audit primary keys unique and retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "publication_versions legacy/import provenance explicit",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "publication_versions staging foreign keys retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "publication_versions bank/category references valid",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All requested interest_rates records audited",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "interest_rates audit primary keys unique and retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "interest_rates legacy/import provenance explicit",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "interest_rates staging foreign keys retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "interest_rates bank/category references valid",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All requested fees_balances records audited",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "fees_balances audit primary keys unique and retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "fees_balances legacy/import provenance explicit",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "fees_balances staging foreign keys retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "fees_balances bank/category references valid",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All requested services records audited",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "services audit primary keys unique and retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "services legacy/import provenance explicit",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "services staging foreign keys retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "services bank/category references valid",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All requested banks records audited",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "banks audit primary keys unique and retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "banks legacy/import provenance explicit",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "banks staging foreign keys retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "banks bank/category references valid",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All requested source_evidence records audited",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "source_evidence audit primary keys unique and retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "source_evidence legacy/import provenance explicit",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "sb_sp_product_versions same-bank product ownership",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "sb_stage_rates same-bank product ownership",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "sb_stage_fees same-bank product ownership",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Source evidence foreign keys valid",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All staging evidence pointers valid",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "536 product IDs and 69 category-only references kept distinct",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "517 publication identities reference real same-bank products",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Original 17 categories and all 49 bank IDs preserved",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All 61 mapping cases reconciled",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "40 proposed existing categories and 21 unknowns",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All seven semantic fee holds remain excluded from approved staging",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Duplicate claim occurrences not reimported",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Historical claims not promoted into current-publication batch",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "1943 import-owned records retain their original ownership ledger",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No classification-based agricultural mapping imposed",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All four conflicts matched to current BSP subtype code 2",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No invented exact AUB upgrade day",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All 49 regulator identity matches investigated",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "RATE original values and financial units unaltered",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "RATE zero preserved and not inferred from missing",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "RATE access never substituted as effective date",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "RATE valid effective dates require bounded current evidence",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "RATE no automatic current financial verification",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "FEE original values and financial units unaltered",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "FEE zero preserved and not inferred from missing",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "FEE access never substituted as effective date",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "FEE valid effective dates require bounded current evidence",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "FEE no automatic current financial verification",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Only five explicitly effective scoped rates pass fact preparation",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No fee effective dates inferred",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "CBS employer documents excluded from borrower-document support",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Menu/contact-only product mentions not ready",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Legacy source metadata never upgraded automatically",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "314 source requests unique and access-dated",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All retained current raw/text evidence hashes valid",
+      "result": "PASS",
+      "detail": []
+    },
+    {
+      "check": "HTTP 200 never marked certified current offer",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "13 inherited source hash/evidence gaps explicitly retained",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No false same-amount fee/rail conflicts generated",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Duplicate/conflict scope includes attribute and field",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Unresolved legacy financial conflicts remain explicit",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "3331 candidates have stable unique IDs",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Candidate labels are within the eight approved states",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All actual reviewer/approval/validity fields remain NULL",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "No actual candidate passes release or recommendation gate",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "59 reviewable facts are not release approvals",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Geographic limits disclosed rather than invented",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Fully explicit fictional zero-rate fixture passes preparation gate",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Candidate Status=Historical",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Candidate Status=Expired",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Candidate Status=Rejected",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Candidate Status=Conflicting Information",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Candidate Status=Not Publicly Disclosed",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Candidate Status=Not Applicable",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Candidate Status=Requires Additional Evidence",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Evidence Status=CORROBORATED",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Reviewer Identity=None",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Reviewer Approval=True",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Current Operating Bank Proof=True",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Parent Dependencies Approved=False",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Source Scope Approved=False",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Bank ID=SB-NONEXISTENT",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Product ID=PRD-0001",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Proposed Category ID=SVC-UNKNOWN",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Verified On=2026-11-30",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Valid Until=2026-11-28",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Verified Effective Date=None",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Verified Effective Date=2026-11-30",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Expiration Date=bad-date",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Expiration Date=2026-11-28",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Scoped Current Value Supported=False",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Currency=None",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Rate Period=UNKNOWN",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Rate Unit=UNKNOWN",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Numeric Value=None",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Numeric Value=nan",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Financial Terms Complete For Human Review=False",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Missing Operational Requirements=Unapproved parent",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Category Mapping Requires Approval=True",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Release gate rejects Name Reconciliation Required=True",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Historical/expired/conflict status rules exercised",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx ZIP/XML container readable",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx sheets/counts match inventory",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx filters/freeze panes applied",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx values are not executable formulas",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_CLASSIFICATION_CONFLICT_REVIEW.xlsx ZIP/XML container readable",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_CLASSIFICATION_CONFLICT_REVIEW.xlsx sheets/counts match inventory",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_CLASSIFICATION_CONFLICT_REVIEW.xlsx filters/freeze panes applied",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "BANK_CLASSIFICATION_CONFLICT_REVIEW.xlsx values are not executable formulas",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_RELEASE_CANDIDATES.xlsx ZIP/XML container readable",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_RELEASE_CANDIDATES.xlsx sheets/counts match inventory",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_RELEASE_CANDIDATES.xlsx filters/freeze panes applied",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "OPERATIONAL_RELEASE_CANDIDATES.xlsx values are not executable formulas",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "INTEREST_RATE_VERIFICATION_REPORT.xlsx ZIP/XML container readable",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "INTEREST_RATE_VERIFICATION_REPORT.xlsx sheets/counts match inventory",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "INTEREST_RATE_VERIFICATION_REPORT.xlsx filters/freeze panes applied",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "INTEREST_RATE_VERIFICATION_REPORT.xlsx values are not executable formulas",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "FEE_AND_BALANCE_VERIFICATION_REPORT.xlsx ZIP/XML container readable",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "FEE_AND_BALANCE_VERIFICATION_REPORT.xlsx sheets/counts match inventory",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "FEE_AND_BALANCE_VERIFICATION_REPORT.xlsx filters/freeze panes applied",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "FEE_AND_BALANCE_VERIFICATION_REPORT.xlsx values are not executable formulas",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "UPDATED_COMPLETENESS_REPORT.xlsx ZIP/XML container readable",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "UPDATED_COMPLETENESS_REPORT.xlsx sheets/counts match inventory",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "UPDATED_COMPLETENESS_REPORT.xlsx filters/freeze panes applied",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "UPDATED_COMPLETENESS_REPORT.xlsx values are not executable formulas",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Completeness fractional metrics use percent formatting",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "UTF-8 candidate CSV has all 3331 unique IDs",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "CSV NULL reviewer values stay empty",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "CSV preserves explicit boolean false, not truthy approval",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Excel and JSON candidate statuses reconcile",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native candidate writes target a disposable schema",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Operational positive fixtures have scoped FK-linked parents",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native duplicate product primary key rejected",
+      "result": "PASS",
+      "detail": {
+        "type": "IntegrityError",
+        "code": 1062
+      }
+    },
+    {
+      "check": "Native duplicate product primary key rejected leaves database unchanged",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native wrong-bank product ownership rejected",
+      "result": "PASS",
+      "detail": {
+        "type": "IntegrityError",
+        "code": 1451
+      }
+    },
+    {
+      "check": "Native wrong-bank product ownership rejected leaves database unchanged",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native unknown category rejected",
+      "result": "PASS",
+      "detail": {
+        "type": "IntegrityError",
+        "code": 1452
+      }
+    },
+    {
+      "check": "Native unknown category rejected leaves database unchanged",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native inverted validity dates rejected",
+      "result": "PASS",
+      "detail": {
+        "type": "IntegrityError",
+        "code": 4025
+      }
+    },
+    {
+      "check": "Native inverted validity dates rejected leaves database unchanged",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native annual numeric value with monthly basis rejected",
+      "result": "PASS",
+      "detail": {
+        "type": "IntegrityError",
+        "code": 4025
+      }
+    },
+    {
+      "check": "Native annual numeric value with monthly basis rejected leaves database unchanged",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native negative fee rejected",
+      "result": "PASS",
+      "detail": {
+        "type": "IntegrityError",
+        "code": 4025
+      }
+    },
+    {
+      "check": "Native negative fee rejected leaves database unchanged",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native undisclosed numeric fee rejected",
+      "result": "PASS",
+      "detail": {
+        "type": "IntegrityError",
+        "code": 4025
+      }
+    },
+    {
+      "check": "Native undisclosed numeric fee rejected leaves database unchanged",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Native unverified financial evidence rejected",
+      "result": "PASS",
+      "detail": {
+        "type": "IntegrityError",
+        "code": 4025
+      }
+    },
+    {
+      "check": "Native unverified financial evidence rejected leaves database unchanged",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Explicit rollback restores successful uncommitted changes",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Candidate savepoint rollback retains exact fixture state",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All native candidate FKs have zero orphans",
+      "result": "PASS",
+      "detail": 97
+    },
+    {
+      "check": "Real engine accepts two comparable isolated verified fixture banks",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Real recommendation engine excludes evidence_status=CORROBORATED",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Real recommendation engine excludes effective_date=None",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Real recommendation engine excludes expiration_date=2026-11-28",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Real recommendation engine excludes rate_period=MONTHLY",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Real recommendation engine excludes currency=None",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Real recommendation engine excludes valid_until=2026-11-28",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "One-bank financial evidence cannot yield comparative financial scores",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Expired source evidence hidden by actual public views",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Zero monetary fees preserved by actual retrieval",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Isolated candidate graph rollback restores pre-fixture records exactly",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Live schema/records/views match accepted Phase9 and Phase10 baseline",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Every live FK retains zero orphan relationships",
+      "result": "PASS",
+      "detail": 97
+    },
+    {
+      "check": "All 4972 pinned application/dataset/Phase9/backup files unchanged",
+      "result": "PASS",
+      "detail": []
+    },
+    {
+      "check": "Phase9 protected recovery checkpoint hash unchanged",
+      "result": "PASS",
+      "detail": null
+    },
+    {
+      "check": "All protected account/application row counts preserved",
+      "result": "PASS",
+      "detail": null
+    }
+  ],
+  "PriorPhaseFilesChanged": false
+}

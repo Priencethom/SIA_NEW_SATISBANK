@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.ficobank.com/LoanProducts/kabayanenterprise.htm",
+  "Bank_IDs": [
+    "SB-017"
+  ],
+  "Source_Keys": [
+    "P3|SRC-DD75E58F776C"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "9dfdb1435e945bce30461888fb8173fc4cfc46fa5ebcb55a6afaa821c2e3e52c"
+  ],
+  "Evidence_ID": "HTTP10-DD75E58F776CAD0A",
+  "Access_UTC": "2026-11-29T10:28:07.586470+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ficobank.com/LoanProducts/kabayanenterprise.htm",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Mon, 09 Oct 2023 06:45:20 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-DD75E58F776CAD0A.html",
+  "Archive_SHA256": "9dfdb1435e945bce30461888fb8173fc4cfc46fa5ebcb55a6afaa821c2e3e52c",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-DD75E58F776CAD0A.txt",
+  "Text_SHA256": "1f774e7d3974e8141ecfed583305d19d98f3dffa66a7ba52ca9ed41855cd7cb0",
+  "Bytes": 14993,
+  "Text_Characters": 2027,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

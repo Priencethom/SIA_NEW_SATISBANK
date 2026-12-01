@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.ficobank.com/LoanProducts/scl.htm",
+  "Bank_IDs": [
+    "SB-017"
+  ],
+  "Source_Keys": [
+    "P3|SRC-DEBFB8672545"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "a8e6b3674ae81c6c21c23db538d589b1f89c0e92d3ad82084ff1785059d52847"
+  ],
+  "Evidence_ID": "HTTP10-DEBFB8672545C666",
+  "Access_UTC": "2026-11-29T10:28:07.295380+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ficobank.com/LoanProducts/scl.htm",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Wed, 07 Aug 2024 09:08:54 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-DEBFB8672545C666.html",
+  "Archive_SHA256": "a8e6b3674ae81c6c21c23db538d589b1f89c0e92d3ad82084ff1785059d52847",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-DEBFB8672545C666.txt",
+  "Text_SHA256": "403f104caeb5aa5582eb414494475f63dca57a05dedcb596c35388511f203333",
+  "Bytes": 14345,
+  "Text_Characters": 1920,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

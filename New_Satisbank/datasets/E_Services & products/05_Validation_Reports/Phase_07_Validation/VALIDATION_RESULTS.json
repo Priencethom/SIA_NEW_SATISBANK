@@ -1,0 +1,232 @@
+[
+  {
+    "Test": "Every Phase6record preserved",
+    "Result": "PASS",
+    "Detail": "No dropped or fabricated input claims"
+  },
+  {
+    "Test": "All original fields and values unchanged",
+    "Result": "PASS",
+    "Detail": "Phase7status is an additional field, not a monetary edit"
+  },
+  {
+    "Test": "Canonical49bank identities",
+    "Result": "PASS",
+    "Detail": "No extra bank"
+  },
+  {
+    "Test": "Four regulatory classification conflicts retained",
+    "Result": "PASS",
+    "Detail": "No canonical reclassification silently applied"
+  },
+  {
+    "Test": "Bankclass evidence dated honestly",
+    "Result": "PASS",
+    "Detail": "Archived official evidence is not represented as a fresh HTTPsuccess"
+  },
+  {
+    "Test": "ProductIDs unique",
+    "Result": "PASS",
+    "Detail": "No duplicate IDs introduced"
+  },
+  {
+    "Test": "All product-bank FKs valid",
+    "Result": "PASS",
+    "Detail": "Parent identities preserved"
+  },
+  {
+    "Test": "Every claim-bank-product FK valid",
+    "Result": "PASS",
+    "Detail": "No cross-bank mapping"
+  },
+  {
+    "Test": "No bank-scoped claim forced to product",
+    "Result": "PASS",
+    "Detail": "Uncertain mappings unchanged"
+  },
+  {
+    "Test": "No verified label from populated fields alone",
+    "Result": "PASS",
+    "Detail": "All explicit support gates required"
+  },
+  {
+    "Test": "Source line labels not numeric evidence",
+    "Result": "PASS",
+    "Detail": "Printed extraction line numbers do not verify amounts/rates"
+  },
+  {
+    "Test": "Rate numeric token boundaries respected",
+    "Result": "PASS",
+    "Detail": "A shorter percentage cannot match inside a larger number"
+  },
+  {
+    "Test": "Verified has official subject domain and archivehash",
+    "Result": "PASS",
+    "Detail": "No generic URL-presence shortcut"
+  },
+  {
+    "Test": "Verified bounded locators resolve",
+    "Result": "PASS",
+    "Detail": "File/page/table/JSONfield context, not merely a source pointer"
+  },
+  {
+    "Test": "Verified product identity evidence",
+    "Result": "PASS",
+    "Detail": "Or legitimate regulator/bank-level scope"
+  },
+  {
+    "Test": "Rate period explicitly supported for verified rates",
+    "Result": "PASS",
+    "Detail": "No annualization from an unlabelled percentage"
+  },
+  {
+    "Test": "No PDFmatrix auto-verification",
+    "Result": "PASS",
+    "Detail": "Unresolved visual alignment remains review work"
+  },
+  {
+    "Test": "Verified context digests reproduce",
+    "Result": "PASS",
+    "Detail": "Actual bounded source contexts re-read and compared"
+  },
+  {
+    "Test": "No unverified value automatically promoted",
+    "Result": "PASS",
+    "Detail": "Conservative reassessment; other states not upgraded from shape/population"
+  },
+  {
+    "Test": "Expired records remain historical",
+    "Result": "PASS",
+    "Detail": "Explicit dates only"
+  },
+  {
+    "Test": "Different disclosure states retained",
+    "Result": "PASS",
+    "Detail": "Unavailable service conditions are separately reviewed"
+  },
+  {
+    "Test": "No operational import approved",
+    "Result": "PASS",
+    "Detail": "Research verification does not satisfy controlled operational approval"
+  },
+  {
+    "Test": "Every prior issue cohort reassessed",
+    "Result": "PASS",
+    "Detail": "Overlapping cohorts retained and counted separately"
+  },
+  {
+    "Test": "Issue review keys unique",
+    "Result": "PASS",
+    "Detail": "No duplicate review entry hides an outstanding item"
+  },
+  {
+    "Test": "No blanket closure",
+    "Result": "PASS",
+    "Detail": "Unresolved information explicitly remains unresolved"
+  },
+  {
+    "Test": "Jumpstart variants supported",
+    "Result": "PASS",
+    "Detail": "Different official headings/instruments/balances; no merge"
+  },
+  {
+    "Test": "NewUNOeasygap not fabricated ID",
+    "Result": "PASS",
+    "Detail": "Official FAQ discovery recorded as coverage gap"
+  },
+  {
+    "Test": "All seven requirements profiled",
+    "Result": "PASS",
+    "Detail": "D013 has separate category and named-detail profiles"
+  },
+  {
+    "Test": "Completeness arithmetic: Service Availability",
+    "Result": "PASS",
+    "Detail": "Explicit numerators/denominators; support and presence separate"
+  },
+  {
+    "Test": "Completeness arithmetic: Loan Types",
+    "Result": "PASS",
+    "Detail": "Explicit numerators/denominators; support and presence separate"
+  },
+  {
+    "Test": "Completeness arithmetic: Product Catalog",
+    "Result": "PASS",
+    "Detail": "Explicit numerators/denominators; support and presence separate"
+  },
+  {
+    "Test": "Completeness arithmetic: Loan Product Details",
+    "Result": "PASS",
+    "Detail": "Explicit numerators/denominators; support and presence separate"
+  },
+  {
+    "Test": "Completeness arithmetic: Interest Rates",
+    "Result": "PASS",
+    "Detail": "Explicit numerators/denominators; support and presence separate"
+  },
+  {
+    "Test": "Completeness arithmetic: Source Provenance",
+    "Result": "PASS",
+    "Detail": "Explicit numerators/denominators; support and presence separate"
+  },
+  {
+    "Test": "Completeness arithmetic: Fees and Balances",
+    "Result": "PASS",
+    "Detail": "Explicit numerators/denominators; support and presence separate"
+  },
+  {
+    "Test": "Completeness arithmetic: Validation",
+    "Result": "PASS",
+    "Detail": "Explicit numerators/denominators; support and presence separate"
+  },
+  {
+    "Test": "Phase1baseline exactly reproduced",
+    "Result": "PASS",
+    "Detail": "Same saved field profiles and substantive-cell classifier"
+  },
+  {
+    "Test": "Original mapping denominators preserved",
+    "Result": "PASS",
+    "Detail": "No new record-universe comparison disguised as fixed-cohort improvement"
+  },
+  {
+    "Test": "Isolated logical database tests pass",
+    "Result": "PASS",
+    "Detail": "SQLite in memory; not liveMySQL certification"
+  },
+  {
+    "Test": "Database compatibility limitations explicit",
+    "Result": "PASS",
+    "Detail": "No direct-import promise or invented validity/reviewer"
+  },
+  {
+    "Test": "Fresh attempts and failures archived",
+    "Result": "PASS",
+    "Detail": "46issue URLs plus2BSPrequests; HTTP200notverification"
+  },
+  {
+    "Test": "All original input bytes preserved",
+    "Result": "PASS",
+    "Detail": "2181 prior dataset/schema/public-reference files"
+  },
+  {
+    "Test": "All UTF8CSV values round-trip",
+    "Result": "PASS",
+    "Detail": "No BOM, missing rows or lost values"
+  },
+  {
+    "Test": "Workbook ZIPintegrity",
+    "Result": "PASS",
+    "Detail": "Readable XLSXpackage"
+  },
+  {
+    "Test": "Every workbookcell matches JSON",
+    "Result": "PASS",
+    "Detail": "Exact text/Unicode; numerical fractions within Excelfloatingpointprecision1e-14relative"
+  },
+  {
+    "Test": "No executable formulas",
+    "Result": "PASS",
+    "Detail": "Source values literal"
+  }
+]

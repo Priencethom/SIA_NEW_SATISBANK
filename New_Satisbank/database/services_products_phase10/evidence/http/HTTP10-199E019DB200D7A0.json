@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.pnb.com.ph/",
+  "Bank_IDs": [
+    "SB-026"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-199E019DB200D7A0",
+  "Access_UTC": "2026-11-29T10:28:36.771286+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.pnb.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Thu, 26 Nov 2026 02:09:57 GMT",
+  "HTTP_ETag": "\"6b0794f5-a0cfe\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-199E019DB200D7A0.html",
+  "Archive_SHA256": "e943e5978775416936b55c6821939fb8ab248778b8d9e7658410b2553501c36c",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-199E019DB200D7A0.txt",
+  "Text_SHA256": "8b1f26bf452e0757c4f7250b50b43af1c450911023809da4b20faaa095beca50",
+  "Bytes": 658686,
+  "Text_Characters": 5480,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

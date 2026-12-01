@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.gmbank.com.ph/",
+  "Bank_IDs": [
+    "SB-018"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-1144639E2DB24735",
+  "Access_UTC": "2026-11-29T10:28:35.582055+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.gmbank.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-1144639E2DB24735.html",
+  "Archive_SHA256": "9e973f98e44251ce3514b487a2268a3082c5fd228aeae75039c104cb57c34b15",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-1144639E2DB24735.txt",
+  "Text_SHA256": "2c9a64cf8571fbf6b82eefcc04308b4eab941f165c36fc9d63e63d3ad01b7eef",
+  "Bytes": 145170,
+  "Text_Characters": 7644,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

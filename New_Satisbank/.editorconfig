@@ -1,0 +1,4 @@
+# Jinja decodes template bytes as UTF-8; a BOM becomes literal template output.
+# UTF-8 (without BOM) prevents text from appearing before the inherited DOCTYPE.
+[templates/**.html]
+charset = utf-8

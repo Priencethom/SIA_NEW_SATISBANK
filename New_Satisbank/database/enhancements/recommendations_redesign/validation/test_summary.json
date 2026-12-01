@@ -1,0 +1,51 @@
+{
+  "passed": 605,
+  "failed": 0,
+  "suites": {
+    "after_browser": {
+      "passed": 120,
+      "failed": 0
+    },
+    "populated_browser": {
+      "passed": 75,
+      "failed": 0
+    },
+    "live_empty_browser": {
+      "passed": 40,
+      "failed": 0
+    },
+    "functional_results": {
+      "passed": 103,
+      "failed": 0
+    },
+    "regression_cases": {
+      "passed": 53,
+      "failed": 0
+    },
+    "catalog_validation": {
+      "passed": 7,
+      "failed": 0
+    },
+    "source_audit": {
+      "passed": 8,
+      "failed": 0
+    },
+    "encoding_regressions": {
+      "passed": 4,
+      "failed": 0
+    },
+    "local_smoke": {
+      "passed": 78,
+      "failed": 0
+    },
+    "integrity_after": {
+      "passed": 112,
+      "failed": 0
+    },
+    "color_contrast": {
+      "passed": 5,
+      "failed": 0
+    }
+  },
+  "scope": "Post-enhancement assertions only; the 45 original before-browser checks are recorded separately."
+}

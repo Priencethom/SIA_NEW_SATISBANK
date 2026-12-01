@@ -1,0 +1,31 @@
+Duplicate_ID,Canonical_Record_ID,Kind,Action,Raw_Ref
+REC6-8A9CAC3E5CC66A3F,REC6-1F3DC9C7F2914750,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,BASE|Fees and Balances|75
+REC6-D3FAA4CD1A45F1C1,REC6-1A1C8C23AD93B6EF,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,BASE|Fees and Balances|75
+REC6-77E867A259CA5C78,REC6-E6752A021D5F877B,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,BASE|Fees and Balances|75
+REC6-3815636F3C2441BE,REC6-49DDC61550AC8E89,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|150
+REC6-24F7AA5F7EA4A303,REC6-AB1A8A93240C9B29,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|464
+REC6-8ECE9FD0512C0DA9,REC6-7076938A7D7E0854,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|728
+REC6-947E470E96A5C75B,REC6-1B8A5AD9FAF203ED,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|763
+REC6-5AB30345A8F05519,REC6-B9AB2009519C64DB,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|764
+REC6-AD4834385FDF3216,REC6-D9F75A66A8F14E8A,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|765
+REC6-CE7CE218481786B3,REC6-2EF6D7D3ACE492B0,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|766
+REC6-832B8F7FCCADC576,REC6-1082FD2DE50C0DC2,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|768
+REC6-1D48384D5CAF5E62,REC6-559D5882C37B064B,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|769
+REC6-82B49A94A642B575,REC6-0863703B030E18B8,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|770
+REC6-D1E299CDA4EEF094,REC6-BCE38F8BE1885DE7,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|772
+REC6-0D2297DF53E6DA37,REC6-D764BE6E69C73FCC,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|870
+REC6-0ACE376327A0E571,REC6-28D68AF939331D41,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|896
+REC6-BF7817FFE6D831E0,REC6-6E53F63819BD14BE,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|897
+REC6-986D2A32183AD1AF,REC6-8E0F76860BA98624,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|906
+REC6-B135EB3F6202B070,REC6-B2DAE34AF074F36B,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|907
+REC6-45E0E5AA347C5E0A,REC6-FE814815B8A0C548,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|908
+REC6-A3D71EB761910F4E,REC6-10B854ACA220E2FE,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|909
+REC6-0932FAB123A52685,REC6-B1CDF7A28D0552F5,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|1147
+REC6-D2589C20CD7434D9,REC6-D439DFD18B2A230A,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|1148
+REC6-A7F4B6E54CF78B64,REC6-E705EFB37C316614,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|1149
+REC6-9C01747F5335632C,REC6-B52A43D85225186C,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|1150
+REC6-1F2849734572219C,REC6-8E78575EA75CDD10,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|1151
+REC6-E29A2AAA4AC3D686,REC6-3EBD09D7E2150011,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|1152
+REC6-BDF500D3DAAE1C40,REC6-8F4F423F70171CA6,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P3|claim_evidence|1153
+REC6-B1A52223CB6397D0,REC6-96BFC107C334AF14,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P2|credit_card_undated_reference|453
+REC6-96254273D711E286,REC6-6A6691E490E18231,EXACT_SEMANTIC_AND_EVIDENCE_DUPLICATE,Retained in all-records and raw audit; excluded from analytical views,P2|credit_card_undated_reference|455

@@ -1,0 +1,165 @@
+{
+  "status": "DEPLOYED_AND_VALIDATED",
+  "verified_at_utc": "2026-11-27T08:09:21.341785+00:00",
+  "live_schema_change": "ALTER TABLE users ADD COLUMN address VARCHAR(255) NULL",
+  "application_files_deployed": 11,
+  "original_records": {
+    "users": {
+      "original_records": 7,
+      "current_records": 7,
+      "all_original_fields_preserved": true,
+      "additional_records": 0
+    },
+    "user_preferences": {
+      "original_records": 2,
+      "current_records": 2,
+      "all_original_fields_preserved": true,
+      "additional_records": 0
+    },
+    "sb_saved_banks": {
+      "original_records": 1,
+      "current_records": 1,
+      "all_original_fields_preserved": true,
+      "additional_records": 0
+    }
+  },
+  "live_users_before": 7,
+  "live_users_after": 7,
+  "live_preferences_before": 2,
+  "live_preferences_after": 2,
+  "live_saved_banks_before": 1,
+  "live_saved_banks_after": 1,
+  "test_cases_passed": 53,
+  "test_cases_failed": 0,
+  "browser_checks_passed": 59,
+  "browser_checks_failed": 0,
+  "integrity_checks_passed": 22,
+  "integrity_checks_failed": 0,
+  "checks": [
+    {
+      "check": "Only approved nullable address column added",
+      "passed": true,
+      "details": "Exact users DDL matches after removing only the approved address definition."
+    },
+    {
+      "check": "Every other schema object unchanged",
+      "passed": true,
+      "details": "36 tables and six views; no other column/index/view change."
+    },
+    {
+      "check": "Preserve all original users fields",
+      "passed": true,
+      "details": "Compared all original fields in memory, including account passwords. No private values exported."
+    },
+    {
+      "check": "Existing accounts retain NULL addresses",
+      "passed": true,
+      "details": "7 original users have NULL addresses; no invented values."
+    },
+    {
+      "check": "Preserve all original user_preferences fields",
+      "passed": true,
+      "details": "Compared all original fields in memory, including account passwords. No private values exported."
+    },
+    {
+      "check": "Preserve all original sb_saved_banks fields",
+      "passed": true,
+      "details": "Compared all original fields in memory, including account passwords. No private values exported."
+    },
+    {
+      "check": "All banking and other records unchanged",
+      "passed": true,
+      "details": "All canonical, staging, source, locality, operational and release records preserved."
+    },
+    {
+      "check": "No live banking releases",
+      "passed": true,
+      "details": "No unverified promotion, real recommendations or confirmed map locations."
+    },
+    {
+      "check": "Disposable test databases removed",
+      "passed": true,
+      "details": "Remaining enhancement test databases: 0."
+    },
+    {
+      "check": "Only approved application files modified",
+      "passed": true,
+      "details": [
+        "auth.py",
+        "modules.py",
+        "static/css/6-general/profile.css",
+        "static/css/auth/register.css",
+        "static/js/auth.js",
+        "templates/6-general/profile.html",
+        "templates/auth/base_auth.html",
+        "templates/auth/privacy_policy.html",
+        "templates/auth/register.html",
+        "test_auth.py"
+      ]
+    },
+    {
+      "check": "Only approved source and protected backup added",
+      "passed": true,
+      "details": [
+        ".local-backups/registration_profile/pre_deployment.dpapi",
+        "account_profile.py"
+      ]
+    },
+    {
+      "check": "All eleven deployed files match tested candidates",
+      "passed": true,
+      "details": "Exact byte-for-byte comparison."
+    },
+    {
+      "check": "Deployed test copy matches live files",
+      "passed": true,
+      "details": "Tests use actual deployed bytes with a safety guard on the unchanged app launcher."
+    },
+    {
+      "check": "Preserve datasets",
+      "passed": true,
+      "details": "143 existing files compared."
+    },
+    {
+      "check": "Preserve bank logos",
+      "passed": true,
+      "details": "12 existing files compared."
+    },
+    {
+      "check": "Preserve Phase 9A and phase9 research",
+      "passed": true,
+      "details": "36 existing files compared."
+    },
+    {
+      "check": "Recommendation algorithm and retrieval unchanged",
+      "passed": true,
+      "details": "Existing recommendation and onboarding integration retained."
+    },
+    {
+      "check": "Fresh pre-deployment backup verified",
+      "passed": true,
+      "details": "Protected backup decrypts/parses in memory; no plaintext dump created."
+    },
+    {
+      "check": "Post-deployment automated security and regression tests",
+      "passed": true,
+      "details": "Includes 34 enhancement, one authentication workflow and 18 recommendation-engine cases."
+    },
+    {
+      "check": "Post-deployment browser checks",
+      "passed": true,
+      "details": "Four desktop/tablet/phone viewports; tests mutate only an isolated account/database."
+    },
+    {
+      "check": "Deployed HTTP registration smoke check",
+      "passed": true,
+      "details": "GET only against http://127.0.0.1:5000/register; no live account created."
+    },
+    {
+      "check": "JavaScript syntax",
+      "passed": true,
+      "details": "node --check of the deployed matching auth.js."
+    }
+  ],
+  "phase9b_started": false
+}

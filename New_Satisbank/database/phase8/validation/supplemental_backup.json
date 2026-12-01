@@ -1,0 +1,6 @@
+{
+  "path": ".local-backups/phase8/pre_requirements.dpapi",
+  "sha256": "a6f1ee3a690ee6949321f9a5b7827819598bc562bb2b6508a6947e5b9469f537",
+  "original_requirements_sha256": "d37b1c76d747a057f403fa26f778214c3adc8cecb61f6150625ce25416c5ab21",
+  "provenance": "Recovered original bytes from the unchanged pre-Phase-8 review ZIP and matched the Phase 8 baseline before encryption"
+}

@@ -1,0 +1,63 @@
+{
+  "URL": "https://www.bsp.gov.ph/PaymentAndSettlement/Fees.pdf",
+  "Bank_IDs": [
+    "SB-002",
+    "SB-004",
+    "SB-006",
+    "SB-007",
+    "SB-009",
+    "SB-011",
+    "SB-012",
+    "SB-013",
+    "SB-016",
+    "SB-020",
+    "SB-021",
+    "SB-022",
+    "SB-023",
+    "SB-026",
+    "SB-027",
+    "SB-029",
+    "SB-030",
+    "SB-031",
+    "SB-034",
+    "SB-039",
+    "SB-041",
+    "SB-043",
+    "SB-044",
+    "SB-045",
+    "SB-046",
+    "SB-047",
+    "SB-048",
+    "SB-049"
+  ],
+  "Source_Keys": [
+    "P2|TRANSFER"
+  ],
+  "Purposes": [
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "63668e62102e336f1c11f0ac620181b6cd9c29fc5cebc4ea1d6e1220a70afc41"
+  ],
+  "Evidence_ID": "HTTP10-DA16D3863EA91225",
+  "Access_UTC": "2026-11-29T10:28:33.275356+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bsp.gov.ph/PaymentAndSettlement/Fees.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Wed, 25 Nov 2026 01:28:04 GMT",
+  "HTTP_ETag": "\"{1EE6EA51-E4A6-4BFD-8873-9AA23131D939},79\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-DA16D3863EA91225.pdf",
+  "Archive_SHA256": "63668e62102e336f1c11f0ac620181b6cd9c29fc5cebc4ea1d6e1220a70afc41",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-DA16D3863EA91225.txt",
+  "Text_SHA256": "79d957c02180eaa73838709bb60b21cb1eeb669262f7cd70f781b6a8c615130c",
+  "Bytes": 311921,
+  "Text_Characters": 10737,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

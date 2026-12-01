@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.securitybank.com/personal-loan-online-application/",
+  "Bank_IDs": [
+    "SB-041"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-842FC1C80313B9DF",
+  "Access_UTC": "2026-11-29T10:27:39.406011+00:00",
+  "Completed": true,
+  "HTTP_Status": 403,
+  "Final_URL": "https://www.securitybank.com/personal-loan-online-application/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Fetch_Result": "HTTP_403_UNAVAILABLE"
+}

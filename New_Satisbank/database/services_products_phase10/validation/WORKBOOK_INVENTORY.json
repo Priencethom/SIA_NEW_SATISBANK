@@ -1,0 +1,74 @@
+[
+  {
+    "File": "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "61 Mapping Decisions": 61,
+      "Canonical 17 Categories": 17,
+      "Bank Identity Reference": 49,
+      "Legacy Product Link Proposals": 458,
+      "Source Registry": 314
+    }
+  },
+  {
+    "File": "BANK_CLASSIFICATION_CONFLICT_REVIEW.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "Four Proposed Corrections": 4,
+      "All 49 Identity Matches": 49,
+      "Source Registry": 314
+    }
+  },
+  {
+    "File": "OPERATIONAL_RELEASE_CANDIDATES.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "Release Candidates": 3331,
+      "Readiness Counts": 6,
+      "Candidate Statuses": 11,
+      "Missing Requirements": 33,
+      "605 Product Audit": 605,
+      "517 Publication Versions": 517,
+      "1615 Service Audit": 1615,
+      "251 Bank Evidence": 251,
+      "1956 Source Evidence": 1956,
+      "Duplicates And Conflicts": 1
+    }
+  },
+  {
+    "File": "INTEREST_RATE_VERIFICATION_REPORT.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "455 Rate Audits": 455,
+      "Legacy Mapping Review": 362,
+      "Source Registry": 314,
+      "Financial Validity": 2
+    }
+  },
+  {
+    "File": "FEE_AND_BALANCE_VERIFICATION_REPORT.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "558 Fee Balance Audits": 558,
+      "Legacy Mapping Review": 96,
+      "Source Registry": 314,
+      "Financial Validity": 2
+    }
+  },
+  {
+    "File": "UPDATED_COMPLETENESS_REPORT.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "D012-D018 Fixed Profiles": 7,
+      "Live Bank Coverage": 8,
+      "Mapping Comparisons": 5,
+      "Source Verification": 5,
+      "Financial Validity": 2,
+      "Release Readiness": 6,
+      "All 49 Bank Gaps": 49,
+      "Missing Requirements": 33,
+      "Audit Coverage": 7,
+      "Candidate Statuses": 11
+    }
+  }
+]

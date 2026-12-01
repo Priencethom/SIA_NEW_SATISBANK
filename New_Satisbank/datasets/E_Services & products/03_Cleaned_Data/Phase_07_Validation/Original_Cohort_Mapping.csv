@@ -1,0 +1,3 @@
+Dataset,Fixed_Original_Denominator,Phase1_Structural_Links,Phase1_Mapping_Rate,Phase7_Structural_Links,Phase7_Structural_Mapping_Rate,Phase7_Identity_Supported_Links,Phase7_Identity_Supported_Mapping_Rate,Financial_Values_Verified_By_Mapping
+Interest Rates,362,27,0.07458563535911603,299,0.8259668508287292,295,0.8149171270718232,False
+Fees and Balances,96,32,0.3333333333333333,77,0.8020833333333334,66,0.6875,False

@@ -1,0 +1,235 @@
+{
+  "previous_phase_cases": [
+    {
+      "case": "phase5_regression.SurveyTests.test_browser_desktop_and_mobile",
+      "status": "passed",
+      "elapsed_ms": 4317.670099902898
+    },
+    {
+      "case": "phase5_regression.SurveyTests.test_catalog_and_aliases",
+      "status": "passed",
+      "elapsed_ms": 169.3645000923425
+    },
+    {
+      "case": "phase5_regression.SurveyTests.test_csrf_unauthorized_and_cross_account",
+      "status": "passed",
+      "elapsed_ms": 175.06220005452633
+    },
+    {
+      "case": "phase5_regression.SurveyTests.test_db_failure_and_transaction_rollback",
+      "status": "passed",
+      "elapsed_ms": 177.93070012703538
+    },
+    {
+      "case": "phase5_regression.SurveyTests.test_existing_save_repeat_and_dashboard_reader",
+      "status": "passed",
+      "elapsed_ms": 230.97420018166304
+    },
+    {
+      "case": "phase5_regression.SurveyTests.test_legacy_preserved",
+      "status": "passed",
+      "elapsed_ms": 196.67840003967285
+    },
+    {
+      "case": "phase5_regression.SurveyTests.test_other_text_review_without_javascript",
+      "status": "passed",
+      "elapsed_ms": 203.43649992719293
+    },
+    {
+      "case": "phase5_regression.SurveyTests.test_prospective_clears_stale",
+      "status": "passed",
+      "elapsed_ms": 156.26509999856353
+    },
+    {
+      "case": "phase5_regression.SurveyTests.test_validation",
+      "status": "passed",
+      "elapsed_ms": 810.7386999763548
+    },
+    {
+      "case": "phase6_regression.Modules.test_analytics_modes_and_filters",
+      "status": "passed",
+      "elapsed_ms": 362.8879999741912
+    },
+    {
+      "case": "phase6_regression.Modules.test_bank_profile_identity_and_actions",
+      "status": "passed",
+      "elapsed_ms": 212.1077999472618
+    },
+    {
+      "case": "phase6_regression.Modules.test_bookmarks_duplicates_removal_and_isolation",
+      "status": "passed",
+      "elapsed_ms": 212.4779000878334
+    },
+    {
+      "case": "phase6_regression.Modules.test_browser_desktop_mobile",
+      "status": "passed",
+      "elapsed_ms": 6242.1681000851095
+    },
+    {
+      "case": "phase6_regression.Modules.test_comparison_and_filters",
+      "status": "passed",
+      "elapsed_ms": 272.0941000152379
+    },
+    {
+      "case": "phase6_regression.Modules.test_dashboard_all_answers_update_and_profile",
+      "status": "passed",
+      "elapsed_ms": 272.1426000352949
+    },
+    {
+      "case": "phase6_regression.Modules.test_database_failure",
+      "status": "passed",
+      "elapsed_ms": 176.30139994435012
+    },
+    {
+      "case": "phase6_regression.Modules.test_eligible_coordinate_fixture",
+      "status": "passed",
+      "elapsed_ms": 1689.7652000188828
+    },
+    {
+      "case": "phase6_regression.Modules.test_empty_locations_and_navigation",
+      "status": "passed",
+      "elapsed_ms": 332.7415999956429
+    },
+    {
+      "case": "phase6_regression.Modules.test_legacy_missing_preferences_and_privacy",
+      "status": "passed",
+      "elapsed_ms": 280.03939986228943
+    },
+    {
+      "case": "phase7_regression.IntegrationScenarios.test_browser_desktop_mobile",
+      "status": "passed",
+      "elapsed_ms": 6561.329400166869
+    },
+    {
+      "case": "phase7_regression.IntegrationScenarios.test_complete_pagination_more_than_200",
+      "status": "passed",
+      "elapsed_ms": 596.683599986136
+    },
+    {
+      "case": "phase7_regression.IntegrationScenarios.test_database_errors_and_mutation_csrf",
+      "status": "passed",
+      "elapsed_ms": 209.5005998853594
+    },
+    {
+      "case": "phase7_regression.IntegrationScenarios.test_guest_incomplete_and_isolation",
+      "status": "passed",
+      "elapsed_ms": 288.9919998124242
+    },
+    {
+      "case": "phase7_regression.IntegrationScenarios.test_live_style_empty_readiness_and_preference_sync",
+      "status": "passed",
+      "elapsed_ms": 447.9742001276463
+    },
+    {
+      "case": "phase7_regression.IntegrationScenarios.test_shared_service_and_scored_interface",
+      "status": "passed",
+      "elapsed_ms": 2172.3692000377923
+    },
+    {
+      "case": "phase7_regression.IntegrationScenarios.test_synthetic_exclusion_and_legacy_read_only",
+      "status": "passed",
+      "elapsed_ms": 576.4487001579255
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_conflicting_measurement_scales",
+      "status": "passed",
+      "elapsed_ms": 0.42949989438056946
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_conflicting_service_claims",
+      "status": "passed",
+      "elapsed_ms": 0.6742000114172697
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_coverage_sensitivity",
+      "status": "passed",
+      "elapsed_ms": 1.249699853360653
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_current_and_prospective_same_quality",
+      "status": "passed",
+      "elapsed_ms": 0.5213001277297735
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_duplicate_candidate_excluded",
+      "status": "passed",
+      "elapsed_ms": 0.09570014663040638
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_expired_and_unverified_candidates",
+      "status": "passed",
+      "elapsed_ms": 0.5866000428795815
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_financial_comparability",
+      "status": "passed",
+      "elapsed_ms": 3.0513000674545765
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_incomplete_retrieval_blocks_results",
+      "status": "passed",
+      "elapsed_ms": 0.1984999980777502
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_invalid_criterion_value",
+      "status": "passed",
+      "elapsed_ms": 0.057499855756759644
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_minmax_edge_cases",
+      "status": "passed",
+      "elapsed_ms": 0.13119983486831188
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_missing_weights_and_preferences",
+      "status": "passed",
+      "elapsed_ms": 0.13660010881721973
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_no_assessable_and_single_criterion",
+      "status": "passed",
+      "elapsed_ms": 0.3472999669611454
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_no_double_counting",
+      "status": "passed",
+      "elapsed_ms": 0.22400007583200932
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_non_match_and_unknown_distinction",
+      "status": "passed",
+      "elapsed_ms": 0.8076000958681107
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_partial_match_and_weights",
+      "status": "passed",
+      "elapsed_ms": 0.44490001164376736
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_perfect_supported_match",
+      "status": "passed",
+      "elapsed_ms": 0.2679999452084303
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_ties_and_reproducibility",
+      "status": "passed",
+      "elapsed_ms": 1.2279001530259848
+    },
+    {
+      "case": "engine_tests.EngineScenarios.test_unsupported_legacy_and_manual",
+      "status": "passed",
+      "elapsed_ms": 0.2413000911474228
+    },
+    {
+      "case": "test_auth.AuthIntegration.test_full_flow",
+      "status": "passed",
+      "elapsed_ms": 903.914500027895
+    },
+    {
+      "case": "test_auth.AuthIntegration.test_full_flow",
+      "status": "passed",
+      "elapsed_ms": 925.6266001611948
+    }
+  ],
+  "all_passed": true
+}

@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.ficobank.com/LoanProducts/agricultural_loan.htm",
+  "Bank_IDs": [
+    "SB-017"
+  ],
+  "Source_Keys": [
+    "P3|SRC-41E2F150F945"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "ccb23684e4ab7daee2802cfd8a3cb71f1461542027b50dddccd4a8604f5437a3"
+  ],
+  "Evidence_ID": "HTTP10-41E2F150F9457E63",
+  "Access_UTC": "2026-11-29T10:28:06.075133+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ficobank.com/LoanProducts/agricultural_loan.htm",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Wed, 07 Aug 2024 08:17:34 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-41E2F150F9457E63.html",
+  "Archive_SHA256": "ccb23684e4ab7daee2802cfd8a3cb71f1461542027b50dddccd4a8604f5437a3",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-41E2F150F9457E63.txt",
+  "Text_SHA256": "e213ef1bcb4d92ccff199004db374039277916b0cb7440836546d61e17e0c19b",
+  "Bytes": 14950,
+  "Text_Characters": 2068,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

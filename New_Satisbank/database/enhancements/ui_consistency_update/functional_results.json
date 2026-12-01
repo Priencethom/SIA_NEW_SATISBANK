@@ -1,0 +1,667 @@
+{
+  "environment": "Disposable database and fictional accounts only; database removed on exit",
+  "checks": [
+    {
+      "test": "/dashboard renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/dashboard one document structure",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/dashboard shared CSS and JS",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/dashboard has toast outlet",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "test": "/comparison renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/comparison one document structure",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/comparison shared CSS and JS",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/comparison has toast outlet",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "test": "/analytics renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/analytics one document structure",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/analytics shared CSS and JS",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/analytics has toast outlet",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "test": "/recommendations renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/recommendations one document structure",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/recommendations shared CSS and JS",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/recommendations has toast outlet",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "test": "/bank-profile renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/bank-profile one document structure",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/bank-profile shared CSS and JS",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/bank-profile has toast outlet",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "test": "/nearby-banks renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/nearby-banks one document structure",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/nearby-banks shared CSS and JS",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/nearby-banks has toast outlet",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "test": "/save-banks renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/save-banks one document structure",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/save-banks shared CSS and JS",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/save-banks has toast outlet",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "test": "/profile renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/profile one document structure",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/profile shared CSS and JS",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/profile has toast outlet",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "test": "/how-it-works renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/how-it-works one document structure",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/how-it-works shared CSS and JS",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/how-it-works has toast outlet",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "test": "/help-support renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/help-support one document structure",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/help-support shared CSS and JS",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/help-support has toast outlet",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "test": "Dashboard quick comparison removed",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Comparison three shared combobox declarations",
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "test": "Comparison duplicate saved list removed",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Two bank result cards",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "test": "Bank identity and badge share header",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Duplicate bank server rule retained",
+      "expected": 400,
+      "actual": 400,
+      "passed": true
+    },
+    {
+      "test": "Save comparison redirects",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "Saved comparison shown in Bookmarks",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Saved comparison owner isolation",
+      "expected": 404,
+      "actual": 404,
+      "passed": true
+    },
+    {
+      "test": "Comparison missing CSRF rejected",
+      "expected": 400,
+      "actual": 400,
+      "passed": true
+    },
+    {
+      "test": "Analytics standalone search removed",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Analytics shared bank combobox",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Synthetic Analytics still functional",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "Recommendation standalone search removed",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Recommendation shared bank combobox",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Recommendation modal trigger and dialog",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Existing survey saves rating 1",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "Five displayed stars for rating 1",
+      "expected": 5,
+      "actual": 5,
+      "passed": true
+    },
+    {
+      "test": "Correct active stars for rating 1",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "test": "Accessible numeric meaning rating 1",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Existing survey saves rating 2",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "Five displayed stars for rating 2",
+      "expected": 5,
+      "actual": 5,
+      "passed": true
+    },
+    {
+      "test": "Correct active stars for rating 2",
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    {
+      "test": "Accessible numeric meaning rating 2",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Existing survey saves rating 3",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "Five displayed stars for rating 3",
+      "expected": 5,
+      "actual": 5,
+      "passed": true
+    },
+    {
+      "test": "Correct active stars for rating 3",
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "test": "Accessible numeric meaning rating 3",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Existing survey saves rating 4",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "Five displayed stars for rating 4",
+      "expected": 5,
+      "actual": 5,
+      "passed": true
+    },
+    {
+      "test": "Correct active stars for rating 4",
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "test": "Accessible numeric meaning rating 4",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Existing survey saves rating 5",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "Five displayed stars for rating 5",
+      "expected": 5,
+      "actual": 5,
+      "passed": true
+    },
+    {
+      "test": "Correct active stars for rating 5",
+      "expected": 5,
+      "actual": 5,
+      "passed": true
+    },
+    {
+      "test": "Accessible numeric meaning rating 5",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Survey ownership injection rejected",
+      "expected": 400,
+      "actual": 400,
+      "passed": true
+    },
+    {
+      "test": "Survey save missing CSRF rejected",
+      "expected": 400,
+      "actual": 400,
+      "passed": true
+    },
+    {
+      "test": "Survey invalid rating rejected",
+      "expected": 422,
+      "actual": 422,
+      "passed": true
+    },
+    {
+      "test": "Profile shared preference dialog",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Personal Information default avatar",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Bank Profile standalone search removed",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Classification searchable",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Internal bank ID hidden from eyebrow",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Nearby standalone searches removed",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Nearby bank and both locality fields enhanced",
+      "expected": 3,
+      "actual": 3,
+      "passed": true
+    },
+    {
+      "test": "Leaflet map and payload retained",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "How It Works getting started removed",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "How It Works four feature cards",
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    {
+      "test": "/login authentication route renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/login shared toast outlet",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/register authentication route renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/register shared toast outlet",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/forgot-password authentication route renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/forgot-password shared toast outlet",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/privacy-policy authentication route renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/privacy-policy shared toast outlet",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/terms-and-conditions authentication route renders",
+      "expected": 200,
+      "actual": 200,
+      "passed": true
+    },
+    {
+      "test": "/terms-and-conditions shared toast outlet",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Login Quick Tour public controls",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Login actions retained",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "/profile unauthenticated guard",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "/survey unauthenticated guard",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "/save-banks unauthenticated guard",
+      "expected": 302,
+      "actual": 302,
+      "passed": true
+    },
+    {
+      "test": "success flash escaped in toast",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "error flash escaped in toast",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "warning flash escaped in toast",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "info flash escaped in toast",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Existing authentication regression suite",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "test": "Existing authentication suite test count",
+      "expected": "executed",
+      "actual": 1,
+      "passed": true
+    }
+  ],
+  "passed": 110,
+  "failed": 0
+}

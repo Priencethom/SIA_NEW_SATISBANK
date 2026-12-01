@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.bpi.com.ph/personal/bank/time-deposit-accounts/peso-auto-renew",
+  "Bank_IDs": [
+    "SB-009"
+  ],
+  "Source_Keys": [
+    "P4|S4-A2BCC0D9EAB7"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "420a12f0f7f6ede68749a8ea27d09b989ba361585e9d6fb17d4f61b5aab10b9e"
+  ],
+  "Evidence_ID": "HTTP10-A2BCC0D9EAB7889F",
+  "Access_UTC": "2026-11-29T10:28:26.404182+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.bpi.com.ph/personal/bank/time-deposit-accounts/peso-auto-renew",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html;charset=utf-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 02:34:11 GMT",
+  "HTTP_ETag": "\"436c0-6616120e6094f\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-A2BCC0D9EAB7889F.html",
+  "Archive_SHA256": "420a12f0f7f6ede68749a8ea27d09b989ba361585e9d6fb17d4f61b5aab10b9e",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-A2BCC0D9EAB7889F.txt",
+  "Text_SHA256": "45414f5fd12c510e289dfac4316108e25b9fe882124c2e6bd74458c1227a7ad5",
+  "Bytes": 276160,
+  "Text_Characters": 7912,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

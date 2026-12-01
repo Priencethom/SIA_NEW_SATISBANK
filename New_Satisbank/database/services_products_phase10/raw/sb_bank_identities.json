@@ -1,0 +1,443 @@
+[
+  {
+    "bank_id": "SB-001",
+    "official_name": "ASENSO Rural Bank of Bautista",
+    "legal_name": "Asenso Rural Bank of Bautista, Inc. (formerly Rural Bank of Bautista, Inc.)",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 1
+  },
+  {
+    "bank_id": "SB-002",
+    "official_name": "Asia United Bank",
+    "legal_name": "Asia United Bank Corporation",
+    "bank_classification": "Commercial Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 2
+  },
+  {
+    "bank_id": "SB-003",
+    "official_name": "Banco Sual",
+    "legal_name": "Banco Sual (A Rural Bank), Inc.",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 3
+  },
+  {
+    "bank_id": "SB-004",
+    "official_name": "Bank of Commerce",
+    "legal_name": "Bank of Commerce",
+    "bank_classification": "Commercial Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 4
+  },
+  {
+    "bank_id": "SB-005",
+    "official_name": "Bayanihan Bank",
+    "legal_name": "Bayanihan Bank, Inc. (Bayanihan Bank, A Rural Bank)",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 5
+  },
+  {
+    "bank_id": "SB-006",
+    "official_name": "BDO Network Bank",
+    "legal_name": "BDO Network Bank, Inc. (A Rural Bank) — Classified by BSP as Thrift Bank",
+    "bank_classification": "Thrift Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 6
+  },
+  {
+    "bank_id": "SB-007",
+    "official_name": "BDO Unibank",
+    "legal_name": "BDO Unibank, Inc.",
+    "bank_classification": "Universal Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 7
+  },
+  {
+    "bank_id": "SB-008",
+    "official_name": "BHF Rural Bank",
+    "legal_name": "BHF Rural Bank, Inc. (BHF Bank)",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 8
+  },
+  {
+    "bank_id": "SB-009",
+    "official_name": "BPI",
+    "legal_name": "Bank of the Philippine Islands",
+    "bank_classification": "Universal Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 9
+  },
+  {
+    "bank_id": "SB-010",
+    "official_name": "Camiling Rural Bank",
+    "legal_name": "Camiling Rural Bank, Inc.",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 10
+  },
+  {
+    "bank_id": "SB-011",
+    "official_name": "China Bank Savings",
+    "legal_name": "China Bank Savings, Inc.",
+    "bank_classification": "Thrift Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 11
+  },
+  {
+    "bank_id": "SB-012",
+    "official_name": "China Banking Corp.",
+    "legal_name": "China Banking Corporation",
+    "bank_classification": "Universal Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 12
+  },
+  {
+    "bank_id": "SB-013",
+    "official_name": "City Savings Bank",
+    "legal_name": "City Savings Bank, Inc.",
+    "bank_classification": "Thrift Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 13
+  },
+  {
+    "bank_id": "SB-014",
+    "official_name": "Citystate Savings Bank",
+    "legal_name": "Citystate Savings Bank, Inc.",
+    "bank_classification": "Thrift Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 14
+  },
+  {
+    "bank_id": "SB-015",
+    "official_name": "CSFirst Bank",
+    "legal_name": "CSFirst Bank, Inc. - A Rural Bank (formerly CSF Rural Bank of Bayambang, Inc.)",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 15
+  },
+  {
+    "bank_id": "SB-016",
+    "official_name": "EastWest Bank",
+    "legal_name": "East West Banking Corporation",
+    "bank_classification": "Commercial Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 16
+  },
+  {
+    "bank_id": "SB-017",
+    "official_name": "FICOBank",
+    "legal_name": "First Isabela Cooperative Bank, Inc. (FICOBank)",
+    "bank_classification": "Cooperative Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 17
+  },
+  {
+    "bank_id": "SB-018",
+    "official_name": "GM Bank",
+    "legal_name": "GM Bank of Luzon, Inc. (A Rural Bank)",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 18
+  },
+  {
+    "bank_id": "SB-019",
+    "official_name": "Ilocos Consolidated Cooperative Bank",
+    "legal_name": "Ilocos Consolidated Cooperative Bank (ICCB)",
+    "bank_classification": "Cooperative Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 19
+  },
+  {
+    "bank_id": "SB-020",
+    "official_name": "Land Bank of the Philippines",
+    "legal_name": "Land Bank of the Philippines",
+    "bank_classification": "Universal Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 20
+  },
+  {
+    "bank_id": "SB-021",
+    "official_name": "Malayan Bank",
+    "legal_name": "Malayan Bank Savings and Mortgage Bank, Inc.",
+    "bank_classification": "Thrift Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 21
+  },
+  {
+    "bank_id": "SB-022",
+    "official_name": "Maybank Philippines",
+    "legal_name": "Maybank Philippines, Incorporated",
+    "bank_classification": "Commercial Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 22
+  },
+  {
+    "bank_id": "SB-023",
+    "official_name": "Metrobank",
+    "legal_name": "Metropolitan Bank & Trust Company",
+    "bank_classification": "Universal Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 23
+  },
+  {
+    "bank_id": "SB-024",
+    "official_name": "Pangasinan Bank",
+    "legal_name": "Pangasinan Bank (A Rural Bank), Inc.",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 24
+  },
+  {
+    "bank_id": "SB-025",
+    "official_name": "Philippine Business Bank",
+    "legal_name": "Philippine Business Bank, Inc. (A Savings Bank)",
+    "bank_classification": "Thrift Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 25
+  },
+  {
+    "bank_id": "SB-026",
+    "official_name": "Philippine National Bank",
+    "legal_name": "Philippine National Bank",
+    "bank_classification": "Universal Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 26
+  },
+  {
+    "bank_id": "SB-027",
+    "official_name": "Philtrust Bank",
+    "legal_name": "Philippine Trust Company",
+    "bank_classification": "Commercial Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 27
+  },
+  {
+    "bank_id": "SB-028",
+    "official_name": "Producers Bank",
+    "legal_name": "Producers Savings Bank Corporation",
+    "bank_classification": "Thrift Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 28
+  },
+  {
+    "bank_id": "SB-029",
+    "official_name": "PSBank",
+    "legal_name": "Philippine Savings Bank",
+    "bank_classification": "Thrift Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 29
+  },
+  {
+    "bank_id": "SB-030",
+    "official_name": "Queen City Development Bank",
+    "legal_name": "Queen City Development Bank, Inc. (Queenbank)",
+    "bank_classification": "Thrift Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 30
+  },
+  {
+    "bank_id": "SB-031",
+    "official_name": "RCBC",
+    "legal_name": "Rizal Commercial Banking Corporation",
+    "bank_classification": "Universal Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 31
+  },
+  {
+    "bank_id": "SB-032",
+    "official_name": "Rural Bank of Alaminos",
+    "legal_name": "Rural Bank of Alaminos (Pangasinan), Inc.",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 32
+  },
+  {
+    "bank_id": "SB-033",
+    "official_name": "Rural Bank of Anda",
+    "legal_name": "Rural Bank of Anda (Pangasinan), Inc.",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 33
+  },
+  {
+    "bank_id": "SB-034",
+    "official_name": "Rural Bank of Angeles",
+    "legal_name": "Rural Bank of Angeles, Inc.",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 34
+  },
+  {
+    "bank_id": "SB-035",
+    "official_name": "Rural Bank of Balungao",
+    "legal_name": "Rural Bank of Balungao (Pangasinan), Inc.",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 35
+  },
+  {
+    "bank_id": "SB-036",
+    "official_name": "Rural Bank of Bayambang",
+    "legal_name": "Rural Bank of Bayambang (Pangasinan), Inc.",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 36
+  },
+  {
+    "bank_id": "SB-037",
+    "official_name": "Rural Bank of Bolinao",
+    "legal_name": "Rural Bank of Bolinao (Pangasinan), Inc.",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 37
+  },
+  {
+    "bank_id": "SB-038",
+    "official_name": "Rural Bank of Central Pangasinan",
+    "legal_name": "Rural Bank of Central Pangasinan (Bayambang), Inc.",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 38
+  },
+  {
+    "bank_id": "SB-039",
+    "official_name": "Rural Bank of Mangaldan",
+    "legal_name": "Rural Bank of Mangaldan, Inc. (Bangko Rural ng Mangaldan, Ink.)",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 39
+  },
+  {
+    "bank_id": "SB-040",
+    "official_name": "Rural Bank of Rosario",
+    "legal_name": "Rural Bank of Rosario (La Union), Inc.",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 40
+  },
+  {
+    "bank_id": "SB-041",
+    "official_name": "Security Bank",
+    "legal_name": "Security Bank Corporation",
+    "bank_classification": "Universal Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 41
+  },
+  {
+    "bank_id": "SB-042",
+    "official_name": "Summit Bank",
+    "legal_name": "Summit Bank (Rural Bank of Tublay [Benguet], Inc.)",
+    "bank_classification": "Rural Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 42
+  },
+  {
+    "bank_id": "SB-043",
+    "official_name": "UnionBank",
+    "legal_name": "Union Bank of the Philippines",
+    "bank_classification": "Universal Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 43
+  },
+  {
+    "bank_id": "SB-044",
+    "official_name": "GoTyme Bank Corporation",
+    "legal_name": "GoTyme Bank Corporation",
+    "bank_classification": "Digital Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 44
+  },
+  {
+    "bank_id": "SB-045",
+    "official_name": "Maya Bank, Inc.",
+    "legal_name": "Maya Bank, Inc.",
+    "bank_classification": "Digital Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 45
+  },
+  {
+    "bank_id": "SB-046",
+    "official_name": "Overseas Filipino Bank, Inc.",
+    "legal_name": "Overseas Filipino Bank, Inc., A Digital Bank of LANDBANK",
+    "bank_classification": "Digital Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 46
+  },
+  {
+    "bank_id": "SB-047",
+    "official_name": "Tonik Digital Bank, Inc.",
+    "legal_name": "Tonik Digital Bank, Inc.",
+    "bank_classification": "Digital Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 47
+  },
+  {
+    "bank_id": "SB-048",
+    "official_name": "Union Digital Bank",
+    "legal_name": "UnionDigital Bank Inc.",
+    "bank_classification": "Digital Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 48
+  },
+  {
+    "bank_id": "SB-049",
+    "official_name": "UNObank, Inc.",
+    "legal_name": "UNObank, Inc.",
+    "bank_classification": "Digital Bank",
+    "institution_presence": "UNKNOWN",
+    "current_operating_status": "UNKNOWN",
+    "stage_id": 49
+  }
+]

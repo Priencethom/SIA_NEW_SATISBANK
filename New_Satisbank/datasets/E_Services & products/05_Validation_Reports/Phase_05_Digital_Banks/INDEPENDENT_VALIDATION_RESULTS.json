@@ -1,0 +1,117 @@
+[
+  {
+    "Test": "Official table numeric match: UD Time Deposit",
+    "Result": "PASS",
+    "Detail": "16 extracted numeric cells compared in original tenor/balance order"
+  },
+  {
+    "Test": "Official table numeric match: Time Deposit (Corporate)",
+    "Result": "PASS",
+    "Detail": "8 extracted numeric cells compared in original tenor/balance order"
+  },
+  {
+    "Test": "Official table numeric match: UD Save Account",
+    "Result": "PASS",
+    "Detail": "Reparsed original embedded HTML table"
+  },
+  {
+    "Test": "Official table numeric match: Savings Account (Corporate)",
+    "Result": "PASS",
+    "Detail": "Reparsed original embedded HTML table"
+  },
+  {
+    "Test": "Tonik current TD base from source table",
+    "Result": "PASS",
+    "Detail": "Reparsed published base before conditional+1%"
+  },
+  {
+    "Test": "Tonik outgoing transfer fee columns",
+    "Result": "PASS",
+    "Detail": "Fee column, not amount limit, used for PHP8"
+  },
+  {
+    "Test": "Maya dated promo source and 6.5% fourth tier",
+    "Result": "PASS",
+    "Detail": "Original linked dated campaign, including easily misread fourth marginal tier"
+  },
+  {
+    "Test": "UNO card deposit distinct from opening minimum",
+    "Result": "PASS",
+    "Detail": "Card-specific activation amount/date is not inherited by savings rate/opening requirement"
+  },
+  {
+    "Test": "No savings/TD bonus double counting",
+    "Result": "PASS",
+    "Detail": "Expired UNO bonus retained only in historical/promotional rows"
+  },
+  {
+    "Test": "Unresolved maximum not assigned a numeric cap",
+    "Result": "PASS",
+    "Detail": "Conflicting1M/500k maximum is textual/flagged, not a fabricated resolved number"
+  },
+  {
+    "Test": "No unknown fee coerced to zero",
+    "Result": "PASS",
+    "Detail": "PESONet availability does not establish fee; unresolved fee remains absent, not zero"
+  },
+  {
+    "Test": "Research file inventory excludes app files",
+    "Result": "PASS",
+    "Detail": "Artifacts restricted to dataset research stages"
+  },
+  {
+    "Test": "Final workbook archive validity",
+    "Result": "PASS",
+    "Detail": "XLSX ZIP CRC and content types"
+  },
+  {
+    "Test": "Final workbook content matches JSON records",
+    "Result": "PASS",
+    "Detail": "All model tables including integrity read back"
+  },
+  {
+    "Test": "No executable formula cells",
+    "Result": "PASS",
+    "Detail": "All copied source strings literal"
+  },
+  {
+    "Test": "Every model cell survives XLSX round-trip",
+    "Result": "PASS",
+    "Detail": "No truncated values, Unicode loss or numeric changes"
+  },
+  {
+    "Test": "Original and Phase4 input hashes still match",
+    "Result": "PASS",
+    "Detail": "Five pre-existing input files"
+  },
+  {
+    "Test": "No failed direct HTTP source used as sole curated evidence",
+    "Result": "PASS",
+    "Detail": "UNO browser captures explicitly separated from blocked direct requests"
+  },
+  {
+    "Test": "Evidence link and locator: Products",
+    "Result": "PASS",
+    "Detail": "Official URL, source archive and locator required"
+  },
+  {
+    "Test": "Evidence link and locator: Product_Facts",
+    "Result": "PASS",
+    "Detail": "Official URL, source archive and locator required"
+  },
+  {
+    "Test": "Evidence link and locator: All_Rate_Records",
+    "Result": "PASS",
+    "Detail": "Official URL, source archive and locator required"
+  },
+  {
+    "Test": "Evidence link and locator: Fee_Records",
+    "Result": "PASS",
+    "Detail": "Official URL, source archive and locator required"
+  },
+  {
+    "Test": "Evidence link and locator: Service_Availability",
+    "Result": "PASS",
+    "Detail": "Official URL, source archive and locator required"
+  }
+]

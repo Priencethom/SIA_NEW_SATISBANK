@@ -1,0 +1,51 @@
+{
+  "passed": 532,
+  "failed": 0,
+  "suites": {
+    "after_browser": {
+      "passed": 122,
+      "failed": 0
+    },
+    "populated_browser": {
+      "passed": 35,
+      "failed": 0
+    },
+    "statistical_results": {
+      "passed": 75,
+      "failed": 0
+    },
+    "functional_results": {
+      "passed": 34,
+      "failed": 0
+    },
+    "structural_security_results": {
+      "passed": 36,
+      "failed": 0
+    },
+    "regression_cases": {
+      "passed": 53,
+      "failed": 0
+    },
+    "catalog_validation": {
+      "passed": 7,
+      "failed": 0
+    },
+    "source_audit": {
+      "passed": 8,
+      "failed": 0
+    },
+    "local_smoke": {
+      "passed": 52,
+      "failed": 0
+    },
+    "integrity_after": {
+      "passed": 105,
+      "failed": 0
+    },
+    "color_contrast": {
+      "passed": 5,
+      "failed": 0
+    }
+  },
+  "scope": "Post-enhancement assertions; original 20 before-browser baseline checks are separate. Passing checks do not imply unavailable genuine research or untested browser families have become available."
+}

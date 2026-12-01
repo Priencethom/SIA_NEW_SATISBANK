@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.psbank.com.ph/",
+  "Bank_IDs": [
+    "SB-029"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "BANK_HOME_CURRENT_CHECK"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-5F243EF46C50C222",
+  "Access_UTC": "2026-11-29T10:28:37.232076+00:00",
+  "Completed": true,
+  "HTTP_Status": 403,
+  "Final_URL": "https://www.psbank.com.ph/",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Fetch_Result": "HTTP_403_UNAVAILABLE"
+}

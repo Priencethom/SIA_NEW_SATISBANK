@@ -1,0 +1,346 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_006_official_fallback.txt SHA256: 5e4e4d38e2dc0bb54956a42215d12fe77cf1ac4dd86477355fef3769cfef1d26
+ATM Savings | Open an Account | BDO Unibank (https://www.bdo.com.ph/personal/accounts/savings/peso-savings/atm-savings)
+citeturn87view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://www.bdo.com.ph/personal/accounts/savings/peso-savings/atm-savings","lineno":null}); Total lines: 1012
+L0: *   * Personal
+L1:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L2:     * 【1†BDO Trust】
+L3:     * 【2†BDO Securities】
+L4:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L5:   * Business
+L6:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L7:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L8:     * 【6†Business Online Banking】
+L9:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L10: 
+L11: * 【8†Apply】
+L12:   * 【9†Apply for a Product】
+L13:   * 【10†Continue Accounts Application†www.applynow.bdo.com.ph】
+L14:   * 【11†Continue Credit Cards Application†www.apply.bdo.com.ph】
+L15:   * 【10†Continue Loans Application†www.applynow.bdo.com.ph】
+L16: * 【12†Image: login-icon】 【13†Image: login-icon】Login
+L17:   * Personal
+L18:     * 【0†BDO Online Banking†onlinebanking.bdo.com.ph】
+L19:     * 【1†BDO Trust】
+L20:     * 【2†BDO Securities】
+L21:     * 【3†Network Bank†www.personal.bdonetworkbank.com.ph】
+L22:   * Business
+L23:     * 【4†Cash Card†mycashcard.bdo.com.ph】
+L24:     * 【5†Integrated Disbursement Solutions†tbg.bdo.com.ph】
+L25:     * 【6†Business Online Banking】
+L26:     * 【7†Network Bank†www.business.bdonetworkbank.com.ph】
+L27: 
+L28: 【14†Image】
+L29:   * 【15†Branches】
+L30:     * 【16†Book a Visit】
+L31:     * 【17†Branch and ATM Locator】
+L32:     * 【18†Singapore】
+L33:     * 【19†Hong Kong】
+L34:   * 【20†Subsidiaries】
+L35:     * 【21†BDO Capital】
+L36:     * 【22†BDO Finance】
+L37:     * 【23†BDO Foundation】
+L38:     * 【24†BDO Insure】
+L39:     * 【25†BDO Life】
+L40:     * 【26†BDO Network Bank】
+L41:     * 【27†BDO Private Bank】
+L42:     * 【28†BDO Remit】
+L43:     * 【29†BDO Securities】
+L44:   * 【30†About BDO】
+L45:     *     * Corporate Profile
+L46:       * 【31†Corporate Profile Overview】
+L47:       * 【32†Annual Report】
+L48:       * 【33†Corporate Documents】
+L49:       * 【34†Awards & Recognition】
+L50:       * 【35†Shareholder Structure】
+L51:       * 【36†Organizational Structure】
+L52:     *     * Investor Relations
+L53:       * 【37†Investor Relations Overview】
+L54:       * 【38†Financials】
+L55:       * 【39†Presentations & Events】
+L56:       * 【40†Capital & Funding】
+L57:       * 【41†Share Information】
+L58:       * 【42†Frequently Asked Questions】
+L59:       * 【43†Contact Information】
+L60:     *     * Corporate Governance
+L61:       * 【44†Corporate Governance Overview】
+L62:       * 【45†Governance Structure】
+L63:       * 【46†Governance Manual】
+L64:       * 【47†Company Policies】
+L65:       * 【48†Governance Standards】
+L66:       * 【49†Enterprise Risk Management】
+L67:     *     * Sustainability
+L68:       * 【50†Sustainability Overview】
+L69:       * 【51†Sustainable Finance】
+L70:       * 【52†Sustainability Reporting】
+L71:       * 【53†News & Features】
+L72:       * 【54†ESG Awards】
+L73:     *     * All Disclosures
+L74:       * 【55†All Disclosures Overview】
+L75:       * 【56†Ownership】
+L76:       * 【57†Annual Stockholders' Meeting】
+L77:       * 【58†SEC Filings】
+L78:       * 【55†All Disclosures】
+
+
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_007_official_sections.txt SHA256: 930fd2713413a34d5b38ffc442bff4eb7c0ef4407de969303d938bf4785fec6f
+ATM Savings | Open an Account | BDO Unibank (https://www.bdo.com.ph/personal/accounts/savings/peso-savings/atm-savings)
+citeturn88view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn87view0","pattern":"Minimum Initial Deposit"}); Total lines: 1012
+L806: ## Why choose ATM Savings
+L807: 
+L808: 【390†Image: icons】 【390†Image: icons】 【390†Image: icons】
+L809: 
+L810: ###### Easy Access to Funds
+L811: 
+L812: Transact from over 1,200 branches and 5,800 BDO ATMs nationwide.
+L813: 
+L814: 【391†Image】 【391†Image】 【391†Image】
+L815: 
+L816: ###### Affordable Maintaining Balance
+L817: 
+L818: Open and maintain for as low as ₱2,000.
+L819: 
+L820: 【392†Image: icons】 【392†Image: icons】 【392†Image: icons】
+L821: 
+L822: ###### Cashless Shopping
+L823: 
+L824: Shop online and in stores worldwide with a debit card.
+L825: 
+L826: 
+L827: 
+L828: 【118†Learn more】 about the features and benefits of BDO Debit Card.
+L829: ## Features
+L830: 
+L831: Minimum Initial Deposit
+L832: 
+L833: ₱2,000
+L834: 
+L835: Minimum MADB Requirement ^{(1)}
+L836: 
+L837: ₱2,000
+L838: 
+L839: Minimum Balance to Earn Interest
+L840: 
+L841: ₱5,000
+L842: 
+L843: Gross Interest Rate Per Annum
+L844: 
+L845: 0.0625%
+L846: ## Fees and charges
+L847: 
+L848: Account Closure ^{(2)}
+L849: 
+L850:  ₱300
+L851: 
+L852: Falling Below Minimum Balance ^{(3)}
+L853: 
+L854: ₱300
+L855: 
+L856: Account Dormancy ^{(4)}
+L857: 
+L858: ₱30
+L859: 
+L860: Withholding Tax for Interest Earned
+L861: 
+L862: 20%
+L863: ^{(1) }MADB - Monthly Average Daily Balance
+L864: ^{(2) }Account Closure Fee will be collected if account is closed within 30 days from account opening.
+L865: ^{(3) }Falling Below Minimum Balance Fee will be collected if account falls below the required minimum MADB for two consecutive months.
+L866: ^{(4) }Account Dormancy Fee will be collected if account is dormant and falls below the minimum MADB.
+L867:   * A savings account is dormant if it has no client-initiated activity for two (2) years.
+L868:   * Collection will start five (5) years after the last client-initiated activity date.
+L869:   * The revised collection and dormancy fee is effective April 25, 2017.
+L870: ## Ways to open an account
+L871: 
+L872: 【393†Image】
+L873: 
+L874: 【394†Image: main-header】
+L875: 
+L876: Online
+L877: 
+L878: Open an account with just one valid ID.
+L879: 
+L880: 【119†Open an Account†www.applynow.bdo.com.ph】
+L881: 
+L882: 【393†Image】
+L883: 
+L884: 【395†Image: main-header】
+L885: 
+L886: Branch
+L887: 
+L888: Fill out and print the account opening forms before going to a BDO branch.
+L889: 
+L890: 【70†Download Forms】
+L891: 
+L892: Account opening process
+L893: ##### Online:
+L894: 
+L895: ✓
+L896: 
+L897: Step 1
+L898: 
+L899: Choose an account and fill out the forms.
+L900: 
+L901: Step 2
+L902: 
+L903: Prepare your requirements:
+L904: 
+L905:   * Valid ID with your photo and signature
+L906:   * Your selfie holding a valid ID with photo and signature
+L907: 
+L908: Step 3
+L909: 
+L910: Meet a BDO representative via Microsoft Teams video call for account opening evaluation.
+L911: 
+L912: Step 4
+L913: 
+L914: Fund your account within 7 days of approval to avoid account closure.
+L915: 
+L916: Funding options:
+L917:   * Cardless deposit at any BDO Cash Deposit or Universal Teller Machine
+L918:   * Deposit at any BDO branch. For applications outside of the Philippines, remit via BDO Remit offices or remittance partners.
+L919:   * Send money online.
+L920: ##### Branch:
+L921: 
+L922: ✓
+L923: 
+L924: Step 1
+L925: 
+L926: Fill out and print the account opening forms.
+L927: 
+L928: Step 2
+L929: 
+L930: Prepare the minimum initial deposit and valid ID.
+L931: 
+L932: Step 3
+L933: 
+L934: Visit the nearest BDO branch.
+L935: 
+L936: 【396†Image】 【397†Image】
+L937: 
+L938: Saved your account opening online?
+L939: 
+L940: Proceed with your application by entering your reference number.
+L941: 
+L942: Proceed with your application by entering your reference number.
+L943: 
+L944: 【10†Continue Now†www.applynow.bdo.com.ph】
+L945: #### Accepted IDs for account opening
+L946:   1. Passport (with English characters)
+L947:   2. Driver's License issued by LTO
+L948:   3. Professional Regulations Commission (PRC) ID
+L949:   4. Unified Multi-purpose ID (UMID)
+L950:   5. Social Security System (SSS) ID
+L951:   6. Philippine Identification System (PhilSys) ID
+L952:   7. School ID (for minors)
+L953:   8. NBI Clearance
+L954:   9. PNP Clearance with dry seal
+L955:   10. Philippine Postal ID
+L956:   11. Voter's ID
+L957:   12. Tax Identification Number (TIN) ID
+L958:   13. Barangay Certification with dry seal
+L959:   14. Government Service and Insurance System (GSIS) ID
+L960:   15. PhilHealth ID
+L961:   16. Senior Citizen ID
+L962:   17. Overseas Workers Welfare Administration (OWWA) ID
+L963:   18. Overseas Filipino Workers (OFW) ID
+L964:   19. Seaman's Book
+L965:   20. Government Office and GOCC ID (e.g. AFP, HDMF)
+L966:   21. Certification from the National Council for the Welfare of Disabled Persons (NCWDP)
+L967:   22. Person with Disability (PWD) ID issued by National Council on Disability Affairs (NCDA)
+L968:   23. DSWD Certification
+L969:   24. Integrated Bar of the Philippines (IBP) ID
+L970:   25. Company IDs issued by private entities registered with or supervised or regulated either by BSP, SEC or IC
+L971:   26. Maritime Industry Authority (MARINA) ID
+
+
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_007_official_sections.txt SHA256: 930fd2713413a34d5b38ffc442bff4eb7c0ef4407de969303d938bf4785fec6f
+
+ATM Savings | Open an Account | BDO Unibank (https://www.bdo.com.ph/personal/accounts/savings/peso-savings/atm-savings)
+citeturn88view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn87view0","pattern":"0.0625"}); Total lines: 1012
+L806: ## Why choose ATM Savings
+L807: 
+L808: 【390†Image: icons】 【390†Image: icons】 【390†Image: icons】
+L809: 
+L810: ###### Easy Access to Funds
+L811: 
+L812: Transact from over 1,200 branches and 5,800 BDO ATMs nationwide.
+L813: 
+L814: 【391†Image】 【391†Image】 【391†Image】
+L815: 
+L816: ###### Affordable Maintaining Balance
+L817: 
+L818: Open and maintain for as low as ₱2,000.
+L819: 
+L820: 【392†Image: icons】 【392†Image: icons】 【392†Image: icons】
+L821: 
+L822: ###### Cashless Shopping
+L823: 
+L824: Shop online and in stores worldwide with a debit card.
+L825: 
+L826: 
+L827: 
+L828: 【118†Learn more】 about the features and benefits of BDO Debit Card.
+L829: ## Features
+L830: 
+L831: Minimum Initial Deposit
+L832: 
+L833: ₱2,000
+L834: 
+L835: Minimum MADB Requirement ^{(1)}
+L836: 
+L837: ₱2,000
+L838: 
+L839: Minimum Balance to Earn Interest
+L840: 
+L841: ₱5,000
+L842: 
+L843: Gross Interest Rate Per Annum
+L844: 
+L845: 0.0625%
+L846: ## Fees and charges
+L847: 
+L848: Account Closure ^{(2)}
+L849: 
+L850:  ₱300
+L851: 
+L852: Falling Below Minimum Balance ^{(3)}
+L853: 
+L854: ₱300
+L855: 
+L856: Account Dormancy ^{(4)}
+L857: 
+L858: ₱30
+L859: 
+L860: Withholding Tax for Interest Earned
+L861: 
+L862: 20%
+L863: ^{(1) }MADB - Monthly Average Daily Balance
+L864: ^{(2) }Account Closure Fee will be collected if account is closed within 30 days from account opening.
+L865: ^{(3) }Falling Below Minimum Balance Fee will be collected if account falls below the required minimum MADB for two consecutive months.
+L866: ^{(4) }Account Dormancy Fee will be collected if account is dormant and falls below the minimum MADB.
+L867:   * A savings account is dormant if it has no client-initiated activity for two (2) years.
+L868:   * Collection will start five (5) years after the last client-initiated activity date.
+L869:   * The revised collection and dormancy fee is effective April 25, 2017.
+L870: ## Ways to open an account
+L871: 
+L872: 【393†Image】
+L873: 
+L874: 【394†Image: main-header】
+L875: 
+L876: Online
+L877: 
+L878: Open an account with just one valid ID.
+L879: 
+L880: 【119†Open an Account†www.applynow.bdo.com.ph】
+L881: 
+L882: 【393†Image】
+L883: 
+L884: 【395†Image: main-header】
+L885: 
+L886: Branch
+L887: 
+L888: Fill out and print the account opening forms before going to a BDO branch.
+L889: 
+L890: 【70†Download Forms】
+L891: 
+L892: Account opening process

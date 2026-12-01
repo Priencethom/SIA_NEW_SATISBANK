@@ -1,0 +1,27 @@
+﻿Start,End,Metric,Issuer_Columns,Status
+2,6,Revolving Interest Rate /Financial Charge,18,PASS
+7,19,Late Payment Charges,18,PASS
+20,23,Over-limit Fee,18,PASS
+24,26,Card Replacement Fee,18,PASS
+27,37,Foreign Exchange Conversion Fee,18,PASS
+38,60,Annual Membership Fee,18,PASS
+61,61,Joining Fee,18,PASS
+62,67,Cash Advance Fee,18,PASS
+68,77,Balance Transfer Fee,18,PASS
+78,81,Charge Slip Retrieval Fee,18,PASS
+82,85,Return Check Fee,18,PASS
+86,87,Billing Statement Reprint,18,PASS
+88,90,Cash Advance Over-the-Counter Fee,18,PASS
+91,94,Gambling and Gaming Fee,18,PASS
+95,99,Multiple Payment Fee,18,PASS
+100,109,Installment Pre-Termination Processing Fee,18,PASS
+110,117,Closed Card Account Service Fee,18,PASS
+118,131,Refund Fee,18,PASS
+132,147,Bank Certification Fee,18,PASS
+148,162,Overseas Card Delivery Fee,18,PASS
+199,209,Card Product/s,18,PASS
+210,246,Brief Description of Card Product/s,18,PASS
+247,268,Portfolio Action Product/s,18,PASS
+269,282,Interest Rate/s,18,PASS
+283,294,Rewrite Programs,18,PASS
+295,305,Interest Rate/s,18,PASS

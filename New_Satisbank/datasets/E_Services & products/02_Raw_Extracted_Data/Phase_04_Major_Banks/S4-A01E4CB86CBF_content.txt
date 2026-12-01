@@ -1,0 +1,204 @@
+C1: Credit Card Fees and Charges
+C2: Card membership fees
+C3: Incurred yearly or monthly after the first year of card ownership, upon the card's anniversary date, charged for the use of the card and the provision of its services.
+C4: Card type
+C5: Principal card
+C6: 1st supplementary card
+C7: 2nd to 6th supplementary card
+C8: BPI Signature Card
+C9: Php 5,500/year
+C10: Free for Life
+C11: Php 2,750/year
+C12: Robinsons Cashback Card
+C13: Php 2,500/year
+C14: Free for Life
+C15: Php 1,250/year
+C16: BPI Platinum Rewards Card
+C17: Php 4,000/year
+C18: Free for life
+C19: Php 2,000/year
+C20: BPI Gold Rewards Card
+C21: Php 2,250/year
+C22: Free for Life
+C23: Php 1,125/year
+C24: BPI Amore Cashback Card
+C25: Php 2,050/year
+C26: Free for Life
+C27: Php 1,025/year
+C28: BPI Rewards Card
+C29: Php 1,550/year
+C30: Free for Life
+C31: Php 775/year
+C32: Petron BPI Card
+C33: Php 1,550/year
+C34: Free for Life
+C35: Php 775/year
+C36: BPI Edge Card
+C37: Php 110/month
+C38: Free for Life
+C39: Php 55/month
+C40: BPI Family Credit Card
+C41: Php 1,350/year
+C42: Free for Life
+C43: Php 675/year
+C44: BPI Corporate Card
+C45: Php 1,700/year
+C46: Not applicable
+C47: Not applicable
+C48: BPI eCredit Card
+C49: Free
+C50: Free
+C51: Free
+C52: BPI Omni Card
+C53: Php 250/month
+C54: Free for Life
+C55: Php 125/month
+C56: BPI Free+ Card
+C57: Free
+C58: Free
+C59: Free
+C60: Interest rates and charges
+C61: Types of Fees & Charges
+C62: Description
+C63: Fee
+C64: Finance Charge or Nominal Interest Rate1
+C65: (Effective Interest Rate per month2)
+C66: A Cardholder has the option to pay the Total Amount Due, the Minimum Amount Due, or any amount in between. Finance Charges are incurred when Cardholder pays any amount less than, or does not pay on Payment Due Date, the Total Amount Due, applicable on regular purchases, billed monthly installment amortizations, fees, and interest charges, exclusive of those incurred during the current cycle.
+C67: BPI Signature Card, Robinsons Cashback Card, BPI Platinum Rewards Card, BPI Gold Rewards Card, BPI Amore Cashback Card, BPI Rewards Card, Petron BPI Card, BPI Edge Card, BPI Family Credit Card, BPI Corporate Card, BPI eCredit Card, BPI Omni Card
+C68: 3%
+C69: (2.73%)
+C70: BPI Free+
+C71: 2.5%
+C72: (2.25%)
+C73: Cash Advance Finance Charge or Nominal Interest Rate1
+C74: (Effective Interest Rate per month2)
+C75: Incurred when the Cardholder avails a Cash Advance transaction, applicable on the cash advance transaction amount and cash advance fees, accrued from transaction posting date until full payment date.
+C76: BPI Signature Card, Robinsons Cashback Card, BPI Platinum Rewards Card, BPI Gold Rewards Card, BPI Amore Cashback Card, BPI Rewards Card, Petron BPI Card, BPI Edge Card, BPI Family Credit Card, BPI Corporate Card, BPI eCredit Card, BPI Omni Card
+C77: 3%
+C78: (3.16%)
+C79: BPI Free+
+C80: 2.5%
+C81: (2.65%)
+C82: To understand how Finance Charges are computed, see
+C83: Sample Interest Calculations
+C84: .
+C85: 1
+C86: Finance Charge is the nominal rate computed by multiplying the applicable rate to the Average Daily Balance.
+C87: 2
+C88: Effective Interest Rate is the average monthly interest divided by the Average Principal Balance.
+C89: 3
+C90: Cash Advance Effective Interest Rate per month = Average Monthly Interest plus Cash Advance Fee of Php 200 divided by the Average Principal Balance.
+C91: Note: Cash Advance and Installments are not yet available for BPI Omni and BPI Free+ cards. Once these functionalities become available, BPI shall notify the Cardholder through any of the communication channels provided under Section 22 of the BPI Credit Card Terms & Conditions.
+C92: Installment-Related Fees
+C93: Types of Fees & Charges
+C94: Description
+C95: Fee
+C96: Installment Add-on Rate
+C97: Incurred upon approval of an installment, applied to the total loan principal amount or item price monthly for the loan's duration. The specific rate applied is dependent on the loan type, offer, and term availed.
+C98: Up to 1%
+C99: Special Installment Plan (SIP) Loan Service Fee
+C100: Incurred per approved S.I.P. Loan availment
+C101: Effective September 17, 2026, The S.I.P. Loans Service Fee will be adjusted as follows:
+C102: Php 700 for every Balance Transfer, Credit-to-Cash, and Balance Conversion availment above Php 50,000
+C103: Php 500 for every Balance Transfer, Credit-to-Cash, and Balance Conversion availments up to Php 50,000, all other S.I.P. Loans variants
+C104: Installment Pre-termination Fee
+C105: Billed upon processing of an installment pre-termination request.
+C106: Php 550 pre-termination fee plus 2% of the loan principal amount or item price if installment is pre-terminated before the first billing.
+C107: If pre-termination is done after the first billing, a processing fee of Php 550 plus applicable interest of the next monthly payment using the diminishing balance method will be charged.
+C108: Notes:
+C109: Installment-Related Fees are not applicable for BPI eCredit Card.
+C110: Installments are not yet available for BPI Omni and BPI Free+ cards. Once these functionalities become available, BPI shall notify the Cardholder through any of the communication channels provided under Section 22 of the BPI Credit Card Terms & Conditions.
+C111: Transaction fees
+C112: Types of Fees & Charges
+C113: Description
+C114: Fee
+C115: Cash Advance Fee*
+C116: Incurred per Cash Advance transaction
+C117: Php 200 flat fee per transaction
+C118: Foreign Transaction Service Fee
+C119: Incurred by transactions denominated in foreign currencies or originating from foreign merchants and/or acquirers
+C120: BPI Signature Card, Robinsons Cashback Card, BPI Platinum Rewards Card, BPI Gold Rewards Card, BPI Amore Cashback Card, BPI Rewards Card, Petron BPI Card, BPI Edge Card, BPI Family Credit Card, BPI Corporate Card, BPI eCredit Card, BPI Omni Card
+C121: 0.85% plus the Mastercard / Visa assessment fee of 1% shall apply to the converted amount of foreign-denominated transactions, using the foreign exchange rate of Mastercard / Visa at the time the transaction is posted.
+C122: The Mastercard / Visa assessment fee of 1% shall also apply to:
+C123: A. foreign currency transactions converted then billed in Philippine Peso at point-of-sale or;
+C124: B. transactions charged in Philippine Peso by a foreign acquirer at point-of-sale.
+C125: This fee applies whether the transaction is made in/outside the Philippines or online.
+C126: BPI Free+
+C127: 2% plus Visa assessment fee of 1 % shall apply to the converted amount of foreign-denominated transactions, using the foreign exchange rate of Visa at the time the transaction is posted.
+C128: Gaming Transaction Fee
+C129: Incurred by any gambling-related transaction
+C130: Php 500 or 3% of the gaming transaction, whichever is higher, shall be charged for every gaming transaction in casinos and/or online betting
+C131: PAYMAYA ADD MONEY RELOAD FEE**
+C132: Incurred per reloading transaction per day per cardholder
+C133: Php 150 will apply to reloading transactions amounting from Php 1,000 to less than Php 5,000.
+C134: Php 400 will apply to reloading transactions amounting from Php 5,000 to Php 10,000.
+C135: The fee will be posted within 60 banking days following the transaction date.
+C136: Note:
+C137: * Cash Advances are not yet available for BPI Omni and BPI Free+ cards. Once these functionalities become available, BPI shall notify the Cardholder through any of the communication channels provided under Section 22 of the BPI Credit Card Terms & Conditions.
+C138: ** Effective August 13, 2026, cardholders may reload their Maya E-Wallet once per day up to a maximum of Php 10,000 per day using their BPI Credit Card. Posting of the fee in the Statement of Account will be within 60 banking days. Reloading of Maya E-wallet is not available for BPI Free+ Card and Omni Card. Once these services become available, BPI will notify the Cardholder through any of the communication channels provided under Section 22 of the BPI Credit Cards Terms and Conditions, and relevant provisions of the BPI Credit Cards Terms and Conditions (as well as other applicable terms and conditions) relating to these functionalities shall apply.
+C139: Service fees
+C140: Types of Fees & Charges
+C141: Description
+C142: Fee
+C143: Card Replacement Fee
+C144: Incurred per replacement requested for lost, stolen or damaged cards
+C145: Php 400
+C146: Check Protect Fee
+C147: 2
+C148: Incurred per check funded by the BPI Credit Card limit, for Cardholders enrolled in BPI Deposit's Check Protect service
+C149: Php 1,200 or 2% of the funded check amount by the BPI Credit Card, whichever is higher
+C150: Statement of Account Fee
+C151: Incurred per requested printed copy of the BPI Credit Card Statement of Account
+C152: Php 200 per statement of account
+C153: Account Maintenance Fee
+C154: If the account is inactive/closed/cancelled with an overpayment, a monthly fee shall be billed, until the balance is zeroed out.
+C155: Php 200/month or the overpayment amount if less than Php 200, will be debited from:
+C156: A) Closed credit card accounts with overpayment for more than one (1) month from the date of termination / cancellation
+C157: B) Credit card accounts with overpayment with no activity for the past 12 months
+C158: Closed Account Maintenance Fee
+C159: If the account is inactive/closed/cancelled with an overpayment, a monthly fee shall be billed, until the balance is zeroed out.
+C160: Php 50/month will be charged to terminated/ cancelled card accounts with credit balances for more than one (1) month from the date of closing
+C161: Express Start Cancellation Fee
+C162: 1
+C163: Incurred if the first-issued BPI Credit Card enrolled under the Express Start program is cancelled before the first anniversary date, except if cancellation is due to non-delivery of such BPI Credit Card(s).
+C164: Php 1,500
+C165: 1
+C166: Express Start Cancellation Fee only applies to cardholders with accounts under deposit holdout. Terms and conditions apply.
+C167: 2
+C168: Check Protect Fee is not applicable for BPI Omni and BPI Free+ card since this is feature is not yet available for these two cards.
+C169: Minimum amount due
+C170: Important Reminder: Paying less than the total amount due will increase the amount of interest and other charges you pay and the time it takes to repay your balance.
+C171: The computation for the Minimum Amount Due shall be as follows:
+C172: If your Total Outstanding Balance (TOB) is:
+C173: Less than or equal to Php 850
+C174: Minimum Amount Due shall be equal to the TOB
+C175: More than Php 850
+C176: Compute 3.57% of the difference of the TOB and the sum of new retail purchase, new cash advance transactions, and adjustments posted during the statement month.
+C177: If the computed amount is:
+C178: Less than or equal to Php 850, then the Minimum Amount Due is Php 850 plus 100% of past due amounts, if any.
+C179: More than Php 850, then the Minimum Amount Due is equal to the computed amount plus 100% of past due amounts, if any.
+C180: Any amount past due forms part of the Minimum Amount Due and should be paid in full  for each card type.
+C181: Penalty fees
+C182: Types of Fees & Charges
+C183: Description
+C184: Fee
+C185: Late Payment Fee
+C186: Incurred if no payment is applied or payment applied to the BPI Credit Card is less than the Minimum Amount Due by the Payment Due Date
+C187: Php 850 or equivalent to the value of the unpaid minimum amount due, whichever is lower, will be charged per occurrence per card.
+C188: Returned Check Fee
+C189: Incurred for every dishonored check issued by the Cardholder in payment of his / her account
+C190: Php 100 for every dishonored check and additional 6% of the check amount
+C191: In case of default, cardholder shall pay the following in addition to penalty and charges:
+C192: Types of Fees & Charges
+C193: Description
+C194: Fee
+C195: Attorney's Fee
+C196: Incurred if the Cardholder's account is referred to a lawyer or to a collection agency
+C197: 25% of the amount due
+C198: Liquidated Damages
+C199: Incurred if the payment of the Cardholder's account is enforced through court action
+C200: 25% of the unpaid amount, plus litigation expenses and judicial costs
+C201: Updated as of July 2026
+C202: Related information
+C203: BPI Credit Card terms and conditions
+C204: SOA Important Reminders

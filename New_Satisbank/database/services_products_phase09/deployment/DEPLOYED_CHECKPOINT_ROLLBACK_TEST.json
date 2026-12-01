@@ -1,0 +1,7 @@
+{
+  "restored_exact_post_deployment_checkpoint": true,
+  "rollback_tested_only_in_isolated_database": true,
+  "all_original_data_and_schema_restored": true,
+  "rolled_back_run_id": 1,
+  "audit_history_retained": true
+}

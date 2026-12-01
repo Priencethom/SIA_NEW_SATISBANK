@@ -1,0 +1,30 @@
+[
+  {
+    "Claim_ID": "REC6-292F992329FD15F5",
+    "Reason": "Feed warehouse is a project/facility item, not a transaction fee."
+  },
+  {
+    "Claim_ID": "REC6-0A8045F7C2FCB8DA",
+    "Reason": "General loan purposes mention placement expenses, not a bank fee schedule."
+  },
+  {
+    "Claim_ID": "REC6-1D312A18B6536B6F",
+    "Reason": "Payment-channel description mentions biller/government fees, not a bank fee schedule."
+  },
+  {
+    "Claim_ID": "REC6-69618BE1C8FAD2C1",
+    "Reason": "Borrower/industry eligibility list misclassified as a processing fee."
+  },
+  {
+    "Claim_ID": "REC6-A0BE0E9ACAF826F2",
+    "Reason": "Permission to pre-terminate does not establish a fee or penalty."
+  },
+  {
+    "Claim_ID": "REC6-45B41704E9508B64",
+    "Reason": "Permission to pre-terminate does not establish a fee or penalty."
+  },
+  {
+    "Claim_ID": "REC6-E667167E27FFB83A",
+    "Reason": "Permission to pre-terminate does not establish a fee or penalty."
+  }
+]

@@ -1,0 +1,16 @@
+{% extends 'module_base.html' %}{% from 'module_parts.html' import comparison_form,financial,research_empty %}
+{% block content %}<div class="module-content"><section class="module-card"><h2>Choose bank identities</h2>{{ comparison_form(banks,selected) }}</section>
+<section class="module-card"><h2>Service explorer</h2>
+<form method="get">{% for bank in selected %}<input type="hidden" name="bank" value="{{ bank }}">{% endfor %}
+<label for="service">Service category</label><select name="service" id="service"><option value="">All categories</option>{% for category in categories %}<option value="{{ category.service_id }}" {% if category.service_id==selected_service %}selected{% endif %}>{{ category.service_name }}</option>{% endfor %}</select><button class="module-button">Explore</button></form>
+{% if selected_service %}{{ financial(offerings,'services') }}{% endif %}</section>
+{% if comparisons %}<div class="comparison-grid" style="--columns:{{ comparisons|length }}">
+{% for item in comparisons %}<article class="module-card"><h2><a href="{{ url_for('bankProfile',bank=item.bank_id) }}">{{ item.name }}</a></h2>
+<p>Operating status — {{ 'Verified eligible' if item.profile.identity else 'Unknown; current operation pending verification' }}</p>
+<p>Classification ? {{ item.profile.identity.bank_classification if item.profile.identity else 'Pending verification' }}</p>
+<p>{{ item.profile.details.description or 'Verified description unavailable.' }}</p>
+{% if item.profile.details.website %}<a href="{{ item.profile.details.website }}">Official website</a>{% endif %}
+<h3>Service quality, trust, digital banking and loyalty</h3>{{ research_empty() }}
+{% for kind in ['services','products','rates','fees'] %}<h3>{{ kind|title }}</h3>{{ financial(item[kind],kind) }}{% endfor %}
+</article>{% endfor %}</div>{% endif %}</div>{% endblock %}
+

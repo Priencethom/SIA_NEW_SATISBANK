@@ -1,0 +1,9 @@
+/* Registration-only layout: agreement text and legal links. */
+
+.agreement {
+    margin: 4px 0 25px;
+}
+
+.agreement a {
+    text-decoration: underline;
+}

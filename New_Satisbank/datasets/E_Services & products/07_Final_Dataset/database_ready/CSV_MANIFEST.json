@@ -1,0 +1,228 @@
+{
+  "Files": [
+    {
+      "Path": "datasets/07_Final_Dataset/database_ready/stage_payload.csv",
+      "Rows": 1943,
+      "SHA256": "04521ccf9eb52bd67254aca39af215da174492534ad401f2387a8e83bbbf4125",
+      "Columns": [
+        "record_key",
+        "entity_type",
+        "bank_id",
+        "product_id",
+        "source_key",
+        "evidence_locator",
+        "raw_payload"
+      ]
+    },
+    {
+      "Path": "datasets/07_Final_Dataset/database_ready/sb_source_files.csv",
+      "Rows": 222,
+      "SHA256": "c2b7c61505190f9433c367e78decc62c67789bee408156633af8eb20e05c1ca9",
+      "Columns": [
+        "source_file_id",
+        "source_file",
+        "source_sha256",
+        "source_kind",
+        "observed_at"
+      ]
+    },
+    {
+      "Path": "datasets/07_Final_Dataset/database_ready/sb_dataset_registry.csv",
+      "Rows": 1,
+      "SHA256": "658a480fc19605d1bf7a34a80aace13b7840d4f745b9c37ca386920073be800d",
+      "Columns": [
+        "dataset_id",
+        "source_path",
+        "source_sha256",
+        "readiness_status",
+        "data_class",
+        "expected_rows",
+        "manifest_sha256"
+      ]
+    },
+    {
+      "Path": "datasets/07_Final_Dataset/database_ready/sb_import_batches.csv",
+      "Rows": 1,
+      "SHA256": "e7dfaec56b30e007343e2b083267b488f1dec1f7fb4addc9d6c917768b8ba73f",
+      "Columns": [
+        "batch_id",
+        "dataset_id",
+        "readiness_status",
+        "data_class",
+        "target_layer",
+        "batch_status",
+        "idempotency_key",
+        "records_accepted",
+        "records_rejected",
+        "started_at",
+        "finished_at"
+      ]
+    },
+    {
+      "Path": "datasets/07_Final_Dataset/database_ready/sb_source_evidence.csv",
+      "Rows": 1943,
+      "SHA256": "66c7976fd2420d3c9c391bed1e14d0f26a2ab4bdb5f235ef0ac30d35275e899c",
+      "Columns": [
+        "evidence_id",
+        "source_file_id",
+        "source_row",
+        "source_url",
+        "subject_bank_id",
+        "evidence_scope",
+        "verification_status",
+        "evidence_summary",
+        "reviewed_by",
+        "verified_on",
+        "valid_until"
+      ]
+    },
+    {
+      "Path": "datasets/07_Final_Dataset/database_ready/sb_stage_records.csv",
+      "Rows": 1943,
+      "SHA256": "224e1a73c349c2d120dded25eacaa79b1d77fe12d587a8c83e292a8f9bbd7677",
+      "Columns": [
+        "stage_id",
+        "batch_id",
+        "dataset_id",
+        "target_layer",
+        "data_class",
+        "entity_type",
+        "source_file_id",
+        "source_file",
+        "source_row",
+        "source_sha256",
+        "record_key",
+        "raw_payload",
+        "verification_status",
+        "mapping_status",
+        "source_evidence_id"
+      ]
+    },
+    {
+      "Path": "datasets/07_Final_Dataset/database_ready/sb_stage_bank_evidence.csv",
+      "Rows": 49,
+      "SHA256": "b74f2a7022d8e288cf5278d1aba9a463cb38cea52c8b6073df383d328c4bba63",
+      "Columns": [
+        "stage_id",
+        "entity_type",
+        "bank_id",
+        "proposed_bank_id",
+        "source_operating_status",
+        "source_classification",
+        "raw_official_name"
+      ]
+    },
+    {
+      "Path": "datasets/07_Final_Dataset/database_ready/sb_stage_products.csv",
+      "Rows": 517,
+      "SHA256": "036c9f7de660274899d0f2b3a420bc28fbf66db04d3b7950ab36c0a80dff1752",
+      "Columns": [
+        "stage_id",
+        "entity_type",
+        "product_id",
+        "bank_id",
+        "product_name",
+        "service_id",
+        "raw_category",
+        "product_status_raw"
+      ]
+    },
+    {
+      "Path": "datasets/07_Final_Dataset/database_ready/sb_stage_rates.csv",
+      "Rows": 93,
+      "SHA256": "3097ef4985789ffca58e2ca15aa9d42615ba27dd2840bab1f98cd4986015eeee",
+      "Columns": [
+        "stage_id",
+        "entity_type",
+        "rate_id",
+        "bank_id",
+        "product_id",
+        "service_id",
+        "scope_type",
+        "product_mapping_status",
+        "currency",
+        "effective_date",
+        "expiration_date",
+        "disclosure_status",
+        "conditions_raw",
+        "published_rate_raw",
+        "rate_period",
+        "rate_unit",
+        "annual_rate",
+        "monthly_rate",
+        "minimum_rate",
+        "maximum_rate",
+        "rate_type_raw",
+        "tier_raw",
+        "minimum_deposit"
+      ]
+    },
+    {
+      "Path": "datasets/07_Final_Dataset/database_ready/sb_stage_fees.csv",
+      "Rows": 462,
+      "SHA256": "e9b97e7e17a3de0e9a1f8b3d57772aa1011e72c836a53e148c0af3f9f15b6ca4",
+      "Columns": [
+        "stage_id",
+        "entity_type",
+        "fee_id",
+        "bank_id",
+        "product_id",
+        "service_id",
+        "scope_type",
+        "product_mapping_status",
+        "currency",
+        "effective_date",
+        "expiration_date",
+        "disclosure_status",
+        "conditions_raw",
+        "fee_schedule_raw",
+        "fee_category_raw",
+        "fee_amount",
+        "maintaining_balance",
+        "initial_deposit",
+        "balance_to_earn_interest",
+        "frequency_raw"
+      ]
+    },
+    {
+      "Path": "datasets/07_Final_Dataset/database_ready/sb_stage_service_evidence.csv",
+      "Rows": 194,
+      "SHA256": "7a0a375aae72318a72e1c2d7645be5e722d60b58c5de26f5e69b7a91ca3d5a47",
+      "Columns": [
+        "stage_id",
+        "entity_type",
+        "bank_id",
+        "service_id",
+        "raw_service_category",
+        "availability",
+        "availability_basis",
+        "raw_availability"
+      ]
+    },
+    {
+      "Path": "datasets/07_Final_Dataset/database_ready/bank_identities_REFERENCE_ONLY.csv",
+      "Rows": 49,
+      "SHA256": "8bbdeecea53a428f4ea5f863206291c19e0e4c4cc1db2367e0cea74a8a4857c5",
+      "Columns": [
+        "bank_id",
+        "official_name",
+        "bank_classification"
+      ]
+    }
+  ],
+  "Load_Order": [
+    "sb_source_files",
+    "sb_dataset_registry",
+    "sb_import_batches",
+    "sb_source_evidence",
+    "sb_stage_records",
+    "sb_stage_bank_evidence",
+    "sb_stage_products",
+    "sb_stage_rates",
+    "sb_stage_fees",
+    "sb_stage_service_evidence"
+  ],
+  "Package_Local_IDs": true,
+  "NULL_Representation": "Empty CSV cell; convert to SQL NULL, not zero or empty numeric/date",
+  "Readiness": "STAGING ONLY; no live import performed"
+}

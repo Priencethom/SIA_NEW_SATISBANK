@@ -1,0 +1,152 @@
+[
+  {
+    "Check": "Protected input unchanged: datasets\\E_Services & products.xlsx",
+    "Status": "PASS",
+    "Details": "Original source/audit inputs retain exact bytes"
+  },
+  {
+    "Check": "Protected input unchanged: datasets\\06_Backup\\Phase_01_Audit\\B_Bank master & scope_REFERENCE_BACKUP.xlsx",
+    "Status": "PASS",
+    "Details": "Original source/audit inputs retain exact bytes"
+  },
+  {
+    "Check": "Protected input unchanged: datasets\\05_Validation_Reports\\Phase_02_BSP\\PHASE_02_BSP_DATA.xlsx",
+    "Status": "PASS",
+    "Details": "Original source/audit inputs retain exact bytes"
+  },
+  {
+    "Check": "Protected input unchanged: datasets\\05_Validation_Reports\\Phase_02_BSP\\PHASE_02_REPORT.md",
+    "Status": "PASS",
+    "Details": "Original source/audit inputs retain exact bytes"
+  },
+  {
+    "Check": "All core banks reviewed",
+    "Status": "PASS",
+    "Details": "18 rural + 2 cooperative; Producers remains supplemental thrift"
+  },
+  {
+    "Check": "Every bank initially without catalog",
+    "Status": "PASS",
+    "Details": "Priority established from original workbook, not assumed"
+  },
+  {
+    "Check": "Unique product IDs",
+    "Status": "PASS",
+    "Details": "One PRD ID per canonical bank/name key"
+  },
+  {
+    "Check": "No collision with original IDs",
+    "Status": "PASS",
+    "Details": "Existing PRD-0001 through PRD-0047 untouched"
+  },
+  {
+    "Check": "Stable ID registry",
+    "Status": "PASS",
+    "Details": "Reruns preserve allocated IDs"
+  },
+  {
+    "Check": "All product bank IDs canonical and in scope",
+    "Status": "PASS",
+    "Details": "No new bank identities or classification inferred"
+  },
+  {
+    "Check": "Unique canonical bank/name products",
+    "Status": "PASS",
+    "Details": "Exact repeats do not create products"
+  },
+  {
+    "Check": "Every claim has provenance",
+    "Status": "PASS",
+    "Details": "URL, preserved bytes, digest, date, locator and exact excerpt/context"
+  },
+  {
+    "Check": "Claim product links valid",
+    "Status": "PASS",
+    "Details": "No orphan product evidence"
+  },
+  {
+    "Check": "All claim source hashes match",
+    "Status": "PASS",
+    "Details": "Evidence resolves to immutable downloaded source bytes"
+  },
+  {
+    "Check": "All archived sources match manifest",
+    "Status": "PASS",
+    "Details": "No valid downloaded data overwritten"
+  },
+  {
+    "Check": "Unavailable statuses retained",
+    "Status": "PASS",
+    "Details": "Explicit Not Publicly Disclosed / Not Applicable, no invented null-as-zero"
+  },
+  {
+    "Check": "No product for directory-only five banks",
+    "Status": "PASS",
+    "Details": "Identity/regulatory listing alone does not generate a product"
+  },
+  {
+    "Check": "Producers remains thrift",
+    "Status": "PASS",
+    "Details": "User-named institution not reclassified rural"
+  },
+  {
+    "Check": "ICCB crop percentages not interest",
+    "Status": "PASS",
+    "Details": "Unlabeled/placeholder crop graphics not zero-rate financial facts"
+  },
+  {
+    "Check": "BDA and transfer exceptions held",
+    "Status": "PASS",
+    "Details": "No silent conflict reconciliation"
+  },
+  {
+    "Check": "No loan terms mislabeled on deposits",
+    "Status": "PASS",
+    "Details": "Deposit placement periods kept separately"
+  },
+  {
+    "Check": "Full bank requirement matrix",
+    "Status": "PASS",
+    "Details": "21 banks x 21 requested categories/fields = 441 rows"
+  },
+  {
+    "Check": "Mangaldan opening amount semantics",
+    "Status": "PASS",
+    "Details": "Eight source-labelled money fields; no ID/document text mistaken for amounts"
+  },
+  {
+    "Check": "Mangaldan salary documents",
+    "Status": "PASS",
+    "Details": "Actual borrower checklist retained"
+  },
+  {
+    "Check": "No invented Mangaldan car checklist",
+    "Status": "PASS",
+    "Details": "Borrower/Comaker empty headings are not a document list"
+  },
+  {
+    "Check": "Newsletter excluded from banking products",
+    "Status": "PASS",
+    "Details": "Newsletter archive is not a digital banking application; old reserved ID never reused"
+  },
+  {
+    "Check": "FCDU opening amount not ADB or rate",
+    "Status": "PASS",
+    "Details": "Opening US$100 distinct from US$200 interest-earning threshold and 0.05% rate"
+  },
+  {
+    "Check": "XLSX CRC",
+    "Status": "PASS",
+    "Details": "Saved workbook archive valid"
+  },
+  {
+    "Check": "Workbook data rows reconcile",
+    "Status": "PASS",
+    "Details": "Every sheet data row preserved"
+  },
+  {
+    "Check": "No spreadsheet formulas",
+    "Status": "PASS",
+    "Details": "Source strings stored literally, no formula injection"
+  }
+]

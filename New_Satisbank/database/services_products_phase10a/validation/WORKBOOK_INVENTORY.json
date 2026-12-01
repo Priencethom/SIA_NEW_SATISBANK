@@ -1,0 +1,107 @@
+[
+  {
+    "File": "PRIORITY_BANK_VERIFICATION.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "Priority18": 18,
+      "All49 Banks": 49,
+      "Research Log": 337
+    }
+  },
+  {
+    "File": "BANK_OPERATING_STATUS_REVIEW.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "All49 Operation": 49,
+      "Source Support": 7,
+      "Research Log": 337
+    }
+  },
+  {
+    "File": "BANK_CLASSIFICATION_CORRECTIONS.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "Four Proposals": 4,
+      "Current49 Registry": 49
+    }
+  },
+  {
+    "File": "PRODUCT_CATEGORY_MAPPING_REVIEW.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "All61 Decisions": 61,
+      "Canonical17 Categories": 17,
+      "Mapping Metrics": 6
+    }
+  },
+  {
+    "File": "MINIMUM_VIABLE_PRODUCT_DATASET.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "Selected59 Products": 59,
+      "Service35 Assertions": 35,
+      "Research Log": 337
+    }
+  },
+  {
+    "File": "ESSENTIAL_INTEREST_RATES.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "Rates31": 31,
+      "Financial Readiness": 2,
+      "Research Log": 337
+    }
+  },
+  {
+    "File": "ESSENTIAL_FEES_AND_BALANCES.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "Fees75": 75,
+      "Financial Readiness": 2,
+      "Research Log": 337
+    }
+  },
+  {
+    "File": "OPERATIONAL_BANK_CANDIDATES.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "Bank49 Candidates": 49,
+      "Profile49 Candidates": 49,
+      "Legacy13 Recovery": 13
+    }
+  },
+  {
+    "File": "OPERATIONAL_RELEASE_CANDIDATES.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "All298 Candidates": 298,
+      "Dependency Readiness": 6,
+      "Service35 Assertions": 35,
+      "Research Log": 337
+    }
+  },
+  {
+    "File": "CONSOLIDATED_HUMAN_REVIEW.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "Record Specific Review": 298,
+      "Bank Review Groups": 49,
+      "61 Category Decisions": 61,
+      "4 Class Corrections": 4,
+      "Research Log": 337
+    }
+  },
+  {
+    "File": "UPDATED_COMPLETENESS_REPORT.xlsx",
+    "Sheets": {
+      "Read Me": 8,
+      "Fixed Overall Profiles": 7,
+      "Targeted Field Population": 7,
+      "Bank Coverage": 7,
+      "Category Identity Mapping": 6,
+      "Source Support": 7,
+      "Human Conditional Readiness": 6,
+      "Financial Validity": 2
+    }
+  }
+]

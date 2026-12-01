@@ -1,0 +1,22 @@
+{
+  "datasets/E_Services & products.xlsx": {
+    "Bytes": 289681,
+    "SHA256": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347"
+  },
+  "datasets/06_Backup/Phase_01_Audit/B_Bank master & scope_REFERENCE_BACKUP.xlsx": {
+    "Bytes": 85051,
+    "SHA256": "92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541"
+  },
+  "datasets/03_Cleaned_Data/Phase_04_Major_Banks/PRODUCT_ID_REGISTRY.json": {
+    "Bytes": 29097,
+    "SHA256": "7bbb39b16e549a3de0d18319b119b648426a4f7e10c9bcd1db918678ab7a5e18"
+  },
+  "datasets/05_Validation_Reports/Phase_04_Major_Banks/PHASE_04_MAJOR_BANKS.xlsx": {
+    "Bytes": 848841,
+    "SHA256": "39139f1195b7bc313f5e6b162dae52288f7b557f3664824eb862b70f5c290355"
+  },
+  "datasets/05_Validation_Reports/Phase_04_Major_Banks/PHASE_04_REPORT.md": {
+    "Bytes": 14320,
+    "SHA256": "e65e02560c04c6e82e1d00446ddd6b5860311a49d4601265ffe3db6ead1391d6"
+  }
+}

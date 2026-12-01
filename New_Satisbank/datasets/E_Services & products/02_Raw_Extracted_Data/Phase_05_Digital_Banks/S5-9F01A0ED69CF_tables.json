@@ -1,0 +1,90 @@
+[
+  {
+    "Table": 1,
+    "Heading": "CASH-IN",
+    "Rows": [
+      [
+        "Over-the-counter channel",
+        "How to cash-in"
+      ],
+      [
+        "7-Eleven (CLIQQ)",
+        "Generate your payment code in the Tonik App, then pay in cash via the CLIQQ app or kiosk."
+      ],
+      [
+        "M Lhuillier, Cebuana Lhuillier, Palawan Express, or LBC",
+        "Generate your payment code in the Tonik App, visit your chosen branch before it expires, and complete the required payment form to pay in cash. Keep your receipt, luv!"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "CASH-IN",
+    "Rows": [
+      [
+        "Online channel",
+        "How to cash-in"
+      ],
+      [
+        "PESONet or InstaPay",
+        "Use your bank's app to send money directly to your Tonik Account using your account details."
+      ],
+      [
+        "Bank & e-wallet channels",
+        "Use the available channels in the Tonik App, powered by Xendit."
+      ],
+      [
+        "QRPh",
+        "In the Tonik App, go to Profile > My QR, save your QR, then scan it using your other bank or e-wallet app."
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": "CASH-OUT",
+    "Rows": [
+      [
+        "Options",
+        "How it works"
+      ],
+      [
+        "Transfer to Tonik",
+        "Send funds to another Tonik Account via the Tonik app."
+      ],
+      [
+        "Transfer to other banks",
+        "Send funds to your preferred bank account via the Tonik app."
+      ],
+      [
+        "Withdraw via ATM",
+        "Use your Tonik Debit Card at any nearby ATM."
+      ]
+    ]
+  },
+  {
+    "Table": 4,
+    "Heading": "Transaction Fees",
+    "Rows": [
+      [
+        "Channel",
+        "Cash-in",
+        "Cash-out"
+      ],
+      [
+        "InstaPay",
+        "varies depending on sending bank",
+        "PHP 8.00"
+      ],
+      [
+        "PESONet",
+        "varies depending on sending bank",
+        "PHP 8.00"
+      ],
+      [
+        "Mastercard ATMs (using Tonik Debit Card)",
+        "N/A",
+        "FREE*"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "Conflict_Group": "CF6-SECURITY-VERSIONS",
+    "Bank_ID": "SB-041",
+    "Product_ID": null,
+    "Attribute": "INTEREST_RATE",
+    "Record_IDs": "REC6-8C2E845F7B530482; REC6-E89CA962D0644E2D; REC6-87CAE6876075DABE; REC6-DFD999BAA177A5FE; REC6-75E51AF0F4D34C87; REC6-037B5B53E7525C42; REC6-1CFDDCD9E5A11A5B; REC6-A942C784FCBB48EC; REC6-12C86FFBB706ECB7; REC6-D43F528954A85A6E; REC6-41AC89A9A116E641; REC6-C619C396EFEF3196; REC6-3892A128EDDD0599; REC6-FC3D596100A3B18C; REC6-C88FEFF45492BC84; REC6-7B99D8E807A97C1D; REC6-F5283229A79B4879; REC6-700F41D7318820B8; REC6-E42B8C430F3B1F18; REC6-5FB0D10904CE0129; REC6-39BD57F6747ABC41; REC6-02055244708824E0; REC6-9E2952D5DBFAAE98; REC6-A6BD742AF9C0D279; REC6-08C0E917D0738E74; REC6-98F6BDD299B82F45; REC6-ACBD7949BE512043; REC6-97DF9496AE2D2B0F; REC6-88246356904143D8; REC6-0E1D2469BD4292B6; REC6-83421417354E808C; REC6-CCBB554496457008; REC6-1A2203941A61E8B9; REC6-75496E218C0C4B20; REC6-9B2816FEE810CA50; REC6-09A0C34BCC30AC28; REC6-81EFCB0F995947E8; REC6-04069D4B16840374; REC6-FDA3D2B5054FE721; REC6-FBC91E35D2FC11D4; REC6-7C9DD64323767E66; REC6-D003B0D1ACD8C765; REC6-40F0230184BBB061; REC6-5A693B25B7C48757; REC6-6B5409E67CCE156D; REC6-B270842B417D3432; REC6-545BA0BD5153DADA; REC6-CFD887E20EFE2A94; REC6-70631F02D82A17A0; REC6-A065272872418FF3; REC6-0908CE33FA42E79D; REC6-927B6612CB46A460; REC6-33990606B3B19A4F; REC6-63E5223DBB20E76A; REC6-4D13590E43D432CE; REC6-C76B3B126A4542C9; REC6-C771F613A86A26EA; REC6-292C86C1B8954A63; REC6-8CD76E7A53559DDD; REC6-18CAA6E934BE6287; REC6-EB37DE19D65BB11C; REC6-EE302E63F270C99D; REC6-8573A7201472892B; REC6-382A6243C3EF2E73; REC6-945B6B6D53594E35; REC6-15E52B74495AAAE6; REC6-AE22EAB31BE036FC; REC6-E5EEFEF044297325; REC6-3AE14296A6C10137; REC6-46640D8238F7794F; REC6-46A58CD0DD839393; REC6-20C52790D5F5DA70; REC6-13E543B68265E940; REC6-5720451DFCC4FA00; REC6-B2A9305209E0D37F; REC6-088BF6D409FC1C5D; REC6-D4DCD860D664951F; REC6-93F407B9EB74DBDE; REC6-29ED96B8FF395678; REC6-A926CD8E094F004C; REC6-7FE7B4EC0D6E1E42; REC6-1BB243EB06A1D01A; REC6-6B3721109C4BD522; REC6-80881487F5C26A6B; REC6-A3E27C050AE5FE04; REC6-09DB8853658ED5E8; REC6-3D6C5482634834AF; REC6-8EEDC9730629ACE1; REC6-280B5327836DA2C4; REC6-6F4AC977748B5178; REC6-241BE946E73D4545; REC6-2507373E74646DAA; REC6-A76B25E9BE9B5EC1; REC6-798EB0F7C895988B; REC6-FC650E0D9063E6A4; REC6-C57A9AD493FEF5B2; REC6-0D684E9001BBE2DA; REC6-64795E0ACA4C9884; REC6-B17464EAA9195C7A; REC6-B5B7247E6E2B84B3; REC6-951E4FCAF5C2E9EA; REC6-5A2C7F151D82EBD6; REC6-A9D98BB129871229; REC6-D346F90E035FDD92; REC6-E3C6AAE29934EE5E; REC6-A29B09BEFFE83604; REC6-9D7579EE8BF958D8; REC6-3F3C9016468C9263; REC6-C1306E19C197D927; REC6-74AA32529A59BFF0; REC6-B91D7A37F571BE39; REC6-AE9FADB3EEEC84F9; REC6-D1805074CE03BD89; REC6-494678279EF2931B; REC6-ECDC343D7FCB69E6; REC6-F0DE2BE1AD4E93D7; REC6-913C60D60224242E; REC6-C8B4B353C9E9396C; REC6-23C9039936EC3C67; REC6-AB299EA2212FB4E8; REC6-9E91B2B62D5C600F; REC6-1F56FCF2A5FB64D9",
+    "Values": "Original workbook + conflicting official page/search snapshots",
+    "Context": "PesoTD/SecureGoals, matched bank/product identities but effective dates absent",
+    "Status": "UNRESOLVED_UNDATED_SOURCE_VERSIONS",
+    "Decision": "Do not overwrite original values or choose a current quote"
+  },
+  {
+    "Conflict_Group": "CF6-DECLARED-B54C339520E8328B",
+    "Bank_ID": "SB-044",
+    "Product_ID": "PRD-0692",
+    "Attribute": "INTEREST_CREDITING",
+    "Record_IDs": "REC6-3DCC637F932A381D",
+    "Values": "[\"Public help says daily; account terms say first of month\"]",
+    "Context": "[\"SB-044\", \"PRD-0692\", \"INTEREST_CREDITING\", \"Interest crediting\"]",
+    "Status": "SOURCE_DECLARED_CONFLICT_RETAINED",
+    "Decision": "No authoritative effective-date resolution in collected evidence; retained/quarantined"
+  },
+  {
+    "Conflict_Group": "CF6-DECLARED-5145C8F73A0341BA",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0043",
+    "Attribute": "MAXIMUM_PLACEMENT",
+    "Record_IDs": "REC6-E688F9D0FE23E956",
+    "Values": "[\"Product page/calculator reachesPHP1M vs FAQPHP500k; five bookings; actual accepted ceiling unresolved\"]",
+    "Context": "[\"SB-049\", \"PRD-0043\", \"MAXIMUM_PLACEMENT\", \"Maximum placement\"]",
+    "Status": "SOURCE_DECLARED_CONFLICT_RETAINED",
+    "Decision": "No authoritative effective-date resolution in collected evidence; retained/quarantined"
+  },
+  {
+    "Conflict_Group": "CF6-DECLARED-752569791C7C2C00",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0044",
+    "Attribute": "MAXIMUM_PLACEMENT",
+    "Record_IDs": "REC6-B0A8B30005B65B3C",
+    "Values": "[\"Product page/calculator reachesPHP1M vs FAQPHP500k; five bookings; actual accepted ceiling unresolved\"]",
+    "Context": "[\"SB-049\", \"PRD-0044\", \"MAXIMUM_PLACEMENT\", \"Maximum placement\"]",
+    "Status": "SOURCE_DECLARED_CONFLICT_RETAINED",
+    "Decision": "No authoritative effective-date resolution in collected evidence; retained/quarantined"
+  },
+  {
+    "Conflict_Group": "CF6-DECLARED-18D542CE67D1FA95",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0033",
+    "Attribute": "INTEREST_RATE",
+    "Record_IDs": "REC6-3EA337F8C0540247; REC6-88AD549DA9501A41; REC6-2855DED3381C4568; REC6-3D8619564FFCC50C",
+    "Values": "[5.5, 6, 5.75, 5.5]",
+    "Context": "[\"SB-045\", \"PRD-0033\", \"INTEREST_RATE\", \"Interest Rate\"]",
+    "Status": "SOURCE_DECLARED_CONFLICT_RETAINED",
+    "Decision": "No authoritative effective-date resolution in collected evidence; retained/quarantined"
+  },
+  {
+    "Conflict_Group": "CF6-DECLARED-B3CEAAA4986F2318",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0032",
+    "Attribute": "INTEREST_RATE",
+    "Record_IDs": "REC6-FCC02EDDAB4BEFC7",
+    "Values": "[1]",
+    "Context": "[\"SB-045\", \"PRD-0032\", \"INTEREST_RATE\", \"Interest Rate\"]",
+    "Status": "SOURCE_DECLARED_CONFLICT_RETAINED",
+    "Decision": "No authoritative effective-date resolution in collected evidence; retained/quarantined"
+  },
+  {
+    "Conflict_Group": "CF6-DECLARED-13FD2487854AEABE",
+    "Bank_ID": "SB-045",
+    "Product_ID": "PRD-0032",
+    "Attribute": "FEE",
+    "Record_IDs": "REC6-7E872B344CC08431; REC6-D91DA31F93642843",
+    "Values": "[15, 10]",
+    "Context": "[\"SB-045\", \"PRD-0032\", \"FEE\", \"Outgoing InstaPay\"]",
+    "Status": "SOURCE_DECLARED_CONFLICT_RETAINED",
+    "Decision": "No authoritative effective-date resolution in collected evidence; retained/quarantined"
+  },
+  {
+    "Conflict_Group": "CF6-DECLARED-6A942B120AE55446",
+    "Bank_ID": "SB-046",
+    "Product_ID": "PRD-0701",
+    "Attribute": "FEE",
+    "Record_IDs": "REC6-615F577073C585AE",
+    "Values": "[15]",
+    "Context": "[\"SB-046\", \"PRD-0701\", \"FEE\", \"Outgoing InstaPay\"]",
+    "Status": "SOURCE_DECLARED_CONFLICT_RETAINED",
+    "Decision": "No authoritative effective-date resolution in collected evidence; retained/quarantined"
+  },
+  {
+    "Conflict_Group": "CF6-DECLARED-8440FCA55021E13C",
+    "Bank_ID": "SB-046",
+    "Product_ID": "PRD-0702",
+    "Attribute": "FEE",
+    "Record_IDs": "REC6-A13528C22734E421",
+    "Values": "[15]",
+    "Context": "[\"SB-046\", \"PRD-0702\", \"FEE\", \"Outgoing InstaPay\"]",
+    "Status": "SOURCE_DECLARED_CONFLICT_RETAINED",
+    "Decision": "No authoritative effective-date resolution in collected evidence; retained/quarantined"
+  },
+  {
+    "Conflict_Group": "CF6-DECLARED-D4FAEC53F21EA6A6",
+    "Bank_ID": "SB-048",
+    "Product_ID": "PRD-0709",
+    "Attribute": "FEE",
+    "Record_IDs": "REC6-43C934582BBD0B00",
+    "Values": "[10]",
+    "Context": "[\"SB-048\", \"PRD-0709\", \"FEE\", \"Processing cap\"]",
+    "Status": "SOURCE_DECLARED_CONFLICT_RETAINED",
+    "Decision": "No authoritative effective-date resolution in collected evidence; retained/quarantined"
+  },
+  {
+    "Conflict_Group": "CF6-DECLARED-C211004997EAF395",
+    "Bank_ID": "SB-049",
+    "Product_ID": "PRD-0042",
+    "Attribute": "FEE",
+    "Record_IDs": "REC6-D83837EEB188D1F6",
+    "Values": "[5]",
+    "Context": "[\"SB-049\", \"PRD-0042\", \"FEE\", \"Outgoing InstaPay\"]",
+    "Status": "SOURCE_DECLARED_CONFLICT_RETAINED",
+    "Decision": "No authoritative effective-date resolution in collected evidence; retained/quarantined"
+  }
+]

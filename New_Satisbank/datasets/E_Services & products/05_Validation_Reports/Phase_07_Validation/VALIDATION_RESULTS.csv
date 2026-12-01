@@ -1,0 +1,47 @@
+Test,Result,Detail
+Every Phase6record preserved,PASS,No dropped or fabricated input claims
+All original fields and values unchanged,PASS,"Phase7status is an additional field, not a monetary edit"
+Canonical49bank identities,PASS,No extra bank
+Four regulatory classification conflicts retained,PASS,No canonical reclassification silently applied
+Bankclass evidence dated honestly,PASS,Archived official evidence is not represented as a fresh HTTPsuccess
+ProductIDs unique,PASS,No duplicate IDs introduced
+All product-bank FKs valid,PASS,Parent identities preserved
+Every claim-bank-product FK valid,PASS,No cross-bank mapping
+No bank-scoped claim forced to product,PASS,Uncertain mappings unchanged
+No verified label from populated fields alone,PASS,All explicit support gates required
+Source line labels not numeric evidence,PASS,Printed extraction line numbers do not verify amounts/rates
+Rate numeric token boundaries respected,PASS,A shorter percentage cannot match inside a larger number
+Verified has official subject domain and archivehash,PASS,No generic URL-presence shortcut
+Verified bounded locators resolve,PASS,"File/page/table/JSONfield context, not merely a source pointer"
+Verified product identity evidence,PASS,Or legitimate regulator/bank-level scope
+Rate period explicitly supported for verified rates,PASS,No annualization from an unlabelled percentage
+No PDFmatrix auto-verification,PASS,Unresolved visual alignment remains review work
+Verified context digests reproduce,PASS,Actual bounded source contexts re-read and compared
+No unverified value automatically promoted,PASS,Conservative reassessment; other states not upgraded from shape/population
+Expired records remain historical,PASS,Explicit dates only
+Different disclosure states retained,PASS,Unavailable service conditions are separately reviewed
+No operational import approved,PASS,Research verification does not satisfy controlled operational approval
+Every prior issue cohort reassessed,PASS,Overlapping cohorts retained and counted separately
+Issue review keys unique,PASS,No duplicate review entry hides an outstanding item
+No blanket closure,PASS,Unresolved information explicitly remains unresolved
+Jumpstart variants supported,PASS,Different official headings/instruments/balances; no merge
+NewUNOeasygap not fabricated ID,PASS,Official FAQ discovery recorded as coverage gap
+All seven requirements profiled,PASS,D013 has separate category and named-detail profiles
+Completeness arithmetic: Service Availability,PASS,Explicit numerators/denominators; support and presence separate
+Completeness arithmetic: Loan Types,PASS,Explicit numerators/denominators; support and presence separate
+Completeness arithmetic: Product Catalog,PASS,Explicit numerators/denominators; support and presence separate
+Completeness arithmetic: Loan Product Details,PASS,Explicit numerators/denominators; support and presence separate
+Completeness arithmetic: Interest Rates,PASS,Explicit numerators/denominators; support and presence separate
+Completeness arithmetic: Source Provenance,PASS,Explicit numerators/denominators; support and presence separate
+Completeness arithmetic: Fees and Balances,PASS,Explicit numerators/denominators; support and presence separate
+Completeness arithmetic: Validation,PASS,Explicit numerators/denominators; support and presence separate
+Phase1baseline exactly reproduced,PASS,Same saved field profiles and substantive-cell classifier
+Original mapping denominators preserved,PASS,No new record-universe comparison disguised as fixed-cohort improvement
+Isolated logical database tests pass,PASS,SQLite in memory; not liveMySQL certification
+Database compatibility limitations explicit,PASS,No direct-import promise or invented validity/reviewer
+Fresh attempts and failures archived,PASS,46issue URLs plus2BSPrequests; HTTP200notverification
+All original input bytes preserved,PASS,2181 prior dataset/schema/public-reference files
+All UTF8CSV values round-trip,PASS,"No BOM, missing rows or lost values"
+Workbook ZIPintegrity,PASS,Readable XLSXpackage
+Every workbookcell matches JSON,PASS,Exact text/Unicode; numerical fractions within Excelfloatingpointprecision1e-14relative
+No executable formulas,PASS,Source values literal

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}SatisBank 2.0{% endblock %}</title>
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+
+    <!-- Shared component CSS -->
+     <link rel="stylesheet"
+      href="{{ url_for('static', filename='css/base.css') }}">
+      
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/components/_sidebar.css') }}">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/components/_header.css') }}">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css">
+
+
+
+    <!-- Unique CSS for each page -->
+    {% block page_css %}{% endblock %}
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/ui_shared.css') }}">
+    <script defer src="{{ url_for('static',filename='js/questionnaire.js') }}"></script>
+    <script defer src="{{ url_for('static',filename='js/ui_shared.js') }}"></script>
+</head>
+
+<body>
+
+    {% include "components/_sidebar.html" %}
+
+    <main class="main-content">
+
+        {% block page_header %}
+            {% set page_title = "SatisBank 2.0" %}
+            {% set page_description = "Welcome to the system." %}
+            {% include "components/_header.html" %}
+        {% endblock %}
+
+        {% if session.get('guest') %}<p role="status">You are browsing as a guest. <a href="{{ url_for('login') }}">Sign in</a> or <a href="{{ url_for('register') }}">create an account</a> to save banks and manage personal preferences.</p>{% endif %}
+        
+        {% if academic_demo %}<aside class="academic-data-notice" role="note"><strong>{{ academic_demo_label }}</strong><p>CS09 simulated ratings and feedback are separate from official bank information. Published products are source-supported; pending financial releases are not verified current offers. Approximate map pins are for academic demonstration.</p></aside>{% endif %}
+        {% block content %}{% endblock %}
+
+    </main>
+
+    {% include 'components/_toasts.html' %}
+    {% if request.endpoint in ['profile','recommendations'] %}{% include 'components/_preferences_dialog.html' %}{% endif %}
+</body>
+</html>

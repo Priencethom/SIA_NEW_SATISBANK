@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta http-equiv="Content-Security-Policy" content="
+      default-src 'self' https://www.google-analytics.com;
+     script-src 'self' 'unsafe-eval' 'unsafe-inline'  https://www.google-analytics.com/ https://tagmanager.google.com/ https://www.googletagmanager.com/;
+     style-src 'self' 'unsafe-inline' https://pro.fontawesome.com/ https://www.google-analytics.com https://tagmanager.google.com/ https://www.googletagmanager.com/ https://fonts.googleapis.com/;
+     img-src 'self' 'unsafe-inline' https://www.google-analytics.com https://ssl.gstatic.com/ data:;
+     font-src 'self' 'unsafe-inline' https://pro.fontawesome.com/ https://fonts.gstatic.com/ data:;" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malayan Savings Bank</title>
+<!-- MSB-CANONICAL: msb.com.ph is the authoritative copy of this page. This site stays active per the BSP TRISD letter 2025-12-18; the canonical only consolidates search ranking, it does not redirect users. -->
+<link rel="canonical" href="https://msb.com.ph/">
+<link rel="stylesheet" type="text/css" id="applicationStylesheet" href="Home.css"/>
+<link rel="stylesheet" type="text/css" href="./styles/bootstrap.css"/>
+<link rel="stylesheet" type="text/css" href="./styles/customstyle.css"/>
+<link rel="stylesheet" type="text/css" href="./styles/customstyle2.css"/>
+<link rel="stylesheet" type="text/css" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"/>
+<script id="applicationScript" type="text/javascript" src="Home.js"></script>
+
+<!-- <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css"> -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+<script type="text/javascript">
+	// window.onload = function () {
+    //     $("#myModal").modal('show');
+    // };
+
+	function showNpcSealDetails(){
+        $("#npcModal").modal('show');
+	}
+
+// Instantiate the Bootstrap carousel
+	$('.multi-item-carousel').carousel({
+	  interval: false
+	});
+
+	// for every slide in carousel, copy the next slide's item in the slide.
+	// Do the same for the next, next item.
+$('.multi-item-carousel .item').each(function(){
+	  var next = $(this).next();
+	  if (!next.length) {
+		next = $(this).siblings(':first');
+	  }
+	  next.children(':first-child').clone().appendTo($(this));
+
+	  if (next.next().length>0) {
+		next.next().children(':first-child').clone().appendTo($(this));
+	  } else {
+		$(this).siblings(':first').children(':first-child').clone().appendTo($(this));
+	  }
+	});
+
+</script>
+
+</head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2T7WXDY099"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-2T7WXDY099'); </script>
+<body >
+<!-- ADVISORY POPUP: System maintenance, Wed 11 Nov 2026, 10:00 AM-1:00 PM (InstaPay unavailable).
+     Self-contained (plain JS/CSS): the CSP meta above only allows scripts from 'self' and Google
+     Analytics, so jQuery/Bootstrap from the CDNs are blocked and a Bootstrap modal would not open.
+     Image is served locally because img-src does not allow imagedelivery.net.
+     Stops showing automatically after the maintenance window ends (ADVISORY_UNTIL). -->
+<style>
+	#msbAdvisory { position: fixed; inset: 0; z-index: 100000; display: none; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.65); padding: 16px; box-sizing: border-box; }
+	#msbAdvisory.is-open { display: flex; }
+	#msbAdvisory .msb-advisory-box { position: relative; flex: none; width: min(90vw, 85vh, 640px); transform-origin: center center; }
+	#msbAdvisory img { display: block; width: 100%; height: auto; border-radius: 8px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5); }
+	#msbAdvisory .msb-advisory-close { position: absolute; top: -14px; right: -14px; width: 36px; height: 36px; border-radius: 50%; border: 2px solid #fff; background: #0d2c6c; color: #fff; font-size: 22px; line-height: 30px; text-align: center; cursor: pointer; padding: 0; }
+	#msbAdvisory .msb-advisory-close:hover, #msbAdvisory .msb-advisory-close:focus { background: #f5c400; color: #0d2c6c; outline: none; }
+</style>
+<div id="msbAdvisory" role="dialog" aria-modal="true" aria-label="System Maintenance Advisory">
+	<div class="msb-advisory-box">
+		<button type="button" class="msb-advisory-close" aria-label="Close advisory">&times;</button>
+		<img src="./images/advisory/SystemMaintenance-20261111.png" width="1080" height="1080"
+			alt="System Maintenance Advisory: Malayan Savings Bank (MSB) will undergo scheduled system maintenance on Wednesday, November 11, 2026, from 10:00 AM to 1:00 PM. During this period, InstaPay services, including sending and receiving transactions, will be temporarily unavailable. We encourage our clients to plan and schedule their transactions accordingly to avoid any inconvenience.">
+	</div>
+</div>
+<script>
+(function () {
+	var ADVISORY_UNTIL = Date.parse("2026-11-11T13:00:00+08:00"); // end of maintenance window, Manila time
+	var SEEN_KEY = "msbAdvisorySeen-20261111";
+	if (Date.now() > ADVISORY_UNTIL) return;
+	try { if (sessionStorage.getItem(SEEN_KEY)) return; } catch (e) {}
+
+	var popup = document.getElementById("msbAdvisory");
+	var box = popup.querySelector(".msb-advisory-box");
+	var closeBtn = popup.querySelector(".msb-advisory-close");
+	var vv = window.visualViewport;
+
+	// This page is a fixed 1920px layout, so on phones the layout viewport is far wider than the
+	// screen and a plain fixed/inset:0 overlay centres itself off-screen. Pin the overlay to the
+	// area actually visible, and size the box in screen pixels regardless of the user's zoom.
+	function fit() {
+		if (!vv) return; // older browsers: the CSS defaults apply
+		var s = vv.scale || 1;
+		popup.style.left = vv.offsetLeft + "px";
+		popup.style.top = vv.offsetTop + "px";
+		popup.style.right = "auto";
+		popup.style.bottom = "auto";
+		popup.style.width = vv.width + "px";
+		popup.style.height = vv.height + "px";
+		box.style.width = Math.min(vv.width * s * 0.9, vv.height * s * 0.85, 640) + "px";
+		box.style.transform = "scale(" + (1 / s) + ")";
+	}
+
+	function close() {
+		popup.classList.remove("is-open");
+		document.removeEventListener("keydown", onKey);
+		if (vv) { vv.removeEventListener("resize", fit); vv.removeEventListener("scroll", fit); }
+		try { sessionStorage.setItem(SEEN_KEY, "1"); } catch (e) {}
+	}
+	function onKey(e) { if (e.key === "Escape" || e.key === "Esc") close(); }
+
+	closeBtn.addEventListener("click", close);
+	popup.addEventListener("click", function (e) { if (e.target === popup) close(); });
+	document.addEventListener("keydown", onKey);
+	if (vv) { vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit); }
+	fit();
+	popup.classList.add("is-open");
+	closeBtn.focus();
+})();
+</script>
+
+<div id="myModal" class="modal fade">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title"><b>Announcement</b></h3>
+                <button type="button" class="close" data-dismiss="modal" style="margin-top:-30px">
+					<span aria-hidden="true">&times;</span>
+				</button>
+            </div>
+            <div class="modal-body" style="height: 70vh;">
+                <!--<p>See our Holy Week Banking Hours below. Please note that our ATMs and MSB Mobile App are available 24/7. You may also contact <b>customercare@malayanbank.com.ph</b> anytime!</p> -->
+                <form>
+                    <div class="form-group" >
+                        <img class="center"  style="width:90%; height:60vh; margin:0 5% 0 5%" src=".\images\advisory\ServiceUnavailable.jpg" alt="Malayan Savings Bank Kaya Yan Tatak MSB" >
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="npcModal" class="modal fade" style="top: 0px !important;">
+	<div class="modal-dialog" style="width: 60% !important;">
+		<div class="modal-content">
+			<div class="modal-body">
+				<button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span></button>
+				<div style="text-align: center;">
+					<image src=".\npccertificate\MSBNPCSeal2025-2026.jpg" style="width: 75%;  height: 95%; margin-bottom: 10px; margin-top: 20px;"/>
+
+					<image src=".\npccertificate\NPCCertificateofRegistration2025-2026.PNG" style="width: -webkit-fill-available;  height: -webkit-fill-available; margin-bottom: 20px;"/>
+						<!-- <embed type="application/pdf" src=".\npccertificate\NPCCertificateofRegistration2025-2026.pdf#toolbar=0"
+						style="width: -webkit-fill-available;  height: -webkit-fill-available; margin-bottom: 20px;">
+						</embed>-->
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div id="Home_with_Banner_Slider_Prototype">
+	<div id="Main_banner" class="Main_banner">
+		<div id="myCarousel" class="carousel slide pause" data-ride="carousel">
+			<!-- Indicators -->
+			<ol class="carousel-indicators" hidden>
+			  <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+			  <li data-target="#myCarousel" data-slide-to="1"></li>
+			  <li data-target="#myCarousel" data-slide-to="2"></li>
+			  <li data-target="#myCarousel" data-slide-to="3"></li>
+			  <li data-target="#myCarousel" data-slide-to="4"></li>
+			</ol>
+
+			<!-- Wrapper for slides -->
+			<div class="carousel-inner">
+			  <div class="item active">
+				<img src="./images/banners/MSB-banner.png" alt="Malayan Savings Bank Kaya Yan Tatak MSB">
+				<button id="btn1" class="customButton button1BannerStyle" onclick="window.location.href='./About.html';">Read more &nbsp;<i class="fas fa-greater-than"></i></button>
+				<div class="carousel-caption">
+
+				</div>
+			  </div>
+
+			  <!-- <div class="item">
+				<img src="./images/banners/Malayan-Savings-Bank_Time-Deposit_MSB_WebBanner-2.jpg" alt="Time Deposit">
+				<button class="customButton2 button2BannerStyle" onclick="window.location.href='./Term_Deposit.html';">Learn more &nbsp;<i class="fas fa-greater-than"></i></button>
+				<div class="carousel-caption">
+				</div>
+			  </div> -->
+
+			  <div class="item">
+				<img src="./images/banners/Malayan-Savings-Bank_Motorcycle-Loan-WebBanner-3.jpg" alt="Motorcycle Loan">
+				<button class="customButton3 button3BannerStyle" onclick="window.location.href='./Motorcycle_Loan.html';">Learn more &nbsp;<i class="fas fa-greater-than"></i></button>
+				<div class="carousel-caption">
+				</div>
+			  </div>
+
+			  <div class="item">
+				<img src="./images/banners/Malayan-Savings-Bank-Kabuhayan-Saver-Account-MSB_WebBanner-4.jpg" alt="Kabuhayan Saver Account">
+				<button class="customButton4 button4BannerStyle" onclick="window.location.href='./Savings_and_Checking_Accounts.html';">Learn more &nbsp;<i class="fas fa-greater-than"></i></button>
+				<div class="carousel-caption">
+				</div>
+			  </div>
+
+			  <div class="item">
+				<img src="./images/banners/Malayan-Savings-Bank_Mobile-Banking-App-MSB_WebBanner-5.jpg" alt="Mobile Banking App">
+				<button class="customButton5 button5BannerStyle" onclick="window.location.href='./Mobile_Banking.html';">Download Now &nbsp;<i class="fas fa-greater-than"></i></button>
+				<div class="carousel-caption">
+				</div>
+			  </div>
+			</div>
+
+			<!-- Left and right controls -->
+			<a class="left carousel-control" href="#myCarousel" data-slide="prev">
+			  <span class="glyphicon glyphicon-chevron-left"></span>
+			  <span class="sr-only">Previous</span>
+			</a>
+			<a class="right carousel-control" href="#myCarousel" data-slide="next">
+			  <span class="glyphicon glyphicon-chevron-right"></span>
+			  <span class="sr-only">Next</span>
+			</a>
+		  </div>
+		<!-- <img id="Mask_Group_1" src="Mask_Group_1.png" srcset="Mask_Group_1.png 1x, Mask_Group_1@2x.png 2x">
+
+		</svg>
+		<svg class="Path_6" viewBox="1834.552 376 24.248 48.496">
+			<path id="Path_6" d="M 1834.552124023438 376 L 1858.800048828125 400.2479553222656 L 1834.552124023438 424.4959106445312">
+			</path>
+		</svg>
+		<svg class="Path_7" viewBox="0 0 24.248 48.496">
+			<path id="Path_7" d="M 0 0 L 24.2479248046875 24.24795532226562 L 0 48.49591064453125">
+			</path>
+		</svg> -->
+	</div>
+	<svg class="Path_17_eu" viewBox="0 0 1920 1399.508">
+		<linearGradient id="Path_17_eu" spreadMethod="pad" x1="0.5" x2="0.5" y1="0" y2="1">
+			<stop offset="0" stop-color="#f4e9d0" stop-opacity="1"></stop>
+			<stop offset="1" stop-color="#cef" stop-opacity="1"></stop>
+		</linearGradient>
+		<path id="Path_17_eu" d="M 0 0 L 1920 0 L 1920 1399.508178710938 L 0 1399.508178710938 L 0 0 Z">
+		</path>
+	</svg>
+	<div id="Group_178_ev">
+		<svg class="Rectangle">
+			<rect id="Rectangle" rx="27" ry="27" x="0" y="0" width="235.76" height="275.744">
+			</rect>
+		</svg>
+		<div id="LOANS">
+			<span>LOANS</span>
+		</div>
+		<img id="Loans_icon_ey" src="Loans_icon_ey.png" srcset="Loans_icon_ey.png 1x, Loans_icon_ey@2x.png 2x">
+
+		<div onclick="application.goToTargetView(event)" id="Arrow_-_Product_Overview_ez" class="Arrow___Product_Overview">
+			<svg class="Ellipse_8_e">
+				<ellipse id="Ellipse_8_e" class="btx_hover" rx="26.220157623291016" ry="26.220155715942383" cx="26.220157623291016" cy="26.220155715942383">
+				</ellipse>
+			</svg>
+			<svg class="Path_8_e" viewBox="1834.552 376 9.805 19.61">
+				<path id="Path_8_e" class="btx_hover2" d="M 1834.552368164062 375.9999694824219 L 1844.357421875 385.8051452636719 L 1834.552368164062 395.6102905273438">
+				</path>
+			</svg>
+		</div>
+	</div>
+	<div id="Group_154">
+		<div id="Group_153_faa">
+			<svg class="Savings_rectangle">
+				<rect id="Savings_rectangle" rx="27" ry="27" x="0" y="0" width="235.76" height="275.744">
+				</rect>
+			</svg>
+		</div>
+		<div id="SAVINGS_AND_CHECKING_ACCOUNTS_e">
+			<span>SAVINGS<br/>AND CHECKING<br/>ACCOUNTS</span>
+		</div>
+		<img id="Piggy_bank_icon_e" src="Piggy_bank_icon_e.png" srcset="Piggy_bank_icon_e.png 1x, Piggy_bank_icon_e@2x.png 2x">
+
+		<div onclick="application.goToTargetView(event)" id="Arrow_-_Product_Overview_e" class="Arrow___Product_Overview">
+			<svg class="Ellipse_8_faa">
+				<ellipse id="Ellipse_8_faa" class="btx_hover" rx="26.220157623291016" ry="26.220155715942383" cx="26.220157623291016" cy="26.220155715942383">
+				</ellipse>
+			</svg>
+			<svg class="Path_8_faa" viewBox="1834.552 376 9.805 19.61">
+				<path id="Path_8_faa" d="M 1834.552368164062 375.9999694824219 L 1844.357421875 385.8051452636719 L 1834.552368164062 395.6102905273438">
+				</path>
+			</svg>
+		</div>
+	</div>
+	<div id="Group_175">
+		<div id="Group_153_fab">
+			<svg class="High_interest_rectangle">
+				<rect id="High_interest_rectangle" rx="27" ry="27" x="0" y="0" width="235.76" height="275.744">
+				</rect>
+			</svg>
+		</div>
+		<div id="HIGH_INTEREST_ACCOUNTS">
+			<span>HIGH<br/>INTEREST<br/>ACCOUNTS</span>
+		</div>
+		<img id="High_interest_icon_fae" src="High_interest_icon_fae.png" srcset="High_interest_icon_fae.png 1x, High_interest_icon_fae@2x.png 2x">
+
+		<div onclick="application.goToTargetView(event)" id="Arrow_-_Product_Overview_faf" class="Arrow___Product_Overview">
+			<svg class="Ellipse_8_fag">
+				<ellipse id="Ellipse_8_fag"  class="btx_hover"rx="26.220157623291016" ry="26.220155715942383" cx="26.220157623291016" cy="26.220155715942383">
+				</ellipse>
+			</svg>
+			<svg class="Path_8_fah" viewBox="1834.552 376 9.805 19.61">
+				<path id="Path_8_fah" d="M 1834.552368164062 375.9999694824219 L 1844.357421875 385.8051452636719 L 1834.552368164062 395.6102905273438">
+				</path>
+			</svg>
+		</div>
+	</div>
+	<div id="Group_177">
+		<div id="Group_153_faj">
+			<svg class="Mobile_banking_rectangle_fak">
+				<rect id="Mobile_banking_rectangle_fak" rx="27" ry="27" x="0" y="0" width="235.76" height="275.744">
+				</rect>
+			</svg>
+		</div>
+		<div id="MOBILE_BANKING">
+			<span>MOBILE<br/>BANKING</span>
+		</div>
+		<img id="Mobile_banking_app_icon" src="Mobile_banking_app_icon.png" srcset="Mobile_banking_app_icon.png 1x, Mobile_banking_app_icon@2x.png 2x">
+
+		<div onclick="application.goToTargetView(event)" id="Arrow_-_Product_Overview_fan" class="Arrow___Product_Overview">
+			<svg class="Ellipse_8_fao">
+				<ellipse id="Ellipse_8_fao" class="btx_hover" rx="26.220157623291016" ry="26.220155715942383" cx="26.220157623291016" cy="26.220155715942383">
+				</ellipse>
+			</svg>
+			<svg class="Path_8_fap" viewBox="1834.552 376 9.805 19.61">
+				<path id="Path_8_fap" d="M 1834.552368164062 375.9999694824219 L 1844.357421875 385.8051452636719 L 1834.552368164062 395.6102905273438">
+				</path>
+			</svg>
+		</div>
+	</div>
+	<div id="Group_176">
+		<div id="Group_153_far">
+			<svg class="OTC_Rectangle">
+				<rect id="OTC_Rectangle" rx="27" ry="27" x="0" y="0" width="235.76" height="275.744">
+				</rect>
+			</svg>
+		</div>
+		<div id="OVER-THE-COUNTER_SERVICES_fat">
+			<span>OVER-THE-COUNTER</span><br/><span style="font-size:25px;">SERVICES</span>
+		</div>
+
+
+
+		<img id="Bank_icon_fau" src="Bank_icon_fau.png" srcset="Bank_icon_fau.png 1x, Bank_icon_fau@2x.png 2x">
+
+		<div onclick="application.goToTargetView(event)" id="Arrow_-_Product_Overview_fav" class="Arrow___Product_Overview">
+			<svg class="Ellipse_8_faw">
+				<ellipse id="Ellipse_8_faw" class="btx_hover" rx="26.220157623291016" ry="26.220155715942383" cx="26.220157623291016" cy="26.220155715942383">
+				</ellipse>
+			</svg>
+			<svg class="Path_8_fax" viewBox="1834.552 376 9.805 19.61">
+				<path id="Path_8_fax" d="M 1834.552368164062 375.9999694824219 L 1844.357421875 385.8051452636719 L 1834.552368164062 395.6102905273438">
+				</path>
+			</svg>
+		</div>
+	</div>
+	<!-- ******************************************************************************************************** -->
+	<div id="Group_179">
+		<div id="Group_153_rjg">
+			<svg class="Online_banking_rectangle">
+				<rect id="Online_banking_rectangle" rx="27" ry="27" x="0" y="0" width="235.76" height="275.744">
+				</rect>
+			</svg>
+		</div>
+		<div id="ONLINE_BANKING">
+			<span>ONLINE<br/>BANKING</span>
+		</div>
+		<img id="Online_banking_app_icon" src="Online_banking_app_icon.png" srcset="Online_banking_app_icon.png 1x, Online_banking_app_icon@2x.png 2x">
+
+		<div onclick="window.location.href='https://personal.malayanbank.com/rib'" id="Arrow_-_Product_Overview_rjg" class="Arrow___Product_Overview">
+			<svg class="Ellipse_8_rjg">
+				<ellipse id="Ellipse_8_rjg" class="btx_hover" rx="26.220157623291016" ry="26.220155715942383" cx="26.220157623291016" cy="26.220155715942383">
+				</ellipse>
+			</svg>
+			<svg class="Path_8_rjg" viewBox="1834.552 376 9.805 19.61">
+				<path id="Path_8_rjg" d="M 1834.552368164062 375.9999694824219 L 1844.357421875 385.8051452636719 L 1834.552368164062 395.6102905273438">
+				</path>
+			</svg>
+		</div>
+	</div>
+	<!-- ******************************************************************************************************** -->
+	<div id="Forex_fay">
+
+
+		<svg class="Rectangle_88_faz">
+			<rect id="Rectangle_88_faz" rx="27" ry="27" x="0" y="0" width="492" height="664.083">
+			</rect>
+		</svg>
+
+		<img id="Foreign_Exchange_fa" src="Foreign_Exchange_fa.png" srcset="Foreign_Exchange_fa.png 1x, Foreign_Exchange_fa@2x.png 2x">
+
+		<div id="FOREIGN_EXCHANGE_RATES">
+			<span>FOREIGN EXCHANGE RATES</span>
+		</div>
+
+
+
+		<div id="As_of_September_24_2021">
+			<!-- <span>As of </span> <span id="spanDt"> </span> -->
+			<span>As of Monday, July 20, 2026</span>
+		</div>
+		<div id="Buying__Selling">
+			<span>(Buying | Selling)</span>
+		</div>
+
+		<!-- IMPORTANT ! This is what you need to edit! -->
+
+		<div id="Group_163">
+			<div id="n_005_5055">
+				<span style="font-weight: bold;">BUY: &nbsp;&nbsp;61.50 <br/>SELL: 61.90 </span>
+			</div>
+			<img id="United_States_of_America_flag" src="United_States_of_America_flag.png" srcset="United_States_of_America_flag.png 1x, United_States_of_America_flag@2x.png 2x">
+		</div>
+		<!-- END OF EDIT! Do not edit after this line -->
+
+
+		<div id="Group_184" >
+			<h2 style="font-weight: bold;" hidden>1 USD = 50.1166 PHP</h2>
+			<div id="n_2191_66550"hidden>
+				<span>6.2191<br/>6.6550</span>
+			</div>
+			<img hidden id="Hongkong_flag" src="Hongkong_flag.png" srcset="Hongkong_flag.png 1x, Hongkong_flag@2x.png 2x">
+
+		</div>
+		<div id="Group_180" hidden>
+			<div id="n_67327_607006">
+				<span>56.7327<br/>60.7006</span>
+			</div>
+			<img id="European_flag" src="European_flag.png" srcset="European_flag.png 1x, European_flag@2x.png 2x">
+
+		</div>
+		<div id="Group_183" hidden>
+			<div id="n_51667_376307">
+				<span>35.1667<br/>37.6307</span>
+			</div>
+			<img id="Australia_flag" src="Australia_flag.png" srcset="Australia_flag.png 1x, Australia_flag@2x.png 2x">
+
+		</div>
+		<div id="Group_181" hidden>
+			<div id="n_4403_04712">
+				<span>0.4403<br/>0.4712</span>
+			</div>
+			<img id="Japan_flag" src="Japan_flag.png" srcset="Japan_flag.png 1x, Japan_flag@2x.png 2x">
+
+		</div>
+		<div id="Group_182" hidden>
+			<div id="n_51667_376307_fbk">
+				<span>35.1667<br/>37.6307</span>
+			</div>
+			<img id="Singapore_flag" src="Singapore_flag.png" srcset="Singapore_flag.png 1x, Singapore_flag@2x.png 2x">
+
+		</div>
+	</div>
+	<div id="Follow_us_MalayanSavingsBank">
+		<span>Follow us</span><span style="font-style:normal;font-weight:bold;"> @MalayanSavingsBank</span>
+	</div>
+	<svg class="Path_14_fbn" viewBox="1834.553 398.269 4 4">
+		<path id="Path_14_fbn" d="M 1834.552612304688 398.2694091796875">
+		</path>
+	</svg>
+	<div id="Footer_fbo" class="Footer">
+		<svg class="Rectangle_75_fbq">
+			<linearGradient id="Rectangle_75_fbq" spreadMethod="pad" x1="1" x2="0" y1="0.5" y2="0.5">
+				<stop offset="0" stop-color="#0592c9" stop-opacity="1"></stop>
+				<stop offset="1" stop-color="#013163" stop-opacity="1"></stop>
+			</linearGradient>
+			<rect id="Rectangle_75_fbq" rx="0" ry="0" x="0" y="0" width="1920" height="98">
+			</rect>
+		</svg>
+		<svg class="Rectangle_76_fbr">
+			<rect id="Rectangle_76_fbr" rx="0" ry="0" x="0" y="0" width="1920" height="327">
+			</rect>
+		</svg>
+
+		<a href="./Careers.html">
+		<div id="Careers_fbs">
+			<span>Careers</span>
+		</div>
+		</a>
+
+		<a href="./Latest_News_and_Updates.html">
+		<div id="Latest_News_fbt">
+			<span>Latest News</span>
+		</div>
+		</a>
+
+		<a href="./FAQs.html">
+		<div id="FAQs_fbu">
+			<span>FAQs</span>
+		</div>
+		</a>
+		<div id="photo-container-footer">
+			<img id="pdic_logo" src="pdic.png" srcset="pdic.png 1x, pdic@2x.png 2x" alt="Photo 1">
+			<img id="Malayan_Savings_Bank_logo_footer" src="Malayan_Savings_Bank_logo_fc.png"  alt="Photo 2">
+			<a href="#" onclick="showNpcSealDetails(); return false;" target="modal"> <img id="npc_seal" src="npc_seal.png"> </a>
+		</div>
+		<div id="Deposits_are_insured_by_PDIC_u_fbv">
+			<span>
+				Malayan Savings Bank (MSB) is regulated by the Bangko Sentral ng Pilipinas (BSP).
+				<br/><a href="http://www.bsp.gov.ph" target="blank">www.bsp.gov.ph</a> / <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="7e1d11100d0b131b0c1f18181f170c0d3e1c0d0e50191108500e16">[email&#160;protected]</a>
+				<br/>Deposits are insured by PDIC up to P1 Million per depositor.
+				<br/><br/>MSB is a proud member of <img src="logo_bancnet.png" style="width: 100px !important; height: 20px !important;" />
+				<br/><br/>For more information, please contact our Customer Care Hotline at (02) 8841-7800
+				<br/>loc. 1153 / (02) 8815-9876 or send an email to <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f99a8c8a8d96949c8b9a988b9cb9949895988098979b989792d79a9694d78991">[email&#160;protected]</a>
+				<br/>For ATM related concern, you may contact our ATM Center 24/7 Hotline at(02)
+				<br/>8893-4283
+				<br/><br/>Copyright 2025. Malayan Savings Bank. All rights reserved.
+				<!--<br/>BSP Webchat – </span>>-->
+				<!--<span>BSP Facebook – -->
+				<br/><br/>
+			</span>
+			<!--<a href="https://www.facebook.com/BangkoSentralngPilipinas/" target="blank">https://www.facebook.com/BangkoSentralngPilipinas/</a>-->
+		</div>
+		<!--<div id="n_2_8841_7800_customercaremala_fbw">
+			<span>(02) 8841 7800 loc. 1153<br/>customercare@malayanbank.com.ph</span>
+		</div>-->
+
+		<div id="Social_Media_Footer">
+			<br/><br/><br/>FOLLOW US
+			<a href="https://www.facebook.com/MalayanSavingsBank/" target="blank"><img id="Facebook_icon_fbx" src="Facebook_icon_fbx.png" srcset="Facebook_icon_fbx.png 1x, Facebook_icon_fbx@2x.png 2x"></a>
+			<a href="https://www.instagram.com/malayansavingsbank/" target="blank"><img id="Instagram_icon_fby" src="Instagram_icon_fby.png" srcset="Instagram_icon_fby.png 1x, Instagram_icon_fby@2x.png 2x">
+			</a>
+
+
+			<a href="https://apps.apple.com/ph/app/msb-app/id6757067971" target="blank">
+				<img id="Apple_app_store-icon_fbz" src="Apple_app_store-icon_fbz.png" srcset="Apple_app_store-icon_fbz.png 1x, Apple_app_store-icon_fbz@2x.png 2x">
+				</a>
+
+			<a href="https://play.google.com/store/apps/details?id=ph.com.msb.app" target="blank">
+				<img id="Google_play-icon_fb" src="Google_play-icon_fb.png" srcset="Google_play-icon_fb.png 1x, Google_play-icon_fb@2x.png 2x">
+			</a>
+			<!--<img id="Phone_icon_fb" src="Phone_icon_fb.png" srcset="Phone_icon_fb.png 1x, Phone_icon_fb@2x.png 2x">-->
+		</div>
+
+		<!-- <a href="./Privacy_Policy.html"> -->
+		<div id="Privacy_Policy_fb">
+			<div class="dropup">
+				<button class="dropbtn">Privacy Policy</button>
+				<div class="dropup-content">
+				  <a href="./Privacy_Policy.html">MSB Privacy Policy</a>
+				  <a href="#" onclick="showNpcSealDetails(); return false;">NPC Registration</a>
+				</div>
+			  </div>
+		</div>
+		<!-- </a> -->
+
+		<a href="./About.html">
+		<div id="About_Us_fb">
+			<span>About Us</span>
+		</div>
+		</a>
+
+	</div>
+	<div id="Group_174">
+		<div id="Group_153_fb">
+			<svg class="Term_Deposit_Rectangle">
+				<rect id="Term_Deposit_Rectangle" rx="27" ry="27" x="0" y="0" width="235.76" height="275.744">
+				</rect>
+			</svg>
+		</div>
+		<div id="TERM_DEPOSIT_ACCOUNTS_fb">
+			<span>TERM DEPOSIT<br/>ACCOUNTS</span>
+		</div>
+		<img id="Term_deposit_icon" src="Term_deposit_icon.png" srcset="Term_deposit_icon.png 1x, Term_deposit_icon@2x.png 2x">
+
+		<div onclick="application.goToTargetView(event)" id="Arrow_-_Product_Overview_fb" class="Arrow___Product_Overview">
+			<svg class="Ellipse_8_fca">
+				<ellipse id="Ellipse_8_fca"class="btx_hover" rx="26.220157623291016" ry="26.220155715942383" cx="26.220157623291016" cy="26.220155715942383">
+				</ellipse>
+			</svg>
+			<svg class="Path_8_fcb" viewBox="1834.552 376 9.805 19.61">
+				<path id="Path_8_fcb" d="M 1834.552368164062 375.9999694824219 L 1844.357421875 385.8051452636719 L 1834.552368164062 395.6102905273438">
+				</path>
+			</svg>
+		</div>
+	</div>
+	<div id="Malayan_Savings_Bank_Advisory_" style="overflow: visible !important;">
+		<div id="">
+
+			<div id="myCarousel2" class="carousel slide" data-ride="carousel" data-interval="9000">
+			<!-- <div id="myCarousel2" class="" data-ride=""> -->
+				<!-- Indicators -->
+
+				<!-- Wrapper for slides -->
+				<div class="carousel-inner" style="height: 664.082px !important;">
+
+					<div class="item active">
+						<img src="./images/advisory/FB_IMG_1714110892048.jpg" alt="Advisory 0">
+						<div class="carousel-caption">
+						</div>
+					</div>
+
+					<div class="item">
+						<img src="./images/advisory/AdvisoryBanner-1.png" alt="Advisory 1">
+						<div class="carousel-caption">
+						</div>
+					</div>
+
+
+
+				  <div class="item">
+					<!-- <img src="./images/advisory/announcement1.mp4" alt="Advisory 3" style="width: 100%;
+					height: 666px;
+					margin-left: -8px;"> -->
+                    <video id="video" muted autoplay="autoplay" preload="auto" style="width: 100%;
+					height: 666px;
+					margin-left: -8px;">
+                       <source src="./images/advisory/announcement1.mp4" type="video/mp4"></source>
+                    </video>
+					<div class="carousel-caption">
+					</div>
+				  </div>
+
+				  <div class="item">
+					<!-- <img src="./images/advisory/announcement2.mp4" alt="Advisory 3" style="width: 100%;
+					height: 666px;
+					margin-left: -8px;"> -->
+                    <video id="video2"muted autoplay="autoplay" preload="auto" style="width: 100%;
+					height: 666px;
+					margin-left: -8px;">
+                       <source src="./images/advisory/announcement2.mp4" type="video/mp4"></source>
+                    </video>
+					<div class="carousel-caption">
+					</div>
+				  </div>
+
+				  <!--<div class="item">
+					<img src="./images/advisory/FB Post.png" alt="Advisory 4" style="width: 100%;
+					height: 666px;
+					margin-left: -8px;">
+					<div class="carousel-caption">
+					</div>
+				  </div>-->
+				</div>
+
+				<!-- Left and right controls -->
+				<a class="left carousel-control" href="#myCarousel2" data-slide="prev" >
+				  <span class="glyphicon glyphicon-chevron-left"></span>
+				  <span class="sr-only">Previous</span>
+				</a>
+				<a class="right carousel-control" href="#myCarousel2" data-slide="next" >
+				  <span class="glyphicon glyphicon-chevron-right"></span>
+				  <span class="sr-only">Next</span>
+				</a>
+			  </div>
+		</div>
+		<!-- <svg class="Path_12" viewBox="1834.552 376 18.35 36.7">
+			<path id="Path_12" d="M 1834.552124023438 376 L 1852.902221679688 394.3501281738281 L 1834.552124023438 412.7002868652344">
+			</path>
+		</svg>
+		<svg class="Path_13" viewBox="0 0 18.35 36.7">
+			<path id="Path_13" d="M 0 0 L 18.35013771057129 18.35014152526855 L 0 36.70028305053711">
+			</path>
+		</svg> -->
+	</div>
+	<div id="Group_612" class="wrapper2">
+	    <div class="row" style="width:1920px;">
+			<div class="col-md-12">
+			  <div class="carousel slide multi-item-carousel" id="myCarousel3" data-ride="carousel" data-interval="9000">
+			      <div class="carousel-inner" style="height:360px;">
+					  <div class="item active">
+						<div class="row">
+						    <div class="col-xs-2">
+							</div>
+							<div class="col-xs-2">
+								<a href="https://www.instagram.com/p/CUH8RxIh5il/" target="blank">
+								<!-- <img id="Instagram_post-sample-1" src="Instagram_post-sample-1.png" srcset="Instagram_post-sample-1.png 1x, Instagram_post-sample-1@2x.png 2x" class="img-responsive"> -->
+								 <img id="Instagram_post-sample-1" src="./images/instagram/MSB5.png" class="img-responsive">
+
+								<!--<svg class="Rectangle_157">
+									<rect id="Rectangle_157" rx="0" ry="0" x="0" y="0" width="358" height="358">
+									</rect>
+								</svg>-->
+								</a>
+							</div>
+						    <div class="col-xs-1">
+							</div>
+							<div class="col-xs-2">
+								<a href="https://www.instagram.com/p/CTeJSagLoFh/" target="blank">
+
+									<img id="Instagram_post-sample-2" src="./images/instagram/MSB6.png"  class="img-responsive">
+
+									<!--<svg class="Rectangle_158">
+										<rect id="Rectangle_158" rx="0" ry="0" x="0" y="0" width="358" height="358">
+										</rect>
+									</svg>-->
+								</a>
+							</div>
+						    <div class="col-xs-1">
+							</div>
+							<div class="col-xs-2">
+								<a href="https://www.instagram.com/p/CUAJ-KEh4IS/" target="blank">
+									<img id="Instagram_post-sample-3" src="./images/instagram/MSB7.png" class="img-responsive">
+
+								<!--<svg class="Path_65" viewBox="0 0 358 358">
+									<path id="Path_65" d="M 0 0 L 358 0 L 358 358 L 0 358 L 0 0 Z">
+									</path>
+								</svg>-->
+								</a>
+							</div>
+						    <div class="col-xs-2">
+							</div>
+						</div>
+					  </div>
+					  <div class="item">
+						<div class="row">
+						    <div class="col-xs-2">
+							</div>
+						    <div class="col-xs-2">
+								<a href="https://www.instagram.com/p/CT9htjjFZRF/" target="blank">
+									<img id="Instagram_post-sample-4" src="Instagram_post-sample-4.png" srcset="Instagram_post-sample-4.png 1x, Instagram_post-sample-4@2x.png 2x">
+
+								<!--<svg class="Rectangle_159">
+									<rect id="Rectangle_159" rx="0" ry="0" x="0" y="0" width="358" height="358">
+									</rect>
+								</svg>-->
+								</a>
+							</div>
+						    <div class="col-xs-1">
+							</div>
+						    <div class="col-xs-2">
+								<a href="https://www.instagram.com/p/CUv5gvpDLbx/" target="blank">
+									<img id="Malayan_Savings_Bank_Autoloan" src="Malayan_Savings_Bank_Autoloan.jpg" srcset="Malayan_Savings_Bank_Autoloan.jpg 1x, Malayan_Savings_Bank_Autoloan.jpg 2x"  style="height: 358px; width: 358px;">
+
+								<!--<svg class="Rectangle_159">
+									<rect id="Rectangle_159" rx="0" ry="0" x="0" y="0" width="358" height="358">
+									</rect>
+								</svg>-->
+								</a>
+							</div>
+						    <div class="col-xs-1">
+							</div>
+						    <div class="col-xs-2">
+								<a href="https://www.instagram.com/p/Ck4w3Z2L_KW" target="blank">
+									<img id="Malayan_Savings_Bank_TeachersSavers" src="Malayan_Savings_Bank_TeachersSavers.jpg" srcset="Malayan_Savings_Bank_TeachersSavers.jpg 1x, Malayan_Savings_Bank_TeachersSavers.jpg 2x"  style="height: 358px; width: 358px;">
+
+								<!--<svg class="Rectangle_159">
+									<rect id="Rectangle_159" rx="0" ry="0" x="0" y="0" width="358" height="358">
+									</rect>
+								</svg>-->
+								</a>
+							</div>
+						    <div class="col-xs-1">
+							</div>
+						</div>
+					  </div>
+					  <div class="item ">
+						<div class="row">
+						    <div class="col-xs-2">
+							</div>
+							<div class="col-xs-2">
+								<!--<a href="https://www.instagram.com/p/CmbQQy2r3_f/" target="blank">-->
+								<a href="https://msbonline.malayanbank.com/msbfoao/accountopening.html" target="blank">
+								<img id="Malayan_Savings_Bank_eSavings" src="Malayan_Savings_Bank_eSavings.png" srcset="Malayan_Savings_Bank_eSavings.png 1x, Malayan_Savings_Bank_eSavings.png 2x" class="img-responsive" style="height: 365px; width: 358px;">
+
+								</a>
+							</div>
+						    <div class="col-xs-1">
+							</div>
+							<div class="col-xs-2">
+								<!--<a href="https://www.instagram.com/p/CmbQQy2r3_f/" target="blank">-->
+								<a href="https://msbonline.malayanbank.com/msbfoao/accountopening.html" target="blank">
+									<img id="Malayan_Savings_Bank_ApplicationReq" src="Malayan_Savings_Bank_ApplicationReq.png" srcset="Malayan_Savings_Bank_ApplicationReq.png 1x, Malayan_Savings_Bank_ApplicationReq.png 2x" class="img-responsive"  style="height: 365px; width: 358px;">
+
+								</a>
+							</div>
+						    <div class="col-xs-1">
+							</div>
+							<div class="col-xs-2">
+								<!--<a href="https://www.instagram.com/p/CmbQQy2r3_f/" target="blank">-->
+								<a href="https://msbonline.malayanbank.com/msbfoao/accountopening.html" target="blank">
+									<img id="Malayan_Savings_Bank_TransferRate" src="Malayan_Savings_Bank_TransferRate.png" srcset="Malayan_Savings_Bank_TransferRate.png 1x, Malayan_Savings_Bank_TransferRate.png 2x"  style="height: 358px; width: 358px;">
+
+								</a>
+							</div>
+						    <div class="col-xs-2">
+							</div>
+						</div>
+					  </div>
+
+					</div>
+
+					  <!--  Example item end -->
+
+					<a class="left carousel-control" href="#myCarousel3" data-slide="prev">
+					  <span class="glyphicon glyphicon-chevron-left"></span>
+					  <span class="sr-only">Previous</span>
+					</a>
+					<a class="right carousel-control" href="#myCarousel3" data-slide="next">
+					  <span class="glyphicon glyphicon-chevron-right"></span>
+					  <span class="sr-only">Next</span>
+					</a>
+			  </div>
+			</div>
+		  </div>
+
+	</div>
+
+	<div id="Header_fcx" class="Header">
+		<svg class="Path_16_fcz" viewBox="0 0 1920 52">
+			<linearGradient id="Path_16_fcz" spreadMethod="pad" x1="1" x2="0" y1="0.587" y2="0.592">
+				<stop offset="0" stop-color="#047cb2" stop-opacity="1"></stop>
+				<stop offset="1" stop-color="#012f61" stop-opacity="1"></stop>
+			</linearGradient>
+			<path id="Path_16_fcz" d="M 0 0 L 1920 0 L 1920 52 L 0 52 L 0 0 Z">
+			</path>
+		</svg>
+		<div id="Symbol_7__3_fc">
+			<svg class="Rectangle_1_fc">
+				<rect id="Rectangle_1_fc" rx="0" ry="0" x="0" y="0" width="1920" height="103">
+				</rect>
+			</svg>
+			<img id="Malayan_Savings_Bank_logo_fc" src="Malayan_Savings_Bank_logo_fc.png" >
+
+			<div id="Home_fc" class="Home">
+				<div id="HOME_fc">
+					<span>HOME</span>
+				</div>
+			</div>
+			<div onclick="application.goToTargetView(event)" id="About_fc" class="About">
+				<div id="ABOUT_fc">
+					<span>ABOUT</span>
+				</div>
+			</div>
+			<div onclick="window.location.href='https://msb.com.ph/properties-for-sale.php'" id="Properties_for_Sale_fc" class="Properties_for_Sale">
+				<div id="PROPERTIES_FOR_SALE_fc">
+					<span>PROPERTIES FOR SALE</span>
+				</div>
+			</div>
+			<div onclick="application.goToTargetView(event)" id="FAQs_fc" class="FAQs">
+				<div id="FAQs_fda">
+					<span>FAQs</span>
+				</div>
+			</div>
+			<div id="Services_Dropdown_fdb" class="Services_Dropdown dropdown">
+				<div id="SERVICES_fdc">
+					<span>SERVICES</span>
+				</div>
+				<div class="dropdown-content">
+					<div class="rows">
+						<div class="column">
+							<a href="#"><h3 style="font-weight: 700;
+							padding-top: 20px;
+							margin-bottom: 0px; margin-left:  -5px;">LOAN PRODUCTS</h3></a>
+							<div class="row">
+							  <div class="column">
+								  <a href="./Personal_Loans.html">Personal Loans</a>
+								  <a href="./Motorcycle_Loan.html">Motorcycle Loans</a>
+								  <a href="./Auto_Loan.html">Auto Loans</a>
+								  <a href="./Teachers__Aid.html">Teachers' Aid</a>
+								  <a href="./Jewelry_Loan.html">Jewelry Loan</a>
+							  </div>
+
+							  <div class="column">
+								  <a href="./Housing_Loan.html">Housing Loan</a>
+								  <a href="./Business_Loan.html">Business Loans</a>
+								  <a href="./Transport_Loan.html">Transport Loans</a>
+								  <a href="./Group_Salary_Loan.html">Group Salary Loan</a>
+							  </div>
+							</div>
+						  </div>
+						  <div class="columnb">
+							  <a href="#"><h3 style="font-weight: 700;
+								  padding-top: 20px;
+								  margin-bottom: 8px;">DEPOSIT PRODUCTS</h3></a>
+								  <a href="./Savings_and_Checking_Accounts.html">Savings and Checking Accounts</a>
+								  <a href="./High_Interest_Account.html">High Interest Account</a>
+								  <a href="./Term_Deposit.html">Term Deposit Account</a>
+								  <a href="./Corporate_Banking.html">Corporate Banking</a>
+								  <a href="https://drive.google.com/file/d/11ns-0xc5vpWtDjBvYCvjfS_G6OlsaOQR/view?usp=sharing" target = "blank">Fees and Charges</a>
+						  </div>
+						  <div class="columnc">
+							<a href="./Mobile_Banking.html"><h3 style="font-weight: 700;
+								padding-top: 10px; margin-left: -5px; margin-top: 30px;">MOBILE BANKING</h3></a>
+
+						    <a href="./OTC_Services.html"><h3 style="font-weight: 700; margin-left: -5px;">OVER-THE-COUNTER SERVICES</h3></a>
+
+						      <a href="https://msbonline.malayanbank.com/msbfoao/accountopening.html"><h3 style="font-weight: 700; margin-left: -5px;">ONLINE ACCOUNT OPENING</h3></a>
+							  <a href="https://msbonline.malayanbank.com/msbfoao/application-status.html" style="margin-left: -5px;">Online Account Application Status Inquiry</a>
+
+						  </div>
+					</div>
+				</div>
+			</div>
+
+		</div>
+		<div id="Login_fdd" class="Login dropdown">
+			<svg class="Rectangle_109_fde">
+				<rect id="Rectangle_109_fde" rx="0" ry="0" x="0" y="0" width="210" height="52">
+				</rect>
+			</svg>
+			<div id="LOGIN_fdf">
+				<span>LOGIN</span>
+			</div>
+			<div class="dropdown-content2">
+				<div class="row2">
+					<div class="columnLogin">
+						<a href="https://app.msb.com.ph/#/login"><h3 style="font-weight: 700;
+							margin-top: 0px;
+							margin-bottom: -3px; margin-left: -5px; color: #083668;">Personal Banking (Latest)</h3></a>
+						<a href="https://personal.malayanbank.com/rib"><h3 style="font-weight: 700;
+							margin-top: 0px;
+							margin-bottom: -3px; margin-left: -5px; color: #083668;">Personal Banking (Old)</h3></a>
+						<a href="javascript:void(0)" class="disabled-link"><h3 class="disabled-link" style="font-weight: 700;
+							margin-top: 0px;
+							margin-bottom: -3px; margin-left: -5px;" aria-disabled="true">Business</h3></a>
+					</div>
+				</div>
+			</div>
+			<img id="Phone_icon_fdg" src="Phone_icon_fdg.png" srcset="Phone_icon_fdg.png 1x, Phone_icon_fdg@2x.png 2x">
+
+		</div>
+		<div onclick="application.goToTargetView(event)" id="Contect_us_fdh" class="Contect_us">
+			<svg class="Rectangle_110_fdi">
+				<rect id="Rectangle_110_fdi" rx="0" ry="0" x="0" y="0" width="302" height="52">
+				</rect>
+			</svg>
+			<div id="CONTACT_US_fdj">
+				<span>CONTACT US</span>
+			</div>
+			<img id="Contact_us_icon_fdk" src="Contact_us_icon_fdk.png" srcset="Contact_us_icon_fdk.png 1x, Contact_us_icon_fdk@2x.png 2x">
+
+		</div>
+	</div>
+</div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+
+var currentIndex = 1; // = $('div.active').index() + 1;
+$('#myCarousel2').bind('slide', function() {
+  currentIndex = $('div.active').index() + 1;
+  ;
+  if(currentIndex == 2){
+    var video=document.getElementById("video");
+
+    video.muted = false;
+  }
+});
+
+</script>
+
+<!-- MSB-SUPPORT: support portal entry point.
+     Fixed-position and self-contained ON PURPOSE. This site is a Sparkle
+     export whose blocks are absolutely positioned with fixed heights, so any
+     inline text added to the footer or a banner overflows and clips. Keep this
+     out of the document flow. -->
+<style>
+.msb-support-fab{position:fixed;right:18px;bottom:18px;z-index:2147483000;
+  display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.1rem;
+  border-radius:999px;background:#013163;color:#fff;text-decoration:none;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
+  font-size:15px;font-weight:600;line-height:1;
+  box-shadow:0 4px 14px rgba(0,0,0,.28);transition:background .2s,transform .2s}
+.msb-support-fab:hover,.msb-support-fab:focus{background:#dbb032;color:#013163;
+  transform:translateY(-2px);text-decoration:none}
+.msb-support-fab:focus-visible{outline:3px solid #dbb032;outline-offset:2px}
+.msb-support-fab svg{width:18px;height:18px;fill:currentColor;flex:none}
+@media (max-width:600px){.msb-support-fab{right:12px;bottom:12px;
+  padding:.6rem .9rem;font-size:14px}}
+@media (prefers-reduced-motion:reduce){.msb-support-fab{transition:none}
+  .msb-support-fab:hover{transform:none}}
+</style>
+<a class="msb-support-fab" href="https://support.msb.com.ph/" target="_blank"
+   rel="noopener" aria-label="Get help or report a problem - opens the MSB support portal">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 3.2a3.3 3.3 0 0 1 3.3 3.3c0 1.3-.7 2-1.7 2.8-.9.7-1.1 1.1-1.1 1.9v.4h-1.9v-.6c0-1.4.6-2.2 1.6-3 .8-.6 1.2-1 1.2-1.6a1.4 1.4 0 0 0-2.8 0H8.7A3.3 3.3 0 0 1 12 5.2zm-1 11.1h2v2h-2z"/></svg>
+  Need help?
+</a>
+</body>
+</html>

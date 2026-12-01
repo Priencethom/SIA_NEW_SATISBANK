@@ -1,0 +1,119 @@
+{
+  "database_version": "10.4.32-MariaDB",
+  "new_tables": 34,
+  "existing_tables_preserved": 2,
+  "total_tables": 36,
+  "release_views": 6,
+  "all_dataset_tables_empty": true,
+  "migration_ledger_rows": 1,
+  "existing_users": 5,
+  "existing_preferences": 1,
+  "record_and_schema_integrity_unchanged": true,
+  "preexisting_files_unchanged": true,
+  "public_view_counts": {
+    "sb_public_banks": 0,
+    "sb_public_products": 0,
+    "sb_public_services": 0,
+    "sb_public_rates": 0,
+    "sb_public_fees": 0,
+    "sb_confirmed_map_locations": 0
+  },
+  "authentication_checks": [
+    {
+      "path": "/login",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/register",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/forgot-password",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/privacy-policy",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "/terms-and-conditions",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "guest /dashboard",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "guest /comparison",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "guest /analytics",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "guest /bank-profile",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "guest /nearby-banks",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "guest /how-it-works",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "path": "guest /survey",
+      "status": 302,
+      "passed": true
+    },
+    {
+      "path": "guest /profile",
+      "status": 302,
+      "passed": true
+    },
+    {
+      "path": "guest /recommendations",
+      "status": 302,
+      "passed": true
+    },
+    {
+      "path": "guest /save-banks",
+      "status": 302,
+      "passed": true
+    },
+    {
+      "path": "existing authenticated /dashboard",
+      "status": 302,
+      "passed": true
+    },
+    {
+      "path": "existing authenticated /survey",
+      "status": 200,
+      "passed": true
+    }
+  ],
+  "authentication_checks_passed": 17,
+  "backup_sha256_matches": true,
+  "manifest_entries_mapped": 57,
+  "readiness_counts": {
+    "READY FOR IMPORT": 2,
+    "STAGING ONLY": 4,
+    "NEEDS VERIFICATION": 19,
+    "REFERENCE ONLY": 26,
+    "QUARANTINED": 3,
+    "DEMO ONLY": 3
+  }
+}

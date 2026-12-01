@@ -1,0 +1,79 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_002_discovery.txt SHA256: 6d08960c0658e433fe0b8de7d64f72932a37bc364763828ac5d3d12f5b4f7ee4
+
+Accounts FAQ | UnionBank of the Philippines (https://www.unionbankph.com/accounts/faq?report=1)
+citeturn83search2 [wordlim: 200] Crawled: today; [Input] Can I open an account through UnionBank Online? ... Personal Savings Annual Fee: P350. ... [Input] What is the maintaining balance requirement? ... As long as you have a PH mobile number.
+
+
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_007_official_sections.txt SHA256: 930fd2713413a34d5b38ffc442bff4eb7c0ef4407de969303d938bf4785fec6f
+
+Accounts FAQ | UnionBank (https://www.unionbankph.com/accounts/faq?report=1)
+citeturn88view6 [wordlim: 200] Crawled: today; Content type: text/html; Source: find({"ref_id":"turn87view7","pattern":"Annual Fee"}); Total lines: 5
+No matching text found for "Annual Fee"
+
+
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_012_targeted_discovery.txt SHA256: a5c1bf2c9cf3d8b83fc9f703c527558fd259ed3662eacab44df3d36e06f7bc0c
+
+Accounts FAQ | UnionBank of the Philippines (https://www.unionbankph.com/accounts/faq?report=1)
+citeturn93search1 [wordlim: 200] Crawled: today; Personal Savings Annual Fee: P350. ... The card will be delivered upon request through the app in 5-10 banking days to your designated delivery address. ...   * Personal Savings Account - No-frills Basic Savings Account
+# Digital Account Opening
+
+[Input] Can I open an account through UnionBank Online?
+
+Yes. You can download UnionBank Online open an account through the app.
+
+[Input] How can I open an account?
+
+Download UnionBank Online in the Apple App Store and Google Play Store. Click here to download.
+
+UnionBank Online is also available on the Huawei AppGallery. Click here to download.
+
+[Input] What is the required amount to open an account?
+
+There is no required amount to open an account.
+
+[Input] Are there any additional fees?
+
+Each savings account has annual fees which are waived for the first year. If you maintain PHP 10,000 in your ADB, we'll waive the fees for the succeeding year.
+Personal Savings Annual Fee: P350. Waived for the first year.
+
+[Input] What is the maintaining balance requirement?
+
+There is no required amount to maintain your account however, for Savings+ you need to maintain PHP 25,000 to be qualified for insurance coverage.
+
+[Input] How will I get my card?
+
+The card will be delivered upon request through the app in 5-10 banking days to your designated delivery address.
+
+[Input] What are the features of the products?
+
+  * Personal Savings Account - No-frills Basic Savings Account
+  * GetGo Debit - Rewards-earning Savings Account that converts your spend into Cebu Pacific GetGo Points
+  * PlayEveryday - gamified savings account where you can use to claim rewards for movies, travel, shopping, dining, and more
+  * Savings+ - Savings account that comes with life insurance
+
+[Input] Will these products earn rewards or points?
+
+Yes, but only for GetGo and PlayEveryday cards only.
+
+[Input] Can I apply if I am abroad?
+
+As long as you have a PH mobile number. It is also currently limited to Filipino citizens.
+
+[Input] Can I do fund transfer to other banks?
+
+Fund transfers to other banks via PesoNet is free, while you can send funds instantly via InstaPay for just PHP 10.
+
+[Input] Can this pay bills?
+
+Yes, enjoy up to 300+ billers with no enrollment required.
+
+[Input] Will it incur charges when I do fund transfer?
+
+For UnionBank to UnionBank, this is free of charge.
+
+[Input] Can this be used abroad?
+
+Yes, you can use your card for international purchases.
+
+[Input] What will be the fees if used abroad?
+

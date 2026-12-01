@@ -1,0 +1,9 @@
+test_all_templates_compile_and_reference_existing_templates (test_template_encoding.TemplateEncodingTests.test_all_templates_compile_and_reference_existing_templates) ... ok
+test_editorconfig_requires_plain_utf8_for_templates (test_template_encoding.TemplateEncodingTests.test_editorconfig_requires_plain_utf8_for_templates) ... ok
+test_every_live_template_is_utf8_without_bom_or_mojibake (test_template_encoding.TemplateEncodingTests.test_every_live_template_is_utf8_without_bom_or_mojibake) ... ok
+test_inheriting_templates_emit_no_content_outside_blocks (test_template_encoding.TemplateEncodingTests.test_inheriting_templates_emit_no_content_outside_blocks) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.676s
+
+OK

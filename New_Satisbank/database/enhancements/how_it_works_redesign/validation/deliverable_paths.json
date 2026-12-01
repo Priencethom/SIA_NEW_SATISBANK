@@ -1,0 +1,137 @@
+[
+  {
+    "number": 1,
+    "name": "HOW_IT_WORKS_REDESIGN_REPORT.md",
+    "path": "HOW_IT_WORKS_REDESIGN_REPORT.md"
+  },
+  {
+    "number": 2,
+    "name": "Modified application file inventory",
+    "path": "modified_file_inventory.csv"
+  },
+  {
+    "number": 3,
+    "name": "Before and after matching viewport screenshots",
+    "path": "screenshot_inventory.csv"
+  },
+  {
+    "number": 4,
+    "name": "Complete screen",
+    "path": "screenshots/after/edge_1920.png"
+  },
+  {
+    "number": 5,
+    "name": "System introduction",
+    "path": "screenshots/after/introduction_1366.png"
+  },
+  {
+    "number": 6,
+    "name": "Getting Started",
+    "path": "screenshots/after/getting-started_1366.png"
+  },
+  {
+    "number": 7,
+    "name": "Explore the System",
+    "path": "screenshots/after/explore_1366.png"
+  },
+  {
+    "number": 8,
+    "name": "Sources and Verification",
+    "path": "screenshots/after/sources_1366.png"
+  },
+  {
+    "number": 9,
+    "name": "Preferences and Research",
+    "path": "screenshots/after/preferences-research_1366.png"
+  },
+  {
+    "number": 10,
+    "name": "Customer Satisfaction Dimensions",
+    "path": "screenshots/after/satisfaction_1366.png"
+  },
+  {
+    "number": 11,
+    "name": "Content-Based Bank Matches",
+    "path": "screenshots/after/matching_1366.png"
+  },
+  {
+    "number": 12,
+    "name": "Recommendation process",
+    "path": "screenshots/after/process_1366.png"
+  },
+  {
+    "number": 13,
+    "name": "Match Score / Evidence Coverage",
+    "path": "screenshots/after/scores_1366.png"
+  },
+  {
+    "number": 14,
+    "name": "Privacy and Security",
+    "path": "screenshots/after/privacy_1366.png"
+  },
+  {
+    "number": 15,
+    "name": "Data Availability and Limitations",
+    "path": "screenshots/after/limitations_1366.png"
+  },
+  {
+    "number": 16,
+    "name": "Important Banking Disclaimer",
+    "path": "screenshots/after/notice_1366.png"
+  },
+  {
+    "number": 17,
+    "name": "Desktop screenshots",
+    "path": "screenshots/after/edge_1366.png"
+  },
+  {
+    "number": 18,
+    "name": "Tablet screenshots",
+    "path": "screenshots/after/edge_768.png"
+  },
+  {
+    "number": 19,
+    "name": "Mobile screenshots",
+    "path": "screenshots/after/edge_390.png"
+  },
+  {
+    "number": 20,
+    "name": "Navigation validation",
+    "path": "NAVIGATION_VALIDATION_REPORT.md"
+  },
+  {
+    "number": 21,
+    "name": "Information accuracy",
+    "path": "INFORMATION_ACCURACY_VALIDATION.md"
+  },
+  {
+    "number": 22,
+    "name": "Methodology consistency",
+    "path": "RECOMMENDATION_METHODOLOGY_VALIDATION.md"
+  },
+  {
+    "number": 23,
+    "name": "Actual functional results",
+    "path": "validation/functional_results.json"
+  },
+  {
+    "number": 24,
+    "name": "Actual responsive browser results",
+    "path": "validation/after_browser.json"
+  },
+  {
+    "number": 25,
+    "name": "Header/sidebar preservation",
+    "path": "validation/header_sidebar_preservation.json"
+  },
+  {
+    "number": 26,
+    "name": "Database/dataset integrity",
+    "path": "validation/integrity_after.json"
+  },
+  {
+    "number": 27,
+    "name": "Rollback instructions",
+    "path": "ROLLBACK_INSTRUCTIONS.md"
+  }
+]

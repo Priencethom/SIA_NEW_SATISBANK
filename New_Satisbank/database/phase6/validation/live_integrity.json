@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "All live records and object definitions preserved": true,
+    "Phase 6 encrypted archive checksum": true,
+    "Datasets and previous phase artifacts preserved": true
+  },
+  "modified": [
+    "app.py",
+    "auth.py",
+    "templates/1-dashboard/dashboard.html",
+    "templates/2-comparison/comparison.html",
+    "templates/3-analytics/analytics.html",
+    "templates/4-recommendations/recommendations.html",
+    "templates/5-bankInfo/bankProfile.html",
+    "templates/5-bankInfo/nearbyBanks.html",
+    "templates/6-general/how_it_works.html",
+    "templates/6-general/profile.html",
+    "templates/6-general/saveBanks.html",
+    "templates/components/_header.html",
+    "test_auth.py"
+  ],
+  "users_before": 5,
+  "users_after": 5,
+  "preferences_before": 1,
+  "preferences_after": 1
+}

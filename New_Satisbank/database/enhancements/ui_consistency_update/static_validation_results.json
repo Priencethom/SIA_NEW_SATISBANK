@@ -1,0 +1,498 @@
+{
+  "checks": [
+    {
+      "test": "templates\\base.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\module_base.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\module_parts.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\recommendation_parts.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\system_error.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\1-dashboard\\dashboard.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\2-comparison\\comparison.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\3-analytics\\analytics.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\4-recommendations\\recommendations.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\5-bankInfo\\bankProfile.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\5-bankInfo\\nearbyBanks.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\5-bankInfo\\_profile_panel.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\6-general\\bookmark_unavailable.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\6-general\\how_it_works.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\6-general\\profile.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\6-general\\saveBanks.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\auth\\base_auth.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\auth\\forgot_password.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\auth\\login.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\auth\\privacy_policy.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\auth\\register.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\auth\\survey.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\auth\\terms_and_conditions.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\components\\_header.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\components\\_preferences_dialog.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\components\\_quick_tour.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\components\\_sidebar.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\components\\_toasts.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "templates\\support\\help_center.html",
+      "expected": "Template parses",
+      "actual": "Template parses",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\analytics.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\auth.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\bank_profile.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\bookmarks.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\comparison.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\dashboard.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\help_center.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\nearby_banks.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\nearby_core.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\notifications.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\profile.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\questionnaire.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\quick_tour.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\recommendations.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\system_modules.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "static\\js\\ui_shared.js",
+      "expected": "JavaScript syntax valid",
+      "actual": "JavaScript syntax valid",
+      "passed": true
+    },
+    {
+      "test": "app.py",
+      "expected": "Python parses",
+      "actual": "Python parses",
+      "passed": true
+    },
+    {
+      "test": "account_profile.py",
+      "expected": "Python parses",
+      "actual": "Python parses",
+      "passed": true
+    },
+    {
+      "test": "modules.py",
+      "expected": "Python parses",
+      "actual": "Python parses",
+      "passed": true
+    },
+    {
+      "test": "profile_images.py",
+      "expected": "Python parses",
+      "actual": "Python parses",
+      "passed": true
+    },
+    {
+      "test": "static/js/analytics.js encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "static/js/auth.js encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "static/js/bank_profile.js encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "static/js/comparison.js encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "static/js/dashboard.js encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "static/js/nearby_banks.js encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "static/js/profile.js encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "static/js/recommendations.js encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/1-dashboard/dashboard.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/2-comparison/comparison.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/3-analytics/analytics.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/4-recommendations/recommendations.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/5-bankInfo/_profile_panel.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/5-bankInfo/bankProfile.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/5-bankInfo/nearbyBanks.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/6-general/how_it_works.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/6-general/profile.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/auth/base_auth.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/auth/login.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/base.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/components/_preferences_dialog.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/components/_quick_tour.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "templates/components/_toasts.html encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "static/css/ui_shared.css encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "static/js/questionnaire.js encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "static/js/quick_tour.js encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "static/js/ui_shared.js encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": ".gitignore encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "app.py encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "account_profile.py encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "modules.py encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "profile_images.py encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    },
+    {
+      "test": "requirements.txt encoding",
+      "expected": "UTF-8 without BOM",
+      "actual": "UTF-8 without BOM",
+      "passed": true
+    }
+  ],
+  "passed": 82,
+  "failed": 0
+}

@@ -1,0 +1,296 @@
+﻿worksheet,column,suggested_type,nullable,note
+Bank Master,bank_id,VARCHAR,NO,Use original evidence and status when displaying.
+Bank Master,canonical_bank_name,TEXT,NO,Use original evidence and status when displaying.
+Bank Master,legal_bank_name,TEXT,NO,Use original evidence and status when displaying.
+Bank Master,canonical_classification,TEXT,NO,Use original evidence and status when displaying.
+Bank Master,bsp_classification,TEXT,NO,Use original evidence and status when displaying.
+Bank Master,classification_result,TEXT,NO,Use original evidence and status when displaying.
+Bank Master,official_website,TEXT,YES,Use original evidence and status when displaying.
+Bank Master,bsp_institution_id,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Bank Master,bsp_record_modified,DATE_ISO_TEXT,NO,Use original evidence and status when displaying.
+Bank Master,source_url,TEXT,NO,Use original evidence and status when displaying.
+Bank Master,archive_file,TEXT,NO,Use original evidence and status when displaying.
+Bank Master,archive_access_date,DATE_ISO_TEXT,NO,Use original evidence and status when displaying.
+Bank Master,fresh_source_check,TEXT,NO,Use original evidence and status when displaying.
+Bank Master,operating_status_scope,TEXT,NO,Use original evidence and status when displaying.
+Bank Master,integration_status,TEXT,NO,Use original evidence and status when displaying.
+Bank Master,bsp_record_modified_raw,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Bank Master,archive_access_date_raw,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Product Catalog,product_id,VARCHAR,NO,Use original evidence and status when displaying.
+Product Catalog,bank_id,VARCHAR,NO,Use original evidence and status when displaying.
+Product Catalog,bank_name,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,bank_category,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,service_type,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,product_category,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,official_product_name,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,product_description,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,target_customer,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,minimum_age,DECIMAL,YES,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Product Catalog,eligibility_requirements,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,documentary_requirements,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,minimum_opening_deposit,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,maintaining_balance,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,interest_rate,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,applicable_fees,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,currency,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,application_method,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,online_application_availability,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,pangasinan_availability,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,official_product_url,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,last_verification_date,DATE_ISO_TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,product_status,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,notes,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,integration_status,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,verification_scope,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,product_level,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,parent_product_id,VARCHAR,YES,Use original evidence and status when displaying.
+Product Catalog,identity_assessment,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,legacy_fields_verification,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,d018_origin,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,d018_display_status,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,d014_evidence_status,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,d014_evidence_url,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,d014_review_date,DATE_ISO_TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,d014_evidence_notes,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,last_verification_date_raw,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,d014_review_date_raw,TEXT,YES,Use original evidence and status when displaying.
+Product Catalog,display_status,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,status_code,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,automatic_comparison_eligible,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Product Catalog,use_class,TEXT,NO,Use original evidence and status when displaying.
+Product Catalog,minimum_age_raw,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,loan_id,VARCHAR,NO,Use original evidence and status when displaying.
+Loan Product Details,bank_id,VARCHAR,NO,Use original evidence and status when displaying.
+Loan Product Details,bank_name,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,loan_category,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,official_loan_product_name,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,minimum_loan_amount,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,maximum_loan_amount,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,minimum_loan_term,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,maximum_loan_term,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,interest_rate,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,interest_rate_type,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,eligibility,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,documentary_requirements,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,collateral_requirements,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,processing_fees,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,official_source_url,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,effective_date,DATE_ISO_TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,last_verification_date,DATE_ISO_TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,verification_status,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,notes,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,integration_status,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,verification_scope,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,product_id,VARCHAR,YES,Use original evidence and status when displaying.
+Loan Product Details,published_loan_term,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,published_loan_amount,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,d018_origin,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,d018_display_status,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,effective_date_raw,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,last_verification_date_raw,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,mapping_status,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,display_status,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,status_code,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,automatic_comparison_eligible,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Loan Product Details,use_class,TEXT,NO,Use original evidence and status when displaying.
+Loan Product Details,minimum_loan_amount_raw,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,maximum_loan_amount_raw,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,minimum_loan_term_raw,TEXT,YES,Use original evidence and status when displaying.
+Loan Product Details,maximum_loan_term_raw,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,rate_id,VARCHAR,NO,Use original evidence and status when displaying.
+Interest Rates,bank_id,VARCHAR,NO,Use original evidence and status when displaying.
+Interest Rates,product_id,VARCHAR,YES,Use original evidence and status when displaying.
+Interest Rates,bank_name,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,bank_category,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,product_category,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,product_name,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,currency,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,published_interest_rate,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,published_rate_period,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,rate_type,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,term_balance_tier,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,minimum_deposit_amount,DECIMAL,YES,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Interest Rates,effective_date,DATE_ISO_TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,expiration_date,DATE_ISO_TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,official_source_url,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,source_type,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,access_date,DATE_ISO_TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,verification_status,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,disclosure_notes,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,integration_status,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,verification_scope,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,product_mapping_status,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,phase_7_claim_ids,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,approved_for_current_use,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Interest Rates,claim_id,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,record_scope,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,temporal_status,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,import_readiness,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,d018_origin,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,d018_display_status,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,d015_display_value,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,d015_research_status,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,financial_comparison_eligibility,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,d015_source_id,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,effective_date_raw,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,expiration_date_raw,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,access_date_raw,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,mapping_status,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,display_status,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,status_code,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,automatic_comparison_eligible,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Interest Rates,use_class,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,rate_period_code,TEXT,NO,Use original evidence and status when displaying.
+Interest Rates,annual_interest_rate_pct,DECIMAL,YES,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Interest Rates,minimum_interest_rate_pct,DECIMAL,YES,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Interest Rates,maximum_interest_rate_pct,DECIMAL,YES,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Interest Rates,minimum_deposit_amount_raw,TEXT,YES,Use original evidence and status when displaying.
+Interest Rates,rate_display,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,fee_id,VARCHAR,NO,Use original evidence and status when displaying.
+Fees and Balances,bank_id,VARCHAR,NO,Use original evidence and status when displaying.
+Fees and Balances,product_id,VARCHAR,YES,Use original evidence and status when displaying.
+Fees and Balances,bank_name,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,product_name,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,fee_category,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,fee_name,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,fee_amount_schedule,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,currency,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,charging_frequency,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,fee_conditions,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,minimum_opening_deposit,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,maintaining_balance,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,minimum_balance_to_earn_interest,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,effective_date,DATE_ISO_TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,official_source_url,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,access_date,DATE_ISO_TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,verification_status,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,notes,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,integration_status,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,verification_scope,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,product_mapping_status,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,phase_7_claim_ids,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,approved_for_current_use,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Fees and Balances,claim_id,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,record_scope,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,temporal_status,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,import_readiness,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,other_deposit_requirement,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,value_unit,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,d018_origin,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,d018_display_status,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,d016_evidence_status,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,automatic_comparison_eligible,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Fees and Balances,effective_date_raw,TEXT,YES,Use original evidence and status when displaying.
+Fees and Balances,access_date_raw,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,mapping_status,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,display_status,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,status_code,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,use_class,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,fee_amount_numeric,DECIMAL,YES,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Fees and Balances,fee_amount_numeric_display,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,opening_deposit_numeric,DECIMAL,YES,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Fees and Balances,opening_deposit_numeric_display,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,maintaining_balance_numeric,DECIMAL,YES,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Fees and Balances,maintaining_balance_numeric_display,TEXT,NO,Use original evidence and status when displaying.
+Fees and Balances,interest_threshold_numeric,DECIMAL,YES,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+Fees and Balances,interest_threshold_numeric_display,TEXT,NO,Use original evidence and status when displaying.
+Source Provenance,source_id,VARCHAR,NO,Use original evidence and status when displaying.
+Source Provenance,bank_id,VARCHAR,NO,Use original evidence and status when displaying.
+Source Provenance,product_id,VARCHAR,YES,Use original evidence and status when displaying.
+Source Provenance,related_record_id,VARCHAR,YES,Use original evidence and status when displaying.
+Source Provenance,dataset_requirement_id,TEXT,NO,Use original evidence and status when displaying.
+Source Provenance,bank_name,TEXT,NO,Use original evidence and status when displaying.
+Source Provenance,product_name,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,source_title,TEXT,NO,Use original evidence and status when displaying.
+Source Provenance,source_url,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,source_type,TEXT,NO,Use original evidence and status when displaying.
+Source Provenance,published_date,DATE_ISO_TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,effective_date,DATE_ISO_TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,expiration_date,DATE_ISO_TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,access_date,DATE_ISO_TEXT,NO,Use original evidence and status when displaying.
+Source Provenance,relevant_page_or_section,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,supporting_evidence,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,disclosure_notes,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,verification_status,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,confidence_level,TEXT,NO,Use original evidence and status when displaying.
+Source Provenance,integration_status,TEXT,NO,Use original evidence and status when displaying.
+Source Provenance,verification_scope,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,claim_id,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,source_key,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,archive_file,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,archive_sha256,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,d018_origin,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,d018_original_related_id,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,d018_original_product_id,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,d018_link_status,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,published_date_raw,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,effective_date_raw,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,expiration_date_raw,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,access_date_raw,TEXT,NO,Use original evidence and status when displaying.
+Source Provenance,mapping_status,TEXT,NO,Use original evidence and status when displaying.
+Source Provenance,related_record_id_raw,TEXT,YES,Use original evidence and status when displaying.
+Source Provenance,record_link_status,TEXT,NO,Use original evidence and status when displaying.
+Source Provenance,source_display,TEXT,NO,Use original evidence and status when displaying.
+D012 Final Coverage,bank_id,VARCHAR,NO,Use original evidence and status when displaying.
+D012 Final Coverage,bank_name,TEXT,NO,Use original evidence and status when displaying.
+D012 Final Coverage,category,TEXT,NO,Use original evidence and status when displaying.
+D012 Final Coverage,system_display,TEXT,NO,Use original evidence and status when displaying.
+D012 Final Coverage,decision_scope,TEXT,NO,Use original evidence and status when displaying.
+D012 Final Coverage,a_original_status,TEXT,NO,Use original evidence and status when displaying.
+D012 Final Coverage,b_original_status,TEXT,NO,Use original evidence and status when displaying.
+D012 Final Coverage,a_field_source_url,TEXT,YES,Use original evidence and status when displaying.
+D012 Final Coverage,a_research_notes,TEXT,NO,Use original evidence and status when displaying.
+D012 Final Coverage,status_code,TEXT,NO,Use original evidence and status when displaying.
+D012 Final Coverage,current_local_availability_certified,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+D012 Final Coverage,d018_original_display,TEXT,NO,Use original evidence and status when displaying.
+D013 Final Coverage,bank_id,VARCHAR,NO,Use original evidence and status when displaying.
+D013 Final Coverage,bank_name,TEXT,NO,Use original evidence and status when displaying.
+D013 Final Coverage,category,TEXT,NO,Use original evidence and status when displaying.
+D013 Final Coverage,system_display,TEXT,NO,Use original evidence and status when displaying.
+D013 Final Coverage,decision_scope,TEXT,NO,Use original evidence and status when displaying.
+D013 Final Coverage,a_original_status,TEXT,YES,Use original evidence and status when displaying.
+D013 Final Coverage,b_original_status,TEXT,NO,Use original evidence and status when displaying.
+D013 Final Coverage,a_field_source_url,TEXT,YES,Use original evidence and status when displaying.
+D013 Final Coverage,a_research_notes,TEXT,NO,Use original evidence and status when displaying.
+D013 Final Coverage,status_code,TEXT,NO,Use original evidence and status when displaying.
+D013 Final Coverage,current_local_availability_certified,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+D013 Final Coverage,d018_original_display,TEXT,NO,Use original evidence and status when displaying.
+D014 Final Coverage,bank_id,VARCHAR,NO,Use original evidence and status when displaying.
+D014 Final Coverage,bank_name,TEXT,NO,Use original evidence and status when displaying.
+D014 Final Coverage,category,TEXT,NO,Use original evidence and status when displaying.
+D014 Final Coverage,system_display,TEXT,NO,Use original evidence and status when displaying.
+D014 Final Coverage,a_original_status,TEXT,YES,Use original evidence and status when displaying.
+D014 Final Coverage,canonical_records,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+D014 Final Coverage,supported_records,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+D014 Final Coverage,canonical_ids,TEXT,YES,Use original evidence and status when displaying.
+D014 Final Coverage,supported_ids,TEXT,YES,Use original evidence and status when displaying.
+D014 Final Coverage,use_restriction,TEXT,NO,Use original evidence and status when displaying.
+D014 Final Coverage,status_code,TEXT,NO,Use original evidence and status when displaying.
+D014 Final Coverage,current_local_availability_certified,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+D014 Final Coverage,d018_original_display,TEXT,NO,Use original evidence and status when displaying.
+D015 Final Coverage,bank_id,VARCHAR,NO,Use original evidence and status when displaying.
+D015 Final Coverage,bank_name,TEXT,NO,Use original evidence and status when displaying.
+D015 Final Coverage,category,TEXT,NO,Use original evidence and status when displaying.
+D015 Final Coverage,system_display,TEXT,NO,Use original evidence and status when displaying.
+D015 Final Coverage,a_original_status,TEXT,YES,Use original evidence and status when displaying.
+D015 Final Coverage,canonical_records,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+D015 Final Coverage,supported_records,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+D015 Final Coverage,canonical_ids,TEXT,YES,Use original evidence and status when displaying.
+D015 Final Coverage,supported_ids,TEXT,YES,Use original evidence and status when displaying.
+D015 Final Coverage,use_restriction,TEXT,NO,Use original evidence and status when displaying.
+D015 Final Coverage,status_code,TEXT,NO,Use original evidence and status when displaying.
+D015 Final Coverage,current_local_availability_certified,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+D015 Final Coverage,d018_original_display,TEXT,NO,Use original evidence and status when displaying.
+D016 Final Coverage,bank_id,VARCHAR,NO,Use original evidence and status when displaying.
+D016 Final Coverage,bank_name,TEXT,NO,Use original evidence and status when displaying.
+D016 Final Coverage,category,TEXT,NO,Use original evidence and status when displaying.
+D016 Final Coverage,system_display,TEXT,NO,Use original evidence and status when displaying.
+D016 Final Coverage,a_original_status,TEXT,YES,Use original evidence and status when displaying.
+D016 Final Coverage,canonical_records,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+D016 Final Coverage,supported_records,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+D016 Final Coverage,canonical_ids,TEXT,YES,Use original evidence and status when displaying.
+D016 Final Coverage,supported_ids,TEXT,YES,Use original evidence and status when displaying.
+D016 Final Coverage,use_restriction,TEXT,NO,Use original evidence and status when displaying.
+D016 Final Coverage,status_code,TEXT,NO,Use original evidence and status when displaying.
+D016 Final Coverage,current_local_availability_certified,DECIMAL,NO,Blank means SQL NULL; original D018 retained. Numeric values are reference only.
+D016 Final Coverage,d018_original_display,TEXT,NO,Use original evidence and status when displaying.

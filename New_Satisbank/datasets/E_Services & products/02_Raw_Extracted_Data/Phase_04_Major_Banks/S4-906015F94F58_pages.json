@@ -1,0 +1,414 @@
+[
+  {
+    "Page": 1,
+    "Text": "DEPOSIT ACCOUNT\nINFORMATION\nAs of July 1, 2025\nA.Current Account4/\nMONTHLY FEE IF CLOSED\nMINIMUM REQUIRED INTEREST REQUIRED DAILY BALANCE SERVICE MONTHLY WITHIN 30\nNAME OF DEPOSIT PRODUCT INITIAL DEPOSIT MINIMUM ADB5/ RATE TO EARN INTEREST CHARGE DORMANCY CALENDAR\n(PER BELOW FEE6/ DAYS FROM\nANNUM) MINIMUM DATE OF\nINDIV. CORP. INDIV. CORP. INDIV. CORP. ADB5/ OPENING\nREGULAR CURRENT ACCOUNT ₱5,000 ₱10,000 ₱5,000 ₱10,000 n/a n/a n/a ₱200 ₱30 ₱300\nCURRENT ACCOUNT\n₱5,000 n/a ₱5,000 n/a n/a n/a n/a ₱200 ₱30 ₱300\nwith ATM Access\n₱20,000 ₱20,000 ₱20,000\nPeso E.A.S.Y Check ₱10,000 (for private) ₱10,000 (for private) 0.05%1/ ₱10,000 (for private) ₱200 ₱30 ₱300\n₱30,000 ₱30,000 ₱30,000\n(for government) (for government) (for government)\nPeso E.A.S.Y Check with ATM Access ₱10,000 n/a ₱10,000 n/a 0.05%1/ ₱10,000 n/a ₱200 ₱30 ₱300\nB.Savings Account4/\nMONTHLY\nFEE IF CLOSED\nMINIMUM REQUIRED INTEREST REQUIRED DAILY BALANCE SERVICE\nINITIAL DEPOSIT MINIMUM ADB5/ RATE TO EARN INTEREST CHARGE MONTHLY WITHIN 30\nNAME OF DEPOSIT PRODUCT DORMANCY CALENDAR DAYS\n(PER BELOW FEE6/ FROM DATE OF\nANNUM) MINIMUM\nOPENING\nINDIV. CORP. INDIV. CORP. INDIV. CORP. ADB5/\nREGULAR PASSBOOK SAVINGS ACCOUNT ₱10,000 ₱10,000 ₱10,000 ₱10,000 0.05%2/ ₱10,000 ₱10,000 ₱200 ₱30 ₱300\nSAVINGS ACCOUNT with ATM Access ₱500 n/a ₱500 n/a 0.05%2/ ₱2,000 n/a ₱200 ₱30 ₱300\nUS DOLLAR SAVINGS ACCOUNT $100 $1,000 $100 $1,000 0.025%3/ $500 $1,000 $5 $0.50 $10\nEURO SAVINGS ACCOUNT* €500** €500** €500 €500 0.00% None None N/A €5 €3\n₱1.00 n/a None n/a 0.05% ₱2,000 n/a waived waived ₱300\nMaximum Outstanding Balance : ₱50,000 at any given time\nLANDBANK PISO ACCOUNT\nMonthly Aggregate Credit/Deposit Limit : ₱50,000\nAuto Closure : With a balance of P1.00 and below; Without transaction for 180 days\n* Offered in select Branches\n** Shall either be purchased from LANDBANK using the client’s Peso or USD funds or wire transferred from other banks\nC.Time Deposit Account4/\nNAME OF DEPOSIT MINIMUM MINIMUM INTEREST RATE\nPRE-TERMINATION RATE/PENALTY DOCUMENTARY STAMP TAX (DST)\nPRODUCT PLACEMENT TERM (PER ANNUM)\nPeso Time Deposit ₱1,000 Based on LANDBANK’s Peso - Charge to depositor upon initial\n30 days posted rates, terms and Revert to prevailing regular savings rate placement and every renewal\nUS Dollar Time Deposit $1,000 amount US Dollar - None\nInterest rate shall be pro-rated:\n• One (1) year and below = prevailing\n$2,000 0.40%3/ US dollar savings deposit interest rate\nup to 2 years Compounded annually for the • More than one (1) year = prevailing US\n$9,999.99 duration of the term dollar time deposit interest rate for\n61-90 days placement\nHigh-Yield US Dollar • Placement may be cancelled without\nTime Deposit penalty if done within the cooling-off None\n(HYUSDTD) period of two (2) banking days\nfrom opening/placement subject to\n0.50%3/ submission of written notice to the\nBranch\n$10,000 3 years Compounded annually for the\nduration of the term • All placements cancelled during the\ncooling-off period of two (2) banking\ndays from opening/placement shall not\nbe entitled to interest\n• P50K - below P500K\n2.25% • Charge to Bank upon placement\nLANDBANK\n₱50,000 1 Year • P500K - below P5M • Charge to depositor\nGreenGrowth Deposit\n3.25% Revert to prevailing Peso Regular if pre-terminated\n• P5M and above 4.25% Savings rate",
+    "Tables": [
+      [
+        [
+          "NAME OF DEPOSIT PRODUCT",
+          "MINIMUM\nINITIAL DEPOSIT",
+          null,
+          "REQUIRED\nMINIMUM ADB5/",
+          null,
+          "INTEREST\nRATE\n(PER\nANNUM)",
+          "REQUIRED DAILY BALANCE\nTO EARN INTEREST",
+          null,
+          "MONTHLY\nSERVICE\nCHARGE\nBELOW\nMINIMUM\nADB5/",
+          "MONTHLY\nDORMANCY\nFEE6/",
+          "FEE IF CLOSED\nWITHIN 30\nCALENDAR\nDAYS FROM\nDATE OF\nOPENING"
+        ],
+        [
+          null,
+          "INDIV.",
+          "CORP.",
+          "INDIV.",
+          "CORP.",
+          null,
+          "INDIV.",
+          "CORP.",
+          null,
+          null,
+          null
+        ],
+        [
+          "REGULAR CURRENT ACCOUNT",
+          "₱5,000",
+          "₱10,000",
+          "₱5,000",
+          "₱10,000",
+          "n/a",
+          "n/a",
+          "n/a",
+          "₱200",
+          "₱30",
+          "₱300"
+        ],
+        [
+          "CURRENT ACCOUNT\nwith ATM Access",
+          "₱5,000",
+          "n/a",
+          "₱5,000",
+          "n/a",
+          "n/a",
+          "n/a",
+          "n/a",
+          "₱200",
+          "₱30",
+          "₱300"
+        ],
+        [
+          "Peso E.A.S.Y Check",
+          "₱10,000",
+          "₱20,000\n(for private)\n₱30,000\n(for government)",
+          "₱10,000",
+          "₱20,000\n(for private)\n₱30,000\n(for government)",
+          "0.05%1/",
+          "₱10,000",
+          "₱20,000\n(for private)\n₱30,000\n(for government)",
+          "₱200",
+          "₱30",
+          "₱300"
+        ],
+        [
+          "Peso E.A.S.Y Check with ATM Access",
+          "₱10,000",
+          "n/a",
+          "₱10,000",
+          "n/a",
+          "0.05%1/",
+          "₱10,000",
+          "n/a",
+          "₱200",
+          "₱30",
+          "₱300"
+        ]
+      ],
+      [
+        [
+          "NAME OF DEPOSIT PRODUCT",
+          "MINIMUM\nINITIAL DEPOSIT",
+          null,
+          "REQUIRED\nMINIMUM ADB5/",
+          null,
+          "INTEREST\nRATE\n(PER\nANNUM)",
+          "REQUIRED DAILY BALANCE\nTO EARN INTEREST",
+          null,
+          "MONTHLY\nSERVICE\nCHARGE\nBELOW\nMINIMUM\nADB5/",
+          "MONTHLY\nDORMANCY\nFEE6/",
+          "FEE IF CLOSED\nWITHIN 30\nCALENDAR DAYS\nFROM DATE OF\nOPENING"
+        ],
+        [
+          null,
+          "INDIV.",
+          "CORP.",
+          "INDIV.",
+          "CORP.",
+          null,
+          "INDIV.",
+          "CORP.",
+          null,
+          null,
+          null
+        ],
+        [
+          "REGULAR PASSBOOK SAVINGS ACCOUNT",
+          "₱10,000",
+          "₱10,000",
+          "₱10,000",
+          "₱10,000",
+          "0.05%2/",
+          "₱10,000",
+          "₱10,000",
+          "₱200",
+          "₱30",
+          "₱300"
+        ],
+        [
+          "SAVINGS ACCOUNT with ATM Access",
+          "₱500",
+          "n/a",
+          "₱500",
+          "n/a",
+          "0.05%2/",
+          "₱2,000",
+          "n/a",
+          "₱200",
+          "₱30",
+          "₱300"
+        ],
+        [
+          "US DOLLAR SAVINGS ACCOUNT",
+          "$100",
+          "$1,000",
+          "$100",
+          "$1,000",
+          "0.025%3/",
+          "$500",
+          "$1,000",
+          "$5",
+          "$0.50",
+          "$10"
+        ],
+        [
+          "EURO SAVINGS ACCOUNT*",
+          "€500**",
+          "€500**",
+          "€500",
+          "€500",
+          "0.00%",
+          "None",
+          "None",
+          "N/A",
+          "€5",
+          "€3"
+        ],
+        [
+          "LANDBANK PISO ACCOUNT",
+          "₱1.00",
+          "n/a",
+          "None",
+          "n/a",
+          "0.05%",
+          "₱2,000",
+          "n/a",
+          "waived",
+          "waived",
+          "₱300"
+        ],
+        [
+          null,
+          "Maximum Outstanding Balance : ₱50,000 at any given time",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          "Monthly Aggregate Credit/Deposit Limit : ₱50,000",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          "Auto Closure : With a balance of P1.00 and below; Without transaction for 180 days",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      [
+        [
+          "NAME OF DEPOSIT\nPRODUCT",
+          "MINIMUM\nPLACEMENT",
+          "MINIMUM\nTERM",
+          "INTEREST RATE\n(PER ANNUM)",
+          "PRE-TERMINATION RATE/PENALTY",
+          "DOCUMENTARY STAMP TAX (DST)"
+        ],
+        [
+          "Peso Time Deposit",
+          "₱1,000",
+          "30 days",
+          "Based on LANDBANK’s\nposted rates, terms and\namount",
+          "Revert to prevailing regular savings rate",
+          "Peso - Charge to depositor upon initial\nplacement and every renewal"
+        ],
+        [
+          "US Dollar Time Deposit",
+          "$1,000",
+          null,
+          null,
+          null,
+          "US Dollar - None"
+        ],
+        [
+          "High-Yield US Dollar\nTime Deposit\n(HYUSDTD)",
+          "$2,000\nup to\n$9,999.99",
+          "2 years",
+          "0.40%3/\nCompounded annually for the\nduration of the term",
+          "Interest rate shall be pro-rated:\n• One (1) year and below = prevailing\nUS dollar savings deposit interest rate\n• More than one (1) year = prevailing US\ndollar time deposit interest rate for\n61-90 days placement\n• Placement may be cancelled without\npenalty if done within the cooling-off\nperiod of two (2) banking days\nfrom opening/placement subject to\nsubmission of written notice to the\nBranch\n• All placements cancelled during the\ncooling-off period of two (2) banking\ndays from opening/placement shall not\nbe entitled to interest",
+          "None"
+        ],
+        [
+          null,
+          "$10,000",
+          "3 years",
+          "0.50%3/\nCompounded annually for the\nduration of the term",
+          null,
+          null
+        ],
+        [
+          "LANDBANK\nGreenGrowth Deposit",
+          "₱50,000",
+          "1 Year",
+          "• P50K - below P500K\n2.25%\n• P500K - below P5M\n3.25%\n• P5M and above 4.25%",
+          "Revert to prevailing Peso Regular\nSavings rate",
+          "• Charge to Bank upon placement\n• Charge to depositor\nif pre-terminated"
+        ]
+      ]
+    ]
+  },
+  {
+    "Page": 2,
+    "Text": "D. Special Deposit Account4/\nREQUIRED MONTHLY SERVICE\nTYPE OF MINIMUM REQUIRED DAILY MONTHLY FEE IF CLOSED WITHIN\nMINIMUM INTEREST RATE CHARGE IF BELOW DOCUMENTARY\nDEPOSIT INITIAL BALANCE TO DORMANCY 0NE (1) MONTH FROM\nACCOUNT DEPOSIT DAI A L V Y E B R A A L G A E N CE EARN INTEREST (PER ANNUM) M D IN A I I M LY U B M A A LA V N ER C A E5 G / E FEE6/ OPENING DATE STAMP TAX (DST)\nEASY Savings • P10K - below P20K\nPlus (ESP) 0.05%\n• P20K and above\n• Individual\n₱20,000 ₱20,000 ₱10,000 Tiered rates based ₱200 ₱30 ₱300 None\nAccount\non LANDBANK’S\nRegular Peso TD\nposted rates\n• Institutional\nAccount\n₱1,000,000 ₱1,000,000 ₱1,000,000 • 0.50% ₱200 ₱30 ₱300 None\n• P50K - below P500K\n0.05%\nLANDBANK\n₱50,000 ₱50,000 ₱50,000 • P500K and above ₱200 ₱30 ₱300 None\nOptiSaver\nTiered interest rates\nfrom 1.00% to 4.00%\nNAME OF DEPOSIT MINIMUM MINIMUM INTEREST RATE\nPRE-TERMINATION RATE/PENALTY DOCUMENTARY STAMP TAX (DST)\nPRODUCT PLACEMENT TERM (PER ANNUM)\nInterest rate shall be pro-rated:\n• 15 days and below = ¼ of the • Charge to Bank upon initial\nBased on LANDBANK’s given rate or prevailing savings rate\nHigh-Yield Savings placement and every renewal\nAccount (HYSA) ₱1,000,000 30 days posted r a a m te o s u , n te t rms and • w m h o i r c e h ev th e a r n is h 1 i 5 g he d r ays = ½ of the • Charge to depositor\nif pre-terminated\ngiven rate or prevailing savings rate\nwhichever is higher\nComputation of Interest\nNAME OF DEPOSIT PRODUCT INTEREST COMPUTATION MANNER OF INTEREST PAYMENT FORMULA WITHOLDING TAX\nCURRENT ACCOUNT\nDaily\n• Peso E.A.S.Y. Check Quarterly Interest due for 1 day\nprovided the account\n• Peso E.A.S.Y. Check Accumulated interest shall be Daily Balance x Daily\nmeets the required daily\nwith ATM Access credited at the end of each quarter. Interest Factor\nbalance\nSAVINGS ACCOUNT\nPeso Account\n• Regular Passbook\nSavings Account\nDaily\n• Savings Account Quarterly Interest due for 1 day\nprovided the account\n• L\nw\nA\nit\nN\nh\nD\nA\nB\nT\nA\nM\nN\nA\nK\nc\nP\nce\nIS\ns\nO\ns\nAccount meets the required daily\nA\ncr\nc\ne\nc\nd\nu\nit\nm\ned\nu la\na\nt\nt\ne\nt\nd\nh e e\ni\nn\nn\nd\nte\no\nre\nf\ns\ne\nt\na ch\ns\nq\nh\nu\na\na\nll\nrter\nb\n.\ne D\nIn\na\nte\nil\nr\ny\ne\nB\nst\na\nF\nla\na\nn\nc\nc\nt\ne\no r\nx Daily\nbalance\nDollar Account\n• US Dollar Savings\nAccount\nTIME DEPOSIT ACCOUNT\n• Peso Time Deposit Based on Interest due for 1 year\na. Face value and below\n• US$ Dollar Time Deposit b. Term Upon maturity Face Value x Interest Rate\nPeso and Dollar Accounts\nx Term / 360\n20% withholding tax on interest\nshall be withheld.\nInterest due\nFace Value x Interest Rate\n• High-Yield US Dollar Based on Accumulated interest shall be x Term / 365\nTime Deposit (HYUSDTD) a. Face value credited annually/Upon maturity\nb. Term compounded annually, at\nthe end of each year for the\nduration of the term\n• LANDBANK GreenGrowth Interest due\nDeposit Based on face value Upon maturity Face Value x Interest Rate\nx Term / 365\nSPECIAL DEPOSIT ACCOUNTS\nDaily\n• EASY Savings Plus (ESP) provided the account Monthly Interest due for 1 day\n• LANDBANK OptiSaver Accumulated interest shall be Daily Balance x Daily\nmeets the required daily\nAccount credited at the end of each month. Interest Factor\nbalance\n• High-Yield Savings Based on Interest due\nAccount (HYSA) a. Face value Upon maturity Face Value x Interest Rate\nb. Term x Term / 360",
+    "Tables": [
+      [
+        [
+          "TYPE OF\nDEPOSIT\nACCOUNT",
+          "MINIMUM\nINITIAL\nDEPOSIT",
+          "REQUIRED\nMINIMUM\nAVERAGE\nDAILY BALANCE",
+          "REQUIRED DAILY\nBALANCE TO\nEARN INTEREST",
+          "INTEREST RATE\n(PER ANNUM)",
+          "MONTHLY SERVICE\nCHARGE IF BELOW\nMINIMUM AVERAGE\nDAILY BALANCE5/",
+          "MONTHLY\nDORMANCY\nFEE6/",
+          "FEE IF CLOSED WITHIN\n0NE (1) MONTH FROM\nOPENING DATE",
+          "DOCUMENTARY\nSTAMP TAX (DST)"
+        ],
+        [
+          "EASY Savings\nPlus (ESP)\n• Individual\nAccount\n• Institutional\nAccount",
+          "₱20,000",
+          "₱20,000",
+          "₱10,000",
+          "• P10K - below P20K\n0.05%\n• P20K and above\nTiered rates based\non LANDBANK’S\nRegular Peso TD\nposted rates",
+          "₱200",
+          "₱30",
+          "₱300",
+          "None"
+        ],
+        [
+          null,
+          "₱1,000,000",
+          "₱1,000,000",
+          "₱1,000,000",
+          "• 0.50%",
+          "₱200",
+          "₱30",
+          "₱300",
+          "None"
+        ],
+        [
+          "LANDBANK\nOptiSaver",
+          "₱50,000",
+          "₱50,000",
+          "₱50,000",
+          "• P50K - below P500K\n0.05%\n• P500K and above\nTiered interest rates\nfrom 1.00% to 4.00%",
+          "₱200",
+          "₱30",
+          "₱300",
+          "None"
+        ]
+      ],
+      [
+        [
+          "NAME OF DEPOSIT\nPRODUCT",
+          "MINIMUM\nPLACEMENT",
+          "MINIMUM\nTERM",
+          "INTEREST RATE\n(PER ANNUM)",
+          "PRE-TERMINATION RATE/PENALTY",
+          "DOCUMENTARY STAMP TAX (DST)"
+        ],
+        [
+          "High-Yield Savings\nAccount (HYSA)",
+          "₱1,000,000",
+          "30 days",
+          "Based on LANDBANK’s\nposted rates, terms and\namount",
+          "Interest rate shall be pro-rated:\n• 15 days and below = ¼ of the\ngiven rate or prevailing savings rate\nwhichever is higher\n• more than 15 days = ½ of the\ngiven rate or prevailing savings rate\nwhichever is higher",
+          "• Charge to Bank upon initial\nplacement and every renewal\n• Charge to depositor\nif pre-terminated"
+        ]
+      ],
+      [
+        [
+          "NAME OF DEPOSIT PRODUCT",
+          "INTEREST COMPUTATION",
+          "MANNER OF INTEREST PAYMENT",
+          "FORMULA",
+          "WITHOLDING TAX"
+        ],
+        [
+          "CURRENT ACCOUNT\n• Peso E.A.S.Y. Check\n• Peso E.A.S.Y. Check\nwith ATM Access",
+          "Daily\nprovided the account\nmeets the required daily\nbalance",
+          "Quarterly\nAccumulated interest shall be\ncredited at the end of each quarter.",
+          "Interest due for 1 day\nDaily Balance x Daily\nInterest Factor",
+          "Peso and Dollar Accounts\n20% withholding tax on interest\nshall be withheld."
+        ],
+        [
+          "SAVINGS ACCOUNT\nPeso Account\n• Regular Passbook\nSavings Account\n• Savings Account\nwith ATM Access\n• LANDBANK PISO Account\nDollar Account\n• US Dollar Savings\nAccount",
+          "Daily\nprovided the account\nmeets the required daily\nbalance",
+          "Quarterly\nAccumulated interest shall be\ncredited at the end of each quarter.",
+          "Interest due for 1 day\nDaily Balance x Daily\nInterest Factor",
+          null
+        ],
+        [
+          "TIME DEPOSIT ACCOUNT\n• Peso Time Deposit\n• US$ Dollar Time Deposit",
+          "Based on\na. Face value\nb. Term",
+          "Upon maturity",
+          "Interest due for 1 year\nand below\nFace Value x Interest Rate\nx Term / 360",
+          null
+        ],
+        [
+          "• High-Yield US Dollar\nTime Deposit (HYUSDTD)",
+          "Based on\na. Face value\nb. Term",
+          "Accumulated interest shall be\ncredited annually/Upon maturity",
+          "Interest due\nFace Value x Interest Rate\nx Term / 365\ncompounded annually, at\nthe end of each year for the\nduration of the term",
+          null
+        ],
+        [
+          "• LANDBANK GreenGrowth\nDeposit",
+          "Based on face value",
+          "Upon maturity",
+          "Interest due\nFace Value x Interest Rate\nx Term / 365",
+          null
+        ],
+        [
+          "SPECIAL DEPOSIT ACCOUNTS\n• EASY Savings Plus (ESP)\n• LANDBANK OptiSaver\nAccount",
+          "Daily\nprovided the account\nmeets the required daily\nbalance",
+          "Monthly\nAccumulated interest shall be\ncredited at the end of each month.",
+          "Interest due for 1 day\nDaily Balance x Daily\nInterest Factor",
+          null
+        ],
+        [
+          "• High-Yield Savings\nAccount (HYSA)",
+          "Based on\na. Face value\nb. Term",
+          "Upon maturity",
+          "Interest due\nFace Value x Interest Rate\nx Term / 360",
+          null
+        ]
+      ]
+    ]
+  },
+  {
+    "Page": 3,
+    "Text": "Sample Computation of Effective Interest Rates\nILLUSTRATION A: SAVINGS ACCOUNT ILLUSTRATION B: PESO TIME DEPOSIT ACCOUNT\nAssumption: Assumption:\nPrincipal = ₱30,000 Principal = ₱30,000\nNominal Interest Rate Per Annum = 0.05% Term = 90 days\nManner of Interest Payment = Quarterly Nominal Interest Rate Per Annum = 0.20% (Based on market rates, term and amount)\nWithholding Tax on Interest = 20% Manner of Interest Payment = Upon maturity\nWithholding Tax on Interest = 20%\nGross Interest Proceeds = ₱3.75 (₱30,000 x 0.05% x 90/360) Gross Interest Proceeds = ₱15.00 (₱30,000 x 0.20% x 90/360)\nLess: Withholding Tax = ₱0.75 (₱3.75 x 20%) Less: Withholding Tax = ₱3.00 (₱15.00 x 20%)\nNet Interest Proceeds = ₱3.00 (₱3.75 - ₱0.75) Net Interest Proceeds = ₱12.00 (₱15.00 - ₱3.00)\nEffective Interest (net of tax) = 0.01% (Quarterly); 0.04% (Annually) Effective Interest (net of tax) = 0.04% (90 days)\n1/ Effective on 19 August 2020 - Interest Rates for Peso EASY Check and Peso EASY Check with ATM Access\n2/ Effective on 1 August 2020 - Interest Rates for Regular Passbook Savings Account, Savings Account with ATM Access\n3/ Effective on 1 July 2021 - Interest Rates for US Dollar Savings Account, HYUSDTD\n4/ Accounts covered by a Memorandum of Agreement (MOA) shall abide by the terms of the Agreement\n5/ Accounts falling below ADB requirement for two (2) consecutive month-end and every month-end thereafter. Monthly collection to start at the end of the second month\n6/ Accounts with no depositor-initiated financial transaction for 1 year for Demand Deposit Accounts and 2 years for Savings Deposit Account and\nwhich fall below the required ADB. Monthly collection to start on the 5th year reckoned from the date of last financial transaction.\nRegulated by the Bangko Sentral ng Pilipinas\nhttps://www.bsp.gov.ph/\nDeposits are insured by PDIC up to P1 Million\nper depositor\nA proud member of",
+    "Tables": [
+      [
+        [
+          "ILLUSTRATION A: SAVINGS ACCOUNT",
+          "ILLUSTRATION B: PESO TIME DEPOSIT ACCOUNT"
+        ],
+        [
+          "Assumption:\nPrincipal = ₱30,000\nNominal Interest Rate Per Annum = 0.05%\nManner of Interest Payment = Quarterly\nWithholding Tax on Interest = 20%\nGross Interest Proceeds = ₱3.75 (₱30,000 x 0.05% x 90/360)\nLess: Withholding Tax = ₱0.75 (₱3.75 x 20%)\nNet Interest Proceeds = ₱3.00 (₱3.75 - ₱0.75)\nEffective Interest (net of tax) = 0.01% (Quarterly); 0.04% (Annually)",
+          "Assumption:\nPrincipal = ₱30,000\nTerm = 90 days\nNominal Interest Rate Per Annum = 0.20% (Based on market rates, term and amount)\nManner of Interest Payment = Upon maturity\nWithholding Tax on Interest = 20%\nGross Interest Proceeds = ₱15.00 (₱30,000 x 0.20% x 90/360)\nLess: Withholding Tax = ₱3.00 (₱15.00 x 20%)\nNet Interest Proceeds = ₱12.00 (₱15.00 - ₱3.00)\nEffective Interest (net of tax) = 0.04% (90 days)"
+        ]
+      ]
+    ]
+  }
+]

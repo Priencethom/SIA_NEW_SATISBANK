@@ -1,0 +1,13 @@
+Item,Meaning
+Scope,"Phase5 only: six canonical digital-bank identities SB-044–SB-049, reviewed2026-11-29 Asia/Taipei. No DB/app changes or import."
+Current_Regular_Candidates,"Official unexpired regular numeric records observed on public pages; a research candidate view, not assurance rates remain offered. Dates may be undisclosed. Read product/channel/term/conditions."
+Promotions_And_History,"Never mix promotional totals, bonus increments, examples, expired/superseded values with ordinary regular rates. Do not add advertised total tiers."
+Tier semantics,UNOready whole end-of-day balance; Maya Goals campaign marginal portions. OFBank YaniSaver ADB brackets need method confirmation. TD balance/tenor tiers are booking-specific.
+Null values,"Blank numeric/date fields mean not established/not disclosed, never zero. Zero is populated only for an explicit no-minimum/no-fee claim."
+Product date,"No product launch/effective date inferred from rate/card/fee dates, website dates or PDF upload paths. Effective dates are record-specific."
+Source evidence,"Local archives/SHA256 and locator accompany claims; structured JSON locators reference original public payload. Browser-excerpt bundles are partial evidence, not original HTML."
+National vs local,"Digital/national availability does not prove Pangasinan branch availability, universal customer eligibility or uninterrupted service."
+Official limits,Wallets are distinct from banks. Parent LANDBANK referrals and SSS programs are not attributed as the digital bank own loan products.
+ID reservations,Prior Phase4 registry and original catalog IDs preserved; new product IDs allocated above PRD-0690. Aggregates and unproven renames remain legacy references.
+Tables evidence,Published_Tables are raw archived evidence. They can contain obsolete rows/merged-cell ambiguities and must not be imported as validated current offers.
+Conflicts and gaps,Conflicts and Product_Field_Gaps explicitly retain unresolved terms; absence of a located offer is not a declaration the bank does not offer it.

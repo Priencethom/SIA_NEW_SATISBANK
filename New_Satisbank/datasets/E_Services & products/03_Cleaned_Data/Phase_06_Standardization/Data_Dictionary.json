@@ -1,0 +1,50 @@
+[
+  {
+    "Field": "Value_State",
+    "Definition": "VERIFIED = official published content supported, not guaranteed currently bookable; HISTORICAL, UNVERIFIED, NOT_APPLICABLE, NOT_PUBLICLY_DISCLOSED and CONFLICTING are separate states."
+  },
+  {
+    "Field": "Raw_Ref / Raw_Records",
+    "Definition": "Every normalized fact and mapping points to an immutable JSON source-row snapshot; original workbook and full prior evidence also preserved."
+  },
+  {
+    "Field": "Rate_Period / Financial_Basis",
+    "Definition": "No monthly-to-annual conversion; APR, EIR, add-on, gross/net, total promotional rate and bonus increment remain distinct."
+  },
+  {
+    "Field": "Numeric_Value / Numeric_Min / Numeric_Max",
+    "Definition": "Single explicit number or simple bounds only. Composite values remain intact as text/schedules; dates/terms are not mistaken for amounts."
+  },
+  {
+    "Field": "Currency",
+    "Definition": "ISO code only when denomination is explicit. An unqualified dollar sign or an institution location does not establish USD/PHP. No conversion performed."
+  },
+  {
+    "Field": "Product_ID / Record_Scope",
+    "Definition": "Bank/client/channel and regulator/issuer/category disclosures may legitimately have no product ID. Candidate IDs are review-only."
+  },
+  {
+    "Field": "Temporal_Status",
+    "Definition": "Source temporal wording retained; an old publication year alone does not prove expiration. Access date does not become product effective date."
+  },
+  {
+    "Field": "Effective_Date_Precision",
+    "Definition": "DAY, MONTH, YEAR or QUARTER retained; unknown or ambiguous dates remain blank with their original literal in Raw_Records."
+  },
+  {
+    "Field": "Duplicate_Of",
+    "Definition": "Only identical scoped facts with the same evidence hash or citation are excluded from analytical views. All original rows remain in raw/all-records."
+  },
+  {
+    "Field": "Conflict_Group / Resolution",
+    "Definition": "Same-context differing values or explicit source conflicts are quarantined. Unlike tiers, tenors, currencies or fee channels are not treated as interchangeable."
+  },
+  {
+    "Field": "Product_ID_Mapping",
+    "Definition": "Previously unmapped cohorts are reconciled against original335rates/64fees. A known aggregate link can be withdrawn when it cannot identify a specific product."
+  },
+  {
+    "Field": "Transformation_Audit",
+    "Definition": "Record-level events include complete original and standardized values, transformation rule IDs, raw reference and final status/duplicate/conflict disposition."
+  }
+]

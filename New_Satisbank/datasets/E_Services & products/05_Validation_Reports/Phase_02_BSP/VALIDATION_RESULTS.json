@@ -1,0 +1,167 @@
+[
+  {
+    "Check": "Canonical banks",
+    "Status": "PASS",
+    "Details": "49 reference master entries, no edits"
+  },
+  {
+    "Check": "BDA source sequence",
+    "Status": "PASS",
+    "Details": "172 entries across 7 pages"
+  },
+  {
+    "Check": "Demand sequence THRIFT",
+    "Status": "PASS",
+    "Details": "29 contiguous listings"
+  },
+  {
+    "Check": "Demand sequence RURAL_COOPERATIVE",
+    "Status": "PASS",
+    "Details": "130 contiguous listings"
+  },
+  {
+    "Check": "Transfer row to cell reconciliation",
+    "Status": "PASS",
+    "Details": "111 rows x 4 columns"
+  },
+  {
+    "Check": "All fee footnotes",
+    "Status": "PASS",
+    "Details": "32 complete multiline footnotes"
+  },
+  {
+    "Check": "Card alignment",
+    "Status": "PASS",
+    "Details": "18 issuers per reconstructed row; notes/trailing layout retained raw"
+  },
+  {
+    "Check": "Missing/unavailable/receiver/malformed never zero",
+    "Status": "PASS",
+    "Details": "Null bounds preserve meaning"
+  },
+  {
+    "Check": "Explicit zero retained",
+    "Status": "PASS",
+    "Details": "FREE retains zero and conditions"
+  },
+  {
+    "Check": "Range bounds",
+    "Status": "PASS",
+    "Details": "No range collapsed to flat free"
+  },
+  {
+    "Check": "Corporate exception held SB-044",
+    "Status": "PASS",
+    "Details": "No silent selection/override"
+  },
+  {
+    "Check": "Corporate exception held SB-045",
+    "Status": "PASS",
+    "Details": "No silent selection/override"
+  },
+  {
+    "Check": "Separate Maya EMI",
+    "Status": "PASS",
+    "Details": "Maya Bank is not EMI issuer"
+  },
+  {
+    "Check": "Legacy card issuer no inheritance",
+    "Status": "PASS",
+    "Details": "No successor fees assigned"
+  },
+  {
+    "Check": "Card currentness held",
+    "Status": "PASS",
+    "Details": "Undated reference only"
+  },
+  {
+    "Check": "Provenance populated",
+    "Status": "PASS",
+    "Details": "URL, archive hash, access date and exact reference"
+  },
+  {
+    "Check": "Canonical IDs valid",
+    "Status": "PASS",
+    "Details": "No fabricated canonical banks"
+  },
+  {
+    "Check": "Phase 1 gaps retained",
+    "Status": "PASS",
+    "Details": "49 x D012-D018; no requirement closed by collection alone"
+  },
+  {
+    "Check": "Input unchanged datasets/E_Services & products.xlsx",
+    "Status": "PASS",
+    "Details": "5fd29be9519c779d31864dbd6ad7bf08b00cb9b4146483a58ce777c34b21c347"
+  },
+  {
+    "Check": "Input unchanged datasets/06_Backup/Phase_01_Audit/B_Bank master & scope_REFERENCE_BACKUP.xlsx",
+    "Status": "PASS",
+    "Details": "92b72188d8edf9a81a8c1c583b6cfeb2790dcf748a718898a64077c3b2b2a541"
+  },
+  {
+    "Check": "Input unchanged datasets/05_Validation_Reports/Phase_01_Audit/PHASE_01_DATASET_AUDIT.xlsx",
+    "Status": "PASS",
+    "Details": "f2566f8a68e9a6dc8d67a0371f5fb1017a0289b5c5b76a0a029288a27ce8cebe"
+  },
+  {
+    "Check": "Input unchanged datasets/05_Validation_Reports/Phase_01_Audit/PHASE_01_REPORT.md",
+    "Status": "PASS",
+    "Details": "509820196569d39d111df4b366c0c19aae26ee3338994b5a9db67d7d4c0cd9b5"
+  },
+  {
+    "Check": "Transfer independent page counts",
+    "Status": "PASS",
+    "Details": "111 institution rows: 33 / 24 / 30 / 24"
+  },
+  {
+    "Check": "Visual-header AUB fee positions",
+    "Status": "PASS",
+    "Details": "Individual and corporate are not transposed"
+  },
+  {
+    "Check": "BDO Network rail scope",
+    "Status": "PASS",
+    "Details": "Unavailable rail not interpreted as all-bank unavailability"
+  },
+  {
+    "Check": "PNB corporate PESONet",
+    "Status": "PASS",
+    "Details": "Column 5 in PDF, not individual InstaPay"
+  },
+  {
+    "Check": "Product/program credit card alignment",
+    "Status": "PASS",
+    "Details": "Wrapped PNB ABC is one issuer column; 18 issuers, not 19"
+  },
+  {
+    "Check": "No ambiguous accepted aliases",
+    "Status": "PASS",
+    "Details": "Normalization does not collapse two canonical IDs"
+  },
+  {
+    "Check": "Unavailable transfer fee cells retained",
+    "Status": "PASS",
+    "Details": "Source ** tokens retained; no numeric values"
+  },
+  {
+    "Check": "All staged files exclude held data",
+    "Status": "PASS",
+    "Details": "Undated cards are not staged in 04_Verified_Data"
+  },
+  {
+    "Check": "Workbook CRC",
+    "Status": "PASS",
+    "Details": "All ZIP members readable"
+  },
+  {
+    "Check": "Workbook rows preserved",
+    "Status": "PASS",
+    "Details": "Every data sheet reconciles; growing validation log checked after final save"
+  },
+  {
+    "Check": "No workbook formulas",
+    "Status": "PASS",
+    "Details": "Source strings are literal values"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "passed": 5,
+  "failed": 0,
+  "checks": {
+    "eight simultaneous bank saves yield one relationship": true,
+    "eight comparison saves same returned ID": true,
+    "exactly one new comparison, seven duplicate outcomes": true,
+    "one comparison persisted without partial membership": true,
+    "winning original order/name preserved": true
+  },
+  "scope": "8 parallel calls per operation, 4 workers, disposable test database only."
+}

@@ -1,0 +1,15 @@
+{
+  "stopped": [
+    {
+      "pid": 33304,
+      "port": 5001,
+      "script": "database/enhancements/how_it_works_redesign/scripts/serve_how.py"
+    },
+    {
+      "pid": 33784,
+      "port": 5000,
+      "script": "database/enhancements/how_it_works_redesign/scripts/serve_how.py"
+    }
+  ],
+  "scope": "Only exact recognized SatisBank sources on loopback 5000/5001; no DB service restart or record mutation."
+}

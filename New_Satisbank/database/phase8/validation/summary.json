@@ -1,0 +1,32 @@
+{
+  "final_test_executions": 84,
+  "distinct_test_cases": 71,
+  "passed_executions": 84,
+  "failed_executions": 0,
+  "skipped_test_executions": 0,
+  "unavailable_browser_capabilities": [
+    "Firefox"
+  ],
+  "identified_defects": 12,
+  "resolved_defects": 12,
+  "remaining_software_defects": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 0
+  },
+  "production_security_requirements": {
+    "High": 1,
+    "Medium": 2
+  },
+  "functional_modules": 4,
+  "partial_modules": 5,
+  "modules_with_real_data_blockers": 5,
+  "eligible_live_banks": 0,
+  "actual_live_recommendations": 0,
+  "confirmed_live_map_locations": 0,
+  "users_before": 5,
+  "users_after": 5,
+  "preferences_before": 1,
+  "preferences_after": 1
+}

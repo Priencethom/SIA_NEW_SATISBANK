@@ -1,0 +1,35 @@
+{
+  "URL": "https://www.ficobank.com/LoanProducts/BF-Seed_Grower.htm",
+  "Bank_IDs": [
+    "SB-017"
+  ],
+  "Source_Keys": [
+    "P3|SRC-F4A569A6853A"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "b00358bad41e0515597b9585b282c203385071b9ac90c6b04b878a4bca7d7a34"
+  ],
+  "Evidence_ID": "HTTP10-F4A569A6853AFECC",
+  "Access_UTC": "2026-11-29T10:28:06.608078+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.ficobank.com/LoanProducts/BF-Seed_Grower.htm",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html",
+  "HTTP_Last_Modified": "Wed, 07 Aug 2024 08:57:17 GMT",
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-F4A569A6853AFECC.html",
+  "Archive_SHA256": "b00358bad41e0515597b9585b282c203385071b9ac90c6b04b878a4bca7d7a34",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-F4A569A6853AFECC.txt",
+  "Text_SHA256": "d332b79755143d93d5751ae7dc9c83632e9c9c5ecec9737bed860596ac64664a",
+  "Bytes": 14458,
+  "Text_Characters": 1972,
+  "Matches_Previous_Archive": true,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

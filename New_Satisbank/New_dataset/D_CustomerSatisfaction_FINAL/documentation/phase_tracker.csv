@@ -1,0 +1,11 @@
+task,status,output
+CS10-01,PARTIAL,Local provisional ID checks pass; canonical crosswalk templates prepared; actual canonical IDs pending
+CS10-02,COMPLETE_OFFLINE,Survey realism audit; preserved existing demographics and multilingual comments; normalized service links
+CS10-03,COMPLETE_OFFLINE,392 simulated reviews checked for exact text uniqueness provenance language rating and sentiment labels
+CS10-04,COMPLETE_OFFLINE,Recomputed satisfaction metrics eligibility and ranks under CS08-v1
+CS10-05,COMPLETE_OFFLINE,Filtered placeholder rows; validated keys dates and data origin; typed NULL handling
+CS10-06,PARTIAL,Staging schema and column map prepared; actual live mapping requires schema
+CS10-07,PREPARED,Demo-only views feature mapping and disclosure; live Flask configuration pending
+CS10-08,PREPARED,Python loader and reference MariaDB DDL; SQLite executed; MariaDB not executed
+CS10-09,PARTIAL,39 SQLite staging tests pass; MariaDB and Flask tests pending
+CS10-10,COMPLETE,Final offline preparation ZIP with source archive and validation manifest

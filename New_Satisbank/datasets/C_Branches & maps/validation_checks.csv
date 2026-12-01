@@ -1,0 +1,27 @@
+﻿check,result
+Original 106 BM-04 IDs retained,PASS
+Unique branch IDs,PASS
+Unique normalized bank/branch/municipality keys,PASS
+Canonical original bank IDs and names,PASS
+Candidate references exist and match bank/locality,PASS
+No known closed candidates,PASS
+Required fields complete,PASS
+Coordinates paired with map and distance flags,PASS
+Broad Pangasinan geographic bounds (not polygon test),PASS
+Distinct coordinate pairs,PASS
+Map source URL present for every pin,PASS
+No mapped/address-only overlap and full union,PASS
+CSV round-trip preserves projected rows,PASS
+Map subset CSV parity,PASS
+Pending subset CSV parity,PASS
+GeoJSON coordinate and ID parity,PASS
+Municipality totals reconcile,PASS
+Haversine reference and zero test,PASS
+Distance results sorted and cover mapped rows,PASS
+50 map-ready target,PASS
+Original candidate workbook has 207 records,PASS
+Previous release preserved byte-for-byte,PASS
+All source URLs represented in registry,PASS
+Excel Directory ID and coordinates parity,PASS
+Excel Map ready ID and coordinates parity,PASS
+Excel Address only ID and coordinates parity,PASS

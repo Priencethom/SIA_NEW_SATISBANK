@@ -1,0 +1,17 @@
+{
+  "decisions": 364,
+  "supported_decisions": 206,
+  "supported_by_type": {
+    "BANK": 34,
+    "PROFILE": 34,
+    "PRODUCT": 54,
+    "SERVICE": 33,
+    "RATE": 6,
+    "RATE_DATE": 1,
+    "MAPPING": 40,
+    "CLASSIFICATION": 4
+  },
+  "pending": 158,
+  "genuine_approvals": 0,
+  "package_sha256": "1de18b2707ae03fc7217ea6bca2bb3fd70cfa902f6eefaa6a69e6529fa7baf6e"
+}

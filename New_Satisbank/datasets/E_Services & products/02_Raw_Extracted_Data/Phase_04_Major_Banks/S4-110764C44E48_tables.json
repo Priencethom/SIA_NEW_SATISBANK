@@ -1,0 +1,68 @@
+[
+  {
+    "Table": 1,
+    "Heading": "Citystate Savings Bank offers a savings deposit account that fits your personal lifestyle for as low as P500.00 initial deposit.",
+    "Rows": [
+      [
+        "",
+        "Initial Desposit",
+        "Maintaining Balance",
+        "ADB to earn interest"
+      ],
+      [
+        "Individual",
+        "PHP 500.00",
+        "PHP 500.00",
+        "PHP 1,000.00"
+      ],
+      [
+        "Corporate/Commercial",
+        "PHP 5,000.00",
+        "PHP 5,000.00",
+        "PHP 20,000.00"
+      ]
+    ]
+  },
+  {
+    "Table": 2,
+    "Heading": "For your 24-hour non-stop banking convenience, Citystate Savings Bank offers an ATM savings account to suit your daily banking\r\n                    needs because we believe you should do your banking when it is convenient for you. This account comes with a CITY CASH ATM\r\n                    card",
+    "Rows": [
+      [
+        "",
+        "Initial Desposit",
+        "Maintaining Balance",
+        "ADB to earn interest"
+      ],
+      [
+        "Individual",
+        "PHP 500.00",
+        "PHP 500.00",
+        "PHP 1,000.00"
+      ]
+    ]
+  },
+  {
+    "Table": 3,
+    "Heading": "At Citystate Savings Bank, it’s always the best season to grow your greens!",
+    "Rows": [
+      [
+        "",
+        "Initial Desposit",
+        "Maintaining Balance",
+        "ADB to earn interest"
+      ],
+      [
+        "Individual",
+        "USD 100.00",
+        "USD 100.00",
+        "USD 200.00"
+      ],
+      [
+        "Corporate",
+        "USD 500.00",
+        "USD 500.00",
+        "USD 1,000.00"
+      ]
+    ]
+  }
+]

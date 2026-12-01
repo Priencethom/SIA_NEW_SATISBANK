@@ -1,0 +1,208 @@
+"""System routes using the established connection factory and authentication guard."""
+from functools import wraps
+from flask import request,session,redirect,url_for,render_template,flash,abort
+from mysql.connector import Error
+from onboarding import CatalogUnavailable
+from account_profile import public_account, save_personal, change_password, renew_session
+import module_data as data
+from recommendation_engine import recommend
+from dashboard_data import dashboard_context
+from bank_profile_data import context as bank_profile_context
+
+
+def install_modules(app,connect):
+    app.jinja_env.filters["safe_http"]=data.safe_url
+    def page(template,title,**context):
+        return render_template(template,username=session.get("user","Guest"),page_title=title,
+                               page_description="Find the Right Bank for Your Needs",**context)
+
+    def database(view):
+        @wraps(view)
+        def wrapped(*args,**kwargs):
+            if not session.get("user_id") and not session.get("guest"):
+                return redirect(url_for("login"))
+            if request.endpoint in {"profile","saveBanks"} and not session.get("user_id"):
+                return redirect(url_for("login"))
+            conn=connect()
+            if conn is None:
+                return page("system_error.html","Temporarily unavailable"),503
+            try:
+                if request.endpoint in {"dashboard","recommendations"} or (request.endpoint=="bankProfile" and request.method=="GET"):
+                    conn.start_transaction(isolation_level="REPEATABLE READ",consistent_snapshot=True)
+                return view(conn,*args,**kwargs)
+            except (Error,CatalogUnavailable,RuntimeError):
+                conn.rollback()
+                return page("system_error.html","Temporarily unavailable"),503
+            finally:
+                conn.close()
+        return wrapped
+
+    def catalogs(conn):
+        return dict(banks=data.bank_identities(conn),categories=data.service_categories(conn))
+
+    def bank_filter(conn):
+        value=request.args.get("bank","")
+        if value and not any(r["bank_id"]==value for r in data.bank_identities(conn)):
+            abort(400,"Choose a listed bank identity.")
+        return value or None
+
+    def service_filter(conn):
+        value=request.args.get("service","")
+        if value and not any(r["service_id"]==value for r in data.service_categories(conn)):
+            abort(400,"Choose a listed service category.")
+        return value or None
+
+    @app.get("/dashboard")
+    @database
+    def dashboard(conn):
+        preferences=data.user_preferences(conn,session["user_id"]) if session.get("user_id") else None
+        result=recommend(conn,session.get("user_id"),preferences)
+        return page("1-dashboard/dashboard.html","Dashboard",preferences=preferences,recommendations=result,
+                    dashboard=dashboard_context(conn,session.get("user_id")),**catalogs(conn)),503 if result["state"]=="database_unavailable" else 200
+
+    @app.get("/comparison")
+    @database
+    def comparison(conn):
+        choices=catalogs(conn)
+        selected=request.args.getlist("bank")
+        if selected and (len(selected) not in (2,3) or len(set(selected))!=len(selected)):
+            abort(400,"Choose two or three distinct banks.")
+        allowed={r["bank_id"]:r["official_name"] for r in choices["banks"]}
+        if any(v not in allowed for v in selected):
+            abort(400,"Choose listed bank identities.")
+        service=service_filter(conn)
+        candidate=request.args.get("candidate","")
+        if candidate and candidate not in allowed:
+            abort(400,"Choose a listed bank identity.")
+        preselected=selected or ([candidate] if candidate else [])
+        comparisons=[]
+        for bank in selected:
+            comparisons.append(dict(bank_id=bank,name=allowed[bank],profile=data.bank_profile(conn,bank),
+                services=data.eligible_services(conn,bank,service),products=data.products(conn,bank,service),
+                rates=data.interest_rates(conn,bank,service),fees=data.fees(conn,bank,service)))
+        return page("2-comparison/comparison.html","Comparison",selected=preselected,comparisons=comparisons,
+                    selected_service=service,offerings=data.eligible_services(conn,service=service) if service else [],**choices)
+
+    @app.get("/analytics")
+    @database
+    def analytics(conn):
+        bank=bank_filter(conn)
+        service=service_filter(conn)
+        group=request.args.get("classification","verified")
+        respondent=request.args.get("respondent","")
+        year=request.args.get("year","")
+        if group not in ("verified","synthetic","secondary","preferences") or respondent not in ("","Existing","Prospective"):
+            abort(400,"Choose listed analytics filters.")
+        if year and (not year.isdigit() or not 1900<=int(year)<=2100):
+            abort(400,"Choose a year between 1900 and 2100.")
+        demo=None
+        secondary=[]
+        preferences=None
+        notice=""
+        if group=="synthetic":
+            demo=data.demo_analytics(conn,bank,respondent or None,year or None,service)
+        elif group=="secondary":
+            if bank or service or respondent:
+                notice="National secondary indicators have no bank, service or respondent relationship for these filters."
+            else:
+                secondary=data.secondary_indicators(conn,year or None)
+        elif group=="preferences" and session.get("user_id"):
+            preferences=data.user_preferences(conn,session["user_id"])
+            if bank or service or respondent or year:
+                notice="Your saved preferences are shown as one private profile. Research filters do not apply."
+        return page("3-analytics/analytics.html","Analytics",classification=group,demo=demo,secondary=secondary,
+                    preferences=preferences,notice=notice,**catalogs(conn))
+
+    @app.route("/bank-profile",methods=["GET","POST"])
+    @database
+    def bankProfile(conn):
+        bank=bank_filter(conn)
+        inventory=request.args.get("inventory","")
+        query=request.args.get("q","").strip()
+        classification=request.args.get("classification","")
+        if len(query)>100 or len(classification)>80 or (bank and inventory):
+            abort(400,"Choose a valid bank search or inventory entry.")
+        if request.method=="POST":
+            if not session.get("user_id"):
+                return redirect(url_for("login"))
+            if not bank or request.form.get("bank")!=bank or request.form.get("action") not in {"save","remove"}:
+                abort(400,"Choose the selected bank and a valid bookmark action.")
+            data.change_saved_bank(conn,session["user_id"],bank,request.form["action"]=="remove")
+            flash("Bookmark removed." if request.form["action"]=="remove" else "Bank bookmarked.","success")
+            return redirect(url_for("bankProfile",bank=bank,q=query,classification=classification))
+        try:
+            profile_view=bank_profile_context(conn,bank,inventory,session.get("user_id"))
+        except LookupError:
+            abort(400,"Choose a listed canonical bank or unresolved inventory entry.")
+        if classification and classification not in profile_view["classifications"]:
+            abort(400,"Choose a listed bank classification.")
+        return page("5-bankInfo/bankProfile.html","Bank Profile",bank_profile=profile_view,
+                    search_query=query,classification_filter=classification)
+
+    @app.get("/nearby-banks")
+    @database
+    def nearbyBanks(conn):
+        bank=bank_filter(conn)
+        localities=data.rows(conn,"SELECT lgu_id,locality_name FROM sb_localities ORDER BY locality_name")
+        locality=request.args.get("locality","")
+        if locality and not any(r["lgu_id"]==locality for r in localities):
+            abort(400,"Choose a listed locality.")
+        return page("5-bankInfo/nearbyBanks.html","Nearby Banks",locations=data.confirmed_locations(conn,bank,locality or None),
+                    localities=localities,**catalogs(conn))
+
+    @app.route("/save-banks",methods=["GET","POST"])
+    @database
+    def saveBanks(conn):
+        if request.method=="POST":
+            bank=request.form.get("bank","")
+            if request.form.get("action") not in ("save","remove") or not any(r["bank_id"]==bank for r in data.bank_identities(conn)):
+                abort(400,"Choose a listed bank and bookmark action.")
+            data.change_saved_bank(conn,session["user_id"],bank,request.form["action"]=="remove")
+            flash("Saved bank updated.","success")
+            return redirect(url_for("saveBanks"))
+        return page("6-general/saveBanks.html","Saved Banks",saved=data.saved_banks(conn,session["user_id"]),**catalogs(conn))
+
+    @app.route("/profile",methods=["GET","POST"])
+    @database
+    def profile(conn):
+        user=session["user_id"];errors={};values=None
+        editing=request.args.get("edit")=="1"
+        changing=request.args.get("password")=="1"
+        if request.method=="POST":
+            action=request.form.get("profile_action")
+            try:
+                if action=="edit_profile":
+                    editing=True
+                    values,errors,renew=save_personal(conn,user,session["session_version"],request.form)
+                    if not errors:
+                        if renew:renew_session(session,renew)
+                        else:session["user"]=values["full_name"]
+                        flash("Your personal information has been updated.","success")
+                        return redirect(url_for("profile"))
+                elif action=="change_password":
+                    changing=True
+                    errors,renew=change_password(conn,user,session["session_version"],request.form)
+                    if not errors:
+                        renew_session(session,renew)
+                        flash("Your password has been changed. Other signed-in sessions have been signed out.","success")
+                        return redirect(url_for("profile"))
+                else:abort(400,"Choose a valid profile action.")
+            except LookupError:
+                session.clear();return redirect(url_for("login"))
+        try:account=public_account(conn,user)
+        except LookupError:
+            session.clear();return redirect(url_for("login"))
+        return page("6-general/profile.html","Profile",account=account,preferences=data.user_preferences(conn,user),
+                    editing=editing,changing_password=changing,profile_values=values or account,profile_errors=errors),422 if errors else 200
+
+    @app.get("/recommendations")
+    @database
+    def recommendations(conn):
+        result=recommend(conn,session.get("user_id"))
+        return page("4-recommendations/recommendations.html","Recommendations",recommendations=result),503 if result["state"]=="database_unavailable" else 200
+
+    @app.get("/how-it-works")
+    @database
+    def howItWorks(conn):
+        return page("6-general/how_it_works.html","How It Works")
+

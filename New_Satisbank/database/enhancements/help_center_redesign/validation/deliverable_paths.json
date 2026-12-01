@@ -1,0 +1,162 @@
+[
+  {
+    "number": 1,
+    "name": "HELP_CENTER_REDESIGN_REPORT.md",
+    "path": "HELP_CENTER_REDESIGN_REPORT.md"
+  },
+  {
+    "number": 2,
+    "name": "Modified application file inventory",
+    "path": "modified_file_inventory.csv"
+  },
+  {
+    "number": 3,
+    "name": "Complete Help Center screenshot",
+    "path": "screenshots/after/edge_1920.png"
+  },
+  {
+    "number": 4,
+    "name": "Matching before/after screenshots",
+    "path": "screenshot_inventory.csv"
+  },
+  {
+    "number": 5,
+    "name": "Introduction",
+    "path": "screenshots/after/introduction_1366.png"
+  },
+  {
+    "number": 6,
+    "name": "Search help topics",
+    "path": "screenshots/after/introduction_1366.png"
+  },
+  {
+    "number": 7,
+    "name": "Browse topics",
+    "path": "screenshots/after/categories_1366.png"
+  },
+  {
+    "number": 8,
+    "name": "FAQ accordion",
+    "path": "screenshots/after/faqs_1366.png"
+  },
+  {
+    "number": 9,
+    "name": "Expanded FAQ",
+    "path": "screenshots/after/expanded_faq_1366.png"
+  },
+  {
+    "number": 10,
+    "name": "Category filtering",
+    "path": "screenshots/after/category_filter_1366.png"
+  },
+  {
+    "number": 11,
+    "name": "Search results",
+    "path": "screenshots/after/search_results_1366.png"
+  },
+  {
+    "number": 12,
+    "name": "No-results state",
+    "path": "screenshots/after/no_results_1366.png"
+  },
+  {
+    "number": 13,
+    "name": "Helpful Guides",
+    "path": "screenshots/after/guides_1366.png"
+  },
+  {
+    "number": 14,
+    "name": "Troubleshooting",
+    "path": "screenshots/after/troubleshooting_1366.png"
+  },
+  {
+    "number": 15,
+    "name": "Support contact",
+    "path": "screenshots/after/support_1366.png"
+  },
+  {
+    "number": 16,
+    "name": "About",
+    "path": "screenshots/after/about_1366.png"
+  },
+  {
+    "number": 17,
+    "name": "Privacy and Legal",
+    "path": "screenshots/after/legal_1366.png"
+  },
+  {
+    "number": 18,
+    "name": "Desktop responsive",
+    "path": "screenshots/after/edge_1366.png"
+  },
+  {
+    "number": 19,
+    "name": "Tablet responsive",
+    "path": "screenshots/after/edge_768.png"
+  },
+  {
+    "number": 20,
+    "name": "Mobile responsive",
+    "path": "screenshots/after/edge_390.png"
+  },
+  {
+    "number": 21,
+    "name": "FAQ inventory",
+    "path": "faq_content_inventory.csv"
+  },
+  {
+    "number": 22,
+    "name": "Search validation",
+    "path": "validation/search_results.json"
+  },
+  {
+    "number": 23,
+    "name": "Category validation",
+    "path": "validation/category_results.json"
+  },
+  {
+    "number": 24,
+    "name": "Accordion validation",
+    "path": "validation/accordion_results.json"
+  },
+  {
+    "number": 25,
+    "name": "Navigation validation",
+    "path": "FUNCTIONAL_AND_NAVIGATION_REPORT.md"
+  },
+  {
+    "number": 26,
+    "name": "Information accuracy",
+    "path": "INFORMATION_ACCURACY_VALIDATION.md"
+  },
+  {
+    "number": 27,
+    "name": "Support contact validation",
+    "path": "SUPPORT_CONTACT_VALIDATION.md"
+  },
+  {
+    "number": 28,
+    "name": "Actual functional results",
+    "path": "validation/functional_results.json"
+  },
+  {
+    "number": 29,
+    "name": "Actual responsive/browser results",
+    "path": "validation/after_browser.json"
+  },
+  {
+    "number": 30,
+    "name": "Header/sidebar preservation",
+    "path": "validation/header_sidebar_preservation.json"
+  },
+  {
+    "number": 31,
+    "name": "Database/dataset integrity",
+    "path": "validation/integrity_after.json"
+  },
+  {
+    "number": 32,
+    "name": "Rollback",
+    "path": "ROLLBACK_INSTRUCTIONS.md"
+  }
+]

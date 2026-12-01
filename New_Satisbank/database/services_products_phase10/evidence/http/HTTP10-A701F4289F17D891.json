@@ -1,0 +1,32 @@
+{
+  "URL": "https://landbank.com/storage/uploads/files/library/1755489746-landbank-fees-and-charges-for-peso-transactions-as-of-aug1-fa073125pdf-2025-10-02-4222c283/1755489746-landbank-fees-and-charges-for-peso-transactions-as-of-aug1-fa073125pdf-2025-10-02-4222c283-2026-01-06-d4c6f10f.pdf",
+  "Bank_IDs": [
+    "SB-020"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "LEGACY_STAGED_URL"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-A701F4289F17D891",
+  "Access_UTC": "2026-11-29T10:27:38.979290+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://landbank.com/storage/uploads/files/library/1755489746-landbank-fees-and-charges-for-peso-transactions-as-of-aug1-fa073125pdf-2025-10-02-4222c283/1755489746-landbank-fees-and-charges-for-peso-transactions-as-of-aug1-fa073125pdf-2025-10-02-4222c283-2026-01-06-d4c6f10f.pdf",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "application/pdf",
+  "HTTP_Last_Modified": "Tue, 06 Jan 2026 07:37:13 GMT",
+  "HTTP_ETag": "\"1d51bc-647b33e777c40\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-A701F4289F17D891.pdf",
+  "Archive_SHA256": "819d34d0bda57d08a62bf82b85c8c19ea719bbab9fa5bed62aef13c90489fc5d",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-A701F4289F17D891.txt",
+  "Text_SHA256": "5e5b73b5483e4fa8ec363b27dee6bcfb57fd381bd8ab28f999635f7b270062a7",
+  "Bytes": 1921468,
+  "Text_Characters": 8996,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Initial_Fetch_Result": "HTTP_200_INSUFFICIENT_TEXT",
+  "PDF_Parser": "pypdf 7.2.0"
+}

@@ -1,0 +1,30 @@
+{
+  "URL": "https://www.cbs.com.ph/personal/loan_products/consumer_loans/Easi_Funds_Salary_Loan.aspx",
+  "Bank_IDs": [
+    "SB-011"
+  ],
+  "Source_Keys": [],
+  "Purposes": [
+    "OFFICIAL_NAVIGATION_PRODUCT_DISCOVERY"
+  ],
+  "Previous_Archive_SHA256s": [],
+  "Evidence_ID": "HTTP10-2AAA006A613BB208",
+  "Access_UTC": "2026-11-29T10:36:55.954279+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.cbs.com.ph/personal/loan_products/consumer_loans/Easi_Funds_Salary_Loan.aspx",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=utf-8",
+  "HTTP_Last_Modified": null,
+  "HTTP_ETag": null,
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-2AAA006A613BB208.html",
+  "Archive_SHA256": "a01ecea095765383cffeb87ee9a9e0c2a58f8e8f7227eb021399e1076fb84bad",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-2AAA006A613BB208.txt",
+  "Text_SHA256": "088aefd931c66f55d8c26d0a1dacf1a3a9226860f02d4a3f713a80d9bbaa6578",
+  "Bytes": 30463,
+  "Text_Characters": 2978,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE"
+}

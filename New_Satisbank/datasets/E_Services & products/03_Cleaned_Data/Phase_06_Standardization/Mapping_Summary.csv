@@ -1,0 +1,5 @@
+Dataset,Original_Rows,Previously_Unmapped,New_Supported_Product_Links,Still_Unmapped_From_Original_Cohort,Existing_Links_Retained_Or_Corrected,Existing_Aggregate_Links_Withdrawn,Important
+Original Interest Rates,362,335,273,62,26,1,Identity linkage does not validate an undisclosed or unsupported financial value
+Original Fees and Balances,96,64,47,17,30,2,Identity linkage does not validate an undisclosed or unsupported financial value
+Original Loan Details,69,69,0,69,0,0,Identity linkage does not validate an undisclosed or unsupported financial value
+BSP BDA,20,20,11,9,0,0,Identity linkage does not validate an undisclosed or unsupported financial value

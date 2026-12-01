@@ -1,0 +1,12 @@
+{
+  "RequiredOriginal17": 17,
+  "ContinuationExtra": 1,
+  "all_required_present": true,
+  "workbooks": 11,
+  "corresponding_clean_csvs": 11,
+  "native_excel_opens": 11,
+  "source_entries": 98,
+  "protected_artifacts": [],
+  "live_writes": false,
+  "mode_activated": false
+}

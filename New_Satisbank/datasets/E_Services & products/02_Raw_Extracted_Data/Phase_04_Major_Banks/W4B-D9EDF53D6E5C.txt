@@ -1,0 +1,97 @@
+EVIDENCE FILE: datasets/02_Raw_Extracted_Data/Phase_04_Major_Banks/WEB_010_product_targets.txt SHA256: 2bc21b65231864356b29e8148a818bca6b713dabd918047178443b4ff2c2f231
+
+Easi-Save ATM - China Bank Savings (https://www.cbs.com.ph/personal/deposit_products/savings_accounts/Easi_Save_ATM.aspx)
+citeturn91view7 [wordlim: 200] Crawled: last week; Content type: text/html; Source: click({"ref_id":"turn90view2","id":4}); Total lines: 92
+L0:   * 【0†PERSONAL】
+L1:     * 【1†Deposit Products】
+L2:       * 【2†Savings Accounts】
+L3:         * 【3†Easi-Save Basic】
+L4:         * 【4†Easi-Save ATM】
+L5:         * 【5†CBS My First Million】
+L6:         * 【6†Easi-Save for Kids】
+L7:         * 【7†US Dollar Savings】
+L8:         * 【8†Basic Deposit】
+L9:         * 【9†APD Savings】
+L10:       * 【10†Checking Accounts】
+L11:         * 【11†Easi-Checking Basic】
+L12:         * 【12†Easi-Checking】
+L13:         * 【13†CheckMate】
+L14:     * 【14†Loan Products】
+L15:       * 【15†Consumer Loans】
+L16:         * 【16†Easi-Funds Personal Loan】
+L17:         * 【17†Easi-Livin' Home Loan】
+L18:         * 【18†Easi-Drivin' Auto Loan】
+L19:         * 【19†Easi-Funds Salary Loan】
+L20:       * 【20†Easi-APDS Loan】
+L21:   * 【0†BUSINESS】
+L22:     * 【21†SME Biz Loan】
+L23:       * 【22†Term Loan】
+L24:       * 【23†Revolving Promissory Note Line】
+L25:       * 【24†Check Discounting Line】
+L26:       * 【25†Invoice Financing】
+L27:       * 【26†Floor Stock Financing】
+L28:       * 【27†Domestic Standby Letter of Credit】
+L29:       * 【28†Project Financing / Development Loan】
+L30:       * 【29†CTS Receivables Financing with Recourse】
+L31:     * 【30†SmallBiz Loan】
+L32:       * 【31†SmallBiz Term Loan】
+L33:       * 【32†SmallBiz Revolving Promissory Note Line】
+L34:       * 【33†SmallBiz Revolving Credit Line (Check Driven)】
+L35:     * 【34†Cash Management Services】
+L36:       * 【35†Bills Payment System】
+L37:       * 【36†Deposit Pick-Up Arrangement】
+L38:       * 【37†Online Payroll Upload】
+L39:       * 【38†Check Write Software】
+L40:       * 【39†End to End Payroll Software】
+L41:       * 【40†Direct Buyers Checking Account】
+L42:       * 【41†Post Dated Check Warehousing】
+L43:       * 【42†Easi-Padala】
+L44:   * 【43†MONEY MADE EASY】
+L45:   *     * [Input]
+L46: # Easi-Save ATM
+L47: 
+L48:   * ###### Easi-Save ATM is an interest-earning account with the convenience of a PIN-based ATM card.
+L49: 
+L50:   * ###### A savings account with the convenience of an ATM card.
+L51: 
+L52:   * ###### ATM card can be used to:
+L53: 
+L54:     * ###### Check balance
+L55: 
+L56:     * ###### Make deposits or withdraw cash from over 160 ATMS nationwide
+L57: 
+L58:     * ###### Transfer funds
+L59: 
+L60:     * ###### Pay bills online
+L61: 
+L62:     * ###### Pay bills through local ATM network
+L63: 
+L64:     * ###### Shop at any Bancnet accredited establishment
+L65:   * ###### Interest Crediting: Monthly
+L66: 
+L67:   * ###### Documentation: ATM Card
+L68: ##### Php 500
+L69: 
+L70: ###### minimum maintaining balance
+L71: 
+L72: ##### 0.125% p.a.
+L73: 
+L74: ###### interest rate
+L75: 
+L76: ##### Php 1,000
+L77: 
+L78: ###### minimum balance to earn interest
+L79: ##### Requirements
+L80: 
+L81:   * Duly filled-out Customer Information Sheet
+L82:   * Latest 1×1 ID picture
+L83:   * One (1) original and submission of a clear copy of any valid ID/s bearing the client’s photo and signature
+L84: 
+L85:   * For your banking concerns, please call us at (02) 8988-9555 Monday to Friday: 8:30 AM – 5:30 PM, Manila time; or BSP Financial Consumer Protection Department at (02) 8708-7087.
+L86: For ATM card related concerns, you may call our 24/7 ATM Center at (02) 8884-7878 or 8884-7622.
+L87: Copyright 2020. China Bank Savings. All rights reserved.
+L88: 
+L89: [Button: ^]
+L90: 
+L91: 【44†Image: Clickable Image】
+

@@ -1,0 +1,38 @@
+{
+  "URL": "https://www.eastwestbanker.com/loans/personal-loan",
+  "Bank_IDs": [
+    "SB-016"
+  ],
+  "Source_Keys": [
+    "P4|S4-42C1E9CA796A"
+  ],
+  "Purposes": [
+    "PUBLICATION_VERSION",
+    "STAGED_RECORD"
+  ],
+  "Previous_Archive_SHA256s": [
+    "fe49e731cac7be01bccb24fa959d6dfd75d8559ba3a9deec7b0492f7c7d46dd9"
+  ],
+  "Evidence_ID": "A10-42C1E9CA796AD18F",
+  "Access_UTC": "2026-11-29T10:28:12.605239+00:00",
+  "Completed": true,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.eastwestbanker.com/loans/personal-loan",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 10:05:33 GMT",
+  "HTTP_ETag": "\"1795946733\"",
+  "Archive_File": "database/services_products_phase10/evidence/http/HTTP10-42C1E9CA796AD18F.html",
+  "Archive_SHA256": "0d02debd29076719888bd833d4ca51df2e2ec4fb1925d387dc2343a51b2a4850",
+  "Text_File": "database/services_products_phase10/evidence/http/HTTP10-42C1E9CA796AD18F.txt",
+  "Text_SHA256": "44b5441d47ee63e86a32de0cea5db54aebf3c4e8412c9907aeb63421dac18db3",
+  "Bytes": 222537,
+  "Text_Characters": 18036,
+  "Matches_Previous_Archive": false,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "Reuse": "UNCHANGED_PHASE10_CAPTURE",
+  "Original Evidence ID": "HTTP10-42C1E9CA796AD18F",
+  "Original Phase10 URL": "https://www.eastwestbanker.com/loans/personal-loan"
+}

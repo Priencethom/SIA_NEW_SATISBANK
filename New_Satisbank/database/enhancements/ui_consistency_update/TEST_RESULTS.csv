@@ -1,0 +1,621 @@
+Suite,Test,Expected,Actual,Passed
+functional_results,/dashboard renders,200,200,True
+functional_results,/dashboard one document structure,true,true,True
+functional_results,/dashboard shared CSS and JS,true,true,True
+functional_results,/dashboard has toast outlet,1,1,True
+functional_results,/comparison renders,200,200,True
+functional_results,/comparison one document structure,true,true,True
+functional_results,/comparison shared CSS and JS,true,true,True
+functional_results,/comparison has toast outlet,1,1,True
+functional_results,/analytics renders,200,200,True
+functional_results,/analytics one document structure,true,true,True
+functional_results,/analytics shared CSS and JS,true,true,True
+functional_results,/analytics has toast outlet,1,1,True
+functional_results,/recommendations renders,200,200,True
+functional_results,/recommendations one document structure,true,true,True
+functional_results,/recommendations shared CSS and JS,true,true,True
+functional_results,/recommendations has toast outlet,1,1,True
+functional_results,/bank-profile renders,200,200,True
+functional_results,/bank-profile one document structure,true,true,True
+functional_results,/bank-profile shared CSS and JS,true,true,True
+functional_results,/bank-profile has toast outlet,1,1,True
+functional_results,/nearby-banks renders,200,200,True
+functional_results,/nearby-banks one document structure,true,true,True
+functional_results,/nearby-banks shared CSS and JS,true,true,True
+functional_results,/nearby-banks has toast outlet,1,1,True
+functional_results,/save-banks renders,200,200,True
+functional_results,/save-banks one document structure,true,true,True
+functional_results,/save-banks shared CSS and JS,true,true,True
+functional_results,/save-banks has toast outlet,1,1,True
+functional_results,/profile renders,200,200,True
+functional_results,/profile one document structure,true,true,True
+functional_results,/profile shared CSS and JS,true,true,True
+functional_results,/profile has toast outlet,1,1,True
+functional_results,/how-it-works renders,200,200,True
+functional_results,/how-it-works one document structure,true,true,True
+functional_results,/how-it-works shared CSS and JS,true,true,True
+functional_results,/how-it-works has toast outlet,1,1,True
+functional_results,/help-support renders,200,200,True
+functional_results,/help-support one document structure,true,true,True
+functional_results,/help-support shared CSS and JS,true,true,True
+functional_results,/help-support has toast outlet,1,1,True
+functional_results,Dashboard quick comparison removed,true,true,True
+functional_results,Comparison three shared combobox declarations,3,3,True
+functional_results,Comparison duplicate saved list removed,true,true,True
+functional_results,Two bank result cards,2,2,True
+functional_results,Bank identity and badge share header,true,true,True
+functional_results,Duplicate bank server rule retained,400,400,True
+functional_results,Save comparison redirects,302,302,True
+functional_results,Saved comparison shown in Bookmarks,true,true,True
+functional_results,Saved comparison owner isolation,404,404,True
+functional_results,Comparison missing CSRF rejected,400,400,True
+functional_results,Analytics standalone search removed,true,true,True
+functional_results,Analytics shared bank combobox,true,true,True
+functional_results,Synthetic Analytics still functional,200,200,True
+functional_results,Recommendation standalone search removed,true,true,True
+functional_results,Recommendation shared bank combobox,true,true,True
+functional_results,Recommendation modal trigger and dialog,true,true,True
+functional_results,Existing survey saves rating 1,302,302,True
+functional_results,Five displayed stars for rating 1,5,5,True
+functional_results,Correct active stars for rating 1,1,1,True
+functional_results,Accessible numeric meaning rating 1,true,true,True
+functional_results,Existing survey saves rating 2,302,302,True
+functional_results,Five displayed stars for rating 2,5,5,True
+functional_results,Correct active stars for rating 2,2,2,True
+functional_results,Accessible numeric meaning rating 2,true,true,True
+functional_results,Existing survey saves rating 3,302,302,True
+functional_results,Five displayed stars for rating 3,5,5,True
+functional_results,Correct active stars for rating 3,3,3,True
+functional_results,Accessible numeric meaning rating 3,true,true,True
+functional_results,Existing survey saves rating 4,302,302,True
+functional_results,Five displayed stars for rating 4,5,5,True
+functional_results,Correct active stars for rating 4,4,4,True
+functional_results,Accessible numeric meaning rating 4,true,true,True
+functional_results,Existing survey saves rating 5,302,302,True
+functional_results,Five displayed stars for rating 5,5,5,True
+functional_results,Correct active stars for rating 5,5,5,True
+functional_results,Accessible numeric meaning rating 5,true,true,True
+functional_results,Survey ownership injection rejected,400,400,True
+functional_results,Survey save missing CSRF rejected,400,400,True
+functional_results,Survey invalid rating rejected,422,422,True
+functional_results,Profile shared preference dialog,true,true,True
+functional_results,Personal Information default avatar,true,true,True
+functional_results,Bank Profile standalone search removed,true,true,True
+functional_results,Classification searchable,true,true,True
+functional_results,Internal bank ID hidden from eyebrow,true,true,True
+functional_results,Nearby standalone searches removed,true,true,True
+functional_results,Nearby bank and both locality fields enhanced,3,3,True
+functional_results,Leaflet map and payload retained,true,true,True
+functional_results,How It Works getting started removed,true,true,True
+functional_results,How It Works four feature cards,4,4,True
+functional_results,/login authentication route renders,200,200,True
+functional_results,/login shared toast outlet,true,true,True
+functional_results,/register authentication route renders,200,200,True
+functional_results,/register shared toast outlet,true,true,True
+functional_results,/forgot-password authentication route renders,200,200,True
+functional_results,/forgot-password shared toast outlet,true,true,True
+functional_results,/privacy-policy authentication route renders,200,200,True
+functional_results,/privacy-policy shared toast outlet,true,true,True
+functional_results,/terms-and-conditions authentication route renders,200,200,True
+functional_results,/terms-and-conditions shared toast outlet,true,true,True
+functional_results,Login Quick Tour public controls,true,true,True
+functional_results,Login actions retained,true,true,True
+functional_results,/profile unauthenticated guard,302,302,True
+functional_results,/survey unauthenticated guard,302,302,True
+functional_results,/save-banks unauthenticated guard,302,302,True
+functional_results,success flash escaped in toast,true,true,True
+functional_results,error flash escaped in toast,true,true,True
+functional_results,warning flash escaped in toast,true,true,True
+functional_results,info flash escaped in toast,true,true,True
+functional_results,Existing authentication regression suite,true,true,True
+functional_results,Existing authentication suite test count,"""executed""",1,True
+browser_results,Combobox initial enhancement,3,3,True
+browser_results,Combobox no results message,"""No results found""","""No results found""",True
+browser_results,Escape closes combobox,0,0,True
+browser_results,Case-insensitive keyboard selection,"""SB-001""","""SB-001""",True
+browser_results,Mouse option selection,"""SB-002""","""SB-002""",True
+browser_results,Distinct bank rule disables duplicates,true,true,True
+browser_results,Compare enabled after two choices,true,true,True
+browser_results,AJAX compare produces two cards,true,true,True
+browser_results,Comboboxes reinitialize after AJAX,3,3,True
+browser_results,No saved comparisons card remains,true,true,True
+browser_results,Aligned bank identity and badge,true,true,True
+browser_results,Dropdown height at most 250px,true,true,True
+browser_results,Dropdown scrolls,true,true,True
+browser_results,Outside click closes dropdown,0,0,True
+browser_results,Native outside pointer closes dropdown,0,0,True
+browser_results,Save Comparison toast,true,true,True
+browser_results,Browser save reflected in Bookmarks,true,true,True
+browser_results,Analytics single selected bank,"""SB-001""","""SB-001""",True
+browser_results,Analytics AJAX bank filter preserved,true,true,True
+browser_results,Analytics combobox survives refresh,true,true,True
+browser_results,Saved importance stars initially correct,"[4, 5, 3]","[4, 5, 3]",True
+browser_results,Recommendation questionnaire opens,true,true,True
+browser_results,Questionnaire current answer prepopulated,"""4""","""4""",True
+browser_results,Questionnaire modal stays in Recommendations,"""/recommendations""","""/recommendations""",True
+browser_results,Cancel closes without a save,true,true,True
+browser_results,Modal questionnaire uses Save Changes,"""Save Changes""","""Save Changes""",True
+browser_results,Preference save closes modal,true,true,True
+browser_results,Saved recommendation stars refreshed,2,2,True
+browser_results,Recommendation results refreshed without navigation,"""same-page""","""same-page""",True
+browser_results,Preference success toast,true,true,True
+browser_results,Profile synchronizes saved rating,"""2""","""2""",True
+browser_results,Profile questionnaire opens,true,true,True
+browser_results,Profile preference save closes modal,true,true,True
+browser_results,Profile preference card refreshes,"""3""","""3""",True
+browser_results,Profile preference update stays on page,"""profile-same-page""","""profile-same-page""",True
+browser_results,Edit Profile still opens,true,true,True
+browser_results,Existing profile save works,true,true,True
+browser_results,Profile save uses toast,true,true,True
+browser_results,Classification directory filters,true,true,True
+browser_results,Manual locality selection synchronizes both fields,true,true,True
+browser_results,Manual mode maintains map,true,true,True
+browser_results,No separate Nearby search controls,true,true,True
+browser_results,Explicit geolocation still works,true,true,True
+browser_results,GPS coordinates absent from URL and storage,true,true,True
+browser_results,No uncaught interaction JavaScript errors,[],[],True
+browser_results,Four toast types stack,4,4,True
+browser_results,Toasts do not overlap,true,true,True
+browser_results,Toast close button,3,3,True
+browser_results,Toasts auto-dismiss near five seconds,true,true,True
+browser_results,1366 /dashboard no horizontal page overflow,true,true,True
+browser_results,1366 /dashboard no JavaScript errors,[],[],True
+browser_results,1366 /dashboard readable body text,true,true,True
+browser_results,1366 /dashboard header scrolls naturally,true,true,True
+browser_results,1366 /dashboard sidebar scrolls naturally,true,true,True
+browser_results,1366 white dashboard cards,true,true,True
+browser_results,1366 header moves with page scroll,true,true,True
+browser_results,1366 /comparison no horizontal page overflow,true,true,True
+browser_results,1366 /comparison no JavaScript errors,[],[],True
+browser_results,1366 /comparison readable body text,true,true,True
+browser_results,1366 /comparison header scrolls naturally,true,true,True
+browser_results,1366 /comparison sidebar scrolls naturally,true,true,True
+browser_results,1366 /analytics no horizontal page overflow,true,true,True
+browser_results,1366 /analytics no JavaScript errors,[],[],True
+browser_results,1366 /analytics readable body text,true,true,True
+browser_results,1366 /analytics header scrolls naturally,true,true,True
+browser_results,1366 /analytics sidebar scrolls naturally,true,true,True
+browser_results,1366 /recommendations no horizontal page overflow,true,true,True
+browser_results,1366 /recommendations no JavaScript errors,[],[],True
+browser_results,1366 /recommendations readable body text,true,true,True
+browser_results,1366 /recommendations header scrolls naturally,true,true,True
+browser_results,1366 /recommendations sidebar scrolls naturally,true,true,True
+browser_results,1366 /bank-profile no horizontal page overflow,true,true,True
+browser_results,1366 /bank-profile no JavaScript errors,[],[],True
+browser_results,1366 /bank-profile readable body text,true,true,True
+browser_results,1366 /bank-profile header scrolls naturally,true,true,True
+browser_results,1366 /bank-profile sidebar scrolls naturally,true,true,True
+browser_results,1366 /nearby-banks no horizontal page overflow,true,true,True
+browser_results,1366 /nearby-banks no JavaScript errors,[],[],True
+browser_results,1366 /nearby-banks readable body text,true,true,True
+browser_results,1366 /nearby-banks header scrolls naturally,true,true,True
+browser_results,1366 /nearby-banks sidebar scrolls naturally,true,true,True
+browser_results,1366 /save-banks no horizontal page overflow,true,true,True
+browser_results,1366 /save-banks no JavaScript errors,[],[],True
+browser_results,1366 /save-banks readable body text,true,true,True
+browser_results,1366 /save-banks header scrolls naturally,true,true,True
+browser_results,1366 /save-banks sidebar scrolls naturally,true,true,True
+browser_results,1366 /profile no horizontal page overflow,true,true,True
+browser_results,1366 /profile no JavaScript errors,[],[],True
+browser_results,1366 /profile readable body text,true,true,True
+browser_results,1366 /profile header scrolls naturally,true,true,True
+browser_results,1366 /profile sidebar scrolls naturally,true,true,True
+browser_results,1366 /how-it-works no horizontal page overflow,true,true,True
+browser_results,1366 /how-it-works no JavaScript errors,[],[],True
+browser_results,1366 /how-it-works readable body text,true,true,True
+browser_results,1366 /how-it-works header scrolls naturally,true,true,True
+browser_results,1366 /how-it-works sidebar scrolls naturally,true,true,True
+browser_results,1366 /help-support no horizontal page overflow,true,true,True
+browser_results,1366 /help-support no JavaScript errors,[],[],True
+browser_results,1366 /help-support readable body text,true,true,True
+browser_results,1366 /help-support header scrolls naturally,true,true,True
+browser_results,1366 /help-support sidebar scrolls naturally,true,true,True
+browser_results,768 /dashboard no horizontal page overflow,true,true,True
+browser_results,768 /dashboard no JavaScript errors,[],[],True
+browser_results,768 /dashboard readable body text,true,true,True
+browser_results,768 /dashboard header scrolls naturally,true,true,True
+browser_results,768 /dashboard sidebar scrolls naturally,true,true,True
+browser_results,768 white dashboard cards,true,true,True
+browser_results,768 header moves with page scroll,true,true,True
+browser_results,768 /comparison no horizontal page overflow,true,true,True
+browser_results,768 /comparison no JavaScript errors,[],[],True
+browser_results,768 /comparison readable body text,true,true,True
+browser_results,768 /comparison header scrolls naturally,true,true,True
+browser_results,768 /comparison sidebar scrolls naturally,true,true,True
+browser_results,768 /analytics no horizontal page overflow,true,true,True
+browser_results,768 /analytics no JavaScript errors,[],[],True
+browser_results,768 /analytics readable body text,true,true,True
+browser_results,768 /analytics header scrolls naturally,true,true,True
+browser_results,768 /analytics sidebar scrolls naturally,true,true,True
+browser_results,768 /recommendations no horizontal page overflow,true,true,True
+browser_results,768 /recommendations no JavaScript errors,[],[],True
+browser_results,768 /recommendations readable body text,true,true,True
+browser_results,768 /recommendations header scrolls naturally,true,true,True
+browser_results,768 /recommendations sidebar scrolls naturally,true,true,True
+browser_results,768 /bank-profile no horizontal page overflow,true,true,True
+browser_results,768 /bank-profile no JavaScript errors,[],[],True
+browser_results,768 /bank-profile readable body text,true,true,True
+browser_results,768 /bank-profile header scrolls naturally,true,true,True
+browser_results,768 /bank-profile sidebar scrolls naturally,true,true,True
+browser_results,768 /nearby-banks no horizontal page overflow,true,true,True
+browser_results,768 /nearby-banks no JavaScript errors,[],[],True
+browser_results,768 /nearby-banks readable body text,true,true,True
+browser_results,768 /nearby-banks header scrolls naturally,true,true,True
+browser_results,768 /nearby-banks sidebar scrolls naturally,true,true,True
+browser_results,768 /save-banks no horizontal page overflow,true,true,True
+browser_results,768 /save-banks no JavaScript errors,[],[],True
+browser_results,768 /save-banks readable body text,true,true,True
+browser_results,768 /save-banks header scrolls naturally,true,true,True
+browser_results,768 /save-banks sidebar scrolls naturally,true,true,True
+browser_results,768 /profile no horizontal page overflow,true,true,True
+browser_results,768 /profile no JavaScript errors,[],[],True
+browser_results,768 /profile readable body text,true,true,True
+browser_results,768 /profile header scrolls naturally,true,true,True
+browser_results,768 /profile sidebar scrolls naturally,true,true,True
+browser_results,768 /how-it-works no horizontal page overflow,true,true,True
+browser_results,768 /how-it-works no JavaScript errors,[],[],True
+browser_results,768 /how-it-works readable body text,true,true,True
+browser_results,768 /how-it-works header scrolls naturally,true,true,True
+browser_results,768 /how-it-works sidebar scrolls naturally,true,true,True
+browser_results,768 /help-support no horizontal page overflow,true,true,True
+browser_results,768 /help-support no JavaScript errors,[],[],True
+browser_results,768 /help-support readable body text,true,true,True
+browser_results,768 /help-support header scrolls naturally,true,true,True
+browser_results,768 /help-support sidebar scrolls naturally,true,true,True
+browser_results,390 /dashboard no horizontal page overflow,true,true,True
+browser_results,390 /dashboard no JavaScript errors,[],[],True
+browser_results,390 /dashboard readable body text,true,true,True
+browser_results,390 /dashboard header scrolls naturally,true,true,True
+browser_results,390 /dashboard sidebar scrolls naturally,true,true,True
+browser_results,390 white dashboard cards,true,true,True
+browser_results,390 header moves with page scroll,true,true,True
+browser_results,390 /comparison no horizontal page overflow,true,true,True
+browser_results,390 /comparison no JavaScript errors,[],[],True
+browser_results,390 /comparison readable body text,true,true,True
+browser_results,390 /comparison header scrolls naturally,true,true,True
+browser_results,390 /comparison sidebar scrolls naturally,true,true,True
+browser_results,390 /analytics no horizontal page overflow,true,true,True
+browser_results,390 /analytics no JavaScript errors,[],[],True
+browser_results,390 /analytics readable body text,true,true,True
+browser_results,390 /analytics header scrolls naturally,true,true,True
+browser_results,390 /analytics sidebar scrolls naturally,true,true,True
+browser_results,390 /recommendations no horizontal page overflow,true,true,True
+browser_results,390 /recommendations no JavaScript errors,[],[],True
+browser_results,390 /recommendations readable body text,true,true,True
+browser_results,390 /recommendations header scrolls naturally,true,true,True
+browser_results,390 /recommendations sidebar scrolls naturally,true,true,True
+browser_results,390 /bank-profile no horizontal page overflow,true,true,True
+browser_results,390 /bank-profile no JavaScript errors,[],[],True
+browser_results,390 /bank-profile readable body text,true,true,True
+browser_results,390 /bank-profile header scrolls naturally,true,true,True
+browser_results,390 /bank-profile sidebar scrolls naturally,true,true,True
+browser_results,390 /nearby-banks no horizontal page overflow,true,true,True
+browser_results,390 /nearby-banks no JavaScript errors,[],[],True
+browser_results,390 /nearby-banks readable body text,true,true,True
+browser_results,390 /nearby-banks header scrolls naturally,true,true,True
+browser_results,390 /nearby-banks sidebar scrolls naturally,true,true,True
+browser_results,390 /save-banks no horizontal page overflow,true,true,True
+browser_results,390 /save-banks no JavaScript errors,[],[],True
+browser_results,390 /save-banks readable body text,true,true,True
+browser_results,390 /save-banks header scrolls naturally,true,true,True
+browser_results,390 /save-banks sidebar scrolls naturally,true,true,True
+browser_results,390 /profile no horizontal page overflow,true,true,True
+browser_results,390 /profile no JavaScript errors,[],[],True
+browser_results,390 /profile readable body text,true,true,True
+browser_results,390 /profile header scrolls naturally,true,true,True
+browser_results,390 /profile sidebar scrolls naturally,true,true,True
+browser_results,390 /how-it-works no horizontal page overflow,true,true,True
+browser_results,390 /how-it-works no JavaScript errors,[],[],True
+browser_results,390 /how-it-works readable body text,true,true,True
+browser_results,390 /how-it-works header scrolls naturally,true,true,True
+browser_results,390 /how-it-works sidebar scrolls naturally,true,true,True
+browser_results,390 /help-support no horizontal page overflow,true,true,True
+browser_results,390 /help-support no JavaScript errors,[],[],True
+browser_results,390 /help-support readable body text,true,true,True
+browser_results,390 /help-support header scrolls naturally,true,true,True
+browser_results,390 /help-support sidebar scrolls naturally,true,true,True
+browser_results,1366 /login no horizontal overflow,true,true,True
+browser_results,1366 /login no JavaScript errors,[],[],True
+browser_results,1366 /register no horizontal overflow,true,true,True
+browser_results,1366 /register no JavaScript errors,[],[],True
+browser_results,1366 /forgot-password no horizontal overflow,true,true,True
+browser_results,1366 /forgot-password no JavaScript errors,[],[],True
+browser_results,1366 guest Quick Tour opens,true,true,True
+browser_results,1366 tour starts at step one,"""Step 1 of 9""","""Step 1 of 9""",True
+browser_results,1366 Previous control works,"""Step 1 of 9""","""Step 1 of 9""",True
+browser_results,1366 tour reaches ninth step,"""How It Works""","""How It Works""",True
+browser_results,1366 tour keeps Login URL,"""/login""","""/login""",True
+browser_results,1366 Finish closes tour,true,true,True
+browser_results,1366 Skip/exit closes tour,true,true,True
+browser_results,768 /login no horizontal overflow,true,true,True
+browser_results,768 /login no JavaScript errors,[],[],True
+browser_results,768 /register no horizontal overflow,true,true,True
+browser_results,768 /register no JavaScript errors,[],[],True
+browser_results,768 /forgot-password no horizontal overflow,true,true,True
+browser_results,768 /forgot-password no JavaScript errors,[],[],True
+browser_results,768 guest Quick Tour opens,true,true,True
+browser_results,768 tour starts at step one,"""Step 1 of 9""","""Step 1 of 9""",True
+browser_results,768 Previous control works,"""Step 1 of 9""","""Step 1 of 9""",True
+browser_results,768 tour reaches ninth step,"""How It Works""","""How It Works""",True
+browser_results,768 tour keeps Login URL,"""/login""","""/login""",True
+browser_results,768 Finish closes tour,true,true,True
+browser_results,768 Skip/exit closes tour,true,true,True
+browser_results,390 /login no horizontal overflow,true,true,True
+browser_results,390 /login no JavaScript errors,[],[],True
+browser_results,390 /register no horizontal overflow,true,true,True
+browser_results,390 /register no JavaScript errors,[],[],True
+browser_results,390 /forgot-password no horizontal overflow,true,true,True
+browser_results,390 /forgot-password no JavaScript errors,[],[],True
+browser_results,390 guest Quick Tour opens,true,true,True
+browser_results,390 tour starts at step one,"""Step 1 of 9""","""Step 1 of 9""",True
+browser_results,390 Previous control works,"""Step 1 of 9""","""Step 1 of 9""",True
+browser_results,390 tour reaches ninth step,"""How It Works""","""How It Works""",True
+browser_results,390 tour keeps Login URL,"""/login""","""/login""",True
+browser_results,390 Finish closes tour,true,true,True
+browser_results,390 Skip/exit closes tour,true,true,True
+chrome_results,390 three selected cards render,3,3,True
+chrome_results,390 selected combobox labels preserved,true,true,True
+chrome_results,390 long bank names and badges do not overlap,true,true,True
+chrome_results,390 result page no horizontal overflow,true,true,True
+chrome_results,390 modal opens in Chrome,true,true,True
+chrome_results,390 modal stays inside viewport,true,true,True
+chrome_results,390 saved answers prepopulated,"""4""","""4""",True
+chrome_results,390 Escape closes preference dialog,true,true,True
+chrome_results,390 Chrome no JavaScript errors,[],[],True
+chrome_results,768 three selected cards render,3,3,True
+chrome_results,768 selected combobox labels preserved,true,true,True
+chrome_results,768 long bank names and badges do not overlap,true,true,True
+chrome_results,768 result page no horizontal overflow,true,true,True
+chrome_results,768 modal opens in Chrome,true,true,True
+chrome_results,768 modal stays inside viewport,true,true,True
+chrome_results,768 saved answers prepopulated,"""4""","""4""",True
+chrome_results,768 Escape closes preference dialog,true,true,True
+chrome_results,768 Chrome no JavaScript errors,[],[],True
+chrome_results,Short viewport modal scrolls internally,true,true,True
+chrome_results,Arrow Up navigates back to default option,"""""","""""",True
+chrome_results,Enter closes keyboard list,true,true,True
+chrome_results,Login failure becomes upper-right toast,true,true,True
+chrome_results,Login toast is outside form and auth card,true,true,True
+chrome_results,Public Quick Tour works in Chrome,true,true,True
+chrome_results,Chrome final no JavaScript errors,[],[],True
+profile_picture_results,No image before upload,404,404,True
+profile_picture_results,Anonymous photo requires sign-in,302,302,True
+profile_picture_results,PNG photo.png upload,302,302,True
+profile_picture_results,PNG opaque random key,true,true,True
+profile_picture_results,PNG stored only in owner directory,true,true,True
+profile_picture_results,PNG normalized WebP format,"""WEBP""","""WEBP""",True
+profile_picture_results,PNG resized within 512,true,true,True
+profile_picture_results,PNG private metadata stripped,true,true,True
+profile_picture_results,PNG previous owned photo removed,true,true,True
+profile_picture_results,PNG password/session unchanged,true,true,True
+profile_picture_results,PNG own picture retrieval,200,200,True
+profile_picture_results,PNG correct image content type,"""image/webp""","""image/webp""",True
+profile_picture_results,PNG private no-store response,true,true,True
+profile_picture_results,JPEG photo.jpg upload,302,302,True
+profile_picture_results,JPEG opaque random key,true,true,True
+profile_picture_results,JPEG stored only in owner directory,true,true,True
+profile_picture_results,JPEG normalized WebP format,"""WEBP""","""WEBP""",True
+profile_picture_results,JPEG resized within 512,true,true,True
+profile_picture_results,JPEG private metadata stripped,true,true,True
+profile_picture_results,JPEG previous owned photo removed,true,true,True
+profile_picture_results,JPEG password/session unchanged,true,true,True
+profile_picture_results,JPEG own picture retrieval,200,200,True
+profile_picture_results,JPEG correct image content type,"""image/webp""","""image/webp""",True
+profile_picture_results,JPEG private no-store response,true,true,True
+profile_picture_results,JPEG photo.jpeg upload,302,302,True
+profile_picture_results,JPEG opaque random key,true,true,True
+profile_picture_results,JPEG stored only in owner directory,true,true,True
+profile_picture_results,JPEG normalized WebP format,"""WEBP""","""WEBP""",True
+profile_picture_results,JPEG resized within 512,true,true,True
+profile_picture_results,JPEG private metadata stripped,true,true,True
+profile_picture_results,JPEG previous owned photo removed,true,true,True
+profile_picture_results,JPEG password/session unchanged,true,true,True
+profile_picture_results,JPEG own picture retrieval,200,200,True
+profile_picture_results,JPEG correct image content type,"""image/webp""","""image/webp""",True
+profile_picture_results,JPEG private no-store response,true,true,True
+profile_picture_results,WEBP photo.webp upload,302,302,True
+profile_picture_results,WEBP opaque random key,true,true,True
+profile_picture_results,WEBP stored only in owner directory,true,true,True
+profile_picture_results,WEBP normalized WebP format,"""WEBP""","""WEBP""",True
+profile_picture_results,WEBP resized within 512,true,true,True
+profile_picture_results,WEBP private metadata stripped,true,true,True
+profile_picture_results,WEBP previous owned photo removed,true,true,True
+profile_picture_results,WEBP password/session unchanged,true,true,True
+profile_picture_results,WEBP own picture retrieval,200,200,True
+profile_picture_results,WEBP correct image content type,"""image/webp""","""image/webp""",True
+profile_picture_results,WEBP private no-store response,true,true,True
+profile_picture_results,Own picture shown in Personal Information,true,true,True
+profile_picture_results,Other owner has no access to first user's image,404,404,True
+profile_picture_results,Photo owner/path injection rejected user_id=11,400,400,True
+profile_picture_results,Photo owner/path injection rejected id=11,400,400,True
+profile_picture_results,Photo owner/path injection rejected filename=photo.webp,400,400,True
+profile_picture_results,Photo owner/path injection rejected key=../photo.webp,400,400,True
+profile_picture_results,Missing upload CSRF rejected,400,400,True
+profile_picture_results,CSRF rejection preserves image and account,true,true,True
+profile_picture_results,SVG rejected,422,422,True
+profile_picture_results,SVG preserves row and files,true,true,True
+profile_picture_results,Disguised HTML rejected,422,422,True
+profile_picture_results,Disguised HTML preserves row and files,true,true,True
+profile_picture_results,Mismatched extension rejected,422,422,True
+profile_picture_results,Mismatched extension preserves row and files,true,true,True
+profile_picture_results,Traversal filename rejected,422,422,True
+profile_picture_results,Traversal filename preserves row and files,true,true,True
+profile_picture_results,Windows traversal rejected,422,422,True
+profile_picture_results,Windows traversal preserves row and files,true,true,True
+profile_picture_results,Truncated file rejected,422,422,True
+profile_picture_results,Truncated file preserves row and files,true,true,True
+profile_picture_results,Empty file rejected,422,422,True
+profile_picture_results,Empty file preserves row and files,true,true,True
+profile_picture_results,Unsupported MIME rejected,422,422,True
+profile_picture_results,Unsupported MIME preserves row and files,true,true,True
+profile_picture_results,Over two MB rejected,422,422,True
+profile_picture_results,Over two MB preserves row and files,true,true,True
+profile_picture_results,Over 16 megapixels rejected,422,422,True
+profile_picture_results,Over 16 megapixels preserves row and files,true,true,True
+profile_picture_results,Animated PNG rejected,422,422,True
+profile_picture_results,Animation rejection preserves row/files,true,true,True
+profile_picture_results,Request over multipart limit rejected,413,413,True
+profile_picture_results,Oversize request preserves row/files,true,true,True
+profile_picture_results,Personal validation runs before storing upload,422,422,True
+profile_picture_results,Personal validation leaves no orphan,true,true,True
+profile_picture_results,Form owner injection rejected,400,400,True
+profile_picture_results,Owner injection preserves both accounts,true,true,True
+profile_picture_results,Duplicate multipart file fields rejected,400,400,True
+profile_picture_results,Storage error returned as validation error,422,422,True
+profile_picture_results,Storage failure preserves existing picture and row,true,true,True
+profile_picture_results,Failed transaction handled safely,503,503,True
+profile_picture_results,Failed transaction rolls back account and removes new file,true,true,True
+profile_picture_results,No temporary storage files remain,true,true,True
+profile_picture_results,Second owner upload succeeds,302,302,True
+profile_picture_results,Second owner cannot receive first image,true,true,True
+profile_picture_results,Default public static path cannot expose private picture,404,404,True
+profile_picture_browser_results,1366 selected image previews,true,true,True
+profile_picture_browser_results,1366 existing personal fields retained,"""UI Test Account""","""UI Test Account""",True
+profile_picture_browser_results,1366 Edit Profile dialog fits viewport,true,true,True
+profile_picture_browser_results,1366 picture saves and modal closes,true,true,True
+profile_picture_browser_results,1366 upload success toast,true,true,True
+profile_picture_browser_results,1366 picture persists after reload,true,true,True
+profile_picture_browser_results,1366 no JavaScript errors,[],[],True
+profile_picture_browser_results,390 selected image previews,true,true,True
+profile_picture_browser_results,390 existing personal fields retained,"""UI Test Account""","""UI Test Account""",True
+profile_picture_browser_results,390 Edit Profile dialog fits viewport,true,true,True
+profile_picture_browser_results,390 picture saves and modal closes,true,true,True
+profile_picture_browser_results,390 upload success toast,true,true,True
+profile_picture_browser_results,390 picture persists after reload,true,true,True
+profile_picture_browser_results,390 no JavaScript errors,[],[],True
+auth_responsive_results,1366 /privacy-policy no page overflow,true,true,True
+auth_responsive_results,1366 /privacy-policy no JS errors,[],[],True
+auth_responsive_results,1366 /terms-and-conditions no page overflow,true,true,True
+auth_responsive_results,1366 /terms-and-conditions no JS errors,[],[],True
+auth_responsive_results,1366 /survey?edit=1&return_to=profile no page overflow,true,true,True
+auth_responsive_results,1366 /survey?edit=1&return_to=profile no JS errors,[],[],True
+auth_responsive_results,1366 standalone wizard initializes,"""true""","""true""",True
+auth_responsive_results,1366 standalone wizard advances,true,true,True
+auth_responsive_results,768 /privacy-policy no page overflow,true,true,True
+auth_responsive_results,768 /privacy-policy no JS errors,[],[],True
+auth_responsive_results,768 /terms-and-conditions no page overflow,true,true,True
+auth_responsive_results,768 /terms-and-conditions no JS errors,[],[],True
+auth_responsive_results,768 /survey?edit=1&return_to=profile no page overflow,true,true,True
+auth_responsive_results,768 /survey?edit=1&return_to=profile no JS errors,[],[],True
+auth_responsive_results,768 standalone wizard initializes,"""true""","""true""",True
+auth_responsive_results,768 standalone wizard advances,true,true,True
+auth_responsive_results,390 /privacy-policy no page overflow,true,true,True
+auth_responsive_results,390 /privacy-policy no JS errors,[],[],True
+auth_responsive_results,390 /terms-and-conditions no page overflow,true,true,True
+auth_responsive_results,390 /terms-and-conditions no JS errors,[],[],True
+auth_responsive_results,390 /survey?edit=1&return_to=profile no page overflow,true,true,True
+auth_responsive_results,390 /survey?edit=1&return_to=profile no JS errors,[],[],True
+auth_responsive_results,390 standalone wizard initializes,"""true""","""true""",True
+auth_responsive_results,390 standalone wizard advances,true,true,True
+static_validation_results,templates\base.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\module_base.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\module_parts.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\recommendation_parts.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\system_error.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\1-dashboard\dashboard.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\2-comparison\comparison.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\3-analytics\analytics.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\4-recommendations\recommendations.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\5-bankInfo\bankProfile.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\5-bankInfo\nearbyBanks.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\5-bankInfo\_profile_panel.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\6-general\bookmark_unavailable.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\6-general\how_it_works.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\6-general\profile.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\6-general\saveBanks.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\auth\base_auth.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\auth\forgot_password.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\auth\login.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\auth\privacy_policy.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\auth\register.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\auth\survey.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\auth\terms_and_conditions.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\components\_header.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\components\_preferences_dialog.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\components\_quick_tour.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\components\_sidebar.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\components\_toasts.html,"""Template parses""","""Template parses""",True
+static_validation_results,templates\support\help_center.html,"""Template parses""","""Template parses""",True
+static_validation_results,static\js\analytics.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\auth.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\bank_profile.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\bookmarks.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\comparison.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\dashboard.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\help_center.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\nearby_banks.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\nearby_core.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\notifications.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\profile.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\questionnaire.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\quick_tour.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\recommendations.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\system_modules.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,static\js\ui_shared.js,"""JavaScript syntax valid""","""JavaScript syntax valid""",True
+static_validation_results,app.py,"""Python parses""","""Python parses""",True
+static_validation_results,account_profile.py,"""Python parses""","""Python parses""",True
+static_validation_results,modules.py,"""Python parses""","""Python parses""",True
+static_validation_results,profile_images.py,"""Python parses""","""Python parses""",True
+static_validation_results,static/js/analytics.js encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,static/js/auth.js encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,static/js/bank_profile.js encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,static/js/comparison.js encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,static/js/dashboard.js encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,static/js/nearby_banks.js encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,static/js/profile.js encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,static/js/recommendations.js encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/1-dashboard/dashboard.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/2-comparison/comparison.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/3-analytics/analytics.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/4-recommendations/recommendations.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/5-bankInfo/_profile_panel.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/5-bankInfo/bankProfile.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/5-bankInfo/nearbyBanks.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/6-general/how_it_works.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/6-general/profile.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/auth/base_auth.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/auth/login.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/base.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/components/_preferences_dialog.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/components/_quick_tour.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,templates/components/_toasts.html encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,static/css/ui_shared.css encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,static/js/questionnaire.js encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,static/js/quick_tour.js encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,static/js/ui_shared.js encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,.gitignore encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,app.py encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,account_profile.py encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,modules.py encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,profile_images.py encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+static_validation_results,requirements.txt encoding,"""UTF-8 without BOM""","""UTF-8 without BOM""",True
+recommendation_engine,Existing 18 engine scenarios,"""18 pass, zero errors/failures""","""{'tests': 18, 'passed': True, 'failures': 0, 'errors': 0}""",True
+nearby_core,zero distance,true,true,True
+nearby_core,equatorial degree R*pi/180,true,true,True
+nearby_core,antipodal R*pi,true,true,True
+nearby_core,north south half degree,true,true,True
+nearby_core,symmetric,true,true,True
+nearby_core,invalid latitude,true,true,True
+nearby_core,invalid longitude,true,true,True
+nearby_core,nonfinite,true,true,True
+nearby_core,string rejected,true,true,True
+nearby_core,boolean rejected,true,true,True
+nearby_core,valid endpoints,true,true,True
+nearby_core,meter format,true,true,True
+nearby_core,kilometer format,true,true,True
+nearby_core,zero meters,true,true,True
+nearby_core,missing not zero,true,true,True
+nearby_core,directions branch destination no origin or API key,true,true,True
+nearby_core,invalid destination,true,true,True
+nearby_core,nearest numeric,true,true,True
+nearby_core,farthest numeric,true,true,True
+nearby_core,raw radius,true,true,True
+nearby_core,multiple branches per bank,true,true,True
+nearby_core,locality and radius combined,true,true,True
+nearby_core,case partial address,true,true,True
+nearby_core,approved alias,true,true,True
+nearby_core,manual no origin distance,true,true,True
+nearby_core,manual requires locality,true,true,True
+nearby_core,alphabetical descending,true,true,True
+nearby_core,source never stores distances,true,true,True
+nearby_core,refresh changes order,true,true,True

@@ -1,0 +1,20 @@
+{
+  "URL": "https://www.eastwestbanker.com/blog/eastwest-deposit-products-guide",
+  "Evidence_ID": "A10-6F4B91FCD9E68D5C",
+  "Access_UTC": "2026-11-29T11:51:41.080816+00:00",
+  "Reuse": "NEW_OFFICIAL_CAPTURE",
+  "Source_Publication_Date": null,
+  "Source_Effective_Date": null,
+  "Current_Offer_Certified": false,
+  "HTTP_Status": 200,
+  "Final_URL": "https://www.eastwestbanker.com/blog/eastwest-deposit-products-guide",
+  "Content_Type": "text/html; charset=UTF-8",
+  "HTTP_Last_Modified": "Sun, 29 Nov 2026 11:51:42 GMT",
+  "Archive_File": "database/services_products_phase10a/evidence/http/A10-6F4B91FCD9E68D5C.html",
+  "Archive_SHA256": "872b5ec71e4ecd65fd9c775bd488c5720057f49bf8bdf1f8a631fd990bc129d2",
+  "Text_File": "database/services_products_phase10a/evidence/http/A10-6F4B91FCD9E68D5C.txt",
+  "Text_SHA256": "9c28f772eb7f465c16dc5fde05f06e989217650d8e22551f6875b43286cd33f6",
+  "Bytes": 187181,
+  "Fetch_Result": "HTTP_200_PARSEABLE",
+  "PDF_Pages": 0
+}
